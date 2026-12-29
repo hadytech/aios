@@ -1,0 +1,364 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: baobab main\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/baobab/issues/\n"
+"POT-Creation-Date: 2025-04-10 11:16+0000\n"
+"PO-Revision-Date: 2026-12-29 07:14+0000\n"
+"Last-Translator: AIOS translation team\n"
+"Language-Team: AIOS Türkmen dili\n"
+"Language: tk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: AIOS translation (AI-made, review by a native speaker before submitting)\n"
+
+#: data/org.gnome.baobab.desktop.in:3 data/org.gnome.baobab.metainfo.xml.in:6
+#: data/ui/baobab-main-window.ui:35 src/baobab-window.vala:260
+msgid "Disk Usage Analyzer"
+msgstr "Disk ulanylyşyny seljeriji"
+
+#: data/org.gnome.baobab.desktop.in:4 data/org.gnome.baobab.metainfo.xml.in:7
+msgid "Check folder sizes and available disk space"
+msgstr "Bukja ölçeglerini we diskdäki boş ýeri barla"
+
+#: data/org.gnome.baobab.desktop.in:6
+msgid "storage;space;cleanup;"
+msgstr "ammar;ýer;arassalamak;"
+
+#: data/org.gnome.baobab.metainfo.xml.in:9
+msgid ""
+"A simple application to keep your disk usage and available space under "
+"control."
+msgstr ""
+"Diskiň ulanylyşyny we boş ýeri gözegçilikde saklamak üçin ýönekeý programma."
+
+#: data/org.gnome.baobab.metainfo.xml.in:12
+msgid ""
+"Disk Usage Analyzer can scan specific folders, storage devices and online "
+"accounts. It provides both a tree and a graphical representation showing the"
+" size of each folder, making it easy to identify where disk space is wasted."
+msgstr ""
+"Disk ulanylyşyny seljeriji belli bukjalary, ammar enjamlaryny we onlaýn "
+"hasaplary barlap bilýär. Her bukjanyň ölçegini görkezýän agaç we grafiki "
+"görnüşi berýär, şeýlelikde disk ýeriniň nirä biderek gidýändigini aňsat "
+"tapyp bilersiňiz."
+
+#: data/org.gnome.baobab.metainfo.xml.in:20
+msgid "Devices and Locations View"
+msgstr "Enjamlar we ýerler görnüşi"
+
+#: data/org.gnome.baobab.metainfo.xml.in:24
+msgid "Scan View"
+msgstr "Barlag görnüşi"
+
+#: data/org.gnome.baobab.metainfo.xml.in:41 src/baobab-window.vala:262
+msgid "The GNOME Project"
+msgstr "GNOME taslamasy"
+
+#: data/org.gnome.baobab.gschema.xml:9
+msgid "Excluded locations URIs"
+msgstr "Çykarylan ýerleriň URI-leri"
+
+#: data/org.gnome.baobab.gschema.xml:10
+msgid "A list of URIs for locations to be excluded from scanning."
+msgstr "Barlagdan çykarylmaly ýerleriň URI sanawy."
+
+#: data/org.gnome.baobab.gschema.xml:20
+msgid "Active Chart"
+msgstr "Işjeň diagramma"
+
+#: data/org.gnome.baobab.gschema.xml:21
+msgid "Which type of chart should be displayed."
+msgstr "Haýsy diagramma görnüşiniň görkezilmelidigi."
+
+#: data/org.gnome.baobab.gschema.xml:25
+msgid "Window size"
+msgstr "Penjire ölçegi"
+
+#: data/org.gnome.baobab.gschema.xml:26
+msgid "The initial size of the window"
+msgstr "Penjiräniň başlangyç ölçegi"
+
+#: data/org.gnome.baobab.gschema.xml:30
+msgid "Window Maximized"
+msgstr "Penjire ulaldylan"
+
+#: data/org.gnome.baobab.gschema.xml:31
+msgid "Whether or not the window is maximized"
+msgstr "Penjiräniň ulaldylandygy ýa-da däldigi"
+
+#: data/gtk/help-overlay.ui:11
+msgctxt "shortcut window"
+msgid "General"
+msgstr "Umumy"
+
+#: data/gtk/help-overlay.ui:15
+msgctxt "shortcut window"
+msgid "Show help"
+msgstr "Kömegi görkez"
+
+#: data/gtk/help-overlay.ui:21
+msgctxt "shortcut window"
+msgid "Show / Hide primary menu"
+msgstr "Esasy menýuny görkez / gizle"
+
+#: data/gtk/help-overlay.ui:27
+msgctxt "shortcut window"
+msgid "Quit"
+msgstr "Çyk"
+
+#: data/gtk/help-overlay.ui:33
+msgctxt "shortcut window"
+msgid "Show Keyboard Shortcuts"
+msgstr "Klawiatura gysga ýollaryny görkez"
+
+#: data/gtk/help-overlay.ui:39
+msgctxt "shortcut window"
+msgid "Show preferences"
+msgstr "Ileri tutmalary görkez"
+
+#: data/gtk/help-overlay.ui:46
+msgctxt "shortcut window"
+msgid "Scanning"
+msgstr "Barlamak"
+
+#: data/gtk/help-overlay.ui:50
+msgctxt "shortcut window"
+msgid "Scan folder"
+msgstr "Bukjany barla"
+
+#: data/gtk/help-overlay.ui:56
+msgctxt "shortcut window"
+msgid "Rescan current location"
+msgstr "Häzirki ýeri täzeden barla"
+
+#: data/gtk/menus.ui:7 data/ui/baobab-treeview-menu.ui:6
+msgid "_Open Externally"
+msgstr "Daşarda _aç"
+
+#: data/gtk/menus.ui:11 data/ui/baobab-treeview-menu.ui:10
+msgid "_Copy Path to Clipboard"
+msgstr "Ýoly alyş-çalyş buferine _göçür"
+
+#: data/gtk/menus.ui:15 data/ui/baobab-treeview-menu.ui:14
+msgid "Mo_ve to Trash"
+msgstr "Zibil sebedine _geçir"
+
+#: data/gtk/menus.ui:21
+msgid "Go to _Parent Folder"
+msgstr "_Ýokarky bukja geç"
+
+#: data/gtk/menus.ui:27
+msgid "Zoom _In"
+msgstr "_Ulalt"
+
+#: data/gtk/menus.ui:31
+msgid "Zoom _Out"
+msgstr "_Kiçelt"
+
+#: data/ui/baobab-excluded-row.ui:7
+msgid "Remove Folder"
+msgstr "Bukjany aýyr"
+
+#: data/ui/baobab-folder-display.ui:26 data/ui/baobab-main-window.ui:144
+msgid "Folder"
+msgstr "Bukja"
+
+#: data/ui/baobab-folder-display.ui:56 data/ui/baobab-main-window.ui:158
+msgid "Size"
+msgstr "Ölçegi"
+
+#: data/ui/baobab-folder-display.ui:85 data/ui/baobab-main-window.ui:171
+msgid "Contents"
+msgstr "Mazmuny"
+
+#: data/ui/baobab-folder-display.ui:114 data/ui/baobab-main-window.ui:184
+msgid "Modified"
+msgstr "Üýtgedildi"
+
+#: data/ui/baobab-location-list.ui:6
+msgid "This Device"
+msgstr "Bu enjam"
+
+#: data/ui/baobab-location-list.ui:19
+msgid "Remote Locations"
+msgstr "Uzakdaky ýerler"
+
+#: data/ui/baobab-main-window.ui:7
+msgid "Scan Folder…"
+msgstr "Bukjany barla…"
+
+#: data/ui/baobab-main-window.ui:11
+msgid "Clear Recent List"
+msgstr "Soňky sanawy arassala"
+
+#: data/ui/baobab-main-window.ui:17 data/ui/baobab-preferences-dialog.ui:5
+msgid "Preferences"
+msgstr "Ileri tutmalar"
+
+#: data/ui/baobab-main-window.ui:21
+msgid "Keyboard _Shortcuts"
+msgstr "Klawiatura _gysga ýollary"
+
+#: data/ui/baobab-main-window.ui:25
+msgid "_Help"
+msgstr "_Kömek"
+
+#: data/ui/baobab-main-window.ui:29
+msgid "_About Disk Usage Analyzer"
+msgstr "Disk ulanylyşyny seljeriji _hakynda"
+
+#: data/ui/baobab-main-window.ui:45 src/baobab-window.vala:571
+msgid "Devices & Locations"
+msgstr "Enjamlar we ýerler"
+
+#: data/ui/baobab-main-window.ui:55
+msgid "Main Menu"
+msgstr "Esasy menýu"
+
+#: data/ui/baobab-main-window.ui:70
+msgid "Results"
+msgstr "Netijeler"
+
+#: data/ui/baobab-main-window.ui:90
+msgid "Rescan Current Location"
+msgstr "Häzirki ýeri täzeden barla"
+
+#: data/ui/baobab-main-window.ui:100
+msgid "Files may take more space than shown"
+msgstr "Faýllar görkezilenden köp ýer tutup biler"
+
+#: data/ui/baobab-main-window.ui:259
+msgid "_Rings Chart"
+msgstr "_Halka diagrammasy"
+
+#: data/ui/baobab-main-window.ui:273
+msgid "_Treemap Chart"
+msgstr "_Gönüburçluk diagrammasy"
+
+#: data/ui/baobab-preferences-dialog.ui:11
+msgid "Locations to Ignore"
+msgstr "Äsgerilmeýän ýerler"
+
+#: src/baobab-application.vala:33
+msgid ""
+"Do not skip directories on different file systems. Ignored if DIRECTORY is "
+"not specified."
+msgstr ""
+"Başga faýl ulgamlaryndaky bukjalary geçme. BUKJA görkezilmedik bolsa "
+"äsgerilmeýär."
+
+#: src/baobab-application.vala:34
+msgid "Print version information and exit"
+msgstr "Wersiýa maglumatyny görkez we çyk"
+
+#: src/baobab-cellrenderers.vala:24
+#, c-format
+msgid "%d item"
+msgid_plural "%d items"
+msgstr[0] "%d element"
+
+#: src/baobab-cellrenderers.vala:30 src/baobab-location-list.vala:81
+msgid "Unknown"
+msgstr "Näbelli"
+
+#: src/baobab-cellrenderers.vala:38
+msgid "Today"
+msgstr "Şu gün"
+
+#: src/baobab-cellrenderers.vala:43
+#, c-format
+msgid "%lu day"
+msgid_plural "%lu days"
+msgstr[0] "%lu gün"
+
+#: src/baobab-cellrenderers.vala:48
+#, c-format
+msgid "%lu month"
+msgid_plural "%lu months"
+msgstr[0] "%lu aý"
+
+#: src/baobab-cellrenderers.vala:52
+#, c-format
+msgid "%lu year"
+msgid_plural "%lu years"
+msgstr[0] "%lu ýyl"
+
+#: src/baobab-location-list.vala:67
+#, c-format
+msgid "%s Total"
+msgstr "Jemi %s"
+
+#: src/baobab-location-list.vala:72
+#, c-format
+msgid "%s Available"
+msgstr "%s boş"
+
+#: src/baobab-location-list.vala:86
+#, c-format
+msgid "%s Used"
+msgstr "%s ulanylýar"
+
+#: src/baobab-location-list.vala:88
+msgid "Unmounted"
+msgstr "Birikdirilmedik"
+
+#: src/baobab-location.vala:73
+msgid "Home Folder"
+msgstr "Öý bukjasy"
+
+#: src/baobab-location.vala:108
+msgid "Computer"
+msgstr "Kompýuter"
+
+#: src/baobab-preferences-dialog.vala:51
+msgid "Select Location to Ignore"
+msgstr "Äsgerilmeli ýeri saýla"
+
+#: src/baobab-preferences-dialog.vala:91
+msgid "_Add Location"
+msgstr "Ýer _goş"
+
+#: src/baobab-window.vala:179
+msgid "Select Folder"
+msgstr "Bukja saýla"
+
+#: src/baobab-window.vala:186
+msgid "Recursively analyze mount points"
+msgstr "Birikdirme nokatlaryny gaýtalanýan görnüşde seljer"
+
+#: src/baobab-window.vala:210
+msgid "Could not analyze volume"
+msgstr "Tomy seljerip bolmady"
+
+#: src/baobab-window.vala:269
+msgid "translator-credits"
+msgstr "AIOS terjime topary"
+
+#: src/baobab-window.vala:329
+msgid "Failed to open file"
+msgstr "Faýly açyp bolmady"
+
+#: src/baobab-window.vala:346
+msgid "Failed to trash file"
+msgstr "Faýly zibil sebedine geçirip bolmady"
+
+#: src/baobab-window.vala:623
+msgid "Could not scan folder"
+msgstr "Bukjany barlap bolmady"
+
+#: src/baobab-window.vala:638
+msgid "Scan completed"
+msgstr "Barlag tamamlandy"
+
+#: src/baobab-window.vala:639
+#, c-format
+msgid "Completed scan of “%s”"
+msgstr "“%s” barlagy tamamlandy"
+
+#: src/baobab-window.vala:679
+#, c-format
+msgid "“%s” is not a valid folder"
+msgstr "“%s” dogry bukja däl"

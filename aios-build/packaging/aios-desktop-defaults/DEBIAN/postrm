@@ -1,0 +1,6 @@
+#!/bin/sh
+set -e
+if [ "$1" = "purge" ] || [ "$1" = "remove" ]; then
+  sed -i '/^uz_UZ.UTF-8@xorazm UTF-8$/d' /usr/share/i18n/SUPPORTED 2>/dev/null || true
+fi
+exit 0

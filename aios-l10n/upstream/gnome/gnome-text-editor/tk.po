@@ -1,0 +1,1279 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-text-editor main\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/chergert/gnome-text-editor/issues\n"
+"POT-Creation-Date: 2025-03-28 11:09+0000\n"
+"PO-Revision-Date: 2026-12-29 06:42+0000\n"
+"Last-Translator: AIOS translation team\n"
+"Language-Team: AIOS Türkmen dili\n"
+"Language: tk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: AIOS translation (AI-made, review by a native speaker before submitting)\n"
+
+#: data/org.gnome.TextEditor.desktop.in.in:4
+msgid "write;notepad;"
+msgstr "ýaz;bellik depderi;"
+
+#: data/org.gnome.TextEditor.desktop.in.in:10
+#: data/org.gnome.TextEditor.desktop.in.in:11
+#: data/org.gnome.TextEditor.metainfo.xml.in.in:10
+#: src/editor-application-actions.c:198 src/editor-window.c:1279
+msgid "Text Editor"
+msgstr "Tekst redaktory"
+
+#: data/org.gnome.TextEditor.desktop.in.in:12
+msgid "View and edit text files"
+msgstr "Tekst faýllaryny gör we redaktirle"
+
+#: data/org.gnome.TextEditor.desktop.in.in:24
+msgid "New Window"
+msgstr "Täze penjire"
+
+#: data/org.gnome.TextEditor.metainfo.xml.in.in:12
+msgid "Edit text files"
+msgstr "Tekst faýllaryny redaktirle"
+
+#: data/org.gnome.TextEditor.metainfo.xml.in.in:14
+msgid ""
+"GNOME Text Editor is a simple text editor focused on a pleasing default "
+"experience."
+msgstr ""
+"GNOME tekst redaktory ýakymly deslapky tejribä gönükdirilen ýönekeý tekst "
+"redaktorydyr."
+
+#: data/org.gnome.TextEditor.gschema.xml:16
+msgid "Auto Save Delay"
+msgstr "Awtomatik saklamagyň gijikmesi"
+
+#: data/org.gnome.TextEditor.gschema.xml:17
+msgid "The delay in seconds to wait before auto-saving a draft."
+msgstr "Garalamany awtomatik saklamazdan öň garaşylýan sekunt."
+
+#: data/org.gnome.TextEditor.gschema.xml:26
+msgid "Style Variant"
+msgstr "Stil görnüşi"
+
+#: data/org.gnome.TextEditor.gschema.xml:27
+msgid ""
+"Use the light or dark variant of the GTK theme and/or GtkSourceView style "
+"scheme."
+msgstr ""
+"GTK temasynyň we/ýa-da GtkSourceView stil shemasynyň ýagty ýa-da garaňky "
+"görnüşini ulan."
+
+#: data/org.gnome.TextEditor.gschema.xml:35
+msgid "Indentation Style"
+msgstr "Içeri süýşürmegiň stili"
+
+#: data/org.gnome.TextEditor.gschema.xml:36
+msgid ""
+"Whether the editor should insert multiple spaces characters instead of tabs."
+msgstr "Redaktoryň tab deregine birnäçe boşluk nyşanyny goýmalydygy."
+
+#: data/org.gnome.TextEditor.gschema.xml:40
+msgid "Auto Indent"
+msgstr "Awtomatik içeri süýşürmek"
+
+#: data/org.gnome.TextEditor.gschema.xml:41
+msgid ""
+"Automatically indent new lines copying the previous line's indentation."
+msgstr ""
+"Täze setirleri öňki setiriň içeri süýşürmesini göçürip awtomatik içeri "
+"süýşür."
+
+#: data/org.gnome.TextEditor.gschema.xml:46
+msgid "Tab Width"
+msgstr "Tabyň giňligi"
+
+#: data/org.gnome.TextEditor.gschema.xml:47
+msgid "The number of spaces represented by a tab."
+msgstr "Bir tab bilen görkezilýän boşluklaryň sany."
+
+#: data/org.gnome.TextEditor.gschema.xml:52
+msgid "Indent Width"
+msgstr "Içeri süýşürmegiň giňligi"
+
+#: data/org.gnome.TextEditor.gschema.xml:53
+msgid "The number of spaces to indent or -1 to use tab-width."
+msgstr ""
+"Içeri süýşürmek üçin boşluklaryň sany ýa-da tab giňligini ulanmak üçin -1."
+
+#: data/org.gnome.TextEditor.gschema.xml:57
+msgid "Show Line Numbers"
+msgstr "Setir belgilerini görkez"
+
+#: data/org.gnome.TextEditor.gschema.xml:58
+msgid "Whether line numbers should be displayed next to each line."
+msgstr "Her setiriň gapdalynda setir belgileriniň görkezilmelidigi."
+
+#: data/org.gnome.TextEditor.gschema.xml:62
+msgid "Show Right Margin"
+msgstr "Sag gyra çyzygyny görkez"
+
+#: data/org.gnome.TextEditor.gschema.xml:63
+msgid "Whether a margin line should be displayed on the right of the editor."
+msgstr "Redaktoryň sagynda gyra çyzygynyň görkezilmelidigi."
+
+#: data/org.gnome.TextEditor.gschema.xml:68
+msgid "Right Margin Position"
+msgstr "Sag gyra çyzygynyň ýeri"
+
+#: data/org.gnome.TextEditor.gschema.xml:69
+msgid ""
+"The position in characters at which the right margin should be displayed."
+msgstr "Sag gyra çyzygynyň görkezilmeli ýeri, nyşanlarda."
+
+#: data/org.gnome.TextEditor.gschema.xml:73
+msgid "Show Overview Map"
+msgstr "Umumy karta görkez"
+
+#: data/org.gnome.TextEditor.gschema.xml:74
+msgid ""
+"If enabled, an overview map of the file will be displayed to the side of the"
+" editor."
+msgstr "Işjeň bolsa, redaktoryň gapdalynda faýlyň umumy kartasy görkeziler."
+
+#: data/org.gnome.TextEditor.gschema.xml:78
+msgid "Show Background Grid"
+msgstr "Fon toruny görkez"
+
+#: data/org.gnome.TextEditor.gschema.xml:79
+msgid ""
+"If enabled, a blueprint style grid is printed on the editor background."
+msgstr "Işjeň bolsa, redaktoryň fonunda çyzgy stilindäki tor çekiler."
+
+#: data/org.gnome.TextEditor.gschema.xml:83
+msgid "Highlight current line"
+msgstr "Häzirki setiri bellet"
+
+#: data/org.gnome.TextEditor.gschema.xml:84
+msgid "If enabled, the current line will be highlighted."
+msgstr "Işjeň bolsa, häzirki setir belledilýär."
+
+#: data/org.gnome.TextEditor.gschema.xml:88
+msgid "Text Wrapping"
+msgstr "Tekstiň geçirilmegi"
+
+#: data/org.gnome.TextEditor.gschema.xml:89
+msgid "Whether text should be wrapped."
+msgstr "Tekstiň indiki setire geçirilmelidigi."
+
+#: data/org.gnome.TextEditor.gschema.xml:93
+msgid "Use System Font"
+msgstr "Ulgam şriftini ulan"
+
+#: data/org.gnome.TextEditor.gschema.xml:94
+msgid "Whether the default system monospace font should be used."
+msgstr "Ulgamyň deslapky monoşiriň şriftiniň ulanylmalydygy."
+
+#: data/org.gnome.TextEditor.gschema.xml:98
+msgid "Custom Font"
+msgstr "Aýratyn şrift"
+
+#: data/org.gnome.TextEditor.gschema.xml:99
+msgid "A custom font to use in the editor."
+msgstr "Redaktorda ulanyljak aýratyn şrift."
+
+#: data/org.gnome.TextEditor.gschema.xml:103
+msgid "Style Scheme"
+msgstr "Stil shemasy"
+
+#: data/org.gnome.TextEditor.gschema.xml:104
+msgid ""
+"The style scheme to use by the editor. It may translate this into a dark "
+"format when available."
+msgstr ""
+"Redaktoryň ulanjak stil shemasy. Elýeterli bolsa, ony garaňky formata öwrüp "
+"biler."
+
+#: data/org.gnome.TextEditor.gschema.xml:108
+msgid "Discover File Settings"
+msgstr "Faýl sazlamalaryny tap"
+
+#: data/org.gnome.TextEditor.gschema.xml:109
+msgid ""
+"If enabled, then Text Editor will try to discover file settings from "
+"modelines, editorconfig, or per-language defaults."
+msgstr ""
+"Işjeň bolsa, Tekst redaktory faýl sazlamalaryny modeline-lardan, "
+"editorconfig-den ýa-da dile görä deslapkylardan tapmaga synanyşar."
+
+#: data/org.gnome.TextEditor.gschema.xml:113
+msgid "Automatically check spelling"
+msgstr "Dürs ýazylyşy awtomatik barla"
+
+#: data/org.gnome.TextEditor.gschema.xml:114
+msgid "If enabled, then Text Editor will check spelling as you type."
+msgstr "Işjeň bolsa, Tekst redaktory ýazanyňyzda dürs ýazylyşy barlar."
+
+#: data/org.gnome.TextEditor.gschema.xml:118
+msgid "Restore session"
+msgstr "Sessiýany dikelt"
+
+#: data/org.gnome.TextEditor.gschema.xml:119
+msgid "When Text Editor is running, restore the previous session."
+msgstr "Tekst redaktory işleýän wagty öňki sessiýany dikelt."
+
+#: data/org.gnome.TextEditor.gschema.xml:123
+msgid "Recolor Window"
+msgstr "Penjiräni täzeden reňkle"
+
+#: data/org.gnome.TextEditor.gschema.xml:124
+msgid "Use the style-scheme to recolor the application window."
+msgstr "Programma penjiresini täzeden reňklemek üçin stil shemasyny ulan."
+
+#: data/org.gnome.TextEditor.gschema.xml:132
+msgid "Keybindings"
+msgstr "Düwme utgaşmalary"
+
+#: data/org.gnome.TextEditor.gschema.xml:133
+msgid "The keybindings to use within Text Editor."
+msgstr "Tekst redaktorynda ulanyljak düwme utgaşmalary."
+
+#: data/org.gnome.TextEditor.gschema.xml:137
+msgid "Last Save Directory"
+msgstr "Soňky saklanan bukja"
+
+#: data/org.gnome.TextEditor.gschema.xml:138
+msgid "The directory last used in a save or save-as dialog."
+msgstr "Sakla ýa-da başga at bilen sakla penjiresinde soňky ulanylan bukja."
+
+#: data/org.gnome.TextEditor.gschema.xml:142
+msgid "Draw Spaces"
+msgstr "Boşluklary çyz"
+
+#: data/org.gnome.TextEditor.gschema.xml:143
+msgid "The various types of spaces to draw in the editor."
+msgstr "Redaktorda çyzyljak dürli boşluk görnüşleri."
+
+#: data/org.gnome.TextEditor.gschema.xml:147
+msgid "Enable Snippets"
+msgstr "Şablonlary işlet"
+
+#: data/org.gnome.TextEditor.gschema.xml:148
+msgid ""
+"Enable the use of snippets registered with GtkSourceView from within the "
+"editor."
+msgstr ""
+"Redaktoryň içinde GtkSourceView bilen bellige alnan şablonlary ulanmagy "
+"işlet."
+
+#: data/org.gnome.TextEditor.gschema.xml:153
+msgid "Line Height"
+msgstr "Setir beýikligi"
+
+#: data/org.gnome.TextEditor.gschema.xml:154
+msgid "The line height to use for the selected font."
+msgstr "Saýlanan şrift üçin ulanyljak setir beýikligi."
+
+#: data/org.gnome.TextEditor.gschema.xml:158
+msgid "Highlight Matching Brackets"
+msgstr "Gabat gelýän ýaýlary bellet"
+
+#: data/org.gnome.TextEditor.gschema.xml:159
+msgid "Highlight matching brackets and braces."
+msgstr "Gabat gelýän ýaýlary we figuraly ýaýlary bellet."
+
+#: src/editor-animation.c:1038
+#, c-format
+msgid "Failed to find property %s in %s"
+msgstr "%2$s içinde %1$s häsiýetini tapyp bolmady"
+
+#: src/editor-animation.c:1047
+#, c-format
+msgid "Failed to retrieve va_list value: %s"
+msgstr "va_list bahasyny alyp bolmady: %s"
+
+#: src/editor-application-actions.c:200
+msgid "The GNOME Project"
+msgstr "GNOME taslamasy"
+
+#: src/editor-application-actions.c:213
+msgid "translator-credits"
+msgstr "AIOS terjime topary"
+
+#: src/editor-application-actions.c:347
+msgid "Clear File History?"
+msgstr "Faýl taryhy arassalansynmy?"
+
+#: src/editor-application-actions.c:348
+msgid "This action cannot be undone"
+msgstr "Bu hereketi yzyna alyp bolmaýar"
+
+#: src/editor-application-actions.c:350 src/editor-save-changes-dialog.c:260
+#: src/editor-window-actions.c:115 src/editor-window-actions.c:219
+msgid "_Cancel"
+msgstr "_Ýatyr"
+
+#: src/editor-application-actions.c:351
+msgid "_Clear All"
+msgstr "_Hemmesini arassala"
+
+#: src/editor-application.c:525
+msgid "Standard input was requested multiple times. Ignoring request."
+msgstr "Standart giriş birnäçe gezek soraldy. Haýyş hasaba alynmaýar."
+
+#: src/editor-application.c:529
+msgid "Standard input is not supported on this platform. Ignoring request."
+msgstr "Standart giriş bu platformada goldanmaýar. Haýyş hasaba alynmaýar."
+
+#: src/editor-application.c:632
+msgid "Bugs may be reported at:"
+msgstr "Ýalňyşlyklar barada şu ýerde habar berip bolýar:"
+
+#: src/editor-application.c:634
+msgid "[FILES…]"
+msgstr "[FAÝLLAR…]"
+
+#: src/editor-application.c:748
+msgid "Do not restore session at startup"
+msgstr "Başlanda sessiýany dikeltme"
+
+#: src/editor-application.c:749
+msgid "Open provided files in a new window"
+msgstr "Berlen faýllary täze penjirede aç"
+
+#: src/editor-application.c:750
+msgid "Run a new instance of Text Editor (implies --ignore-session)"
+msgstr "Tekst redaktorynyň täze nusgasyny işlet (--ignore-session aňladýar)"
+
+#: src/editor-application.c:751
+msgid "Print version information and exit"
+msgstr "Wersiýa maglumatyny çap et we çyk"
+
+#: src/editor-document.c:2251
+msgid "[Read-Only]"
+msgstr "[Diňe okamak]"
+
+#: src/editor-document.c:2476 src/editor-page.c:1130
+#: src/editor-sidebar-item.c:510
+msgid "New Document"
+msgstr "Täze resminama"
+
+#: src/editor-encoding-dialog.ui:5
+msgid "Change Encoding"
+msgstr "Kodlamany üýtget"
+
+#: src/editor-encoding-dialog.ui:22
+msgid "Search encodings"
+msgstr "Kodlamalary gözle"
+
+#: src/editor-encoding-dialog.ui:58 src/editor-language-dialog.ui:75
+msgid "No Results Found"
+msgstr "Netije tapylmady"
+
+#: src/editor-encoding-dialog.ui:59 src/editor-language-dialog.ui:76
+msgid "Try a different search"
+msgstr "Başga gözleg synanyşyň"
+
+#: src/editor-file-manager.c:99
+msgid "File path is NULL"
+msgstr "Faýl ýoly NULL"
+
+#: src/editor-file-manager.c:108 src/editor-file-manager.c:119
+msgid "Error converting UTF-8 filename to wide char"
+msgstr "UTF-8 faýl adyny giň nyşana öwürmekde ýalňyşlyk"
+
+#: src/editor-file-manager.c:127
+msgid "ILCreateFromPath() failed"
+msgstr "ILCreateFromPath() şowsuz"
+
+#: src/editor-file-manager.c:164
+#, c-format
+msgid "Cannot convert “%s” into a valid NSURL."
+msgstr "“%s” dogry NSURL-a öwrülip bilmeýär."
+
+#: src/editor-indent-model.c:173
+msgid "Space"
+msgstr "Boşluk"
+
+#: src/editor-indent-model.c:178
+msgid "Tab"
+msgstr "Tab"
+
+#: src/editor-info-bar.c:108
+msgid "_Discard Changes and Reload"
+msgstr "Üýtgeşmeleri _taşla we täzeden ýükle"
+
+#: src/editor-info-bar.c:111
+msgid "File Has Changed on Disk"
+msgstr "Faýl diskde üýtgedi"
+
+#: src/editor-info-bar.c:112
+msgid "The file has been changed by another program."
+msgstr "Faýly başga programma üýtgetdi."
+
+#: src/editor-info-bar.c:121 src/editor-window.ui:363
+msgid "Save _As…"
+msgstr "Başga at bilen _sakla…"
+
+#: src/editor-info-bar.c:123 src/editor-info-bar.ui:73
+msgid "Document Restored"
+msgstr "Resminama dikeldildi"
+
+#: src/editor-info-bar.c:124 src/editor-info-bar.ui:84
+msgid "Unsaved document has been restored."
+msgstr "Saklanmadyk resminama dikeldildi."
+
+#: src/editor-info-bar.c:130 src/editor-info-bar.ui:99
+msgid "_Save…"
+msgstr "_Sakla…"
+
+#: src/editor-info-bar.c:132 src/editor-info-bar.ui:93
+msgid "_Discard…"
+msgstr "_Taşla…"
+
+#: src/editor-info-bar.c:134
+msgid "Draft Changes Restored"
+msgstr "Garalama üýtgeşmeleri dikeldildi"
+
+#: src/editor-info-bar.c:135
+msgid "Unsaved changes to the document have been restored."
+msgstr "Resminamanyň saklanmadyk üýtgeşmeleri dikeldildi."
+
+#: src/editor-info-bar.ui:19
+msgid "Could Not Open File"
+msgstr "Faýly açyp bolmady"
+
+#: src/editor-info-bar.ui:38
+msgid "_Retry"
+msgstr "_Gaýtadan synan"
+
+#: src/editor-info-bar.ui:51
+msgid "Open As _Administrator"
+msgstr "_Administrator hökmünde aç"
+
+#: src/editor-info-bar.ui:116
+msgid "Invalid Characters Detected"
+msgstr "Nädogry nyşanlar tapyldy"
+
+#: src/editor-info-bar.ui:127
+msgid ""
+"There was an encoding conversion error so a fallback character was used."
+msgstr ""
+"Kodlama öwrülişinde ýalňyşlyk boldy, şonuň üçin ätiýaçlyk nyşan ulanyldy."
+
+#: src/editor-info-bar.ui:136
+msgid "Change _Encoding…"
+msgstr "_Kodlamany üýtget…"
+
+#: src/editor-language-dialog.c:248
+msgid "Other Document Types"
+msgstr "Beýleki resminama görnüşleri"
+
+#: src/editor-language-dialog.ui:6
+msgid "Document Type"
+msgstr "Resminamanyň görnüşi"
+
+#: src/editor-language-dialog.ui:25 src/editor-search-entry.c:200
+#: src/editor-search-entry.ui:13
+msgid "Search"
+msgstr "Gözleg"
+
+#: src/editor-language-row.c:61 src/editor-language-row.c:119
+#: src/editor-properties.c:573
+msgid "Plain Text"
+msgstr "Ýönekeý tekst"
+
+#: src/editor-newline-model.c:180
+msgid "Unix/Linux (LF)"
+msgstr "Unix/Linux (LF)"
+
+#: src/editor-newline-model.c:181
+msgid "Windows (CR+LF)"
+msgstr "Windows (CR+LF)"
+
+#: src/editor-newline-model.c:182
+msgid "Mac OS Classic (CR)"
+msgstr "Mac OS Classic (CR)"
+
+#: src/editor-open-popover.ui:25
+msgid "Search documents"
+msgstr "Resminamalary gözle"
+
+#: src/editor-open-popover.ui:39
+msgid "Open New Document"
+msgstr "Täze resminama aç"
+
+#: src/editor-open-popover.ui:74
+msgid "No Recent Documents"
+msgstr "Soňky resminama ýok"
+
+#: src/editor-page.c:1156 src/editor-properties.c:606
+#: src/editor-sidebar-item.c:104
+msgid "Draft"
+msgstr "Garalama"
+
+#: src/editor-page.c:1168
+#, c-format
+msgid "%s (Administrator)"
+msgstr "%s (Administrator)"
+
+#: src/editor-page.c:1224
+msgid "Failed to save document"
+msgstr "Resminamany saklap bolmady"
+
+#: src/editor-page.c:1225 src/editor-window.ui:442
+msgid "_Close"
+msgstr "_Ýap"
+
+#: src/editor-page.c:1494
+#, c-format
+msgid "Ln %u, Col %u"
+msgstr "Setir %u, Sütün %u"
+
+#: src/editor-page.ui:94
+msgid "Go to Line"
+msgstr "Setire geç"
+
+#: src/editor-page.ui:111
+msgid "Go"
+msgstr "Geç"
+
+#: src/editor-path.c:128
+msgid "Document Portal"
+msgstr "Resminama portaly"
+
+#: src/editor-position-label.ui:15
+msgid "Ln"
+msgstr "Set"
+
+#: src/editor-position-label.ui:32
+msgid "Col"
+msgstr "Süt"
+
+#: src/editor-preferences-dialog.ui:15
+msgid "Appearance"
+msgstr "Daş görnüş"
+
+#: src/editor-preferences-dialog.ui:55
+msgid "Custom _Font"
+msgstr "Aýratyn _şrift"
+
+#: src/editor-preferences-dialog.ui:78
+msgid "Show Grid Pattern"
+msgstr "Tor nagşyny görkez"
+
+#: src/editor-preferences-dialog.ui:85
+msgid "Display _Line Numbers"
+msgstr "_Setir belgilerini görkez"
+
+#: src/editor-preferences-dialog.ui:92
+msgid "_Highlight Current Line"
+msgstr "Häzirki setiri _bellet"
+
+#: src/editor-preferences-dialog.ui:99
+msgid "Display _Overview Map"
+msgstr "Umumy _kartany görkez"
+
+#: src/editor-preferences-dialog.ui:110
+msgid "Check _Spelling"
+msgstr "Dürs ýazylyşy _barla"
+
+#: src/editor-preferences-dialog.ui:119
+msgid "Line Wrap"
+msgstr "Setir geçirmek"
+
+#: src/editor-preferences-dialog.ui:122
+msgid "Show _Right Margin"
+msgstr "_Sag gyra çyzygyny görkez"
+
+#: src/editor-preferences-dialog.ui:129
+msgid "_Margin Position"
+msgstr "Gyra çyzygynyň _ýeri"
+
+#: src/editor-preferences-dialog.ui:136
+msgid "_Wrap Lines Automatically (Alt+W)"
+msgstr "Setirleri awtomatik _geçir (Alt+W)"
+
+#: src/editor-preferences-dialog.ui:145
+msgid "Indentation"
+msgstr "Içeri süýşürmek"
+
+#: src/editor-preferences-dialog.ui:148 src/editor-properties-panel.ui:106
+msgid "A_uto Indentation"
+msgstr "_Awtomatik içeri süýşürmek"
+
+#: src/editor-preferences-dialog.ui:155 src/editor-properties-panel.ui:113
+msgid "_Character"
+msgstr "_Nyşan"
+
+#: src/editor-preferences-dialog.ui:165 src/editor-properties-panel.ui:124
+msgid "Spaces Per _Tab"
+msgstr "Bir _tabdaky boşluklar"
+
+#: src/editor-preferences-dialog.ui:183 src/editor-properties-panel.ui:136
+msgid "Spaces Per _Indent"
+msgstr "Bir _süýşürmedäki boşluklar"
+
+#: src/editor-preferences-dialog.ui:204
+msgid "Behavior"
+msgstr "Özüni alyp barşy"
+
+#: src/editor-preferences-dialog.ui:207
+msgid "_Discover Document Settings"
+msgstr "Resminama sazlamalaryny _tap"
+
+#: src/editor-preferences-dialog.ui:209
+msgid "Apply settings using modelines, editorconfig, or sensible defaults"
+msgstr ""
+"Sazlamalary modeline-lar, editorconfig ýa-da akylly deslapkylar bilen ulan"
+
+#: src/editor-preferences-dialog.ui:215
+msgid "_Restore Session"
+msgstr "Sessiýany _dikelt"
+
+#: src/editor-preferences-dialog.ui:217
+msgid "Return to your previous session when Text Editor is started"
+msgstr "Tekst redaktory başlanda öňki sessiýaňyza gaýdyp gel"
+
+#: src/editor-preferences-dialog.ui:229
+msgid "_Clear History"
+msgstr "Taryhy _arassala"
+
+#: src/editor-print-operation.c:182
+#, c-format
+msgid "Draft: %s"
+msgstr "Garalama: %s"
+
+#: src/editor-print-operation.c:184
+#, c-format
+msgid "File: %s"
+msgstr "Faýl: %s"
+
+#: src/editor-print-operation.c:196
+msgid "Page %N of %Q"
+msgstr "Sahypa %N / %Q"
+
+#: src/editor-properties-panel.ui:10
+msgid "File Name"
+msgstr "Faýl ady"
+
+#: src/editor-properties-panel.ui:26
+msgid "Location"
+msgstr "Ýeri"
+
+#: src/editor-properties-panel.ui:27
+msgid "Open in File Manager"
+msgstr "Faýl dolandyryjyda aç"
+
+#: src/editor-properties-panel.ui:53
+msgid "_Document Type"
+msgstr "_Resminamanyň görnüşi"
+
+#: src/editor-properties-panel.ui:54
+msgid "Change Document Type"
+msgstr "Resminamanyň görnüşini üýtget"
+
+#: src/editor-properties-panel.ui:76
+msgid "_Encoding"
+msgstr "_Kodlama"
+
+#: src/editor-properties-panel.ui:90
+msgid "_Line Feed"
+msgstr "_Setir geçiriş"
+
+#: src/editor-properties-panel.ui:150
+msgid "Statistics"
+msgstr "Statistika"
+
+#: src/editor-properties-panel.ui:153
+msgid "Lines"
+msgstr "Setirler"
+
+#: src/editor-properties-panel.ui:166
+msgid "Words"
+msgstr "Sözler"
+
+#: src/editor-properties-panel.ui:179
+msgid "Characters, No Spaces"
+msgstr "Nyşanlar, boşluksyz"
+
+#: src/editor-properties-panel.ui:192
+msgid "All Characters"
+msgstr "Ähli nyşanlar"
+
+#: src/editor-save-changes-dialog.c:254 src/editor-window-actions.c:220
+msgid "_Discard"
+msgstr "_Taşla"
+
+#: src/editor-save-changes-dialog.c:254
+msgid "_Discard All"
+msgstr "_Hemmesini taşla"
+
+#: src/editor-save-changes-dialog.c:256
+msgid "Save Changes?"
+msgstr "Üýtgeşmeler saklansynmy?"
+
+#: src/editor-save-changes-dialog.c:257
+msgid ""
+"Open documents contain unsaved changes. Changes which are not saved will be "
+"permanently lost."
+msgstr ""
+"Açyk resminamalarda saklanmadyk üýtgeşmeler bar. Saklanmadyk üýtgeşmeler "
+"hemişelik ýiter."
+
+#: src/editor-save-changes-dialog.c:262 src/editor-window-actions.c:116
+#: src/editor-window.ui:357
+msgid "_Save"
+msgstr "_Sakla"
+
+#: src/editor-save-changes-dialog.c:294
+msgid "Untitled Document"
+msgstr "Atsyz resminama"
+
+#: src/editor-save-changes-dialog.c:297
+#, c-format
+msgid "%s (new)"
+msgstr "%s (täze)"
+
+#: src/editor-search-bar.ui:36 src/editor-search-bar.ui:38
+msgid "Replace"
+msgstr "Çalyş"
+
+#: src/editor-search-bar.ui:57
+msgid "Previous Match"
+msgstr "Öňki gabat gelme"
+
+#: src/editor-search-bar.ui:70
+msgid "Next Match"
+msgstr "Indiki gabat gelme"
+
+#: src/editor-search-bar.ui:86
+msgid "Search & Replace"
+msgstr "Gözle we çalyş"
+
+#: src/editor-search-bar.ui:101
+msgid "Search Options"
+msgstr "Gözleg opsiýalary"
+
+#: src/editor-search-bar.ui:119
+msgid "Close Search"
+msgstr "Gözlegi ýap"
+
+#: src/editor-search-bar.ui:137
+msgid "_Replace"
+msgstr "_Çalyş"
+
+#: src/editor-search-bar.ui:151
+msgid "Replace _All"
+msgstr "_Hemmesini çalyş"
+
+#: src/editor-search-bar.ui:170
+msgid "Re_gular Expressions"
+msgstr "_Regulýar aňlatmalar"
+
+#: src/editor-search-bar.ui:174
+msgid "_Case Sensitive"
+msgstr "_Baş-kiçi harpa duýgur"
+
+#: src/editor-search-bar.ui:178
+msgid "Match Whole _Word Only"
+msgstr "Diňe doly _sözi gabat getir"
+
+#: src/editor-search-entry.c:228
+#, c-format
+msgid "%u of %u"
+msgstr "%u / %u"
+
+#: src/editor-search-entry.ui:32
+msgid "Clear Entry"
+msgstr "Girizmäni arassala"
+
+#: src/editor-sidebar-row.ui:85
+msgid "Remove"
+msgstr "Aýyr"
+
+#: src/editor-theme-selector.ui:23
+msgid "Follow System Style"
+msgstr "Ulgam stiline eýer"
+
+#: src/editor-theme-selector.ui:25
+msgid "Follow system style"
+msgstr "Ulgam stiline eýer"
+
+#: src/editor-theme-selector.ui:40
+msgid "Light Style"
+msgstr "Ýagty stil"
+
+#: src/editor-theme-selector.ui:42
+msgid "Light style"
+msgstr "Ýagty stil"
+
+#: src/editor-theme-selector.ui:58
+msgid "Dark Style"
+msgstr "Garaňky stil"
+
+#: src/editor-theme-selector.ui:60
+msgid "Dark style"
+msgstr "Garaňky stil"
+
+#: src/editor-utils.c:355
+msgid "Just now"
+msgstr "Ýaňy"
+
+#: src/editor-utils.c:357
+msgid "An hour ago"
+msgstr "Bir sagat öň"
+
+#: src/editor-utils.c:359
+msgid "Yesterday"
+msgstr "Düýn"
+
+#: src/editor-utils.c:365
+msgid "About a year ago"
+msgstr "Takmynan bir ýyl öň"
+
+#: src/editor-utils.c:369
+#, c-format
+msgid "About %u year ago"
+msgid_plural "About %u years ago"
+msgstr[0] "Takmynan %u ýyl öň"
+
+#: src/editor-window-actions.c:109
+msgid "Saving changes will replace the previously saved version."
+msgstr "Üýtgeşmeleri saklamak öňki saklanan wersiýany çalşar."
+
+#: src/editor-window-actions.c:112
+#, c-format
+msgid "Save Changes to “%s”?"
+msgstr "“%s” faýlyna üýtgeşmeler saklansynmy?"
+
+#: src/editor-window-actions.c:213
+msgid "Unsaved changes will be permanently lost."
+msgstr "Saklanmadyk üýtgeşmeler hemişelik ýiter."
+
+#: src/editor-window-actions.c:216
+#, c-format
+msgid "Discard Changes to “%s”?"
+msgstr "“%s” faýlyndaky üýtgeşmeler taşlansynmy?"
+
+#: src/editor-window-actions.c:380
+msgid "All Files"
+msgstr "Ähli faýllar"
+
+#: src/editor-window-actions.c:385
+msgid "Text Files"
+msgstr "Tekst faýllary"
+
+#: src/editor-window.c:398
+msgid "Zoom In"
+msgstr "Ulalt"
+
+#: src/editor-window.c:401
+msgid "Zoom in"
+msgstr "Ulalt"
+
+#: src/editor-window.c:411
+msgid "Zoom Out"
+msgstr "Kiçelt"
+
+#: src/editor-window.c:414
+msgid "Zoom out"
+msgstr "Kiçelt"
+
+#: src/editor-window.c:419
+msgid "Reset Zoom"
+msgstr "Ulaltmany başlangyç ýagdaýa getir"
+
+#: src/editor-window.c:657
+#, c-format
+msgid "%s (%s) - Text Editor"
+msgstr "%s (%s) - Tekst redaktory"
+
+#: src/editor-window.c:1158
+msgid "There are unsaved documents"
+msgstr "Saklanmadyk resminamalar bar"
+
+#: src/editor-window.ui:81
+msgid "Open a Document"
+msgstr "Resminama aç"
+
+#: src/editor-window.ui:82
+msgid "Create a new document (Ctrl+N), or open an existing one (Ctrl+O)"
+msgstr "Täze resminama dörediň (Ctrl+N) ýa-da bar bolanyny açyň (Ctrl+O)"
+
+#: src/editor-window.ui:93
+msgid "_New Empty File"
+msgstr "_Täze boş faýl"
+
+#: src/editor-window.ui:166
+msgid "Recently Used Documents"
+msgstr "Soňky ulanylan resminamalar"
+
+#: src/editor-window.ui:183
+msgid "_Open"
+msgstr "_Aç"
+
+#: src/editor-window.ui:216
+msgid "New Tab"
+msgstr "Täze goýma"
+
+#: src/editor-window.ui:221 src/editor-window.ui:394
+msgid "Leave Fullscreen"
+msgstr "Doly ekrandan çyk"
+
+#: src/editor-window.ui:229
+msgid "Main Menu"
+msgstr "Esasy menýu"
+
+#: src/editor-window.ui:236
+msgid "Document Properties"
+msgstr "Resminamanyň häsiýetleri"
+
+#: src/editor-window.ui:349
+msgid "_New Window"
+msgstr "Täze _penjire"
+
+#: src/editor-window.ui:369
+msgid "_Discard Changes…"
+msgstr "Üýtgeşmeleri _taşla…"
+
+#: src/editor-window.ui:375
+msgid "_Find/Replace…"
+msgstr "_Tap/Çalyş…"
+
+#: src/editor-window.ui:381
+msgid "_Print…"
+msgstr "_Çap et…"
+
+#: src/editor-window.ui:388
+msgid "Fullscreen"
+msgstr "Doly ekran"
+
+#: src/editor-window.ui:402
+msgid "P_references"
+msgstr "_Sazlamalar"
+
+#: src/editor-window.ui:407
+msgid "_Keyboard Shortcuts"
+msgstr "_Klawiatura gysga ýollary"
+
+#: src/editor-window.ui:411
+msgid "A_bout Text Editor"
+msgstr "Tekst redaktory _hakynda"
+
+#: src/editor-window.ui:419
+msgid "Move _Left"
+msgstr "_Çepe süýşür"
+
+#: src/editor-window.ui:424
+msgid "Move _Right"
+msgstr "_Saga süýşür"
+
+#: src/editor-window.ui:431
+msgid "_Move to New Window"
+msgstr "Täze penjirä _geçir"
+
+#: src/editor-window.ui:438
+msgid "Close _Other Tabs"
+msgstr "_Beýleki goýmalary ýap"
+
+#: src/help-overlay.ui:12
+msgctxt "shortcut window"
+msgid "Windows"
+msgstr "Penjireler"
+
+#: src/help-overlay.ui:15
+msgctxt "shortcut window"
+msgid "New window"
+msgstr "Täze penjire"
+
+#: src/help-overlay.ui:21
+msgctxt "shortcut window"
+msgid "Move document to new window"
+msgstr "Resminamany täze penjirä geçir"
+
+#: src/help-overlay.ui:28
+msgctxt "shortcut window"
+msgid "Move to next tab"
+msgstr "Indiki goýma geç"
+
+#: src/help-overlay.ui:34
+msgctxt "shortcut window"
+msgid "Move to previous tab"
+msgstr "Öňki goýma geç"
+
+#: src/help-overlay.ui:40
+msgctxt "shortcut window"
+msgid "Reorder after next tab"
+msgstr "Indiki goýmadan soňa süýşür"
+
+#: src/help-overlay.ui:46
+msgctxt "shortcut window"
+msgid "Reorder before previous tab"
+msgstr "Öňki goýmadan öňe süýşür"
+
+#: src/help-overlay.ui:52
+msgctxt "shortcut window"
+msgid "Restore previously closed tab"
+msgstr "Öňki ýapylan goýmany dikelt"
+
+#: src/help-overlay.ui:59
+msgctxt "shortcut window"
+msgid "Zoom"
+msgstr "Ulaltma"
+
+#: src/help-overlay.ui:63
+msgctxt "shortcut window"
+msgid "Zoom In"
+msgstr "Ulalt"
+
+#: src/help-overlay.ui:69
+msgctxt "shortcut window"
+msgid "Zoom Out"
+msgstr "Kiçelt"
+
+#: src/help-overlay.ui:75
+msgctxt "shortcut window"
+msgid "Reset Zoom"
+msgstr "Ulaltmany başlangyç ýagdaýa getir"
+
+#: src/help-overlay.ui:82
+msgctxt "shortcut window"
+msgid "Documents"
+msgstr "Resminamalar"
+
+#: src/help-overlay.ui:85
+msgctxt "shortcut window"
+msgid "New document"
+msgstr "Täze resminama"
+
+#: src/help-overlay.ui:91
+msgctxt "shortcut window"
+msgid "Browse to open document"
+msgstr "Resminama açmak üçin gözden geçir"
+
+#: src/help-overlay.ui:97
+msgctxt "shortcut window"
+msgid "Find document by name"
+msgstr "Resminamany ady boýunça tap"
+
+#: src/help-overlay.ui:103
+msgctxt "shortcut window"
+msgid "Save"
+msgstr "Sakla"
+
+#: src/help-overlay.ui:109
+msgctxt "shortcut window"
+msgid "Save As"
+msgstr "Başga at bilen sakla"
+
+#: src/help-overlay.ui:115
+msgctxt "shortcut window"
+msgid "Find/Replace"
+msgstr "Tap/Çalyş"
+
+#: src/help-overlay.ui:121
+msgctxt "shortcut window"
+msgid "Close document"
+msgstr "Resminamany ýap"
+
+#: src/help-overlay.ui:127
+msgctxt "shortcut window"
+msgid "Open document properties"
+msgstr "Resminamanyň häsiýetlerini aç"
+
+#: src/help-overlay.ui:135
+msgctxt "shortcut window"
+msgid "Copy and Paste"
+msgstr "Göçür we goý"
+
+#: src/help-overlay.ui:139
+msgctxt "shortcut window"
+msgid "Copy selected text to clipboard"
+msgstr "Saýlanan teksti alyş-çalyş buferine göçür"
+
+#: src/help-overlay.ui:145
+msgctxt "shortcut window"
+msgid "Cut selected text to clipboard"
+msgstr "Saýlanan teksti alyş-çalyş buferine kes"
+
+#: src/help-overlay.ui:151
+msgctxt "shortcut window"
+msgid "Paste text from clipboard"
+msgstr "Teksti alyş-çalyş buferinden goý"
+
+#: src/help-overlay.ui:156
+msgctxt "shortcut window"
+msgid "Copy all to clipboard"
+msgstr "Hemmesini alyş-çalyş buferine göçür"
+
+#: src/help-overlay.ui:162
+msgctxt "shortcut window"
+msgid "Copy current line down"
+msgstr "Häzirki setiri aşak göçür"
+
+#: src/help-overlay.ui:170
+msgctxt "shortcut window"
+msgid "Undo and Redo"
+msgstr "Yzyna al we gaýtala"
+
+#: src/help-overlay.ui:174
+msgctxt "shortcut window"
+msgid "Undo previous command"
+msgstr "Öňki buýrugy yzyna al"
+
+#: src/help-overlay.ui:180
+msgctxt "shortcut window"
+msgid "Redo previous command"
+msgstr "Öňki buýrugy gaýtala"
+
+#: src/help-overlay.ui:187
+msgctxt "shortcut window"
+msgid "Editing"
+msgstr "Redaktirlemek"
+
+#: src/help-overlay.ui:191
+msgctxt "shortcut window"
+msgid "Insert emoji into document"
+msgstr "Resminama emoji goý"
+
+#: src/help-overlay.ui:197
+msgctxt "shortcut window"
+msgid "Search within the document"
+msgstr "Resminamanyň içinde gözle"
+
+#: src/help-overlay.ui:203
+msgctxt "shortcut window"
+msgid "Search and replace within the document"
+msgstr "Resminamanyň içinde gözle we çalyş"
+
+#: src/help-overlay.ui:209
+msgctxt "shortcut window"
+msgid "Increment number at cursor"
+msgstr "Kursordaky sany artdyr"
+
+#: src/help-overlay.ui:215
+msgctxt "shortcut window"
+msgid "Decrement number at cursor"
+msgstr "Kursordaky sany azalt"
+
+#: src/help-overlay.ui:221
+msgctxt "shortcut window"
+msgid "Toggle overwrite"
+msgstr "Üstünden ýazmagy aç/ýap"
+
+#: src/help-overlay.ui:227
+msgctxt "shortcut window"
+msgid "Toggle visibility of insertion caret"
+msgstr "Goýuş kursorynyň görünmegini aç/ýap"
+
+#: src/help-overlay.ui:234
+msgctxt "shortcut window"
+msgid "Selections"
+msgstr "Saýlawlar"
+
+#: src/help-overlay.ui:238
+msgctxt "shortcut window"
+msgid "Select all"
+msgstr "Hemmesini saýla"
+
+#: src/help-overlay.ui:244
+msgctxt "shortcut window"
+msgid "Unselect all"
+msgstr "Saýlawy aýyr"
+
+#: src/help-overlay.ui:250
+msgctxt "shortcut window"
+msgid "Select current line"
+msgstr "Häzirki setiri saýla"
+
+#: src/help-overlay.ui:257
+msgctxt "shortcut window"
+msgid "Movements"
+msgstr "Hereketler"
+
+#: src/help-overlay.ui:261
+msgctxt "shortcut window"
+msgid "Move to beginning of document"
+msgstr "Resminamanyň başyna geç"
+
+#: src/help-overlay.ui:267
+msgctxt "shortcut window"
+msgid "Move to end of document"
+msgstr "Resminamanyň ahyryna geç"
+
+#: src/help-overlay.ui:273
+msgctxt "shortcut window"
+msgid "Move to start of previous paragraph"
+msgstr "Öňki abzasyň başyna geç"
+
+#: src/help-overlay.ui:279
+msgctxt "shortcut window"
+msgid "Move to end of next paragraph"
+msgstr "Indiki abzasyň ahyryna geç"
+
+#: src/help-overlay.ui:285
+msgctxt "shortcut window"
+msgid "Move current or selected lines up"
+msgstr "Häzirki ýa-da saýlanan setirleri ýokary süýşür"
+
+#: src/help-overlay.ui:291
+msgctxt "shortcut window"
+msgid "Move current or selected lines down"
+msgstr "Häzirki ýa-da saýlanan setirleri aşak süýşür"
+
+#: src/help-overlay.ui:297
+msgctxt "shortcut window"
+msgid "Go to line"
+msgstr "Setire geç"
+
+#: src/help-overlay.ui:304
+msgctxt "shortcut window"
+msgid "Deletion"
+msgstr "Pozmak"
+
+#: src/help-overlay.ui:308
+msgctxt "shortcut window"
+msgid "Delete from cursor to word start"
+msgstr "Kursordan sözüň başyna çenli poz"
+
+#: src/help-overlay.ui:314
+msgctxt "shortcut window"
+msgid "Delete from cursor to word end"
+msgstr "Kursordan sözüň ahyryna çenli poz"
+
+#: src/help-overlay.ui:320
+msgctxt "shortcut window"
+msgid "Delete from cursor to paragraph start"
+msgstr "Kursordan abzasyň başyna çenli poz"
+
+#: src/help-overlay.ui:326
+msgctxt "shortcut window"
+msgid "Delete from cursor to paragraph end"
+msgstr "Kursordan abzasyň ahyryna çenli poz"
+
+#: src/help-overlay.ui:332
+msgctxt "shortcut window"
+msgid "Delete the current line"
+msgstr "Häzirki setiri poz"
+
+#: src/help-overlay.ui:339
+msgctxt "shortcut window"
+msgid "General"
+msgstr "Umumy"
+
+#: src/help-overlay.ui:343
+msgctxt "shortcut window"
+msgid "Show preferences"
+msgstr "Sazlamalary görkez"
+
+#: src/help-overlay.ui:349
+msgctxt "shortcut window"
+msgid "Show keyboard shortcuts"
+msgstr "Klawiatura gysga ýollaryny görkez"
+
+#: src/help-overlay.ui:355
+msgctxt "shortcut window"
+msgid "Show help"
+msgstr "Kömegi görkez"
+
+#: src/help-overlay.ui:361
+msgctxt "shortcut window"
+msgid "Toggle text wrapping"
+msgstr "Tekst geçirmegi aç/ýap"

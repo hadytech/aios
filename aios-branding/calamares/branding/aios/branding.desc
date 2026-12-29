@@ -1,0 +1,42 @@
+---
+componentName: aios
+welcomeStyleCalamares: false
+welcomeExpandingLogo: true
+windowExpanding: normal
+windowSize: 1024px,640px
+windowPlacement: center
+sidebar: widget
+navigation: widget
+
+strings:
+    productName:         "AIOS"
+    shortProductName:    "AIOS"
+    version:             "1.0"
+    shortVersion:        "1.0"
+    versionedName:       "AIOS 1.0"
+    shortVersionedName:  "AIOS 1.0"
+    bootloaderEntryName: "AIOS"
+    productUrl:          ""
+    supportUrl:          ""
+    knownIssuesUrl:      ""
+    releaseNotesUrl:     ""
+    donateUrl:           ""
+
+images:
+    productLogo:         "logo.png"
+    productIcon:         "icon.png"
+    productWelcome:      "welcome.png"
+
+slideshow:               "show.qml"
+slideshowAPI:            2
+
+style:
+   SidebarBackground:        "#08112a"
+   SidebarText:              "#f0f4fa"
+   SidebarTextCurrent:       "#08112a"
+   SidebarBackgroundCurrent: "#19b3c2"
+
+uploadServer:
+    type:    "none"
+    url:     ""
+    sizeLimit: -1

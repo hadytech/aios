@@ -1,0 +1,510 @@
+# Turkmen translation for console, made for AIOS.
+# This file is distributed under the same license as the console package.
+# Draft: machine-assisted by Claude, needs review by native speakers.
+msgid ""
+msgstr ""
+"Project-Id-Version: console gnome-48\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/console/-/issues/\n"
+"POT-Creation-Date: 2025-04-23 17:01+0000\n"
+"PO-Revision-Date: 2026-12-29 06:42+0000\n"
+"Last-Translator: AIOS translation team\n"
+"Language-Team: AIOS Türkmen dili\n"
+"Language: tk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: AIOS build_po.py\n"
+
+#: data/org.gnome.Console.desktop.in.in:3
+#: data/org.gnome.Console.metainfo.xml.in.in:8 src/kgx-application.h:26
+msgid "Console"
+msgstr "Konsol"
+
+#. Translators: Search terms to find this application. Do NOT translate or
+#. localize the semicolons! The list MUST also end with a semicolon!
+#: data/org.gnome.Console.desktop.in.in:8
+msgid "command;prompt;cmd;commandline;run;shell;terminal;kgx;kings cross;"
+msgstr "buýruk;setir;cmd;buýruk setiri;işlet;shell;terminal;kgx;kings cross;"
+
+#: data/org.gnome.Console.desktop.in.in:21
+msgid "New Window"
+msgstr "Täze penjire"
+
+#: data/org.gnome.Console.desktop.in.in:27 src/kgx-window.ui:176
+msgid "New Tab"
+msgstr "Täze goýma"
+
+#: data/org.gnome.Console.metainfo.xml.in.in:9 src/kgx-about.c:99
+msgid "Terminal Emulator"
+msgstr "Terminal emulýatory"
+
+#: data/org.gnome.Console.metainfo.xml.in.in:11
+msgid "A simple user-friendly terminal emulator for the GNOME desktop."
+msgstr "GNOME iş stoly üçin ýönekeý we ulanmaga amatly terminal emulýatory."
+
+#: data/org.gnome.Console.metainfo.xml.in.in:26
+msgid "Terminal window"
+msgstr "Terminal penjiresi"
+
+#: data/org.gnome.Console.metainfo.xml.in.in:504 src/kgx-window.c:561
+msgid "The GNOME Project"
+msgstr "GNOME taslamasy"
+
+#: src/help-overlay.ui:12
+msgctxt "shortcut window"
+msgid "Application"
+msgstr "Programma"
+
+#: src/help-overlay.ui:16
+msgctxt "shortcut window"
+msgid "New Window"
+msgstr "Täze penjire"
+
+#: src/help-overlay.ui:23
+msgctxt "shortcut window"
+msgid "Terminal"
+msgstr "Terminal"
+
+#: src/help-overlay.ui:27
+msgctxt "shortcut window"
+msgid "Find"
+msgstr "Tap"
+
+#: src/help-overlay.ui:33
+msgctxt "shortcut window"
+msgid "Copy"
+msgstr "Göçür"
+
+#: src/help-overlay.ui:39
+msgctxt "shortcut window"
+msgid "Paste"
+msgstr "Goý"
+
+#: src/help-overlay.ui:46
+msgctxt "shortcut window"
+msgid "Tabs"
+msgstr "Goýmalar"
+
+#: src/help-overlay.ui:50
+msgctxt "shortcut window"
+msgid "New Tab"
+msgstr "Täze goýma"
+
+#: src/help-overlay.ui:56
+msgctxt "shortcut window"
+msgid "Close Tab"
+msgstr "Goýmany ýap"
+
+#: src/help-overlay.ui:62
+msgctxt "shortcut window"
+msgid "Show All Tabs"
+msgstr "Ähli goýmalary görkez"
+
+#: src/help-overlay.ui:68
+msgctxt "shortcut window"
+msgid "Next Tab"
+msgstr "Indiki goýma"
+
+#: src/help-overlay.ui:74
+msgctxt "shortcut window"
+msgid "Previous Tab"
+msgstr "Öňki goýma"
+
+#: src/help-overlay.ui:80
+msgctxt "shortcut window"
+msgid "Move Tab Right"
+msgstr "Goýmany saga süýşür"
+
+#: src/help-overlay.ui:86
+msgctxt "shortcut window"
+msgid "Move Tab Left"
+msgstr "Goýmany çepe süýşür"
+
+#: src/help-overlay.ui:92
+msgctxt "shortcut window"
+msgid "Switch to Tab 1–9"
+msgstr "1–9 goýma geç"
+
+#: src/help-overlay.ui:98
+msgctxt "shortcut window"
+msgid "Switch to Tab 10"
+msgstr "10-njy goýma geç"
+
+#. Translators: %s is the year range
+#: src/kgx-about.c:83 src/kgx-window.c:556
+#, c-format
+msgid "© %s Zander Brown"
+msgstr "© %s Zander Brown"
+
+#: src/kgx-about.c:101
+msgid "GPL 3.0 or later"
+msgstr "GPL 3.0 ýa-da soňky wersiýa"
+
+#. Translators: The leading # is intentional, the initial %s is the
+#. * version of KGX itself, the latter format is the VTE version
+#: src/kgx-about.c:114
+#, c-format
+msgid "# KGX %s using VTE %u.%u.%u %s\n"
+msgstr "# KGX %s, VTE %u.%u.%u %s ulanýar\n"
+
+#: src/kgx-application.c:283
+msgid "Cannot use both --working-directory and positional parameters"
+msgstr ""
+"--working-directory we ýerleşiş parametrlerini bilelikde ulanyp bolmaýar"
+
+#: src/kgx-application.c:503
+msgid "Execute the argument to this option inside the terminal"
+msgstr "Bu opsiýanyň argumentini terminalyň içinde ýerine ýetir"
+
+#: src/kgx-application.c:504
+msgid "COMMAND"
+msgstr "COMMAND"
+
+#: src/kgx-application.c:512
+msgid "Set the working directory"
+msgstr "Iş bukjasyny belle"
+
+#. Translators: Placeholder of for a given directory
+#: src/kgx-application.c:514
+msgid "DIRNAME"
+msgstr "DIRNAME"
+
+#: src/kgx-application.c:522
+msgid "Wait until the child exits (TODO)"
+msgstr "Çagalyk prosesi tamamlanýança garaş (TODO)"
+
+#: src/kgx-application.c:531
+msgid "Set the initial window title"
+msgstr "Penjiräniň başlangyç adyny belle"
+
+#: src/kgx-application.c:532
+msgid "TITLE"
+msgstr "TITLE"
+
+#: src/kgx-application.c:540
+msgid "ADVANCED: Set the shell to launch"
+msgstr "GIŇIŞLEÝIN: Işlediljek shell-i belle"
+
+#: src/kgx-application.c:541
+msgid "SHELL"
+msgstr "SHELL"
+
+#: src/kgx-application.c:549
+msgid "ADVANCED: Set the scrollback length"
+msgstr "GIŇIŞLEÝIN: Yza aýlaw uzynlygyny belle"
+
+#: src/kgx-application.c:550
+msgid "LINES"
+msgstr "LINES"
+
+#. Translators: %s is the version string, KGX is a codename and should be left
+#. as-is
+#: src/kgx-application.c:688
+#, c-format
+msgid "KGX %s — Terminal Emulator"
+msgstr "KGX %s — Terminal emulýatory"
+
+#: src/kgx-application.c:694
+msgid "[-e|-- COMMAND [ARGUMENT...]]"
+msgstr "[-e|-- BUÝRUK [ARGUMENT...]]"
+
+#: src/kgx-close-dialog.c:73
+msgid "Close Window?"
+msgstr "Penjire ýapylsynmy?"
+
+#: src/kgx-close-dialog.c:75
+msgid ""
+"A command is still running, closing this window will kill it and may lead to"
+" unexpected outcomes"
+msgid_plural ""
+"Some commands are still running, closing this window will kill them and may "
+"lead to unexpected outcomes"
+msgstr[0] ""
+"Buýruklar henizem işleýär, bu penjiräni ýapmak olary bes eder we "
+"garaşylmadyk netijelere getirip biler"
+
+#: src/kgx-close-dialog.c:82
+msgid "Close Tab?"
+msgstr "Goýma ýapylsynmy?"
+
+#: src/kgx-close-dialog.c:84
+msgid ""
+"A command is still running, closing this tab will kill it and may lead to "
+"unexpected outcomes"
+msgid_plural ""
+"Some commands are still running, closing this tab will kill them and may "
+"lead to unexpected outcomes"
+msgstr[0] ""
+"Buýruklar henizem işleýär, bu goýmany ýapmak olary bes eder we garaşylmadyk "
+"netijelere getirip biler"
+
+#. Translators: Screen reader label for the list of running commands
+#: src/kgx-close-dialog.c:194
+msgid "Process list"
+msgstr "Prosesler sanawy"
+
+#. Translators: This action dismisses the dialogue, leaving the tab/window
+#. open
+#: src/kgx-close-dialog.c:205 src/kgx-paste-dialog.c:135
+#: src/preferences/kgx-font-picker.ui:22
+msgid "_Cancel"
+msgstr "_Ýatyr"
+
+#. Translators: This action accepts the ‘unexpected outcomes’ and closes the
+#. tab/window
+#: src/kgx-close-dialog.c:207
+msgid "C_lose"
+msgstr "_Ýap"
+
+#: src/kgx-colour-utils.c:58
+msgid "Color string is wrong length"
+msgstr "Reňk setiriniň uzynlygy nädogry"
+
+#: src/kgx-livery-manager.c:193
+msgctxt "livery-name"
+msgid "Linux"
+msgstr "Linux"
+
+#: src/kgx-livery-manager.c:230
+msgctxt "livery-name"
+msgid "XTerm"
+msgstr "XTerm"
+
+#. Translators: %i is, from the users perspective, a random number.
+#. * this string will only be seen when the running program has
+#. * failed to set a title, and exists purely to avoid blank tabs
+#: src/kgx-pages.c:473
+#, c-format
+msgid "Tab %i"
+msgstr "Goýma %i"
+
+#: src/kgx-pages.ui:90
+msgid "_Detach Tab"
+msgstr "Goýmany _aýyr"
+
+#: src/kgx-pages.ui:96
+msgid "_Close"
+msgstr "_Ýap"
+
+#. Translators: %s is the (possibly truncated) command being pasted
+#: src/kgx-paste-dialog.c:76
+#, c-format
+msgid ""
+"Make sure you know what the command does:\n"
+"%s"
+msgstr ""
+"Buýrugyň näme edýändigini bilýändigiňize göz ýetiriň:\n"
+"%s"
+
+#: src/kgx-paste-dialog.c:129
+msgid "You are pasting a command that runs as an administrator"
+msgstr "Administrator hökmünde işleýän buýrugy goýýarsyňyz"
+
+#: src/kgx-paste-dialog.c:136 src/kgx-terminal.ui:24
+msgid "_Paste"
+msgstr "_Goý"
+
+#: src/kgx-process.c:196
+#, c-format
+msgid "Process %d"
+msgstr "Proses %d"
+
+#. Translators: <b> </b> marks the text as bold, ensure they are matched
+#. please!
+#: src/kgx-simple-tab.c:169
+#, c-format
+msgid "<b>Failed to start</b> — %s"
+msgstr "<b>Başlap bolmady</b> — %s"
+
+#. Translators: <b> </b> marks the text as bold, ensure they are matched
+#. please!
+#: src/kgx-tab.c:784
+#, c-format
+msgid "<b>Read Only</b> — Command exited with code %i"
+msgstr "<b>Diňe okamak</b> — Buýruk %i kody bilen tamamlandy"
+
+#. Translators: <b> </b> marks the text as bold, ensure they are matched
+#. please!
+#: src/kgx-tab.c:792
+msgid "<b>Read Only</b> — Command exited"
+msgstr "<b>Diňe okamak</b> — Buýruk tamamlandy"
+
+#: src/kgx-tab.c:812
+msgid "Command completed"
+msgstr "Buýruk tamamlandy"
+
+#: src/kgx-tab.ui:40
+msgid "Find text"
+msgstr "Tekst tap"
+
+#: src/kgx-tab.ui:51
+msgid "Previous Match"
+msgstr "Öňki gabat gelme"
+
+#: src/kgx-tab.ui:59
+msgid "Next Match"
+msgstr "Indiki gabat gelme"
+
+#: src/kgx-terminal.c:510
+#, c-format
+msgid ""
+"Ctrl-click to open:\n"
+"%s"
+msgstr ""
+"Açmak üçin Ctrl basyp saklap basyň:\n"
+"%s"
+
+#: src/kgx-terminal.ui:7
+msgid "_Open Link"
+msgstr "Salgylanmany _aç"
+
+#: src/kgx-terminal.ui:12
+msgid "Copy _Link"
+msgstr "_Salgylanmany göçür"
+
+#: src/kgx-terminal.ui:19
+msgid "_Copy"
+msgstr "_Göçür"
+
+#: src/kgx-terminal.ui:29
+msgid "_Select All"
+msgstr "_Hemmesini saýla"
+
+#: src/kgx-terminal.ui:36
+msgid "Show in _Files"
+msgstr "_Faýllarda görkez"
+
+#: src/kgx-theme-switcher.ui:24
+msgid "Follow System Style"
+msgstr "Ulgam stiline eýer"
+
+#: src/kgx-theme-switcher.ui:52
+msgid "Light Style"
+msgstr "Ýagty stil"
+
+#: src/kgx-theme-switcher.ui:79
+msgid "Dark Style"
+msgstr "Garaňky stil"
+
+#. Translators: ‘command’ is the argument name, and shouldn't be translated
+#: src/kgx-utils.c:114
+msgid "Missing argument for --command"
+msgstr "--command üçin argument ýok"
+
+#: src/kgx-utils.c:129
+msgid "Cannot use both --command and positional parameters"
+msgstr "--command we ýerleşiş parametrlerini bilelikde ulanyp bolmaýar"
+
+#. Translators: Credit yourself here
+#: src/kgx-window.c:568
+msgid "translator-credits"
+msgstr "AIOS terjime topary"
+
+#: src/kgx-window.ui:17
+msgid "_New Window"
+msgstr "Täze _penjire"
+
+#: src/kgx-window.ui:23
+msgid "_Show All Tabs"
+msgstr "Ähli goýmalary _görkez"
+
+#: src/kgx-window.ui:30
+msgid "_Preferences"
+msgstr "_Sazlamalar"
+
+#: src/kgx-window.ui:34
+msgid "_Keyboard Shortcuts"
+msgstr "_Klawiatura gysga ýollary"
+
+#: src/kgx-window.ui:38
+msgid "_About Console"
+msgstr "Konsol _hakynda"
+
+#: src/kgx-window.ui:90
+msgid "Find in Terminal"
+msgstr "Terminalda tap"
+
+#: src/kgx-window.ui:97
+msgid "Main Menu"
+msgstr "Esasy menýu"
+
+#: src/kgx-window.ui:115
+msgid "Shrink Text"
+msgstr "Teksti kiçelt"
+
+#: src/kgx-window.ui:126
+msgid "Reset Size"
+msgstr "Ölçegi başlangyç ýagdaýa getir"
+
+#: src/kgx-window.ui:150
+msgid "Enlarge Text"
+msgstr "Teksti ulalt"
+
+#: src/preferences/kgx-font-picker.ui:11
+msgid "Terminal Font"
+msgstr "Terminal şrifti"
+
+#: src/preferences/kgx-font-picker.ui:29
+msgid "_Select"
+msgstr "_Saýla"
+
+#: src/preferences/kgx-font-picker.ui:45 src/preferences/kgx-font-picker.ui:48
+msgid "Font Name"
+msgstr "Şriftiň ady"
+
+#: src/preferences/kgx-font-picker.ui:133
+msgid "Font Family"
+msgstr "Şrift maşgalasy"
+
+#: src/preferences/kgx-font-picker.ui:158
+msgid "Font Preview"
+msgstr "Şriftiň deslapky syny"
+
+#: src/preferences/kgx-font-picker.ui:179
+msgid "Font Size"
+msgstr "Şriftiň ölçegi"
+
+#: src/preferences/kgx-preferences-window.c:125
+msgid "No Font Set"
+msgstr "Şrift bellenmedik"
+
+#: src/preferences/kgx-preferences-window.ui:7
+msgid "General"
+msgstr "Umumy"
+
+#: src/preferences/kgx-preferences-window.ui:10
+msgid "Font"
+msgstr "Şrift"
+
+#: src/preferences/kgx-preferences-window.ui:13
+msgid "Use _System Default"
+msgstr "_Ulgamyň deslapkysyny ulan"
+
+#: src/preferences/kgx-preferences-window.ui:19
+msgid "Custom _Font"
+msgstr "Aýratyn _şrift"
+
+#: src/preferences/kgx-preferences-window.ui:63
+msgid "Behaviour"
+msgstr "Özüni alyp barşy"
+
+#: src/preferences/kgx-preferences-window.ui:66
+msgid "_Unlimited Scrollback"
+msgstr "_Çäksiz yza aýlaw"
+
+#: src/preferences/kgx-preferences-window.ui:72
+msgid "_Scrollback Lines"
+msgstr "Yza aýlaw _setirleri"
+
+#: src/preferences/kgx-preferences-window.ui:92
+msgid "Terminal Bell"
+msgstr "Terminal jaňy"
+
+#: src/preferences/kgx-preferences-window.ui:95
+msgid "Play _Sound"
+msgstr "_Ses çal"
+
+#: src/preferences/kgx-preferences-window.ui:101
+msgid "_Visual Effects"
+msgstr "_Görüş effektleri"

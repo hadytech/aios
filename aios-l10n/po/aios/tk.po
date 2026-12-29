@@ -1,0 +1,659 @@
+# AIOS own screens: assistant, voice match, first start, updates.
+# License: same as AIOS (open source).
+msgid ""
+msgstr ""
+"Project-Id-Version: aios 1.0\n"
+"POT-Creation-Date: 2026-12-29 07:20+0000\n"
+"PO-Revision-Date: 2026-12-29 07:20+0000\n"
+"Language: tk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "AIOS Assistant"
+msgstr "AIOS kömekçisi"
+
+msgid "Ask anything. Everything stays on this computer."
+msgstr "Islän zadyňy sora. Hemmesi şu kompýuterde galýar."
+
+msgid "Offline"
+msgstr "Oflaýn"
+
+msgid "Thinking…"
+msgstr "Pikirlenýär…"
+
+msgid "Listening…"
+msgstr "Diňleýär…"
+
+msgid "Speaking…"
+msgstr "Gürleýär…"
+
+msgid "Stop"
+msgstr "Sakla"
+
+msgid "Send"
+msgstr "Iber"
+
+msgid "Type or say a command"
+msgstr "Buýruk ýazyň ýa-da aýdyň"
+
+msgid "Copy answer"
+msgstr "Jogaby göçür"
+
+msgid "Run in Terminal"
+msgstr "Terminalda işlet"
+
+msgid "Explain this command"
+msgstr "Bu buýrugy düşündir"
+
+msgid "Explain this error"
+msgstr "Bu ýalňyşlygy düşündir"
+
+msgid "Summarize this file"
+msgstr "Bu faýly gysgaça beýan et"
+
+msgid "Ask AIOS about this"
+msgstr "AIOS-dan bu barada sora"
+
+msgid "Clear conversation"
+msgstr "Söhbetdeşligi arassala"
+
+msgid "New conversation"
+msgstr "Täze söhbetdeşlik"
+
+msgid "The answer may be wrong. Check important facts."
+msgstr "Jogap nädogry bolup biler. Möhüm maglumatlary barlaň."
+
+#, c-format
+msgid "The assistant wants to run: %s"
+msgstr "Kömekçi şuny işletmekçi: %s"
+
+msgid "Allow once"
+msgstr "Bir gezek rugsat ber"
+
+msgid "Deny"
+msgstr "Ret et"
+
+msgid ""
+"Not enough memory. The assistant will answer after other apps free memory."
+msgstr ""
+"Ýat ýeterlik däl. Beýleki programmalar ýady boşadandan soň kömekçi jogap "
+"berer."
+
+msgid "The AI model is loading…"
+msgstr "AI modeli ýüklenýär…"
+
+msgid "The AI model could not be loaded"
+msgstr "AI modelini ýükläp bolmady"
+
+msgid "AI model"
+msgstr "AI modeli"
+
+#, c-format
+msgid "Model size: %s"
+msgstr "Modeliň ölçegi: %s"
+
+msgid "Memory limit for AI"
+msgstr "AI üçin ýat çägi"
+
+msgid "Unload the model when idle"
+msgstr "Boş durka modeli ýatdan çykar"
+
+msgid "Voice Assistant"
+msgstr "Sesli kömekçi"
+
+msgid "Wake word"
+msgstr "Oýaryjy söz"
+
+#, c-format
+msgid "Say “%s” to start"
+msgstr "Başlamak üçin “%s” diýiň"
+
+msgid "Only the owner's voice is obeyed"
+msgstr "Diňe eýesiniň sesine boýun egýär"
+
+msgid "Set Up Voice Match"
+msgstr "Ses gabat gelşini sazla"
+
+msgid "Read the sentence on the screen aloud"
+msgstr "Ekrandaky sözlemi sesli okaň"
+
+#, c-format
+msgid "Sentence %d of %d"
+msgstr "%d / %d sözlem"
+
+msgid "Speak a little louder"
+msgstr "Biraz gatyrak gürläň"
+
+msgid "Too much background noise. Move to a quieter place."
+msgstr "Daş-töwerekde ses gaty köp. Has asuda ýere geçiň."
+
+msgid "Voice match is ready"
+msgstr "Ses gabat gelşi taýýar"
+
+msgid ""
+"Your voiceprint is stored encrypted on this computer and never leaves it."
+msgstr ""
+"Ses yzyňyz şu kompýuterde şifrlenen görnüşde saklanýar we hiç haçan daşary "
+"çykmaýar."
+
+msgid "Retrain Voiceprint"
+msgstr "Ses yzyny täzeden öwret"
+
+msgid "Delete Voiceprint"
+msgstr "Ses yzyny poz"
+
+msgid ""
+"Delete the voiceprint? The voice assistant will stop working until you set "
+"it up again."
+msgstr "Ses yzy pozulsynmy? Täzeden sazlaýançaňyz sesli kömekçi işlemez."
+
+msgid "Voice not recognized. Command ignored."
+msgstr "Ses tanalmady. Buýruk ýerine ýetirilmedi."
+
+msgid "This sounded like a recording. Command ignored."
+msgstr "Bu ýazga meňzeýär. Buýruk ýerine ýetirilmedi."
+
+msgid "Your voice has been hard to match lately. Retrain the voiceprint?"
+msgstr ""
+"Soňky döwürde sesiňizi gabat getirmek kyn bolýar. Ses yzy täzeden "
+"öwredilsinmi?"
+
+msgid "Confirm on screen to continue"
+msgstr "Dowam etmek üçin ekranda tassyklaň"
+
+msgid "Confirm with your PIN or fingerprint"
+msgstr "PIN ýa-da barmak yzy bilen tassyklaň"
+
+msgid "Unlock the screen to do this"
+msgstr "Muny etmek üçin ekrany açyň"
+
+msgid "While the screen is locked, I can only answer simple questions."
+msgstr "Ekran gulply wagty diňe ýönekeý soraglara jogap berip bilýärin."
+
+msgid "Safe actions"
+msgstr "Howpsuz hereketler"
+
+msgid "Actions that need an unlocked screen"
+msgstr "Açyk ekran talap edýän hereketler"
+
+msgid "Actions that need your confirmation"
+msgstr "Tassyklamaňyzy talap edýän hereketler"
+
+msgid "Voice action log"
+msgstr "Sesli hereketler žurnaly"
+
+#, c-format
+msgid "Done: %s"
+msgstr "Ýerine ýetirildi: %s"
+
+#, c-format
+msgid "Refused: %s"
+msgstr "Ret edildi: %s"
+
+msgid "Spoken replies"
+msgstr "Sesli jogaplar"
+
+msgid "Reply voice"
+msgstr "Jogap sesi"
+
+msgid "Speaking speed"
+msgstr "Gürleýiş tizligi"
+
+msgid "Use the microphone only after the wake word"
+msgstr "Mikrofony diňe oýaryjy sözden soň ulan"
+
+msgid "Microphone is in use by the assistant"
+msgstr "Mikrofony kömekçi ulanýar"
+
+msgid "Hacker Tools"
+msgstr "Haker gurallary"
+
+msgid ""
+"Start an attack tool only against systems you own or have written permission"
+" to test."
+msgstr ""
+"Hüjüm guralyny diňe özüňize degişli ýa-da synag üçin ýazmaça rugsat alnan "
+"ulgamlara garşy işlediň."
+
+msgid "I have permission to test this target"
+msgstr "Bu nyşany synamaga rugsadym bar"
+
+msgid "Network access is off for this tool"
+msgstr "Bu gural üçin tor elýeterliligi öçük"
+
+msgid "Privacy"
+msgstr "Gizlinlik"
+
+msgid "No data is sent to the internet"
+msgstr "Internete hiç hili maglumat iberilmeýär"
+
+msgid "Forget everything the assistant remembers"
+msgstr "Kömekçiniň ýatda saklanlarynyň hemmesini unut"
+
+msgid "Assistant memory"
+msgstr "Kömekçiniň ýady"
+
+msgid "Remember things I tell you"
+msgstr "Aýdanlarymy ýatda sakla"
+
+msgid "Language of answers"
+msgstr "Jogaplaryň dili"
+
+msgid "Same as the system"
+msgstr "Ulgam bilen meňzeş"
+
+msgid "Khorezmian"
+msgstr "Horezm dili"
+
+msgid "Uzbek"
+msgstr "Özbek dili"
+
+msgid "Turkmen"
+msgstr "Türkmen dili"
+
+msgid "Welcome to AIOS"
+msgstr "AIOS-a hoş geldiňiz"
+
+msgid "Your computer, your AI, your data."
+msgstr "Kompýuteriňiz, AI-ňyz, maglumatyňyz — öz eliňizde."
+
+msgid "Next"
+msgstr "Indiki"
+
+msgid "Back"
+msgstr "Yza"
+
+msgid "Skip"
+msgstr "Geç"
+
+msgid "Finish"
+msgstr "Tamamla"
+
+msgid "Updates"
+msgstr "Täzelenmeler"
+
+msgid "A new system version is ready. Restart to use it."
+msgstr "Ulgamyň täze wersiýasy taýýar. Ulanmak üçin täzeden başladyň."
+
+msgid "Restart Now"
+msgstr "Häzir täzeden başlat"
+
+msgid "Later"
+msgstr "Soňrak"
+
+msgid "The update failed. The previous version was restored."
+msgstr "Täzelemek şowsuz boldy. Öňki wersiýa dikeldildi."
+
+#. AIOS assistant, Dec 29 2026
+msgid "Usage: aios ask|explain|why|suggest|summarize|status [text]"
+msgstr "Ulanyş: aios ask|explain|why|suggest|summarize|status [tekst]"
+
+#. AIOS assistant, Dec 29 2026
+msgid "Nothing to send."
+msgstr "Ugratmak üçin hiç zat ýok."
+
+#. AIOS assistant, Dec 29 2026
+msgid "Model: %s"
+msgstr "Model: %s"
+
+#. AIOS assistant, Dec 29 2026
+msgid "Loaded: %s"
+msgstr "Ýüklenen: %s"
+
+#. AIOS assistant, Dec 29 2026
+msgid "Memory limit for AI: %s"
+msgstr "AI üçin ýat çägi: %s"
+
+#. AIOS assistant, Dec 29 2026
+msgid ""
+"Check the command before you run it. The assistant never runs it for you."
+msgstr "Buýrugy işletmezden öň barlaň. Kömekçi ony hiç haçan özi işletmeýär."
+
+#. AIOS assistant, Dec 29 2026
+msgid "yes"
+msgstr "hawa"
+
+#. AIOS assistant, Dec 29 2026
+msgid "no"
+msgstr "ýok"
+
+#. AIOS assistant, Dec 29 2026
+msgid "Give a text file to summarize."
+msgstr "Gysgaça mazmuny üçin tekst faýlyny beriň."
+
+#. AIOS assistant, Dec 29 2026
+msgid "Unknown command: %s"
+msgstr "Näbelli buýruk: %s"
+
+#. AIOS assistant, Dec 29 2026
+msgid "The AI model is not installed."
+msgstr "AI modeli gurnalmadyk."
+
+#. AIOS assistant, Dec 29 2026
+msgid ""
+"Not enough memory to start the AI model. Close some apps and try again."
+msgstr ""
+"AI modelini işletmek üçin ýat ýeterlik däl. Käbir programmalary ýapyp, "
+"gaýtadan synanyşyň."
+
+#. AIOS assistant, Dec 29 2026
+msgid "The AI model file is damaged. Reinstall it."
+msgstr "AI modeliniň faýly zaýalanypdyr. Ony täzeden guruň."
+
+#. AIOS assistant, Dec 29 2026
+msgid "The AI engine is not installed."
+msgstr "AI hereketlendirijisi gurnalmadyk."
+
+#. AIOS assistant, Dec 29 2026
+msgid "The AI model could not be started."
+msgstr "AI modelini işledip bolmady."
+
+#. AIOS assistant, Dec 29 2026
+msgid "The AI model stopped with an error."
+msgstr "AI modeli ýalňyşlyk bilen togtady."
+
+#. AIOS assistant, Dec 29 2026
+msgid "The request could not be read."
+msgstr "Haýyşy okap bolmady."
+
+#. AIOS assistant, Dec 29 2026
+msgid "Stopped."
+msgstr "Togtadyldy."
+
+#. AIOS assistant, Dec 29 2026
+msgid "The AI service is not running."
+msgstr "AI hyzmaty işlänok."
+
+#. AIOS assistant, Dec 29 2026
+msgid "Opening %s"
+msgstr "%s açylýar"
+
+#. AIOS assistant, Dec 29 2026
+msgid "I could not find an app called %s."
+msgstr "%s atly programmany tapyp bilmedim."
+
+#. AIOS assistant, Dec 29 2026
+msgid "Ask the assistant"
+msgstr "Kömekçiden soramak"
+
+#. AIOS assistant, Dec 29 2026
+msgid "I can't do this by voice. Do it on the screen."
+msgstr "Muny ses bilen edip bilemok. Ekranda ýerine ýetiriň."
+
+#. AIOS assistant, Dec 29 2026
+msgid "The command is on the screen. Check it before you run it."
+msgstr "Buýruk ekranda. Işletmezden öň barlaň."
+
+#. AIOS assistant, Dec 29 2026
+msgid "I could not hear you. Please try again closer to the microphone."
+msgstr "Sizi eşidip bilmedim. Mikrofona ýakynrak bolup gaýtadan synanyşyň."
+
+#. AIOS assistant, Dec 29 2026
+msgid "That did not sound like the same voice. Please try again."
+msgstr "Bu şol bir sese meňzemedi. Gaýtadan synanyşyň."
+
+#. AIOS assistant, Dec 29 2026
+msgid "Please try again"
+msgstr "Gaýtadan synanyşyň"
+
+#. AIOS assistant, Dec 29 2026
+msgid ""
+"The voiceprint could not be saved. Unlock the login keyring and try again."
+msgstr ""
+"Ses yzyny saklap bolmady. Giriş açarlar toplumyny açyp, gaýtadan synanyşyň."
+
+#. AIOS assistant, Dec 29 2026
+msgid "(Answer in two or three short spoken sentences.)"
+msgstr "(Iki-üç gysga, aýdylýan sözlem bilen jogap ber.)"
+
+#. AIOS assistant, Dec 29 2026
+msgid "The voice model could not be loaded."
+msgstr "Ses modelini ýükläp bolmady."
+
+#. AIOS assistant, Dec 29 2026
+msgid "Clear the conversation"
+msgstr "Söhbetdeşligi arassalamak"
+
+#. AIOS assistant, Dec 29 2026
+msgid "Assistant settings"
+msgstr "Kömekçi sazlamalary"
+
+#. AIOS assistant, Dec 29 2026
+msgid "Ask"
+msgstr "Soramak"
+
+#. AIOS assistant, Dec 29 2026
+msgid "Suggest a command"
+msgstr "Buýruk teklip etmek"
+
+#. AIOS assistant, Dec 29 2026
+msgid "AI service is off"
+msgstr "AI hyzmaty öçük"
+
+#. AIOS assistant, Dec 29 2026
+msgid "Keep the conversation on this computer between sessions"
+msgstr "Söhbetdeşligi şu kompýuterde saklap galmak"
+
+#. AIOS assistant, Dec 29 2026
+msgid "Unload the model now"
+msgstr "Modeli häzir ýatdan çykarmak"
+
+#. AIOS assistant, Dec 29 2026
+msgid "Frees memory; the model loads again on the next question"
+msgstr "Ýady boşadýar; model indiki soragda gaýtadan ýüklenýär"
+
+#. AIOS assistant, Dec 29 2026
+msgid "Unload"
+msgstr "Çykarmak"
+
+#. AIOS assistant, Dec 29 2026
+msgid "How to speak to it"
+msgstr "Onuň bilen nädip gürleşmeli"
+
+#. AIOS assistant, Dec 29 2026
+msgid "Record"
+msgstr "Ýazdyrmak"
+
+#. AIOS assistant, Dec 29 2026
+msgid "Copy"
+msgstr "Göçürmek"
+
+#. AIOS assistant, Dec 29 2026
+msgid "Press Super+Alt+Space and speak"
+msgstr "Super+Alt+Space basyp gürläň"
+
+#. AIOS assistant, Dec 29 2026
+msgid "The microphone opens only after you press the keys"
+msgstr "Mikrofon diňe düwmeleri basanyňyzdan soň açylýar"
+
+#. AIOS assistant, Dec 29 2026
+msgid "The voice service is not running"
+msgstr "Ses hyzmaty işlänok"
+
+#. AIOS assistant, Dec 29 2026
+msgid "After %d minutes"
+msgstr "%d minutdan soň"
+
+#. AIOS assistant, Dec 29 2026
+msgid "ready"
+msgstr "taýýar"
+
+#. AIOS assistant, Dec 29 2026
+msgid "No terminal app found"
+msgstr "Terminal programmasy tapylmady"
+
+#. AIOS assistant, Dec 29 2026
+msgid "This file could not be read"
+msgstr "Bu faýly okap bolmady"
+
+#. AIOS security, Dec 29 2026
+msgid "Press Enter to close."
+msgstr "Ýapmak üçin Enter basyň."
+
+#. AIOS security, Dec 29 2026
+msgid "This computer has no encrypted disk."
+msgstr "Bu kompýuterde şifrlenen disk ýok."
+
+#. AIOS security, Dec 29 2026
+msgid "The security chip no longer unlocks the disk."
+msgstr "Howpsuzlyk çipi indi diski açmaýar."
+
+#. AIOS security, Dec 29 2026
+msgid ""
+"No security chip (TPM 2.0) was found. Turn it on in the firmware settings, "
+"or keep using the passphrase."
+msgstr ""
+"Howpsuzlyk çipi (TPM 2.0) tapylmady. Ony programma üpjünçiligi "
+"sazlamalarynda işlediň ýa-da parol bilen dowam ediň."
+
+#. AIOS security, Dec 29 2026
+msgid ""
+"Secure Boot is off. Turn it on in the firmware settings first, so the chip "
+"can check the boot chain."
+msgstr ""
+"Howpsuz ýüklemek (Secure Boot) öçük. Çip ýükleniş zynjyryny barlap biler "
+"ýaly, ilki ony programma üpjünçiligi sazlamalarynda işlediň."
+
+#. AIOS security, Dec 29 2026
+msgid ""
+"Step 1 of 2: a recovery key. Write it down and keep it away from the "
+"computer. It unlocks the disk if the chip or the PIN fails."
+msgstr ""
+"2 ädimden 1-nji: dikeltmek açary. Ony ýazyp alyň we kompýuterden daşda "
+"saklaň. Çip ýa-da PIN işlemese, ol diski açýar."
+
+#. AIOS security, Dec 29 2026
+msgid ""
+"Step 2 of 2: enter the disk passphrase, then choose a PIN of at least 6 "
+"characters."
+msgstr ""
+"2 ädimden 2-nji: diskiň parolyny giriziň, soňra azyndan 6 belgili PIN "
+"saýlaň."
+
+#. AIOS security, Dec 29 2026
+msgid "Done. From the next start, type your PIN to unlock the disk."
+msgstr "Taýýar. Indiki açylyşdan başlap, diski açmak üçin PIN giriziň."
+
+#. AIOS security, Dec 29 2026
+msgid ""
+"The security chip was not set up. The passphrase still unlocks the disk."
+msgstr "Howpsuzlyk çipi sazlanmady. Diski entek hem parol açýar."
+
+#. AIOS security, Dec 29 2026
+msgid "Unlock the disk with a PIN"
+msgstr "Diski PIN bilen açmak"
+
+#. AIOS security, Dec 29 2026
+msgid ""
+"This computer has a security chip. Open “Disk unlock with the security chip”"
+" to use a short PIN instead of the long passphrase."
+msgstr ""
+"Bu kompýuterde howpsuzlyk çipi bar. Uzyn parolyň deregine gysga PIN ulanmak "
+"üçin “Diski howpsuzlyk çipi bilen açmak” programmasyny açyň."
+
+#. AIOS updates, Dec 29 2026
+msgid "A security fix is installed. It protects you after the next restart."
+msgstr ""
+"Howpsuzlyk düzedişi guruldy. Ol indiki täzeden açylyşdan soň sizi goraýar."
+
+#. AIOS updates, Dec 29 2026
+msgid "AIOS is already on $NEW."
+msgstr "AIOS eýýäm $NEW-da."
+
+#. AIOS updates, Dec 29 2026
+msgid "AIOS is now on Debian $NEW. Restart to finish."
+msgstr "AIOS indi Debian $NEW-da. Tamamlamak üçin täzeden açyň."
+
+#. AIOS updates, Dec 29 2026
+msgid "At least 8 GB of free space is needed."
+msgstr "Azyndan 8 GB boş ýer gerek."
+
+#. AIOS updates, Dec 29 2026
+msgid "Connect the charger first."
+msgstr "Ilki zarýad berijini birikdiriň."
+
+#. AIOS updates, Dec 29 2026
+msgid "Debian $NEW is not the stable release yet. AIOS waits for it."
+msgstr "Debian $NEW entek durnukly wersiýa däl. AIOS ony garaşýar."
+
+#. AIOS updates, Dec 29 2026
+msgid "Give the code name of the new Debian release."
+msgstr "Täze Debian wersiýasynyň kod adyny beriň."
+
+#. AIOS updates, Dec 29 2026
+msgid "Install the current updates first, then start again."
+msgstr "Ilki häzirki täzelenmeleri guruň, soňra gaýtadan başlaň."
+
+#. AIOS updates, Dec 29 2026
+msgid ""
+"No snapshot is possible on this disk. Back up your files before going on."
+msgstr ""
+"Bu diskde dikeltme nokady döredip bolmaýar. Dowam etmezden öň faýllaryňyzyň "
+"ätiýaçlyk nusgasyny alyň."
+
+#. AIOS updates, Dec 29 2026
+msgid "Ready to upgrade."
+msgstr "Täzelemäge taýýar."
+
+#. AIOS updates, Dec 29 2026
+msgid "Restart to finish the security update"
+msgstr "Howpsuzlyk täzelenmesini tamamlamak üçin täzeden açyň"
+
+#. AIOS updates, Dec 29 2026
+msgid ""
+"Some packages are half installed. Repair them first: sudo dpkg --configure "
+"-a"
+msgstr ""
+"Käbir paketler ýarym gurlupdyr. Ilki olary düzediň: sudo dpkg --configure -a"
+
+#. AIOS updates, Dec 29 2026
+msgid "The snapshot failed, so nothing was changed."
+msgstr "Dikeltme nokady döredilmedi, şonuň üçin hiç zat üýtgedilmedi."
+
+#. AIOS updates, Dec 29 2026
+msgid ""
+"The upgrade finished, but an AIOS check failed. Run aios-release-upgrade "
+"again, or go back to the snapshot in Timeshift."
+msgstr ""
+"Täzeleme tamamlandy, ýöne AIOS barlaglarynyň biri geçmedi. aios-release-"
+"upgrade-i gaýtadan işlediň ýa-da Timeshift-de dikeltme nokadyna gaýdyň."
+
+#. AIOS updates, Dec 29 2026
+msgid "Type yes to go on:"
+msgstr "Dowam etmek üçin yes diýip ýazyň:"
+
+#. AIOS USB, Dec 29 2026
+msgid "Allow this USB device?"
+msgstr "Bu USB enjamyna rugsat berýärsiňizmi?"
+
+#. AIOS USB, Dec 29 2026
+msgid "A USB device was plugged in while the screen was locked"
+msgstr "Ekran gulplananda USB enjamy birikdirildi"
+
+#. AIOS USB, Dec 29 2026
+msgid "%s is blocked until you allow it."
+msgstr "Siz rugsat berýänçäňiz %s petiklenendir."
+
+#. AIOS USB, Dec 29 2026
+msgid ""
+"It says it is a keyboard or mouse and also something else. If you plugged in"
+" a flash drive, do not allow it."
+msgstr ""
+"Ol özüni klawiatura ýa-da syçan hem başga zat diýip görkezýär. Fleşka "
+"birikdiren bolsaňyz, rugsat bermäň."
+
+#. AIOS USB, Dec 29 2026
+msgid ""
+"It is a keyboard or mouse. Allow it only if you plugged it in yourself."
+msgstr ""
+"Bu klawiatura ýa-da syçan. Diňe özüňiz birikdiren bolsaňyz rugsat beriň."
+
+#. AIOS USB, Dec 29 2026
+msgid "Allow"
+msgstr "Rugsat bermek"
+
+#. AIOS USB, Dec 29 2026
+msgid "Keep blocked"
+msgstr "Petikli goýmak"

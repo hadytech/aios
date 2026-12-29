@@ -1,0 +1,509 @@
+# translation of gnome-desktop to uzbek
+# Copyright (C) 2009 Free Software Foundation, Inc.
+# This file is distributed under the same license as the gnome-desktop package.
+#
+# Nurali Abdurahmonov <nurali@paradox-neo.uz>, 2007.
+# Nurali Abdurahmonov <mavnur@gmail.com>, 2008.
+# Converted to the Uzbek new Latin alphabet (Ö Ğ Ş Ç) for AIOS.
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-desktop\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-desktop/issues/\n"
+"POT-Creation-Date: 2026-03-25 21:00+0000\n"
+"PO-Revision-Date: 2026-04-04 13:45+0500\n"
+"Last-Translator: Nurali Abdurahmonov <mavnur@gmail.com>\n"
+"Language-Team: uzbek\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.7\n"
+
+#: libgnome-desktop/gnome-desktop-thumbnail.c:1035
+#, c-format
+msgid "File %s does not have a preview icon attribute"
+msgstr "%s faylida oldindan köriş belgisi atributi yöq"
+
+#: libgnome-desktop/gnome-desktop-thumbnail.c:1045
+#, c-format
+msgid "No loadable icon for %s"
+msgstr "%s uçun yuklanadigan belgi yöq"
+
+#: libgnome-desktop/gnome-desktop-thumbnail.c:1178
+#, c-format
+msgid "Could not find thumbnailer for mime-type '%s'"
+msgstr "“%s” MIME turi uçun eskiz yaratuvçi topilmadi"
+
+#: libgnome-desktop/gnome-desktop-thumbnail.c:1308
+#, c-format
+msgid "Failed to create folder '%s'"
+msgstr "“%s” jildini yaratib bölmadi"
+
+#: libgnome-desktop/gnome-desktop-thumbnail.c:1321
+#, c-format
+msgid "The output folder '%s' is not writable"
+msgstr "“%s” çiqiş jildiga yozib bölmaydi"
+
+#: libgnome-desktop/gnome-languages.c:700
+msgid "Unspecified"
+msgstr "Aniqlanmagan"
+
+#. TRANSLATORS: Used to distinguish the labels representing the gez_ER
+#. and gez_ET locales from gez_ER@abegede respective gez_ET@abegede. The
+#. difference is related to collation.
+#: libgnome-desktop/gnome-languages.c:1366
+msgid "Abegede"
+msgstr "Abegede"
+
+#. TRANSLATORS: Used to distinguish Cyrillic from Latin written language
+#. variants.
+#: libgnome-desktop/gnome-languages.c:1368
+msgid "Cyrillic"
+msgstr "Kirill alifbosi"
+
+#. TRANSLATORS: Also known as "Nagari", a written variant for many languages
+#. of the Indian subcontinent. See:
+#. https://en.wikipedia.org/wiki/Devanagari
+#: libgnome-desktop/gnome-languages.c:1372
+msgid "Devanagari"
+msgstr "Devanagari"
+
+#. TRANSLATORS: Used to distinguish the label representing the tt_RU
+#. locale from tt_RU@iqtelif. It's a special alphabet for Tatar.
+#: libgnome-desktop/gnome-languages.c:1375
+msgid "IQTElif"
+msgstr "IQTElif"
+
+#. TRANSLATORS: The alphabet/script, not the language. Used to distinguish
+#. Latin from Cyrillic written language variants.
+#: libgnome-desktop/gnome-languages.c:1378
+msgid "Latin"
+msgstr "Lotin"
+
+#. TRANSLATORS: "Saho" is a variant of the Afar language. Used to
+#. distinguish the label representing the aa_ER locale from aa_ER@saaho.
+#: libgnome-desktop/gnome-languages.c:1381
+msgid "Saho"
+msgstr "Saho"
+
+#. TRANSLATORS: "Valencia" is a dialect of the Catalan language spoken
+#. in Valencia. Used to distinguish the label representing the ca_ES
+#. locale from ca_ES@valencia.
+#: libgnome-desktop/gnome-languages.c:1385
+msgid "Valencia"
+msgstr "Valencia"
+
+#. Translators: This is the time format with full date
+#. plus day used in 24-hour mode. Please keep the under-
+#. score to separate the date from the time.
+#: libgnome-desktop/gnome-wall-clock.c:337
+msgid "%a %b %-e_%R:%S"
+msgstr "%a %b %-e_%R:%S"
+
+#: libgnome-desktop/gnome-wall-clock.c:338
+msgid "%a %b %-e_%R"
+msgstr "%a %b %-e_%R"
+
+#. Translators: This is the time format with full date
+#. used in 24-hour mode. Please keep the underscore to
+#. separate the date from the time.
+#: libgnome-desktop/gnome-wall-clock.c:343
+msgid "%b %-e_%R:%S"
+msgstr "%b %-e_%R:%S"
+
+#: libgnome-desktop/gnome-wall-clock.c:344
+msgid "%b %-e_%R"
+msgstr "%b %-e_%R"
+
+#. Translators: This is the time format with day used
+#. in 24-hour mode.
+#: libgnome-desktop/gnome-wall-clock.c:348
+msgid "%a %R:%S"
+msgstr "%a %R:%S"
+
+#: libgnome-desktop/gnome-wall-clock.c:349
+msgid "%a %R"
+msgstr "%a %R"
+
+#. Translators: This is the time format without date used
+#. in 24-hour mode.
+#: libgnome-desktop/gnome-wall-clock.c:353
+msgid "%R:%S"
+msgstr "%R:%S"
+
+#: libgnome-desktop/gnome-wall-clock.c:354
+msgid "%R"
+msgstr "%R"
+
+#. Translators: This is a time format with full date
+#. plus day used for AM/PM. Please keep the under-
+#. score to separate the date from the time.
+#: libgnome-desktop/gnome-wall-clock.c:362
+msgid "%a %b %-e_%l:%M:%S %p"
+msgstr "%a %b %-e_%l:%M:%S %p"
+
+#: libgnome-desktop/gnome-wall-clock.c:363
+msgid "%a %b %-e_%l:%M %p"
+msgstr "%a %b %-e_%l:%M %p"
+
+#. Translators: This is a time format with full date
+#. used for AM/PM. Please keep the underscore to
+#. separate the date from the time.
+#: libgnome-desktop/gnome-wall-clock.c:368
+msgid "%b %-e_%l:%M:%S %p"
+msgstr "%b %-e_%l:%M:%S %p"
+
+#: libgnome-desktop/gnome-wall-clock.c:369
+msgid "%b %-e_%l:%M %p"
+msgstr "%b %-e_%l:%M %p"
+
+#. Translators: This is a time format with day used
+#. for AM/PM.
+#: libgnome-desktop/gnome-wall-clock.c:373
+msgid "%a %l:%M:%S %p"
+msgstr "%a %l:%M:%S %p"
+
+#: libgnome-desktop/gnome-wall-clock.c:374
+msgid "%a %l:%M %p"
+msgstr "%a %l:%M %p"
+
+#. Translators: This is a time format without date used
+#. for AM/PM.
+#: libgnome-desktop/gnome-wall-clock.c:378
+msgid "%l:%M:%S %p"
+msgstr "%l:%M:%S %p"
+
+#: libgnome-desktop/gnome-wall-clock.c:379
+msgid "%l:%M %p"
+msgstr "%l:%M %p"
+
+#: libgnome-desktop/gnome-qr-gtk/gnome-qr-widget.c:267
+#: libgnome-desktop/gnome-qr-gtk/gnome-qr-widget.c:446
+msgid "QR Code"
+msgstr "QR Kod"
+
+#: libgnome-desktop/gnome-qr-gtk/gnome-qr-widget.c:397
+msgid "QR code value not set"
+msgstr "QR Kod qiymati örnatilmagan"
+
+#, c-format
+#~ msgid "CRTC %d cannot drive output %s"
+#~ msgstr "CRTC %d, %s çiqişini boşqara olmaydi"
+
+#, c-format
+#~ msgid "output %s does not support mode %dx%d@%dHz"
+#~ msgstr "%s çiqişi %dx%d@%dHz rejimini qöllab-quvvatlamaydi"
+
+#, c-format
+#~ msgid "CRTC %d does not support rotation=%d"
+#~ msgstr "CRTC %d aylanişni qöllab-quvvatlamaydi=%d"
+
+#, c-format
+#~ msgid ""
+#~ "output %s does not have the same parameters as another cloned output:\n"
+#~ "existing mode = %d, new mode = %d\n"
+#~ "existing coordinates = (%d, %d), new coordinates = (%d, %d)\n"
+#~ "existing rotation = %d, new rotation = %d"
+#~ msgstr ""
+#~ "%s çiqişi boşqa klonlangan çiqiş bilan bir xil parametrlarga ega emas:\n"
+#~ "mavjud rejim = %d, yangi rejim = %d\n"
+#~ "mavjud koordinatalar = (%d, %d), yangi koordinatalar = (%d, %d)\n"
+#~ "mavjud aylaniş = %d, yangi aylaniş = %d"
+
+#, c-format
+#~ msgid "cannot clone to output %s"
+#~ msgstr "%s çiqişiga klonlaş mumkin emas"
+
+#, c-format
+#~ msgid "Trying modes for CRTC %d\n"
+#~ msgstr "CRTC %d uçun rejimlar sinab körilmoqda\n"
+
+#, c-format
+#~ msgid "CRTC %d: trying mode %dx%d@%dHz with output at %dx%d@%dHz (pass %d)\n"
+#~ msgstr "CRTC %d: sinaş rejimi %dx%d@%dHz, çiqiş %dx%d@%dHz (%d ötiş)\n"
+
+#, c-format
+#~ msgid ""
+#~ "could not assign CRTCs to outputs:\n"
+#~ "%s"
+#~ msgstr ""
+#~ "cRTClarni çiqişlarga tayinlay olmadi:\n"
+#~ "%s"
+
+#, c-format
+#~ msgid ""
+#~ "none of the selected modes were compatible with the possible modes:\n"
+#~ "%s"
+#~ msgstr ""
+#~ "tanlangan rejimlarning heç biri mumkin bölgan rejimlarga mos kelmadi:\n"
+#~ "%s"
+
+#, c-format
+#~ msgid ""
+#~ "required virtual size does not fit available size: requested=(%d, %d), "
+#~ "minimum=(%d, %d), maximum=(%d, %d)"
+#~ msgstr ""
+#~ "zarur virtual ölçam mavjud ölçamga mos kelmaydi: söralgan=(%d, %d), "
+#~ "minimal=(%d, %d), maksimal=(%d, %d)"
+
+#~ msgctxt "time separator"
+#~ msgid "∶"
+#~ msgstr "∶"
+
+#~ msgid "The Mysterious GEGL"
+#~ msgstr "Sirli GEGL"
+
+#~ msgid "The Squeaky Rubber GNOME"
+#~ msgstr "Çiyilloq rezina GNOME"
+
+#~ msgid "Wanda The GNOME Fish"
+#~ msgstr "Vanda -- GNOME baliği"
+
+#~ msgid "Could not locate the directory with header images."
+#~ msgstr "Sarlavha rasmlari direktoriyasini joylaştirib bölmadi."
+
+#, c-format
+#~ msgid "Failed to open directory with header images: %s"
+#~ msgstr "Sarlavha rasmlari direktoriyasini oçib bölmadi: %s"
+
+#, c-format
+#~ msgid "Unable to load header image: %s"
+#~ msgstr "Sarlavha rasmini yuklab bölmadi: %s"
+
+#~ msgid "Could not locate the GNOME logo."
+#~ msgstr "GNOME logosini joylaştirib bölmadi."
+
+#, c-format
+#~ msgid "Unable to load '%s': %s"
+#~ msgstr "'%s' yuklanmadi: %s"
+
+#, c-format
+#~ msgid "Could not open the address \"%s\": %s"
+#~ msgstr "\"%s\" manzilini oçib bölmadi: %s"
+
+#~ msgid "Could not get information about GNOME version."
+#~ msgstr "GNOME versiyasi haqidagi maʼlumotni olib bölmadi."
+
+#, c-format
+#~ msgid "%s: %s\n"
+#~ msgstr "%s: %s\n"
+
+#~ msgid "Version"
+#~ msgstr "Versiyasi"
+
+#~ msgid "Distributor"
+#~ msgstr "Tarqatuvçi"
+
+#~ msgid "Build Date"
+#~ msgstr "Yaratilgan sanasi"
+
+#, c-format
+#~ msgid "%s: "
+#~ msgstr "%s: "
+
+#~ msgid "About GNOME"
+#~ msgstr "GNOME haqida"
+
+#~ msgid "News"
+#~ msgstr "Yangiliklar"
+
+#~ msgid "Software"
+#~ msgstr "Dastur"
+
+#~ msgid "Developers"
+#~ msgstr "Tuzuvçilar"
+
+#~ msgid "Friends of GNOME"
+#~ msgstr "GNOME döstlari"
+
+#~ msgid "Contact"
+#~ msgstr "Aloqa"
+
+#~ msgid "Welcome to the GNOME Desktop"
+#~ msgstr "GNOME iş stoliga xuş kelibsiz"
+
+#~ msgid "Brought to you by:"
+#~ msgstr "GNOME iş stolini Siz uçun tuzganlar:"
+
+#~ msgid "About the GNOME Desktop"
+#~ msgstr "GNOME iş stoli haqida"
+
+#~ msgid "Display information on this GNOME version"
+#~ msgstr "Uşbu GNOME versiyasi maʼlumotini körsatiş"
+
+#~ msgid "Learn more about GNOME"
+#~ msgstr "GNOME haqida köproq biliş"
+
+#~ msgid ""
+#~ "GNOME also includes a complete development platform for applications "
+#~ "programmers, allowing the creation of powerful and complex applications."
+#~ msgstr ""
+#~ "Bundan taşqari GNOMEʼda dasturçilar uçun yetarliça dasturlaş vositalari "
+#~ "mavjud."
+
+#~ msgid ""
+#~ "GNOME includes most of what you see on your computer, including the file "
+#~ "manager, web browser, menus, and many applications."
+#~ msgstr ""
+#~ "GNOMEʼda kompyuteringiz uçun kerak bölgan fayl boşqaruvçisi, veb brauzer, "
+#~ "menyular va köplab boşqa dasturlar mavjud."
+
+#~ msgid ""
+#~ "GNOME is a Free, usable, stable, accessible desktop environment for the "
+#~ "Unix-like family of operating systems."
+#~ msgstr ""
+#~ "GNOME UNIX oilasidagi operatsion tizimlar uçun erkin, möʼtadil, qulay iş "
+#~ "stoli muhitidir."
+
+#~ msgid ""
+#~ "GNOME's focus on usability and accessibility, regular release cycle, and "
+#~ "strong corporate backing make it unique among Free Software desktops."
+#~ msgstr ""
+#~ "GNOME asosiy eʼtiborni qulayliklarga (şu bilan birga imkoniyati çeklangan "
+#~ "insonlar uçun) qaratgani va kuçli korporativ kömak tizimiga egaligi bilan "
+#~ "boşqa iş stollaridan ajralib turadi."
+
+#~ msgid ""
+#~ "GNOME's greatest strength is our strong community. Virtually anyone, with or"
+#~ " without coding skills, can contribute to making GNOME better."
+#~ msgstr ""
+#~ "GNOMEʼning eng kuçi bizning mustahkam jamoamizdadir. Har kim, xoh "
+#~ "dasturlaşni bilsin, xoh bilmasin, GNOME muhitini rivojlantiriş öz hissasini "
+#~ "qöşa oladi."
+
+#~ msgid ""
+#~ "Hundreds of people have contributed code to GNOME since it was started in "
+#~ "1997; many more have contributed in other important ways, including "
+#~ "translations, documentation, and quality assurance."
+#~ msgstr ""
+#~ "1997 yil GNOME loyihasi boşlangandan beri, yuzlab insonlar uning asl kodiga "
+#~ "öz hissalarini qöşdilar, ammo bundan ham köp insonlar tarjimalar, "
+#~ "qöllanmalar va sifatni oşiriş böyiça öz hissalarini qöşdilar."
+
+#, c-format
+#~ msgid "Error reading file '%s': %s"
+#~ msgstr "\"%s\" faylini öqiş xatosi: %s"
+
+#~ msgid "No name"
+#~ msgstr "Nomsiz"
+
+#, c-format
+#~ msgid "File '%s' is not a regular file or directory."
+#~ msgstr "'%s' fayl yoki direktoriya emas."
+
+#~ msgid "No filename to save to"
+#~ msgstr "Saqlaş uçun fayl nomi körsatilmagan"
+
+#, c-format
+#~ msgid "Starting %s"
+#~ msgstr "%s işga tuşirilmoqda"
+
+#~ msgid "No URL to launch"
+#~ msgstr "işga tuşiriş uçun URL körsatilmagan"
+
+#~ msgid "Not a launchable item"
+#~ msgstr "Element işga tuşiriladigan emas"
+
+#~ msgid "No command (Exec) to launch"
+#~ msgstr "Işga tuşiriş uçun buyruq (Exec) yöq"
+
+#~ msgid "Bad command (Exec) to launch"
+#~ msgstr "Işga tuşiriş uçun xato buyruq (Exec)"
+
+#, c-format
+#~ msgid "Unknown encoding of: %s"
+#~ msgstr "Nomaʼlum kodlaş usuli: %s"
+
+#, c-format
+#~ msgid "Error writing file '%s': %s"
+#~ msgstr "\"%s\" fayliga yozişdagi xato: %s"
+
+#~ msgid "Directory"
+#~ msgstr "Direktoriya"
+
+#~ msgid "Application"
+#~ msgstr "Dastur"
+
+#~ msgid "Link"
+#~ msgstr "Boğlama"
+
+#~ msgid "FSDevice"
+#~ msgstr "FSUskuna"
+
+#~ msgid "MIME Type"
+#~ msgstr "MIME turi"
+
+#~ msgid "Service"
+#~ msgstr "Xizmat"
+
+#~ msgid "ServiceType"
+#~ msgstr "Xizmat turi"
+
+#~ msgid "_URL:"
+#~ msgstr "_URL:"
+
+#~ msgid "Comm_and:"
+#~ msgstr "Buy_ruq:"
+
+#~ msgid "_Name:"
+#~ msgstr "_Ismi:"
+
+#~ msgid "_Generic name:"
+#~ msgstr "_Umumiy nom:"
+
+#~ msgid "Co_mment:"
+#~ msgstr "I_zoh:"
+
+#~ msgid "Browse"
+#~ msgstr "Tanlaş"
+
+#~ msgid "_Type:"
+#~ msgstr "_Turi:"
+
+#~ msgid "_Icon:"
+#~ msgstr "_Nişonça:"
+
+#~ msgid "Browse icons"
+#~ msgstr "Nişonçalarni tanlaş"
+
+#~ msgid "Run in t_erminal"
+#~ msgstr "T_yerminalda bajariş"
+
+#~ msgid "Language"
+#~ msgstr "Til"
+
+#~ msgid "Name"
+#~ msgstr "Ismi"
+
+#~ msgid "Generic name"
+#~ msgstr "Umumiy nom"
+
+#~ msgid "Comment"
+#~ msgstr "Izoh"
+
+#~ msgid "_Try this before using:"
+#~ msgstr "_Qöllaşdan avval quyidagidan foydalaniş:"
+
+#~ msgid "_Documentation:"
+#~ msgstr "_Qöllanmalar:"
+
+#~ msgid "_Name/Comment translations:"
+#~ msgstr "_Nom/izoh tarjimalari:"
+
+#~ msgid "_Add/Set"
+#~ msgstr "_Qöşiş/Örnatiş"
+
+#~ msgid "Re_move"
+#~ msgstr "_Olib taşlaş"
+
+#~ msgid "Remove Name/Comment Translation"
+#~ msgstr "Nom/izoh tarjimalarini olib taşlaş"
+
+#~ msgid "Basic"
+#~ msgstr "Asosiy"
+
+#~ msgid "Advanced"
+#~ msgstr "Qöşimça"
+
+#~ msgid "_Show Hints at Startup"
+#~ msgstr "Işga tuşayotganda maslahatlarni _körsatiş"

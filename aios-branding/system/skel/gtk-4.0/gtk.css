@@ -1,0 +1,5 @@
+/* AIOS accent for GTK 4 / libadwaita apps: Khiva turquoise. libadwaita works out
+   readable link and text shades from this colour for light and dark styles. */
+:root { --accent-bg-color: #0f808c; --accent-fg-color: #ffffff; }
+@define-color accent_bg_color #0f808c;
+@define-color accent_fg_color #ffffff;

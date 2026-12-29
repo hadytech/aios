@@ -1,0 +1,776 @@
+Source: parrot-tools
+Priority: optional
+Maintainer: Parrot Team <team@parrotsec.org>
+Uploaders:
+ Lorenzo "Palinuro" Faletra <palinuro@parrotsec.org>
+  Nong Hoang "Dmknght" Tu <dmknght@parrotsec.org>
+  Dario "danterolle" Camonita <danterolle@parrotsec.org>,
+Standards-Version: 4.7.2
+Section: metapackages
+Build-Depends:
+ debhelper (>= 12),
+Build-Depends-Indep:
+ pkg-config,
+Homepage: https://www.parrotsec.org/
+
+Package: parrot-meta-crypto
+Architecture: any
+Depends:
+ zulucrypt-cli [!i386],
+ zulucrypt-gui [!i386],
+ zulumount-gui [!i386],
+ zulupolkit [!i386],
+Recommends:
+ cryfs [!i386],
+ encryptpad [!i386 !riscv64],
+ gocryptfs [!i386],
+ seahorse [!i386] | gpa,
+ sirikali [!i386],
+Suggests:
+ parrot-privacy,
+Section: metapackages
+Priority: optional
+Homepage: https://www.parrotsec.org
+Description: Parrot Encryption Tools
+ This is Parrot Security,
+ a security focused GNU/Linux distribution.
+ .
+ This metapackage provides the cryptographic tools.
+
+Package: parrot-meta-privacy
+Architecture: any
+Depends:
+ anonsurf [!i386 !riscv64],
+ tor [!i386],
+ torbrowser-launcher [amd64],
+Recommends:
+ anonsurf-cli [!i386 !riscv64],
+ anonsurf-gtk [!i386 !riscv64],
+ mat2,
+ nyx,
+ onionshare,
+Suggests:
+ onioncircuits,
+ parrot-crypto,
+Provides:
+ parrot-anon,
+Section: metapackages
+Priority: optional
+Homepage: https://www.parrotsec.org
+Description: Parrot Privacy Protection Tools
+ This is Parrot Security,
+ a security focused GNU/Linux distribution.
+ .
+ This metapackage provides the privacy protection tools.
+
+Package: parrot-meta-devel
+Architecture: any
+Depends:
+ geany [!i386],
+Recommends:
+ geany,
+ zed [amd64 arm64] | codium [amd64 arm64],
+ git [!i386],
+ neovim [!i386],
+ python3 [!i386],
+ python3-pip,
+ python3-venv [!i386],
+Suggests:
+ parrot-meta-devel-extra,
+ parrot-meta-devel-tools,
+Section: metapackages
+Priority: optional
+Homepage: https://www.parrotsec.org
+Description: Parrot Development Tools (IDEs & utilities)
+ This is Parrot Security,
+ a security focused GNU/Linux distribution.
+ .
+ This metapackage provides the development environments for
+ various programming languages.
+
+Package: parrot-meta-devel-tools
+Architecture: any
+Depends:
+ g++ [!i386],
+ gcc [!i386],
+ golang [!i386],
+ python3 [!i386],
+ python3-pip,
+ python3-venv
+Recommends:
+ cargo [!i386],
+ cgdb [!i386],
+ default-jdk [!i386],
+ gdb [!i386],
+ git-cola,
+ meld,
+ sqlitebrowser [!i386],
+Suggests:
+ dbeaver [amd64 arm64],
+ parrot-meta-devel-extra,
+Section: metapackages
+Priority: optional
+Homepage: https://www.parrotsec.org
+Description: Parrot Development tools (compilers & tools)
+ This is Parrot Security,
+ a security focused GNU/Linux distribution.
+ .
+ This metapackage provides the compilers, interpreters and tools
+ for various programming languages.
+
+Package: parrot-meta-devel-extra
+Architecture: any
+Depends:
+ parrot-meta-devel-tools,
+Recommends:
+ build-essential [!i386],
+ cmake [!i386],
+ devscripts,
+ edb-debugger [amd64],
+ flasm,
+ mono-devel [!i386 !riscv64],
+ mono-runtime [!i386 !riscv64],
+ nasm [!i386],
+ parrot-meta-devel-node,
+ qtcreator [!i386],
+ valgrind [!i386 !riscv64],
+Suggests:
+ clang [!i386],
+ gdb [!i386],
+Section: metapackages
+Priority: optional
+Homepage: https://www.parrotsec.org
+Description: Parrot Development tools (extra tools)
+ This is Parrot Security,
+ a security focused GNU/Linux distribution.
+ .
+ This metapackage provides the compilers, interpreters and tools
+ for various programming languages.
+
+Package: parrot-meta-devel-python
+Architecture: any
+Depends:
+ python3 [!i386],
+ python3-pip,
+Recommends:
+ cython3 [!i386],
+ python3-aiohttp [!i386],
+ python3-keras,
+ python3-matplotlib [!i386],
+ python3-opencv [!i386],
+ python3-requests,
+ python3-virtualenv,
+Section: metapackages
+Priority: optional
+Homepage: https://www.parrotsec.org
+Description: Parrot Development kit for Python
+ This metapackage provides a ready to use set of tools to work with python.
+
+Package: parrot-meta-devel-node
+Architecture: any
+Depends:
+ nodejs [!i386],
+ npm,
+Suggests:
+ chromium,
+Section: metapackages
+Priority: optional
+Homepage: https://www.parrotsec.org
+Description: Parrot Development kit for NodeJS
+ This metapackage provides a ready to use set of tools to work with nodejs.
+
+Package: parrot-meta-devel-dotnet
+Architecture: any
+Depends:
+ mono-devel [!i386],
+ mono-runtime [!i386 !riscv64],
+ powershell [amd64],
+Section: metapackages
+Priority: optional
+Homepage: https://www.parrotsec.org
+Description: Parrot Development kit for .NET/MONO
+ This metapackage provides a ready to use set of tools to work with Microsoft .NET and MONO.
+
+Package: parrot-meta-devel-nim
+Architecture: any
+Depends:
+ nim [amd64],
+Recommends:
+ libnim-gintro-dev [amd64],
+Section: metapackages
+Priority: optional
+Homepage: https://www.parrotsec.org
+Description: Parrot Development kit for Nim lang
+ This metapackage provides a ready to use set of tools to work with the NIM programming language.
+
+Package: parrot-meta-devel-golang
+Architecture: any
+Depends:
+ golang [!i386],
+Section: metapackages
+Priority: optional
+Homepage: https://www.parrotsec.org
+Description: Parrot Development kit for Go (Golang)
+ This metapackage provides a ready to use set of tools to work with the Go programming language (Golang).
+
+Package: vscodium
+Architecture: any
+Depends:
+ codium [amd64 arm64],
+Replaces:
+ vscodium (< 1.35),
+Breaks:
+ vscodium (< 1.35),
+Section: metapackages
+Priority: optional
+Homepage: https://www.vscodium.com
+Description: Free/Libre Open Source Software Binaries of VSCode
+ Transitional package. Moved to codium.
+ .
+ This metapackage provides the compilers, interpreters and tools
+ for various programming languages.
+
+Package: parrot-tools-ai
+Architecture: any
+Recommends:
+ hexstrike-ai [amd64 arm64],
+Section: metapackages
+Priority: optional
+Description: Pentest tools for AI
+ A collection of tools that leverage AI to perform security tests,
+ and tools to assess LLM and prompt security.
+
+Package: parrot-tools-infogathering
+Architecture: any
+Recommends:
+ 0trace [!i386],
+ 2ping,
+ amap [!i386 !riscv64],
+ arp-scan [!i386],
+ arping [!i386],
+ autorecon [!i386],
+ braa [!i386],
+ dmitry [!i386],
+ dnsenum,
+ dnsmap [!i386],
+ emailharvester,
+ enum4linux,
+ etherape [!i386],
+ fping [!i386],
+ gobuster [!i386],
+ hping3 [!i386],
+ ike-scan [!i386],
+ inspy,
+ instaloader,
+ intrace [!i386 !riscv64],
+ irpas [!i386],
+ ismtp,
+ lbd,
+ maltego,
+ masscan [!i386],
+ nbtscan [!i386],
+ netcat-openbsd [!i386],
+ netdiscover [!i386],
+ nmap [!i386],
+ nmapsi4 [!i386 !riscv64],
+ onesixtyone [!i386],
+ p0f [!i386],
+ patchleaks [!i386],
+ python3-shodan,
+ recon-ng,
+ rocket [amd64 arm64],
+ sherlock,
+ smbclient [!i386],
+ smbmap,
+ smtp-user-enum,
+ snmpcheck,
+ ssldump [!i386],
+ sslh [!i386],
+ sslscan [!i386],
+ sslyze,
+ swaks,
+ thc-ipv6 [!i386],
+ theharvester,
+ unicornscan [!i386 !riscv64],
+Section: metapackages
+Priority: optional
+Description: Pentest tools for information gathering
+  Reconnaissance against a target to gather as much information
+  as possible to be utilized when penetrating the target during
+  the vulnerability assessment and exploitation phases.
+
+Package: parrot-tools-vuln
+Architecture: any
+Recommends:
+ afl,
+ cisco-ocs [!i386 !riscv64],
+ cisco-torch,
+ copy-router-config,
+ dhcpig,
+ doona,
+ dsniff [!i386],
+ enumiax [!i386 !riscv64],
+ gvm,
+ iaxflood [!i386 !riscv64],
+ inviteflood [!i386 !riscv64],
+ ohrwurm [!i386 !riscv64],
+ protos-sip,
+ rocket [amd64 arm64],
+ rtpbreak [!i386 !riscv64],
+ rtpflood [!i386 !riscv64],
+ rtpinsertsound [!i386 !riscv64],
+ rtpmixsound [!i386 !riscv64],
+ sctpscan [!i386 !riscv64],
+ siparmyknife,
+ sipp [!i386 !riscv64],
+ sipvicious,
+ slowhttptest [!i386],
+ spike [!i386 !riscv64],
+ thc-ssl-dos [!i386 !riscv64],
+ unix-privesc-check,
+ voiphopper [!i386 !riscv64],
+ yersinia,
+Section: metapackages
+Priority: optional
+Description: Pentest tools for vulnerability analysis
+  Discovering flaws in systems and applications which can be
+  leveraged by an attacker. These flaws can range anywhere
+  from host and service misconfiguration, or insecure
+  application design.
+
+Package: parrot-tools-web
+Architecture: any
+Recommends:
+ burpsuite,
+ caido [amd64 arm64],
+ commix,
+ davtest,
+ dirb [!i386],
+ dirbuster,
+ ffuf [!i386],
+ gobuster [!i386],
+ goshs [!i386],
+ joomscan,
+ jsql-injection,
+ nikto,
+ nuclei,
+ padbuster,
+ parsero,
+ rocket [amd64 arm64],
+ skipfish [!i386 !riscv64],
+ wafw00f,
+ wfuzz,
+ whatweb,
+ wig,
+ wpscan,
+ xsser,
+ zaproxy,
+Section: metapackages
+Priority: optional
+Description: Pentest tools for web analysis
+  Discovering information and flaws in web applications
+  layer.
+
+Package: parrot-tools-pwn
+Architecture: any
+Recommends:
+ armitage,
+ backdoor-factory,
+ beef-xss [!i386 !riscv64],
+ bloodhound [amd64 arm64],
+ commix,
+ convoc2 [!armhf !i386],
+ evil-winrm,
+ jsql-injection,
+ kerberoast,
+ king-phisher,
+ mdbtools [!i386],
+ metasploit-framework [!i386],
+ mimikatz,
+ netexec [amd64 arm64],
+ oscanner,
+ pompem,
+ powershell [amd64],
+ powershell-empire,
+ rocket [amd64 arm64],
+ set,
+ shellnoob [amd64 armhf],
+ sidguesser [!i386 !riscv64],
+ sqldict,
+ sqlitebrowser [!i386],
+ sqlmap,
+ sqlninja,
+ sqlsus,
+ starkiller,
+ thc-ipv6 [!i386],
+ unicorn-magic,
+ websploit,
+Section: metapackages
+Priority: optional
+Description: Pentest tools for exploitation
+  Establishing access to a system or resource
+  by bypassing security restrictions.
+
+Package: parrot-tools-maintain
+Architecture: any
+Recommends:
+ backdoor-factory,
+ chisel [!i386 !riscv64],
+ convoc2 [!armhf !i386],
+ dbd [!i386 !riscv64],
+ dns2tcp [!i386],
+ evil-winrm,
+ hyperion,
+ iodine [!i386],
+ laudanum,
+ ncat-w32,
+ netcat-openbsd [!i386],
+ nishang,
+ powercat,
+ powershell [amd64],
+ powershell-empire,
+ proxychains,
+ proxytunnel [!i386],
+ ptunnel [!i386],
+ pwnat [!i386 !riscv64],
+ rocket [amd64 arm64],
+ sbd [!i386],
+ shellter [amd64],
+ sliver [amd64 arm64],
+ socat [!i386],
+ sslh [!i386],
+ starkiller,
+ stunnel4 [!i386],
+ udptunnel [!i386],
+ webacoo,
+ webshells,
+ weevely,
+ windows-binaries,
+Section: metapackages
+Priority: optional
+Description: Pentest tools for maintaining access
+  A collection of tools used for maintaining access once
+  a connection has been established.
+
+Package: parrot-tools-postexploit
+Architecture: any
+Recommends:
+ linux-exploit-suggester,
+ lynis,
+ mimikatz,
+ passing-the-hash [!i386 !riscv64],
+ peass,
+ powersploit,
+ wce,
+ xspy [!i386 !riscv64],
+Section: metapackages
+Priority: optional
+Description: Pentest tools for post exploitation
+  Determine the value of the machine compromised and
+  to maintain control of the machine for later use.
+
+Package: parrot-tools-password
+Architecture: any
+Recommends:
+ brutespray,
+ cewl,
+ changeme,
+ chntpw [!i386],
+ cmospwd [amd64],
+ crackle [!i386 !riscv64],
+ crunch [!i386],
+ device-pharmer,
+ fcrackzip [!i386],
+ hashcat [!i386 !riscv64],
+ hashid,
+ hydra [!i386],
+ john [!i386],
+ johnny [!i386 !riscv64],
+ medusa [!i386],
+ onesixtyone [!i386],
+ ophcrack [!i386],
+ ophcrack-cli [!i386],
+ pack,
+ pdfcrack [!i386],
+ pipal,
+ pixiewps [!i386],
+ rainbowcrack [amd64],
+ rarcrack [!i386],
+ rcracki-mt [!i386 !riscv64],
+ rsmangler,
+ samdump2 [!i386],
+ sipcrack [!i386],
+ statsprocessor [!i386],
+ sucrack [!i386],
+ thc-pptp-bruter [!i386 !riscv64],
+ truecrack [!i386 !riscv64],
+ twofi,
+ wordlists,
+Section: metapackages
+Priority: optional
+Description: Pentest tools for password attack
+  A collection of tools used for password attacks such as
+  creating wordlists, brute force.
+
+Package: parrot-tools-wireless
+Architecture: any
+Recommends:
+ aircrack-ng [!i386],
+ airgeddon,
+ asleap [!i386 !riscv64],
+ bluelog,
+ blueranger,
+ bluesnarfer,
+ bluez-hcidump [!i386],
+ btscanner [!i386],
+ bully [!i386],
+ cowpatty [!i386],
+ crackle [!i386 !riscv64],
+ eapmd5pass [!i386 !riscv64],
+ fern-wifi-cracker,
+ hackrf [!i386],
+ inspectrum [!i386],
+ king-phisher,
+ libfreefare-bin [!i386],
+ libnfc-bin [!i386],
+ mdk3 [!i386],
+ mfcuk [!i386],
+ mfoc [!i386],
+ mfterm [!i386 !riscv64],
+ pixiewps [!i386],
+ reaver [!i386],
+ redfang [!i386 !riscv64],
+ rfcat [!i386 !riscv64],
+ rtlsdr-scanner,
+ ubertooth [!i386],
+ wifi-honey,
+ wifite,
+ yersinia,
+Section: metapackages
+Priority: optional
+Description: Pentest tools for wireless exploitation
+  A collection of tools used for wireless audits, attacks and exploits.
+
+Package: parrot-tools-sniff
+Architecture: any
+Recommends:
+ bettercap [!i386],
+ chaosreader,
+ darkstat [!i386],
+ dnschef,
+ driftnet [!i386],
+ dsniff [!i386],
+ etherape [!i386],
+ ettercap-graphical [!i386],
+ fiked [!i386 !riscv64],
+ hamster-sidejack [!i386 !riscv64],
+ hexinject [!i386 !riscv64],
+ isr-evilgrade,
+ mitmproxy,
+ netsniff-ng [!i386],
+ rebind [!i386 !riscv64],
+ responder,
+ sniffjoke [!i386 !riscv64],
+ sslsniff [!i386],
+ sslsplit [!i386],
+ tcpflow [!i386],
+ tcpreplay [!i386],
+ thc-ipv6 [!i386],
+ wifi-honey,
+ wireshark [!i386],
+ yersinia,
+Section: metapackages
+Priority: optional
+Description: Pentest tools for network sniffing
+  A collection of tools used for monitoring and sniffing
+  the data flowing over computer networks.
+
+Package: parrot-tools-forensics
+Architecture: any
+Recommends:
+ afflib-tools [!i386],
+ autopsy,
+ binwalk,
+ cabextract [!i386],
+ dc3dd [!i386],
+ dcfldd [!i386],
+ ddrescue [amd64 arm64],
+ dex2jar,
+ dumpzilla,
+ ewf-tools [!i386],
+ extundelete [!i386],
+ foremost [!i386],
+ forensic-artifacts,
+ galleta [!i386],
+ gpp-decrypt,
+ gtkhash [!i386],
+ guymager [!i386 !riscv64],
+ hashdeep [!i386],
+ magicrescue [!i386],
+ missidentify [!i386],
+ pasco [!i386],
+ pdf-parser,
+ pdfid,
+ pev,
+ recoverjpeg [!i386],
+ reglookup [!i386],
+ regripper,
+ rifiuti [!i386],
+ rifiuti2 [!i386],
+ rsync [!i386],
+ safecopy [!i386],
+ scalpel [!i386],
+ scrounge-ntfs [!i386],
+ sleuthkit [!i386],
+ smartmontools [!i386],
+ vinetto,
+ xplico [amd64],
+ yara [!i386],
+Section: metapackages
+Priority: optional
+Description: Pentest tools for forensics
+  A Collection of tools used for identification, collection,
+  preservation, acquisition, investigation, analysis and reporting
+  of digital devices and data.
+
+Package: parrot-tools-automotive
+Architecture: any
+Recommends:
+ can-utils [!i386],
+ gscanbus,
+ ow-shell [!i386],
+ ow-tools,
+ parrot-meta-sdr,
+ scantool [!i386],
+Section: metapackages
+Priority: optional
+Description: Pentest tools for vehicle hacking
+  A collection of tools for testing and exploiting
+  vulnerabilities in car-hacking/automotive.
+
+Package: parrot-tools-reversing
+Architecture: any
+Recommends:
+ bpf-linker [!i386],
+ clang [!i386],
+ dex2jar,
+ edb-debugger [amd64],
+ firmware-mod-kit,
+ gdb [!i386],
+ ghidra [amd64 arm64],
+ javasnoop,
+ rizin [!i386],
+ rizin-cutter [!i386 !riscv64],
+ smali,
+Section: metapackages
+Priority: optional
+Description: Pentest tools for reverse engineering
+  A collection of tools used for reverse engineering
+  software and binaries
+
+Package: parrot-tools-reporting
+Architecture: any
+Recommends:
+ eyewitness [amd64],
+ logseq [amd64 arm64],
+Section: metapackages
+Priority: optional
+Description: Pentest tools for reporting
+  A collection of tools used for gathering data and reports
+  when performing pentests.
+
+Package: parrot-tools-full
+Architecture: any
+Recommends:
+ arpwatch [!i386],
+ impacket-scripts,
+ netsed,
+ ngrep [!i386],
+ parrot-meta-crypto,
+ parrot-tools,
+ parrot-tools-ai,
+ parrot-tools-automotive,
+ parrot-tools-cloud [!i386],
+ parrot-tools-forensics,
+ parrot-tools-infogathering,
+ parrot-tools-maintain,
+ parrot-tools-password,
+ parrot-tools-postexploit,
+ parrot-tools-pwn,
+ parrot-tools-reporting,
+ parrot-tools-reversing,
+ parrot-tools-sniff,
+ parrot-tools-vuln,
+ parrot-tools-web,
+ parrot-tools-wireless,
+ vlan,
+Section: metapackages
+Priority: optional
+Description: Metapackage that installs a full penetration testing environment
+ This is Parrot Security OS,
+ a security focused GNU/Linux distribution.
+ .
+ This metapackage depends on ALL the packages that are installed by default
+ on a FULL Parrot system.
+
+Package: parrot-tools-cloud
+Architecture: any
+Recommends:
+ arping [!i386],
+ awscli,
+ azure-cli,
+ cloud-enum,
+ cloudbrute,
+ davtest,
+ dirb [!i386],
+ dirbuster,
+ dmitry [!i386],
+ dns2tcp [!i386],
+ dnschef,
+ dnsenum,
+ dnsmap [!i386],
+ etherwake [!i386],
+ fping [!i386],
+ godoh [!i386 !riscv64],
+ hping3 [!i386],
+ iodine [!i386],
+ isr-evilgrade,
+ joomscan,
+ maskprocessor [!i386],
+ medusa [!i386],
+ metasploit-framework [!i386],
+ ncrack [!i386],
+ netdiscover [!i386],
+ netexec [amd64 arm64],
+ nikto,
+ nmap [!i386],
+ node-aws4,
+ p0f [!i386],
+ rclone [!i386],
+ rsync [!i386],
+ s3backer [!i386],
+ s3scanner [!i386 !riscv64],
+ sbd [!i386],
+ sfuzz [!i386 !riscv64],
+ siege [!i386],
+ skipfish [!i386 !riscv64],
+ socat [!i386],
+ sqlmap,
+ sqlninja,
+ sqlsus,
+ syft [!i386],
+ t50 [!i386],
+ tcpdump [!i386],
+ thc-ipv6 [!i386],
+ thc-ssl-dos [!i386 !riscv64],
+ traceroute [!i386],
+ trufflehog,
+ webshells,
+ websploit,
+ weevely,
+ whatweb,
+ whois [!i386],
+Section: metapackages
+Priority: optional
+Description: Pentest tools for cloud
+ A collection of tools to test cloud technologies.

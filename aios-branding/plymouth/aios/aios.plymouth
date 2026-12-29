@@ -1,0 +1,8 @@
+[Plymouth Theme]
+Name=AIOS
+Description=AIOS boot, shutdown, reboot and update screen
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/aios
+ScriptFile=/usr/share/plymouth/themes/aios/aios.script

@@ -1,0 +1,1870 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PackageKit\n"
+"Report-Msgid-Bugs-To: packagekit@lists.freedesktop.org\n"
+"POT-Creation-Date: 2026-12-20 09:53+0100\n"
+"PO-Revision-Date: 2026-12-29 07:50+0000\n"
+"Last-Translator: AIOS translation team\n"
+"Language-Team: AIOS Türkmen dili\n"
+"Language: tk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: AIOS translation (AI-made, review by a native speaker before submitting)\n"
+
+#: client/pk-offline-update.c:167
+#, c-format
+msgid "%i%%"
+msgstr "%i%%"
+
+#: client/pk-offline-update.c:173
+msgid "Installing System Upgrade"
+msgstr "Ulgam täzelenmesi gurnalýar"
+
+#: client/pk-offline-update.c:177
+msgid "Installing Updates"
+msgstr "Täzelenmeler gurnalýar"
+
+#: client/pk-offline-update.c:214
+msgid "Shutting down after installing updates…"
+msgstr "Täzelenmeler gurnalandan soň öçürilýär…"
+
+#: client/pk-offline-update.c:217
+msgid "Rebooting after installing updates…"
+msgstr "Täzelenmeler gurnalandan soň täzeden başladylýar…"
+
+#: client/pk-offline-update.c:434
+msgid "Installing updates; this could take a while..."
+msgstr "Täzelenmeler gurnalýar; bu biraz wagt alyp biler..."
+
+#: client/pk-offline-update.c:465
+msgid "Installing operating system upgrade; this could take a while..."
+msgstr ""
+"Operasiýa ulgamynyň täzelenmesi gurnalýar; bu biraz wagt alyp biler..."
+
+#: client/pkgc-context.c:130
+msgid "The daemon crashed mid-transaction!"
+msgstr "Hyzmat geleşigiň ortasynda işden çykdy!"
+
+#: client/pkgc-manage.c:83
+msgid "Only download the packages, do not change anything"
+msgstr "Diňe paketleri ýükle, hiç zady üýtgetme"
+
+#: client/pkgc-manage.c:90
+msgid ""
+"Download everything and schedule it to be applied offline, while the system "
+"restarts"
+msgstr "Hemmesini ýükle we ulgam täzeden başlanda oflaýn ulanmagy meýilleşdir"
+
+#: client/pkgc-manage.c:97
+msgid "Allow package downgrades"
+msgstr "Paketleri köne wersiýa gaýtarmaga rugsat ber"
+
+#: client/pkgc-manage.c:104
+msgid "Allow package re-installations"
+msgstr "Paketleri täzeden gurnamaga rugsat ber"
+
+#: client/pkgc-manage.c:111
+msgid "Allow installation of untrusted packages"
+msgstr "Ynamsyz paketleri gurnamaga rugsat ber"
+
+#: client/pkgc-manage.c:118
+msgid "Do not automatically remove unused dependencies"
+msgstr "Ulanylmaýan baglylyklary awtomatik aýyrma"
+
+#: client/pkgc-manage.c:125
+msgid ""
+"Also remove residual data (config files, databases, etc.) when removing "
+"packages"
+msgstr ""
+"Paketleri aýranyňda galyndy maglumatlary (sazlama faýllary, maglumatlar "
+"bazalary we ş.m.) hem aýyr"
+
+#: client/pkgc-manage.c:132
+msgid "Maximum metadata cache age in seconds (default: 3 days)"
+msgstr "Metamaglumat keşiniň iň uly ýaşy, sekuntda (deslapky: 3 gün)"
+
+#: client/pkgc-manage.c:132
+msgid "SECONDS"
+msgstr "SECONDS"
+
+#: client/pkgc-manage.c:204
+msgid "A system restart is required to complete the changes."
+msgstr "Üýtgeşmeleri tamamlamak üçin ulgamy täzeden başlatmak gerek."
+
+#: client/pkgc-manage.c:209
+msgid "You need to log out and back in to complete the changes."
+msgstr "Üýtgeşmeleri tamamlamak üçin ulgamdan çykyp, täzeden girmeli."
+
+#: client/pkgc-manage.c:215
+msgid "Affected applications need to be restarted to complete the changes."
+msgstr ""
+"Üýtgeşmeleri tamamlamak üçin täsir edilen programmalary täzeden başlatmak "
+"gerek."
+
+#: client/pkgc-manage.c:298
+msgid "Refresh the package metadata cache."
+msgstr "Paket metamaglumat keşini täzele."
+
+#: client/pkgc-manage.c:324
+msgid "Package metadata refreshed"
+msgstr "Paket metamaglumatlary täzelendi"
+
+#: client/pkgc-manage.c:349
+msgid "Install one or more packages or local package files."
+msgstr "Bir ýa-da birnäçe paketi ýa-da ýerli paket faýlyny gurna."
+
+#: client/pkgc-manage.c:411 client/pkgc-manage.c:425
+#, c-format
+msgid "Could not find any available package: %s"
+msgstr "Elýeterli paket tapylmady: %s"
+
+#: client/pkgc-manage.c:430
+msgid "The selected package is already installed."
+msgstr "Saýlanan paket eýýäm gurnalan."
+
+#: client/pkgc-manage.c:486 client/pkgc-util.c:1702
+#, c-format
+msgid "Package not found: %s"
+msgstr "Paket tapylmady: %s"
+
+#: client/pkgc-manage.c:527
+msgid "Remove one or more packages from the system."
+msgstr "Ulgamdan bir ýa-da birnäçe paketi aýyr."
+
+#: client/pkgc-manage.c:548
+#, c-format
+msgid "Could not find installed packages: %s"
+msgstr "Gurnalan paketler tapylmady: %s"
+
+#: client/pkgc-manage.c:590
+msgid "Download packages to the specified directory without installing."
+msgstr "Paketleri gurnaman görkezilen bukja ýükle."
+
+#: client/pkgc-manage.c:603 client/pkgc-query.c:545 client/pkgc-query.c:889
+#, c-format
+msgid "Could not find packages: %s"
+msgstr "Paketler tapylmady: %s"
+
+#: client/pkgc-manage.c:611
+#, c-format
+msgid "Directory does not exist: %s"
+msgstr "Bukja ýok: %s"
+
+#: client/pkgc-manage.c:655
+msgid "Update all packages or specific packages to their latest versions."
+msgstr "Ähli paketleri ýa-da belli paketleri iň soňky wersiýalaryna täzele."
+
+#: client/pkgc-manage.c:678
+#, c-format
+msgid "Could not find packages to update: %s"
+msgstr "Täzelenjek paketler tapylmady: %s"
+
+#: client/pkgc-manage.c:708 client/pkgc-manage.c:1035
+#, c-format
+msgid "Failed to get updates: %s"
+msgstr "Täzelenmeleri alyp bolmady: %s"
+
+#: client/pkgc-manage.c:720 client/pkgc-manage.c:1043
+msgid "No packages require updating"
+msgstr "Hiç bir paket täzelenmegi talap etmeýär"
+
+#: client/pkgc-manage.c:758 client/pkgc-manage.c:895
+msgid "No offline update is scheduled."
+msgstr "Oflaýn täzelenme meýilleşdirilmedi."
+
+#: client/pkgc-manage.c:761
+#, c-format
+msgid "Failed to trigger offline update: %s"
+msgstr "Oflaýn täzelenmäni işledip bolmady: %s"
+
+#: client/pkgc-manage.c:765
+msgid "Offline update triggered. It is applied on the next boot."
+msgstr "Oflaýn täzelenme işledildi. Ol indiki ýüklenişde ulanylar."
+
+#: client/pkgc-manage.c:786
+msgid ""
+"The offline update is scheduled, but the next boot does not apply it. Run "
+"'offline-update trigger' to change that."
+msgstr ""
+"Oflaýn täzelenme meýilleşdirildi, ýöne indiki ýüklenişde ulanylmaz. Muny "
+"üýtgetmek üçin 'offline-update trigger' işlediň."
+
+#: client/pkgc-manage.c:792
+msgid ""
+"Offline update scheduled. To apply it, shut down or reboot with the option "
+"to install updates, e.g. with 'systemctl reboot --apply-offline-update'."
+msgstr ""
+"Oflaýn täzelenme meýilleşdirildi. Ony ulanmak üçin täzelenmeleri gurnamak "
+"opsiýasy bilen öçüriň ýa-da täzeden başladyň, meselem 'systemctl reboot "
+"--apply-offline-update' bilen."
+
+#: client/pkgc-manage.c:816
+msgid ""
+"Upgrade the operating system to the release with the given upgrade ID.\n"
+"The available upgrade IDs are shown by `list-os-upgrades`.\n"
+"This command does not update packages within the current release, use `update` for that."
+msgstr ""
+"Operasiýa ulgamyny berlen täzelenme ID-li çykaryşa täzele.\n"
+"Elýeterli täzelenme ID-leri `list-os-upgrades' bilen görkezilýär.\n"
+"Bu buýruk häzirki çykaryşdaky paketleri täzelemeýär, munuň üçin `update' ulanyň."
+
+#: client/pkgc-manage.c:829
+#, c-format
+msgid "The options %s and %s can not be used together."
+msgstr "%s we %s opsiýalaryny bile ulanyp bolmaýar."
+
+#: client/pkgc-manage.c:876
+#, c-format
+msgid "Failed to read the offline update status: %s"
+msgstr "Oflaýn täzelenme ýagdaýyny okap bolmady: %s"
+
+#: client/pkgc-manage.c:885
+#, c-format
+msgid "Offline update is triggered. Action after update: %s"
+msgstr "Oflaýn täzelenme işledildi. Täzelenmeden soňky hereket: %s"
+
+#: client/pkgc-manage.c:888
+msgid ""
+"Offline update is scheduled. It is applied on request, when the system is "
+"shut down or rebooted."
+msgstr ""
+"Oflaýn täzelenme meýilleşdirildi. Ol isleg boýunça, ulgam öçürilende ýa-da "
+"täzeden başladylanda ulanylar."
+
+#: client/pkgc-manage.c:892
+msgid "Offline update is scheduled, but not triggered."
+msgstr "Oflaýn täzelenme meýilleşdirildi, ýöne işledilmedi."
+
+#: client/pkgc-manage.c:909
+msgid "Scheduled packages:"
+msgstr "Meýilleşdirilen paketler:"
+
+#: client/pkgc-manage.c:925
+#, c-format
+msgid "Scheduled system upgrade: %s"
+msgstr "Meýilleşdirilen ulgam täzelenmesi: %s"
+
+#: client/pkgc-manage.c:931
+msgid "No results from last offline update available."
+msgstr "Soňky oflaýn täzelenmäniň netijeleri ýok."
+
+#: client/pkgc-manage.c:938
+#, c-format
+msgid "Last offline update failed: %s: %s"
+msgstr "Soňky oflaýn täzelenme şowsuz: %s: %s"
+
+#: client/pkgc-manage.c:945
+msgid "Last offline update completed successfully"
+msgstr "Soňky oflaýn täzelenme üstünlikli tamamlandy"
+
+#: client/pkgc-manage.c:955
+#, c-format
+msgid "Updated: %s"
+msgstr "Täzelendi: %s"
+
+#: client/pkgc-manage.c:979
+msgid ""
+"Trigger & manage offline system updates.\n"
+"\n"
+"You can select one of these requests:\n"
+"  prepare - download all updates and schedule them as offline update (default)\n"
+"  trigger - make the next boot apply the scheduled offline update\n"
+"  cancel  - cancel the scheduled offline update\n"
+"  status  - show status information about a scheduled or finished offline update"
+msgstr ""
+"Oflaýn ulgam täzelenmelerini işlet we dolandyr.\n"
+"\n"
+"Şu soraglaryň birini saýlap bilersiňiz:\n"
+"  prepare - ähli täzelenmeleri ýükle we oflaýn täzelenme hökmünde meýilleşdir (deslapky)\n"
+"  trigger - indiki ýüklenişde meýilleşdirilen oflaýn täzelenmäni ulan\n"
+"  cancel  - meýilleşdirilen oflaýn täzelenmäni ýatyr\n"
+"  status  - meýilleşdirilen ýa-da tamamlanan oflaýn täzelenmäniň ýagdaýyny görkez"
+
+#: client/pkgc-manage.c:1006
+#, c-format
+msgid "Failed to cancel offline update: %s"
+msgstr "Oflaýn täzelenmäni ýatyryp bolmady: %s"
+
+#: client/pkgc-manage.c:1010
+msgid "Offline update cancelled"
+msgstr "Oflaýn täzelenme ýatyryldy"
+
+#: client/pkgc-manage.c:1064
+#, c-format
+msgid "Unknown offline-update request: %s"
+msgstr "Näbelli offline-update soragy: %s"
+
+#: client/pkgc-manage.c:1085
+msgid "Trust the signing key with the given ID for verifying packages."
+msgstr "Paketleri barlamak üçin berlen ID-li gol açaryna ynan."
+
+#: client/pkgc-manage.c:1120
+msgid "Attempt to repair the package management system."
+msgstr "Paket dolandyryş ulgamyny bejermäge synanyş."
+
+#: client/pkgc-manage.c:1136
+msgid "System repaired successfully"
+msgstr "Ulgam üstünlikli bejerildi"
+
+#: client/pkgc-manage.c:1158
+msgid ""
+"Cancel all queued package management tasks of all users and make the daemon "
+"quit as soon as the running tasks are done."
+msgstr ""
+"Ähli ulanyjylaryň nobatdaky paket dolandyryş işlerini ýatyr we işleýän işler"
+" gutaranda hyzmaty sakla."
+
+#: client/pkgc-manage.c:1168
+#, c-format
+msgid "Failed to make the daemon yield: %s"
+msgstr "Hyzmaty boşadyp bolmady: %s"
+
+#: client/pkgc-manage.c:1188
+msgid "Refresh package metadata"
+msgstr "Paket metamaglumatlaryny täzele"
+
+#: client/pkgc-manage.c:1195
+msgid "Install packages"
+msgstr "Paketleri gurna"
+
+#: client/pkgc-manage.c:1202
+msgid "Remove packages"
+msgstr "Paketleri aýyr"
+
+#: client/pkgc-manage.c:1209
+msgid "Update packages"
+msgstr "Paketleri täzele"
+
+#: client/pkgc-manage.c:1216
+msgid "Upgrade the operating system to a new release"
+msgstr "Operasiýa ulgamyny täze çykaryşa täzele"
+
+#: client/pkgc-manage.c:1223
+msgid "Download packages"
+msgstr "Paketleri ýükle"
+
+#: client/pkgc-manage.c:1230
+msgid "Manage offline system updates"
+msgstr "Oflaýn ulgam täzelenmelerini dolandyr"
+
+#: client/pkgc-manage.c:1237
+msgid "Trust a package signing key"
+msgstr "Paket gol açaryna ynan"
+
+#: client/pkgc-manage.c:1244
+msgid "Repair package system"
+msgstr "Paket ulgamyny bejer"
+
+#: client/pkgc-manage.c:1251
+msgid "Stop all pending tasks and quit the daemon"
+msgstr "Garaşylýan ähli işleri sakla we hyzmatdan çyk"
+
+#: client/pkgc-monitor.c:384
+msgid "Failed to get daemon state"
+msgstr "Hyzmat ýagdaýyny alyp bolmady"
+
+#: client/pkgc-monitor.c:454
+msgid "Failed to get properties"
+msgstr "Häsiýetleri alyp bolmady"
+
+#: client/pkgc-monitor.c:476
+msgid "Monitor PackageKit D-Bus events"
+msgstr "PackageKit D-Bus wakalaryny yzarla"
+
+#: client/pkgc-monitor.c:594
+msgid "Monitor PackageKit bus events"
+msgstr "PackageKit şina wakalaryny yzarla"
+
+#: client/pkgc-query.c:127
+msgid "There are no OS upgrades available."
+msgstr "Elýeterli OU täzelenmesi ýok."
+
+#: client/pkgc-query.c:256
+msgid "Show PackageKit backend information."
+msgstr "PackageKit backend maglumatyny görkez."
+
+#: client/pkgc-query.c:300
+#, c-format
+msgid "Backend: %s"
+msgstr "Backend: %s"
+
+#: client/pkgc-query.c:303
+#, c-format
+msgid "Description: %s"
+msgstr "Beýany: %s"
+
+#: client/pkgc-query.c:306
+#, c-format
+msgid "Author: %s"
+msgstr "Awtory: %s"
+
+#: client/pkgc-query.c:312
+#, c-format
+msgid "Roles: %s"
+msgstr "Rollar: %s"
+
+#: client/pkgc-query.c:335
+msgid "Show all details of every transaction"
+msgstr "Her geleşigiň ähli jikme-jikliklerini görkez"
+
+#: client/pkgc-query.c:346
+msgid "Show recent package management transactions."
+msgstr "Soňky paket dolandyryş geleşiklerini görkez."
+
+#: client/pkgc-query.c:390
+msgid ""
+"Search for packages matching the given patterns. If MODE is not specified, \n"
+"'details' search is performed.\n"
+"Possible search MODEs are:\n"
+"  name    - search by package name\n"
+"  details - search by package details (default)\n"
+"  file    - search by file name\n"
+"  group   - search by package group"
+msgstr ""
+"Berlen nusgalara gabat gelýän paketleri gözle. TERTIP görkezilmese, \n"
+"'details' gözlegi geçirilýär.\n"
+"Mümkin bolan gözleg TERTIPleri:\n"
+"  name    - paket ady boýunça gözle\n"
+"  details - paket jikme-jiklikleri boýunça gözle (deslapky)\n"
+"  file    - faýl ady boýunça gözle\n"
+"  group   - paket topary boýunça gözle"
+
+#: client/pkgc-query.c:418
+msgid "No search pattern specified"
+msgstr "Gözleg nusgasy görkezilmedi"
+
+#: client/pkgc-query.c:479
+msgid "List all packages or those matching a pattern."
+msgstr "Ähli paketleri ýa-da nusga gabat gelýänleri sanawla."
+
+#: client/pkgc-query.c:524
+msgid "Show information about one or more packages."
+msgstr "Bir ýa-da birnäçe paket barada maglumat görkez."
+
+#: client/pkgc-query.c:583 client/pkgc-query.c:869
+msgid "Check dependencies recursively"
+msgstr "Baglylyklary gaýtalanýan görnüşde barla"
+
+#: client/pkgc-query.c:594
+msgid "Show dependencies for one or more packages."
+msgstr "Bir ýa-da birnäçe paketiň baglylyklaryny görkez."
+
+#: client/pkgc-query.c:602 client/pkgc-query.c:686 client/pkgc-query.c:800
+#, c-format
+msgid "Could not resolve packages: %s"
+msgstr "Paketleri kesgitläp bolmady: %s"
+
+#: client/pkgc-query.c:635
+msgid "Show which packages provide the specified capability."
+msgstr "Görkezilen mümkinçiligi haýsy paketleriň üpjün edýändigini görkez."
+
+#: client/pkgc-query.c:667
+msgid "List all files contained in one or more packages."
+msgstr "Bir ýa-da birnäçe paketdäki ähli faýllary sanawla."
+
+#: client/pkgc-query.c:760
+msgid "List all currently available package updates."
+msgstr "Häzir elýeterli ähli paket täzelenmelerini sanawla."
+
+#: client/pkgc-query.c:793
+msgid "Show detailed information about the specified package update."
+msgstr "Görkezilen paket täzelenmesi barada jikme-jik maglumat görkez."
+
+#: client/pkgc-query.c:832
+msgid "Resolve package names to package IDs."
+msgstr "Paket atlaryny paket ID-lerine öwür."
+
+#: client/pkgc-query.c:880
+msgid "Show which packages require the specified packages."
+msgstr "Görkezilen paketleri haýsy paketleriň talap edýändigini görkez."
+
+#: client/pkgc-query.c:924
+msgid "List all available filters and groups for package organization."
+msgstr ""
+"Paketleri tertiplemek üçin ähli elýeterli süzgüçleri we toparlary sanawla."
+
+#: client/pkgc-query.c:932
+msgid "Filters:"
+msgstr "Süzgüçler:"
+
+#: client/pkgc-query.c:944
+msgid "Groups:"
+msgstr "Toparlar:"
+
+#: client/pkgc-query.c:967
+msgid "List the operating system releases this system can be upgraded to."
+msgstr "Bu ulgamyň täzelenip bilýän operasiýa ulgamy çykaryşlaryny sanawla."
+
+#: client/pkgc-query.c:999
+msgid "Failed to get the time since this action was last completed"
+msgstr ""
+"Bu hereket soňky gezek ýerine ýetirilenden bäri geçen wagty alyp bolmady"
+
+#: client/pkgc-query.c:1012
+msgid "Elapsed time"
+msgstr "Geçen wagt"
+
+#: client/pkgc-query.c:1037
+msgid "Get time in seconds since the last specified action."
+msgstr "Görkezilen soňky hereketden bäri geçen wagty sekuntda al."
+
+#: client/pkgc-query.c:1048
+msgid "An action, e.g. 'update-packages' is required"
+msgstr "Hereket gerek, meselem 'update-packages'"
+
+#: client/pkgc-query.c:1056
+msgid "A correct role is required"
+msgstr "Dogry rol gerek"
+
+#: client/pkgc-query.c:1080
+msgid "Show backend information"
+msgstr "Backend maglumatyny görkez"
+
+#: client/pkgc-query.c:1087
+msgid "Show transaction history"
+msgstr "Geleşikler taryhyny görkez"
+
+#: client/pkgc-query.c:1094
+msgid "Search for packages"
+msgstr "Paketleri gözle"
+
+#: client/pkgc-query.c:1101
+msgid "List packages"
+msgstr "Paketleri sanawla"
+
+#: client/pkgc-query.c:1108
+msgid "Show package information"
+msgstr "Paket maglumatyny görkez"
+
+#: client/pkgc-query.c:1115
+msgid "List dependencies of the specified package(s)"
+msgstr "Görkezilen paket(ler)iň baglylyklaryny sanawla"
+
+#: client/pkgc-query.c:1123
+msgid "List other packages requiring the specified package(s)"
+msgstr "Görkezilen paket(ler)i talap edýän beýleki paketleri sanawla"
+
+#: client/pkgc-query.c:1131
+msgid "List packages providing a capability"
+msgstr "Mümkinçiligi üpjün edýän paketleri sanawla"
+
+#: client/pkgc-query.c:1138
+msgid "Show files in package"
+msgstr "Paketdäki faýllary görkez"
+
+#: client/pkgc-query.c:1145
+msgid "Get available updates"
+msgstr "Elýeterli täzelenmeleri al"
+
+#: client/pkgc-query.c:1152
+msgid "Get update details"
+msgstr "Täzelenme jikme-jikliklerini al"
+
+#: client/pkgc-query.c:1159
+msgid "Resolve package names"
+msgstr "Paket atlaryny kesgitle"
+
+#: client/pkgc-query.c:1166
+msgid "List available filters and groups"
+msgstr "Elýeterli süzgüçleri we toparlary sanawla"
+
+#: client/pkgc-query.c:1173
+msgid "List available operating system upgrades"
+msgstr "Elýeterli operasiýa ulgamy täzelenmelerini sanawla"
+
+#: client/pkgc-query.c:1180
+msgid "Get time since last action"
+msgstr "Soňky hereketden bäri geçen wagty al"
+
+#: client/pkgc-repo.c:79
+msgid "List all configured package repositories."
+msgstr "Ähli sazlanan paket ammarlaryny sanawla."
+
+#: client/pkgc-repo.c:113
+msgid "Enable the specified repository."
+msgstr "Görkezilen ammary aç."
+
+#: client/pkgc-repo.c:132
+#, c-format
+msgid "Repository '%s' enabled"
+msgstr "'%s' ammary açyldy"
+
+#: client/pkgc-repo.c:154
+msgid "Disable the specified repository."
+msgstr "Görkezilen ammary öçür."
+
+#: client/pkgc-repo.c:173
+#, c-format
+msgid "Repository '%s' disabled"
+msgstr "'%s' ammary öçürildi"
+
+#: client/pkgc-repo.c:196
+msgid "Automatically remove orphaned packages"
+msgstr "Ýetim paketleri awtomatik aýyr"
+
+#: client/pkgc-repo.c:208
+msgid "Remove the specified repository."
+msgstr "Görkezilen ammary aýyr."
+
+#: client/pkgc-repo.c:228
+#, c-format
+msgid "Repository '%s' removed"
+msgstr "'%s' ammary aýryldy"
+
+#: client/pkgc-repo.c:246
+msgid "List repositories"
+msgstr "Ammarlary sanawla"
+
+#: client/pkgc-repo.c:253
+msgid "Enable a repository"
+msgstr "Ammary aç"
+
+#: client/pkgc-repo.c:260
+msgid "Disable a repository"
+msgstr "Ammary öçür"
+
+#: client/pkgc-repo.c:267
+msgid "Remove a repository"
+msgstr "Ammary aýyr"
+
+#: client/pkgc-util.c:110
+msgid "Not connected to PackageKit daemon"
+msgstr "PackageKit hyzmatyna birikdirilmedik"
+
+#: client/pkgc-util.c:209
+#, c-format
+msgid "%u seconds"
+msgstr "%u sekunt"
+
+#: client/pkgc-util.c:215
+#, c-format
+msgid "%u min %u sec"
+msgstr "%u min %u sek"
+
+#: client/pkgc-util.c:218
+#, c-format
+msgid "%u min"
+msgstr "%u min"
+
+#: client/pkgc-util.c:225
+#, c-format
+msgid "%u h %u min"
+msgstr "%u sag %u min"
+
+#: client/pkgc-util.c:228
+#, c-format
+msgid "%u h"
+msgstr "%u sag"
+
+#: client/pkgc-util.c:235
+#, c-format
+msgid "%u days %u h"
+msgstr "%u gün %u sag"
+
+#: client/pkgc-util.c:238
+#, c-format
+msgid "%u days"
+msgstr "%u gün"
+
+#: client/pkgc-util.c:362
+msgid "Error"
+msgstr "Ýalňyşlyk"
+
+#: client/pkgc-util.c:394
+msgid "Warning:"
+msgstr "Duýduryş:"
+
+#: client/pkgc-util.c:493
+#, c-format
+msgid "Alias: %s"
+msgstr "Lakam: %s"
+
+#: client/pkgc-util.c:527 client/pkgcli.c:194
+#, c-format
+msgid "Failed to parse options: %s"
+msgstr "Opsiýalary derňäp bolmady: %s"
+
+#: client/pkgc-util.c:535
+#, c-format
+msgid "Usage: %s %s %s"
+msgstr "Ulanylyşy: %s %s %s"
+
+#: client/pkgc-util.c:635
+msgid "high"
+msgstr "ýokary"
+
+#: client/pkgc-util.c:640
+msgid "critical"
+msgstr "möhüm"
+
+#: client/pkgc-util.c:813 client/pkgc-util.c:994
+msgid "Package:"
+msgstr "Paket:"
+
+#: client/pkgc-util.c:817 client/pkgc-util.c:1185
+msgid "Version:"
+msgstr "Wersiýa:"
+
+#: client/pkgc-util.c:823 client/pkgc-util.c:1206
+msgid "Summary:"
+msgstr "Gysgaça:"
+
+#: client/pkgc-util.c:835
+msgid "Description:"
+msgstr "Beýany:"
+
+#: client/pkgc-util.c:846
+msgid "License:"
+msgstr "Ygtyýarnama:"
+
+#: client/pkgc-util.c:853 client/pkgc-util.c:1201
+msgid "URL:"
+msgstr "URL:"
+
+#: client/pkgc-util.c:860
+msgid "Group:"
+msgstr "Topar:"
+
+#: client/pkgc-util.c:870
+msgid "Installed Size:"
+msgstr "Gurnalan ölçegi:"
+
+#: client/pkgc-util.c:879
+msgid "Download Size:"
+msgstr "Ýükleme ölçegi:"
+
+#: client/pkgc-util.c:990
+msgid "Update Details:"
+msgstr "Täzelenme jikme-jiklikleri:"
+
+#: client/pkgc-util.c:1001
+msgid "Updates:"
+msgstr "Täzelenmeler:"
+
+#: client/pkgc-util.c:1010
+msgid "Obsoletes:"
+msgstr "Könelişdirýär:"
+
+#: client/pkgc-util.c:1021
+msgid "Issues:"
+msgstr "Meseleler:"
+
+#: client/pkgc-util.c:1023
+msgid "CVEs:"
+msgstr "CVE-ler:"
+
+#: client/pkgc-util.c:1025
+msgid "Advisory:"
+msgstr "Maslahatnama:"
+
+#: client/pkgc-util.c:1027
+msgid "References:"
+msgstr "Salgylanmalar:"
+
+#: client/pkgc-util.c:1064
+msgid "Restart:"
+msgstr "Täzeden başlatmak:"
+
+#: client/pkgc-util.c:1080
+msgid "Update text:"
+msgstr "Täzelenme teksti:"
+
+#: client/pkgc-util.c:1098
+msgid "Changes:"
+msgstr "Üýtgeşmeler:"
+
+#: client/pkgc-util.c:1109
+msgid "State:"
+msgstr "Ýagdaý:"
+
+#: client/pkgc-util.c:1118
+msgid "Issued:"
+msgstr "Çykarylan:"
+
+#: client/pkgc-util.c:1167
+msgid "Upgrade:"
+msgstr "Täzelenme:"
+
+#: client/pkgc-util.c:1173
+msgid "Name:"
+msgstr "Ady:"
+
+#: client/pkgc-util.c:1179
+msgid "Operating system:"
+msgstr "Operasiýa ulgamy:"
+
+#: client/pkgc-util.c:1189
+msgid "Kind:"
+msgstr "Görnüşi:"
+
+#: client/pkgc-util.c:1195
+msgid "Download size:"
+msgstr "Ýükleme ölçegi:"
+
+#: client/pkgc-util.c:1282
+msgid "enabled"
+msgstr "açyk"
+
+#: client/pkgc-util.c:1285
+msgid "disabled"
+msgstr "öçük"
+
+#: client/pkgc-util.c:1401
+msgid "Transaction:"
+msgstr "Geleşik:"
+
+#: client/pkgc-util.c:1405
+msgid "System time:"
+msgstr "Ulgam wagty:"
+
+#: client/pkgc-util.c:1409
+msgid "Succeeded:"
+msgstr "Üstünlikli:"
+
+#: client/pkgc-util.c:1413
+msgid "True"
+msgstr "Hawa"
+
+#: client/pkgc-util.c:1414
+msgid "False"
+msgstr "Ýok"
+
+#: client/pkgc-util.c:1418
+msgid "Role:"
+msgstr "Rol:"
+
+#: client/pkgc-util.c:1425
+msgid "Duration:"
+msgstr "Dowamlylygy:"
+
+#: client/pkgc-util.c:1432
+msgid "Command line:"
+msgstr "Buýruk setiri:"
+
+#: client/pkgc-util.c:1438
+msgid "User ID:"
+msgstr "Ulanyjy ID-si:"
+
+#: client/pkgc-util.c:1447
+msgid "Username:"
+msgstr "Ulanyjy ady:"
+
+#: client/pkgc-util.c:1453
+msgid "Real name:"
+msgstr "Hakyky ady:"
+
+#: client/pkgc-util.c:1465
+msgid "Affected packages:"
+msgstr "Täsir edilen paketler:"
+
+#: client/pkgc-util.c:1506
+msgid "Date"
+msgstr "Sene"
+
+#: client/pkgc-util.c:1508
+msgid "Action"
+msgstr "Hereket"
+
+#: client/pkgc-util.c:1511
+msgid "Packages"
+msgstr "Paketler"
+
+#: client/pkgc-util.c:1513
+msgid "Duration"
+msgstr "Dowamlylygy"
+
+#: client/pkgc-util.c:1515
+msgid "User"
+msgstr "Ulanyjy"
+
+#: client/pkgc-util.c:1646
+msgid "More than one package matches:"
+msgstr "Birnäçe paket gabat gelýär:"
+
+#: client/pkgc-util.c:1658
+#, c-format
+msgid "Please choose the correct package: "
+msgstr "Dogry paketi saýlaň: "
+
+#: client/pkgcli.c:79
+msgid "Show pkgcli version"
+msgstr "pkcli wersiýasyny görkez"
+
+#: client/pkgcli.c:81
+msgid "Show help"
+msgstr "Kömegi görkez"
+
+#: client/pkgcli.c:83
+msgid "Only provide minimal output"
+msgstr "Diňe az çykyş"
+
+#: client/pkgcli.c:85
+msgid "Show more detailed output"
+msgstr "Has jikme-jik çykyş"
+
+#: client/pkgcli.c:87
+msgid "Output in JSON format"
+msgstr "JSON formatynda çykyş"
+
+#: client/pkgcli.c:89
+msgid "Disable colored output"
+msgstr "Reňkli çykyşy öçür"
+
+#: client/pkgcli.c:92
+msgid "Answer 'yes' to all questions"
+msgstr "Ähli soraglara 'hawa' diýip jogap ber"
+
+#: client/pkgcli.c:95
+msgid "FILTER"
+msgstr "FILTER"
+
+#: client/pkgcli.c:95
+msgid "Filter packages (installed, available, etc.)"
+msgstr "Paketleri süz (gurnalan, elýeterli we ş.m.)"
+
+#: client/pkgcli.c:98
+msgid "Run the command using idle network bandwidth and also using less power"
+msgstr "Buýrugy boş tor giňligini ulanyp we az güýç sarp edip ýerine ýetir"
+
+#: client/pkgcli.c:122
+msgid "No command specified. Use --help for usage information."
+msgstr "Buýruk görkezilmedi. Ulanylyşy barada maglumat üçin --help ulanyň."
+
+#: client/pkgcli.c:130
+#, c-format
+msgid "Unknown command: %s"
+msgstr "Näbelli buýruk: %s"
+
+#: client/pkgcli.c:140
+#, c-format
+msgid "Failed to connect to PackageKit: %s"
+msgstr "PackageKit-a birikip bolmady: %s"
+
+#: client/pkgcli.c:202
+#, c-format
+msgid "Version: %s"
+msgstr "Wersiýa: %s"
+
+#: client/pkgcli.c:217
+msgid "Available Commands:"
+msgstr "Elýeterli buýruklar:"
+
+#: client/pkgcli.c:223
+msgid "Use 'pkgcli COMMAND --help' for command-specific help."
+msgstr "Buýruga degişli kömek üçin 'pkgcli BUÝRUK --help' ulanyň."
+
+#: client/pkgcli.c:261
+msgid "The filter specified was invalid"
+msgstr "Görkezilen süzgüç nädogry"
+
+#: contrib/command-not-found/pk-command-not-found.c:425
+msgid "Downloading details about the software repositories."
+msgstr "Programma ammarlary baradaky maglumatlar ýüklenýär."
+
+#: contrib/command-not-found/pk-command-not-found.c:429
+msgid "Downloading filelists (this may take some time to complete)."
+msgstr "Faýl sanawlary ýüklenýär (bu biraz wagt alyp biler)."
+
+#: contrib/command-not-found/pk-command-not-found.c:433
+msgid "Waiting for package manager lock."
+msgstr "Paket dolandyryjysynyň gulpuna garaşylýar."
+
+#: contrib/command-not-found/pk-command-not-found.c:437
+msgid "Loading list of packages."
+msgstr "Paketleriň sanawy ýüklenýär."
+
+#: contrib/command-not-found/pk-command-not-found.c:501
+msgid "Failed to search for file"
+msgstr "Faýly gözläp bolmady"
+
+#: contrib/command-not-found/pk-command-not-found.c:515
+msgid "Getting the list of files failed"
+msgstr "Faýllaryň sanawyny alyp bolmady"
+
+#: contrib/command-not-found/pk-command-not-found.c:668
+msgid "Failed to launch:"
+msgstr "Işledip bolmady:"
+
+#: contrib/command-not-found/pk-command-not-found.c:695
+msgid "Failed to install packages"
+msgstr "Paketleri gurnap bolmady"
+
+#: contrib/command-not-found/pk-command-not-found.c:704
+msgid "The transaction failed"
+msgstr "Geleşik şowsuz boldy"
+
+#: contrib/command-not-found/pk-command-not-found.c:820
+msgid "command not found"
+msgstr "buýruk tapylmady"
+
+#: contrib/command-not-found/pk-command-not-found.c:840
+msgid "Similar command is:"
+msgstr "Meňzeş buýruk:"
+
+#: contrib/command-not-found/pk-command-not-found.c:853
+msgid "Run similar command:"
+msgstr "Meňzeş buýrugy işlet:"
+
+#: contrib/command-not-found/pk-command-not-found.c:865
+#: contrib/command-not-found/pk-command-not-found.c:874
+msgid "Similar commands are:"
+msgstr "Meňzeş buýruklar:"
+
+#: contrib/command-not-found/pk-command-not-found.c:881
+msgid "Please choose a command to run"
+msgstr "Işletjek buýrugyňyzy saýlaň"
+
+#: contrib/command-not-found/pk-command-not-found.c:903
+msgid "The package providing this file is:"
+msgstr "Bu faýly üpjün edýän paket:"
+
+#: contrib/command-not-found/pk-command-not-found.c:912
+#, c-format
+msgid "Install package '%s' to provide command '%s'?"
+msgstr "'%2$s' buýrugyny üpjün etmek üçin '%1$s' paketi gurnalsynmy?"
+
+#: contrib/command-not-found/pk-command-not-found.c:939
+msgid "Packages providing this file are:"
+msgstr "Bu faýly üpjün edýän paketler:"
+
+#: contrib/command-not-found/pk-command-not-found.c:949
+msgid "Suitable packages are:"
+msgstr "Laýyk paketler:"
+
+#: contrib/command-not-found/pk-command-not-found.c:957
+msgid "Please choose a package to install"
+msgstr "Gurnaljak paketi saýlaň"
+
+#: contrib/command-not-found/pk-command-not-found.c:960
+msgid "User aborted selection"
+msgstr "Ulanyjy saýlawy ýatyrdy"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:25
+msgid "Stop all software tasks and quit"
+msgstr "Ähli programma işlerini sakla we çyk"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:26
+msgid ""
+"Authentication is required to stop all pending package management tasks of "
+"all users and quit the management daemon"
+msgstr ""
+"Ähli ulanyjylaryň garaşylýan paket dolandyryş işlerini saklamak we "
+"dolandyryş hyzmatyndan çykmak üçin tanamak gerek"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:42
+msgid "Install signed package"
+msgstr "Gol çekilen paketi gurnamak"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:43
+msgid "Authentication is required to install software"
+msgstr "Programma gurnamak üçin tanamak gerek"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:60
+msgid "Install untrusted package"
+msgstr "Ynamsyz paketi gurnamak"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:61
+msgid "Authentication is required to install untrusted software"
+msgstr "Ynamsyz programma gurnamak üçin tanamak gerek"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:81
+msgid "Install local package file"
+msgstr "Ýerli paket faýlyny gurnamak"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:82
+msgid "Authentication is required to install a local package file"
+msgstr "Ýerli paket faýlyny gurnamak üçin tanamak gerek"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:99
+msgid "Install untrusted local package file"
+msgstr "Ynamsyz ýerli paket faýlyny gurnamak"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:100
+msgid "Authentication is required to install an untrusted local package file"
+msgstr "Ynamsyz ýerli paket faýlyny gurnamak üçin tanamak gerek"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:118
+msgid "Install already installed package again"
+msgstr "Gurnalan paketi täzeden gurnamak"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:119
+msgid "Authentication is required to reinstall software"
+msgstr "Programmany täzeden gurnamak üçin tanamak gerek"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:136
+msgid "Install older version of installed package"
+msgstr "Gurnalan paketiň köne wersiýasyny gurnamak"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:137
+msgid "Authentication is required to downgrade software"
+msgstr "Programmany köne wersiýa gaýtarmak üçin tanamak gerek"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:154
+msgid "Trust a key used for signing software"
+msgstr "Programma gol çekmek üçin ulanylýan açara ynanmak"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:155
+msgid ""
+"Authentication is required to consider a key used for signing software as "
+"trusted"
+msgstr ""
+"Programma gol çekmek üçin ulanylýan açary ynamly hasaplamak üçin tanamak "
+"gerek"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:171
+msgid "Accept EULA"
+msgstr "EULA-ny kabul etmek"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:172
+msgid "Authentication is required to accept a EULA"
+msgstr "EULA-ny kabul etmek üçin tanamak gerek"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:195 src/pk-direct.c:464
+msgid "Remove package"
+msgstr "Paketi aýyrmak"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:196
+msgid "Authentication is required to remove software"
+msgstr "Programmany aýyrmak üçin tanamak gerek"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:214
+msgid "Update software"
+msgstr "Programmany täzelemek"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:215
+msgid "Authentication is required to update software"
+msgstr "Programmany täzelemek üçin tanamak gerek"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:230
+msgid "Change software repository parameters"
+msgstr "Programma ammarynyň parametrlerini üýtgetmek"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:231
+msgid "Authentication is required to change software repository parameters"
+msgstr "Programma ammarynyň parametrlerini üýtgetmek üçin tanamak gerek"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:245
+msgid "Refresh system repositories"
+msgstr "Ulgam ammarlaryny täzelemek"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:246
+msgid "Authentication is required to refresh the system repositories"
+msgstr "Ulgam ammarlaryny täzelemek üçin tanamak gerek"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:260
+msgid "Set network proxy"
+msgstr "Tor proksisini bellemek"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:261
+msgid ""
+"Authentication is required to set the network proxy used for downloading "
+"software"
+msgstr ""
+"Programma ýüklemek üçin ulanylýan tor proksisini bellemek üçin tanamak gerek"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:278
+msgid "Upgrade the operating system"
+msgstr "Operasiýa ulgamyny täzelemek"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:279
+msgid "Authentication is required to upgrade the operating system"
+msgstr "Operasiýa ulgamyny täzelemek üçin tanamak gerek"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:296
+msgid "Repair System"
+msgstr "Ulgamy bejermek"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:297
+msgid "Authentication is required to repair the installed software"
+msgstr "Gurnalan programmalary bejermek üçin tanamak gerek"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:311
+msgid "Schedule or cancel offline updates"
+msgstr "Oflaýn täzelenmeleri meýilleşdirmek ýa-da ýatyrmak"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:312
+msgid "Authentication is required to schedule or cancel offline updates"
+msgstr "Oflaýn täzelenmeleri meýilleşdirmek ýa-da ýatyrmak üçin tanamak gerek"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:328
+msgid "Schedule or cancel an offline upgrade of the operating system"
+msgstr ""
+"Operasiýa ulgamynyň oflaýn täzelenmesini meýilleşdirmek ýa-da ýatyrmak"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:329
+msgid ""
+"Authentication is required to schedule or cancel an offline upgrade of the "
+"operating system"
+msgstr ""
+"Operasiýa ulgamynyň oflaýn täzelenmesini meýilleşdirmek ýa-da ýatyrmak üçin "
+"tanamak gerek"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:343
+msgid "Clear the results of offline updates"
+msgstr "Oflaýn täzelenmeleriň netijelerini arassalamak"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:344
+msgid "Authentication is required to clear the results of offline updates"
+msgstr "Oflaýn täzelenmeleriň netijelerini arassalamak üçin tanamak gerek"
+
+#: lib/pk-console-private.c:737
+#, c-format
+msgid "Please enter a number from 1 to %i: "
+msgstr "1-den %i-a çenli san giriziň: "
+
+#: lib/pk-console-private.c:844
+msgid "[N/y]"
+msgstr "[Ý/h]"
+
+#: lib/pk-console-private.c:844
+msgid "[Y/n]"
+msgstr "[H/ý]"
+
+#: lib/pk-console-private.c:861
+msgctxt "Answer"
+msgid "y"
+msgstr "h"
+
+#: lib/pk-console-private.c:865
+msgctxt "Answer"
+msgid "yes"
+msgstr "hawa"
+
+#: lib/pk-console-private.c:872
+msgctxt "Answer"
+msgid "n"
+msgstr "ý"
+
+#: lib/pk-console-private.c:876
+msgctxt "Answer"
+msgid "no"
+msgstr "ýok"
+
+#: lib/pk-console-private.c:901
+msgid "Unknown state"
+msgstr "Näbelli ýagdaý"
+
+#: lib/pk-console-private.c:905
+msgid "Starting"
+msgstr "Başlanýar"
+
+#: lib/pk-console-private.c:909
+msgid "Waiting in queue"
+msgstr "Nobatda garaşýar"
+
+#: lib/pk-console-private.c:913
+msgid "Running"
+msgstr "Işleýär"
+
+#: lib/pk-console-private.c:917
+msgid "Querying"
+msgstr "Soralýar"
+
+#: lib/pk-console-private.c:921
+msgid "Getting information"
+msgstr "Maglumat alynýar"
+
+#: lib/pk-console-private.c:925
+msgid "Removing packages"
+msgstr "Paketler aýrylýar"
+
+#: lib/pk-console-private.c:929 lib/pk-enum.c:1205
+msgid "Downloading packages"
+msgstr "Paketler ýüklenýär"
+
+#: lib/pk-console-private.c:933
+msgid "Installing packages"
+msgstr "Paketler gurnalýar"
+
+#: lib/pk-console-private.c:937
+msgid "Refreshing software list"
+msgstr "Programmalaryň sanawy täzelenýär"
+
+#: lib/pk-console-private.c:941
+msgid "Installing updates"
+msgstr "Täzelenmeler gurnalýar"
+
+#: lib/pk-console-private.c:945
+msgid "Cleaning up packages"
+msgstr "Paketler arassalanýar"
+
+#: lib/pk-console-private.c:949
+msgid "Obsoleting packages"
+msgstr "Paketler könelişdirilýär"
+
+#: lib/pk-console-private.c:953
+msgid "Resolving dependencies"
+msgstr "Baglylyklar kesgitlenýär"
+
+#: lib/pk-console-private.c:957
+msgid "Checking signatures"
+msgstr "Gollar barlanýar"
+
+#: lib/pk-console-private.c:961
+msgid "Testing changes"
+msgstr "Üýtgeşmeler synagdan geçirilýär"
+
+#: lib/pk-console-private.c:965
+msgid "Committing changes"
+msgstr "Üýtgeşmeler ulanylýar"
+
+#: lib/pk-console-private.c:969
+msgid "Requesting data"
+msgstr "Maglumatlar soralýar"
+
+#: lib/pk-console-private.c:973
+msgid "Finished"
+msgstr "Tamamlandy"
+
+#: lib/pk-console-private.c:977
+msgid "Cancelling"
+msgstr "Ýatyrylýar"
+
+#: lib/pk-console-private.c:981
+msgid "Downloading repository information"
+msgstr "Ammar maglumatlary ýüklenýär"
+
+#: lib/pk-console-private.c:985
+msgid "Downloading list of packages"
+msgstr "Paketleriň sanawy ýüklenýär"
+
+#: lib/pk-console-private.c:989
+msgid "Downloading file lists"
+msgstr "Faýl sanawlary ýüklenýär"
+
+#: lib/pk-console-private.c:993
+msgid "Downloading lists of changes"
+msgstr "Üýtgeşme sanawlary ýüklenýär"
+
+#: lib/pk-console-private.c:997
+msgid "Downloading update information"
+msgstr "Täzelenme maglumatlary ýüklenýär"
+
+#: lib/pk-console-private.c:1001
+msgid "Repackaging files"
+msgstr "Faýllar täzeden paketlenýär"
+
+#: lib/pk-console-private.c:1005
+msgid "Loading cache"
+msgstr "Keş ýüklenýär"
+
+#: lib/pk-console-private.c:1009
+msgid "Waiting for package manager lock"
+msgstr "Paket dolandyryjysynyň gulpuna garaşylýar"
+
+#: lib/pk-console-private.c:1013
+msgid "Waiting for authentication"
+msgstr "Tanamaga garaşylýar"
+
+#: lib/pk-console-private.c:1017
+msgid "Copying files"
+msgstr "Faýllar göçürilýär"
+
+#: lib/pk-console-private.c:1021
+msgid "Running hooks"
+msgstr "Hook-lar işledilýär"
+
+#: lib/pk-debug.c:148
+msgid "Show debugging information for all files"
+msgstr "Ähli faýllar üçin sazlaýyş maglumatyny görkez"
+
+#: lib/pk-debug.c:229
+msgid "Debugging Options"
+msgstr "Sazlaýyş opsiýalary"
+
+#: lib/pk-debug.c:230
+msgid "Show debugging options"
+msgstr "Sazlaýyş opsiýalaryny görkez"
+
+#: lib/pk-enum.c:936
+msgid "Blocked"
+msgstr "Petiklenen"
+
+#: lib/pk-enum.c:940 lib/pk-enum.c:1058
+msgid "Installed"
+msgstr "Gurnalan"
+
+#: lib/pk-enum.c:944
+msgid "Available"
+msgstr "Elýeterli"
+
+#: lib/pk-enum.c:948
+msgid "Install"
+msgstr "Gurnamak"
+
+#: lib/pk-enum.c:952
+msgid "Remove"
+msgstr "Aýyrmak"
+
+#: lib/pk-enum.c:956
+msgid "Reinstall"
+msgstr "Täzeden gurnamak"
+
+#: lib/pk-enum.c:960
+msgid "Obsolete"
+msgstr "Könelişen"
+
+#: lib/pk-enum.c:964
+msgid "Downgrade"
+msgstr "Köne wersiýa gaýtarmak"
+
+#: lib/pk-enum.c:968
+msgid "Update"
+msgstr "Täzelemek"
+
+#: lib/pk-enum.c:972
+msgid "Security update"
+msgstr "Howpsuzlyk täzelenmesi"
+
+#: lib/pk-enum.c:976
+msgid "Enhancement update"
+msgstr "Gowulandyryş täzelenmesi"
+
+#: lib/pk-enum.c:1001
+msgid "Downloading"
+msgstr "Ýüklenýär"
+
+#: lib/pk-enum.c:1005
+msgid "Updating"
+msgstr "Täzelenýär"
+
+#: lib/pk-enum.c:1009 lib/pk-enum.c:1144
+msgid "Installing"
+msgstr "Gurnalýar"
+
+#: lib/pk-enum.c:1013 lib/pk-enum.c:1140
+msgid "Removing"
+msgstr "Aýrylýar"
+
+#: lib/pk-enum.c:1017
+msgid "Cleaning up"
+msgstr "Arassalanýar"
+
+#: lib/pk-enum.c:1021
+msgid "Obsoleting"
+msgstr "Könelişdirilýär"
+
+#: lib/pk-enum.c:1025
+msgid "Reinstalling"
+msgstr "Täzeden gurnalýar"
+
+#: lib/pk-enum.c:1050
+msgid "Downloaded"
+msgstr "Ýüklendi"
+
+#: lib/pk-enum.c:1054
+msgid "Updated"
+msgstr "Täzelendi"
+
+#: lib/pk-enum.c:1062
+msgid "Removed"
+msgstr "Aýryldy"
+
+#: lib/pk-enum.c:1066
+msgid "Cleaned up"
+msgstr "Arassalandy"
+
+#: lib/pk-enum.c:1070
+msgid "Obsoleted"
+msgstr "Könelişdirildi"
+
+#: lib/pk-enum.c:1074
+msgid "Reinstalled"
+msgstr "Täzeden gurnaldy"
+
+#: lib/pk-enum.c:1099
+msgid "Unknown role type"
+msgstr "Näbelli rol görnüşi"
+
+#: lib/pk-enum.c:1103
+msgid "Getting dependencies"
+msgstr "Baglylyklar alynýar"
+
+#: lib/pk-enum.c:1107
+msgid "Getting update details"
+msgstr "Täzelenme jikme-jiklikleri alynýar"
+
+#: lib/pk-enum.c:1112
+msgid "Getting details"
+msgstr "Jikme-jiklikler alynýar"
+
+#: lib/pk-enum.c:1116
+msgid "Getting dependents"
+msgstr "Bagly paketler alynýar"
+
+#: lib/pk-enum.c:1120
+msgid "Getting updates"
+msgstr "Täzelenmeler alynýar"
+
+#: lib/pk-enum.c:1124
+msgid "Searching by details"
+msgstr "Jikme-jiklikler boýunça gözlenýär"
+
+#: lib/pk-enum.c:1128
+msgid "Searching by file"
+msgstr "Faýl boýunça gözlenýär"
+
+#: lib/pk-enum.c:1132
+msgid "Searching groups"
+msgstr "Toparlar gözlenýär"
+
+#: lib/pk-enum.c:1136
+msgid "Searching by name"
+msgstr "At boýunça gözlenýär"
+
+#: lib/pk-enum.c:1148
+msgid "Installing files"
+msgstr "Faýllar gurnalýar"
+
+#: lib/pk-enum.c:1152
+msgid "Refreshing cache"
+msgstr "Keş täzelenýär"
+
+#: lib/pk-enum.c:1156
+msgid "Updating packages"
+msgstr "Paketler täzelenýär"
+
+#: lib/pk-enum.c:1160
+msgid "Canceling"
+msgstr "Ýatyrylýar"
+
+#: lib/pk-enum.c:1164
+msgid "Getting repositories"
+msgstr "Ammarlar alynýar"
+
+#: lib/pk-enum.c:1168
+msgid "Modifying repository"
+msgstr "Ammar üýtgedilýär"
+
+#: lib/pk-enum.c:1172
+msgid "Setting data"
+msgstr "Maglumatlar bellenýär"
+
+#: lib/pk-enum.c:1176
+msgid "Removing repository"
+msgstr "Ammar aýrylýar"
+
+#: lib/pk-enum.c:1180
+msgid "Resolving"
+msgstr "Kesgitlenýär"
+
+#: lib/pk-enum.c:1185
+msgid "Getting file list"
+msgstr "Faýl sanawy alynýar"
+
+#: lib/pk-enum.c:1189
+msgid "Getting provides"
+msgstr "Üpjün edijiler alynýar"
+
+#: lib/pk-enum.c:1193
+msgid "Trusting signing key"
+msgstr "Gol açaryna ynanylýar"
+
+#: lib/pk-enum.c:1197
+msgid "Getting packages"
+msgstr "Paketler alynýar"
+
+#: lib/pk-enum.c:1201
+msgid "Accepting EULA"
+msgstr "EULA kabul edilýär"
+
+#: lib/pk-enum.c:1209
+msgid "Getting system upgrades"
+msgstr "Ulgam täzelenmeleri alynýar"
+
+#: lib/pk-enum.c:1213
+msgid "Getting transaction history"
+msgstr "Geleşikler taryhy alynýar"
+
+#: lib/pk-enum.c:1217
+msgid "Upgrading the system"
+msgstr "Ulgam täzelenýär"
+
+#: lib/pk-enum.c:1221
+msgid "Repairing system"
+msgstr "Ulgam bejerilýär"
+
+#: lib/pk-task-text.c:52
+msgid "Do you want to allow installing of unsigned software?"
+msgstr "Gol çekilmedik programmalary gurnamaga rugsat berýärsiňizmi?"
+
+#: lib/pk-task-text.c:58
+msgid "The unsigned software will not be installed."
+msgstr "Gol çekilmedik programma gurnalmaz."
+
+#: lib/pk-task-text.c:110
+msgid "Software source signature required"
+msgstr "Programma çeşmesiniň goly gerek"
+
+#: lib/pk-task-text.c:116 lib/pk-task-text.c:194
+msgid "Package"
+msgstr "Paket"
+
+#: lib/pk-task-text.c:120
+msgid "Software source ID"
+msgstr "Programma çeşmesiniň ID-si"
+
+#: lib/pk-task-text.c:124
+msgid "Key URL"
+msgstr "Açaryň URL-i"
+
+#: lib/pk-task-text.c:128
+msgid "Key user"
+msgstr "Açaryň ulanyjysy"
+
+#: lib/pk-task-text.c:132
+msgid "Key ID"
+msgstr "Açaryň ID-si"
+
+#: lib/pk-task-text.c:136
+msgid "Key fingerprint"
+msgstr "Açaryň barmak yzy"
+
+#: lib/pk-task-text.c:140
+msgid "Key Timestamp"
+msgstr "Açaryň wagt belgisi"
+
+#: lib/pk-task-text.c:154
+msgid "Do you accept this signature?"
+msgstr "Bu goly kabul edýärsiňizmi?"
+
+#: lib/pk-task-text.c:159
+msgid "The signature was not accepted."
+msgstr "Gol kabul edilmedi."
+
+#: lib/pk-task-text.c:191
+msgid "End user licence agreement required"
+msgstr "Soňky ulanyjynyň ygtyýarnama şertnamasy gerek"
+
+#: lib/pk-task-text.c:197
+msgid "Vendor"
+msgstr "Öndüriji"
+
+#: lib/pk-task-text.c:201
+msgid "Agreement"
+msgstr "Şertnama"
+
+#: lib/pk-task-text.c:205
+msgid "Do you accept this agreement?"
+msgstr "Bu şertnamany kabul edýärsiňizmi?"
+
+#: lib/pk-task-text.c:210
+msgid "The agreement was not accepted."
+msgstr "Şertnama kabul edilmedi."
+
+#: lib/pk-task-text.c:226
+msgid ""
+"The following packages have to be removed, including their configuration "
+"files and data:"
+msgstr ""
+"Aşakdaky paketler sazlama faýllary we maglumatlary bilen bilelikde "
+"aýrylmaly:"
+
+#: lib/pk-task-text.c:229
+msgid "The following packages have to be removed:"
+msgstr "Aşakdaky paketler aýrylmaly:"
+
+#: lib/pk-task-text.c:234
+msgid "The following packages have to be installed:"
+msgstr "Aşakdaky paketler gurnalmaly:"
+
+#: lib/pk-task-text.c:239
+msgid "The following packages have to be updated:"
+msgstr "Aşakdaky paketler täzelenmeli:"
+
+#: lib/pk-task-text.c:244
+msgid "The following packages have to be reinstalled:"
+msgstr "Aşakdaky paketler täzeden gurnalmaly:"
+
+#: lib/pk-task-text.c:249
+msgid "The following packages have to be downgraded:"
+msgstr "Aşakdaky paketler köne wersiýa gaýtarylmaly:"
+
+#: lib/pk-task-text.c:255
+msgid ""
+"The following packages have to be obsoleted, including their configuration "
+"files and data:"
+msgstr ""
+"Aşakdaky paketler sazlama faýllary we maglumatlary bilen bilelikde "
+"könelişdirilmeli:"
+
+#: lib/pk-task-text.c:258
+msgid "The following packages have to be obsoleted:"
+msgstr "Aşakdaky paketler könelişdirilmeli:"
+
+#: lib/pk-task-text.c:263
+msgid "The following packages are untrusted:"
+msgstr "Aşakdaky paketler ynamsyz:"
+
+#: lib/pk-task-text.c:311
+#, c-format
+msgid "%u to install"
+msgid_plural "%u to install"
+msgstr[0] "%u gurnalar"
+
+#: lib/pk-task-text.c:315
+#, c-format
+msgid "%u to update"
+msgid_plural "%u to update"
+msgstr[0] "%u täzelener"
+
+#: lib/pk-task-text.c:319
+#, c-format
+msgid "%u to remove"
+msgid_plural "%u to remove"
+msgstr[0] "%u aýrylar"
+
+#: lib/pk-task-text.c:324
+#, c-format
+msgid "%u to downgrade"
+msgid_plural "%u to downgrade"
+msgstr[0] "%u köne wersiýa gaýtarylar"
+
+#: lib/pk-task-text.c:331
+#, c-format
+msgid "%u to reinstall"
+msgid_plural "%u to reinstall"
+msgstr[0] "%u täzeden gurnalar"
+
+#: lib/pk-task-text.c:337
+msgid ", "
+msgstr ", "
+
+#: lib/pk-task-text.c:449
+msgid "Proceed with changes?"
+msgstr "Üýtgeşmeler bilen dowam edilsinmi?"
+
+#: lib/pk-task-text.c:454
+msgid "The transaction did not proceed."
+msgstr "Geleşik dowam etmedi."
+
+#: src/pk-direct.c:99
+#, c-format
+msgid "Alias to %s"
+msgstr "%s üçin lakam"
+
+#: src/pk-direct.c:166
+msgid "Command not found, valid commands are:"
+msgstr "Buýruk tapylmady, dogry buýruklar:"
+
+#: src/pk-direct.c:412 src/pk-main.c:122
+msgid "Packaging backend to use, e.g. dummy"
+msgstr "Ulanyljak paketleme backend-i, meselem dummy"
+
+#: src/pk-direct.c:415 src/pk-main.c:140
+msgid "FILE"
+msgstr "FILE"
+
+#: src/pk-direct.c:415 src/pk-main.c:140
+msgid "Use this configuration file instead of the default"
+msgstr "Deslapky ýerine şu sazlama faýlyny ulan"
+
+#: src/pk-direct.c:434
+msgid "Refresh the cache"
+msgstr "Keşi täzele"
+
+#: src/pk-direct.c:439
+msgid "Refresh the cache (forced)"
+msgstr "Keşi täzele (mejbury)"
+
+#: src/pk-direct.c:444
+msgid "Search by names"
+msgstr "Atlar boýunça gözle"
+
+#: src/pk-direct.c:449
+msgid "Search by details"
+msgstr "Jikme-jiklikler boýunça gözle"
+
+#: src/pk-direct.c:454
+msgid "Search by files"
+msgstr "Faýllar boýunça gözle"
+
+#: src/pk-direct.c:459
+msgid "Install package"
+msgstr "Paketi gurna"
+
+#: src/pk-direct.c:469
+msgid "Set repository options"
+msgstr "Ammar opsiýalaryny belle"
+
+#: src/pk-direct.c:480
+msgid "PackageKit"
+msgstr "PackageKit"
+
+#: src/pk-direct.c:486
+msgid "Failed to parse arguments"
+msgstr "Argumentleri derňäp bolmady"
+
+#: src/pk-direct.c:495
+msgid "Failed to load the config file"
+msgstr "Sazlama faýlyny ýükläp bolmady"
+
+#: src/pk-direct.c:531
+msgid "Failed to load the backend"
+msgstr "Backend-i ýükläp bolmady"
+
+#: src/pk-direct.c:582
+msgid "Failed to unload the backend"
+msgstr "Backend-i ýatdan çykaryp bolmady"
+
+#: src/pk-main.c:125
+msgid "Disable the idle timer"
+msgstr "Boş durmak taýmerini öçür"
+
+#: src/pk-main.c:128
+msgid "Show version and exit"
+msgstr "Wersiýany görkez we çyk"
+
+#: src/pk-main.c:131
+msgid "Exit after a small delay"
+msgstr "Gysga gijikmeden soň çyk"
+
+#: src/pk-main.c:134
+msgid "Exit after the engine has loaded"
+msgstr "Hereketlendiriji ýüklenenden soň çyk"
+
+#: src/pk-main.c:137
+msgid "Don't clear environment on startup"
+msgstr "Başlanda gurşawy arassalama"
+
+#: src/pk-main.c:162
+msgid "PackageKit service"
+msgstr "PackageKit hyzmaty"
+
+#: src/pk-main.c:191
+#, c-format
+msgid "Failed to load config file: %s"
+msgstr "Sazlama faýlyny ýükläp bolmady: %s"
+
+#: src/pk-main.c:239
+#, c-format
+msgid "Failed to resolve auto: %s"
+msgstr "auto kesgitläp bolmady: %s"
+
+#: src/pk-main.c:258
+#, c-format
+msgid "Failed to load the backend: %s"
+msgstr "Backend-i ýükläp bolmady: %s"
+
+#: src/pk-transaction.c:2758
+msgid "The software is not from a trusted source."
+msgstr "Programma ynamly çeşmeden däl."
+
+#: src/pk-transaction.c:2766
+msgid "Do not update this package unless you are sure it is safe to do so."
+msgstr "Howpsuzdygyna ynanmasaňyz, bu paketi täzelemäň."
+
+#: src/pk-transaction.c:2768
+msgid "Do not update these packages unless you are sure it is safe to do so."
+msgstr "Howpsuzdygyna ynanmasaňyz, bu paketleri täzelemäň."
+
+#: src/pk-transaction.c:2779
+msgid "Do not install this package unless you are sure it is safe to do so."
+msgstr "Howpsuzdygyna ynanmasaňyz, bu paketi gurnamaň."
+
+#: src/pk-transaction.c:2781
+msgid "Do not install these packages unless you are sure it is safe to do so."
+msgstr "Howpsuzdygyna ynanmasaňyz, bu paketleri gurnamaň."

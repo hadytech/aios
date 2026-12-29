@@ -1,0 +1,7 @@
+#!/bin/sh
+set -e
+# AIOS names itself in os-release and on the text console; keep Debian's files beside ours.
+for f in /usr/lib/os-release /etc/issue /etc/issue.net; do
+  dpkg-divert --package aios-branding --add --rename --divert "$f.debian" "$f" >/dev/null
+done
+exit 0

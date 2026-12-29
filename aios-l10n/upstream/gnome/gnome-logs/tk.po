@@ -1,0 +1,552 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-logs master\n"
+"Report-Msgid-Bugs-To: https://bugzilla.gnome.org/browse.cgi?product=gnome-logs\n"
+"POT-Creation-Date: 2025-03-16 08:22+0000\n"
+"PO-Revision-Date: 2026-12-29 07:23+0000\n"
+"Last-Translator: AIOS translation team\n"
+"Language-Team: AIOS Türkmen dili\n"
+"Language: tk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: AIOS translation (AI-made, review by a native speaker before submitting)\n"
+
+#: data/gl-categorylist.ui:12
+msgid "Important"
+msgstr "Möhüm"
+
+#: data/gl-categorylist.ui:23
+msgid "Alerts"
+msgstr "Duýduryşlar"
+
+#: data/gl-categorylist.ui:34
+msgid "Starred"
+msgstr "Ýyldyzly"
+
+#: data/gl-categorylist.ui:44
+msgid "All"
+msgstr "Ählisi"
+
+#: data/gl-categorylist.ui:54 src/gl-eventviewrow.c:211
+msgid "Applications"
+msgstr "Programmalar"
+
+#: data/gl-categorylist.ui:64 src/gl-eventviewrow.c:220
+msgid "System"
+msgstr "Ulgam"
+
+#: data/gl-categorylist.ui:74 src/gl-eventviewrow.c:224
+msgid "Security"
+msgstr "Howpsuzlyk"
+
+#: data/gl-categorylist.ui:84 src/gl-eventviewrow.c:216
+msgid "Hardware"
+msgstr "Enjamlar"
+
+#: data/gl-categorylist.ui:95
+msgid "Updates"
+msgstr "Täzelenmeler"
+
+#: data/gl-categorylist.ui:106
+msgid "Usage"
+msgstr "Ulanyş"
+
+#: data/gl-eventtoolbar.ui:6
+msgid "_New Window"
+msgstr "_Täze penjire"
+
+#: data/gl-eventtoolbar.ui:12
+msgid "_Keyboard Shortcuts"
+msgstr "_Klawiatura gysga ýollary"
+
+#: data/gl-eventtoolbar.ui:16
+msgid "_Help"
+msgstr "_Kömek"
+
+#: data/gl-eventtoolbar.ui:20
+msgid "_About Logs"
+msgstr "Žurnallar _hakynda"
+
+#: data/gl-eventtoolbar.ui:35
+msgid "Main Menu"
+msgstr "Esasy menýu"
+
+#: data/gl-eventtoolbar.ui:41
+msgid "Export logs to a file"
+msgstr "Žurnallary faýla eksport et"
+
+#: data/gl-eventtoolbar.ui:49
+msgid "Choose the boot from which to view logs"
+msgstr "Žurnallaryny görmek üçin ýüklenişi saýlaň"
+
+#: data/gl-eventtoolbar.ui:59
+msgid "Search all the logs of the current category"
+msgstr "Häzirki toparyň ähli žurnallarynda gözle"
+
+#: data/gl-eventviewdetail.ui:23
+msgid "Sender"
+msgstr "Iberiji"
+
+#: data/gl-eventviewdetail.ui:52
+msgid "Time"
+msgstr "Wagt"
+
+#: data/gl-eventviewdetail.ui:81 data/gl-searchpopover.ui:867
+msgid "Message"
+msgstr "Habar"
+
+#: data/gl-eventviewdetail.ui:112 data/gl-searchpopover.ui:887
+msgid "Audit Session"
+msgstr "Audit sessiýasy"
+
+#: data/gl-eventviewdetail.ui:141 data/gl-searchpopover.ui:882
+msgid "Kernel Device"
+msgstr "Ýadro enjamy"
+
+#: data/gl-eventviewdetail.ui:169
+msgid "Priority"
+msgstr "Ileri tutulyşy"
+
+#: data/gl-eventviewdetail.ui:198
+msgid "Subject"
+msgstr "Temasy"
+
+#: data/gl-eventviewdetail.ui:230
+msgid "Defined By"
+msgstr "Kesgitleýji"
+
+#: data/gl-eventviewdetail.ui:260
+msgid "Support"
+msgstr "Goldaw"
+
+#: data/gl-eventviewdetail.ui:292
+msgid "Documentation"
+msgstr "Resminamalar"
+
+#: data/gl-eventviewlist.ui:29
+msgid "Search logs"
+msgstr "Žurnallarda gözle"
+
+#: data/gl-eventviewlist.ui:35
+msgid "Select journal field and timestamp range filtering options"
+msgstr "Žurnal meýdançasyny we wagt aralygy süzgüç opsiýalaryny saýlaň"
+
+#: data/gl-searchpopover.ui:27
+msgid "Select a Journal Field to filter the Logs according to it"
+msgstr "Žurnallary süzmek üçin žurnal meýdançasyny saýlaň"
+
+#: data/gl-searchpopover.ui:34 data/gl-searchpopover.ui:843
+msgid "All Available Fields"
+msgstr "Ähli elýeterli meýdançalar"
+
+#: data/gl-searchpopover.ui:66 data/gl-searchpopover.ui:220
+msgid "Parameters"
+msgstr "Parametrler"
+
+#: data/gl-searchpopover.ui:101
+msgid "What"
+msgstr "Näme"
+
+#: data/gl-searchpopover.ui:117
+msgid "Select Journal Field…"
+msgstr "Žurnal meýdançasyny saýla…"
+
+#: data/gl-searchpopover.ui:140
+msgid "When"
+msgstr "Haçan"
+
+#: data/gl-searchpopover.ui:156
+msgid "Show Logs from…"
+msgstr "Žurnallary görkez…"
+
+#: data/gl-searchpopover.ui:181
+msgid "Select Timestamp Range of the Log Entries to be shown"
+msgstr "Görkeziljek žurnal ýazgylarynyň wagt aralygyny saýlaň"
+
+#: data/gl-searchpopover.ui:188 data/gl-searchpopover.ui:906
+#: src/gl-searchpopover.c:1306
+msgid "Current Boot"
+msgstr "Häzirki ýükleniş"
+
+#: data/gl-searchpopover.ui:255
+msgid "Search Type"
+msgstr "Gözleg görnüşi"
+
+#: data/gl-searchpopover.ui:266
+msgid "Substring"
+msgstr "Bölek setir"
+
+#: data/gl-searchpopover.ui:268
+msgid "Match in any part of the string"
+msgstr "Setiriň islendik ýerinde gabat gelýär"
+
+#: data/gl-searchpopover.ui:275
+msgid "Exact"
+msgstr "Takyk"
+
+#: data/gl-searchpopover.ui:277
+msgid "Match complete string only"
+msgstr "Diňe doly setir gabat gelýär"
+
+#: data/gl-searchpopover.ui:319
+msgid "Back"
+msgstr "Yza"
+
+#: data/gl-searchpopover.ui:337
+msgid "Show Logs Starting From…"
+msgstr "Žurnallary şu wagtdan görkez…"
+
+#: data/gl-searchpopover.ui:358
+msgid "Select a start date"
+msgstr "Başlangyç senäni saýlaň"
+
+#: data/gl-searchpopover.ui:365 src/gl-searchpopover.c:503
+msgid "Select Start Date…"
+msgstr "Başlangyç senäni saýla…"
+
+#: data/gl-searchpopover.ui:384 data/gl-searchpopover.ui:626
+msgid "22 January 2016 or 1/22/2016"
+msgstr "22 ýanwar 2016 ýa-da 22.01.2016"
+
+#: data/gl-searchpopover.ui:423
+msgid "Select start time"
+msgstr "Başlangyç wagty saýlaň"
+
+#: data/gl-searchpopover.ui:430 src/gl-searchpopover.c:504
+msgid "Select Start Time…"
+msgstr "Başlangyç wagty saýla…"
+
+#: data/gl-searchpopover.ui:454 data/gl-searchpopover.ui:699
+msgid "Hr"
+msgstr "Sag"
+
+#: data/gl-searchpopover.ui:480 data/gl-searchpopover.ui:729
+msgid "Min"
+msgstr "Min"
+
+#: data/gl-searchpopover.ui:510 data/gl-searchpopover.ui:759
+msgid "Sec"
+msgstr "Sek"
+
+#: data/gl-searchpopover.ui:540 data/gl-searchpopover.ui:789
+msgid "AM/PM"
+msgstr "G.Ö./G.S."
+
+#: data/gl-searchpopover.ui:579
+msgid "Until…"
+msgstr "Çenli…"
+
+#: data/gl-searchpopover.ui:600
+msgid "Select an end date"
+msgstr "Gutaryş senesini saýlaň"
+
+#: data/gl-searchpopover.ui:607 src/gl-searchpopover.c:521
+msgid "Select End Date…"
+msgstr "Gutaryş senesini saýla…"
+
+#: data/gl-searchpopover.ui:668
+msgid "Select end time"
+msgstr "Gutaryş wagtyny saýlaň"
+
+#: data/gl-searchpopover.ui:675 src/gl-searchpopover.c:522
+msgid "Select End Time…"
+msgstr "Gutaryş wagtyny saýla…"
+
+#: data/gl-searchpopover.ui:852
+msgid "PID"
+msgstr "PID"
+
+#: data/gl-searchpopover.ui:857
+msgid "UID"
+msgstr "UID"
+
+#: data/gl-searchpopover.ui:862
+msgid "GID"
+msgstr "GID"
+
+#: data/gl-searchpopover.ui:872
+msgid "Process Name"
+msgstr "Prosesiň ady"
+
+#: data/gl-searchpopover.ui:877
+msgid "Systemd Unit"
+msgstr "Systemd bölümi"
+
+#: data/gl-searchpopover.ui:892
+msgid "Executable Path"
+msgstr "Ýerine ýetiriji faýlyň ýoly"
+
+#: data/gl-searchpopover.ui:911
+msgid "Previous Boot"
+msgstr "Öňki ýükleniş"
+
+#: data/gl-searchpopover.ui:920
+msgid "Today"
+msgstr "Şu gün"
+
+#: data/gl-searchpopover.ui:925
+msgid "Yesterday"
+msgstr "Düýn"
+
+#: data/gl-searchpopover.ui:930
+msgid "Last 3 days"
+msgstr "Soňky 3 gün"
+
+#: data/gl-searchpopover.ui:939
+msgid "Entire Journal"
+msgstr "Tutuş žurnal"
+
+#: data/gl-searchpopover.ui:948
+msgid "Set Custom Range…"
+msgstr "Ýörite aralyk belle…"
+
+#: data/gl-window.ui:30
+msgid "Help"
+msgstr "Kömek"
+
+#: data/gl-window.ui:37
+msgid "Ignore"
+msgstr "Äsgerme"
+
+#: data/help-overlay.ui:8
+msgctxt "shortcut window"
+msgid "General"
+msgstr "Umumy"
+
+#: data/help-overlay.ui:12
+msgctxt "shortcut window"
+msgid "Open a new window"
+msgstr "Täze penjire aç"
+
+#: data/help-overlay.ui:18
+msgctxt "shortcut window"
+msgid "Close a window"
+msgstr "Penjiräni ýap"
+
+#: data/help-overlay.ui:24
+msgctxt "shortcut window"
+msgid "Show help"
+msgstr "Kömegi görkez"
+
+#: data/help-overlay.ui:30
+msgctxt "shortcut window"
+msgid "Keyboard shortcuts"
+msgstr "Klawiatura gysga ýollary"
+
+#: data/help-overlay.ui:37
+msgctxt "shortcut window"
+msgid "Application"
+msgstr "Programma"
+
+#: data/help-overlay.ui:41
+msgctxt "shortcut window"
+msgid "Find"
+msgstr "Tap"
+
+#: data/help-overlay.ui:47
+msgctxt "shortcut window"
+msgid "Export logs to a file"
+msgstr "Žurnallary faýla eksport et"
+
+#: data/org.gnome.Logs.appdata.xml.in:7 data/org.gnome.Logs.desktop.in:3
+#: src/gl-application.c:132 src/gl-eventtoolbar.c:143
+msgid "Logs"
+msgstr "Žurnallar"
+
+#: data/org.gnome.Logs.appdata.xml.in:8 data/org.gnome.Logs.desktop.in:5
+msgid "View detailed event logs for the system"
+msgstr "Ulgamyň jikme-jik waka žurnallaryny gör"
+
+#: data/org.gnome.Logs.appdata.xml.in:10
+msgid ""
+"Logs shows events from the systemd journal, and sorts them into categories, "
+"such as hardware and applications."
+msgstr ""
+"Žurnallar systemd žurnalyndaky wakalary görkezýär we olary enjamlar, "
+"programmalar ýaly toparlara bölýär."
+
+#: data/org.gnome.Logs.appdata.xml.in:12
+msgid ""
+"Using Logs you can search your logs by typing a search term, and view "
+"detailed information about each event by clicking on it."
+msgstr ""
+"Žurnallar bilen gözleg sözüni ýazyp žurnallarda gözläp, her waka basyp, onuň"
+" jikme-jik maglumatyny görüp bilersiňiz."
+
+#: data/org.gnome.Logs.appdata.xml.in:54 src/gl-application.c:134
+msgid "The GNOME Project"
+msgstr "GNOME taslamasy"
+
+#: data/org.gnome.Logs.desktop.in:4
+msgid "Log Viewer"
+msgstr "Žurnal görüji"
+
+#: data/org.gnome.Logs.desktop.in:7
+msgid "log;journal;debug;error;"
+msgstr "žurnal;journal;sazlamak;ýalňyşlyk;"
+
+#: data/org.gnome.Logs.gschema.xml:5
+msgid "Ignore warning"
+msgstr "Duýduryşy äsgerme"
+
+#: data/org.gnome.Logs.gschema.xml:6
+msgid ""
+"Whether to ignore the warning that says you don’t have sufficient permission"
+" to view logs. If ignored, the warning won’t show up again."
+msgstr ""
+"Žurnallary görmek üçin ýeterlik rugsadyňyzyň ýokdugy baradaky duýduryşy "
+"äsgermelimi. Äsgerilse, duýduryş indi görkezilmez."
+
+#: data/org.gnome.Logs.gschema.xml:10
+msgid "How to sort list rows in the event view list"
+msgstr "Waka görnüşi sanawynda setirleri nähili tertiplemeli"
+
+#: data/org.gnome.Logs.gschema.xml:11
+msgid "Sort list rows in ascending or descending order for the selected type"
+msgstr ""
+"Saýlanan görnüş üçin setirleri artýan ýa-da kemelýän tertipde tertiple"
+
+#: src/gl-application.c:82 src/gl-window.c:285
+msgid "Failed To Open Help"
+msgstr "Kömegi açyp bolmady"
+
+#: src/gl-application.c:85 src/gl-window.c:288
+#, c-format
+msgid "Failed to open the given help URI: %s"
+msgstr "Berlen kömek URI-sini açyp bolmady: %s"
+
+#: src/gl-application.c:88 src/gl-window.c:175 src/gl-window.c:291
+msgid "_Close"
+msgstr "_Ýap"
+
+#: src/gl-application.c:137
+msgid "translator-credits"
+msgstr "AIOS terjime topary"
+
+#: src/gl-application.c:270
+msgid "Print version information and exit"
+msgstr "Wersiýa maglumatyny görkez we çyk"
+
+#: src/gl-eventtoolbar.c:134
+msgid "Boot"
+msgstr "Ýükleniş"
+
+#: src/gl-eventviewlist.c:431
+msgid "No Results"
+msgstr "Netije ýok"
+
+#: src/gl-eventviewrow.c:228
+msgid "Other"
+msgstr "Başga"
+
+#: src/gl-searchpopover.c:687
+#, c-format
+msgid "From %s"
+msgstr "%s-dan"
+
+#: src/gl-searchpopover.c:700
+#, c-format
+msgid "Until %s"
+msgstr "%s çenli"
+
+#: src/gl-searchpopover.c:734 src/gl-searchpopover.c:1102
+msgid "%e %B %Y"
+msgstr "%e %B %Y"
+
+#: src/gl-searchpopover.c:873
+#, c-format
+msgid "AM"
+msgstr "G.Ö."
+
+#: src/gl-searchpopover.c:877
+#, c-format
+msgid "PM"
+msgstr "G.S."
+
+#: src/gl-searchpopover.c:985 src/gl-searchpopover.c:1225
+msgid "%I:%M:%S %p"
+msgstr "%I:%M:%S %p"
+
+#: src/gl-searchpopover.c:992 src/gl-searchpopover.c:1232
+msgid "%T"
+msgstr "%T"
+
+#: src/gl-util.c:126
+msgid "%l:%M:%S %p"
+msgstr "%l:%M:%S %p"
+
+#: src/gl-util.c:133
+msgid "%l:%M %p"
+msgstr "%l:%M %p"
+
+#: src/gl-util.c:144
+msgid "%b %e %l:%M:%S %p"
+msgstr "%b %e %l:%M:%S %p"
+
+#: src/gl-util.c:152
+msgid "%b %e %l:%M %p"
+msgstr "%b %e %l:%M %p"
+
+#: src/gl-util.c:163
+msgid "%b %e %Y %l:%M:%S %p"
+msgstr "%b %e %Y %l:%M:%S %p"
+
+#: src/gl-util.c:172
+msgid "%b %e %Y %l:%M %p"
+msgstr "%b %e %Y %l:%M %p"
+
+#: src/gl-util.c:189
+msgid "%H:%M:%S"
+msgstr "%H:%M:%S"
+
+#: src/gl-util.c:196
+msgid "%H:%M"
+msgstr "%H:%M"
+
+#: src/gl-util.c:206
+msgid "%b %e %H:%M:%S"
+msgstr "%e %b %H:%M:%S"
+
+#: src/gl-util.c:214
+msgid "%b %e %H:%M"
+msgstr "%e %b %H:%M"
+
+#: src/gl-util.c:225
+msgid "%b %e %Y %H:%M:%S"
+msgstr "%e %b %Y %H:%M:%S"
+
+#: src/gl-util.c:233
+msgid "%b %e %Y %H:%M"
+msgstr "%e %b %Y %H:%M"
+
+#: src/gl-util.c:297
+#, c-format
+msgid "%s – %s"
+msgstr "%s – %s"
+
+#: src/gl-window.c:172
+msgid "Export Failed"
+msgstr "Eksport şowsuz boldy"
+
+#: src/gl-window.c:173
+msgid "Unable to export log messages to a file"
+msgstr "Žurnal habarlaryny faýla eksport edip bolmaýar"
+
+#: src/gl-window.c:194
+msgid "log messages"
+msgstr "žurnal habarlary"
+
+#: src/gl-window.c:471 src/gl-window.c:488
+msgid "Unable to read system logs"
+msgstr "Ulgam žurnallaryny okap bolmaýar"
+
+#: src/gl-window.c:478
+msgid "Unable to read user logs"
+msgstr "Ulanyjy žurnallaryny okap bolmaýar"
+
+#: src/gl-window.c:496
+msgid "No logs available"
+msgstr "Žurnal ýok"

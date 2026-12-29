@@ -1,0 +1,8 @@
+# Fonts: AIOS ships IBM Plex itself (aios-branding); these cover every other script and emoji
+fonts-noto-core
+fonts-noto-ui-core
+fonts-noto-mono
+fonts-noto-color-emoji
+fonts-hosny-amiri
+fonts-dejavu-core
+fonts-liberation

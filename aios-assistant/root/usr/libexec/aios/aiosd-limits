@@ -1,0 +1,14 @@
+#!/bin/sh
+# Runs as root before aiosd starts: sets the AI memory ceiling by installed RAM, unless the
+# owner set one in Settings (/etc/aios/assistant-memory). 8 GB machines get 3.5 GB, so the
+# desktop keeps at least 4 GB; 12 GB and more can hold the larger model.
+set -e
+if [ -r /etc/aios/assistant-memory ]; then
+    max=$(tr -dc '0-9MG' < /etc/aios/assistant-memory)
+else
+    kb=$(awk '/^MemTotal:/{print $2}' /proc/meminfo)
+    if [ "$kb" -ge 15000000 ]; then max=8G
+    elif [ "$kb" -ge 11000000 ]; then max=6G
+    else max=3584M; fi
+fi
+[ -n "$max" ] && systemctl set-property --runtime aiosd.service MemoryMax="$max" || true

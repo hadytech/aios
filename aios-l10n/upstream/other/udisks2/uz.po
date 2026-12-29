@@ -1,0 +1,3318 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: udisks 2.9.0\n"
+"Report-Msgid-Bugs-To: https://github.com/storaged-project/udisks/issues/\n"
+"POT-Creation-Date: 2026-08-21 11:16+0000\n"
+"PO-Revision-Date: 2026-08-26 08:00+0300\n"
+"Last-Translator: AIOS translation team\n"
+"Language-Team: Uzbek (AIOS)\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: AIOS translation (AI-made, review by a native speaker before submitting)\n"
+
+#: data/org.freedesktop.UDisks2.policy.in:16
+msgid "Mount a filesystem"
+msgstr "Fayl tizimini ulash"
+
+#: data/org.freedesktop.UDisks2.policy.in:17
+#: data/org.freedesktop.UDisks2.policy.in:28
+#: data/org.freedesktop.UDisks2.policy.in:39
+#: data/org.freedesktop.UDisks2.policy.in:50
+msgid "Authentication is required to mount the filesystem"
+msgstr "Fayl tizimini ulash uchun autentifikatsiya talab qilinadi"
+
+#: data/org.freedesktop.UDisks2.policy.in:27
+msgid "Mount a filesystem on a system device"
+msgstr "Tizim qurilmasidagi fayl tizimini ulash"
+
+#: data/org.freedesktop.UDisks2.policy.in:38
+msgid "Mount a filesystem from a device plugged into another seat"
+msgstr "Boshqa oʻrindiqqa ulangan qurilmadagi fayl tizimini ulash"
+
+#: data/org.freedesktop.UDisks2.policy.in:49
+msgid "Mount a filesystem on behalf of another user"
+msgstr "Boshqa foydalanuvchi nomidan fayl tizimini ulash"
+
+#: data/org.freedesktop.UDisks2.policy.in:60
+msgid ""
+"Mount/unmount filesystems defined in the fstab file with the x-udisks-auth "
+"option"
+msgstr ""
+"fstab faylida x-udisks-auth varianti bilan belgilangan fayl tizimlarini "
+"ulash/uzish"
+
+#: data/org.freedesktop.UDisks2.policy.in:61
+msgid "Authentication is required to mount/unmount the filesystem"
+msgstr "Fayl tizimini ulash/uzish uchun autentifikatsiya talab qilinadi"
+
+#: data/org.freedesktop.UDisks2.policy.in:74
+msgid "Unmount a device mounted by another user"
+msgstr "Boshqa foydalanuvchi ulagan qurilmani uzish"
+
+#: data/org.freedesktop.UDisks2.policy.in:75
+msgid ""
+"Authentication is required to unmount a filesystem mounted by another user"
+msgstr ""
+"Boshqa foydalanuvchi ulagan fayl tizimini uzish uchun autentifikatsiya talab"
+" qilinadi"
+
+#: data/org.freedesktop.UDisks2.policy.in:87
+msgid "Take ownership of a filesystem"
+msgstr "Fayl tizimiga egalik qilish"
+
+#: data/org.freedesktop.UDisks2.policy.in:88
+msgid "Authentication is required to take ownership of a filesystem."
+msgstr "Fayl tizimiga egalik qilish uchun autentifikatsiya talab qilinadi."
+
+#: data/org.freedesktop.UDisks2.policy.in:100
+msgid "Unlock an encrypted device"
+msgstr "Shifrlangan qurilmani ochish"
+
+#: data/org.freedesktop.UDisks2.policy.in:101
+#: data/org.freedesktop.UDisks2.policy.in:112
+#: data/org.freedesktop.UDisks2.policy.in:123
+#: data/org.freedesktop.UDisks2.policy.in:134
+msgid "Authentication is required to unlock an encrypted device"
+msgstr "Shifrlangan qurilmani ochish uchun autentifikatsiya talab qilinadi"
+
+#: data/org.freedesktop.UDisks2.policy.in:111
+msgid "Unlock an encrypted system device"
+msgstr "Shifrlangan tizim qurilmasini ochish"
+
+#: data/org.freedesktop.UDisks2.policy.in:122
+msgid "Unlock an encrypted device plugged into another seat"
+msgstr "Boshqa oʻrindiqqa ulangan shifrlangan qurilmani ochish"
+
+#: data/org.freedesktop.UDisks2.policy.in:133
+msgid ""
+"Unlock an encrypted device specified in the crypttab file with the x-udisks-"
+"auth option"
+msgstr ""
+"crypttab faylida x-udisks-auth varianti bilan koʻrsatilgan shifrlangan "
+"qurilmani ochish"
+
+#: data/org.freedesktop.UDisks2.policy.in:147
+msgid "Lock an encrypted device unlocked by another user"
+msgstr "Boshqa foydalanuvchi ochgan shifrlangan qurilmani qulflash"
+
+#: data/org.freedesktop.UDisks2.policy.in:148
+msgid ""
+"Authentication is required to lock an encrypted device unlocked by another "
+"user"
+msgstr ""
+"Boshqa foydalanuvchi ochgan shifrlangan qurilmani qulflash uchun "
+"autentifikatsiya talab qilinadi"
+
+#: data/org.freedesktop.UDisks2.policy.in:160
+#: data/org.freedesktop.UDisks2.policy.in:171
+msgid "Change passphrase for an encrypted device"
+msgstr "Shifrlangan qurilma parolini oʻzgartirish"
+
+#: data/org.freedesktop.UDisks2.policy.in:161
+#: data/org.freedesktop.UDisks2.policy.in:172
+msgid ""
+"Authentication is required to change the passphrase for an encrypted device"
+msgstr ""
+"Shifrlangan qurilma parolini oʻzgartirish uchun autentifikatsiya talab "
+"qilinadi"
+
+#: data/org.freedesktop.UDisks2.policy.in:184
+msgid "Manage loop devices"
+msgstr "Loop qurilmalarni boshqarish"
+
+#: data/org.freedesktop.UDisks2.policy.in:185 src/udiskslinuxmanager.c:379
+msgid "Authentication is required to set up a loop device"
+msgstr "Loop qurilmani sozlash uchun autentifikatsiya talab qilinadi"
+
+#: data/org.freedesktop.UDisks2.policy.in:198
+msgid "Delete loop devices"
+msgstr "Loop qurilmalarni oʻchirish"
+
+#: data/org.freedesktop.UDisks2.policy.in:199
+msgid ""
+"Authentication is required to delete a loop device set up by another user"
+msgstr ""
+"Boshqa foydalanuvchi sozlagan loop qurilmani oʻchirish uchun "
+"autentifikatsiya talab qilinadi"
+
+#: data/org.freedesktop.UDisks2.policy.in:208
+msgid "Modify loop devices"
+msgstr "Loop qurilmalarni oʻzgartirish"
+
+#: data/org.freedesktop.UDisks2.policy.in:209
+msgid ""
+"Authentication is required to modify a loop device set up by another user"
+msgstr ""
+"Boshqa foydalanuvchi sozlagan loop qurilmani oʻzgartirish uchun "
+"autentifikatsiya talab qilinadi"
+
+#: data/org.freedesktop.UDisks2.policy.in:221
+msgid "Manage swapspace"
+msgstr "Almashinuv maydonini boshqarish"
+
+#: data/org.freedesktop.UDisks2.policy.in:222
+msgid "Authentication is required to manage swapspace"
+msgstr "Almashinuv maydonini boshqarish uchun autentifikatsiya talab qilinadi"
+
+#: data/org.freedesktop.UDisks2.policy.in:234
+msgid "Manage RAID arrays"
+msgstr "RAID massivlarini boshqarish"
+
+#: data/org.freedesktop.UDisks2.policy.in:235
+msgid "Authentication is required to manage RAID arrays"
+msgstr "RAID massivlarini boshqarish uchun autentifikatsiya talab qilinadi"
+
+#: data/org.freedesktop.UDisks2.policy.in:247
+msgid "Power off drive"
+msgstr "Diskni oʻchirish"
+
+#: data/org.freedesktop.UDisks2.policy.in:248
+#: data/org.freedesktop.UDisks2.policy.in:259
+msgid "Authentication is required to power off a drive"
+msgstr "Diskni oʻchirish uchun autentifikatsiya talab qilinadi"
+
+#: data/org.freedesktop.UDisks2.policy.in:258
+msgid "Power off a system drive"
+msgstr "Tizim diskini oʻchirish"
+
+#: data/org.freedesktop.UDisks2.policy.in:269
+msgid "Power off a drive attached to another seat"
+msgstr "Boshqa oʻrindiqqa ulangan diskni oʻchirish"
+
+#: data/org.freedesktop.UDisks2.policy.in:270
+msgid ""
+"Authentication is required to power off a drive plugged into another seat"
+msgstr ""
+"Boshqa oʻrindiqqa ulangan diskni oʻchirish uchun autentifikatsiya talab "
+"qilinadi"
+
+#: data/org.freedesktop.UDisks2.policy.in:282
+msgid "Eject media"
+msgstr "Tashuvchini chiqarish"
+
+#: data/org.freedesktop.UDisks2.policy.in:283
+#: data/org.freedesktop.UDisks2.policy.in:294
+msgid "Authentication is required to eject media"
+msgstr "Tashuvchini chiqarish uchun autentifikatsiya talab qilinadi"
+
+#: data/org.freedesktop.UDisks2.policy.in:293
+msgid "Eject media from a system drive"
+msgstr "Tizim diskidan tashuvchini chiqarish"
+
+#: data/org.freedesktop.UDisks2.policy.in:304
+msgid "Eject media from a drive attached to another seat"
+msgstr "Boshqa oʻrindiqqa ulangan diskdan tashuvchini chiqarish"
+
+#: data/org.freedesktop.UDisks2.policy.in:305
+msgid ""
+"Authentication is required to eject media from a drive plugged into another "
+"seat"
+msgstr ""
+"Boshqa oʻrindiqqa ulangan diskdan tashuvchini chiqarish uchun "
+"autentifikatsiya talab qilinadi"
+
+#: data/org.freedesktop.UDisks2.policy.in:317
+#: data/org.freedesktop.UDisks2.policy.in:339
+msgid "Modify a device"
+msgstr "Qurilmani oʻzgartirish"
+
+#: data/org.freedesktop.UDisks2.policy.in:318
+#: data/org.freedesktop.UDisks2.policy.in:329
+msgid "Authentication is required to modify a device"
+msgstr "Qurilmani oʻzgartirish uchun autentifikatsiya talab qilinadi"
+
+#: data/org.freedesktop.UDisks2.policy.in:328
+msgid "Modify a system device"
+msgstr "Tizim qurilmasini oʻzgartirish"
+
+#: data/org.freedesktop.UDisks2.policy.in:340
+msgid ""
+"Authentication is required to modify a device plugged into another seat"
+msgstr ""
+"Boshqa oʻrindiqqa ulangan qurilmani oʻzgartirish uchun autentifikatsiya "
+"talab qilinadi"
+
+#: data/org.freedesktop.UDisks2.policy.in:350
+msgid "Rescan a device"
+msgstr "Qurilmani qayta skanerlash"
+
+#: data/org.freedesktop.UDisks2.policy.in:351
+msgid "Authentication is required to rescan a device"
+msgstr "Qurilmani qayta skanerlash uchun autentifikatsiya talab qilinadi"
+
+#: data/org.freedesktop.UDisks2.policy.in:363
+msgid "Open a device"
+msgstr "Qurilmani ochish"
+
+#: data/org.freedesktop.UDisks2.policy.in:364
+#: data/org.freedesktop.UDisks2.policy.in:374
+msgid "Authentication is required to open a device"
+msgstr "Qurilmani ochish uchun autentifikatsiya talab qilinadi"
+
+#: data/org.freedesktop.UDisks2.policy.in:373
+msgid "Open a system device"
+msgstr "Tizim qurilmasini ochish"
+
+#: data/org.freedesktop.UDisks2.policy.in:393
+#: data/org.freedesktop.UDisks2.policy.in:404
+msgid "Modify system-wide configuration"
+msgstr "Tizim boʻylab sozlamani oʻzgartirish"
+
+#: data/org.freedesktop.UDisks2.policy.in:394
+msgid "Authentication is required to modify system-wide configuration"
+msgstr ""
+"Tizim boʻylab sozlamani oʻzgartirish uchun autentifikatsiya talab qilinadi"
+
+#: data/org.freedesktop.UDisks2.policy.in:405
+msgid ""
+"Authentication is required to retrieve secrets from system-wide "
+"configuration"
+msgstr ""
+"Tizim boʻylab sozlamadan maxfiy maʼlumotlarni olish uchun autentifikatsiya "
+"talab qilinadi"
+
+#: data/org.freedesktop.UDisks2.policy.in:417
+msgid "Modify drive settings"
+msgstr "Disk sozlamalarini oʻzgartirish"
+
+#: data/org.freedesktop.UDisks2.policy.in:418
+msgid "Authentication is required to modify drive settings"
+msgstr "Disk sozlamalarini oʻzgartirish uchun autentifikatsiya talab qilinadi"
+
+#: data/org.freedesktop.UDisks2.policy.in:431
+#: data/org.freedesktop.UDisks2.policy.in:539
+msgid "Update SMART data"
+msgstr "SMART maʼlumotlarini yangilash"
+
+#: data/org.freedesktop.UDisks2.policy.in:432
+#: data/org.freedesktop.UDisks2.policy.in:540
+msgid "Authentication is required to update SMART data"
+msgstr "SMART maʼlumotlarini yangilash uchun autentifikatsiya talab qilinadi"
+
+#: data/org.freedesktop.UDisks2.policy.in:442
+msgid "Set SMART data from blob"
+msgstr "SMART maʼlumotlarini blobdan oʻrnatish"
+
+#: data/org.freedesktop.UDisks2.policy.in:443
+msgid "Authentication is required to set SMART data from blob"
+msgstr ""
+"SMART maʼlumotlarini blobdan oʻrnatish uchun autentifikatsiya talab qilinadi"
+
+#: data/org.freedesktop.UDisks2.policy.in:453
+msgid "Run SMART self-test"
+msgstr "SMART oʻz-oʻzini sinovini ishga tushirish"
+
+#: data/org.freedesktop.UDisks2.policy.in:454
+msgid "Authentication is required to run a SMART self-test"
+msgstr ""
+"SMART oʻz-oʻzini sinovini ishga tushirish uchun autentifikatsiya talab "
+"qilinadi"
+
+#: data/org.freedesktop.UDisks2.policy.in:464
+msgid "Enable/Disable SMART"
+msgstr "SMART ni yoqish/oʻchirish"
+
+#: data/org.freedesktop.UDisks2.policy.in:465
+msgid "Authentication is required to enable/disable SMART"
+msgstr "SMART ni yoqish/oʻchirish uchun autentifikatsiya talab qilinadi"
+
+#: data/org.freedesktop.UDisks2.policy.in:478
+msgid "Check power state"
+msgstr "Quvvat holatini tekshirish"
+
+#: data/org.freedesktop.UDisks2.policy.in:479
+msgid "Authentication is required to check the power state"
+msgstr "Quvvat holatini tekshirish uchun autentifikatsiya talab qilinadi"
+
+#: data/org.freedesktop.UDisks2.policy.in:489
+msgid "Send standby command"
+msgstr "Kutish buyrugʻini yuborish"
+
+#: data/org.freedesktop.UDisks2.policy.in:490
+#: data/org.freedesktop.UDisks2.policy.in:501
+#: data/org.freedesktop.UDisks2.policy.in:512
+msgid "Authentication is required to put a drive into standby mode"
+msgstr ""
+"Diskni kutish rejimiga oʻtkazish uchun autentifikatsiya talab qilinadi"
+
+#: data/org.freedesktop.UDisks2.policy.in:500
+msgid "Send standby command to a system drive"
+msgstr "Tizim diskiga kutish buyrugʻini yuborish"
+
+#: data/org.freedesktop.UDisks2.policy.in:511
+msgid "Send standby command to drive on other seat"
+msgstr "Boshqa oʻrindiqdagi diskka kutish buyrugʻini yuborish"
+
+#: data/org.freedesktop.UDisks2.policy.in:525
+msgid "Securely erase a hard disk"
+msgstr "Qattiq diskni xavfsiz tozalash"
+
+#: data/org.freedesktop.UDisks2.policy.in:526
+msgid "Authentication is required to securely erase a hard disk"
+msgstr "Qattiq diskni xavfsiz tozalash uchun autentifikatsiya talab qilinadi"
+
+#: data/org.freedesktop.UDisks2.policy.in:550
+msgid "Run device self-test"
+msgstr "Qurilmaning oʻz-oʻzini sinovini ishga tushirish"
+
+#: data/org.freedesktop.UDisks2.policy.in:551
+msgid "Authentication is required to run a device self-test"
+msgstr ""
+"Qurilmaning oʻz-oʻzini sinovini ishga tushirish uchun autentifikatsiya talab"
+" qilinadi"
+
+#: data/org.freedesktop.UDisks2.policy.in:561
+msgid "Start the sanitize operation"
+msgstr "Tozalash amalini boshlash"
+
+#: data/org.freedesktop.UDisks2.policy.in:562
+msgid "Authentication is required to perform a sanitize operation"
+msgstr "Tozalash amalini bajarish uchun autentifikatsiya talab qilinadi"
+
+#: data/org.freedesktop.UDisks2.policy.in:572
+msgid "Format a namespace"
+msgstr "Nomlar fazosini formatlash"
+
+#: data/org.freedesktop.UDisks2.policy.in:573
+msgid "Authentication is required to format a namespace"
+msgstr "Nomlar fazosini formatlash uchun autentifikatsiya talab qilinadi"
+
+#: data/org.freedesktop.UDisks2.policy.in:583
+msgid "NVMeoF connection"
+msgstr "NVMeoF ulanishi"
+
+#: data/org.freedesktop.UDisks2.policy.in:584 src/udiskslinuxmanagernvme.c:501
+msgid ""
+"Authentication is required to connect to an NVMe over Fabrics controller"
+msgstr ""
+"NVMe over Fabrics kontrolleriga ulanish uchun autentifikatsiya talab "
+"qilinadi"
+
+#: data/org.freedesktop.UDisks2.policy.in:593
+msgid "Disconnect a NVMeoF controller"
+msgstr "NVMeoF kontrollerini uzish"
+
+#: data/org.freedesktop.UDisks2.policy.in:594
+msgid ""
+"Authentication is required to disconnect a NVMe over Fabrics controller"
+msgstr ""
+"NVMe over Fabrics kontrollerini uzish uchun autentifikatsiya talab qilinadi"
+
+#: data/org.freedesktop.UDisks2.policy.in:604
+msgid "Set a NVMe Host NQN/ID"
+msgstr "NVMe Host NQN/ID ni oʻrnatish"
+
+#: data/org.freedesktop.UDisks2.policy.in:605
+msgid "Authentication is required to set NVMe Host NQN or Host ID"
+msgstr ""
+"NVMe Host NQN yoki Host ID ni oʻrnatish uchun autentifikatsiya talab "
+"qilinadi"
+
+#: data/org.freedesktop.UDisks2.policy.in:618
+msgid "Cancel job"
+msgstr "Vazifani bekor qilish"
+
+#: data/org.freedesktop.UDisks2.policy.in:619 src/udisksbasejob.c:404
+msgid "Authentication is required to cancel a job"
+msgstr "Vazifani bekor qilish uchun autentifikatsiya talab qilinadi"
+
+#: data/org.freedesktop.UDisks2.policy.in:629
+msgid "Cancel job started by another user"
+msgstr "Boshqa foydalanuvchi boshlagan vazifani bekor qilish"
+
+#: data/org.freedesktop.UDisks2.policy.in:630
+msgid "Authentication is required to cancel a job started by another user"
+msgstr ""
+"Boshqa foydalanuvchi boshlagan vazifani bekor qilish uchun autentifikatsiya "
+"talab qilinadi"
+
+#: modules/btrfs/data/org.freedesktop.UDisks2.btrfs.policy.in:16
+msgid "Manage BTRFS"
+msgstr "BTRFS ni boshqarish"
+
+#: modules/btrfs/data/org.freedesktop.UDisks2.btrfs.policy.in:17
+msgid "Authentication is required to manage BTRFS"
+msgstr "BTRFS ni boshqarish uchun autentifikatsiya talab qilinadi"
+
+#: modules/btrfs/udiskslinuxfilesystembtrfs.c:351
+msgid "Authentication is required to change label for BTRFS volume"
+msgstr ""
+"BTRFS tomi yorligʻini oʻzgartirish uchun autentifikatsiya talab qilinadi"
+
+#: modules/btrfs/udiskslinuxfilesystembtrfs.c:480
+msgid "Authentication is required to add the device to the volume"
+msgstr "Qurilmani tomga qoʻshish uchun autentifikatsiya talab qilinadi"
+
+#: modules/btrfs/udiskslinuxfilesystembtrfs.c:577
+msgid ""
+"Authentication is required to add a new subvolume for the given BTRFS volume"
+msgstr ""
+"Berilgan BTRFS tomi uchun yangi kichik tom qoʻshish uchun autentifikatsiya "
+"talab qilinadi"
+
+#: modules/btrfs/udiskslinuxfilesystembtrfs.c:591
+msgid ""
+"Authentication is required to remove the subvolume for the given BTRFS "
+"volume"
+msgstr ""
+"Berilgan BTRFS tomining kichik tomini olib tashlash uchun autentifikatsiya "
+"talab qilinadi"
+
+#: modules/btrfs/udiskslinuxfilesystembtrfs.c:623
+msgid "Authentication is required to get BTRFS subvolumes"
+msgstr "BTRFS kichik tomlarini olish uchun autentifikatsiya talab qilinadi"
+
+#: modules/btrfs/udiskslinuxfilesystembtrfs.c:734
+msgid "Authentication is required to set the default BTRFS subvolume"
+msgstr ""
+"Standart BTRFS kichik tomini oʻrnatish uchun autentifikatsiya talab qilinadi"
+
+#: modules/btrfs/udiskslinuxfilesystembtrfs.c:793
+msgid "Authentication is required to create a new snapshot"
+msgstr "Yangi snapshot yaratish uchun autentifikatsiya talab qilinadi"
+
+#: modules/btrfs/udiskslinuxfilesystembtrfs.c:854
+msgid "Authentication is required to check and repair the volume"
+msgstr "Tomni tekshirish va tuzatish uchun autentifikatsiya talab qilinadi"
+
+#: modules/btrfs/udiskslinuxfilesystembtrfs.c:912
+msgid "Authentication is required to resize the volume"
+msgstr "Tom hajmini oʻzgartirish uchun autentifikatsiya talab qilinadi"
+
+#: modules/btrfs/udiskslinuxmanagerbtrfs.c:207
+msgid "Authentication is required to create a new volume"
+msgstr "Yangi tom yaratish uchun autentifikatsiya talab qilinadi"
+
+#: modules/iscsi/data/org.freedesktop.UDisks2.iscsi.policy.in:16
+msgid "Manage iSCSI"
+msgstr "iSCSI ni boshqarish"
+
+#: modules/iscsi/data/org.freedesktop.UDisks2.iscsi.policy.in:17
+msgid "Authentication is required to manage iSCSI"
+msgstr "ISCSI ni boshqarish uchun autentifikatsiya talab qilinadi"
+
+#: modules/iscsi/udiskslinuxiscsisession.c:136
+#: modules/iscsi/udiskslinuxmanageriscsiinitiator.c:690
+msgid "Authentication is required to perform iSCSI logout"
+msgstr "ISCSI dan chiqish uchun autentifikatsiya talab qilinadi"
+
+#: modules/iscsi/udiskslinuxiscsisession.c:160
+#: modules/iscsi/udiskslinuxmanageriscsiinitiator.c:708
+#, c-format
+msgid "Logout failed: %s"
+msgstr "Chiqish muvaffaqiyatsiz: %s"
+
+#: modules/iscsi/udiskslinuxmanageriscsiinitiator.c:364
+msgid "Authentication is required to change iSCSI initiator name"
+msgstr ""
+"ISCSI tashabbuskori nomini oʻzgartirish uchun autentifikatsiya talab "
+"qilinadi"
+
+#: modules/iscsi/udiskslinuxmanageriscsiinitiator.c:499
+msgid "Authentication is required to discover targets"
+msgstr "Nishonlarni aniqlash uchun autentifikatsiya talab qilinadi"
+
+#: modules/iscsi/udiskslinuxmanageriscsiinitiator.c:517
+#: modules/iscsi/udiskslinuxmanageriscsiinitiator.c:563
+#, c-format
+msgid "Discovery failed: %s"
+msgstr "Aniqlash muvaffaqiyatsiz: %s"
+
+#: modules/iscsi/udiskslinuxmanageriscsiinitiator.c:551
+msgid "Authentication is required to discover firmware targets"
+msgstr ""
+"Mikrodastur nishonlarini aniqlash uchun autentifikatsiya talab qilinadi"
+
+#: modules/iscsi/udiskslinuxmanageriscsiinitiator.c:602
+msgid "Authentication is required to perform iSCSI login"
+msgstr "ISCSI ga kirish uchun autentifikatsiya talab qilinadi"
+
+#: modules/iscsi/udiskslinuxmanageriscsiinitiator.c:620
+#, c-format
+msgid "Login failed: %s"
+msgstr "Kirish muvaffaqiyatsiz: %s"
+
+#: modules/lsm/data/org.freedesktop.UDisks2.lsm.policy.in:16
+msgid "Manage disk drive LED"
+msgstr "Disk LED chirogʻini boshqarish"
+
+#: modules/lsm/data/org.freedesktop.UDisks2.lsm.policy.in:17
+msgid "Authentication is required to manage disk drive LED"
+msgstr "Disk LED chirogʻini boshqarish uchun autentifikatsiya talab qilinadi"
+
+#: modules/lsm/lsm_linux_drive_local.c:278
+msgid "Authentication is required to change $(device.name) LED"
+msgstr ""
+"$(device.name) LED chirogʻini oʻzgartirish uchun autentifikatsiya talab "
+"qilinadi"
+
+#: modules/lvm2/data/org.freedesktop.UDisks2.lvm2.policy.in:16
+msgid "Manage LVM"
+msgstr "LVM ni boshqarish"
+
+#: modules/lvm2/data/org.freedesktop.UDisks2.lvm2.policy.in:17
+msgid "Authentication is required to manage LVM"
+msgstr "LVM ni boshqarish uchun autentifikatsiya talab qilinadi"
+
+#: modules/lvm2/udiskslinuxlogicalvolume.c:576
+msgid "Authentication is required to delete a logical volume"
+msgstr "Mantiqiy tomni oʻchirish uchun autentifikatsiya talab qilinadi"
+
+#: modules/lvm2/udiskslinuxlogicalvolume.c:657
+msgid "Authentication is required to repair a logical volume"
+msgstr "Mantiqiy tomni tuzatish uchun autentifikatsiya talab qilinadi"
+
+#: modules/lvm2/udiskslinuxlogicalvolume.c:761
+msgid "Authentication is required to rename a logical volume"
+msgstr ""
+"Mantiqiy tom nomini oʻzgartirish uchun autentifikatsiya talab qilinadi"
+
+#: modules/lvm2/udiskslinuxlogicalvolume.c:826
+msgid "Authentication is required to resize a logical volume"
+msgstr ""
+"Mantiqiy tom hajmini oʻzgartirish uchun autentifikatsiya talab qilinadi"
+
+#: modules/lvm2/udiskslinuxlogicalvolume.c:935
+msgid "Authentication is required to activate a logical volume"
+msgstr "Mantiqiy tomni faollashtirish uchun autentifikatsiya talab qilinadi"
+
+#: modules/lvm2/udiskslinuxlogicalvolume.c:1004
+msgid "Authentication is required to deactivate a logical volume"
+msgstr "Mantiqiy tomni oʻchirish uchun autentifikatsiya talab qilinadi"
+
+#: modules/lvm2/udiskslinuxlogicalvolume.c:1072
+msgid "Authentication is required to create a snapshot of a logical volume"
+msgstr ""
+"Mantiqiy tom snapshotini yaratish uchun autentifikatsiya talab qilinadi"
+
+#: modules/lvm2/udiskslinuxlogicalvolume.c:1134
+msgid "Authentication is required to convert logical volume to cache"
+msgstr ""
+"Mantiqiy tomni keshga aylantirish uchun autentifikatsiya talab qilinadi"
+
+#: modules/lvm2/udiskslinuxlogicalvolume.c:1186
+msgid "Authentication is required to split cache pool LV off of a cache LV"
+msgstr ""
+"Kesh pool LV ni kesh LV dan ajratish uchun autentifikatsiya talab qilinadi"
+
+#: modules/lvm2/udiskslinuxmanagerlvm2.c:259
+msgid "Authentication is required to create a volume group"
+msgstr "Tomlar guruhini yaratish uchun autentifikatsiya talab qilinadi"
+
+#: modules/lvm2/udiskslinuxvdovolume.c:249
+msgid ""
+"Authentication is required to set deduplication/compression on a VDO volume"
+msgstr ""
+"VDO tomida takrorlanishni yoʻqotish/siqishni oʻrnatish uchun "
+"autentifikatsiya talab qilinadi"
+
+#: modules/lvm2/udiskslinuxvdovolume.c:326
+msgid "Authentication is required to resize a VDO volume"
+msgstr "VDO tomi hajmini oʻzgartirish uchun autentifikatsiya talab qilinadi"
+
+#: modules/lvm2/udiskslinuxvolumegroup.c:321
+msgid "Authentication is required to delete a volume group"
+msgstr "Tomlar guruhini oʻchirish uchun autentifikatsiya talab qilinadi"
+
+#: modules/lvm2/udiskslinuxvolumegroup.c:453
+msgid "Authentication is required to rename a volume group"
+msgstr ""
+"Tomlar guruhi nomini oʻzgartirish uchun autentifikatsiya talab qilinadi"
+
+#: modules/lvm2/udiskslinuxvolumegroup.c:568
+msgid "Authentication is required to add a device to a volume group"
+msgstr ""
+"Tomlar guruhiga qurilma qoʻshish uchun autentifikatsiya talab qilinadi"
+
+#: modules/lvm2/udiskslinuxvolumegroup.c:669
+msgid "Authentication is required to remove a device from a volume group"
+msgstr ""
+"Tomlar guruhidan qurilmani olib tashlash uchun autentifikatsiya talab "
+"qilinadi"
+
+#: modules/lvm2/udiskslinuxvolumegroup.c:678
+msgid "Authentication is required to empty a device in a volume group"
+msgstr ""
+"Tomlar guruhidagi qurilmani boʻshatish uchun autentifikatsiya talab qilinadi"
+
+#: modules/lvm2/udiskslinuxvolumegroup.c:855
+msgid ""
+"Authentication is required to remove missing physical volumes from a volume "
+"group"
+msgstr ""
+"Tomlar guruhidan yoʻqolgan jismoniy tomlarni olib tashlash uchun "
+"autentifikatsiya talab qilinadi"
+
+#: modules/lvm2/udiskslinuxvolumegroup.c:978
+msgid "Authentication is required to create a logical volume"
+msgstr "Mantiqiy tom yaratish uchun autentifikatsiya talab qilinadi"
+
+#: modules/lvm2/udiskslinuxvolumegroup.c:984
+msgid "Authentication is required to create a thin volume"
+msgstr "Yupqa tom yaratish uchun autentifikatsiya talab qilinadi"
+
+#: modules/lvm2/udiskslinuxvolumegroup.c:990
+msgid "Authentication is required to create a thin pool volume"
+msgstr "Yupqa pool tomini yaratish uchun autentifikatsiya talab qilinadi"
+
+#: modules/lvm2/udiskslinuxvolumegroup.c:996
+msgid "Authentication is required to create a VDO volume"
+msgstr "VDO tomini yaratish uchun autentifikatsiya talab qilinadi"
+
+#: src/udisksdaemonutil.c:724
+#, c-format
+msgid "%s Possibly Encrypted"
+msgstr "%s, ehtimol shifrlangan"
+
+#: src/udisksdaemonutil.c:731
+#, c-format
+msgid "%s Encrypted"
+msgstr "%s shifrlangan"
+
+#: src/udisksdaemonutil.c:744
+#, c-format
+msgid "%s Volume"
+msgstr "%s tom"
+
+#: src/udiskslinuxblock.c:1299
+msgid "Authentication is required to read system-level secrets"
+msgstr ""
+"Tizim darajasidagi maxfiy maʼlumotlarni oʻqish uchun autentifikatsiya talab "
+"qilinadi"
+
+#: src/udiskslinuxblock.c:2039
+msgid "Authentication is required to add an entry to the /etc/fstab file"
+msgstr ""
+"/etc/fstab fayliga yozuv qoʻshish uchun autentifikatsiya talab qilinadi"
+
+#: src/udiskslinuxblock.c:2058
+msgid "Authentication is required to add an entry to the /etc/crypttab file"
+msgstr ""
+"/etc/crypttab fayliga yozuv qoʻshish uchun autentifikatsiya talab qilinadi"
+
+#: src/udiskslinuxblock.c:2119
+msgid "Authentication is required to remove an entry from /etc/fstab file"
+msgstr ""
+"/etc/fstab faylidan yozuvni olib tashlash uchun autentifikatsiya talab "
+"qilinadi"
+
+#: src/udiskslinuxblock.c:2138
+msgid ""
+"Authentication is required to remove an entry from the /etc/crypttab file"
+msgstr ""
+"/etc/crypttab faylidan yozuvni olib tashlash uchun autentifikatsiya talab "
+"qilinadi"
+
+#: src/udiskslinuxblock.c:2212
+msgid "Authentication is required to modify the /etc/fstab file"
+msgstr "/etc/fstab faylini oʻzgartirish uchun autentifikatsiya talab qilinadi"
+
+#: src/udiskslinuxblock.c:2231
+msgid "Authentication is required to modify the /etc/crypttab file"
+msgstr ""
+"/etc/crypttab faylini oʻzgartirish uchun autentifikatsiya talab qilinadi"
+
+#: src/udiskslinuxblock.c:2973 src/udiskslinuxdriveata.c:2565
+msgid "Authentication is required to perform a secure erase of $(device.name)"
+msgstr ""
+"$(device.name) ni xavfsiz tozalash uchun autentifikatsiya talab qilinadi"
+
+#: src/udiskslinuxblock.c:2985
+msgid "Authentication is required to format $(device.name)"
+msgstr "$(device.name) ni formatlash uchun autentifikatsiya talab qilinadi"
+
+#: src/udiskslinuxblock.c:3014 src/udiskslinuxmdraid.c:1532
+msgid "Authentication is required to modify the system configuration"
+msgstr "Tizim sozlamasini oʻzgartirish uchun autentifikatsiya talab qilinadi"
+
+#: src/udiskslinuxblock.c:3974
+msgid "Authentication is required to open $(device.name) for reading"
+msgstr ""
+"$(device.name) ni oʻqish uchun ochish uchun autentifikatsiya talab qilinadi"
+
+#: src/udiskslinuxblock.c:4045
+msgid "Authentication is required to open $(device.name) for writing"
+msgstr ""
+"$(device.name) ni yozish uchun ochish uchun autentifikatsiya talab qilinadi"
+
+#: src/udiskslinuxblock.c:4119
+msgid "Authentication is required to open $(device.name) for benchmarking"
+msgstr ""
+"$(device.name) ni sinov oʻlchovi uchun ochish uchun autentifikatsiya talab "
+"qilinadi"
+
+#: src/udiskslinuxblock.c:4202
+msgid "Authentication is required to open $(device.name)."
+msgstr "$(device.name) ni ochish uchun autentifikatsiya talab qilinadi."
+
+#: src/udiskslinuxblock.c:4259
+msgid "Authentication is required to rescan $(device.name)"
+msgstr ""
+"$(device.name) ni qayta skanerlash uchun autentifikatsiya talab qilinadi"
+
+#: src/udiskslinuxblock.c:4350
+msgid ""
+"Authentication is required to restore the encrypted header on $(device.name)"
+msgstr ""
+"$(device.name) dagi shifrlangan sarlavhani tiklash uchun autentifikatsiya "
+"talab qilinadi"
+
+#: src/udiskslinuxdrive.c:1119
+msgid "Authentication is required to eject $(device.name)"
+msgstr "$(device.name) ni chiqarish uchun autentifikatsiya talab qilinadi"
+
+#: src/udiskslinuxdrive.c:1208
+msgid "Authentication is required to configure settings for $(device.name)"
+msgstr ""
+"$(device.name) sozlamalarini sozlash uchun autentifikatsiya talab qilinadi"
+
+#: src/udiskslinuxdrive.c:1524
+msgid "Authentication is required to power off $(device.name)"
+msgstr "$(device.name) ni oʻchirish uchun autentifikatsiya talab qilinadi"
+
+#: src/udiskslinuxdriveata.c:860 src/udiskslinuxnvmecontroller.c:475
+msgid "Authentication is required to update SMART data from $(device.name)"
+msgstr ""
+"$(device.name) dan SMART maʼlumotlarini yangilash uchun autentifikatsiya "
+"talab qilinadi"
+
+#: src/udiskslinuxdriveata.c:871
+msgid ""
+"Authentication is required to set SMART data from a blob on $(device.name)"
+msgstr ""
+"$(device.name) da SMART maʼlumotlarini blobdan oʻrnatish uchun "
+"autentifikatsiya talab qilinadi"
+
+#: src/udiskslinuxdriveata.c:1028
+msgid ""
+"Authentication is required to abort a SMART self-test on $(device.name)"
+msgstr ""
+"$(device.name) dagi SMART oʻz-oʻzini sinovini toʻxtatish uchun "
+"autentifikatsiya talab qilinadi"
+
+#: src/udiskslinuxdriveata.c:1276
+msgid ""
+"Authentication is required to start a SMART self-test on $(device.name)"
+msgstr ""
+"$(device.name) da SMART oʻz-oʻzini sinovini boshlash uchun autentifikatsiya "
+"talab qilinadi"
+
+#: src/udiskslinuxdriveata.c:1372
+msgid "Authentication is required to enable SMART on $(device.name)"
+msgstr ""
+"$(device.name) da SMART ni yoqish uchun autentifikatsiya talab qilinadi"
+
+#: src/udiskslinuxdriveata.c:1382
+msgid "Authentication is required to disable SMART on $(device.name)"
+msgstr ""
+"$(device.name) da SMART ni oʻchirish uchun autentifikatsiya talab qilinadi"
+
+#: src/udiskslinuxdriveata.c:1605
+msgid "Authentication is required to check power state for $(device.name)"
+msgstr ""
+"$(device.name) quvvat holatini tekshirish uchun autentifikatsiya talab "
+"qilinadi"
+
+#: src/udiskslinuxdriveata.c:1701
+msgid "Authentication is required to wake up $(device.name) from standby mode"
+msgstr ""
+"$(device.name) ni kutish rejimidan uygʻotish uchun autentifikatsiya talab "
+"qilinadi"
+
+#: src/udiskslinuxdriveata.c:1702
+msgid "Authentication is required to put $(device.name) in standby mode"
+msgstr ""
+"$(device.name) ni kutish rejimiga oʻtkazish uchun autentifikatsiya talab "
+"qilinadi"
+
+#: src/udiskslinuxencrypted.c:496
+msgid ""
+"Authentication is required to unlock the encrypted device $(device.name)"
+msgstr ""
+"$(device.name) shifrlangan qurilmasini ochish uchun autentifikatsiya talab "
+"qilinadi"
+
+#: src/udiskslinuxencrypted.c:772
+msgid ""
+"Authentication is required to lock the encrypted device $(device.name) "
+"unlocked by another user"
+msgstr ""
+"Boshqa foydalanuvchi ochgan $(device.name) shifrlangan qurilmasini qulflash "
+"uchun autentifikatsiya talab qilinadi"
+
+#: src/udiskslinuxencrypted.c:961
+msgid ""
+"Authentication is required to change the passphrase for the encrypted device"
+" $(device.name)"
+msgstr ""
+"$(device.name) shifrlangan qurilmasi parolini oʻzgartirish uchun "
+"autentifikatsiya talab qilinadi"
+
+#: src/udiskslinuxencrypted.c:1096
+msgid ""
+"Authentication is required to resize the encrypted device $(device.name)"
+msgstr ""
+"$(device.name) shifrlangan qurilmasi hajmini oʻzgartirish uchun "
+"autentifikatsiya talab qilinadi"
+
+#: src/udiskslinuxencrypted.c:1251
+msgid ""
+"Authentication is required to convert device $(device.name) to a different "
+"LUKS version."
+msgstr ""
+"$(device.name) qurilmasini boshqa LUKS versiyasiga oʻtkazish uchun "
+"autentifikatsiya talab qilinadi."
+
+#: src/udiskslinuxencrypted.c:1393
+msgid ""
+"Authentication is required to back up the encrypted header of $(device.name)"
+msgstr ""
+"$(device.name) shifrlangan sarlavhasining zaxira nusxasini olish uchun "
+"autentifikatsiya talab qilinadi"
+
+#: src/udiskslinuxfilesystem.c:998 src/udiskslinuxfilesystem.c:1181
+msgid "Authentication is required to mount $(device.name)"
+msgstr "$(device.name) ni ulash uchun autentifikatsiya talab qilinadi"
+
+#: src/udiskslinuxfilesystem.c:1072
+msgid ""
+"Authentication is required to mount $(device.name) referenced in the "
+"/etc/fstab file"
+msgstr ""
+"/etc/fstab faylida koʻrsatilgan $(device.name) ni ulash uchun "
+"autentifikatsiya talab qilinadi"
+
+#: src/udiskslinuxfilesystem.c:1685
+msgid ""
+"Authentication is required to unmount $(device.name) referenced in the "
+"/etc/fstab file"
+msgstr ""
+"/etc/fstab faylida koʻrsatilgan $(device.name) ni uzish uchun "
+"autentifikatsiya talab qilinadi"
+
+#: src/udiskslinuxfilesystem.c:1733
+msgid ""
+"Authentication is required to unmount $(device.name) mounted by another user"
+msgstr ""
+"Boshqa foydalanuvchi ulagan $(device.name) ni uzish uchun autentifikatsiya "
+"talab qilinadi"
+
+#: src/udiskslinuxfilesystem.c:1902
+msgid ""
+"Authentication is required to change the filesystem label on $(device.name)"
+msgstr ""
+"$(device.name) dagi fayl tizimi yorligʻini oʻzgartirish uchun "
+"autentifikatsiya talab qilinadi"
+
+#: src/udiskslinuxfilesystem.c:2089
+msgid "Authentication is required to resize the filesystem on $(device.name)"
+msgstr ""
+"$(device.name) dagi fayl tizimi hajmini oʻzgartirish uchun autentifikatsiya "
+"talab qilinadi"
+
+#: src/udiskslinuxfilesystem.c:2262
+msgid "Authentication is required to repair the filesystem on $(device.name)"
+msgstr ""
+"$(device.name) dagi fayl tizimini tuzatish uchun autentifikatsiya talab "
+"qilinadi"
+
+#: src/udiskslinuxfilesystem.c:2432
+msgid "Authentication is required to check the filesystem on $(device.name)"
+msgstr ""
+"$(device.name) dagi fayl tizimini tekshirish uchun autentifikatsiya talab "
+"qilinadi"
+
+#: src/udiskslinuxfilesystem.c:2593
+msgid ""
+"Authentication is required to change ownership of the filesystem on "
+"$(device.name)"
+msgstr ""
+"$(device.name) dagi fayl tizimi egasini oʻzgartirish uchun autentifikatsiya "
+"talab qilinadi"
+
+#: src/udiskslinuxfilesystem.c:2761
+msgid ""
+"Authentication is required to change the filesystem UUID on $(device.name)"
+msgstr ""
+"$(device.name) dagi fayl tizimi UUID sini oʻzgartirish uchun "
+"autentifikatsiya talab qilinadi"
+
+#: src/udiskslinuxloop.c:241
+msgid "Authentication is required to delete the loop device $(device.name)"
+msgstr ""
+"$(device.name) loop qurilmasini oʻchirish uchun autentifikatsiya talab "
+"qilinadi"
+
+#: src/udiskslinuxloop.c:333
+msgid "Authentication is required to modify the loop device $(device.name)"
+msgstr ""
+"$(device.name) loop qurilmasini oʻzgartirish uchun autentifikatsiya talab "
+"qilinadi"
+
+#: src/udiskslinuxloop.c:404
+msgid "Authentication is required to modify the loop device $(drive)"
+msgstr ""
+"$(drive) loop qurilmasini oʻzgartirish uchun autentifikatsiya talab qilinadi"
+
+#: src/udiskslinuxmanager.c:578
+msgid "Authentication is required to create a RAID array"
+msgstr "RAID massivini yaratish uchun autentifikatsiya talab qilinadi"
+
+#: src/udiskslinuxmanagernvme.c:626
+msgid "Authentication is required to set NVMe Host NQN"
+msgstr "NVMe Host NQN ni oʻrnatish uchun autentifikatsiya talab qilinadi"
+
+#: src/udiskslinuxmanagernvme.c:695
+msgid "Authentication is required to set NVMe Host ID"
+msgstr "NVMe Host ID ni oʻrnatish uchun autentifikatsiya talab qilinadi"
+
+#: src/udiskslinuxmdraid.c:635
+msgid "Authentication is required to start a RAID array"
+msgstr "RAID massivini ishga tushirish uchun autentifikatsiya talab qilinadi"
+
+#: src/udiskslinuxmdraid.c:794
+msgid "Authentication is required to stop a RAID array"
+msgstr "RAID massivini toʻxtatish uchun autentifikatsiya talab qilinadi"
+
+#: src/udiskslinuxmdraid.c:1015
+msgid "Authentication is required to remove a device from a RAID array"
+msgstr ""
+"RAID massividan qurilmani olib tashlash uchun autentifikatsiya talab "
+"qilinadi"
+
+#: src/udiskslinuxmdraid.c:1172
+msgid "Authentication is required to add a device to a RAID array"
+msgstr "RAID massiviga qurilma qoʻshish uchun autentifikatsiya talab qilinadi"
+
+#: src/udiskslinuxmdraid.c:1298
+msgid ""
+"Authentication is required to configure the write-intent bitmap on a RAID "
+"array"
+msgstr ""
+"RAID massivida yozish niyati bitmapini sozlash uchun autentifikatsiya talab "
+"qilinadi"
+
+#: src/udiskslinuxmdraid.c:1423
+msgid ""
+"Authentication is required to start/stop data scrubbing of a RAID array"
+msgstr ""
+"RAID massivi maʼlumotlarini tozalashni boshlash/toʻxtatish uchun "
+"autentifikatsiya talab qilinadi"
+
+#: src/udiskslinuxmdraid.c:1513
+msgid "Authentication is required to delete a RAID array"
+msgstr "RAID massivini oʻchirish uchun autentifikatsiya talab qilinadi"
+
+#: src/udiskslinuxnvmecontroller.c:837
+msgid ""
+"Authentication is required to start a device self-test on $(device.name)"
+msgstr ""
+"$(device.name) da qurilmaning oʻz-oʻzini sinovini boshlash uchun "
+"autentifikatsiya talab qilinadi"
+
+#: src/udiskslinuxnvmecontroller.c:929
+msgid ""
+"Authentication is required to abort a device self-test on $(device.name)"
+msgstr ""
+"$(device.name) dagi qurilmaning oʻz-oʻzini sinovini toʻxtatish uchun "
+"autentifikatsiya talab qilinadi"
+
+#: src/udiskslinuxnvmecontroller.c:1231
+msgid ""
+"Authentication is required to perform a sanitize operation of $(device.name)"
+msgstr ""
+"$(device.name) ni tozalash amalini bajarish uchun autentifikatsiya talab "
+"qilinadi"
+
+#: src/udiskslinuxnvmefabrics.c:203
+msgid ""
+"Authentication is required to disconnect a NVMe over Fabrics controller "
+"$(device.name)"
+msgstr ""
+"$(device.name) NVMe over Fabrics kontrollerini uzish uchun autentifikatsiya "
+"talab qilinadi"
+
+#: src/udiskslinuxnvmenamespace.c:417
+msgid "Authentication is required to format a namespace on $(device.name)"
+msgstr ""
+"$(device.name) dagi nomlar fazosini formatlash uchun autentifikatsiya talab "
+"qilinadi"
+
+#: src/udiskslinuxpartition.c:149
+msgid ""
+"Authentication is required to modify the partition on device $(device.name)"
+msgstr ""
+"$(device.name) qurilmasidagi boʻlimni oʻzgartirish uchun autentifikatsiya "
+"talab qilinadi"
+
+#: src/udiskslinuxpartitiontable.c:339
+msgid "Authentication is required to create a partition on $(device.name)"
+msgstr ""
+"$(device.name) da boʻlim yaratish uchun autentifikatsiya talab qilinadi"
+
+#: src/udiskslinuxswapspace.c:196
+msgid "Authentication is required to activate swapspace on $(device.name)"
+msgstr ""
+"$(device.name) da almashinuv maydonini faollashtirish uchun autentifikatsiya"
+" talab qilinadi"
+
+#: src/udiskslinuxswapspace.c:295
+msgid "Authentication is required to deactivate swapspace on $(device.name)"
+msgstr ""
+"$(device.name) da almashinuv maydonini oʻchirish uchun autentifikatsiya "
+"talab qilinadi"
+
+#: src/udiskslinuxswapspace.c:373
+msgid "Authentication is required to set swapspace label on $(device.name)"
+msgstr ""
+"$(device.name) da almashinuv maydoni yorligʻini oʻrnatish uchun "
+"autentifikatsiya talab qilinadi"
+
+#: src/udiskslinuxswapspace.c:460
+msgid "Authentication is required to set swapspace UUID on $(device.name)"
+msgstr ""
+"$(device.name) da almashinuv maydoni UUID sini oʻrnatish uchun "
+"autentifikatsiya talab qilinadi"
+
+#: udisks/udisksclient.c:1206
+msgctxt "dos-part-flag"
+msgid "Bootable"
+msgstr "Yuklanuvchi"
+
+#: udisks/udisksclient.c:1216
+msgctxt "gpt-part-flag"
+msgid "System"
+msgstr "Tizim"
+
+#: udisks/udisksclient.c:1223
+msgctxt "gpt-part-flag"
+msgid "Legacy BIOS Bootable"
+msgstr "Eski BIOS yuklanuvchi"
+
+#: udisks/udisksclient.c:1230
+msgctxt "gpt-part-flag"
+msgid "Read-only"
+msgstr "Faqat oʻqish"
+
+#: udisks/udisksclient.c:1237
+msgctxt "gpt-part-flag"
+msgid "Hidden"
+msgstr "Yashirin"
+
+#: udisks/udisksclient.c:1244
+msgctxt "gpt-part-flag"
+msgid "No Automount"
+msgstr "Avtomatik ulanmaydi"
+
+#: udisks/udisksclient.c:1257
+#, c-format
+msgctxt "partition-info"
+msgid "%s (%s)"
+msgstr "%s (%s)"
+
+#: udisks/udisksclient.c:1268
+msgctxt "partition-info"
+msgid "Unknown"
+msgstr "Nomaʼlum"
+
+#: udisks/udisksclient.c:1741
+msgctxt "byte-size-pow2"
+msgid "KiB"
+msgstr "KiB"
+
+#: udisks/udisksclient.c:1747
+msgctxt "byte-size-pow2"
+msgid "MiB"
+msgstr "MiB"
+
+#: udisks/udisksclient.c:1753
+msgctxt "byte-size-pow2"
+msgid "GiB"
+msgstr "GiB"
+
+#: udisks/udisksclient.c:1759
+msgctxt "byte-size-pow2"
+msgid "TiB"
+msgstr "TiB"
+
+#: udisks/udisksclient.c:1784
+msgctxt "byte-size-pow10"
+msgid "KB"
+msgstr "KB"
+
+#: udisks/udisksclient.c:1790
+msgctxt "byte-size-pow10"
+msgid "MB"
+msgstr "MB"
+
+#: udisks/udisksclient.c:1796
+msgctxt "byte-size-pow10"
+msgid "GB"
+msgstr "GB"
+
+#: udisks/udisksclient.c:1802
+msgctxt "byte-size-pow10"
+msgid "TB"
+msgstr "TB"
+
+#: udisks/udisksclient.c:1845
+#, c-format
+msgctxt "byte-size-pow2"
+msgid "%s (%s bytes)"
+msgstr "%s (%s bayt)"
+
+#: udisks/udisksclient.c:1855
+#, c-format
+msgctxt "byte-size-pow10"
+msgid "%s (%s bytes)"
+msgstr "%s (%s bayt)"
+
+#: udisks/udisksclient.c:1916
+msgctxt "media"
+msgid "CompactFlash"
+msgstr "CompactFlash"
+
+#: udisks/udisksclient.c:1921
+msgctxt "media"
+msgid "MemoryStick"
+msgstr "MemoryStick"
+
+#: udisks/udisksclient.c:1926
+msgctxt "media"
+msgid "SmartMedia"
+msgstr "SmartMedia"
+
+#: udisks/udisksclient.c:1931
+msgctxt "media"
+msgid "SecureDigital"
+msgstr "SecureDigital"
+
+#: udisks/udisksclient.c:1936
+msgctxt "media"
+msgid "SD High Capacity"
+msgstr "SD High Capacity"
+
+#: udisks/udisksclient.c:1941
+msgctxt "media"
+msgid "Floppy"
+msgstr "Disketa"
+
+#: udisks/udisksclient.c:1946
+msgctxt "media"
+msgid "Zip"
+msgstr "Zip"
+
+#: udisks/udisksclient.c:1951
+msgctxt "media"
+msgid "Jaz"
+msgstr "Jaz"
+
+#: udisks/udisksclient.c:1956
+msgctxt "media"
+msgid "Flash"
+msgstr "Flash"
+
+#: udisks/udisksclient.c:1990
+msgctxt "disc-type"
+msgid "CD"
+msgstr "CD"
+
+#: udisks/udisksclient.c:1999
+msgctxt "disc-type"
+msgid "DVD"
+msgstr "DVD"
+
+#: udisks/udisksclient.c:2008
+msgctxt "disc-type"
+msgid "Blu-Ray"
+msgstr "Blu-Ray"
+
+#: udisks/udisksclient.c:2017
+msgctxt "disc-type"
+msgid "HDDVD"
+msgstr "HDDVD"
+
+#: udisks/udisksclient.c:2038
+msgctxt "fs-type"
+msgid "FAT (12-bit version)"
+msgstr "FAT (12 bitli versiya)"
+
+#: udisks/udisksclient.c:2038 udisks/udisksclient.c:2039
+#: udisks/udisksclient.c:2040 udisks/udisksclient.c:2041
+#: udisks/udisksclient.c:2042
+msgctxt "fs-type"
+msgid "FAT"
+msgstr "FAT"
+
+#: udisks/udisksclient.c:2039
+msgctxt "fs-type"
+msgid "FAT (16-bit version)"
+msgstr "FAT (16 bitli versiya)"
+
+#: udisks/udisksclient.c:2040
+msgctxt "fs-type"
+msgid "FAT (32-bit version)"
+msgstr "FAT (32 bitli versiya)"
+
+#: udisks/udisksclient.c:2041
+#, c-format
+msgctxt "fs-type"
+msgid "FAT (version %s)"
+msgstr "FAT (%s versiya)"
+
+#: udisks/udisksclient.c:2043
+#, c-format
+msgctxt "fs-type"
+msgid "NTFS (version %s)"
+msgstr "NTFS (%s versiya)"
+
+#: udisks/udisksclient.c:2043 udisks/udisksclient.c:2044
+msgctxt "fs-type"
+msgid "NTFS"
+msgstr "NTFS"
+
+#: udisks/udisksclient.c:2045
+msgctxt "fs-type"
+msgid "HFS"
+msgstr "HFS"
+
+#: udisks/udisksclient.c:2046
+msgctxt "fs-type"
+msgid "HFS+"
+msgstr "HFS+"
+
+#: udisks/udisksclient.c:2047
+msgctxt "fs-type"
+msgid "APFS"
+msgstr "APFS"
+
+#: udisks/udisksclient.c:2048
+#, c-format
+msgctxt "fs-type"
+msgid "Ext2 (version %s)"
+msgstr "Ext2 (%s versiya)"
+
+#: udisks/udisksclient.c:2048 udisks/udisksclient.c:2049
+msgctxt "fs-type"
+msgid "Ext2"
+msgstr "Ext2"
+
+#: udisks/udisksclient.c:2050
+#, c-format
+msgctxt "fs-type"
+msgid "Ext3 (version %s)"
+msgstr "Ext3 (%s versiya)"
+
+#: udisks/udisksclient.c:2050 udisks/udisksclient.c:2051
+msgctxt "fs-type"
+msgid "Ext3"
+msgstr "Ext3"
+
+#: udisks/udisksclient.c:2052
+#, c-format
+msgctxt "fs-type"
+msgid "Ext4 (version %s)"
+msgstr "Ext4 (%s versiya)"
+
+#: udisks/udisksclient.c:2052 udisks/udisksclient.c:2053
+msgctxt "fs-type"
+msgid "Ext4"
+msgstr "Ext4"
+
+#: udisks/udisksclient.c:2054
+#, c-format
+msgctxt "fs-type"
+msgid "Journal for Ext (version %s)"
+msgstr "Ext uchun jurnal (%s versiya)"
+
+#: udisks/udisksclient.c:2054 udisks/udisksclient.c:2055
+msgctxt "fs-type"
+msgid "JDB"
+msgstr "JDB"
+
+#: udisks/udisksclient.c:2055
+msgctxt "fs-type"
+msgid "Journal for Ext"
+msgstr "Ext uchun jurnal"
+
+#: udisks/udisksclient.c:2056
+#, c-format
+msgctxt "fs-type"
+msgid "XFS (version %s)"
+msgstr "XFS (%s versiya)"
+
+#: udisks/udisksclient.c:2056 udisks/udisksclient.c:2057
+msgctxt "fs-type"
+msgid "XFS"
+msgstr "XFS"
+
+#: udisks/udisksclient.c:2059
+msgctxt "fs-type"
+msgid "Btrfs"
+msgstr "Btrfs"
+
+#: udisks/udisksclient.c:2060
+#, c-format
+msgctxt "fs-type"
+msgid "ISO 9660 (version %s)"
+msgstr "ISO 9660 (%s versiya)"
+
+#: udisks/udisksclient.c:2060 udisks/udisksclient.c:2061
+msgctxt "fs-type"
+msgid "ISO9660"
+msgstr "ISO9660"
+
+#: udisks/udisksclient.c:2061
+msgctxt "fs-type"
+msgid "ISO 9660"
+msgstr "ISO 9660"
+
+#: udisks/udisksclient.c:2062
+#, c-format
+msgctxt "fs-type"
+msgid "UDF (version %s)"
+msgstr "UDF (%s versiya)"
+
+#: udisks/udisksclient.c:2062 udisks/udisksclient.c:2063
+msgctxt "fs-type"
+msgid "UDF"
+msgstr "UDF"
+
+#: udisks/udisksclient.c:2064 udisks/udisksclient.c:2065
+msgctxt "fs-type"
+msgid "exFAT"
+msgstr "exFAT"
+
+#: udisks/udisksclient.c:2065
+#, c-format
+msgctxt "fs-type"
+msgid "exFAT (version %s)"
+msgstr "exFAT (%s versiya)"
+
+#: udisks/udisksclient.c:2066
+#, c-format
+msgctxt "fs-type"
+msgid "Swap (version %s)"
+msgstr "Swap (%s versiya)"
+
+#: udisks/udisksclient.c:2066 udisks/udisksclient.c:2067
+msgctxt "fs-type"
+msgid "Swap"
+msgstr "Swap"
+
+#: udisks/udisksclient.c:2068
+#, c-format
+msgctxt "fs-type"
+msgid "LVM2 Physical Volume (%s)"
+msgstr "LVM2 jismoniy tomi (%s)"
+
+#: udisks/udisksclient.c:2068 udisks/udisksclient.c:2069
+msgctxt "fs-type"
+msgid "LVM2 PV"
+msgstr "LVM2 PV"
+
+#: udisks/udisksclient.c:2069
+msgctxt "fs-type"
+msgid "LVM2 Physical Volume"
+msgstr "LVM2 jismoniy tomi"
+
+#: udisks/udisksclient.c:2070
+#, c-format
+msgctxt "fs-type"
+msgid "Linux RAID Member (version %s)"
+msgstr "Linux RAID aʼzosi (%s versiya)"
+
+#: udisks/udisksclient.c:2070 udisks/udisksclient.c:2071
+msgctxt "fs-type"
+msgid "Linux RAID Member"
+msgstr "Linux RAID aʼzosi"
+
+#: udisks/udisksclient.c:2072
+#, c-format
+msgctxt "fs-type"
+msgid "ZFS Device (ZPool version %s)"
+msgstr "ZFS qurilmasi (ZPool %s versiya)"
+
+#: udisks/udisksclient.c:2072
+#, c-format
+msgctxt "fs-type"
+msgid "ZFS (v%s)"
+msgstr "ZFS (v%s)"
+
+#: udisks/udisksclient.c:2073
+msgctxt "fs-type"
+msgid "ZFS Device"
+msgstr "ZFS qurilmasi"
+
+#: udisks/udisksclient.c:2073
+msgctxt "fs-type"
+msgid "ZFS"
+msgstr "ZFS"
+
+#: udisks/udisksclient.c:2074
+#, c-format
+msgctxt "fs-type"
+msgid "Intel Rapid Storage Technology enterprise RAID Member (version %s)"
+msgstr "Intel Rapid Storage Technology enterprise RAID aʼzosi (%s versiya)"
+
+#: udisks/udisksclient.c:2074
+#, c-format
+msgctxt "fs-type"
+msgid "Intel RSTe RAID Member (%s)"
+msgstr "Intel RSTe RAID aʼzosi (%s)"
+
+#: udisks/udisksclient.c:2075
+msgctxt "fs-type"
+msgid "Intel Rapid Storage Technology enterprise RAID Member"
+msgstr "Intel Rapid Storage Technology enterprise RAID aʼzosi"
+
+#: udisks/udisksclient.c:2075
+msgctxt "fs-type"
+msgid "Intel RSTe RAID Member"
+msgstr "Intel RSTe RAID aʼzosi"
+
+#: udisks/udisksclient.c:2076
+msgctxt "fs-type"
+msgid "Possibly Encrypted"
+msgstr "Ehtimol shifrlangan"
+
+#: udisks/udisksclient.c:2076
+msgctxt "fs-type"
+msgid "Encrypted?"
+msgstr "Shifrlanganmi?"
+
+#: udisks/udisksclient.c:2077
+#, c-format
+msgctxt "fs-type"
+msgid "LUKS Encryption (version %s)"
+msgstr "LUKS shifrlash (%s versiya)"
+
+#: udisks/udisksclient.c:2077 udisks/udisksclient.c:2078
+msgctxt "fs-type"
+msgid "LUKS"
+msgstr "LUKS"
+
+#: udisks/udisksclient.c:2078
+msgctxt "fs-type"
+msgid "LUKS Encryption"
+msgstr "LUKS shifrlash"
+
+#: udisks/udisksclient.c:2079
+msgctxt "fs-type"
+msgid "VeraCrypt/TrueCrypt Encryption"
+msgstr "VeraCrypt/TrueCrypt shifrlash"
+
+#: udisks/udisksclient.c:2079
+msgctxt "fs-type"
+msgid "VeraCrypt/TrueCrypt"
+msgstr "VeraCrypt/TrueCrypt"
+
+#: udisks/udisksclient.c:2080
+msgctxt "fs-type"
+msgid "BitLocker Encryption"
+msgstr "BitLocker shifrlash"
+
+#: udisks/udisksclient.c:2080
+msgctxt "fs-type"
+msgid "BitLocker"
+msgstr "BitLocker"
+
+#: udisks/udisksclient.c:2081
+#, c-format
+msgctxt "fs-type"
+msgid "VMFS (version %s)"
+msgstr "VMFS (%s versiya)"
+
+#: udisks/udisksclient.c:2081
+#, c-format
+msgctxt "fs-type"
+msgid "VMFS (v%s)"
+msgstr "VMFS (v%s)"
+
+#: udisks/udisksclient.c:2082
+msgctxt "fs-type"
+msgid "VMFS"
+msgstr "VMFS"
+
+#: udisks/udisksclient.c:2083
+#, c-format
+msgctxt "fs-type"
+msgid "VMFS Volume Member (version %s)"
+msgstr "VMFS tomi aʼzosi (%s versiya)"
+
+#: udisks/udisksclient.c:2083
+#, c-format
+msgctxt "fs-type"
+msgid "VMFS Member (v%s)"
+msgstr "VMFS aʼzosi (v%s)"
+
+#: udisks/udisksclient.c:2084
+msgctxt "fs-type"
+msgid "VMFS Volume Member"
+msgstr "VMFS tomi aʼzosi"
+
+#: udisks/udisksclient.c:2084
+msgctxt "fs-type"
+msgid "VMFS Member"
+msgstr "VMFS aʼzosi"
+
+#: udisks/udisksclient.c:2161
+#, c-format
+msgctxt "fs-type"
+msgid "Unknown (%s %s)"
+msgstr "Nomaʼlum (%s %s)"
+
+#: udisks/udisksclient.c:2170
+#, c-format
+msgctxt "fs-type"
+msgid "Unknown (%s)"
+msgstr "Nomaʼlum (%s)"
+
+#: udisks/udisksclient.c:2176 udisks/udisksclient.c:2190
+msgctxt "fs-type"
+msgid "Unknown"
+msgstr "Nomaʼlum"
+
+#: udisks/udisksclient.c:2207
+msgid "Master Boot Record"
+msgstr "Asosiy yuklash yozuvi (MBR)"
+
+#: udisks/udisksclient.c:2209
+msgid "GUID Partition Table"
+msgstr "GUID boʻlimlar jadvali"
+
+#: udisks/udisksclient.c:2211
+msgid "Apple Partition Map"
+msgstr "Apple boʻlimlar xaritasi"
+
+#: udisks/udisksclient.c:2254 udisks/udisksclient.c:2259
+msgctxt "partition-subtype"
+msgid "Generic"
+msgstr "Umumiy"
+
+#: udisks/udisksclient.c:2255 udisks/udisksclient.c:2260
+msgctxt "partition-subtype"
+msgid "Linux"
+msgstr "Linux"
+
+#: udisks/udisksclient.c:2256 udisks/udisksclient.c:2261
+#: udisks/udisksclient.c:2266
+msgctxt "partition-subtype"
+msgid "Windows"
+msgstr "Windows"
+
+#: udisks/udisksclient.c:2257 udisks/udisksclient.c:2263
+msgctxt "partition-subtype"
+msgid "Other"
+msgstr "Boshqa"
+
+#: udisks/udisksclient.c:2262 udisks/udisksclient.c:2265
+msgctxt "partition-subtype"
+msgid "Mac OS X"
+msgstr "Mac OS X"
+
+#: udisks/udisksclient.c:2354
+msgctxt "part-type"
+msgid "MBR Partition Scheme"
+msgstr "MBR boʻlimlash sxemasi"
+
+#: udisks/udisksclient.c:2355
+msgctxt "part-type"
+msgid "EFI System"
+msgstr "EFI tizimi"
+
+#: udisks/udisksclient.c:2356
+msgctxt "part-type"
+msgid "BIOS Boot"
+msgstr "BIOS yuklash"
+
+#: udisks/udisksclient.c:2358
+msgctxt "part-type"
+msgid "ZFS"
+msgstr "ZFS"
+
+#: udisks/udisksclient.c:2360
+msgctxt "part-type"
+msgid "Extended Boot Partition"
+msgstr "Kengaytirilgan yuklash boʻlimi"
+
+#: udisks/udisksclient.c:2362
+msgctxt "part-type"
+msgid "Linux Root Partition (Alpha)"
+msgstr "Linux ildiz boʻlimi (Alpha)"
+
+#: udisks/udisksclient.c:2363
+msgctxt "part-type"
+msgid "Linux Root Partition (ARC)"
+msgstr "Linux ildiz boʻlimi (ARC)"
+
+#: udisks/udisksclient.c:2364
+msgctxt "part-type"
+msgid "Linux Root Partition (32-bit ARM)"
+msgstr "Linux ildiz boʻlimi (32-bit ARM)"
+
+#: udisks/udisksclient.c:2365
+msgctxt "part-type"
+msgid "Linux Root Partition (64-bit ARM/AArch64)"
+msgstr "Linux ildiz boʻlimi (64-bit ARM/AArch64)"
+
+#: udisks/udisksclient.c:2366
+msgctxt "part-type"
+msgid "Linux Root Partition (Itanium/IA-64)"
+msgstr "Linux ildiz boʻlimi (Itanium/IA-64)"
+
+#: udisks/udisksclient.c:2367
+msgctxt "part-type"
+msgid "Linux Root Partition (LoongArch 64-bit)"
+msgstr "Linux ildiz boʻlimi (LoongArch 64-bit)"
+
+#: udisks/udisksclient.c:2368
+msgctxt "part-type"
+msgid "Linux Root Partition (32-bit MIPS LittleEndian/mipsel)"
+msgstr "Linux ildiz boʻlimi (32-bit MIPS LittleEndian/mipsel)"
+
+#: udisks/udisksclient.c:2369
+msgctxt "part-type"
+msgid "Linux Root Partition (64-bit MIPS LittleEndian/mips64el)"
+msgstr "Linux ildiz boʻlimi (64-bit MIPS LittleEndian/mips64el)"
+
+#: udisks/udisksclient.c:2370
+msgctxt "part-type"
+msgid "Linux Root Partition (HPPA/PARISC)"
+msgstr "Linux ildiz boʻlimi (HPPA/PARISC)"
+
+#: udisks/udisksclient.c:2371
+msgctxt "part-type"
+msgid "Linux Root Partition (32-bit PowerPC)"
+msgstr "Linux ildiz boʻlimi (32-bit PowerPC)"
+
+#: udisks/udisksclient.c:2372
+msgctxt "part-type"
+msgid "Linux Root Partition (64-bit PowerPC BigEndian)"
+msgstr "Linux ildiz boʻlimi (64-bit PowerPC BigEndian)"
+
+#: udisks/udisksclient.c:2373
+msgctxt "part-type"
+msgid "Linux Root Partition (64-bit PowerPC LittleEndian)"
+msgstr "Linux ildiz boʻlimi (64-bit PowerPC LittleEndian)"
+
+#: udisks/udisksclient.c:2374
+msgctxt "part-type"
+msgid "Linux Root Partition (RISC-V 32-bit)"
+msgstr "Linux ildiz boʻlimi (RISC-V 32-bit)"
+
+#: udisks/udisksclient.c:2375
+msgctxt "part-type"
+msgid "Linux Root Partition (RISC-V 64-bit)"
+msgstr "Linux ildiz boʻlimi (RISC-V 64-bit)"
+
+#: udisks/udisksclient.c:2376
+msgctxt "part-type"
+msgid "Linux Root Partition (s390)"
+msgstr "Linux ildiz boʻlimi (s390)"
+
+#: udisks/udisksclient.c:2377
+msgctxt "part-type"
+msgid "Linux Root Partition (s390x)"
+msgstr "Linux ildiz boʻlimi (s390x)"
+
+#: udisks/udisksclient.c:2378
+msgctxt "part-type"
+msgid "Linux Root Partition (TILE-Gx)"
+msgstr "Linux ildiz boʻlimi (TILE-Gx)"
+
+#: udisks/udisksclient.c:2379
+msgctxt "part-type"
+msgid "Linux Root Partition (x86)"
+msgstr "Linux ildiz boʻlimi (x86)"
+
+#: udisks/udisksclient.c:2380
+msgctxt "part-type"
+msgid "Linux Root Partition (amd64/x86_64)"
+msgstr "Linux ildiz boʻlimi (amd64/x86_64)"
+
+#: udisks/udisksclient.c:2381
+msgctxt "part-type"
+msgid "Linux /usr/ Partition (Alpha)"
+msgstr "Linux /usr/ boʻlimi (Alpha)"
+
+#: udisks/udisksclient.c:2382
+msgctxt "part-type"
+msgid "Linux /usr/ Partition (ARC)"
+msgstr "Linux /usr/ boʻlimi (ARC)"
+
+#: udisks/udisksclient.c:2383
+msgctxt "part-type"
+msgid "Linux /usr/ Partition (32-bit ARM)"
+msgstr "Linux /usr/ boʻlimi (32-bit ARM)"
+
+#: udisks/udisksclient.c:2384
+msgctxt "part-type"
+msgid "Linux /usr/ Partition (64-bit ARM/AArch64)"
+msgstr "Linux /usr/ boʻlimi (64-bit ARM/AArch64)"
+
+#: udisks/udisksclient.c:2385
+msgctxt "part-type"
+msgid "Linux /usr/ Partition (Itanium/IA-64)"
+msgstr "Linux /usr/ boʻlimi (Itanium/IA-64)"
+
+#: udisks/udisksclient.c:2386
+msgctxt "part-type"
+msgid "Linux /usr/ Partition (LoongArch 64-bit)"
+msgstr "Linux /usr/ boʻlimi (LoongArch 64-bit)"
+
+#: udisks/udisksclient.c:2387
+msgctxt "part-type"
+msgid "Linux /usr/ Partition (32-bit MIPS LittleEndian/mipsel)"
+msgstr "Linux /usr/ boʻlimi (32-bit MIPS LittleEndian/mipsel)"
+
+#: udisks/udisksclient.c:2388
+msgctxt "part-type"
+msgid "Linux /usr/ Partition (64-bit MIPS LittleEndian/mips64el)"
+msgstr "Linux /usr/ boʻlimi (64-bit MIPS LittleEndian/mips64el)"
+
+#: udisks/udisksclient.c:2389
+msgctxt "part-type"
+msgid "Linux /usr/ Partition (HPPA/PARISC)"
+msgstr "Linux /usr/ boʻlimi (HPPA/PARISC)"
+
+#: udisks/udisksclient.c:2390
+msgctxt "part-type"
+msgid "Linux /usr/ Partition (32-bit PowerPC)"
+msgstr "Linux /usr/ boʻlimi (32-bit PowerPC)"
+
+#: udisks/udisksclient.c:2391
+msgctxt "part-type"
+msgid "Linux /usr/ Partition (64-bit PowerPC BigEndian)"
+msgstr "Linux /usr/ boʻlimi (64-bit PowerPC BigEndian)"
+
+#: udisks/udisksclient.c:2392
+msgctxt "part-type"
+msgid "Linux /usr/ Partition (64-bit PowerPC LittleEndian)"
+msgstr "Linux /usr/ boʻlimi (64-bit PowerPC LittleEndian)"
+
+#: udisks/udisksclient.c:2393
+msgctxt "part-type"
+msgid "Linux /usr/ Partition (RISC-V 32-bit)"
+msgstr "Linux /usr/ boʻlimi (RISC-V 32-bit)"
+
+#: udisks/udisksclient.c:2394
+msgctxt "part-type"
+msgid "Linux /usr/ Partition (RISC-V 64-bit)"
+msgstr "Linux /usr/ boʻlimi (RISC-V 64-bit)"
+
+#: udisks/udisksclient.c:2395
+msgctxt "part-type"
+msgid "Linux /usr/ Partition (s390)"
+msgstr "Linux /usr/ boʻlimi (s390)"
+
+#: udisks/udisksclient.c:2396
+msgctxt "part-type"
+msgid "Linux /usr/ Partition (s390x)"
+msgstr "Linux /usr/ boʻlimi (s390x)"
+
+#: udisks/udisksclient.c:2397
+msgctxt "part-type"
+msgid "Linux /usr/ Partition (TILE-Gx)"
+msgstr "Linux /usr/ boʻlimi (TILE-Gx)"
+
+#: udisks/udisksclient.c:2398
+msgctxt "part-type"
+msgid "Linux /usr/ Partition (x86)"
+msgstr "Linux /usr/ boʻlimi (x86)"
+
+#: udisks/udisksclient.c:2399
+msgctxt "part-type"
+msgid "Linux /usr/ Partition (amd64/x86_64)"
+msgstr "Linux /usr/ boʻlimi (amd64/x86_64)"
+
+#: udisks/udisksclient.c:2400
+msgctxt "part-type"
+msgid "Linux Root Verity Partition (Alpha)"
+msgstr "Linux ildiz Verity boʻlimi (Alpha)"
+
+#: udisks/udisksclient.c:2401
+msgctxt "part-type"
+msgid "Linux Root Verity Partition (ARC)"
+msgstr "Linux ildiz Verity boʻlimi (ARC)"
+
+#: udisks/udisksclient.c:2402
+msgctxt "part-type"
+msgid "Linux Root Verity Partition (32-bit ARM)"
+msgstr "Linux ildiz Verity boʻlimi (32-bit ARM)"
+
+#: udisks/udisksclient.c:2403
+msgctxt "part-type"
+msgid "Linux Root Verity Partition (64-bit ARM/AArch64)"
+msgstr "Linux ildiz Verity boʻlimi (64-bit ARM/AArch64)"
+
+#: udisks/udisksclient.c:2404
+msgctxt "part-type"
+msgid "Linux Root Verity Partition (Itanium/IA-64)"
+msgstr "Linux ildiz Verity boʻlimi (Itanium/IA-64)"
+
+#: udisks/udisksclient.c:2405
+msgctxt "part-type"
+msgid "Linux Root Verity Partition (LoongArch 64-bit)"
+msgstr "Linux ildiz Verity boʻlimi (LoongArch 64-bit)"
+
+#: udisks/udisksclient.c:2406
+msgctxt "part-type"
+msgid "Linux Root Verity Partition (32-bit MIPS LittleEndian/mipsel)"
+msgstr "Linux ildiz Verity boʻlimi (32-bit MIPS LittleEndian/mipsel)"
+
+#: udisks/udisksclient.c:2407
+msgctxt "part-type"
+msgid "Linux Root Verity Partition (64-bit MIPS LittleEndian/mips64el)"
+msgstr "Linux ildiz Verity boʻlimi (64-bit MIPS LittleEndian/mips64el)"
+
+#: udisks/udisksclient.c:2408
+msgctxt "part-type"
+msgid "Linux Root Verity Partition (HPPA/PARISC)"
+msgstr "Linux ildiz Verity boʻlimi (HPPA/PARISC)"
+
+#: udisks/udisksclient.c:2409
+msgctxt "part-type"
+msgid "Linux Root Verity Partition (64-bit PowerPC LittleEndian)"
+msgstr "Linux ildiz Verity boʻlimi (64-bit PowerPC LittleEndian)"
+
+#: udisks/udisksclient.c:2410
+msgctxt "part-type"
+msgid "Linux Root Verity Partition (64-bit PowerPC BigEndian)"
+msgstr "Linux ildiz Verity boʻlimi (64-bit PowerPC BigEndian)"
+
+#: udisks/udisksclient.c:2411
+msgctxt "part-type"
+msgid "Linux Root Verity Partition (32-bit PowerPC)"
+msgstr "Linux ildiz Verity boʻlimi (32-bit PowerPC)"
+
+#: udisks/udisksclient.c:2412
+msgctxt "part-type"
+msgid "Linux Root Verity Partition (RISC-V 32-bit)"
+msgstr "Linux ildiz Verity boʻlimi (RISC-V 32-bit)"
+
+#: udisks/udisksclient.c:2413
+msgctxt "part-type"
+msgid "Linux Root Verity Partition (RISC-V 64-bit)"
+msgstr "Linux ildiz Verity boʻlimi (RISC-V 64-bit)"
+
+#: udisks/udisksclient.c:2414
+msgctxt "part-type"
+msgid "Linux Root Verity Partition (s390)"
+msgstr "Linux ildiz Verity boʻlimi (s390)"
+
+#: udisks/udisksclient.c:2415
+msgctxt "part-type"
+msgid "Linux Root Verity Partition (s390x)"
+msgstr "Linux ildiz Verity boʻlimi (s390x)"
+
+#: udisks/udisksclient.c:2416
+msgctxt "part-type"
+msgid "Linux Root Verity Partition (TILE-Gx)"
+msgstr "Linux ildiz Verity boʻlimi (TILE-Gx)"
+
+#: udisks/udisksclient.c:2417
+msgctxt "part-type"
+msgid "Linux Root Verity Partition (amd64/x86_64)"
+msgstr "Linux ildiz Verity boʻlimi (amd64/x86_64)"
+
+#: udisks/udisksclient.c:2418
+msgctxt "part-type"
+msgid "Linux Root Verity Partition (x86)"
+msgstr "Linux ildiz Verity boʻlimi (x86)"
+
+#: udisks/udisksclient.c:2419
+msgctxt "part-type"
+msgid "Linux /usr/ Verity Partition (Alpha)"
+msgstr "Linux /usr/ Verity boʻlimi (Alpha)"
+
+#: udisks/udisksclient.c:2420
+msgctxt "part-type"
+msgid "Linux /usr/ Verity Partition (ARC)"
+msgstr "Linux /usr/ Verity boʻlimi (ARC)"
+
+#: udisks/udisksclient.c:2421
+msgctxt "part-type"
+msgid "Linux /usr/ Verity Partition (32-bit ARM)"
+msgstr "Linux /usr/ Verity boʻlimi (32-bit ARM)"
+
+#: udisks/udisksclient.c:2422
+msgctxt "part-type"
+msgid "Linux /usr/ Verity Partition (64-bit ARM/AArch64)"
+msgstr "Linux /usr/ Verity boʻlimi (64-bit ARM/AArch64)"
+
+#: udisks/udisksclient.c:2423
+msgctxt "part-type"
+msgid "Linux /usr/ Verity Partition (Itanium/IA-64)"
+msgstr "Linux /usr/ Verity boʻlimi (Itanium/IA-64)"
+
+#: udisks/udisksclient.c:2424
+msgctxt "part-type"
+msgid "Linux /usr/ Verity Partition (LoongArch 64-bit)"
+msgstr "Linux /usr/ Verity boʻlimi (LoongArch 64-bit)"
+
+#: udisks/udisksclient.c:2425
+msgctxt "part-type"
+msgid "Linux /usr/ Verity Partition (32-bit MIPS LittleEndian/mipsel)"
+msgstr "Linux /usr/ Verity boʻlimi (32-bit MIPS LittleEndian/mipsel)"
+
+#: udisks/udisksclient.c:2426
+msgctxt "part-type"
+msgid "Linux /usr/ Verity Partition (64-bit MIPS LittleEndian/mips64el)"
+msgstr "Linux /usr/ Verity boʻlimi (64-bit MIPS LittleEndian/mips64el)"
+
+#: udisks/udisksclient.c:2427
+msgctxt "part-type"
+msgid "Linux /usr/ Verity Partition (HPPA/PARISC)"
+msgstr "Linux /usr/ Verity boʻlimi (HPPA/PARISC)"
+
+#: udisks/udisksclient.c:2428
+msgctxt "part-type"
+msgid "Linux /usr/ Verity Partition (64-bit PowerPC LittleEndian)"
+msgstr "Linux /usr/ Verity boʻlimi (64-bit PowerPC LittleEndian)"
+
+#: udisks/udisksclient.c:2429
+msgctxt "part-type"
+msgid "Linux /usr/ Verity Partition (64-bit PowerPC BigEndian)"
+msgstr "Linux /usr/ Verity boʻlimi (64-bit PowerPC BigEndian)"
+
+#: udisks/udisksclient.c:2430
+msgctxt "part-type"
+msgid "Linux /usr/ Verity Partition (32-bit PowerPC)"
+msgstr "Linux /usr/ Verity boʻlimi (32-bit PowerPC)"
+
+#: udisks/udisksclient.c:2431
+msgctxt "part-type"
+msgid "Linux /usr/ Verity Partition (RISC-V 32-bit)"
+msgstr "Linux /usr/ Verity boʻlimi (RISC-V 32-bit)"
+
+#: udisks/udisksclient.c:2432
+msgctxt "part-type"
+msgid "Linux /usr/ Verity Partition (RISC-V 64-bit)"
+msgstr "Linux /usr/ Verity boʻlimi (RISC-V 64-bit)"
+
+#: udisks/udisksclient.c:2433
+msgctxt "part-type"
+msgid "Linux /usr/ Verity Partition (s390)"
+msgstr "Linux /usr/ Verity boʻlimi (s390)"
+
+#: udisks/udisksclient.c:2434
+msgctxt "part-type"
+msgid "Linux /usr/ Verity Partition (s390x)"
+msgstr "Linux /usr/ Verity boʻlimi (s390x)"
+
+#: udisks/udisksclient.c:2435
+msgctxt "part-type"
+msgid "Linux /usr/ Verity Partition (TILE-Gx)"
+msgstr "Linux /usr/ Verity boʻlimi (TILE-Gx)"
+
+#: udisks/udisksclient.c:2436
+msgctxt "part-type"
+msgid "Linux /usr/ Verity Partition (amd64/x86_64)"
+msgstr "Linux /usr/ Verity boʻlimi (amd64/x86_64)"
+
+#: udisks/udisksclient.c:2437
+msgctxt "part-type"
+msgid "Linux /usr/ Verity Partition (x86)"
+msgstr "Linux /usr/ Verity boʻlimi (x86)"
+
+#: udisks/udisksclient.c:2438
+msgctxt "part-type"
+msgid "Linux Root Verity Signature Partition (Alpha)"
+msgstr "Linux ildiz Verity imzo boʻlimi (Alpha)"
+
+#: udisks/udisksclient.c:2439
+msgctxt "part-type"
+msgid "Linux Root Verity Signature Partition (ARC)"
+msgstr "Linux ildiz Verity imzo boʻlimi (ARC)"
+
+#: udisks/udisksclient.c:2440
+msgctxt "part-type"
+msgid "Linux Root Verity Signature Partition (32-bit ARM)"
+msgstr "Linux ildiz Verity imzo boʻlimi (32-bit ARM)"
+
+#: udisks/udisksclient.c:2441
+msgctxt "part-type"
+msgid "Linux Root Verity Signature Partition (64-bit ARM/AArch64)"
+msgstr "Linux ildiz Verity imzo boʻlimi (64-bit ARM/AArch64)"
+
+#: udisks/udisksclient.c:2442
+msgctxt "part-type"
+msgid "Linux Root Verity Signature Partition (Itanium/IA-64)"
+msgstr "Linux ildiz Verity imzo boʻlimi (Itanium/IA-64)"
+
+#: udisks/udisksclient.c:2443
+msgctxt "part-type"
+msgid "Linux Root Verity Signature Partition (LoongArch 64-bit)"
+msgstr "Linux ildiz Verity imzo boʻlimi (LoongArch 64-bit)"
+
+#: udisks/udisksclient.c:2444
+msgctxt "part-type"
+msgid ""
+"Linux Root Verity Signature Partition (32-bit MIPS LittleEndian/mipsel)"
+msgstr "Linux ildiz Verity imzo boʻlimi (32-bit MIPS LittleEndian/mipsel)"
+
+#: udisks/udisksclient.c:2445
+msgctxt "part-type"
+msgid ""
+"Linux Root Verity Signature Partition (64-bit MIPS LittleEndian/mips64el)"
+msgstr "Linux ildiz Verity imzo boʻlimi (64-bit MIPS LittleEndian/mips64el)"
+
+#: udisks/udisksclient.c:2446
+msgctxt "part-type"
+msgid "Linux Root Verity Signature Partition (HPPA/PARISC)"
+msgstr "Linux ildiz Verity imzo boʻlimi (HPPA/PARISC)"
+
+#: udisks/udisksclient.c:2447
+msgctxt "part-type"
+msgid "Linux Root Verity Signature Partition (64-bit PowerPC LittleEndian)"
+msgstr "Linux ildiz Verity imzo boʻlimi (64-bit PowerPC LittleEndian)"
+
+#: udisks/udisksclient.c:2448
+msgctxt "part-type"
+msgid "Linux Root Verity Signature Partition (64-bit PowerPC BigEndian)"
+msgstr "Linux ildiz Verity imzo boʻlimi (64-bit PowerPC BigEndian)"
+
+#: udisks/udisksclient.c:2449
+msgctxt "part-type"
+msgid "Linux Root Verity Signature Partition (32-bit PowerPC)"
+msgstr "Linux ildiz Verity imzo boʻlimi (32-bit PowerPC)"
+
+#: udisks/udisksclient.c:2450
+msgctxt "part-type"
+msgid "Linux Root Verity Signature Partition (RISC-V 32-bit)"
+msgstr "Linux ildiz Verity imzo boʻlimi (RISC-V 32-bit)"
+
+#: udisks/udisksclient.c:2451
+msgctxt "part-type"
+msgid "Linux Root Verity Signature Partition (RISC-V 64-bit)"
+msgstr "Linux ildiz Verity imzo boʻlimi (RISC-V 64-bit)"
+
+#: udisks/udisksclient.c:2452
+msgctxt "part-type"
+msgid "Linux Root Verity Signature Partition (s390)"
+msgstr "Linux ildiz Verity imzo boʻlimi (s390)"
+
+#: udisks/udisksclient.c:2453
+msgctxt "part-type"
+msgid "Linux Root Verity Signature Partition (s390x)"
+msgstr "Linux ildiz Verity imzo boʻlimi (s390x)"
+
+#: udisks/udisksclient.c:2454
+msgctxt "part-type"
+msgid "Linux Root Verity Signature Partition (TILE-Gx)"
+msgstr "Linux ildiz Verity imzo boʻlimi (TILE-Gx)"
+
+#: udisks/udisksclient.c:2455
+msgctxt "part-type"
+msgid "Linux Root Verity Signature Partition (amd64/x86_64)"
+msgstr "Linux ildiz Verity imzo boʻlimi (amd64/x86_64)"
+
+#: udisks/udisksclient.c:2456
+msgctxt "part-type"
+msgid "Linux Root Verity Signature Partition (x86)"
+msgstr "Linux ildiz Verity imzo boʻlimi (x86)"
+
+#: udisks/udisksclient.c:2457
+msgctxt "part-type"
+msgid "Linux /usr/ Verity Signature Partition (Alpha)"
+msgstr "Linux /usr/ Verity imzo boʻlimi (Alpha)"
+
+#: udisks/udisksclient.c:2458
+msgctxt "part-type"
+msgid "Linux /usr/ Verity Signature Partition (ARC)"
+msgstr "Linux /usr/ Verity imzo boʻlimi (ARC)"
+
+#: udisks/udisksclient.c:2459
+msgctxt "part-type"
+msgid "Linux /usr/ Verity Signature Partition (32-bit ARM)"
+msgstr "Linux /usr/ Verity imzo boʻlimi (32-bit ARM)"
+
+#: udisks/udisksclient.c:2460
+msgctxt "part-type"
+msgid "Linux /usr/ Verity Signature Partition (64-bit ARM/AArch64)"
+msgstr "Linux /usr/ Verity imzo boʻlimi (64-bit ARM/AArch64)"
+
+#: udisks/udisksclient.c:2461
+msgctxt "part-type"
+msgid "Linux /usr/ Verity Signature Partition (Itanium/IA-64)"
+msgstr "Linux /usr/ Verity imzo boʻlimi (Itanium/IA-64)"
+
+#: udisks/udisksclient.c:2462
+msgctxt "part-type"
+msgid "Linux /usr/ Verity Signature Partition (LoongArch 64-bit)"
+msgstr "Linux /usr/ Verity imzo boʻlimi (LoongArch 64-bit)"
+
+#: udisks/udisksclient.c:2463
+msgctxt "part-type"
+msgid ""
+"Linux /usr/ Verity Signature Partition (32-bit MIPS LittleEndian/mipsel)"
+msgstr "Linux /usr/ Verity imzo boʻlimi (32-bit MIPS LittleEndian/mipsel)"
+
+#: udisks/udisksclient.c:2464
+msgctxt "part-type"
+msgid ""
+"Linux /usr/ Verity Signature Partition (64-bit MIPS LittleEndian/mips64el)"
+msgstr "Linux /usr/ Verity imzo boʻlimi (64-bit MIPS LittleEndian/mips64el)"
+
+#: udisks/udisksclient.c:2465
+msgctxt "part-type"
+msgid "Linux /usr/ Verity Signature Partition (HPPA/PARISC)"
+msgstr "Linux /usr/ Verity imzo boʻlimi (HPPA/PARISC)"
+
+#: udisks/udisksclient.c:2466
+msgctxt "part-type"
+msgid "Linux /usr/ Verity Signature Partition (64-bit PowerPC LittleEndian)"
+msgstr "Linux /usr/ Verity imzo boʻlimi (64-bit PowerPC LittleEndian)"
+
+#: udisks/udisksclient.c:2467
+msgctxt "part-type"
+msgid "Linux /usr/ Verity Signature Partition (64-bit PowerPC BigEndian)"
+msgstr "Linux /usr/ Verity imzo boʻlimi (64-bit PowerPC BigEndian)"
+
+#: udisks/udisksclient.c:2468
+msgctxt "part-type"
+msgid "Linux /usr/ Verity Signature Partition (32-bit PowerPC)"
+msgstr "Linux /usr/ Verity imzo boʻlimi (32-bit PowerPC)"
+
+#: udisks/udisksclient.c:2469
+msgctxt "part-type"
+msgid "Linux /usr/ Verity Signature Partition (RISC-V 32-bit)"
+msgstr "Linux /usr/ Verity imzo boʻlimi (RISC-V 32-bit)"
+
+#: udisks/udisksclient.c:2470
+msgctxt "part-type"
+msgid "Linux /usr/ Verity Signature Partition (RISC-V 64-bit)"
+msgstr "Linux /usr/ Verity imzo boʻlimi (RISC-V 64-bit)"
+
+#: udisks/udisksclient.c:2471
+msgctxt "part-type"
+msgid "Linux /usr/ Verity Signature Partition (s390)"
+msgstr "Linux /usr/ Verity imzo boʻlimi (s390)"
+
+#: udisks/udisksclient.c:2472
+msgctxt "part-type"
+msgid "Linux /usr/ Verity Signature Partition (s390x)"
+msgstr "Linux /usr/ Verity imzo boʻlimi (s390x)"
+
+#: udisks/udisksclient.c:2473
+msgctxt "part-type"
+msgid "Linux /usr/ Verity Signature Partition (TILE-Gx)"
+msgstr "Linux /usr/ Verity imzo boʻlimi (TILE-Gx)"
+
+#: udisks/udisksclient.c:2474
+msgctxt "part-type"
+msgid "Linux /usr/ Verity Signature Partition (amd64/x86_64)"
+msgstr "Linux /usr/ Verity imzo boʻlimi (amd64/x86_64)"
+
+#: udisks/udisksclient.c:2475
+msgctxt "part-type"
+msgid "Linux /usr/ Verity Signature Partition (x86)"
+msgstr "Linux /usr/ Verity imzo boʻlimi (x86)"
+
+#: udisks/udisksclient.c:2476
+msgctxt "part-type"
+msgid "Linux Variable Data Partition"
+msgstr "Linux oʻzgaruvchan maʼlumotlar boʻlimi"
+
+#: udisks/udisksclient.c:2477
+msgctxt "part-type"
+msgid "Linux Temporary Data Partition"
+msgstr "Linux vaqtinchalik maʼlumotlar boʻlimi"
+
+#: udisks/udisksclient.c:2478
+msgctxt "part-type"
+msgid "Linux Per-user Home Partition"
+msgstr "Linux har bir foydalanuvchi uchun uy boʻlimi"
+
+#: udisks/udisksclient.c:2479
+msgctxt "part-type"
+msgid "Linux Home Partition"
+msgstr "Linux uy boʻlimi"
+
+#: udisks/udisksclient.c:2480
+msgctxt "part-type"
+msgid "Linux Server Data Partition"
+msgstr "Linux server maʼlumotlari boʻlimi"
+
+#: udisks/udisksclient.c:2482
+msgctxt "part-type"
+msgid "Linux Swap"
+msgstr "Linux swap"
+
+#: udisks/udisksclient.c:2483
+msgctxt "part-type"
+msgid "Linux Filesystem"
+msgstr "Linux fayl tizimi"
+
+#: udisks/udisksclient.c:2484
+msgctxt "part-type"
+msgid "Linux RAID"
+msgstr "Linux RAID"
+
+#: udisks/udisksclient.c:2485 udisks/udisksclient.c:2571
+msgctxt "part-type"
+msgid "Linux LVM"
+msgstr "Linux LVM"
+
+#: udisks/udisksclient.c:2486
+msgctxt "part-type"
+msgid "Linux Reserved"
+msgstr "Linux zaxira"
+
+#: udisks/udisksclient.c:2488
+msgctxt "part-type"
+msgid "Basic Data"
+msgstr "Asosiy maʼlumotlar"
+
+#: udisks/udisksclient.c:2489
+msgctxt "part-type"
+msgid "Microsoft Reserved"
+msgstr "Microsoft zaxira"
+
+#: udisks/udisksclient.c:2490
+msgctxt "part-type"
+msgid "Microsoft LDM metadata"
+msgstr "Microsoft LDM metamaʼlumotlari"
+
+#: udisks/udisksclient.c:2491
+msgctxt "part-type"
+msgid "Microsoft LDM data"
+msgstr "Microsoft LDM maʼlumotlari"
+
+#: udisks/udisksclient.c:2492
+msgctxt "part-type"
+msgid "Microsoft Windows Recovery Environment"
+msgstr "Microsoft Windows tiklash muhiti"
+
+#: udisks/udisksclient.c:2494
+msgctxt "part-type"
+msgid "Apple HFS/HFS+"
+msgstr "Apple HFS/HFS+"
+
+#: udisks/udisksclient.c:2495
+msgctxt "part-type"
+msgid "Apple APFS"
+msgstr "Apple APFS"
+
+#: udisks/udisksclient.c:2496 udisks/udisksclient.c:2550
+msgctxt "part-type"
+msgid "Apple UFS"
+msgstr "Apple UFS"
+
+#: udisks/udisksclient.c:2497
+msgctxt "part-type"
+msgid "Apple ZFS"
+msgstr "Apple ZFS"
+
+#: udisks/udisksclient.c:2498
+msgctxt "part-type"
+msgid "Apple RAID"
+msgstr "Apple RAID"
+
+#: udisks/udisksclient.c:2499
+msgctxt "part-type"
+msgid "Apple RAID (offline)"
+msgstr "Apple RAID (oflayn)"
+
+#: udisks/udisksclient.c:2500
+msgctxt "part-type"
+msgid "Apple Boot"
+msgstr "Apple yuklash"
+
+#: udisks/udisksclient.c:2501
+msgctxt "part-type"
+msgid "Apple Label"
+msgstr "Apple yorligʻi"
+
+#: udisks/udisksclient.c:2502
+msgctxt "part-type"
+msgid "Apple TV Recovery"
+msgstr "Apple TV tiklash"
+
+#: udisks/udisksclient.c:2503
+msgctxt "part-type"
+msgid "Apple Core Storage"
+msgstr "Apple Core Storage"
+
+#: udisks/udisksclient.c:2505
+msgctxt "part-type"
+msgid "HP-UX Data"
+msgstr "HP-UX maʼlumotlari"
+
+#: udisks/udisksclient.c:2506
+msgctxt "part-type"
+msgid "HP-UX Service"
+msgstr "HP-UX xizmati"
+
+#: udisks/udisksclient.c:2508
+msgctxt "part-type"
+msgid "FreeBSD Boot"
+msgstr "FreeBSD yuklash"
+
+#: udisks/udisksclient.c:2509
+msgctxt "part-type"
+msgid "FreeBSD Data"
+msgstr "FreeBSD maʼlumotlari"
+
+#: udisks/udisksclient.c:2510
+msgctxt "part-type"
+msgid "FreeBSD Swap"
+msgstr "FreeBSD Swap"
+
+#: udisks/udisksclient.c:2511
+msgctxt "part-type"
+msgid "FreeBSD UFS"
+msgstr "FreeBSD UFS"
+
+#: udisks/udisksclient.c:2512
+msgctxt "part-type"
+msgid "FreeBSD Vinum"
+msgstr "FreeBSD Vinum"
+
+#: udisks/udisksclient.c:2513
+msgctxt "part-type"
+msgid "FreeBSD ZFS"
+msgstr "FreeBSD ZFS"
+
+#: udisks/udisksclient.c:2515
+msgctxt "part-type"
+msgid "Solaris Boot"
+msgstr "Solaris yuklash"
+
+#: udisks/udisksclient.c:2516
+msgctxt "part-type"
+msgid "Solaris Root"
+msgstr "Solaris ildiz"
+
+#: udisks/udisksclient.c:2517
+msgctxt "part-type"
+msgid "Solaris Swap"
+msgstr "Solaris Swap"
+
+#: udisks/udisksclient.c:2518
+msgctxt "part-type"
+msgid "Solaris Backup"
+msgstr "Solaris zaxira nusxasi"
+
+#: udisks/udisksclient.c:2519
+msgctxt "part-type"
+msgid "Solaris /usr"
+msgstr "Solaris /usr"
+
+#: udisks/udisksclient.c:2520
+msgctxt "part-type"
+msgid "Solaris /var"
+msgstr "Solaris /var"
+
+#: udisks/udisksclient.c:2521
+msgctxt "part-type"
+msgid "Solaris /home"
+msgstr "Solaris /home"
+
+#: udisks/udisksclient.c:2522
+msgctxt "part-type"
+msgid "Solaris Alternate Sector"
+msgstr "Solaris muqobil sektor"
+
+#: udisks/udisksclient.c:2523
+msgctxt "part-type"
+msgid "Solaris Reserved"
+msgstr "Solaris zaxira"
+
+#: udisks/udisksclient.c:2524
+msgctxt "part-type"
+msgid "Solaris Reserved (2)"
+msgstr "Solaris zaxira (2)"
+
+#: udisks/udisksclient.c:2525
+msgctxt "part-type"
+msgid "Solaris Reserved (3)"
+msgstr "Solaris zaxira (3)"
+
+#: udisks/udisksclient.c:2526
+msgctxt "part-type"
+msgid "Solaris Reserved (4)"
+msgstr "Solaris zaxira (4)"
+
+#: udisks/udisksclient.c:2527
+msgctxt "part-type"
+msgid "Solaris Reserved (5)"
+msgstr "Solaris zaxira (5)"
+
+#: udisks/udisksclient.c:2529
+msgctxt "part-type"
+msgid "NetBSD Swap"
+msgstr "NetBSD Swap"
+
+#: udisks/udisksclient.c:2530
+msgctxt "part-type"
+msgid "NetBSD FFS"
+msgstr "NetBSD FFS"
+
+#: udisks/udisksclient.c:2531
+msgctxt "part-type"
+msgid "NetBSD LFS"
+msgstr "NetBSD LFS"
+
+#: udisks/udisksclient.c:2532
+msgctxt "part-type"
+msgid "NetBSD RAID"
+msgstr "NetBSD RAID"
+
+#: udisks/udisksclient.c:2533
+msgctxt "part-type"
+msgid "NetBSD Concatenated"
+msgstr "NetBSD birlashtirilgan"
+
+#: udisks/udisksclient.c:2534
+msgctxt "part-type"
+msgid "NetBSD Encrypted"
+msgstr "NetBSD shifrlangan"
+
+#: udisks/udisksclient.c:2536
+msgctxt "part-type"
+msgid "VMWare VMFS"
+msgstr "VMWare VMFS"
+
+#: udisks/udisksclient.c:2537
+msgctxt "part-type"
+msgid "VMWare vmkcore"
+msgstr "VMWare vmkcore"
+
+#: udisks/udisksclient.c:2539
+msgctxt "part-type"
+msgid "ChromeOS Firmware"
+msgstr "ChromeOS mikrodasturi"
+
+#: udisks/udisksclient.c:2540
+msgctxt "part-type"
+msgid "ChromeOS Kernel"
+msgstr "ChromeOS yadrosi"
+
+#: udisks/udisksclient.c:2541
+msgctxt "part-type"
+msgid "ChromeOS Root Filesystem"
+msgstr "ChromeOS ildiz fayl tizimi"
+
+#: udisks/udisksclient.c:2542
+msgctxt "part-type"
+msgid "ChromeOS Reserved"
+msgstr "ChromeOS zaxira"
+
+#: udisks/udisksclient.c:2546
+msgctxt "part-type"
+msgid "Intel FFS Reserved"
+msgstr "Intel FFS zaxira"
+
+#: udisks/udisksclient.c:2551
+msgctxt "part-type"
+msgid "Apple HFS/HFS"
+msgstr "Apple HFS/HFS"
+
+#: udisks/udisksclient.c:2552
+msgctxt "part-type"
+msgid "Apple Partition Map"
+msgstr "Apple boʻlimlar xaritasi"
+
+#: udisks/udisksclient.c:2553
+msgctxt "part-type"
+msgid "Unused"
+msgstr "Ishlatilmagan"
+
+#: udisks/udisksclient.c:2554
+msgctxt "part-type"
+msgid "Empty"
+msgstr "Boʻsh"
+
+#: udisks/udisksclient.c:2555
+msgctxt "part-type"
+msgid "Driver"
+msgstr "Drayver"
+
+#: udisks/udisksclient.c:2556
+msgctxt "part-type"
+msgid "Driver 4.3"
+msgstr "Drayver 4.3"
+
+#: udisks/udisksclient.c:2557
+msgctxt "part-type"
+msgid "ProDOS file system"
+msgstr "ProDOS fayl tizimi"
+
+#: udisks/udisksclient.c:2558
+msgctxt "part-type"
+msgid "FAT 12"
+msgstr "FAT 12"
+
+#: udisks/udisksclient.c:2559
+msgctxt "part-type"
+msgid "FAT 16"
+msgstr "FAT 16"
+
+#: udisks/udisksclient.c:2560
+msgctxt "part-type"
+msgid "FAT 32"
+msgstr "FAT 32"
+
+#: udisks/udisksclient.c:2561
+msgctxt "part-type"
+msgid "FAT 16 (Windows)"
+msgstr "FAT 16 (Windows)"
+
+#: udisks/udisksclient.c:2562
+msgctxt "part-type"
+msgid "FAT 32 (Windows)"
+msgstr "FAT 32 (Windows)"
+
+#: udisks/udisksclient.c:2565
+msgctxt "part-type"
+msgid "Extended"
+msgstr "Kengaytirilgan"
+
+#: udisks/udisksclient.c:2566
+msgctxt "part-type"
+msgid "EFI GPT"
+msgstr "EFI GPT"
+
+#: udisks/udisksclient.c:2567
+msgctxt "part-type"
+msgid "EFI (FAT-12/16/32)"
+msgstr "EFI (FAT-12/16/32)"
+
+#: udisks/udisksclient.c:2568
+msgctxt "part-type"
+msgid "Linux swap"
+msgstr "Linux swap"
+
+#: udisks/udisksclient.c:2569
+msgctxt "part-type"
+msgid "Linux"
+msgstr "Linux"
+
+#: udisks/udisksclient.c:2570
+msgctxt "part-type"
+msgid "Linux Extended"
+msgstr "Linux kengaytirilgan"
+
+#: udisks/udisksclient.c:2572
+msgctxt "part-type"
+msgid "Linux RAID auto"
+msgstr "Linux RAID avtomatik"
+
+#: udisks/udisksclient.c:2573
+msgctxt "part-type"
+msgid "FAT12"
+msgstr "FAT12"
+
+#: udisks/udisksclient.c:2574
+msgctxt "part-type"
+msgid "FAT16 <32M"
+msgstr "FAT16 <32M"
+
+#: udisks/udisksclient.c:2575
+msgctxt "part-type"
+msgid "FAT16"
+msgstr "FAT16"
+
+#: udisks/udisksclient.c:2576
+msgctxt "part-type"
+msgid "NTFS/exFAT/HPFS"
+msgstr "NTFS/exFAT/HPFS"
+
+#: udisks/udisksclient.c:2577
+msgctxt "part-type"
+msgid "W95 FAT32"
+msgstr "W95 FAT32"
+
+#: udisks/udisksclient.c:2578
+msgctxt "part-type"
+msgid "W95 FAT32 (LBA)"
+msgstr "W95 FAT32 (LBA)"
+
+#: udisks/udisksclient.c:2579
+msgctxt "part-type"
+msgid "W95 FAT16 (LBA)"
+msgstr "W95 FAT16 (LBA)"
+
+#: udisks/udisksclient.c:2580
+msgctxt "part-type"
+msgid "W95 Ext d (LBA)"
+msgstr "W95 Ext d (LBA)"
+
+#: udisks/udisksclient.c:2581
+msgctxt "part-type"
+msgid "Hidden FAT12"
+msgstr "Yashirin FAT12"
+
+#: udisks/udisksclient.c:2582
+msgctxt "part-type"
+msgid "Hidden FAT16 <32M"
+msgstr "Yashirin FAT16 <32M"
+
+#: udisks/udisksclient.c:2583
+msgctxt "part-type"
+msgid "Hidden FAT16"
+msgstr "Yashirin FAT16"
+
+#: udisks/udisksclient.c:2584
+msgctxt "part-type"
+msgid "Hidden HPFS/NTFS"
+msgstr "Yashirin HPFS/NTFS"
+
+#: udisks/udisksclient.c:2585
+msgctxt "part-type"
+msgid "Hidden W95 FAT32"
+msgstr "Yashirin W95 FAT32"
+
+#: udisks/udisksclient.c:2586
+msgctxt "part-type"
+msgid "Hidden W95 FAT32 (LBA)"
+msgstr "Yashirin W95 FAT32 (LBA)"
+
+#: udisks/udisksclient.c:2587
+msgctxt "part-type"
+msgid "Hidden W95 FAT16 (LBA)"
+msgstr "Yashirin W95 FAT16 (LBA)"
+
+#: udisks/udisksclient.c:2588
+msgctxt "part-type"
+msgid "OPUS"
+msgstr "OPUS"
+
+#: udisks/udisksclient.c:2589
+msgctxt "part-type"
+msgid "Compaq diagnostics"
+msgstr "Compaq diagnostikasi"
+
+#: udisks/udisksclient.c:2590
+msgctxt "part-type"
+msgid "PartitionMagic"
+msgstr "PartitionMagic"
+
+#: udisks/udisksclient.c:2591
+msgctxt "part-type"
+msgid "Minix"
+msgstr "Minix"
+
+#: udisks/udisksclient.c:2592 udisks/udisksclient.c:2593
+msgctxt "part-type"
+msgid "Hibernation"
+msgstr "Gibernatsiya"
+
+#: udisks/udisksclient.c:2594
+msgctxt "part-type"
+msgid "FreeBSD"
+msgstr "FreeBSD"
+
+#: udisks/udisksclient.c:2595
+msgctxt "part-type"
+msgid "OpenBSD"
+msgstr "OpenBSD"
+
+#: udisks/udisksclient.c:2596 udisks/udisksclient.c:2597
+msgctxt "part-type"
+msgid "Mac OS X"
+msgstr "Mac OS X"
+
+#: udisks/udisksclient.c:2598
+msgctxt "part-type"
+msgid "Solaris boot"
+msgstr "Solaris yuklash"
+
+#: udisks/udisksclient.c:2599
+msgctxt "part-type"
+msgid "Solaris"
+msgstr "Solaris"
+
+#: udisks/udisksclient.c:2600
+msgctxt "part-type"
+msgid "BeOS BFS"
+msgstr "BeOS BFS"
+
+#: udisks/udisksclient.c:2601
+msgctxt "part-type"
+msgid "SkyOS SkyFS"
+msgstr "SkyOS SkyFS"
+
+#: udisks/udisksclient.c:2744
+msgctxt "job"
+msgid "SMART self-test"
+msgstr "SMART oʻz-oʻzini sinovi"
+
+#: udisks/udisksclient.c:2745
+msgctxt "job"
+msgid "Ejecting Medium"
+msgstr "Tashuvchi chiqarilmoqda"
+
+#: udisks/udisksclient.c:2746
+msgctxt "job"
+msgid "Unlocking Device"
+msgstr "Qurilma ochilmoqda"
+
+#: udisks/udisksclient.c:2747
+msgctxt "job"
+msgid "Locking Device"
+msgstr "Qurilma qulflanmoqda"
+
+#: udisks/udisksclient.c:2748
+msgctxt "job"
+msgid "Modifying Encrypted Device"
+msgstr "Shifrlangan qurilma oʻzgartirilmoqda"
+
+#: udisks/udisksclient.c:2749
+msgctxt "job"
+msgid "Resizing Encrypted Device"
+msgstr "Shifrlangan qurilma hajmi oʻzgartirilmoqda"
+
+#: udisks/udisksclient.c:2750
+msgctxt "job"
+msgid "Converting Encrypted Device"
+msgstr "Shifrlangan qurilma oʻtkazilmoqda"
+
+#: udisks/udisksclient.c:2751
+msgctxt "job"
+msgid "Backing Up Header of an Encrypted Device"
+msgstr "Shifrlangan qurilma sarlavhasining zaxira nusxasi olinmoqda"
+
+#: udisks/udisksclient.c:2752
+msgctxt "job"
+msgid "Restoring Header of an Encrypted Device"
+msgstr "Shifrlangan qurilma sarlavhasi tiklanmoqda"
+
+#: udisks/udisksclient.c:2753
+msgctxt "job"
+msgid "Starting Swap Device"
+msgstr "Swap qurilmasi ishga tushirilmoqda"
+
+#: udisks/udisksclient.c:2754
+msgctxt "job"
+msgid "Stopping Swap Device"
+msgstr "Swap qurilmasi toʻxtatilmoqda"
+
+#: udisks/udisksclient.c:2755
+msgctxt "job"
+msgid "Modifying Swap Device"
+msgstr "Swap qurilmasi oʻzgartirilmoqda"
+
+#: udisks/udisksclient.c:2756
+msgctxt "job"
+msgid "Checking Filesystem"
+msgstr "Fayl tizimi tekshirilmoqda"
+
+#: udisks/udisksclient.c:2757
+msgctxt "job"
+msgid "Mounting Filesystem"
+msgstr "Fayl tizimi ulanmoqda"
+
+#: udisks/udisksclient.c:2758
+msgctxt "job"
+msgid "Unmounting Filesystem"
+msgstr "Fayl tizimi uzilmoqda"
+
+#: udisks/udisksclient.c:2759
+msgctxt "job"
+msgid "Modifying Filesystem"
+msgstr "Fayl tizimi oʻzgartirilmoqda"
+
+#: udisks/udisksclient.c:2760
+msgctxt "job"
+msgid "Repairing Filesystem"
+msgstr "Fayl tizimi tuzatilmoqda"
+
+#: udisks/udisksclient.c:2761
+msgctxt "job"
+msgid "Resizing Filesystem"
+msgstr "Fayl tizimi hajmi oʻzgartirilmoqda"
+
+#: udisks/udisksclient.c:2762
+msgctxt "job"
+msgid "Erasing Device"
+msgstr "Qurilma tozalanmoqda"
+
+#: udisks/udisksclient.c:2763
+msgctxt "job"
+msgid "Creating Filesystem"
+msgstr "Fayl tizimi yaratilmoqda"
+
+#: udisks/udisksclient.c:2764
+msgctxt "job"
+msgid "Setting Up Loop Device"
+msgstr "Loop qurilmasi sozlanmoqda"
+
+#: udisks/udisksclient.c:2765
+msgctxt "job"
+msgid "Modifying Partition"
+msgstr "Boʻlim oʻzgartirilmoqda"
+
+#: udisks/udisksclient.c:2766
+msgctxt "job"
+msgid "Deleting Partition"
+msgstr "Boʻlim oʻchirilmoqda"
+
+#: udisks/udisksclient.c:2767
+msgctxt "job"
+msgid "Creating Partition"
+msgstr "Boʻlim yaratilmoqda"
+
+#: udisks/udisksclient.c:2768
+msgctxt "job"
+msgid "Cleaning Up"
+msgstr "Tozalanmoqda"
+
+#: udisks/udisksclient.c:2769
+msgctxt "job"
+msgid "ATA Secure Erase"
+msgstr "ATA xavfsiz tozalash"
+
+#: udisks/udisksclient.c:2770
+msgctxt "job"
+msgid "ATA Enhanced Secure Erase"
+msgstr "ATA kuchaytirilgan xavfsiz tozalash"
+
+#: udisks/udisksclient.c:2771
+msgctxt "job"
+msgid "Stopping RAID Array"
+msgstr "RAID massivi toʻxtatilmoqda"
+
+#: udisks/udisksclient.c:2772
+msgctxt "job"
+msgid "Starting RAID Array"
+msgstr "RAID massivi ishga tushirilmoqda"
+
+#: udisks/udisksclient.c:2773
+msgctxt "job"
+msgid "Marking Device as Faulty"
+msgstr "Qurilma nosoz deb belgilanmoqda"
+
+#: udisks/udisksclient.c:2774
+msgctxt "job"
+msgid "Removing Device from Array"
+msgstr "Qurilma massivdan olib tashlanmoqda"
+
+#: udisks/udisksclient.c:2775
+msgctxt "job"
+msgid "Adding Device to Array"
+msgstr "Qurilma massivga qoʻshilmoqda"
+
+#: udisks/udisksclient.c:2776
+msgctxt "job"
+msgid "Setting Write-Intent Bitmap"
+msgstr "Yozish niyati bitmapi oʻrnatilmoqda"
+
+#: udisks/udisksclient.c:2777
+msgctxt "job"
+msgid "Creating RAID Array"
+msgstr "RAID massivi yaratilmoqda"
+
+#: udisks/udisksclient.c:2784
+#, c-format
+msgctxt "unknown-job"
+msgid "Unknown (%s)"
+msgstr "Nomaʼlum (%s)"
+
+#: udisks/udisksobjectinfo.c:162
+msgctxt "media-type"
+msgid "Thumb"
+msgstr "Fleshka"
+
+#: udisks/udisksobjectinfo.c:164
+msgctxt "media-type"
+msgid "Floppy"
+msgstr "Disketa"
+
+#: udisks/udisksobjectinfo.c:165
+msgctxt "media-type"
+msgid "Zip"
+msgstr "Zip"
+
+#: udisks/udisksobjectinfo.c:166
+msgctxt "media-type"
+msgid "Jaz"
+msgstr "Jaz"
+
+#: udisks/udisksobjectinfo.c:168
+msgctxt "media-type"
+msgid "Flash"
+msgstr "Flash"
+
+#: udisks/udisksobjectinfo.c:169
+msgctxt "media-type"
+msgid "MemoryStick"
+msgstr "MemoryStick"
+
+#: udisks/udisksobjectinfo.c:170
+msgctxt "media-type"
+msgid "SmartMedia"
+msgstr "SmartMedia"
+
+#: udisks/udisksobjectinfo.c:171
+msgctxt "media-type"
+msgid "CompactFlash"
+msgstr "CompactFlash"
+
+#: udisks/udisksobjectinfo.c:172
+msgctxt "media-type"
+msgid "MMC"
+msgstr "MMC"
+
+#: udisks/udisksobjectinfo.c:172 udisks/udisksobjectinfo.c:173
+#: udisks/udisksobjectinfo.c:174 udisks/udisksobjectinfo.c:175
+msgctxt "media-type"
+msgid "SD"
+msgstr "SD"
+
+#: udisks/udisksobjectinfo.c:174
+msgctxt "media-type"
+msgid "SDXC"
+msgstr "SDXC"
+
+#: udisks/udisksobjectinfo.c:175
+msgctxt "media-type"
+msgid "SDHC"
+msgstr "SDHC"
+
+#: udisks/udisksobjectinfo.c:177
+msgctxt "media-type"
+msgid "CD-ROM"
+msgstr "CD-ROM"
+
+#: udisks/udisksobjectinfo.c:177 udisks/udisksobjectinfo.c:178
+#: udisks/udisksobjectinfo.c:179 udisks/udisksobjectinfo.c:194
+#: udisks/udisksobjectinfo.c:195 udisks/udisksobjectinfo.c:196
+msgctxt "media-type"
+msgid "CD"
+msgstr "CD"
+
+#: udisks/udisksobjectinfo.c:178
+msgctxt "media-type"
+msgid "CD-R"
+msgstr "CD-R"
+
+#: udisks/udisksobjectinfo.c:179
+msgctxt "media-type"
+msgid "CD-RW"
+msgstr "CD-RW"
+
+#: udisks/udisksobjectinfo.c:180 udisks/udisksobjectinfo.c:181
+#: udisks/udisksobjectinfo.c:182 udisks/udisksobjectinfo.c:183
+#: udisks/udisksobjectinfo.c:184 udisks/udisksobjectinfo.c:185
+#: udisks/udisksobjectinfo.c:186 udisks/udisksobjectinfo.c:187
+msgctxt "media-type"
+msgid "DVD"
+msgstr "DVD"
+
+#: udisks/udisksobjectinfo.c:181
+msgctxt "media-type"
+msgid "DVD-R"
+msgstr "DVD-R"
+
+#: udisks/udisksobjectinfo.c:182
+msgctxt "media-type"
+msgid "DVD-RW"
+msgstr "DVD-RW"
+
+#: udisks/udisksobjectinfo.c:183
+msgctxt "media-type"
+msgid "DVD-RAM"
+msgstr "DVD-RAM"
+
+#: udisks/udisksobjectinfo.c:184
+msgctxt "media-type"
+msgid "DVD+R"
+msgstr "DVD+R"
+
+#: udisks/udisksobjectinfo.c:185
+msgctxt "media-type"
+msgid "DVD+RW"
+msgstr "DVD+RW"
+
+#: udisks/udisksobjectinfo.c:186
+msgctxt "media-type"
+msgid "DVD+R DL"
+msgstr "DVD+R DL"
+
+#: udisks/udisksobjectinfo.c:187
+msgctxt "media-type"
+msgid "DVD+RW DL"
+msgstr "DVD+RW DL"
+
+#: udisks/udisksobjectinfo.c:188
+msgctxt "media-type"
+msgid "BD-ROM"
+msgstr "BD-ROM"
+
+#: udisks/udisksobjectinfo.c:188 udisks/udisksobjectinfo.c:189
+#: udisks/udisksobjectinfo.c:190
+msgctxt "media-type"
+msgid "Blu-Ray"
+msgstr "Blu-Ray"
+
+#: udisks/udisksobjectinfo.c:189
+msgctxt "media-type"
+msgid "BD-R"
+msgstr "BD-R"
+
+#: udisks/udisksobjectinfo.c:190
+msgctxt "media-type"
+msgid "BD-RE"
+msgstr "BD-RE"
+
+#: udisks/udisksobjectinfo.c:191 udisks/udisksobjectinfo.c:192
+#: udisks/udisksobjectinfo.c:193
+msgctxt "media-type"
+msgid "HDDVD"
+msgstr "HDDVD"
+
+#: udisks/udisksobjectinfo.c:192
+msgctxt "media-type"
+msgid "HDDVD-R"
+msgstr "HDDVD-R"
+
+#: udisks/udisksobjectinfo.c:193
+msgctxt "media-type"
+msgid "HDDVD-RW"
+msgstr "HDDVD-RW"
+
+#: udisks/udisksobjectinfo.c:194
+msgctxt "media-type"
+msgid "MO"
+msgstr "MO"
+
+#: udisks/udisksobjectinfo.c:195
+msgctxt "media-type"
+msgid "MRW"
+msgstr "MRW"
+
+#: udisks/udisksobjectinfo.c:196
+msgctxt "media-type"
+msgid "MRW-W"
+msgstr "MRW-W"
+
+#: udisks/udisksobjectinfo.c:252
+#, c-format
+msgid "%s Block Device"
+msgstr "%s blok qurilmasi"
+
+#: udisks/udisksobjectinfo.c:256
+msgid "Block Device"
+msgstr "Blok qurilmasi"
+
+#: udisks/udisksobjectinfo.c:265
+#, c-format
+msgctxt "part-block"
+msgid "Partition %u of %s"
+msgstr "%2$s ning %1$u-boʻlimi"
+
+#: udisks/udisksobjectinfo.c:275
+#, c-format
+msgctxt "one-liner-block"
+msgid "%s (%s)"
+msgstr "%s (%s)"
+
+#: udisks/udisksobjectinfo.c:308
+#, c-format
+msgid "%s Loop Device"
+msgstr "%s loop qurilmasi"
+
+#: udisks/udisksobjectinfo.c:312
+msgid "Loop Device"
+msgstr "Loop qurilmasi"
+
+#: udisks/udisksobjectinfo.c:321
+#, c-format
+msgctxt "part-loop"
+msgid "Partition %u of %s"
+msgstr "%2$s ning %1$u-boʻlimi"
+
+#: udisks/udisksobjectinfo.c:332
+#, c-format
+msgctxt "one-liner-loop"
+msgid "%s — %s (%s)"
+msgstr "%s — %s (%s)"
+
+#: udisks/udisksobjectinfo.c:352
+msgctxt "mdraid-desc"
+msgid "RAID-0 Array"
+msgstr "RAID-0 massivi"
+
+#: udisks/udisksobjectinfo.c:354
+msgctxt "mdraid-desc"
+msgid "RAID-1 Array"
+msgstr "RAID-1 massivi"
+
+#: udisks/udisksobjectinfo.c:356
+msgctxt "mdraid-desc"
+msgid "RAID-4 Array"
+msgstr "RAID-4 massivi"
+
+#: udisks/udisksobjectinfo.c:358
+msgctxt "mdraid-desc"
+msgid "RAID-5 Array"
+msgstr "RAID-5 massivi"
+
+#: udisks/udisksobjectinfo.c:360
+msgctxt "mdraid-desc"
+msgid "RAID-6 Array"
+msgstr "RAID-6 massivi"
+
+#: udisks/udisksobjectinfo.c:362
+msgctxt "mdraid-desc"
+msgid "RAID-10 Array"
+msgstr "RAID-10 massivi"
+
+#: udisks/udisksobjectinfo.c:364
+msgctxt "mdraid-desc"
+msgid "RAID Array"
+msgstr "RAID massivi"
+
+#: udisks/udisksobjectinfo.c:405
+#, c-format
+msgctxt "mdraid-desc"
+msgid "%s %s"
+msgstr "%s %s"
+
+#: udisks/udisksobjectinfo.c:420
+#, c-format
+msgctxt "part-raid"
+msgid "Partition %u of %s"
+msgstr "%2$s ning %1$u-boʻlimi"
+
+#: udisks/udisksobjectinfo.c:435
+#, c-format
+msgctxt "one-liner-mdraid-running"
+msgid "%s — %s (%s)"
+msgstr "%s — %s (%s)"
+
+#: udisks/udisksobjectinfo.c:446
+#, c-format
+msgctxt "one-liner-mdraid-not-running"
+msgid "%s — %s"
+msgstr "%s — %s"
+
+#: udisks/udisksobjectinfo.c:459
+#, c-format
+msgctxt "one-liner-mdraid-no-name-running"
+msgid "%s — %s"
+msgstr "%s — %s"
+
+#: udisks/udisksobjectinfo.c:468
+#, c-format
+msgctxt "one-liner-mdraid-no-name-not-running"
+msgid "%s"
+msgstr "%s"
+
+#: udisks/udisksobjectinfo.c:597
+#, c-format
+msgctxt "drive-with-fixed-media"
+msgid "%s Drive"
+msgstr "%s disk"
+
+#: udisks/udisksobjectinfo.c:601
+#, c-format
+msgctxt "drive-with-generic-media"
+msgid "%s Disk"
+msgstr "%s disk"
+
+#: udisks/udisksobjectinfo.c:605
+#, c-format
+msgctxt "flash-media"
+msgid "%s Card"
+msgstr "%s karta"
+
+#: udisks/udisksobjectinfo.c:609
+#, c-format
+msgctxt "optical-media"
+msgid "%s Disc"
+msgstr "%s disk"
+
+#: udisks/udisksobjectinfo.c:629
+#, c-format
+msgctxt "drive-with-size"
+msgid "%s Drive"
+msgstr "%s disk"
+
+#: udisks/udisksobjectinfo.c:634
+msgctxt "generic-drive"
+msgid "Drive"
+msgstr "Disk"
+
+#: udisks/udisksobjectinfo.c:645
+#, c-format
+msgctxt "disk-non-rotational"
+msgid "%s Disk"
+msgstr "%s disk"
+
+#: udisks/udisksobjectinfo.c:652
+msgctxt "disk-non-rotational"
+msgid "Disk"
+msgstr "Disk"
+
+#: udisks/udisksobjectinfo.c:660
+#, c-format
+msgctxt "disk-hdd"
+msgid "%s Hard Disk"
+msgstr "%s qattiq disk"
+
+#: udisks/udisksobjectinfo.c:665
+msgctxt "disk-hdd"
+msgid "Hard Disk"
+msgstr "Qattiq disk"
+
+#: udisks/udisksobjectinfo.c:673
+#, c-format
+msgctxt "drive-card-reader"
+msgid "%s Card Reader"
+msgstr "%s karta oʻquvchi"
+
+#: udisks/udisksobjectinfo.c:684
+#, c-format
+msgctxt "drive-with-size-and-type"
+msgid "%s %s Drive"
+msgstr "%s %s disk"
+
+#: udisks/udisksobjectinfo.c:690
+#, c-format
+msgctxt "drive-with-type"
+msgid "%s Drive"
+msgstr "%s disk"
+
+#: udisks/udisksobjectinfo.c:736
+#, c-format
+msgctxt "optical-media"
+msgid "Blank %s"
+msgstr "Boʻsh %s"
+
+#: udisks/udisksobjectinfo.c:744
+#, c-format
+msgctxt "optical-media"
+msgid "Mixed %s"
+msgstr "Aralash %s"
+
+#: udisks/udisksobjectinfo.c:752
+#, c-format
+msgctxt "optical-media"
+msgid "Audio %s"
+msgstr "Audio %s"
+
+#: udisks/udisksobjectinfo.c:805
+#, c-format
+msgctxt "part-drive"
+msgid "Partition %u of %s"
+msgstr "%2$s ning %1$u-boʻlimi"
+
+#: udisks/udisksobjectinfo.c:823
+#, c-format
+msgctxt "one-liner-drive"
+msgid "%s — %s [%s] (%s)"
+msgstr "%s — %s [%s] (%s)"
+
+#: udisks/udisksobjectinfo.c:836
+#, c-format
+msgctxt "one-liner-drive"
+msgid "%s — %s (%s)"
+msgstr "%s — %s (%s)"

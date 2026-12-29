@@ -1,0 +1,27 @@
+#!/bin/sh
+# Boot menu entry: start AIOS once with new USB keyboards and mice allowed (aios.usb=allow).
+set -e
+. /usr/share/grub/grub-mkconfig_lib
+k=$(ls -1 /boot/vmlinuz-* 2>/dev/null | sort -V | tail -n 1); [ -n "$k" ] || exit 0
+v=${k#/boot/vmlinuz-}; i=""
+for c in /boot/initrd.img-$v /boot/initramfs-$v.img; do [ -f "$c" ] && i=$c; done
+[ -n "$i" ] || exit 0
+boot_dev=$(${grub_probe} --target=device /boot)
+prep=$(prepare_grub_to_access_device "$boot_dev" | sed 's/^/\t/')
+rel() { make_system_path_relative_to_its_root "$1"; }
+sub=$(make_system_path_relative_to_its_root / | sed "s#^/##"); flags=""
+[ -n "$sub" ] && flags="rootflags=subvol=$sub"
+L=$(sed -n 's/^LANG=//p' /etc/default/locale 2>/dev/null | tr -d '"')
+case "$L" in
+  tk_TM*) title='AIOS: täze USB klawiatura we syçana bir gezek rugsat' ;;
+  uz_UZ*@xorazm|"") title='AIOS: yangı USB klaviatura vä sıçqanğa bir martä ruxsat' ;;
+  uz_UZ*) title='AIOS: yangi USB klaviatura va siçqonçaga bir marta ruxsat' ;;
+  *) title='AIOS: yangı USB klaviatura vä sıçqanğa bir martä ruxsat' ;;
+esac
+cat <<GRUB
+menuentry '$title' --class aios {
+$prep
+	linux $(rel "$k") root=${GRUB_DEVICE_UUID:+UUID=$GRUB_DEVICE_UUID} ro $flags ${GRUB_CMDLINE_LINUX} ${GRUB_CMDLINE_LINUX_DEFAULT} aios.usb=allow
+	initrd $(rel "$i")
+}
+GRUB

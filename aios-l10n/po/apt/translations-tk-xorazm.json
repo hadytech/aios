@@ -1,0 +1,3066 @@
+{
+"0": [
+"Beýle ammardan täzelemek howpsuz ýerine ýetirilip bilinmeýär, şonuň üçin ol deslapky ýagdaýda öçürilen.",
+"Bunday ombordan yangılaşnı xavfsiz amalgä oşırıp bolmaydır, şunıng üçün u dastlabki holatda öçürilgän."
+],
+"1": [
+"Beýle ammaryň maglumatlaryny tanap bolmaýar, şonuň üçin olary ulanmak howply bolup biler.",
+"Bunday ombor maʼlumatların autentifikatsiya qılıp bolmaydır, şunıng üçün ulanı işlätiş xavflı bolışı mumkin."
+],
+"2": [
+"Ammar döretmek we ulanyjy sazlamalary barada apt-secure(8) gollanmasyna serediň.",
+"Ombor yaratış va faydalanuvçı sazlamaları tafsilatları üçün apt-secure(8) qollanmasıgä qarang."
+],
+"3": [
+"'%s' ammary indi gol çekilmedik.",
+"'%s' omborı endi imzolanmağan."
+],
+"4": [
+"'%s' ammarynda indi Release faýly ýok.",
+"'%s' omborıda endi Release faylı yoq."
+],
+"5": [
+"Muňa adatça rugsat berilmeýär, ýöne ony aýlanyp geçmek üçin Acquire::AllowDowngradeToInsecureRepositories opsiýasy berildi.",
+"Bunğa odatda ruxsat berilmäydir, lekin unı aylanıp ötiş üçün Acquire::AllowDowngradeToInsecureRepositories variantı berilgän."
+],
+"6": [
+"'%s' ammary gol çekilmedik.",
+"'%s' omborı imzolanmağan."
+],
+"7": [
+"'%s' ammarynda Release faýly ýok.",
+"'%s' omborıda Release faylı yoq."
+],
+"8": [
+"'%s' ammary diňe gowşak howpsuzlyk maglumatyny berýär.",
+"'%s' omborı tek zaif xavfsizlik maʼlumatını beredir."
+],
+"9": [
+"%s üçin readlink şowsuz boldy",
+"%s üçün readlink bajarılmadı"
+],
+"10": [
+"%s üçin stat şowsuz boldy",
+"%s üçün stat bajarılmadı"
+],
+"11": [
+"Haş jemi gabat gelmedi",
+"Haş yığındısı mos kelmädi"
+],
+"12": [
+"Bu ýüklemäni howpsuz ýerine ýetirmek üçin maglumat ýeterlik däl",
+"Bu yükläp alışnı xavfsiz bajarış üçün maʼlumat yetärli emas"
+],
+"13": [
+"adyny üýtgedip bolmady, %s (%s -> %s).",
+"atını özgärtip bolmadı, %s (%s -> %s)."
+],
+"14": [
+"Ölçeg gabat gelmedi",
+"Ölçäm mos kelmädi"
+],
+"15": [
+"Faýl formaty nädogry",
+"Fayl formatı notoğrı"
+],
+"16": [
+"Gol ýalňyşlygy",
+"Imzo xatası"
+],
+"17": [
+"Açyk gol çekilen faýl nädogry, '%s' alyndy (tor tanamagy talap edýärmi?)",
+"Oçıq imzolanğan fayl yaroqsız, '%s' alındı (tarmaq autentifikatsiya talab qıladırmı?)"
+],
+"18": [
+"Goly barlamakda ýalňyşlyk ýüze çykdy. Ammar täzelenmedi we öňki indeks faýllary ulanylar. OpenPGP goluny barlamak şowsuz: %s: %s",
+"Imzonı tekşirişdä xata yüz berdi. Ombor yangılanmadı va aldıngı indeks faylları işlätiladir. OpenPGP imzosını tekşiriş bajarılmadı: %s: %s"
+],
+"19": [
+"OpenPGP goluny barlamak şowsuz: %s: %s",
+"OpenPGP imzosını tekşiriş bajarılmadı: %s: %s"
+],
+"20": [
+"'%s' sazlanan faýlyny almak geçildi, sebäbi '%s' ammarynda '%s' komponenti ýok (sources.list-de komponent ýalňyş ýazylanmy?)",
+"'%s' sazlanğan faylını alış ötkäzib yuborıldı, çünki '%s' omborıda '%s' komponenti yoq (sources.list da komponent notoğrı yazılğanmı?)"
+],
+"21": [
+"'%s' sazlanan faýlyny almak geçildi, sebäbi '%s' ammary '%s' arhitekturasyny goldamaýar",
+"'%s' sazlanğan faylını alış ötkäzib yuborıldı, çünki '%s' omborı '%s' arxitekturasını qollamaydır"
+],
+"22": [
+"'%s' sazlanan faýlyny almak geçildi, sebäbi '%s' ammary ony bermeýän ýaly (sources.list ýazgysy ýalňyşmy?)",
+"'%s' sazlanğan faylını alış ötkäzib yuborıldı, çünki '%s' omborı unı bermäydigängä oxşaydır (sources.list yazuvı notoğrımı?)"
+],
+"23": [
+"'%s' sazlanan faýlyny almak geçildi, sebäbi '%s' ammary onuň üçin diňe gowşak howpsuzlyk maglumatyny berýär",
+"'%s' sazlanğan faylını alış ötkäzib yuborıldı, çünki '%s' omborı unıng üçün tek zaif xavfsizlik maʼlumatını beredir"
+],
+"24": [
+"%s üçin Release faýlynyň möhleti gutardy (%s bäri nädogry). Bu ammar üçin täzelenmeler ulanylmaz.",
+"%s üçün Release faylınıng muddatı tugağan (%s dan beri yaroqsız). Bu ombor üçün yangılanışla qollanmaydır."
+],
+"25": [
+"%s üçin Release faýly heniz hereket etmeýär (ýene %s nädogry). Bu ammar üçin täzelenmeler ulanylmaz.",
+"%s üçün Release faylı häli amal qılmaydır (yänä %s yaroqsız). Bu ombor üçün yangılanışla qollanmaydır."
+],
+"26": [
+"Gapma-garşy distribusiýa: %s (%s garaşylýardy, ýöne %s alyndy)",
+"Ziddiyatlı distributiv: %s (%s kutilgän edi, lekin %s alındı)"
+],
+"27": [
+"'%s' ammary '%s' bahasyny '%s'-dan '%s'-a üýtgetdi",
+"'%s' omborı '%s' qiymatını '%s' dan '%s' gä özgärtti"
+],
+"28": [
+"'%s' ammary %s üçin deslapky ileri tutulyşy %hi-dan %hi-a üýtgetdi.",
+"'%s' omborı %s üçün dastlabki ustuvorlıqnı %hi dan %hi gä özgärtti."
+],
+"29": [
+"Bu barada has köp maglumaty çykyş belliklerinde onlaýn tapyp bolýar: %s",
+"Bu haqıda köpräk maʼlumatnı Reliz eslätmäläridä onlayn tapıp boladır: %s"
+],
+"30": [
+"Bu ammar üçin täzelenmeler ulanylmazdan öň muny anyk kabul etmeli. Jikme-jiklikler üçin %s gollanmasyna serediň.",
+"Bu ombor üçün yangılanışla qollanışdan aldın bunı aniq qabul qılış gäräk. Tafsilatla üçün %s qollanmasıgä qarang."
+],
+"31": [
+"%s alyp bolmady  %s",
+"%s nı alıp bolmadı  %s"
+],
+"32": [
+"Ammarlar açyk gol çekilen InRelease faýlyny bermeli, ýöne %s-de tapylmady.",
+"Omborla oçıq imzolanğan InRelease faylını berişi gäräk, lekin %s da tapılmadı."
+],
+"33": [
+"%s paketi üçin faýly tapyp bilmedim. Bu paketi el bilen bejermelidigiňizi aňladyp biler. (arhitektura ýoklugy sebäpli)",
+"%s paketi üçün faylnı tapa almadım. Bu paketnı qolda tüzätişingiz gäräkligini anglatışı mumkin. (arxitektura yoqlığı sababdän)"
+],
+"34": [
+"'%2$s' paketiniň '%1$s' wersiýasyny ýüklemek üçin çeşme tapylmady",
+"'%2$s' nıng '%1$s' versiyasını yükläp alış üçün manba tapılmadı"
+],
+"35": [
+"%s=%s üçin üýtgeşmeler žurnaly ýok",
+"%s=%s üçün özgärişlä jurnalı yoq"
+],
+"36": [
+"'%s' usuly sazlama arkaly anyk öçürilen.",
+"'%s' usulı sazlama orqalı aniq öçürilgän."
+],
+"37": [
+"Tor ulanmakçy bolsaňyz, %2$s ýerine %1$s ulanmagy unutmaň.",
+"Agar Tor nı işlätmäkçi bolsangız, %2$s orniga %1$s işlätişni unutmang."
+],
+"38": [
+"%s usul draýweri tapylmady.",
+"%s usul drayveri tapılmadı."
+],
+"39": [
+"%s paketi gurnalanmy?",
+"%s paketi ornatılğanmı?"
+],
+"40": [
+"%s usuly dogry başlamady",
+"%s usulı toğrı işgä tüşmädi"
+],
+"41": [
+"'%2$s' sürüjisine '%1$s' bellikli diski salyň we [Enter] basyň.",
+"'%2$s' diskovodıgä '%1$s' yorlıqlı disknı qoyıp, [Enter] nı basıng."
+],
+"42": [
+"%s sanaw bukjasy ýok.",
+"%s ruyxat papkası yoq."
+],
+"43": [
+"%s arhiwler bukjasy ýok.",
+"%s arxivla papkası yoq."
+],
+"44": [
+"%s bukjasyny gulplap bolmady",
+"%s papkasını qulflap bolmadı"
+],
+"45": [
+"Ulgamda '%s' sandbox ulanyjysy ýok, hukuklary taşlap bolmaýar",
+"Tizimdä '%s' sandbox faydalanuvçısı yoq, imtiyozladan vaz keçip bolmaydır"
+],
+"46": [
+"Ýüklemek sandbox-syz root hökmünde ýerine ýetirilýär, sebäbi '%s' faýlyna '%s' ulanyjysy girip bilmedi.",
+"Yükläp alış sandboxsız root sifatıda bajarıladır, çünki '%s' faylıgä '%s' faydalanuvçısı kirä almadı."
+],
+"47": [
+"%s arassalamak goldanmaýar",
+"%s nı tazalaş qollanmaydır"
+],
+"48": [
+"%s okap bolmady",
+"%s nı oqıp bolmadı"
+],
+"49": [
+"%li / %li faýl alynýar (%s galdy)",
+"%li / %li fayl alınış (%s qaldı)"
+],
+"50": [
+"%li / %li faýl alynýar",
+"%li / %li fayl alınış"
+],
+"51": [
+"%s paketini täzeden gurnamaly, ýöne onuň üçin arhiw tapyp bilmedim.",
+"%s paketini qayta ornatış gäräk, lekin unıng üçün arxiv tapa almadım."
+],
+"52": [
+"Ýalňyşlyk, pkgProblemResolver::Resolve bozulmalar döretdi, munuň sebäbi saklanýan paketler bolup biler.",
+"Xata, pkgProblemResolver::Resolve buzılışla yarattı, bunga tutıp turılğan paketla sabab bolışı mumkin."
+],
+"53": [
+"Meseleleri düzedip bolmady, sizde saklanýan bozuk paketler bar.",
+"Muammolanı tüzätip bolmadı, sizdä tutıp turılğan buzılğan paketla bar."
+],
+"54": [
+"Paket sanawlaryny ýa-da ýagdaý faýlyny derňäp ýa-da açyp bolmady.",
+"Paket ruyxatların yaki holat faylını tahlil qılıp yaki açıp bolmadı."
+],
+"55": [
+"Bu meseleleri düzetmek üçin apt-get update işledip bilersiňiz",
+"Bu muammolanı tüzätiş üçün apt-get update nı işgä tüşirä alasız"
+],
+"56": [
+"Çeşmeler sanawyny okap bolmady.",
+"Manbala ruyxatını oqıp bolmadı."
+],
+"57": [
+"Regex kompilýasiýa ýalňyşlygy - %s",
+"Regex kompilyatsiya xatası - %s"
+],
+"58": [
+"'%s' işi tapylmady",
+"'%s' vazifası tapılmadı"
+],
+"59": [
+"'%s' regex boýunça hiç hili paket tapylmady",
+"'%s' regex boyıça heç qanday paket tapılmadı"
+],
+"60": [
+"'%s' glob boýunça hiç hili paket tapylmady",
+"'%s' glob boyıça heç qanday paket tapılmadı"
+],
+"61": [
+"%s paketi tapylmady",
+"%s paketi tapılmadı"
+],
+"62": [
+"'%s' paketinden wersiýa saýlap bolmaýar, sebäbi ol doly wirtual",
+"'%s' paketidän versiya saylap bolmaydır, çünki u toliq virtual"
+],
+"63": [
+"'%s' paketinden iň täze wersiýany saýlap bolmaýar, sebäbi ol doly wirtual",
+"'%s' paketidän eng yangı versiyanı saylap bolmaydır, çünki u toliq virtual"
+],
+"64": [
+"%s paketinden dalaşgär wersiýany saýlap bolmaýar, sebäbi onda dalaşgär ýok",
+"%s paketidän nomzod versiyanı saylap bolmaydır, çünki unda nomzod yoq"
+],
+"65": [
+"%s paketinden gurnalan wersiýany saýlap bolmaýar, sebäbi ol gurnalmadyk",
+"%s paketidän ornatılğan versiyanı saylap bolmaydır, çünki u ornatılmağan"
+],
+"66": [
+"'%s' paketinden ne gurnalan, ne-de dalaşgär wersiýany saýlap bolýar, sebäbi onda ikisi hem ýok",
+"'%s' paketidän ornatılğan yaki nomzod versiyanı saylap bolmaydır, çünki unda ikkäläsi ham yoq"
+],
+"67": [
+"'%2$s' üçin '%1$s' çykyşy tapylmady",
+"'%2$s' üçün '%1$s' relizi tapılmadı"
+],
+"68": [
+"'%2$s' üçin '%1$s' wersiýasy tapylmady",
+"'%2$s' üçün '%1$s' versiyası tapılmadı"
+],
+"69": [
+"CD-ROM aýrylýar...\n",
+"CD-ROM üzüliş...\n"
+],
+"70": [
+"CD-ROM birikdiriş nokady %s ulanylýar\n",
+"CD-ROM ulanış nuqtası %s işlätiladir\n"
+],
+"71": [
+"Disk garaşylýar...\n",
+"Diskgä kutiladır...\n"
+],
+"72": [
+"CD-ROM birikdirilýär...\n",
+"CD-ROM ulanış...\n"
+],
+"73": [
+"Kesgitlenýär... ",
+"Aniqlanış... "
+],
+"74": [
+"Saklanan bellik: %s\n",
+"Saqlanğan yorlıq: %s\n"
+],
+"75": [
+"Disk indeks faýllary üçin barlanýar...\n",
+"Disk indeks faylları üçün skanerlänış...\n"
+],
+"76": [
+"%zu paket indeksi, %zu çeşme indeksi, %zu terjime indeksi we %zu gol tapyldy\n",
+"%zu paket indeksi, %zu manba indeksi, %zu tarjima indeksi va %zu imzo tapıldı\n"
+],
+"77": [
+"Hiç hili paket faýly tapylmady, belki bu Debian diski däl ýa-da arhitektura nädogry?",
+"Heç qanday paket faylı tapılmadı, ehtimol bu Debian diski emas yaki arxitektura notoğrı?"
+],
+"78": [
+"'%s' belligi tapyldy\n",
+"'%s' yorlığı tapıldı\n"
+],
+"79": [
+"Bu dogry at däl, täzeden synanyşyň.\n",
+"Bu yaroqlı at emas, qaytadan uruşıp köring.\n"
+],
+"80": [
+"Bu diskiň ady: \n'%s'\n",
+"Bu disknıng atı: \n'%s'\n"
+],
+"81": [
+"Paket sanawlary göçürilýär...",
+"Paket ruyxatları nusxalanış..."
+],
+"82": [
+"Täze çeşmeler sanawy ýazylýar\n",
+"Yangı manbala ruyxatı yazılış\n"
+],
+"83": [
+"Bu disk üçin çeşmeler sanawynyň ýazgylary:\n",
+"Bu disk üçün manbala ruyxatı yazuvları:\n"
+],
+"84": [
+"%s üçin stat şowsuz boldy.",
+"%s üçün stat bajarılmadı."
+],
+"85": [
+"Arhiw goly nädogry",
+"Arxiv imzosı notoğrı"
+],
+"86": [
+"Arhiw agzasynyň sözbaşysyny okamakda ýalňyşlyk",
+"Arxiv aʼzosı sarlavhasını oqışda xata"
+],
+"87": [
+"Arhiw agzasynyň sözbaşysy nädogry",
+"Arxiv aʼzosı sarlavhası notoğrı"
+],
+"88": [
+"Arhiw gaty gysga",
+"Arxiv juda qısqa"
+],
+"89": [
+"Arhiw sözbaşylaryny okap bolmady",
+"Arxiv sarlavhaların oqıp bolmadı"
+],
+"90": [
+"%s birikdiriş nokady üçin stat şowsuz boldy",
+"%s ulanış nuqtası üçün stat bajarılmadı"
+],
+"91": [
+"cdrom üçin stat şowsuz boldy",
+"cdrom üçün stat bajarılmadı"
+],
+"92": [
+"'%c' buýruk setiri opsiýasy [%s-dan] beýleki opsiýalar bilen bile düşünilmeýär.",
+"'%c' buyruq qatorı variantı [%s dan] başqa variantla bilän birgä tüşünilmäydir."
+],
+"93": [
+"%s buýruk setiri opsiýasy beýleki opsiýalar bilen bile düşünilmeýär",
+"%s buyruq qatorı variantı başqa variantla bilän birgä tüşünilmäydir"
+],
+"94": [
+"%s buýruk setiri opsiýasy logiki däl",
+"%s buyruq qatorı variantı mantiqiy emas"
+],
+"95": [
+"%s opsiýasy argument talap edýär.",
+"%s variantı argument talab qıladır."
+],
+"96": [
+"%s opsiýasy: Sazlama elementiniň spesifikasiýasynda =<val> bolmaly.",
+"%s variantı: Sazlama elementi spetsifikatsiyasıda =<val> bolışı gäräk."
+],
+"97": [
+"%s opsiýasy '%s' däl, bitin san argumentini talap edýär",
+"%s variantı '%s' emas, butun san argumentini talab qıladır"
+],
+"98": [
+"'%s' opsiýasy gaty uzyn",
+"'%s' variantı juda uzun"
+],
+"99": [
+"%s manysy düşünilmedi, true ýa-da false synap görüň.",
+"%s maʼnosı tüşünilmädi, true yaki false nı sınap köring."
+],
+"100": [
+"Nädogry amal %s",
+"Notoğrı amal %s"
+],
+"101": [
+"Tanalmadyk görnüş gysgaltmasy: '%c'",
+"Tanılmağan tur qısqartması: '%c'"
+],
+"102": [
+"Sintaksis ýalňyşlygy %s:%u: Blok atsyz başlanýar.",
+"Sintaksis xatası %s:%u: Blok atsız başlanadır."
+],
+"103": [
+"Sintaksis ýalňyşlygy %s:%u: Teg nädogry düzülen",
+"Sintaksis xatası %s:%u: Teg notoğrı tüzilgän"
+],
+"104": [
+"Sintaksis ýalňyşlygy %s:%u: Bahadan soň artykmaç zibil",
+"Sintaksis xatası %s:%u: Qiymatdan song artıqça zibil"
+],
+"105": [
+"Sintaksis ýalňyşlygy %s:%u: Direktiwalar diňe ýokary derejede berlip bilner",
+"Sintaksis xatası %s:%u: Direktivala tek yuqarı darajada berilişi mumkin"
+],
+"106": [
+"Sintaksis ýalňyşlygy %s:%u: Içme-iç goşmalar gaty köp",
+"Sintaksis xatası %s:%u: Içmä-iç qoşışla juda köp"
+],
+"107": [
+"Sintaksis ýalňyşlygy %s:%u: Şu ýerden goşuldy",
+"Sintaksis xatası %s:%u: Şu jaydan qoşılğan"
+],
+"108": [
+"Sintaksis ýalňyşlygy %s:%u: Goldanylmaýan direktiwa '%s'",
+"Sintaksis xatası %s:%u: Qollanmaydığan direktiva '%s'"
+],
+"109": [
+"Sintaksis ýalňyşlygy %s:%u: clear direktiwasy argument hökmünde opsiýalar agajyny talap edýär",
+"Sintaksis xatası %s:%u: clear direktivası argument sifatıda variantla daraxtını talab qıladır"
+],
+"110": [
+"Sintaksis ýalňyşlygy %s:%u: Faýlyň ahyrynda artykmaç zibil",
+"Sintaksis xatası %s:%u: Fayl axırıda artıqça zibil"
+],
+"111": [
+"Ýalňyşlyk:",
+"Xata:"
+],
+"112": [
+"Duýduryş:",
+"Ogahlantırış:"
+],
+"113": [
+"Bellik:",
+"Eslätmä:"
+],
+"114": [
+"Audit:",
+"Audit:"
+],
+"115": [
+"Näsazlyk:",
+"Nasazlıq:"
+],
+"116": [
+"'%s' üçin sazlanan gysyjy tapylmady",
+"'%s' üçün sazlanğan sıqıvçı tapılmadı"
+],
+"117": [
+"Arhiw zaýalanan",
+"Arxiv buzılğan"
+],
+"118": [
+"Tar barlag jemi ýalňyş, arhiw zaýalanan",
+"Tar nazarat yığındısı xata, arxiv buzılğan"
+],
+"119": [
+"Näbelli TAR sözbaşy görnüşi %u",
+"Namaʼlum TAR sarlavha turı %u"
+],
+"120": [
+"%s faýlyny pozmakda mesele",
+"%s faylını öçirişdä muammo"
+],
+"121": [
+"Diňe okamak üçin bolan %s gulp faýly üçin gulplamak ulanylmaýar",
+"Tek oqış üçün bolğan %s qulf faylı üçün qulflaş işlätilmäydir"
+],
+"122": [
+"%s gulp faýlyny açyp bolmady",
+"%s qulf faylını açıp bolmadı"
+],
+"123": [
+"nfs arkaly birikdirilen %s gulp faýly üçin gulplamak ulanylmaýar",
+"nfs orqalı ulanğan %s qulf faylı üçün qulflaş işlätilmäydir"
+],
+"124": [
+"%s gulpuny alyp bolmady. Ol %d prosesiň elinde",
+"%s qulfını alıp bolmadı. Unı %d jarayan tutıp turıptı"
+],
+"125": [
+"%s gulpuny alyp bolmady. Ol %d prosesiň (%s) elinde",
+"%s qulfını alıp bolmadı. Unı %d jarayan (%s) tutıp turıptı"
+],
+"126": [
+"%s gulpuny alyp bolmady",
+"%s qulfını alıp bolmadı"
+],
+"127": [
+"Gulp faýlyny pozmagyň çözgüt däldigini we ulgamyňyzy bozup biljekdigini unutmaň.",
+"Qulf faylını öçiriş çäre emasligini va tiziminggizni buzışı mumkinligini unutmang."
+],
+"128": [
+"Faýllaryň sanawyny döredip bolmaýar, sebäbi '%s' bukja däl",
+"Faylla ruyxatını yaratıp bolmaydır, çünki '%s' papka emas"
+],
+"129": [
+"'%2$s' bukjasyndaky '%1$s' äsgerilmedi, sebäbi ol adaty faýl däl",
+"'%2$s' papkasıdağı '%1$s' etibarsız qaldırıldı, çünki u adiy fayl emas"
+],
+"130": [
+"'%2$s' bukjasyndaky '%1$s' faýly äsgerilmedi, sebäbi onuň faýl ady giňeltmesi ýok",
+"'%2$s' papkasıdağı '%1$s' faylı etibarsız qaldırıldı, çünki unıng fayl atı kengäytmäsi yoq"
+],
+"131": [
+"'%2$s' bukjasyndaky '%1$s' faýly äsgerilmedi, sebäbi onuň faýl ady giňeltmesi nädogry",
+"'%2$s' papkasıdağı '%1$s' faylı etibarsız qaldırıldı, çünki unıng fayl atı kengäytmäsi yaroqsız"
+],
+"132": [
+"%s garaşyldy, ýöne ol ýokdy",
+"%s gä kutildi, lekin u yoq edi"
+],
+"133": [
+"%s kiçi prosesi segmentasiýa ýalňyşlygyny aldy.",
+"%s ast jarayanı segmentatsiya xatasını aldı."
+],
+"134": [
+"%s kiçi prosesi %u signalyny aldy.",
+"%s ast jarayanı %u signalını aldı."
+],
+"135": [
+"%s kiçi prosesi ýalňyşlyk koduny gaýtardy (%u)",
+"%s ast jarayanı xata kodını qaytardı (%u)"
+],
+"136": [
+"%s kiçi prosesi garaşylmadyk ýerden çykdy",
+"%s ast jarayanı kutilmägändä çıqıp ketti"
+],
+"137": [
+"Okamak ýalňyşlygy",
+"Oqış xatası"
+],
+"138": [
+"Ýazmak ýalňyşlygy",
+"Yazış xatası"
+],
+"139": [
+"%s gzip faýlyny ýapmakda mesele",
+"%s gzip faylını yapışda muammo"
+],
+"140": [
+"Faýl garaşylmadyk ýerden gutardy",
+"Fayl kutilmägändä tügädi"
+],
+"141": [
+"Kiçi proses IPC-ni döredip bolmady",
+"Ast jarayan IPC sini yaratıp bolmadı"
+],
+"142": [
+"Gysyjyny işledip bolmady ",
+"Sıqıvçını işgä tüşirip bolmadı "
+],
+"143": [
+"%s faýlyny açyp bolmady",
+"%s faylını açıp bolmadı"
+],
+"144": [
+"%d faýl deskriptoryny açyp bolmady",
+"%d fayl deskriptorını açıp bolmadı"
+],
+"145": [
+"okamak, ýene %llu okamaly, ýöne hiç zat galmady",
+"oqış, yänä %llu oqış gäräk, lekin heç närsä qalmadı"
+],
+"146": [
+"ýazmak, ýene %llu ýazmaly, ýöne ýazyp bolmady",
+"yazış, yänä %llu yazış gäräk, lekin yazıp bolmadı"
+],
+"147": [
+"%s faýlyny ýapmakda mesele",
+"%s faylını yapışda muammo"
+],
+"148": [
+"%s faýlyny %s diýip adyny üýtgetmekde mesele",
+"%s faylını %s gä qayta atlaşda muammo"
+],
+"149": [
+"Faýly sinhronlamakda mesele",
+"Faylnı sinxronlaşda muammo"
+],
+"150": [
+"%s üçin mkstemp şowsuz boldy",
+"%s üçün mkstemp bajarılmadı"
+],
+"151": [
+"%s-a ýazyp bolmady",
+"%s gä yazıp bolmadı"
+],
+"152": [
+"Boş faýly mmap edip bolmaýar",
+"Boş faylnı mmap qılıp bolmaydır"
+],
+"153": [
+"%llu baýtlyk mmap döredip bolmady",
+"%llu baytlıq mmap yaratıp bolmadı"
+],
+"154": [
+"%i faýl deskriptoryny göçürip bolmady",
+"%i fayl deskriptorını nusxalap bolmadı"
+],
+"155": [
+"mmap ýapyp bolmady",
+"mmap nı yapıp bolmadı"
+],
+"156": [
+"mmap sinhronlap bolmady",
+"mmap nı sinxronlap bolmadı"
+],
+"157": [
+"%lu baýtlyk mmap döredip bolmady",
+"%lu baytlıq mmap yaratıp bolmadı"
+],
+"158": [
+"Faýly gysgaldyp bolmady",
+"Faylnı qısqartıp bolmadı"
+],
+"159": [
+"Dinamiki MMap üçin ýer gutardy. APT::Cache-Start ölçegini artdyryň. Häzirki baha: %lu. (man 5 apt.conf)",
+"Dinamik MMap üçün jay tügädi. APT::Cache-Start ölçämini artırıng. Hazirgi qiymat: %lu. (man 5 apt.conf)"
+],
+"160": [
+"MMap ölçegini artdyryp bolmaýar, sebäbi %lu baýt çägine ýetildi.",
+"MMap ölçämini artırıp bolmaydır, çünki %lu bayt çegärasıgä yetildi."
+],
+"161": [
+"MMap ölçegini artdyryp bolmaýar, sebäbi awtomatik ösüş ulanyjy tarapyndan öçürilen.",
+"MMap ölçämini artırıp bolmaydır, çünki avtomatik ösiş faydalanuvçı tärepidän öçürilgän."
+],
+"162": [
+"%s: %s üçin hasap maglumatlary gabat geldi, ýöne protokol şifrlenmedik. Ulanmak üçin %s:// bilen belläň.",
+"%s: %s üçün hisab maʼlumatları mos keldi, lekin protokol şifrlänmägän. Işlätiş üçün %s:// bilän belgiläng."
+],
+"163": [
+"%c%s... Ýalňyşlyk!",
+"%c%s... Xata!"
+],
+"164": [
+"%c%s... Taýýar",
+"%c%s... Tayyar"
+],
+"165": [
+"...",
+"..."
+],
+"166": [
+"%c%s... %llu/%llus",
+"%c%s... %llu/%llus"
+],
+"167": [
+"%c%s... %llus",
+"%c%s... %llus"
+],
+"168": [
+"%c%s... %u%%",
+"%c%s... %u%%"
+],
+"169": [
+"%lig %lisag %limin %lisek",
+"%likün %lisaat %lidaq %lisek"
+],
+"170": [
+"%lisag %limin %lisek",
+"%lisaat %lidaq %lisek"
+],
+"171": [
+"%limin %lisek",
+"%lidaq %lisek"
+],
+"172": [
+"%lisek",
+"%lisek"
+],
+"173": [
+"%s saýlawy tapylmady",
+"%s saylavı tapılmadı"
+],
+"174": [
+"Bu dogry DEB arhiwi däl, '%s' agzasy ýok",
+"Bu yaroqlı DEB arxivi emas, '%s' aʼzosı yoq"
+],
+"175": [
+"Içki ýalňyşlyk, %s agzasyny tapyp bolmady",
+"Ički xata, %s aʼzosını tapıp bolmadı"
+],
+"176": [
+"Dolandyryş faýlyny derňäp bolmaýar",
+"Başqaruv faylını tahlil qılıp bolmaydır"
+],
+"177": [
+"%s-dan meta maglumatlary okap bolmady",
+"%s dan meta maʼlumatlanı oqıp bolmadı"
+],
+"178": [
+"%s maksady %s bilen birmeňzeş faýly (%s) %s çeşmesinden almakçy",
+"%s maqsadı %s bilän bir xil faylnı (%s) %s manbasıdan almaqçı"
+],
+"179": [
+"%s maksady (%s) %s we %s-de birnäçe gezek sazlanan",
+"%s maqsadı (%s) %s va %s da bir neçä märtä sazlanğan"
+],
+"180": [
+"%s Release faýlyny derňäp bolmady",
+"%s Release faylını tahlil qılıp bolmadı"
+],
+"181": [
+"%s Release faýlynda bölümler ýok",
+"%s Release faylıda bölimlä yoq"
+],
+"182": [
+"%s Release faýlynda Hash ýazgysy ýok",
+"%s Release faylıda Hash yazuvı yoq"
+],
+"183": [
+"%s Release faýlynda howpsuzlyk üçin ýeterlik güýçli Hash ýazgysy ýok",
+"%s Release faylıda xavfsizlik üçün yetärli küçli Hash yazuvı yoq"
+],
+"184": [
+"%2$s Release faýlynda '%1$s' ýazgysy nädogry",
+"%2$s Release faylıda '%1$s' yazuvı yaroqsız"
+],
+"185": [
+"%2$s %3$s çeşmesi boýunça %1$s opsiýasy üçin gapma-garşy bahalar berlen",
+"%2$s %3$s manbası boyıça %1$s variantı üçün ziddiyatlı qiymatla berilgän"
+],
+"186": [
+"%2$s %3$s çeşmesi boýunça %1$s opsiýasy üçin nädogry baha berlen (%4$s)",
+"%2$s %3$s manbası boyıça %1$s variantı üçün yaroqsız qiymat berilgän (%4$s)"
+],
+"187": [
+"%2$s %3$s çeşmesi boýunça %1$s opsiýasy üçin gapma-garşy bahalar berlen: %4$s != %5$s",
+"%2$s %3$s manbası boyıça %1$s variantı üçün ziddiyatlı qiymatla berilgän: %4$s != %5$s"
+],
+"188": [
+"%s paket faýlyny derňäp bolmady (%d)",
+"%s paket faylını tahlil qılıp bolmadı (%d)"
+],
+"189": [
+"Keş gulpuna garaşylýar: %s",
+"Keş qulfıgä kutiladır: %s"
+],
+"190": [
+"dpkg frontend gulpuny (%s) alyp bolmady, ony başga proses ulanýarmy?",
+"dpkg frontend qulfını (%s) alıp bolmadı, unı başqa jarayan işlätiptimi?"
+],
+"191": [
+"dpkg frontend gulpuny (%s) alyp bolmady, siz root-mysyňyz?",
+"dpkg frontend qulfını (%s) alıp bolmadı, siz rootmısız?"
+],
+"192": [
+"dpkg kesildi, meseläni düzetmek üçin '%s' buýrugyny el bilen işletmeli. ",
+"dpkg toxtatıldı, muammonı tüzätiş üçün '%s' nı qolda işgä tüşirişingiz gäräk. "
+],
+"193": [
+"Dolandyryş bukjasyny (%s) gulplap bolmady, ony başga proses ulanýarmy?",
+"Başqaruv papkasını (%s) qulflap bolmadı, unı başqa jarayan işlätiptimi?"
+],
+"194": [
+"Dolandyryş bukjasyny (%s) gulplap bolmady, siz root-mysyňyz?",
+"Başqaruv papkasını (%s) qulflap bolmadı, siz rootmısız?"
+],
+"195": [
+"Gulplanmadyk",
+"Qulflanmağan"
+],
+"196": [
+"Dir::Bin::dpkg-de görkezilen dpkg programmasy ýok, deslapky dpkg ulanylýar.",
+"Dir::Bin::dpkg da körsätilgän dpkg dasturı yoq, dastlabki dpkg işlätiladir."
+],
+"197": [
+"%s taýýarlanýar",
+"%s tayyarlanış"
+],
+"198": [
+"%s sazlamaga taýýarlanylýar",
+"%s nı sazlaşgä tayyarlanış"
+],
+"199": [
+"%s aýyrmaga taýýarlanylýar",
+"%s nı alıp taşlaşgä tayyarlanış"
+],
+"200": [
+"%s doly aýyrmaga taýýarlanylýar",
+"%s nı butunlay alıp taşlaşgä tayyarlanış"
+],
+"201": [
+"%s ýitendigi bellenilýär",
+"%s yoqolğanı qayd etiladir"
+],
+"202": [
+"Gurnamadan soňky %s trigeri işledilýär",
+"Ornatışdan songğı %s triggeri işgä tüşiriliş"
+],
+"203": [
+"%s gurnaldy",
+"%s ornatıldı"
+],
+"204": [
+"%s sazlanýar",
+"%s sazlanış"
+],
+"205": [
+"'%s' bukjasy ýok",
+"'%s' papkası yoq"
+],
+"206": [
+"'%s' faýlyny açyp bolmady",
+"'%s' faylını açıp bolmadı"
+],
+"207": [
+"%s açylýar",
+"%s açılış"
+],
+"208": [
+"%s gurnalýar",
+"%s ornatılış"
+],
+"209": [
+"%s aýrylýar",
+"%s alıp taşlanış"
+],
+"210": [
+"%s doly aýrylýar",
+"%s butunlay alıp taşlanış"
+],
+"211": [
+"%s doly aýryldy",
+"%s butunlay alıp taşlandı"
+],
+"212": [
+"Žurnaly ýazyp bolmady (%s)",
+"Jurnalnı yazıp bolmadı (%s)"
+],
+"213": [
+"/dev/pts birikdirilenmi?",
+"/dev/pts ulanğanmı?"
+],
+"214": [
+"Amal gutarmanka kesildi",
+"Amal tügäşdän aldın toxtatıldı"
+],
+"215": [
+"apport hasabaty ýazylmady, sebäbi MaxReports eýýäm ýetildi",
+"apport hisabatı yazılmadı, çünki MaxReports gä allaqaçan yetildi"
+],
+"216": [
+"baglylyk meseleleri - sazlanmadyk galdyrylýar",
+"bağlılıq muammoları - sazlanmağan holda qaldırılış"
+],
+"217": [
+"apport hasabaty ýazylmady, sebäbi ýalňyşlyk habary munuň öňki näsazlykdan gelip çykan ýalňyşlykdygyny görkezýär.",
+"apport hisabatı yazılmadı, çünki xata xabarı bunıng aldıngı nasazlıqdan kelip çıqqan xata ekänini körsätädir."
+],
+"218": [
+"apport hasabaty ýazylmady, sebäbi ýalňyşlyk habary diskiň dolandygyny görkezýär",
+"apport hisabatı yazılmadı, çünki xata xabarı disk tolğanını körsätädir"
+],
+"219": [
+"apport hasabaty ýazylmady, sebäbi ýalňyşlyk habary ýadyň ýetmezçiligini görkezýär",
+"apport hisabatı yazılmadı, çünki xata xabarı xatıra yetişmäslıgını körsätädir"
+],
+"220": [
+"apport hasabaty ýazylmady, sebäbi ýalňyşlyk habary ýerli ulgamdaky meseläni görkezýär",
+"apport hisabatı yazılmadı, çünki xata xabarı mahalliy tizimdägi muammonı körsätädir"
+],
+"221": [
+"apport hasabaty ýazylmady, sebäbi ýalňyşlyk habary dpkg I/O ýalňyşlygyny görkezýär",
+"apport hisabatı yazılmadı, çünki xata xabarı dpkg I/O xatasını körsätädir"
+],
+"222": [
+"Baglylyklar agajy gurulýar",
+"Bağlılıqla daraxtı qurılış"
+],
+"223": [
+"Dalaşgär wersiýalar",
+"Nomzod versiyala"
+],
+"224": [
+"Baglylyklary döretmek",
+"Bağlılıqlanı yaratış"
+],
+"225": [
+"Ýagdaý maglumaty okalýar",
+"Holat maʼlumatı oqılış"
+],
+"226": [
+"%s StateFile açyp bolmady",
+"%s StateFile nı açıp bolmadı"
+],
+"227": [
+"%s wagtlaýyn StateFile ýazyp bolmady",
+"%s vaqtinçä StateFile nı yazıp bolmadı"
+],
+"228": [
+"%s faýlyny ýazyp bolmady",
+"%s faylını yazıp bolmadı"
+],
+"229": [
+"%s faýlyny ýapyp bolmady",
+"%s faylını yapıp bolmadı"
+],
+"230": [
+"Ssenariýany çözüjä ibermek",
+"Ssenariynı çäräçigä yiberiş"
+],
+"231": [
+"Haýyşy çözüjä ibermek",
+"Soravnı çäräçigä yiberiş"
+],
+"232": [
+"Çözgüdi kabul etmäge taýýarlanmak",
+"Çäränı qabul qılışgä tayyarlanış"
+],
+"233": [
+"Daşky çözüji degişli ýalňyşlyk habarsyz şowsuz boldy",
+"Taşqı çäräçi tegişli xata xabarsız işdän çıqtı"
+],
+"234": [
+"Täzelemek hasaplanýar",
+"Yangılaş hisablanış"
+],
+"235": [
+"Baglylyklar çözülýär",
+"Bağlılıqla çäräländiriliş"
+],
+"236": [
+"Daşky çözüjini işletmek",
+"Taşqı çäräçini işgä tüşiriş"
+],
+"237": [
+"Daşky meýilleşdirijini işletmek",
+"Taşqı rejalaştıruvçını işgä tüşiriş"
+],
+"238": [
+"Haýyşy meýilleşdirijä ibermek",
+"Soravnı rejalaştıruvçıgä yiberiş"
+],
+"239": [
+"Ssenariýany meýilleşdirijä ibermek",
+"Ssenariynı rejalaştıruvçıgä yiberiş"
+],
+"240": [
+"Daşky meýilleşdiriji degişli ýalňyşlyk habarsyz şowsuz boldy",
+"Taşqı rejalaştıruvçı tegişli xata xabarsız işdän çıqtı"
+],
+"241": [
+"Näbelli baýdak: %s",
+"Namaʼlum bayraq: %s"
+],
+"242": [
+"Taryh faýllaryny tapyp bolmady: %s",
+"Tarix faylların tapıp bolmadı: %s"
+],
+"243": [
+"Faýly açyp bolmady: %s",
+"Faylnı açıp bolmadı: %s"
+],
+"244": [
+"Faýly derňäp bolmady: %s",
+"Faylnı tahlil qılıp bolmadı: %s"
+],
+"245": [
+"Faýly ýapyp bolmady: %s",
+"Faylnı yapıp bolmadı: %s"
+],
+"246": [
+"%i ýazgy ýazyldy.\n",
+"%i yazuv yazıldı.\n"
+],
+"247": [
+"%i ýazgy ýazyldy, %i faýl ýok.\n",
+"%i yazuv yazıldı, %i fayl yoq.\n"
+],
+"248": [
+"%i ýazgy ýazyldy, %i faýl gabat gelmedi\n",
+"%i yazuv yazıldı, %i fayl mos kelmädi\n"
+],
+"249": [
+"%i ýazgy ýazyldy, %i faýl ýok we %i faýl gabat gelmedi\n",
+"%i yazuv yazıldı, %i fayl yoq va %i fayl mos kelmädi\n"
+],
+"250": [
+"Tanamak ýazgysy tapylmady: %s",
+"Autentifikatsiya yazuvı tapılmadı: %s"
+],
+"251": [
+"Haş gabat gelmedi: %s",
+"Haş mos kelmädi: %s"
+],
+"252": [
+"'%s' paket ulgamy goldanmaýar",
+"'%s' paket tizimi qollanmaydır"
+],
+"253": [
+"Laýyk paket ulgamynyň görnüşini kesgitläp bolmady",
+"Mos paket tizimi turını aniqlap bolmadı"
+],
+"254": [
+"Ösüş: [%3li%%]",
+"Jarayan: [%3li%%]"
+],
+"255": [
+"dpkg işledilýär",
+"dpkg işgä tüşiriliş"
+],
+"256": [
+"'%s' üçin derrew sazlamany ýerine ýetirip bolmady. Jikme-jiklikler üçin man 5 apt.conf-daky APT::Immediate-Configure bölümine serediň. (%d)",
+"'%s' üçün därhal sazlaşnı bajarıp bolmadı. Tafsilatla üçün man 5 apt.conf dağı APT::Immediate-Configure bölimigä qarang. (%d)"
+],
+"257": [
+"'%s' sazlap bolmady. ",
+"'%s' nı sazlap bolmadı. "
+],
+"258": [
+"Bu gurnama Conflicts/Pre-Depends halkasy sebäpli %s möhüm paketini wagtlaýyn aýyrmagy talap eder. Bu köplenç erbet, ýöne hakykatdanam muny isleseňiz, APT::Force-LoopBreak opsiýasyny işjeňleşdiriň.",
+"Bu ornatış Conflicts/Pre-Depends halqası sababdän %s muhim paketini vaqtinçä alıp taşlaşnı talab qıladır. Bu köpinçä yaman, lekin agar haqıqatan ham şunı xahlasangız, APT::Force-LoopBreak variantını yaqıng."
+],
+"259": [
+"Paket keşi boş",
+"Paket keşi boş"
+],
+"260": [
+"Paket keş faýly zaýalanan",
+"Paket keş faylı buzılğan"
+],
+"261": [
+"Paket keş faýly gabat gelmeýän wersiýada",
+"Paket keş faylı mos kelmäydigän versiyada"
+],
+"262": [
+"Bu APT '%s' wersiýalaşdyryş ulgamyny goldamaýar",
+"Bu APT '%s' versiyalaş tizimini qollamaydır"
+],
+"263": [
+"Paket keşi başga arhitekturalar üçin gurlan: %s we %s",
+"Paket keşi başqa arxitekturala üçün qurılğan: %s va %s"
+],
+"264": [
+"Paket keş faýly zaýalanan, onuň haşy nädogry",
+"Paket keş faylı buzılğan, unıng haşı notoğrı"
+],
+"265": [
+"Bagly",
+"Bağlı"
+],
+"266": [
+"Öňünden bagly",
+"Aldındän bağlı"
+],
+"267": [
+"Teklip edýär",
+"Taklif qıladır"
+],
+"268": [
+"Gapma-garşy",
+"Zid"
+],
+"269": [
+"Maslahat berýär",
+"Tavsiya qıladır"
+],
+"270": [
+"Çalşyrýar",
+"Almaştıradır"
+],
+"271": [
+"Bozýar",
+"Buzadır"
+],
+"272": [
+"Giňeldýär",
+"Kengäytädir"
+],
+"273": [
+"Könelýär",
+"Eskirtädir"
+],
+"274": [
+"möhüm",
+"muhim"
+],
+"275": [
+"zerur",
+"zarur"
+],
+"276": [
+"standart",
+"standart"
+],
+"277": [
+"goşmaça",
+"qoşımça"
+],
+"278": [
+"islege görä",
+"ixtiyariy"
+],
+"279": [
+"Keşde gabat gelmeýän wersiýalaşdyryş ulgamy bar",
+"Keşdä mos kelmäydigän versiyalaş tizimi bar"
+],
+"280": [
+"%s işlenende ýalňyşlyk ýüze çykdy (%s%d)",
+"%s nı qayta işläşdä xata yüz berdi (%s%d)"
+],
+"281": [
+"Wah, siz bu APT-niň götermäge ukyply paket atlarynyň sanyndan geçdiňiz.",
+"Voy, siz bu APT kötärä aladığan paket atları sanıdan aşıp kettingiz."
+],
+"282": [
+"Wah, siz bu APT-niň götermäge ukyply wersiýalarynyň sanyndan geçdiňiz.",
+"Voy, siz bu APT kötärä aladığan versiyala sanıdan aşıp kettingiz."
+],
+"283": [
+"Wah, siz bu APT-niň götermäge ukyply düşündirişleriniň sanyndan geçdiňiz.",
+"Voy, siz bu APT kötärä aladığan tavsifla sanıdan aşıp kettingiz."
+],
+"284": [
+"Wah, siz bu APT-niň götermäge ukyply baglylyklarynyň sanyndan geçdiňiz.",
+"Voy, siz bu APT kötärä aladığan bağlılıqla sanıdan aşıp kettingiz."
+],
+"285": [
+"Paket sanawlary okalýar",
+"Paket ruyxatları oqılış"
+],
+"286": [
+"Çeşme keşini saklamakda IO ýalňyşlygy",
+"Manba keşini saqlaşda IO xatası"
+],
+"287": [
+"'%s' indeks faýly görnüşi goldanmaýar",
+"'%s' indeks faylı turı qollanmaydır"
+],
+"288": [
+"'%s' bahasy APT::Default-Release üçin nädogry, sebäbi beýle çykyş çeşmelerde ýok",
+"'%s' qiymatı APT::Default-Release üçün yaroqsız, çünki bunday reliz manbalada yoq"
+],
+"289": [
+"%s ileri tutmalar faýlynda nädogry ýazgy, Package sözbaşysy ýok",
+"%s afzallıqla faylıda yaroqsız yazuv, Package sarlavhası yoq"
+],
+"290": [
+"%s pin görnüşine düşünilmedi",
+"%s pin turı tüşünilmädi"
+],
+"291": [
+"%s: Ýörite 'Pin-Priority: %s' diňe 'Package: *' ýazgylary üçin ulanylyp bilner",
+"%s: Maxsus 'Pin-Priority: %s' tek 'Package: *' yazuvları üçün işlätilişi mumkin"
+],
+"292": [
+"%s: %s bahasy dogry pin ileri tutulyşlarynyň aralygyndan daşarda (%d-dan %d-a çenli)",
+"%s: %s qiymatı yaroqlı pin ustuvorlıqları aralığıdan taşqarıda (%d dan %d gä çenli)"
+],
+"293": [
+"Pin üçin ileri tutulyş (ýa-da nol) görkezilmedik",
+"Pin üçün ustuvorlıq (yaki nol) körsätilmägän"
+],
+"294": [
+"%3$s %2$s faýlynda %1$u-nji ýazgy nädogry düzülen (%4$s)",
+"%3$s %2$s faylıda %1$u-yazuv notoğrı tüzilgän (%4$s)"
+],
+"295": [
+"%2$s çeşmeler sanawynda %1$u-nji setir nädogry düzülen (görnüş)",
+"%2$s manbala ruyxatıda %1$u-qator notoğrı tüzilgän (tur)"
+],
+"296": [
+"'%1$s' görnüşi %3$s çeşmeler sanawynyň %2$u-nji setirinde näbelli",
+"'%1$s' turı %3$s manbala ruyxatınıng %2$u-qatorıda namaʼlum"
+],
+"297": [
+"%2$s çeşmeler sanawynda %1$u-nji bölek nädogry düzülen (görnüş)",
+"%2$s manbala ruyxatıda %1$u-bölak notoğrı tüzilgän (tur)"
+],
+"298": [
+"'%1$s' görnüşi %3$s çeşmeler sanawynyň %2$u-nji böleginde näbelli",
+"'%1$s' turı %3$s manbala ruyxatınıng %2$u-bölagidä namaʼlum"
+],
+"299": [
+"Buýruk setirinde goldanylmaýan %s faýly berildi",
+"Buyruq qatorıda qollanmaydığan %s faylı berildi"
+],
+"300": [
+"sources.list-e birnäçe 'deb-src' URI goşmaly",
+"sources.list gä bir neçä 'deb-src' URI qoşışıngız gäräk"
+],
+"301": [
+"%s bitin sana öwrülip bilmedi: aralykdan daşarda",
+"%s nı butun sangä aylantırıp bolmadı: aralıqdan taşqarıda"
+],
+"302": [
+"Käbir indeks faýllaryny ýükläp bolmady. Olar äsgerilmedi ýa-da ýerine köneleri ulanyldy.",
+"Baʼzi indeks faylların yükläp bolmadı. Ula etibarsız qaldırıldı yaki orniga eskiläri işlätildi."
+],
+"303": [
+"Bar:%lu %s",
+"Bar:%lu %s"
+],
+"304": [
+"Al:%lu %s",
+"Alış:%lu %s"
+],
+"305": [
+"Äsg.:%lu %s",
+"Etib.:%lu %s"
+],
+"306": [
+"Ýalň:%lu %s",
+"Xata:%lu %s"
+],
+"307": [
+"%sB %s-da alyndy (%sB/s)\n",
+"%sB %s da alındı (%sB/s)\n"
+],
+"308": [
+" [Işleýär]",
+" [Işläp tur]"
+],
+"309": [
+"Disk çalyşmak: '%2$s' sürüjisine\n '%1$s'\nbellikli diski salyň we [Enter] basyň\n",
+"Disk almaştırış: '%2$s' diskovodıgä\n '%1$s'\nyorlıqlı disknı qoyıp, [Enter] nı basıng\n"
+],
+"310": [
+"Bu üýtgeşmeleri kabul edip, şu ammardan täzelemegi dowam etdirjekmi?",
+"Bu özgärişlänı qabul qılıp, bu ombordan yangılaşnı davam ettirämisiz?"
+],
+"311": [
+"Baglylyklar düzedilýär...",
+"Bağlılıqla tüzätiliş..."
+],
+"312": [
+" şowsuz boldy.",
+" bajarılmadı."
+],
+"313": [
+"Baglylyklary düzedip bolmady",
+"Bağlılıqlanı tüzätip bolmadı"
+],
+"314": [
+"Täzeleme toplumyny azaldyp bolmady",
+"Yangılaş toplamını kamaytırıp bolmadı"
+],
+"315": [
+" Taýýar",
+" Tayyar"
+],
+"316": [
+"Bulary düzetmek üçin 'apt --fix-broken install' işledip bilersiňiz.",
+"Bulanı tüzätiş üçün 'apt --fix-broken install' nı işgä tüşirä alasız."
+],
+"317": [
+"Kanagatlandyrylmadyk baglylyklar. Paketsiz 'apt --fix-broken install' synap görüň (ýa-da çözgüt görkeziň).",
+"Qanaatlantırılmağan bağlılıqla. Paketsiz 'apt --fix-broken install' nı sınap köring (yaki çärä körsäting)."
+],
+"318": [
+"Tertiplenýär",
+"Saralanış"
+],
+"319": [
+"Bellik, '%2$s' işi üçin '%1$s' saýlanýar\n",
+"Eslätmä, '%2$s' vazifası üçün '%1$s' saylanış\n"
+],
+"320": [
+"Bellik, '%2$s' glob üçin '%1$s' saýlanýar\n",
+"Eslätmä, '%2$s' glob üçün '%1$s' saylanış\n"
+],
+"321": [
+"Bellik, '%2$s' regex üçin '%1$s' saýlanýar\n",
+"Eslätmä, '%2$s' regex üçün '%1$s' saylanış\n"
+],
+"322": [
+"%s paketi wirtual paket, ony şular berýär:\n",
+"%s paketi virtual paket, unı tövändägilä beredir:\n"
+],
+"323": [
+" [Gurnalan]",
+" [Ornatılğan]"
+],
+"324": [
+" [Dalaşgär wersiýa däl]",
+" [Nomzod versiya emas]"
+],
+"325": [
+"Gurnamak üçin birini anyk saýlamaly.",
+"Ornatış üçün birini aniq saylaşıngız gäräk."
+],
+"326": [
+"%s paketi elýeterli däl, ýöne başga paket oňa salgylanýar.\nBu paketiň ýitendigini, könelendigini ýa-da\ndiňe başga çeşmede bardygyny aňladyp biler\n",
+"%s paketi yoq, lekin başqa paket ungä murajaat qıladır.\nBu paket yoqolğanını, eskirgänini yaki\ntek başqa manbada barlığını anglatışı mumkin\n"
+],
+"327": [
+"Emma şu paketler onuň ornuny tutýar:",
+"Biraq tövändägi paketla unıng ornını basadır:"
+],
+"328": [
+"'%s' paketiniň gurnama dalaşgäri ýok",
+"'%s' paketinıng ornatış nomzodı yoq"
+],
+"329": [
+"'%s' ýaly wirtual paketleri aýryp bolmaýar\n",
+"'%s' kibi virtual paketlanı alıp taşlap bolmaydır\n"
+],
+"330": [
+"'%s' paketi gurnalmadyk, şonuň üçin aýrylmady. '%s' diýmekçimidiňiz?\n",
+"'%s' paketi ornatılmağan, şunıng üçün alıp taşlanmadı. '%s' nı nazarda tuttıngızmı?\n"
+],
+"331": [
+"'%s' paketi gurnalmadyk, şonuň üçin aýrylmady\n",
+"'%s' paketi ornatılmağan, şunıng üçün alıp taşlanmadı\n"
+],
+"332": [
+"Bellik, '%2$s' ýerine '%1$s' saýlanýar\n",
+"Eslätmä, '%2$s' orniga '%1$s' saylanış\n"
+],
+"333": [
+"Iň köp ulanylýan buýruklar:",
+"Eng köp işlätiladigän buyruqla:"
+],
+"334": [
+"Bar bolan buýruklar barada has köp maglumat üçin %s serediň.",
+"Bar buyruqla haqıda köpräk maʼlumat üçün %s gä qarang."
+],
+"335": [
+"Sazlama opsiýalary we sintaksis apt.conf(5)-de jikme-jik beýan edilýär.\nÇeşmeleri sazlamak barada maglumaty sources.list(5)-de tapyp bolýar.\nPaket we wersiýa saýlawlary apt_preferences(5) arkaly beýan edilip bilner.\nHowpsuzlyk jikme-jiklikleri apt-secure(8)-de berilýär.\n",
+"Sazlama variantları va sintaksis apt.conf(5) da batafsil yazılğan.\nManbalanı sazlaş haqıda maʼlumatnı sources.list(5) da tapıp boladır.\nPaket va versiya saylavların apt_preferences(5) orqalı ifadalap boladır.\nXavfsizlik tafsilatları apt-secure(8) da berilgän.\n"
+],
+"336": [
+"Bu APT-de Super Sygyr Güýçleri bar.",
+"Bu APT da Super Sığır Küçläri bar."
+],
+"337": [
+"Bu APT kömekçisinde Super Meep Güýçleri bar.",
+"Bu APT yardamçısıda Super Meep Küçläri bar."
+],
+"338": [
+"--force-yes könelen, ýerine --allow bilen başlanýan opsiýalaryň birini ulanyň.",
+"--force-yes eskirgän, orniga --allow bilän başlanadığan variantladan birini işläting."
+],
+"339": [
+"Hiç hili paket tapylmady",
+"Heç qanday paket tapılmadı"
+],
+"340": [
+"DUÝDURYŞ: Şu paketleri tanap bolmaýar!",
+"OGAHLANTIRIŞ: Tövändägi paketlanı autentifikatsiya qılıp bolmaydır!"
+],
+"341": [
+"Tanamak duýduryşy aýlanyp geçildi.\n",
+"Autentifikatsiya ogahlantırışı aylanıp ötildi.\n"
+],
+"342": [
+"Käbir paketleri tanap bolmady",
+"Baʼzi paketlanı autentifikatsiya qılıp bolmadı"
+],
+"343": [
+"Bu paketler barlagsyz gurnalsynmy?",
+"Bu paketla tekşiruvsız ornatılsınmı?"
+],
+"344": [
+"Tanalmadyk paketler bardy we -y --allow-unauthenticated-syz ulanyldy",
+"Autentifikatsiyadan ötmägän paketla bar edi va -y --allow-unauthenticated sız işlätildi"
+],
+"345": [
+"%s-daky boş ýeri kesgitläp bolmady",
+"%s dağı boş jaynı aniqlap bolmadı"
+],
+"346": [
+"%s-da ýeterlik boş ýer ýok.",
+"%s da yetärli boş jay yoq."
+],
+"347": [
+"Ýükleme bukjasyny gulplap bolmady",
+"Yükläp alış papkasını qulflap bolmadı"
+],
+"348": [
+"Gurnamak",
+"Ornatış"
+],
+"349": [
+"Täzeden gurnamak",
+"Qayta ornatış"
+],
+"350": [
+"Täzelemek",
+"Yangılaş"
+],
+"351": [
+"Peseltmek",
+"Pasaytış"
+],
+"352": [
+"Aýyrmak",
+"Alıp taşlaş"
+],
+"353": [
+"Arassalap aýyrmak",
+"Tazalap öçiriş"
+],
+"354": [
+"Kesgitlenmedik",
+"Aniqlanmağan"
+],
+"355": [
+"ID",
+"ID"
+],
+"356": [
+"Buýruk setiri",
+"Buyruq qatorı"
+],
+"357": [
+"Sene we wagt",
+"Sana va vaqt"
+],
+"358": [
+"Amal",
+"Amal"
+],
+"359": [
+"Üýtgeşmeler",
+"Özgärişlä"
+],
+"360": [
+"awtomatik",
+"avtomatik"
+],
+"361": [
+"Tranzaksiýa ID",
+"Tranzaksiya ID"
+],
+"362": [
+"Başlanma wagty",
+"Başlanış vaqtı"
+],
+"363": [
+"Gutarma wagty",
+"Tügäş vaqtı"
+],
+"364": [
+"Haýyş eden",
+"Soraydığan"
+],
+"365": [
+"Ýalňyşlyk",
+"Xata"
+],
+"366": [
+"Bellik",
+"Izah"
+],
+"367": [
+"Üýtgän paketler",
+"Özgärgän paketla"
+],
+"368": [
+"%s paketi tapylmady",
+"%s paketi tapılmadı"
+],
+"369": [
+"%s aýyrmaga synanyşyldy, ýöne ol gurnalmadyk",
+"%s nı alıp taşlaşgä urınıldı, lekin u ornatılmağan"
+],
+"370": [
+"%2$s paketiniň berlen %1$s wersiýasy tapylmady",
+"%2$s nıng berilgän %1$s versiyası tapılmadı"
+],
+"371": [
+"Nädogry ulanyş, ID berilmedi.",
+"Notoğrı işlätiş, ID berilmädi."
+],
+"372": [
+"'%s' dogry ID däl.",
+"'%s' yaroqlı ID emas."
+],
+"373": [
+"'%ld' tranzaksiýa ID-si çäkden daşarda.",
+"'%ld' tranzaksiya ID si çegäradan taşqarıda."
+],
+"374": [
+"%s okap bolmady",
+"%s nı oqıp bolmadı"
+],
+"375": [
+"Okap bolmady: %s",
+"Oqıp bolmadı: %s"
+],
+"376": [
+"Käbir paketleri gurnap bolmady. Bu mümkin däl ýagdaýy\nhaýyş edendigiňizi ýa-da unstable distribusiýany ulanýan bolsaňyz,\nkäbir zerur paketleriň heniz döredilmändigini ýa-da Incoming-den\ngöçürilmändigini aňladyp biler.",
+"Baʼzi paketlanı ornatıp bolmadı. Bu imkansız vaziyatnı\nsoraganingiznı yaki unstable distributivni işlätsängiz,\nbaʼzi zarur paketla häli yaratılmağanını yaki Incoming dan\nköçirilmägänini anglatışı mumkin."
+],
+"377": [
+"Şu maglumat ýagdaýy çözmäge kömek edip biler:",
+"Tövändägi maʼlumat vaziyatnı çäräläşgä yardam berişi mumkin:"
+],
+"378": [
+"Bozuk paketler",
+"Buzılğan paketla"
+],
+"379": [
+"Ýalňyşlyk hasabaty ýazylýar",
+"Xata hisabatı yazılış"
+],
+"380": [
+"Birleşdirilmedik usr indi goldanmaýar, merged-usr ulgamyna geçmek üçin usrmerge ulanyň.",
+"Birläşdirilmägän usr endi qollanmaydır, merged-usr tizimigä ötiş üçün usrmerge nı işläting."
+],
+"381": [
+"Jikme-jik maglumat üçin %s serediň.",
+"Batafsil maʼlumat üçün %s gä qarang."
+],
+"382": [
+"Käbir arhiwleri alyp bolmady, apt update işledip ýa-da --fix-missing bilen synap görersiňizmi?",
+"Baʼzi arxivlanı alıp bolmadı, apt update nı işgä tüşirip yaki --fix-missing bilän sınap körämisiz?"
+],
+"383": [
+"Içki ýalňyşlyk, InstallPackages bozuk paketler bilen çagyryldy!",
+"Ički xata, InstallPackages buzılğan paketla bilän çağırıldı!"
+],
+"384": [
+"Paketleri aýyrmaly, ýöne aýyrmak öçürilen.",
+"Paketlanı alıp taşlaş gäräk, lekin alıp taşlaş öçürilgän."
+],
+"385": [
+"Möhüm paketler aýryldy we -y --allow-remove-essential-syz ulanyldy.",
+"Muhim paketla alıp taşlandı va -y --allow-remove-essential sız işlätildi."
+],
+"386": [
+"Paketler peseldildi we -y --allow-downgrades-syz ulanyldy.",
+"Paketla pasaytıldı va -y --allow-downgrades sız işlätildi."
+],
+"387": [
+"Saklanýan paketler üýtgedildi we -y --allow-change-held-packages-syz ulanyldy.",
+"Tutıp turılğan paketla özgärtildi va -y --allow-change-held-packages sız işlätildi."
+],
+"388": [
+"Içki ýalňyşlyk, tertiplemek gutarmady",
+"Ički xata, tartiplaş tügämädi"
+],
+"389": [
+"Geň... Ölçegler gabat gelmedi, apt@packages.debian.org salgysyna ýazyň",
+"Qızıq... Ölçämlä mos kelmädi, apt@packages.debian.org gä yazıng"
+],
+"390": [
+"  Ýükleme ölçegi: %sB / %sB\n",
+"  Yükläp alış ölçämi: %sB / %sB\n"
+],
+"391": [
+"%sB/%sB arhiw almaly.\n",
+"%sB/%sB arxiv alış gäräk.\n"
+],
+"392": [
+"  Ýükleme ölçegi: %sB\n",
+"  Yükläp alış ölçämi: %sB\n"
+],
+"393": [
+"%sB arhiw almaly.\n",
+"%sB arxiv alış gäräk.\n"
+],
+"394": [
+"Bu amaldan soň goşmaça %sB disk ýeri ulanylar.\n",
+"Bu amaldan song qoşımça %sB disk jayı işlätiladir.\n"
+],
+"395": [
+"Gerekli ýer: %sB / %sB bar\n",
+"Gäräkli jay: %sB / %sB bar\n"
+],
+"396": [
+"Bardan köp ýer gerek: %sB > %sB, gurnama şowsuz bolup biler",
+"Bardan köp jay gäräk: %sB > %sB, ornatış bajarılmay qalışı mumkin"
+],
+"397": [
+"%s-da:  %sB / %sB bar\n",
+"%s da:  %sB / %sB bar\n"
+],
+"398": [
+"%s-da bardan köp ýer gerek: %sB > %sB, gurnama şowsuz bolup biler",
+"%s da bardan köp jay gäräk: %sB > %sB, ornatış bajarılmay qalışı mumkin"
+],
+"399": [
+"Gerekli ýer: %sB\n",
+"Gäräkli jay: %sB\n"
+],
+"400": [
+"  Boşadylan ýer: %sB\n",
+"  Boşatılğan jay: %sB\n"
+],
+"401": [
+"Bu amaldan soň %sB disk ýeri boşadylar.\n",
+"Bu amaldan song %sB disk jayı boşatıladır.\n"
+],
+"402": [
+"Diňe Trivial görkezildi, ýöne bu ýönekeý amal däl.",
+"Tek Trivial körsätilgän, lekin bu adiy amal emas."
+],
+"403": [
+"Ulgam üçin durmuşy möhüm paketleri aýyrmaga rugsat ýok. Bu ulgamy bozup biler.",
+"Tizim üçün hayatiy muhim paketlanı alıp taşlaşgä ruxsat yoq. Bu tizimni buzışı mumkin."
+],
+"404": [
+"Şonda-da dowam edilsinmi?",
+"Barıbir davam etilsinmi?"
+],
+"405": [
+"Dowam edilsinmi?",
+"Davam etilsinmi?"
+],
+"406": [
+"Dowam etmek isleýärsiňizmi?",
+"Davam etişni xahlaysızmı?"
+],
+"407": [
+"Bes edildi.",
+"Toxtatıldı."
+],
+"408": [
+"Käbir faýllary ýükläp bolmady",
+"Baʼzi fayllanı yükläp bolmadı"
+],
+"409": [
+"Ýüklemek tamamlandy, diňe ýükleme tertibinde",
+"Yükläp alış tügädi, tek yükläp alış rejimidä"
+],
+"410": [
+"--fix-missing we disk çalyşmak häzirlikçe goldanmaýar",
+"--fix-missing va disk almaştırış hazirçä qollanmaydır"
+],
+"411": [
+"Ýetmeýän paketleri düzedip bolmady.",
+"Yetişmäydigän paketlanı tüzätip bolmadı."
+],
+"412": [
+"Gurnama bes edilýär.",
+"Ornatış toxtatılış."
+],
+"413": [
+"Şu paketler ulgamyňyzdan ýitdi, sebäbi\nolaryň ähli faýllary başga paketler tarapyndan täzeden ýazyldy:",
+"Tövändägi paketla tiziminggizdän yoqoldı, çünki\nulanıng barça faylları başqa paketla tärepidän qayta yazıldı:"
+],
+"414": [
+"Bellik: Muny dpkg awtomatik we bilkastlaýyn edýär.",
+"Eslätmä: Bunı dpkg avtomatik va ataylap qıladır."
+],
+"415": [
+"Biz zatlary pozmaly däl, AutoRemover işledip bolmaýar",
+"Biz närsälänı öçirmäsligimiz gäräk, AutoRemover nı işgä tüşirip bolmaydır"
+],
+"416": [
+"Hmm, AutoRemover hakykatdanam bolmaly däl bir\nzady bozan ýaly. apt boýunça ýalňyşlyk hasabatyny iberiň.",
+"Hmm, AutoRemover haqıqatan ham bolmasligi gäräk bolğan\nnärsäni buzğangä oxşaydır. apt üçün xata hisabatını yibering."
+],
+"417": [
+"Içki ýalňyşlyk, AutoRemover zatlary bozdy",
+"Ički xata, AutoRemover närsälänı buzdı"
+],
+"418": [
+"Olary aýyrmak üçin '%s' ulanyň.",
+"Ulanı alıp taşlaş üçün '%s' nı işläting."
+],
+"419": [
+"Şu paketler awtomatik gurnalan we indi gerek däl:",
+"Tövändägi paketla avtomatik ornatılğan va endi gäräk emas:"
+],
+"420": [
+"%lu paket awtomatik gurnalan we indi gerek däl.\n",
+"%lu paket avtomatik ornatılğan va endi gäräk emas.\n"
+],
+"421": [
+"Netije 3.0 çözüji tarapyndan hasaplandy.",
+"Natija 3.0 çäräçi tärepidän hisablandı."
+],
+"422": [
+"Teklip edilýän paketler:",
+"Taklif qılınğan paketla:"
+],
+"423": [
+"Maslahat berilýän paketler:",
+"Tavsiya etilgän paketla:"
+],
+"424": [
+"Şu goşmaça paketler gurnalar:",
+"Tövändägi qoşımça paketla ornatıladır:"
+],
+"425": [
+"%s geçilýär, ol eýýäm gurnalan we täzelemek bellenmedik.\n",
+"%s ötkäzib yuborılış, u allaqaçan ornatılğan va yangılaş belgilänmägän.\n"
+],
+"426": [
+"%s geçilýär, ol gurnalmadyk we diňe täzelemeler soralýar.\n",
+"%s ötkäzib yuborılış, u ornatılmağan va tek yangılaşla soralğan.\n"
+],
+"427": [
+"%s täzeden gurnap bolmaýar, ony ýükläp bolmaýar.\n",
+"%s nı qayta ornatıp bolmaydır, unı yükläp alıp bolmaydır.\n"
+],
+"428": [
+"%s eýýäm iň täze wersiýada (%s).\n",
+"%s allaqaçan eng yangı versiyada (%s).\n"
+],
+"429": [
+"%s el bilen gurnalan diýip bellendi.\n",
+"%s qolda ornatılğan dep belgiländi.\n"
+],
+"430": [
+"'%3$s' üçin '%1$s' (%2$s) wersiýasy saýlandy\n",
+"'%3$s' üçün '%1$s' (%2$s) versiyası saylandı\n"
+],
+"431": [
+"'%4$s' sebäpli '%3$s' üçin '%1$s' (%2$s) wersiýasy saýlandy\n",
+"'%4$s' sababdän '%3$s' üçün '%1$s' (%2$s) versiyası saylandı\n"
+],
+"432": [
+"Sanaw düzülýär",
+"Ruyxat tüziliş"
+],
+"433": [
+"Ýene %i wersiýa bar. Olary görmek üçin '-a' açaryny ulanyň.",
+"Yänä %i versiya bar. Ulanı körüş üçün '-a' kalitini işläting."
+],
+"434": [
+"BELLIK: Bu diňe simulýasiýa!\n      Hakyky ýerine ýetirmek üçin %s-a root hukuklary gerek.\n      Şuny-da ýatda saklaň, gulplamak öçürilen,\n      şonuň üçin muňa hakyky häzirki ýagdaý hökmünde bil baglamaň!\n",
+"ESLÄTMÄ: Bu tek simulyatsiya!\n      Haqiqiy bajarış üçün %s gä root huquqları gäräk.\n      Şunı ham yadda tutıngki, qulflaş öçürilgän,\n      şunıng üçün bunga haqiqiy hazirgi vaziyat sifatıda tayanmang!\n"
+],
+"435": [
+"näbelli",
+"namaʼlum"
+],
+"436": [
+"[gurnalan, täzeläp bolýar: %s]",
+"[ornatılğan, yangılap boladır: %s]"
+],
+"437": [
+"[gurnalan, ýerli]",
+"[ornatılğan, mahalliy]"
+],
+"438": [
+"[gurnalan, awto-aýrylýan]",
+"[ornatılğan, avto-alıp taşlanadığan]"
+],
+"439": [
+"[gurnalan, awtomatik]",
+"[ornatılğan, avtomatik]"
+],
+"440": [
+"[gurnalan]",
+"[ornatılğan]"
+],
+"441": [
+"[täzeläp bolýar: %s-dan]",
+"[yangılap boladır: %s dan]"
+],
+"442": [
+"[galyndy-sazlama]",
+"[qaldıq-sazlama]"
+],
+"443": [
+"ýöne %s gurnalan",
+"lekin %s ornatılğan"
+],
+"444": [
+"ýöne %s gurnalmaly",
+"lekin %s ornatılışı gäräk"
+],
+"445": [
+"ýöne ony gurnap bolmaýar",
+"lekin unı ornatıp bolmaydır"
+],
+"446": [
+"ýöne ol wirtual paket",
+"lekin u virtual paket"
+],
+"447": [
+"ýöne ol gurnalmaz",
+"lekin u ornatılmaydır"
+],
+"448": [
+"ýöne ol gurnalmadyk",
+"lekin u ornatılmağan"
+],
+"449": [
+" ýa-da",
+" yaki"
+],
+"450": [
+"Şu paketlerde kanagatlandyrylmadyk baglylyklar bar:",
+"Tövändägi paketlada qanaatlantırılmağan bağlılıqla bar:"
+],
+"451": [
+"Kanagatlandyrylmadyk baglylyklar:",
+"Qanaatlantırılmağan bağlılıqla:"
+],
+"452": [
+"Şu TÄZE paketler gurnalar:",
+"Tövändägi YANGI paketla ornatıladır:"
+],
+"453": [
+"Gurnalýar:",
+"Ornatılış:"
+],
+"454": [
+"Baglylyklar gurnalýar:",
+"Bağlılıqla ornatılış:"
+],
+"455": [
+"AÝRYLÝAR:",
+"ALIP TAŞLANIŞ:"
+],
+"456": [
+"Şu paketler AÝRYLAR:",
+"Tövändägi paketla ALIP TAŞLANADIR:"
+],
+"457": [
+"Şu täzelemeler tapgyrlaýyn çykarylyş sebäpli yza süýşürildi:",
+"Tövändägi yangılaşla basqıçma-basqıç çıqarış sababdän keçiktirildi:"
+],
+"458": [
+"Tapgyrlaýyn çykarylyş sebäpli heniz täzelenmeýär:",
+"Basqıçma-basqıç çıqarış sababdän häli yangılanmaydır:"
+],
+"459": [
+"Täzelenmeýär:",
+"Yangılanmaydır:"
+],
+"460": [
+"Şu paketler saklanyp galdy:",
+"Tövändägi paketla tutıp qalındı:"
+],
+"461": [
+"Şu paketler täzelener:",
+"Tövändägi paketla yangılanadır:"
+],
+"462": [
+"Täzelenýär:",
+"Yangılanış:"
+],
+"463": [
+"PESELDILÝÄR:",
+"PASAYTILIŞ:"
+],
+"464": [
+"Şu paketler PESELDILER:",
+"Tövändägi paketla PASAYTILADIR:"
+],
+"465": [
+"Saklanýan paketler üýtgedilýär:",
+"Tutıp turılğan paketla özgärtiliş:"
+],
+"466": [
+"Şu saklanýan paketler üýtgediler:",
+"Tövändägi tutıp turılğan paketla özgärtiladir:"
+],
+"467": [
+"%s (%s sebäpli)",
+"%s (%s sababdän)"
+],
+"468": [
+"DUÝDURYŞ: Şu möhüm paketler aýrylar.\nNäme edýändigiňizi anyk bilmeseňiz, muny ETMELI DÄL!",
+"OGAHLANTIRIŞ: Tövändägi muhim paketla alıp taşlanadır.\nNemä qılaydığanıngıznı aniq bilmäsängiz, bunı QILMASLIQ gäräk!"
+],
+"469": [
+"Jemleýji:",
+"Xulasa:"
+],
+"470": [
+"%lu täzelendi, %lu täze gurnaldy, ",
+"%lu yangılandı, %lu yangı ornatıldı, "
+],
+"471": [
+"Täzelenýär: %lu, Gurnalýar: %lu, ",
+"Yangılanış: %lu, Ornatılış: %lu, "
+],
+"472": [
+"%lu täzeden gurnaldy, ",
+"%lu qayta ornatıldı, "
+],
+"473": [
+"Täzeden gurnalýar: %lu, ",
+"Qayta ornatılış: %lu, "
+],
+"474": [
+"%lu peseldildi, ",
+"%lu pasaytıldı, "
+],
+"475": [
+"Peseldilýär: %lu, ",
+"Pasaytılış: %lu, "
+],
+"476": [
+"%lu aýrylar we %lu täzelenmez.\n",
+"%lu alıp taşlanadır va %lu yangılanmaydır.\n"
+],
+"477": [
+"Aýrylýar: %lu, Täzelenmeýär: %lu\n",
+"Alıp taşlanış: %lu, Yangılanmaydır: %lu\n"
+],
+"478": [
+"%lu doly gurnalmadyk ýa-da aýrylmadyk.\n",
+"%lu toliq ornatılmağan yaki alıp taşlanmağan.\n"
+],
+"479": [
+"[H/ý]",
+"[H/y]"
+],
+"480": [
+"[h/Ý]",
+"[h/Y]"
+],
+"481": [
+"H",
+"H"
+],
+"482": [
+"Ý",
+"Y"
+],
+"483": [
+"Iň bolmanda bir gözleg nusgasyny bermeli",
+"Eng azı bir izläş nusxasını berişingiz gäräk"
+],
+"484": [
+"Doly tekst gözlegi",
+"Toliq matnlı izläş"
+],
+"485": [
+"Ýene %i ýazgy bar. Olary görmek üçin '-a' açaryny ulanyň.",
+"Yänä %i yazuv bar. Ulanı körüş üçün '-a' kalitini işläting."
+],
+"486": [
+"hakyky paket däl (wirtual)",
+"haqiqiy paket emas (virtual)"
+],
+"487": [
+"Paket faýllary:",
+"Paket faylları:"
+],
+"488": [
+"Keş sinhron däl, paket faýlyna salgylanyp bolmaýar",
+"Keş sinxron emas, paket faylıgä havola qılıp bolmaydır"
+],
+"489": [
+"Berkidilen paketler:",
+"Mahkamlanğan paketla:"
+],
+"490": [
+"%s -> %s, ileri tutulyş %d\n",
+"%s -> %s, ustuvorlıq %d\n"
+],
+"491": [
+"  Gurnalan: ",
+"  Ornatılğan: "
+],
+"492": [
+"  Dalaşgär: ",
+"  Nomzod: "
+],
+"493": [
+"(ýok)",
+"(yoq)"
+],
+"494": [
+"  Wersiýalar tablisasy:",
+"  Versiyala jadvalı:"
+],
+"495": [
+"tapgyrlaýyn",
+"basqıçlı"
+],
+"496": [
+"'%s' arhitekturasy üçin paket tapylmady",
+"'%s' arxitekturası üçün paket tapılmadı"
+],
+"497": [
+"'%2$s' wersiýaly '%1$s' paketi tapylmady",
+"'%2$s' versiyalı '%1$s' paketi tapılmadı"
+],
+"498": [
+"'%2$s' çykyşly '%1$s' paketi tapylmady",
+"'%2$s' relizli '%1$s' paketi tapılmadı"
+],
+"499": [
+"'%2$s' ýerine çeşme paketi hökmünde '%1$s' saýlanýar\n",
+"'%2$s' orniga manba paketi sifatıda '%1$s' saylanış\n"
+],
+"500": [
+"'%2$s' paketiniň '%1$s' wersiýasy tapylmady",
+"'%2$s' paketinıng '%1$s' versiyası tapılmadı"
+],
+"501": [
+"Çeşmesini almak üçin iň bolmanda bir paket görkezmeli",
+"Manbasını alış üçün eng azı bir paket körsätiş gäräk"
+],
+"502": [
+"%s üçin çeşme paketi tapylmady",
+"%s üçün manba paketi tapılmadı"
+],
+"503": [
+"ÜNS BERIŇ: '%s' paketlemesi '%s' wersiýa dolandyryş ulgamynda şu salgyda alnyp barylýar:\n%s\n",
+"DIQQAT: '%s' paketlaş '%s' versiyala başqaruv tizimidä tövändägi manzilda yürütiladir:\n%s\n"
+],
+"504": [
+"Paketiň iň soňky (belki çykarylmadyk) täzelenmelerini almak üçin\n%s\nbuýrugyny ulanyň.\n",
+"Paketnıng eng songgı (ehtimol çıqarılmağan) yangılanışların alış üçün\n%s\nbuyruğını işläting.\n"
+],
+"505": [
+"Eýýäm ýüklenen '%s' faýly geçilýär\n",
+"Allaqaçan yükläp alınğan '%s' faylı ötkäzib yuborılış\n"
+],
+"506": [
+"%sB/%sB çeşme arhiwlerini almaly.\n",
+"%sB/%sB manba arxivların alış gäräk.\n"
+],
+"507": [
+"%sB çeşme arhiwlerini almaly.\n",
+"%sB manba arxivların alış gäräk.\n"
+],
+"508": [
+"%s çeşmesini almak\n",
+"%s manbasını alış\n"
+],
+"509": [
+"Käbir arhiwleri alyp bolmady.",
+"Baʼzi arxivlanı alıp bolmadı."
+],
+"510": [
+"%s-daky eýýäm açylan çeşmäni açmak geçilýär\n",
+"%s dağı allaqaçan açılğan manbanı açış ötkäzib yuborılış\n"
+],
+"511": [
+"'%s' açmak buýrugy şowsuz boldy.\n",
+"'%s' açış buyruğı bajarılmadı.\n"
+],
+"512": [
+"'dpkg-dev' paketiniň gurnalandygyny barlaň.\n",
+"'dpkg-dev' paketi ornatılğanlığını tekşiring.\n"
+],
+"513": [
+"'%s' gurmak buýrugy şowsuz boldy.\n",
+"'%s' quruş buyruğı bajarılmadı.\n"
+],
+"514": [
+"%s üçin gurluş baglylygy maglumatyny alyp bolmady",
+"%s üçün quruş bağlılığı maʼlumatını alıp bolmadı"
+],
+"515": [
+"%s paketiniň gurluş baglylyklary ýok.\n",
+"%s nıng quruş bağlılıqları yoq.\n"
+],
+"516": [
+"%s üçin arhitektura maglumaty ýok. Sazlamak üçin apt.conf(5)-daky APT::Architectures serediň",
+"%s üçün arxitektura maʼlumatı yoq. Sazlaş üçün apt.conf(5) dağı APT::Architectures gä qarang"
+],
+"517": [
+"Gurluş baglylyklaryny barlamak üçin iň bolmanda bir paket görkezmeli",
+"Quruş bağlılıqların tekşiriş üçün eng azı bir paket körsätiş gäräk"
+],
+"518": [
+"%2$d orunda nädogry '%1$c' operatory, '%3$c%4$c' ýa-da '%5$c=' diýmekçimidiňiz? - içinde: %6$s",
+"%2$d orunda yaroqsız '%1$c' operatorı, '%3$c%4$c' yaki '%5$c=' nı nazarda tuttıngızmı? - içidä: %6$s"
+],
+"519": [
+"Bellik, gurluş baglylyklaryny almak üçin '%s' bukjasy ulanylýar\n",
+"Eslätmä, quruş bağlılıqların alış üçün '%s' papkası işlätiladir\n"
+],
+"520": [
+"Bellik, gurluş baglylyklaryny almak üçin '%s' faýly ulanylýar\n",
+"Eslätmä, quruş bağlılıqların alış üçün '%s' faylı işlätiladir\n"
+],
+"521": [
+"Gurluş baglylyklaryny işläp bolmady",
+"Quruş bağlılıqların qayta işläp bolmadı"
+],
+"522": [
+"%s derňäp bolmady. Täzeden düzedilsinmi? ",
+"%s nı tahlil qılıp bolmadı. Qayta tahrirlänsinmi? "
+],
+"523": [
+"'%s' faýlyňyz üýtgedi, 'apt-get update' işlediň.\n",
+"'%s' faylınggız özgärdi, 'apt-get update' nı işgä tüşiring.\n"
+],
+"524": [
+"%zu çeşme täzeden ýazylsynmy?",
+"%zu manba qayta yazılsınmı?"
+],
+"525": [
+"%s paketiniň %s wersiýasynda kanagatlandyrylmadyk baglylyk bar:\n",
+"%s paketinıng %s versiyasıda qanaatlantırılmağan bağlılıq bar:\n"
+],
+"526": [
+"update buýrugy argument kabul etmeýär",
+"update buyruğı argument qabul qılmaydır"
+],
+"527": [
+"'%3$s' üçin %2$s ýazgysyna giriş maglumatlaryny göni ýerleşdirmekden %1$s ulanmak gowy",
+"'%3$s' üçün %2$s yazuvıgä kiriş maʼlumatların bevasita jaylaşdan körä %1$s nı işlätiş afzal"
+],
+"528": [
+"'%2$s' üçin %1$s ýazgysyny deb822 .sources görnüşine täzelemeli",
+"'%2$s' üçün %1$s yazuvını deb822 .sources gä yangılaş gäräk"
+],
+"529": [
+"'%2$s' üçin %1$s ýazgysynda Signed-By ýok",
+"'%2$s' üçün %1$s yazuvıda Signed-By yoq"
+],
+"530": [
+"Ähli sources.list(5) ýazgylaryny deb822 .sources formatyna geçirmegi göz öňünde tutuň",
+"Barça sources.list(5) yazuvların deb822 .sources formatıgä ötkäzişni körip çıqıng"
+],
+"531": [
+"deb822 .sources formaty hem içki, hem daşky OpenPGP açarlaryny goldaýar",
+"deb822 .sources formatı ham ički, ham taşqı OpenPGP kalitların qollaydır"
+],
+"532": [
+"Ammar goluny sazlamagyň iň gowy usullary üçin apt-secure(8) serediň.",
+"Ombor imzosını sazlaşnıng eng yaxşı usulları üçün apt-secure(8) gä qarang."
+],
+"533": [
+"Käbir çeşmeleri döwrebaplaşdyryp bolýar. Munuň üçin 'apt modernize-sources' işlediň.",
+"Baʼzi manbalanı zamanaviylaştırıp boladır. Bunıng üçün 'apt modernize-sources' nı işgä tüşiring."
+],
+"534": [
+"%i paketi täzeläp bolýar. Olary görmek üçin 'apt list --upgradable' işlediň.\n",
+"%i paketnı yangılap boladır. Ulanı körüş üçün 'apt list --upgradable' nı işgä tüşiring.\n"
+],
+"535": [
+"Ähli paketler täze.",
+"Barça paketla yangı."
+],
+"536": [
+"%s hiç hili argument kabul etmeýär",
+"%s heç qanday argument qabul qılmaydır"
+],
+"537": [
+"Jemi paket atlary: ",
+"Jami paket atları: "
+],
+"538": [
+"Jemi paket gurluşlary: ",
+"Jami paket tüzilmäläri: "
+],
+"539": [
+"  Adaty paketler: ",
+"  Adiy paketla: "
+],
+"540": [
+"  Arassa wirtual paketler: ",
+"  Sof virtual paketla: "
+],
+"541": [
+"  Ýeke wirtual paketler: ",
+"  Yalğız virtual paketla: "
+],
+"542": [
+"  Garyşyk wirtual paketler: ",
+"  Aralaş virtual paketla: "
+],
+"543": [
+"  Ýok: ",
+"  Yoq: "
+],
+"544": [
+"Jemi aýratyn çeşme wersiýalary: ",
+"Jami alahida manba versiyaları: "
+],
+"545": [
+"Jemi aýratyn wersiýalar: ",
+"Jami alahida versiyala: "
+],
+"546": [
+"Jemi aýratyn düşündirişler: ",
+"Jami alahida tavsifla: "
+],
+"547": [
+"Jemi baglylyklar: ",
+"Jami bağlılıqla: "
+],
+"548": [
+"Jemi wersiýa/faýl baglanyşyklary: ",
+"Jami versiya/fayl bağlanışları: "
+],
+"549": [
+"Jemi düşündiriş/faýl baglanyşyklary: ",
+"Jami tavsif/fayl bağlanışları: "
+],
+"550": [
+"Jemi Provides gabatlaşmalary: ",
+"Jami Provides moslaşuvları: "
+],
+"551": [
+"Jemi glob setirleri: ",
+"Jami glob qatorları: "
+],
+"552": [
+"Jemi boş ýer: ",
+"Jami boş jay: "
+],
+"553": [
+"Jemi hasaba alnan ýer: ",
+"Jami hisabgä alınğan jay: "
+],
+"554": [
+"Bu buýruk könelen. Ýerine 'apt-mark showauto' ulanyň.",
+"Bu buyruq eskirgän. Orniga 'apt-mark showauto' nı işläting."
+],
+"555": [
+"Ulanylyşy: apt-cache [options] command\n       apt-cache [options] show pkg1 [pkg2 ...]\n\napt-cache gurnalan we gurnap bolýan paketler barada maglumatlary\nsorag edýär we görkezýär. Ol diňe meselem apt-get-iň 'update'\nbuýrugy arkaly ýerli keşe alnan maglumatlar bilen işleýär. Şonuň üçin\nsoňky täzeleme köp wagt öň bolan bolsa, görkezilýän maglumat könelen\nbolup biler, ýöne munuň deregine apt-cache sazlanan çeşmeleriň\nelýeterliliginden garaşsyz işleýär (meselem, oflaýn).\n",
+"Işlätiş: apt-cache [options] command\n       apt-cache [options] show pkg1 [pkg2 ...]\n\napt-cache ornatılğan va ornatıp boladığan paketla haqıdağı\nmaʼlumatlanı soraydır va körsätädir. U tek mäsälän apt-get nıng\n'update' buyruğı orqalı mahalliy keşgä alınğan maʼlumatla bilän\nişläydir. Şunıng üçün songgı yangılaş xeyli aldın bolğan bolsa,\nkörsätilgän maʼlumat eskirgän bolışı mumkin, lekin bunıng evazıgä\napt-cache sazlanğan manbalanıng barlığıdan mustaqil işläydir (mäsälän, oflayn).\n"
+],
+"556": [
+"Çeşme ýazgylaryny görkezmek",
+"Manba yazuvların körsätiş"
+],
+"557": [
+"Paket sanawyndan regex nusgasy boýunça gözlemek",
+"Paket ruyxatıdan regex nusxası boyıça izläş"
+],
+"558": [
+"Paket üçin çig baglylyk maglumatyny görkezmek",
+"Paket üçün xam bağlılıq maʼlumatını körsätiş"
+],
+"559": [
+"Paket üçin ters baglylyk maglumatyny görkezmek",
+"Paket üçün tersä bağlılıq maʼlumatını körsätiş"
+],
+"560": [
+"Paket üçin okalýan ýazgyny görkezmek",
+"Paket üçün oqıladığan yazuvnı körsätiş"
+],
+"561": [
+"Ulgamdaky ähli paketleriň atlaryny sanamak",
+"Tizimdägi barça paketla atların sanap ötiş"
+],
+"562": [
+"Syýasat sazlamalaryny görkezmek",
+"Siyasat sazlamaların körsätiş"
+],
+"563": [
+"Bu Disk üçin at beriň, meselem 'Debian 5.0.3 Disk 1'",
+"Bu Disk üçün at bering, mäsälän 'Debian 5.0.3 Disk 1'"
+],
+"564": [
+"Sürüjä disk salyň we [Enter] basyň",
+"Diskovodgä disk qoyıp, [Enter] nı basıng"
+],
+"565": [
+"'%s' '%s'-a birikdirip bolmady",
+"'%s' nı '%s' gä ulap bolmadı"
+],
+"566": [
+"Hiç hili CD-ROM awtomatik kesgitlenmedi ýa-da deslapky birikdiriş nokadynda tapylmady.\nCD-ROM birikdiriş nokadyny bellemek üçin --cdrom opsiýasyny synap görüp bilersiňiz.\nCD-ROM-y awtomatik kesgitlemek we birikdiriş nokady barada has köp maglumat üçin 'man apt-cdrom' serediň.",
+"Heç qanday CD-ROM avtomatik aniqlanmadı yaki dastlabki ulanış nuqtasıda tapılmadı.\nCD-ROM ulanış nuqtasını belgiläş üçün --cdrom variantını sınap körä alasız.\nCD-ROM nı avtomatik aniqlaş va ulanış nuqtası haqıda köpräk maʼlumat üçün 'man apt-cdrom' gä qarang."
+],
+"567": [
+"Bu işi toplumyňyzdaky galan CD-ler üçin gaýtalaň.",
+"Bu jarayannı toplamınggızdağı qalğan CD la üçün taqrarlang."
+],
+"568": [
+"Ulanylyşy: apt-cdrom [options] command\n\napt-cdrom CDROM, USB fleşkalary we beýleki aýrylýan\ngöteriji görnüşlerini APT üçin paket çeşmeleri hökmünde goşmak üçin ulanylýar.\nBirikdiriş nokady we enjam maglumaty apt.conf(5), udev(7) we fstab(5)-den alynýar.\n",
+"Işlätiş: apt-cdrom [options] command\n\napt-cdrom CDROM, USB fleşka va başqa alınadığan\nmuhit turların APT üçün paket manbaları sifatıda qoşış üçün işlätiladir.\nUlanış nuqtası va qurılma maʼlumatı apt.conf(5), udev(7) va fstab(5) dan alınadır.\n"
+],
+"569": [
+"Argumentler jübüt däl",
+"Argumentla juft emas"
+],
+"570": [
+"Ulanylyşy: apt-config [options] command\n\napt-config ähli APT gurallarynyň ulanýan sazlamalarynyň interfeýsi bolup,\nesasan näsazlyklary düzetmek we shell skriptleri üçin niýetlenendir.\n",
+"Işlätiş: apt-config [options] command\n\napt-config barça APT vasitaları işlätädigän sazlamala interfeysi bolıp,\nasasan nasazlıqlanı tüzätiş va shell skriptläri üçün moljallanğan.\n"
+],
+"571": [
+"sazlama bahalaryny shell arkaly almak",
+"sazlama qiymatların shell orqalı alış"
+],
+"572": [
+"işjeň sazlamany görkezmek",
+"faol sazlamanı körsätiş"
+],
+"573": [
+"Ulanylyşy: apt-dump-solver\n\napt-dump-solver EDSP ssenariýasyny faýla saklamak we ony islege görä\nbaşga çözüjä geçirmek üçin interfeýs.\n",
+"Işlätiş: apt-dump-solver\n\napt-dump-solver EDSP ssenariysini faylgä saqlaş va unı ixtiyariy\nravişdä başqa çäräçigä uzatış üçün interfeys.\n"
+],
+"574": [
+"Ulanylyşy: apt-extracttemplates file1 [file2 ...]\n\napt-extracttemplates debian paketlerinden sazlama we şablon faýllaryny\nçykarmak üçin ulanylýar. Ol esasan debconf(1) tarapyndan paketler\ngurnalmazdan öň sazlama soraglaryny bermek üçin ulanylýar.\n",
+"Işlätiş: apt-extracttemplates file1 [file2 ...]\n\napt-extracttemplates debian paketlaridän sazlama va şablon faylların\nçıqarıp alış üçün işlätiladir. U asasan debconf(1) tärepidän paketlanı\nornatışdan aldın sazlama savalların beriş üçün işlätiladir.\n"
+],
+"575": [
+"debconf wersiýasyny alyp bolmady. debconf gurnalanmy?",
+"debconf versiyasını alıp bolmadı. debconf ornatılğanmı?"
+],
+"576": [
+"%s paketi tapylmady",
+"%s paketi tapılmadı"
+],
+"577": [
+"%s awtomatik gurnalan diýip bellendi.\n",
+"%s avtomatik ornatılğan dep belgiländi.\n"
+],
+"578": [
+"Bu buýruk könelen. Ýerine 'apt-mark auto' we 'apt-mark manual' ulanyň.",
+"Bu buyruq eskirgän. Orniga 'apt-mark auto' va 'apt-mark manual' nı işläting."
+],
+"579": [
+"Içki ýalňyşlyk, mesele çözüji zatlary bozdy",
+"Ički xata, muammo çäräçisi närsälänı buzdı"
+],
+"580": [
+"Goldanylýan modullar:",
+"Qollanadığan modulla:"
+],
+"581": [
+"Ulanylyşy: apt-get [options] command\n       apt-get [options] install|remove pkg1 [pkg2 ...]\n       apt-get [options] source pkg1 [pkg2 ...]\n\napt-get tanalan çeşmelerden paketleri we olar barada maglumaty\nalmak hem-de\npaketleri baglylyklary bilen bile gurnamak,\ntäzelemek we aýyrmak üçin buýruk setiri interfeýsi.\n",
+"Işlätiş: apt-get [options] command\n       apt-get [options] install|remove pkg1 [pkg2 ...]\n       apt-get [options] source pkg1 [pkg2 ...]\n\napt-get autentifikatsiyalanğan manbaladan paketlanı va ula haqıdağı\nmaʼlumatnı alış hamda\npaketlanı bağlılıqları bilän birgä ornatış,\nyangılaş va alıp taşlaş üçün buyruq qatorı interfeysi.\n"
+],
+"582": [
+"Täze paket sanawlaryny almak",
+"Yangı paket ruyxatların alış"
+],
+"583": [
+"Täzelemäni ýerine ýetirmek",
+"Yangılaşnı bajarış"
+],
+"584": [
+"Täze paketleri gurnamak (pkg - libc6, libc6.deb däl)",
+"Yangı paketlanı ornatış (pkg - libc6, libc6.deb emas)"
+],
+"585": [
+"Paketleri täzeden gurnamak (pkg - libc6, libc6.deb däl)",
+"Paketlanı qayta ornatış (pkg - libc6, libc6.deb emas)"
+],
+"586": [
+"Paketleri aýyrmak",
+"Paketlanı alıp taşlaş"
+],
+"587": [
+"Paketleri we sazlama faýllaryny aýyrmak",
+"Paketlanı va sazlama faylların alıp taşlaş"
+],
+"588": [
+"Ulanylmaýan ähli paketleri awtomatik aýyrmak",
+"Işlätilmäydigän barça paketlanı avtomatik alıp taşlaş"
+],
+"589": [
+"Distribusiýany täzelemek, apt-get(8) serediň",
+"Distributivni yangılaş, apt-get(8) gä qarang"
+],
+"590": [
+"dselect saýlawlaryna eýermek",
+"dselect saylavlarıgä amal qılış"
+],
+"591": [
+"Çeşme paketleri üçin gurluş baglylyklaryny sazlamak",
+"Manba paketla üçün quruş bağlılıqların sazlaş"
+],
+"592": [
+"Baglylyk setirlerini kanagatlandyrmak",
+"Bağlılıq qatorların qanaatlantırış"
+],
+"593": [
+"Ýüklenen arhiw faýllaryny pozmak",
+"Yükläp alınğan arxiv faylların öçiriş"
+],
+"594": [
+"Köne ýüklenen arhiw faýllaryny pozmak",
+"Eski yükläp alınğan arxiv faylların öçiriş"
+],
+"595": [
+"Bozuk baglylyklaryň ýokdugyny barlamak",
+"Buzılğan bağlılıqla yoqlığını tekşiriş"
+],
+"596": [
+"Çeşme arhiwlerini ýüklemek",
+"Manba arxivların yükläp alış"
+],
+"597": [
+"Ikilik paketi häzirki bukja ýüklemek",
+"Ikilik paketnı hazirgi papkagä yükläp alış"
+],
+"598": [
+"Berlen paketiň üýtgeşmeler žurnalyny ýüklemek we görkezmek",
+"Berilgän paketnıng özgärişlä jurnalını yükläp alış va körsätiş"
+],
+"599": [
+"Argument hökmünde bir URL gerek",
+"Argument sifatıda bir URL gäräk"
+],
+"600": [
+"Iň bolmanda bir url/faýl ady jübütini görkezmeli",
+"Eng azı bir url/fayl atı juftını körsätiş gäräk"
+],
+"601": [
+"Ýüklemek şowsuz boldy",
+"Yükläp alış bajarılmadı"
+],
+"602": [
+"%s üçin GetSrvRec şowsuz boldy",
+"%s üçün GetSrvRec bajarılmadı"
+],
+"603": [
+"Ulanylyşy: apt-helper [options] command\n       apt-helper [options] cat-file file ...\n       apt-helper [options] download-file uri target-path\n\napt-helper shell skriptleriniň ulanmagy üçin dürli buýruklary jemleýär,\nmeselem, APT-niň ulanýan proksi sazlamasy ýa-da alyş ulgamy.\n",
+"Işlätiş: apt-helper [options] command\n       apt-helper [options] cat-file file ...\n       apt-helper [options] download-file uri target-path\n\napt-helper shell skriptläri işlätişi üçün türli buyruqlanı jamlaydır,\nmäsälän, APT işlätädigän proksi sazlaması yaki alış tizimi.\n"
+],
+"604": [
+"berlen uri-ni maksat-ýola ýüklemek",
+"berilgän uri nı maqsad-yolgä yükläp alış"
+],
+"605": [
+"SRV ýazgysyny gözlemek (meselem, _http._tcp.ftp.debian.org)",
+"SRV yazuvını izläş (mäsälän, _http._tcp.ftp.debian.org)"
+],
+"606": [
+"faýllary awtomatik açmak bilen birleşdirmek",
+"fayllanı avtomatik açış bilän birläştiriş"
+],
+"607": [
+"faýl haşy",
+"fayl haşı"
+],
+"608": [
+"apt.conf arkaly proksini kesgitlemek",
+"apt.conf yardamıda proksini aniqlaş"
+],
+"609": [
+"ulgamyň onlaýn bolmagyna garaşmak",
+"tizim onlayn bolışıgä kutiş"
+],
+"610": [
+"berlen buýrugy işletmezden öň hukuklardan ýüz öwürmek",
+"berilgän buyruqnı işgä tüşirişdän aldın imtiyozladan vaz keçiş"
+],
+"611": [
+"nusgany derňemek",
+"nusxanı tahlil qılış"
+],
+"612": [
+"Ulanylyşy: apt-internal-planner\n\napt-internal-planner häzirki içki gurnama meýilleşdirijisini APT\nmaşgalasy üçin daşky meýilleşdiriji ýaly ulanmak üçin interfeýs,\nnäsazlyklary düzetmek we şuňa meňzeşler üçin.\n",
+"Işlätiş: apt-internal-planner\n\napt-internal-planner hazirgi ički ornatış rejalaştıruvçısını APT\nailäsi üçün taşqı rejalaştıruvçı kibi işlätiş interfeysi,\nnasazlıqlanı tüzätiş va şunga oxşaşla üçün.\n"
+],
+"613": [
+"Ulanylyşy: apt-internal-solver\n\napt-internal-solver häzirki içki çözüjini APT maşgalasy üçin\ndaşky çözüji ýaly ulanmak üçin interfeýs, näsazlyklary\ndüzetmek we şuňa meňzeşler üçin.\n",
+"Işlätiş: apt-internal-solver\n\napt-internal-solver hazirgi ički çäräçini APT ailäsi üçün\ntaşqı çäräçi kibi işlätiş interfeysi, nasazlıqlanı\ntüzätiş va şunga oxşaşla üçün.\n"
+],
+"614": [
+"%s bellenip bilinmeýär, sebäbi ol gurnalmadyk.\n",
+"%s nı belgiläp bolmaydır, çünki u ornatılmağan.\n"
+],
+"615": [
+"%s eýýäm el bilen gurnalan diýip bellenen.\n",
+"%s allaqaçan qolda ornatılğan dep belgilängän.\n"
+],
+"616": [
+"%s eýýäm awtomatik gurnalan diýip bellenen.\n",
+"%s allaqaçan avtomatik ornatılğan dep belgilängän.\n"
+],
+"617": [
+"Üýtgeşme gerek däl",
+"Özgäriş gäräk emas"
+],
+"618": [
+"Şu paketler awtomatik gurnalan diýip bellener:",
+"Tövändägi paketla avtomatik ornatılğan dep belgilänädir:"
+],
+"619": [
+"%s eýýäm saklanýar.\n",
+"%s allaqaçan tutıp turılğan.\n"
+],
+"620": [
+"%s eýýäm saklanmaýar.\n",
+"%s allaqaçan tutıp turılmağan.\n"
+],
+"621": [
+"dpkg işledip bolmady. Siz root-mysyňyz?",
+"dpkg nı işgä tüşirip bolmadı. Siz rootmısız?"
+],
+"622": [
+"%s saklanýan diýip bellendi.\n",
+"%s tutıp turılğan dep belgiländi.\n"
+],
+"623": [
+"%s saklamak ýatyryldy.\n",
+"%s nı tutıp turış bekar qılındı.\n"
+],
+"624": [
+"%s arassalap aýyrmak üçin saýlandy.\n",
+"%s tazalap öçiriş üçün saylandı.\n"
+],
+"625": [
+"%s aýyrmak üçin saýlandy.\n",
+"%s alıp taşlaş üçün saylandı.\n"
+],
+"626": [
+"%s gurnamak üçin saýlandy.\n",
+"%s ornatış üçün saylandı.\n"
+],
+"627": [
+"Ulanylyşy: apt-mark [options] {auto|manual} pkg1 [pkg2 ...]\n\napt-mark paketleri el bilen ýa-da awtomatik gurnalan diýip bellemek\nüçin ýönekeý buýruk setiri interfeýsi. Ol şeýle hem paketleriň dpkg(1)\nsaýlaw ýagdaýlaryny dolandyrmak we belli bir belligi bolan ýa-da\nbolmadyk ähli paketleri sanamak üçin ulanylyp bilner.\n",
+"Işlätiş: apt-mark [options] {auto|manual} pkg1 [pkg2 ...]\n\napt-mark paketlanı qolda yaki avtomatik ornatılğan dep belgiläş\nüçün adiy buyruq qatorı interfeysi. U şunıngdek paketlanıng dpkg(1)\nsaylav holatların başqarış va maʼlum belgili yaki belgisiz barça\npaketlanı sanap ötiş üçün işlätilişi mumkin.\n"
+],
+"628": [
+"Berlen paketleri awtomatik gurnalan diýip bellemek",
+"Berilgän paketlanı avtomatik ornatılğan dep belgiläş"
+],
+"629": [
+"Berlen paketleri el bilen gurnalan diýip bellemek",
+"Berilgän paketlanı qolda ornatılğan dep belgiläş"
+],
+"630": [
+"Meta paketleriň ähli baglylyklaryny awtomatik gurnalan diýip bellemek.",
+"Meta paketlanıng barça bağlılıqların avtomatik ornatılğan dep belgiläş."
+],
+"631": [
+"Paketi saklanýan diýip bellemek",
+"Paketnı tutıp turılğan dep belgiläş"
+],
+"632": [
+"Saklanýan paket belligini aýyrmak",
+"Tutıp turılğan paket belgisini alıp taşlaş"
+],
+"633": [
+"Awtomatik gurnalan paketleriň sanawyny çykarmak",
+"Avtomatik ornatılğan paketla ruyxatını çıqarış"
+],
+"634": [
+"El bilen gurnalan paketleriň sanawyny çykarmak",
+"Qolda ornatılğan paketla ruyxatını çıqarış"
+],
+"635": [
+"Saklanýan paketleriň sanawyny çykarmak",
+"Tutıp turılğan paketla ruyxatını çıqarış"
+],
+"636": [
+"Näbelli paket ýazgysy!",
+"Namaʼlum paket yazuvı!"
+],
+"637": [
+"Ulanylyşy: apt-sortpkgs [options] file1 [file2 ...]\n\napt-sortpkgs paket maglumat faýllaryny tertiplemek üçin ýönekeý gural.\nDeslapky ýagdaýda ol ikilik paket maglumaty boýunça tertipleýär, ýöne -s\nopsiýasy bilen çeşme paketi tertibine geçip bolýar.\n",
+"Işlätiş: apt-sortpkgs [options] file1 [file2 ...]\n\napt-sortpkgs paket maʼlumatı faylların saralaş üçün adiy vasita.\nDastlabki holatda u ikilik paket maʼlumatı boyıça saralaydır, lekin -s\nvariantı bilän manba paketi tartibigä ötip boladır.\n"
+],
+"638": [
+"Ulanylyşy: apt [options] command\n\napt buýruk setiriniň paket dolandyryjysy bolup, paketleri gözlemek we dolandyrmak\nhem-de olar barada maglumat soramak üçin buýruklary hödürleýär.\nOl apt-get we apt-cache ýaly ýörite APT gurallary bilen birmeňzeş\nmümkinçilikleri berýär, ýöne deslapky ýagdaýda interaktiw ulanyş üçin\nhas laýyk opsiýalary işjeňleşdirýär.\n",
+"Işlätiş: apt [options] command\n\napt buyruq qatorı paket menejeri bolıp, paketlanı izläş va başqarış\nhamda ula haqıda maʼlumat soraş üçün buyruqlanı beredir.\nU apt-get va apt-cache kibi maxsus APT vasitaları bilän bir xil\nimkaniyatlanı beredir, lekin dastlabki holatda interaktiv işlätişgä\nmosraq variantlanı yaqadır.\n"
+],
+"639": [
+"paketleri atlary boýunça sanamak",
+"paketlanı atları boyıça sanap ötiş"
+],
+"640": [
+"paket düşündirişlerinde gözlemek",
+"paket tavsiflaridä izläş"
+],
+"641": [
+"paket jikme-jikliklerini görkezmek",
+"paket tafsilatların körsätiş"
+],
+"642": [
+"paketleri gurnamak",
+"paketlanı ornatış"
+],
+"643": [
+"paketleri täzeden gurnamak",
+"paketlanı qayta ornatış"
+],
+"644": [
+"paketleri aýyrmak",
+"paketlanı alıp taşlaş"
+],
+"645": [
+"ulanylmaýan ähli paketleri awtomatik aýyrmak",
+"işlätilmäydigän barça paketlanı avtomatik alıp taşlaş"
+],
+"646": [
+"bar paketleriň sanawyny täzelemek",
+"bar paketla ruyxatını yangılaş"
+],
+"647": [
+"paketleri gurnamak/täzelemek arkaly ulgamy täzelemek",
+"paketlanı ornatış/yangılaş orqalı tizimni yangılaş"
+],
+"648": [
+"paketleri aýyrmak/gurnamak/täzelemek arkaly ulgamy täzelemek",
+"paketlanı alıp taşlaş/ornatış/yangılaş orqalı tizimni yangılaş"
+],
+"649": [
+"taryh sanawyny görkezmek",
+"tarix ruyxatını körsätiş"
+],
+"650": [
+"belli tranzaksiýalar barada maglumat görkezmek",
+"maʼlum tranzaksiyala haqıda maʼlumat körsätiş"
+],
+"651": [
+"tranzaksiýalary gaýtadan ýerine ýetirmek",
+"tranzaksiyalanı qaytadan bajarış"
+],
+"652": [
+"tranzaksiýalary yzyna almak",
+"tranzaksiyalanı bekar qılış"
+],
+"653": [
+"tranzaksiýalary yza gaýtarmak",
+"tranzaksiyalanı arqagä qaytarış"
+],
+"654": [
+"çeşme maglumat faýlyny düzetmek",
+"manba maʼlumatı faylını tahrirläş"
+],
+"655": [
+".list faýllaryny .sources faýllaryna döwrebaplaşdyrmak",
+".list faylların .sources fayllarıgä zamanaviylaştırış"
+],
+"656": [
+"baglylyk setirlerini kanagatlandyrmak",
+"bağlılıq qatorların qanaatlantırış"
+],
+"657": [
+"paketiň häzirki ýagdaýy üçin sebäpler yzyny çykarmak",
+"paketnıng hazirgi holatı üçün sababla izini çıqarış"
+],
+"658": [
+"Deslapky sazlama nädogry!",
+"Dastlabki sazlama notoğrı!"
+],
+"659": [
+"Dowam etmek üçin [Enter] basyň.",
+"Davam etiş üçün [Enter] nı basıng."
+],
+"660": [
+"Öň ýüklenen .deb faýllaryny pozmak isleýärsiňizmi?",
+"Aldın yükläp alınğan .deb faylların öçirmäkçimisiz?"
+],
+"661": [
+"Açmakda käbir ýalňyşlyklar ýüze çykdy. Gurnalan paketler",
+"Açışda baʼzi xatala yüz berdi. Ornatılğan paketla"
+],
+"662": [
+"sazlanar. Bu gaýtalanýan ýalňyşlyklara",
+"sazlanadır. Bu taqrariy xatalağa"
+],
+"663": [
+"ýa-da ýetmeýän baglylyklaryň sebäp bolan ýalňyşlyklaryna getirip biler. Bu kadaly, diňe",
+"yaki yetişmäydigän bağlılıqla sabab bolğan xatalağa alıp kelişi mumkin. Bu normal, tek"
+],
+"664": [
+"şu habardan ýokardaky ýalňyşlyklar möhüm. Olary düzediň we [I]nstall täzeden işlediň",
+"şu xabardan yuqarıdağı xatala muhim. Ulanı tüzäting va [I]nstall nı qayta işgä tüşiring"
+],
+"665": [
+"Bar maglumatlar birleşdirilýär",
+"Bar maʼlumatla birläştiriliş"
+],
+"666": [
+"Paket giňeltmeleriniň sanawy gaty uzyn",
+"Paket kengäytmäläri ruyxatı juda uzun"
+],
+"667": [
+"%s bukjasyny işlemekde ýalňyşlyk",
+"%s papkasını qayta işläşdä xata"
+],
+"668": [
+"Çeşme giňeltmeleriniň sanawy gaty uzyn",
+"Manba kengäytmäläri ruyxatı juda uzun"
+],
+"669": [
+"Mazmun faýlyna sözbaşy ýazmakda ýalňyşlyk",
+"Mundarija faylıgä sarlavha yazışda xata"
+],
+"670": [
+"%s mazmunyny işlemekde ýalňyşlyk",
+"%s mundarijasını qayta işläşdä xata"
+],
+"671": [
+"Ulanylyşy: apt-ftparchive [options] command\nBuýruklar: packages binarypath [overridefile [pathprefix]]\n          sources srcpath [overridefile [pathprefix]]\n          contents path\n          release path\n          generate config [groups]\n          clean config\n\napt-ftparchive Debian arhiwleri üçin indeks faýllaryny döredýär. Ol doly\nawtomatikden başlap dpkg-scanpackages we dpkg-scansources-yň funksional\nornuny tutujylaryna çenli köp döretmek usullaryny goldaýar\n\napt-ftparchive .deb-leriň agajyndan Package faýllaryny döredýär.\nPackage faýlynda her paketiň ähli dolandyryş meýdançalarynyň mazmuny,\nşeýle hem MD5 haşy we faýl ölçegi bolýar. Priority we Section\nbahalaryny mejbur etmek üçin override faýly goldanylýar.\n\nŞuňa meňzeşlikde apt-ftparchive .dsc-leriň agajyndan Sources faýllaryny döredýär.\nsrc override faýlyny görkezmek üçin --source-override opsiýasyny ulanyp bolýar\n\n'packages' we 'sources' buýruklary agajyň kökünde işledilmeli.\nBinaryPath rekursiw gözlegiň esasyny görkezmeli, override\nfaýlynda bolsa override baýdaklary bolmaly. Pathprefix, eger\nberlen bolsa, faýl ady meýdançalaryna goşulýar. Debian arhiwinden\nulanyş mysaly:\n   apt-ftparchive packages dists/potato/main/binary-i386/ > \\\n               dists/potato/main/binary-i386/Packages\n\nOpsiýalar:\n  -h    Şu kömek teksti\n  --md5 MD5 döretmegi dolandyrmak\n  -s=?  Çeşme override faýly\n  -q    Sessiz\n  -d=?  Islege bagly keş maglumatlar bazasyny saýlamak\n  --no-delink Delinking näsazlyk tertibini işjeňleşdirmek\n  --contents  Mazmun faýlyny döretmegi dolandyrmak\n  -c=?  Şu sazlama faýlyny okamak\n  -o=?  Islendik sazlama opsiýasyny bellemek",
+"Işlätiş: apt-ftparchive [options] command\nBuyruqla: packages binarypath [overridefile [pathprefix]]\n          sources srcpath [overridefile [pathprefix]]\n          contents path\n          release path\n          generate config [groups]\n          clean config\n\napt-ftparchive Debian arxivları üçün indeks faylların yaratadır. U toliq\navtomatikdän tartıp dpkg-scanpackages va dpkg-scansources nıng funksional\nornını basuvçılarıgä çenli bolğan köp yaratış usulların qollaydır\n\napt-ftparchive .deb la daraxtıdan Package faylların yaratadır.\nPackage faylıda här bir paketnıng barça başqaruv maydanları mazmunı,\nşunıngdek MD5 haşı va fayl ölçämi boladır. Priority va Section\nqiymatların majburlaş üçün override faylı qollanadır.\n\nXuddi şunday apt-ftparchive .dsc la daraxtıdan Sources faylların yaratadır.\nsrc override faylını körsätiş üçün --source-override variantını işlätip boladır\n\n'packages' va 'sources' buyruqları daraxt tübidä işgä tüşirilişi\ngäräk. BinaryPath rekursiv izläş asasını körsätişi, override\nfaylıda esä override bayraqları bolışı gäräk. Pathprefix, agar\nberilgän bolsa, fayl atı maydanlarıgä qoşıladır. Debian arxividän\nişlätiş mısalı:\n   apt-ftparchive packages dists/potato/main/binary-i386/ > \\\n               dists/potato/main/binary-i386/Packages\n\nVariantla:\n  -h    Bu yardam matnı\n  --md5 MD5 yaratışnı başqarış\n  -s=?  Manba override faylı\n  -q    Jim\n  -d=?  Ixtiyariy keş maʼlumatla bazasını saylaş\n  --no-delink Delinking nasazlıq rejimini yaqış\n  --contents  Mundarija faylı yaratışnı başqarış\n  -c=?  Şu sazlama faylını oqış\n  -o=?  Ixtiyariy sazlama variantını ornatış"
+],
+"672": [
+"Hiç hili saýlaw gabat gelmedi",
+"Heç qanday saylav mos kelmädi"
+],
+"673": [
+"`%s' paket faýllary toparynda käbir faýllar ýok",
+"`%s' paket faylları toparıda baʼzi faylla yoq"
+],
+"674": [
+"DB zaýalanypdy, faýlyň ady %s.old diýip üýtgedildi",
+"DB buzılğan edi, fayl %s.old dep qayta atlandı"
+],
+"675": [
+"DB köne, %s täzelemäge synanyşylýar",
+"DB eski, %s nı yangılaşgä urınılış"
+],
+"676": [
+"DB formaty nädogry. Eger apt-yň köne wersiýasyndan täzelän bolsaňyz, maglumatlar bazasyny pozuň we täzeden dörediň.",
+"DB formatı yaroqsız. Agar apt nıng eski versiyasıdan yangılağan bolsangız, maʼlumatla bazasını öçirip, qayta yaratıng."
+],
+"677": [
+"%s DB faýlyny açyp bolmady: %s",
+"%s DB faylını açıp bolmadı: %s"
+],
+"678": [
+".dsc okap bolmady",
+".dsc nı oqıp bolmadı"
+],
+"679": [
+"Arhiwde dolandyryş ýazgysy ýok",
+"Arxivda başqaruv yazuvı yoq"
+],
+"680": [
+"Kursor alyp bolmady",
+"Kursor alıp bolmadı"
+],
+"681": [
+"realloc - Ýat bölüp bolmady",
+"realloc - Xatıra ayırıp bolmadı"
+],
+"682": [
+"Näbelli gysyş algoritmi '%s'",
+"Namaʼlum sıqış algoritmi '%s'"
+],
+"683": [
+"%s gysylan çykyşy üçin gysyş toplumy gerek",
+"%s sıqılğan çıqışı üçün sıqış toplamı gäräk"
+],
+"684": [
+"Kiçi prosese IPC turbasyny döredip bolmady",
+"Ast jarayangä IPC quvurını yaratıp bolmadı"
+],
+"685": [
+"fork şowsuz boldy",
+"fork bajarılmadı"
+],
+"686": [
+"Gysyş kiçi prosesi",
+"Sıqış ast jarayanı"
+],
+"687": [
+"Içki ýalňyşlyk, %s döredip bolmady",
+"Ički xata, %s nı yaratıp bolmadı"
+],
+"688": [
+"Kiçi prosese/faýla IO şowsuz boldy",
+"Ast jarayan/faylgä IO bajarılmadı"
+],
+"689": [
+"MD5 hasaplananda okap bolmady",
+"MD5 hisablaşda oqıp bolmadı"
+],
+"690": [
+"%s adyny %s diýip üýtgedip bolmady",
+"%s nı %s gä qayta atlap bolmadı"
+],
+"691": [
+"%s açyp bolmady",
+"%s nı açıp bolmadı"
+],
+"692": [
+"%s override %llu-nji setiri nädogry düzülen (%s)",
+"%s override %llu-qatorı notoğrı tüzilgän (%s)"
+],
+"693": [
+"%s override faýlyny okap bolmady",
+"%s override faylını oqıp bolmadı"
+],
+"694": [
+"%s override %llu-nji setiri nädogry düzülen #1",
+"%s override %llu-qatorı notoğrı tüzilgän #1"
+],
+"695": [
+"%s override %llu-nji setiri nädogry düzülen #2",
+"%s override %llu-qatorı notoğrı tüzilgän #2"
+],
+"696": [
+"%s override %llu-nji setiri nädogry düzülen #3",
+"%s override %llu-qatorı notoğrı tüzilgän #3"
+],
+"697": [
+"D: %s bukjasyny okap bolmady\n",
+"O: %s papkasını oqıp bolmadı\n"
+],
+"698": [
+"D: %s üçin stat şowsuz boldy\n",
+"O: %s üçün stat bajarılmadı\n"
+],
+"699": [
+"Ý: ",
+"X: "
+],
+"700": [
+"D: ",
+"O: "
+],
+"701": [
+"Ý: Ýalňyşlyklar şu faýla degişli ",
+"X: Xatala tövändägi faylgä tegişli "
+],
+"702": [
+"%s kesgitläp bolmady",
+"%s nı aniqlap bolmadı"
+],
+"703": [
+"Agajyň üstünden geçmek şowsuz boldy",
+"Daraxt boylap yürüş bajarılmadı"
+],
+"704": [
+"%s açyp bolmady",
+"%s nı açıp bolmadı"
+],
+"705": [
+" DeLink %s [%s]\n",
+" DeLink %s [%s]\n"
+],
+"706": [
+"*** %s-ni %s-a baglap bolmady",
+"*** %s nı %s gä bağlap bolmadı"
+],
+"707": [
+" %sB DeLink çägine ýetildi.\n",
+" %sB DeLink çegärasıgä yetildi.\n"
+],
+"708": [
+"Arhiwde package meýdançasy ýokdy",
+"Arxivda package maydanı yoq edi"
+],
+"709": [
+"  %.*s üçin override ýazgysy ýok\n",
+"  %.*s üçün override yazuvı yoq\n"
+],
+"710": [
+"  %.*s goldaýjysy %.*s, %s däl\n",
+"  %.*s saqlavçısı %.*s, %s emas\n"
+],
+"711": [
+"  %.*s üçin çeşme override ýazgysy ýok\n",
+"  %.*s üçün manba override yazuvı yoq\n"
+],
+"712": [
+"  %.*s üçin ikilik override ýazgysy hem ýok\n",
+"  %.*s üçün ikilik override yazuvı ham yoq\n"
+],
+"713": [
+"Sözbaşylara garaşylýar",
+"Sarlavhalağa kutiladır"
+],
+"714": [
+"HTTP serwer nädogry jogap sözbaşysyny iberdi",
+"HTTP server yaroqsız cavab sarlavhasını yiberdi"
+],
+"715": [
+"Nädogry sözbaşy setiri",
+"Notoğrı sarlavha qatorı"
+],
+"716": [
+"HTTP serwer nädogry Content-Length sözbaşysyny iberdi",
+"HTTP server yaroqsız Content-Length sarlavhasını yiberdi"
+],
+"717": [
+"HTTP serwer nädogry Content-Range sözbaşysyny iberdi",
+"HTTP server yaroqsız Content-Range sarlavhasını yiberdi"
+],
+"718": [
+"Bu HTTP serweriň aralyk goldawy bozuk",
+"Bu HTTP servernıng aralıq qollavı buzılğan"
+],
+"719": [
+"Näbelli sene formaty",
+"Namaʼlum sana formatı"
+],
+"720": [
+"Nädogry sözbaşy maglumaty",
+"Notoğrı sarlavha maʼlumatı"
+],
+"721": [
+"Birikmek şowsuz boldy",
+"Ulanış bajarılmadı"
+],
+"722": [
+"Faýlyň ölçegi garaşylmadyk (%llu != %llu). Aýna sinhronlanýarmy?",
+"Fayl ölçämi kutilmägän (%llu != %llu). Ayna sinxronlanıptımı?"
+],
+"723": [
+"Serwerden/proksiden nädogry jogap gelendigi sebäpli %s awtomatik öçürildi. (man 5 apt.conf)",
+"Server/proksidän notoğrı cavab kelgäni sababdän %s avtomatik öçürildi. (man 5 apt.conf)"
+],
+"724": [
+"Içki ýalňyşlyk",
+"Ički xata"
+],
+"725": [
+"%s cdrom maglumatlar bazasyny okap bolmady",
+"%s cdrom maʼlumatla bazasını oqıp bolmadı"
+],
+"726": [
+"Bu CD-ROM-y APT-niň tanamagy üçin apt-cdrom ulanyň. Täze CD-ROM goşmak üçin apt-get update ulanyp bolmaýar",
+"Bu CD-ROM nı APT tanıydığan qılış üçün apt-cdrom nı işläting. Yangı CD-ROM qoşış üçün apt-get update nı işlätip bolmaydır"
+],
+"727": [
+"Nädogry CD-ROM",
+"Notoğrı CD-ROM"
+],
+"728": [
+"%s-daky CD-ROM-y aýryp bolmady, ol heniz ulanylýan bolmagy mümkin.",
+"%s dağı CD-ROM nı üzip bolmadı, u häli işlätilädigän bolışı mumkin."
+],
+"729": [
+"Disk tapylmady.",
+"Disk tapılmadı."
+],
+"730": [
+"Faýl tapylmady",
+"Fayl tapılmadı"
+],
+"731": [
+"%s domenlerine göni birikmek deslapky ýagdaýda petiklenen.",
+"%s domenlarıgä toğrıdan-toğrı ulanış dastlabki holatda bloklanğan."
+],
+"732": [
+"[IP: %s %s]",
+"[IP: %s %s]"
+],
+"733": [
+"%s (%s) bilen birikdi",
+"%s (%s) gä ulandı"
+],
+"734": [
+"%s (%s) bilen birikýär",
+"%s (%s) gä ulanış"
+],
+"735": [
+"%s üçin soket döredip bolmady (f=%u t=%u p=%u)",
+"%s üçün soket yaratıp bolmadı (f=%u t=%u p=%u)"
+],
+"736": [
+"%s:%s bilen birikmäni başlap bolmady (%s).",
+"%s:%s gä ulanışnı başlap bolmadı (%s)."
+],
+"737": [
+"Şowsuz",
+"Bajarılmadı"
+],
+"738": [
+"%s:%s bilen birigip bolmady (%s).",
+"%s:%s gä ulanıp bolmadı (%s)."
+],
+"739": [
+"%s:%s bilen birigip bolmady (%s), birikme wagty gutardy",
+"%s:%s gä ulanıp bolmadı (%s), ulanış vaqtı tügädi"
+],
+"740": [
+"%s bilen birikýär",
+"%s gä ulanış"
+],
+"741": [
+"'%s' kesgitläp bolmady",
+"'%s' nı aniqlap bolmadı"
+],
+"742": [
+"'%s' kesgitlemekde wagtlaýyn şowsuzlyk",
+"'%s' nı aniqlaşda vaqtinçä xata"
+],
+"743": [
+"'%s:%s' kesgitlemekde ulgam ýalňyşlygy",
+"'%s:%s' nı aniqlaşda tizim xatası"
+],
+"744": [
+"'%s:%s' kesgitlenende erbet zat ýüze çykdy (%i - %s)",
+"'%s:%s' nı aniqlaşda yaman närsä yüz berdi (%i - %s)"
+],
+"745": [
+"%s:%s bilen birigip bolmady:",
+"%s:%s gä ulanıp bolmadı:"
+],
+"746": [
+"stat şowsuz boldy",
+"stat bajarılmadı"
+],
+"747": [
+"Nädogry URI, ýerli URI-ler // bilen başlanmaly däl",
+"Yaroqsız URI, mahalliy URI la // bilän başlanmasligi gäräk"
+],
+"748": [
+"ynamsyz açyk açar algoritmi: %s",
+"işançsız açıq kalit algoritmi: %s"
+],
+"749": [
+"%s geljekki çykyşda könelen diýip bellener",
+"%s kelgusi relizdä eskirgän dep belgilänädir"
+],
+"750": [
+"Gol çekilen faýl nädogry, '%s' alyndy (tor tanamagy talap edýärmi?)",
+"Imzolanğan fayl yaroqsız, '%s' alındı (tarmaq autentifikatsiya talab qıladırmı?)"
+],
+"751": [
+"Iň bolmanda bir nädogry gol tapyldy.",
+"Eng azı bir yaroqsız imzo tapıldı."
+],
+"752": [
+"Içki ýalňyşlyk: Gol gowy, ýöne açaryň barmak yzyny kesgitläp bolmadymy?!",
+"Ički xata: Imzo yaxşı, lekin kalit barmaq izini aniqlap bolmadımı?!"
+],
+"753": [
+"Goly barlamak üçin 'gpgv' işledip bolmady (gnupg gurnalanmy?)",
+"Imzonı tekşiriş üçün 'gpgv' nı işgä tüşirip bolmadı (gnupg ornatılğanmı?)"
+],
+"754": [
+"gpgv işledilende näbelli ýalňyşlyk",
+"gpgv nı işgä tüşirişdä namaʼlum xata"
+],
+"755": [
+"%s açarynyň goly gowşak algoritmi ulanýar (%s)",
+"%s kalitining imzosı zaif algoritmni işlätädir (%s)"
+],
+"756": [
+"Şu gollar nädogrydy:\n",
+"Tövändägi imzola yaroqsız edi:\n"
+],
+"757": [
+"Şu gollary barlap bolmady, sebäbi açyk açar ýok:\n",
+"Tövändägi imzolanı tekşirip bolmadı, çünki açıq kalit yoq:\n"
+],
+"758": [
+"Serwerden okamakda ýalňyşlyk. Uzakdaky tarap birikmäni ýapdy",
+"Serverdän oqışda xata. Uzaqdağı tärep ulanışnı yaptı"
+],
+"759": [
+"Serwerden okamakda ýalňyşlyk",
+"Serverdän oqışda xata"
+],
+"760": [
+"Faýla ýazmakda ýalňyşlyk",
+"Faylgä yazışda xata"
+],
+"761": [
+"select şowsuz boldy",
+"select bajarılmadı"
+],
+"762": [
+"Birikme wagty gutardy",
+"Ulanış vaqtı tügädi"
+],
+"763": [
+"Faýly haşlamakda mesele",
+"Faylnı haşlaşda muammo"
+],
+"764": [
+"Üýtgetme wagtyny bellep bolmady",
+"Özgärtiş vaqtını ornatıp bolmadı"
+],
+"765": [
+"Boş faýllar dogry arhiw bolup bilmeýär",
+"Boş faylla yaroqlı arxiv bola almaydır"
+]
+}

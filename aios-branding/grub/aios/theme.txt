@@ -1,0 +1,54 @@
+# AIOS GRUB theme (boot menu). Fonts are made on the build machine by make-fonts.sh.
+title-text: ""
+desktop-image: "background.png"
+desktop-color: "#08112a"
+terminal-font: "IBM Plex Mono Regular 16"
+terminal-box: "select_*.png"
+
++ boot_menu {
+  left = 30%
+  top = 42%
+  width = 40%
+  height = 36%
+  item_font = "IBM Plex Sans Regular 22"
+  item_color = "#96a5be"
+  selected_item_font = "IBM Plex Sans SemiBold 22"
+  selected_item_color = "#08112a"
+  selected_item_pixmap_style = "select_*.png"
+  item_height = 44
+  item_padding = 16
+  item_spacing = 8
+  scrollbar = false
+}
+
++ progress_bar {
+  id = "__timeout__"
+  left = 35%
+  top = 84%
+  width = 30%
+  height = 6
+  bar_style = "progress_bar_*.png"
+  highlight_style = "progress_highlight_*.png"
+  show_text = false
+}
+
++ label {
+  id = "__timeout__"
+  left = 0
+  top = 87%
+  width = 100%
+  align = "center"
+  color = "#96a5be"
+  font = "IBM Plex Sans Regular 16"
+  text = "%d sekunddan song avtomatik işgä tüşädir"
+}
+
++ label {
+  left = 0
+  top = 92%
+  width = 100%
+  align = "center"
+  color = "#5f7090"
+  font = "IBM Plex Sans Regular 14"
+  text = "↑ ↓ saylaş · Enter işgä tüşiriş · e tahrirläş · c buyruq qatorı"
+}

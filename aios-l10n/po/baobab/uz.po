@@ -1,0 +1,379 @@
+# Uzbek (Latin) translation for baobab.
+# Copyright (C) 2025 baobab's COPYRIGHT HOLDER
+# This file is distributed under the same license as the baobab package.
+# Asadbek Rajabov <asadbekrajabov1337@gmail.com>,  2025.
+#
+# Converted to the Uzbek new Latin alphabet (Ö Ğ Ş Ç) for AIOS.
+msgid ""
+msgstr ""
+"Project-Id-Version: baobab main\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/baobab/issues/\n"
+"POT-Creation-Date: 2025-04-10 11:16+0000\n"
+"PO-Revision-Date: 2025-04-16 07:48+0500\n"
+"Last-Translator: \n"
+"Language-Team: Uzbek (Latin) <uz@li.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;;\n"
+"X-Generator: Poedit 3.0.1\n"
+
+#: data/org.gnome.baobab.desktop.in:3 data/org.gnome.baobab.metainfo.xml.in:6
+#: data/ui/baobab-main-window.ui:35 src/baobab-window.vala:260
+msgid "Disk Usage Analyzer"
+msgstr "Diskdan foydalaniş tahlilçisi"
+
+#: data/org.gnome.baobab.desktop.in:4 data/org.gnome.baobab.metainfo.xml.in:7
+msgid "Check folder sizes and available disk space"
+msgstr "Jild ölçamlarini va böş disk xotirasini tekşiring"
+
+#. Translators: Search terms to find this application. Do NOT translate or
+#. localize the semicolons! The list MUST also end with a semicolon!
+#: data/org.gnome.baobab.desktop.in:6
+msgid "storage;space;cleanup;"
+msgstr "xotira;böş joy;tozalaş;"
+
+#: data/org.gnome.baobab.metainfo.xml.in:9
+msgid ""
+"A simple application to keep your disk usage and available space under "
+"control."
+msgstr "Diskdan foydalaniş va böş joyni nazoratda uşlaş uçun oddiy ilova."
+
+#: data/org.gnome.baobab.metainfo.xml.in:12
+msgid ""
+"Disk Usage Analyzer can scan specific folders, storage devices and online "
+"accounts. It provides both a tree and a graphical representation showing the"
+" size of each folder, making it easy to identify where disk space is wasted."
+msgstr ""
+"Diskdan foydalaniş tahlilçisi jildlar, saqlaş qurilmalari va onlayn "
+"hisoblarni skaner qiladi. Har bir jild hajmini daraxt va grafik körinişda "
+"aks ettirib, diskdagi böş joyning qayerda isrof bölayotganini topişni "
+"osonlaştiradi."
+
+#: data/org.gnome.baobab.metainfo.xml.in:20
+msgid "Devices and Locations View"
+msgstr "Qurilmalar va joylaşuvlar körinişi"
+
+#: data/org.gnome.baobab.metainfo.xml.in:24
+msgid "Scan View"
+msgstr "Skanerlaş körinişi"
+
+#. developer_name tag deprecated with Appstream 1.0
+#: data/org.gnome.baobab.metainfo.xml.in:41 src/baobab-window.vala:262
+msgid "The GNOME Project"
+msgstr "GNOME loyihasi"
+
+#: data/org.gnome.baobab.gschema.xml:9
+msgid "Excluded locations URIs"
+msgstr "Istisno qilingan joylaşuvlar URI manzillari"
+
+#: data/org.gnome.baobab.gschema.xml:10
+msgid "A list of URIs for locations to be excluded from scanning."
+msgstr "Skanerlaşdan istisno qilinadigan joylaşuvlar URI manzillari röyxati."
+
+#: data/org.gnome.baobab.gschema.xml:20
+msgid "Active Chart"
+msgstr "Faol diagramma"
+
+#: data/org.gnome.baobab.gschema.xml:21
+msgid "Which type of chart should be displayed."
+msgstr "Qaysi turdagi diagramma körsatilişi kerak."
+
+#: data/org.gnome.baobab.gschema.xml:25
+msgid "Window size"
+msgstr "Oyna ölçami"
+
+#: data/org.gnome.baobab.gschema.xml:26
+msgid "The initial size of the window"
+msgstr "Oynaning boşlanğiç ölçami"
+
+#: data/org.gnome.baobab.gschema.xml:30
+msgid "Window Maximized"
+msgstr "Kattalaştirilgan oyna"
+
+#: data/org.gnome.baobab.gschema.xml:31
+msgid "Whether or not the window is maximized"
+msgstr "Oyna kattalaştiriladimi yoki yöqmi"
+
+#: data/gtk/help-overlay.ui:11
+msgctxt "shortcut window"
+msgid "General"
+msgstr "Asosiy"
+
+#: data/gtk/help-overlay.ui:15
+msgctxt "shortcut window"
+msgid "Show help"
+msgstr "Yordam körsatiş"
+
+#: data/gtk/help-overlay.ui:21
+msgctxt "shortcut window"
+msgid "Show / Hide primary menu"
+msgstr "Asosiy menyuni körsatiş/yaşiriş"
+
+#: data/gtk/help-overlay.ui:27
+msgctxt "shortcut window"
+msgid "Quit"
+msgstr "Çiqiş"
+
+#: data/gtk/help-overlay.ui:33
+msgctxt "shortcut window"
+msgid "Show Keyboard Shortcuts"
+msgstr "Klaviatura tezkor tugmalarini körsatiş"
+
+#: data/gtk/help-overlay.ui:39
+msgctxt "shortcut window"
+msgid "Show preferences"
+msgstr "Sozlamalarni körsatiş"
+
+#: data/gtk/help-overlay.ui:46
+msgctxt "shortcut window"
+msgid "Scanning"
+msgstr "Skanerlaş"
+
+#: data/gtk/help-overlay.ui:50
+msgctxt "shortcut window"
+msgid "Scan folder"
+msgstr "Jildni skanerlaş"
+
+#: data/gtk/help-overlay.ui:56
+msgctxt "shortcut window"
+msgid "Rescan current location"
+msgstr "Joriy joylaşuvni boşqatdan skaner qiliş"
+
+#: data/gtk/menus.ui:7 data/ui/baobab-treeview-menu.ui:6
+msgid "_Open Externally"
+msgstr "_Taşqi dasturda oçiş"
+
+#: data/gtk/menus.ui:11 data/ui/baobab-treeview-menu.ui:10
+msgid "_Copy Path to Clipboard"
+msgstr "_Joylaşuvni buferga nusxalaş"
+
+#: data/gtk/menus.ui:15 data/ui/baobab-treeview-menu.ui:14
+msgid "Mo_ve to Trash"
+msgstr "Çiqindilar qutisiga _köçiriş"
+
+#: data/gtk/menus.ui:21
+msgid "Go to _Parent Folder"
+msgstr "_Yuqori jildga ötiş"
+
+#: data/gtk/menus.ui:27
+msgid "Zoom _In"
+msgstr "_Yaqinlaştiriş"
+
+#: data/gtk/menus.ui:31
+msgid "Zoom _Out"
+msgstr "_Uzoqlaştiriş"
+
+#: data/ui/baobab-excluded-row.ui:7
+msgid "Remove Folder"
+msgstr "Jildni öçiriş"
+
+#: data/ui/baobab-folder-display.ui:26 data/ui/baobab-main-window.ui:144
+msgid "Folder"
+msgstr "Jild"
+
+#: data/ui/baobab-folder-display.ui:56 data/ui/baobab-main-window.ui:158
+msgid "Size"
+msgstr "Hajm"
+
+#: data/ui/baobab-folder-display.ui:85 data/ui/baobab-main-window.ui:171
+msgid "Contents"
+msgstr "Tarkibi"
+
+#: data/ui/baobab-folder-display.ui:114 data/ui/baobab-main-window.ui:184
+msgid "Modified"
+msgstr "Özgartirilgan"
+
+#: data/ui/baobab-location-list.ui:6
+msgid "This Device"
+msgstr "Uşbu qurilma"
+
+#: data/ui/baobab-location-list.ui:19
+msgid "Remote Locations"
+msgstr "Masofaviy manzillar"
+
+#: data/ui/baobab-main-window.ui:7
+msgid "Scan Folder…"
+msgstr "Jildni skanerlaş…"
+
+#: data/ui/baobab-main-window.ui:11
+msgid "Clear Recent List"
+msgstr "Yaqinda oçilganlar röyxatini tozalaş"
+
+#: data/ui/baobab-main-window.ui:17 data/ui/baobab-preferences-dialog.ui:5
+msgid "Preferences"
+msgstr "Sozlamalar"
+
+#: data/ui/baobab-main-window.ui:21
+msgid "Keyboard _Shortcuts"
+msgstr "Klaviatura _tezkor tugmalari"
+
+#: data/ui/baobab-main-window.ui:25
+msgid "_Help"
+msgstr "_Yordam"
+
+#: data/ui/baobab-main-window.ui:29
+msgid "_About Disk Usage Analyzer"
+msgstr "_Diskdan foydalaniş tahlilçisi haqida"
+
+#: data/ui/baobab-main-window.ui:45 src/baobab-window.vala:571
+msgid "Devices & Locations"
+msgstr "Qurilma & Manzillar"
+
+#: data/ui/baobab-main-window.ui:55
+msgid "Main Menu"
+msgstr "Asosiy menyu"
+
+#: data/ui/baobab-main-window.ui:70
+msgid "Results"
+msgstr "Natijalar"
+
+#: data/ui/baobab-main-window.ui:90
+msgid "Rescan Current Location"
+msgstr "Joriy joylaşuvni boşqatdan tahlil qiliş"
+
+#: data/ui/baobab-main-window.ui:100
+msgid "Files may take more space than shown"
+msgstr "Fayllar körsatilganidan köproq joy egallaşi mumkin"
+
+#: data/ui/baobab-main-window.ui:259
+msgid "_Rings Chart"
+msgstr "_Halqalar diagrammasi"
+
+#: data/ui/baobab-main-window.ui:273
+msgid "_Treemap Chart"
+msgstr "_Blokli diagramma"
+
+#: data/ui/baobab-preferences-dialog.ui:11
+msgid "Locations to Ignore"
+msgstr "Eʼtiborga olinmaydigan manzillar"
+
+#: src/baobab-application.vala:33
+msgid ""
+"Do not skip directories on different file systems. Ignored if DIRECTORY is "
+"not specified."
+msgstr ""
+"Boşqa fayl tizimlaridagi jildlarni ötkazib yubormaslik. JILD körsatilmagan "
+"bölsa, eʼtiborga olinmaydi."
+
+#: src/baobab-application.vala:34
+msgid "Print version information and exit"
+msgstr "Versiya haqidagi maʼlumotni çiqaring va dasturdan çiqing"
+
+#: src/baobab-cellrenderers.vala:24
+#, c-format
+msgid "%d item"
+msgid_plural "%d items"
+msgstr[0] "%d ta element"
+
+#. Translators: when the last modified time is unknown
+#: src/baobab-cellrenderers.vala:30 src/baobab-location-list.vala:81
+msgid "Unknown"
+msgstr "Nomaʼlum"
+
+#. Translators: when the last modified time is today
+#: src/baobab-cellrenderers.vala:38
+msgid "Today"
+msgstr "Bugun"
+
+#. Translators: when the last modified time is "days" days ago
+#: src/baobab-cellrenderers.vala:43
+#, c-format
+msgid "%lu day"
+msgid_plural "%lu days"
+msgstr[0] "%lu kun"
+
+#. Translators: when the last modified time is "months" months ago
+#: src/baobab-cellrenderers.vala:48
+#, c-format
+msgid "%lu month"
+msgid_plural "%lu months"
+msgstr[0] "%lu oy"
+
+#. Translators: when the last modified time is "years" years ago
+#: src/baobab-cellrenderers.vala:52
+#, c-format
+msgid "%lu year"
+msgid_plural "%lu years"
+msgstr[0] "%lu yil"
+
+#: src/baobab-location-list.vala:67
+#, c-format
+msgid "%s Total"
+msgstr "jami %s"
+
+#: src/baobab-location-list.vala:72
+#, c-format
+msgid "%s Available"
+msgstr "%s mavjud"
+
+#. useful for some remote mounts where we don't know the
+#. size but do have a usage figure
+#: src/baobab-location-list.vala:86
+#, c-format
+msgid "%s Used"
+msgstr "%s işlatilgan"
+
+#: src/baobab-location-list.vala:88
+msgid "Unmounted"
+msgstr "Öçirildi"
+
+#: src/baobab-location.vala:73
+msgid "Home Folder"
+msgstr "Asosiy jild"
+
+#: src/baobab-location.vala:108
+msgid "Computer"
+msgstr "Kompyuter"
+
+#. The only activatable row is "Add location"
+#: src/baobab-preferences-dialog.vala:51
+msgid "Select Location to Ignore"
+msgstr "Eʼtiborga olinmaydigan manzilni tanlang"
+
+#: src/baobab-preferences-dialog.vala:91
+msgid "_Add Location"
+msgstr "_Manzil qöşiş"
+
+#: src/baobab-window.vala:179
+msgid "Select Folder"
+msgstr "Jild tanlaş"
+
+#: src/baobab-window.vala:186
+msgid "Recursively analyze mount points"
+msgstr "Ulaniş nuqtalarini içma-iç tahlil qiliş"
+
+#: src/baobab-window.vala:210
+msgid "Could not analyze volume"
+msgstr "Tomni tahlil qilib bölmadi"
+
+#: src/baobab-window.vala:269
+msgid "translator-credits"
+msgstr "Asadbek Rajabov <asadbekrajabov1337@gmail.com>"
+
+#: src/baobab-window.vala:329
+msgid "Failed to open file"
+msgstr "Faylni oçib bölmadi"
+
+#: src/baobab-window.vala:346
+msgid "Failed to trash file"
+msgstr "Faylni axlatga taşlaşda xatolik yuz berdi"
+
+#: src/baobab-window.vala:623
+msgid "Could not scan folder"
+msgstr "Jildni skanerlab bölmadi"
+
+#: src/baobab-window.vala:638
+msgid "Scan completed"
+msgstr "Skanerlaş yakunlandi"
+
+#: src/baobab-window.vala:639
+#, c-format
+msgid "Completed scan of “%s”"
+msgstr "“%s” skanerlaş yakunlandi"
+
+#: src/baobab-window.vala:679
+#, c-format
+msgid "“%s” is not a valid folder"
+msgstr "“%s” yaroqli jild emas"

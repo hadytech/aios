@@ -1,0 +1,126 @@
+{
+"0": [
+"%s faýlynda öňünden görkeziş nyşany atributy ýok",
+"%s faylıda aldındän körüş belgisi atributı yoq"
+],
+"1": [
+"%s üçin ýüklenip bilinýän nyşan ýok",
+"%s üçün yüklänädigän belgi yoq"
+],
+"2": [
+"'%s' MIME görnüşi üçin kiçi surat dörediji tapylmady",
+"'%s' MIME turı üçün kiçik surat yaratğıç tapılmadı"
+],
+"3": [
+"'%s' bukjasyny döredip bolmady",
+"'%s' papkasını yaratıp bolmadı"
+],
+"4": [
+"'%s' çykyş bukjasyna ýazyp bolmaýar",
+"'%s' çıqış papkasıgä yazıp bolmaydır"
+],
+"5": [
+"Kesgitlenmedik",
+"Aniqlanmağan"
+],
+"6": [
+"Abegede",
+"Abegede"
+],
+"7": [
+"Kiril",
+"Kirill"
+],
+"8": [
+"Dewanagari",
+"Devanagari"
+],
+"9": [
+"IQTElif",
+"IQTElif"
+],
+"10": [
+"Latyn",
+"Latın"
+],
+"11": [
+"Saho",
+"Saho"
+],
+"12": [
+"Walensiýa",
+"Valensiya"
+],
+"13": [
+"%a %b %-e_%R:%S",
+"%a %b %-e_%R:%S"
+],
+"14": [
+"%a %b %-e_%R",
+"%a %b %-e_%R"
+],
+"15": [
+"%b %-e_%R:%S",
+"%b %-e_%R:%S"
+],
+"16": [
+"%b %-e_%R",
+"%b %-e_%R"
+],
+"17": [
+"%a %R:%S",
+"%a %R:%S"
+],
+"18": [
+"%a %R",
+"%a %R"
+],
+"19": [
+"%R:%S",
+"%R:%S"
+],
+"20": [
+"%R",
+"%R"
+],
+"21": [
+"%a %b %-e_%l:%M:%S %p",
+"%a %b %-e_%l:%M:%S %p"
+],
+"22": [
+"%a %b %-e_%l:%M %p",
+"%a %b %-e_%l:%M %p"
+],
+"23": [
+"%b %-e_%l:%M:%S %p",
+"%b %-e_%l:%M:%S %p"
+],
+"24": [
+"%b %-e_%l:%M %p",
+"%b %-e_%l:%M %p"
+],
+"25": [
+"%a %l:%M:%S %p",
+"%a %l:%M:%S %p"
+],
+"26": [
+"%a %l:%M %p",
+"%a %l:%M %p"
+],
+"27": [
+"%l:%M:%S %p",
+"%l:%M:%S %p"
+],
+"28": [
+"%l:%M %p",
+"%l:%M %p"
+],
+"29": [
+"QR kod",
+"QR kod"
+],
+"30": [
+"QR kod bahasy bellenmedik",
+"QR kod qiymatı ornatılmağan"
+]
+}

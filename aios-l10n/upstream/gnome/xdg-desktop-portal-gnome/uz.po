@@ -1,0 +1,42 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: xdg-desktop-portal-gnome main\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/xdg-desktop-portal-gnome/issues/\n"
+"POT-Creation-Date: 2025-03-17 19:55+0000\n"
+"PO-Revision-Date: 2025-03-27 18:14+0500\n"
+"Last-Translator: \n"
+"Language-Team: Uzbek (Latin) <uz@li.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: AIOS translation (AI-made, review by a native speaker before submitting)\n"
+
+#: src/appchooserdialog.c:370
+#, c-format
+msgid ""
+"No apps installed that can open “%s”. You can find more apps in Software"
+msgstr ""
+"“%s” ni ocha oladigan ilova oʻrnatilmagan. Boshqa ilovalarni Ilovalar "
+"doʻkonidan topishingiz mumkin"
+
+#: src/appchooserdialog.ui:76
+msgid "_Find More in Software"
+msgstr "Ilovalar doʻkonidan _boshqasini topish"
+
+#: src/dynamic-launcher.c:260
+msgid "C_reate"
+msgstr "_Yaratish"
+
+#: src/inputcapturedialog.ui:7
+msgid "Capture Input"
+msgstr "Kiritishni ushlash"
+
+#: src/inputcapturedialog.ui:68
+msgid "Allow Remote _Input Capturing"
+msgstr "Masofadan _kiritishni ushlashga ruxsat berish"
+
+#: src/screenshotdialog.ui:203
+msgid "Include _Pointer"
+msgstr "_Kursorni qoʻshish"

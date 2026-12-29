@@ -1,0 +1,4139 @@
+# Turkmen translation for apt, made for AIOS.
+# This file is distributed under the same license as the apt package.
+# Draft: machine-assisted by Claude, needs review by native speakers.
+msgid ""
+msgstr ""
+"Project-Id-Version: apt 2.6.0\n"
+"Report-Msgid-Bugs-To: APT Development Team <deity@lists.debian.org>\n"
+"POT-Creation-Date: 2025-10-21 19:28+0200\n"
+"PO-Revision-Date: 2026-12-29 08:04+0000\n"
+"Last-Translator: AIOS translation team\n"
+"Language-Team: AIOS Türkmen dili\n"
+"Language: tk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: AIOS build_po.py\n"
+"X-Poedit-Basepath: .\n"
+"X-Poedit-SearchPath-0: .\n"
+
+#: apt-pkg/acquire-item.cc
+msgid ""
+"Updating from such a repository can't be done securely, and is therefore "
+"disabled by default."
+msgstr ""
+"Beýle ammardan täzelemek howpsuz ýerine ýetirilip bilinmeýär, şonuň üçin ol "
+"deslapky ýagdaýda öçürilen."
+
+#: apt-pkg/acquire-item.cc
+msgid ""
+"Data from such a repository can't be authenticated and is therefore "
+"potentially dangerous to use."
+msgstr ""
+"Beýle ammaryň maglumatlaryny tanap bolmaýar, şonuň üçin olary ulanmak howply"
+" bolup biler."
+
+#: apt-pkg/acquire-item.cc
+msgid ""
+"See apt-secure(8) manpage for repository creation and user configuration "
+"details."
+msgstr ""
+"Ammar döretmek we ulanyjy sazlamalary barada apt-secure(8) gollanmasyna "
+"serediň."
+
+#: apt-pkg/acquire-item.cc
+#, c-format
+msgid "The repository '%s' is no longer signed."
+msgstr "'%s' ammary indi gol çekilmedik."
+
+#: apt-pkg/acquire-item.cc
+#, c-format
+msgid "The repository '%s' no longer has a Release file."
+msgstr "'%s' ammarynda indi Release faýly ýok."
+
+#: apt-pkg/acquire-item.cc
+msgid ""
+"This is normally not allowed, but the option "
+"Acquire::AllowDowngradeToInsecureRepositories was given to override it."
+msgstr ""
+"Muňa adatça rugsat berilmeýär, ýöne ony aýlanyp geçmek üçin "
+"Acquire::AllowDowngradeToInsecureRepositories opsiýasy berildi."
+
+#: apt-pkg/acquire-item.cc
+#, c-format
+msgid "The repository '%s' is not signed."
+msgstr "'%s' ammary gol çekilmedik."
+
+#: apt-pkg/acquire-item.cc
+#, c-format
+msgid "The repository '%s' does not have a Release file."
+msgstr "'%s' ammarynda Release faýly ýok."
+
+#: apt-pkg/acquire-item.cc
+#, c-format
+msgid "The repository '%s' provides only weak security information."
+msgstr "'%s' ammary diňe gowşak howpsuzlyk maglumatyny berýär."
+
+#: apt-pkg/acquire-item.cc ftparchive/writer.cc
+#, c-format
+msgid "Failed to readlink %s"
+msgstr "%s üçin readlink şowsuz boldy"
+
+#: apt-pkg/acquire-item.cc ftparchive/cachedb.cc methods/rred.cc
+#, c-format
+msgid "Failed to stat %s"
+msgstr "%s üçin stat şowsuz boldy"
+
+#: apt-pkg/acquire-item.cc
+msgid "Hash Sum mismatch"
+msgstr "Haş jemi gabat gelmedi"
+
+#: apt-pkg/acquire-item.cc
+msgid "Insufficient information available to perform this download securely"
+msgstr "Bu ýüklemäni howpsuz ýerine ýetirmek üçin maglumat ýeterlik däl"
+
+#: apt-pkg/acquire-item.cc apt-pkg/contrib/fileutl.cc
+#, c-format
+msgid "rename failed, %s (%s -> %s)."
+msgstr "adyny üýtgedip bolmady, %s (%s -> %s)."
+
+#: apt-pkg/acquire-item.cc
+msgid "Size mismatch"
+msgstr "Ölçeg gabat gelmedi"
+
+#: apt-pkg/acquire-item.cc
+msgid "Invalid file format"
+msgstr "Faýl formaty nädogry"
+
+#: apt-pkg/acquire-item.cc
+msgid "Signature error"
+msgstr "Gol ýalňyşlygy"
+
+#. TRANSLATORS: %s is a single techy word like 'NODATA'
+#: apt-pkg/acquire-item.cc methods/gpgv.cc
+#, c-format
+msgid ""
+"Clearsigned file isn't valid, got '%s' (does the network require "
+"authentication?)"
+msgstr ""
+"Açyk gol çekilen faýl nädogry, '%s' alyndy (tor tanamagy talap edýärmi?)"
+
+#: apt-pkg/acquire-item.cc
+#, c-format
+msgid ""
+"An error occurred during the signature verification. The repository is not "
+"updated and the previous index files will be used. OpenPGP signature "
+"verification failed: %s: %s"
+msgstr ""
+"Goly barlamakda ýalňyşlyk ýüze çykdy. Ammar täzelenmedi we öňki indeks "
+"faýllary ulanylar. OpenPGP goluny barlamak şowsuz: %s: %s"
+
+#. Invalid signature file, reject (LP: #346386) (Closes: #627642)
+#: apt-pkg/acquire-item.cc
+#, c-format
+msgid "OpenPGP signature verification failed: %s: %s"
+msgstr "OpenPGP goluny barlamak şowsuz: %s: %s"
+
+#: apt-pkg/acquire-item.cc
+#, c-format
+msgid ""
+"Skipping acquire of configured file '%s' as repository '%s' doesn't have the"
+" component '%s' (component misspelt in sources.list?)"
+msgstr ""
+"'%s' sazlanan faýlyny almak geçildi, sebäbi '%s' ammarynda '%s' komponenti "
+"ýok (sources.list-de komponent ýalňyş ýazylanmy?)"
+
+#: apt-pkg/acquire-item.cc
+#, c-format
+msgid ""
+"Skipping acquire of configured file '%s' as repository '%s' doesn't support "
+"architecture '%s'"
+msgstr ""
+"'%s' sazlanan faýlyny almak geçildi, sebäbi '%s' ammary '%s' arhitekturasyny"
+" goldamaýar"
+
+#: apt-pkg/acquire-item.cc
+#, c-format
+msgid ""
+"Skipping acquire of configured file '%s' as repository '%s' does not seem to"
+" provide it (sources.list entry misspelt?)"
+msgstr ""
+"'%s' sazlanan faýlyny almak geçildi, sebäbi '%s' ammary ony bermeýän ýaly "
+"(sources.list ýazgysy ýalňyşmy?)"
+
+#: apt-pkg/acquire-item.cc
+#, c-format
+msgid ""
+"Skipping acquire of configured file '%s' as repository '%s' provides only "
+"weak security information for it"
+msgstr ""
+"'%s' sazlanan faýlyny almak geçildi, sebäbi '%s' ammary onuň üçin diňe "
+"gowşak howpsuzlyk maglumatyny berýär"
+
+#. TRANSLATOR: The first %s is the URL of the bad Release file, the second is
+#. the time since then the file is invalid - formatted in the same way as in
+#. the download progress display (e.g. 7d 3h 42min 1s)
+#: apt-pkg/acquire-item.cc
+#, c-format
+msgid ""
+"Release file for %s is expired (invalid since %s). Updates for this "
+"repository will not be applied."
+msgstr ""
+"%s üçin Release faýlynyň möhleti gutardy (%s bäri nädogry). Bu ammar üçin "
+"täzelenmeler ulanylmaz."
+
+#. TRANSLATOR: The first %s is the URL of the bad Release file, the second is
+#. the time until the file will be valid - formatted in the same way as in
+#. the download progress display (e.g. 7d 3h 42min 1s)
+#: apt-pkg/acquire-item.cc
+#, c-format
+msgid ""
+"Release file for %s is not valid yet (invalid for another %s). Updates for "
+"this repository will not be applied."
+msgstr ""
+"%s üçin Release faýly heniz hereket etmeýär (ýene %s nädogry). Bu ammar üçin"
+" täzelenmeler ulanylmaz."
+
+#: apt-pkg/acquire-item.cc
+#, c-format
+msgid "Conflicting distribution: %s (expected %s but got %s)"
+msgstr "Gapma-garşy distribusiýa: %s (%s garaşylýardy, ýöne %s alyndy)"
+
+#: apt-pkg/acquire-item.cc
+#, c-format
+msgid "Repository '%s' changed its '%s' value from '%s' to '%s'"
+msgstr "'%s' ammary '%s' bahasyny '%s'-dan '%s'-a üýtgetdi"
+
+#: apt-pkg/acquire-item.cc
+#, c-format
+msgid "Repository '%s' changed its default priority for %s from %hi to %hi."
+msgstr "'%s' ammary %s üçin deslapky ileri tutulyşy %hi-dan %hi-a üýtgetdi."
+
+#. TRANSLATOR: the "this" refers to changes in the repository like a new
+#. release or owner change
+#: apt-pkg/acquire-item.cc
+#, c-format
+msgid ""
+"More information about this can be found online in the Release notes at: %s"
+msgstr ""
+"Bu barada has köp maglumaty çykyş belliklerinde onlaýn tapyp bolýar: %s"
+
+#. TRANSLATOR: %s is the name of the manpage in question, e.g. apt-secure(8)
+#: apt-pkg/acquire-item.cc
+#, c-format
+msgid ""
+"This must be accepted explicitly before updates for this repository can be "
+"applied. See %s manpage for details."
+msgstr ""
+"Bu ammar üçin täzelenmeler ulanylmazdan öň muny anyk kabul etmeli. Jikme-"
+"jiklikler üçin %s gollanmasyna serediň."
+
+#: apt-pkg/acquire-item.cc apt-pkg/update.cc apt-private/private-download.cc
+#, c-format
+msgid "Failed to fetch %s  %s"
+msgstr "%s alyp bolmady  %s"
+
+#: apt-pkg/acquire-item.cc
+#, c-format
+msgid ""
+"Repositories should provide a clear-signed InRelease file, but none found at"
+" %s."
+msgstr ""
+"Ammarlar açyk gol çekilen InRelease faýlyny bermeli, ýöne %s-de tapylmady."
+
+#: apt-pkg/acquire-item.cc
+#, c-format
+msgid ""
+"I wasn't able to locate a file for the %s package. This might mean you need "
+"to manually fix this package. (due to missing arch)"
+msgstr ""
+"%s paketi üçin faýly tapyp bilmedim. Bu paketi el bilen bejermelidigiňizi "
+"aňladyp biler. (arhitektura ýoklugy sebäpli)"
+
+#: apt-pkg/acquire-item.cc
+#, c-format
+msgid "Can't find a source to download version '%s' of '%s'"
+msgstr "'%2$s' paketiniň '%1$s' wersiýasyny ýüklemek üçin çeşme tapylmady"
+
+#. TRANSLATOR: %s=%s is sourcename=sourceversion, e.g. apt=1.1
+#: apt-pkg/acquire-item.cc
+#, c-format
+msgid "Changelog unavailable for %s=%s"
+msgstr "%s=%s üçin üýtgeşmeler žurnaly ýok"
+
+#: apt-pkg/acquire-worker.cc
+#, c-format
+msgid "The method '%s' is explicitly disabled via configuration."
+msgstr "'%s' usuly sazlama arkaly anyk öçürilen."
+
+#: apt-pkg/acquire-worker.cc methods/connect.cc
+#, c-format
+msgid "If you meant to use Tor remember to use %s instead of %s."
+msgstr "Tor ulanmakçy bolsaňyz, %2$s ýerine %1$s ulanmagy unutmaň."
+
+#: apt-pkg/acquire-worker.cc
+#, c-format
+msgid "The method driver %s could not be found."
+msgstr "%s usul draýweri tapylmady."
+
+#: apt-pkg/acquire-worker.cc
+#, c-format
+msgid "Is the package %s installed?"
+msgstr "%s paketi gurnalanmy?"
+
+#: apt-pkg/acquire-worker.cc
+#, c-format
+msgid "Method %s did not start correctly"
+msgstr "%s usuly dogry başlamady"
+
+#: apt-pkg/acquire-worker.cc
+#, c-format
+msgid ""
+"Please insert the disc labeled: '%s' in the drive '%s' and press [Enter]."
+msgstr "'%2$s' sürüjisine '%1$s' bellikli diski salyň we [Enter] basyň."
+
+#: apt-pkg/acquire.cc apt-pkg/cdrom.cc
+#, c-format
+msgid "List directory %s is missing."
+msgstr "%s sanaw bukjasy ýok."
+
+#: apt-pkg/acquire.cc
+#, c-format
+msgid "Archives directory %s is missing."
+msgstr "%s arhiwler bukjasy ýok."
+
+#: apt-pkg/acquire.cc
+#, c-format
+msgid "Unable to lock directory %s"
+msgstr "%s bukjasyny gulplap bolmady"
+
+#: apt-pkg/acquire.cc
+#, c-format
+msgid "No sandbox user '%s' on the system, can not drop privileges"
+msgstr "Ulgamda '%s' sandbox ulanyjysy ýok, hukuklary taşlap bolmaýar"
+
+#: apt-pkg/acquire.cc
+#, c-format
+msgid ""
+"Download is performed unsandboxed as root as file '%s' couldn't be accessed "
+"by user '%s'."
+msgstr ""
+"Ýüklemek sandbox-syz root hökmünde ýerine ýetirilýär, sebäbi '%s' faýlyna "
+"'%s' ulanyjysy girip bilmedi."
+
+#: apt-pkg/acquire.cc apt-pkg/clean.cc
+#, c-format
+msgid "Clean of %s is not supported"
+msgstr "%s arassalamak goldanmaýar"
+
+#. Only warn if there are no sources.list.d.
+#. Only warn if there is no sources.list file.
+#: apt-pkg/acquire.cc apt-pkg/clean.cc apt-pkg/contrib/cdromutl.cc
+#: apt-pkg/contrib/fileutl.cc apt-pkg/deb/dpkgpm.cc apt-pkg/init.cc
+#: apt-pkg/policy.cc apt-pkg/sourcelist.cc
+#, c-format
+msgid "Unable to read %s"
+msgstr "%s okap bolmady"
+
+#: apt-pkg/acquire.cc
+#, c-format
+msgid "Retrieving file %li of %li (%s remaining)"
+msgstr "%li / %li faýl alynýar (%s galdy)"
+
+#: apt-pkg/acquire.cc
+#, c-format
+msgid "Retrieving file %li of %li"
+msgstr "%li / %li faýl alynýar"
+
+#: apt-pkg/algorithms.cc
+#, c-format
+msgid ""
+"The package %s needs to be reinstalled, but I can't find an archive for it."
+msgstr "%s paketini täzeden gurnamaly, ýöne onuň üçin arhiw tapyp bilmedim."
+
+#: apt-pkg/algorithms.cc
+msgid ""
+"Error, pkgProblemResolver::Resolve generated breaks, this may be caused by "
+"held packages."
+msgstr ""
+"Ýalňyşlyk, pkgProblemResolver::Resolve bozulmalar döretdi, munuň sebäbi "
+"saklanýan paketler bolup biler."
+
+#: apt-pkg/algorithms.cc
+msgid "Unable to correct problems, you have held broken packages."
+msgstr "Meseleleri düzedip bolmady, sizde saklanýan bozuk paketler bar."
+
+#: apt-pkg/cachefile.cc
+msgid "The package lists or status file could not be parsed or opened."
+msgstr "Paket sanawlaryny ýa-da ýagdaý faýlyny derňäp ýa-da açyp bolmady."
+
+#: apt-pkg/cachefile.cc
+msgid "You may want to run apt-get update to correct these problems"
+msgstr "Bu meseleleri düzetmek üçin apt-get update işledip bilersiňiz"
+
+#: apt-pkg/cachefile.cc methods/mirror.cc
+msgid "The list of sources could not be read."
+msgstr "Çeşmeler sanawyny okap bolmady."
+
+#: apt-pkg/cachefilter-patterns.cc apt-pkg/cachefilter.cc
+#: apt-private/private-output.cc
+#, c-format
+msgid "Regex compilation error - %s"
+msgstr "Regex kompilýasiýa ýalňyşlygy - %s"
+
+#: apt-pkg/cacheset.cc
+#, c-format
+msgid "Couldn't find task '%s'"
+msgstr "'%s' işi tapylmady"
+
+#: apt-pkg/cacheset.cc
+#, c-format
+msgid "Couldn't find any package by regex '%s'"
+msgstr "'%s' regex boýunça hiç hili paket tapylmady"
+
+#: apt-pkg/cacheset.cc
+#, c-format
+msgid "Couldn't find any package by glob '%s'"
+msgstr "'%s' glob boýunça hiç hili paket tapylmady"
+
+#: apt-pkg/cacheset.cc apt-private/private-show.cc
+#, c-format
+msgid "Unable to locate package %s"
+msgstr "%s paketi tapylmady"
+
+#: apt-pkg/cacheset.cc
+#, c-format
+msgid "Can't select versions from package '%s' as it is purely virtual"
+msgstr "'%s' paketinden wersiýa saýlap bolmaýar, sebäbi ol doly wirtual"
+
+#: apt-pkg/cacheset.cc
+#, c-format
+msgid "Can't select newest version from package '%s' as it is purely virtual"
+msgstr ""
+"'%s' paketinden iň täze wersiýany saýlap bolmaýar, sebäbi ol doly wirtual"
+
+#: apt-pkg/cacheset.cc
+#, c-format
+msgid "Can't select candidate version from package %s as it has no candidate"
+msgstr ""
+"%s paketinden dalaşgär wersiýany saýlap bolmaýar, sebäbi onda dalaşgär ýok"
+
+#: apt-pkg/cacheset.cc
+#, c-format
+msgid "Can't select installed version from package %s as it is not installed"
+msgstr ""
+"%s paketinden gurnalan wersiýany saýlap bolmaýar, sebäbi ol gurnalmadyk"
+
+#: apt-pkg/cacheset.cc
+#, c-format
+msgid ""
+"Can't select installed nor candidate version from package '%s' as it has "
+"neither of them"
+msgstr ""
+"'%s' paketinden ne gurnalan, ne-de dalaşgär wersiýany saýlap bolýar, sebäbi "
+"onda ikisi hem ýok"
+
+#: apt-pkg/cacheset.cc
+#, c-format
+msgid "Release '%s' for '%s' was not found"
+msgstr "'%2$s' üçin '%1$s' çykyşy tapylmady"
+
+#: apt-pkg/cacheset.cc
+#, c-format
+msgid "Version '%s' for '%s' was not found"
+msgstr "'%2$s' üçin '%1$s' wersiýasy tapylmady"
+
+#: apt-pkg/cdrom.cc
+msgid "Unmounting CD-ROM...\n"
+msgstr "CD-ROM aýrylýar...\n"
+
+#: apt-pkg/cdrom.cc
+#, c-format
+msgid "Using CD-ROM mount point %s\n"
+msgstr "CD-ROM birikdiriş nokady %s ulanylýar\n"
+
+#: apt-pkg/cdrom.cc
+msgid "Waiting for disc...\n"
+msgstr "Disk garaşylýar...\n"
+
+#: apt-pkg/cdrom.cc
+msgid "Mounting CD-ROM...\n"
+msgstr "CD-ROM birikdirilýär...\n"
+
+#: apt-pkg/cdrom.cc
+msgid "Identifying... "
+msgstr "Kesgitlenýär... "
+
+#: apt-pkg/cdrom.cc
+#, c-format
+msgid "Stored label: %s\n"
+msgstr "Saklanan bellik: %s\n"
+
+#: apt-pkg/cdrom.cc
+msgid "Scanning disc for index files...\n"
+msgstr "Disk indeks faýllary üçin barlanýar...\n"
+
+#: apt-pkg/cdrom.cc
+#, c-format
+msgid ""
+"Found %zu package indexes, %zu source indexes, %zu translation indexes and "
+"%zu signatures\n"
+msgstr ""
+"%zu paket indeksi, %zu çeşme indeksi, %zu terjime indeksi we %zu gol "
+"tapyldy\n"
+
+#: apt-pkg/cdrom.cc
+msgid ""
+"Unable to locate any package files, perhaps this is not a Debian Disc or the"
+" wrong architecture?"
+msgstr ""
+"Hiç hili paket faýly tapylmady, belki bu Debian diski däl ýa-da arhitektura "
+"nädogry?"
+
+#: apt-pkg/cdrom.cc
+#, c-format
+msgid "Found label '%s'\n"
+msgstr "'%s' belligi tapyldy\n"
+
+#: apt-pkg/cdrom.cc
+msgid "That is not a valid name, try again.\n"
+msgstr "Bu dogry at däl, täzeden synanyşyň.\n"
+
+#: apt-pkg/cdrom.cc
+#, c-format
+msgid ""
+"This disc is called: \n"
+"'%s'\n"
+msgstr ""
+"Bu diskiň ady: \n"
+"'%s'\n"
+
+#: apt-pkg/cdrom.cc
+msgid "Copying package lists..."
+msgstr "Paket sanawlary göçürilýär..."
+
+#: apt-pkg/cdrom.cc
+msgid "Writing new source list\n"
+msgstr "Täze çeşmeler sanawy ýazylýar\n"
+
+#: apt-pkg/cdrom.cc
+msgid "Source list entries for this disc are:\n"
+msgstr "Bu disk üçin çeşmeler sanawynyň ýazgylary:\n"
+
+#: apt-pkg/clean.cc
+#, c-format
+msgid "Unable to stat %s."
+msgstr "%s üçin stat şowsuz boldy."
+
+#: apt-pkg/contrib/arfile.cc
+msgid "Invalid archive signature"
+msgstr "Arhiw goly nädogry"
+
+#: apt-pkg/contrib/arfile.cc
+msgid "Error reading archive member header"
+msgstr "Arhiw agzasynyň sözbaşysyny okamakda ýalňyşlyk"
+
+#: apt-pkg/contrib/arfile.cc
+msgid "Invalid archive member header"
+msgstr "Arhiw agzasynyň sözbaşysy nädogry"
+
+#: apt-pkg/contrib/arfile.cc
+msgid "Archive is too short"
+msgstr "Arhiw gaty gysga"
+
+#: apt-pkg/contrib/arfile.cc
+msgid "Failed to read the archive headers"
+msgstr "Arhiw sözbaşylaryny okap bolmady"
+
+#: apt-pkg/contrib/cdromutl.cc
+#, c-format
+msgid "Unable to stat the mount point %s"
+msgstr "%s birikdiriş nokady üçin stat şowsuz boldy"
+
+#: apt-pkg/contrib/cdromutl.cc
+msgid "Failed to stat the cdrom"
+msgstr "cdrom üçin stat şowsuz boldy"
+
+#: apt-pkg/contrib/cmndline.cc
+#, c-format
+msgid ""
+"Command line option '%c' [from %s] is not understood in combination with the"
+" other options."
+msgstr ""
+"'%c' buýruk setiri opsiýasy [%s-dan] beýleki opsiýalar bilen bile "
+"düşünilmeýär."
+
+#: apt-pkg/contrib/cmndline.cc
+#, c-format
+msgid ""
+"Command line option %s is not understood in combination with the other "
+"options"
+msgstr "%s buýruk setiri opsiýasy beýleki opsiýalar bilen bile düşünilmeýär"
+
+#: apt-pkg/contrib/cmndline.cc
+#, c-format
+msgid "Command line option %s is not boolean"
+msgstr "%s buýruk setiri opsiýasy logiki däl"
+
+#: apt-pkg/contrib/cmndline.cc
+#, c-format
+msgid "Option %s requires an argument."
+msgstr "%s opsiýasy argument talap edýär."
+
+#: apt-pkg/contrib/cmndline.cc
+#, c-format
+msgid "Option %s: Configuration item specification must have an =<val>."
+msgstr "%s opsiýasy: Sazlama elementiniň spesifikasiýasynda =<val> bolmaly."
+
+#: apt-pkg/contrib/cmndline.cc
+#, c-format
+msgid "Option %s requires an integer argument, not '%s'"
+msgstr "%s opsiýasy '%s' däl, bitin san argumentini talap edýär"
+
+#: apt-pkg/contrib/cmndline.cc
+#, c-format
+msgid "Option '%s' is too long"
+msgstr "'%s' opsiýasy gaty uzyn"
+
+#: apt-pkg/contrib/cmndline.cc
+#, c-format
+msgid "Sense %s is not understood, try true or false."
+msgstr "%s manysy düşünilmedi, true ýa-da false synap görüň."
+
+#: apt-pkg/contrib/cmndline.cc
+#, c-format
+msgid "Invalid operation %s"
+msgstr "Nädogry amal %s"
+
+#: apt-pkg/contrib/configuration.cc
+#, c-format
+msgid "Unrecognized type abbreviation: '%c'"
+msgstr "Tanalmadyk görnüş gysgaltmasy: '%c'"
+
+#: apt-pkg/contrib/configuration.cc
+#, c-format
+msgid "Syntax error %s:%u: Block starts with no name."
+msgstr "Sintaksis ýalňyşlygy %s:%u: Blok atsyz başlanýar."
+
+#: apt-pkg/contrib/configuration.cc
+#, c-format
+msgid "Syntax error %s:%u: Malformed tag"
+msgstr "Sintaksis ýalňyşlygy %s:%u: Teg nädogry düzülen"
+
+#: apt-pkg/contrib/configuration.cc
+#, c-format
+msgid "Syntax error %s:%u: Extra junk after value"
+msgstr "Sintaksis ýalňyşlygy %s:%u: Bahadan soň artykmaç zibil"
+
+#: apt-pkg/contrib/configuration.cc
+#, c-format
+msgid "Syntax error %s:%u: Directives can only be done at the top level"
+msgstr ""
+"Sintaksis ýalňyşlygy %s:%u: Direktiwalar diňe ýokary derejede berlip bilner"
+
+#: apt-pkg/contrib/configuration.cc
+#, c-format
+msgid "Syntax error %s:%u: Too many nested includes"
+msgstr "Sintaksis ýalňyşlygy %s:%u: Içme-iç goşmalar gaty köp"
+
+#: apt-pkg/contrib/configuration.cc
+#, c-format
+msgid "Syntax error %s:%u: Included from here"
+msgstr "Sintaksis ýalňyşlygy %s:%u: Şu ýerden goşuldy"
+
+#: apt-pkg/contrib/configuration.cc
+#, c-format
+msgid "Syntax error %s:%u: Unsupported directive '%s'"
+msgstr "Sintaksis ýalňyşlygy %s:%u: Goldanylmaýan direktiwa '%s'"
+
+#: apt-pkg/contrib/configuration.cc
+#, c-format
+msgid ""
+"Syntax error %s:%u: clear directive requires an option tree as argument"
+msgstr ""
+"Sintaksis ýalňyşlygy %s:%u: clear direktiwasy argument hökmünde opsiýalar "
+"agajyny talap edýär"
+
+#: apt-pkg/contrib/configuration.cc
+#, c-format
+msgid "Syntax error %s:%u: Extra junk at end of file"
+msgstr "Sintaksis ýalňyşlygy %s:%u: Faýlyň ahyrynda artykmaç zibil"
+
+#. TRANSLATOR: This is a warning level displayed before the message
+#: apt-pkg/contrib/error.cc
+msgid "Error:"
+msgstr "Ýalňyşlyk:"
+
+#. TRANSLATOR: This is a warning level displayed before the message
+#: apt-pkg/contrib/error.cc
+msgid "Warning:"
+msgstr "Duýduryş:"
+
+#. TRANSLATOR: This is a warning level displayed before the message
+#: apt-pkg/contrib/error.cc
+msgid "Notice:"
+msgstr "Bellik:"
+
+#: apt-pkg/contrib/error.cc
+msgid "Audit:"
+msgstr "Audit:"
+
+#. TRANSLATOR: This is a warning level displayed before the message
+#: apt-pkg/contrib/error.cc
+msgid "Debug:"
+msgstr "Näsazlyk:"
+
+#: apt-pkg/contrib/extracttar.cc
+#, c-format
+msgid "Cannot find a configured compressor for '%s'"
+msgstr "'%s' üçin sazlanan gysyjy tapylmady"
+
+#: apt-pkg/contrib/extracttar.cc
+msgid "Corrupted archive"
+msgstr "Arhiw zaýalanan"
+
+#: apt-pkg/contrib/extracttar.cc
+msgid "Tar checksum failed, archive corrupted"
+msgstr "Tar barlag jemi ýalňyş, arhiw zaýalanan"
+
+#: apt-pkg/contrib/extracttar.cc
+#, c-format
+msgid "Unknown TAR header type %u"
+msgstr "Näbelli TAR sözbaşy görnüşi %u"
+
+#: apt-pkg/contrib/fileutl.cc
+#, c-format
+msgid "Problem unlinking the file %s"
+msgstr "%s faýlyny pozmakda mesele"
+
+#: apt-pkg/contrib/fileutl.cc
+#, c-format
+msgid "Not using locking for read only lock file %s"
+msgstr "Diňe okamak üçin bolan %s gulp faýly üçin gulplamak ulanylmaýar"
+
+#: apt-pkg/contrib/fileutl.cc
+#, c-format
+msgid "Could not open lock file %s"
+msgstr "%s gulp faýlyny açyp bolmady"
+
+#: apt-pkg/contrib/fileutl.cc
+#, c-format
+msgid "Not using locking for nfs mounted lock file %s"
+msgstr "nfs arkaly birikdirilen %s gulp faýly üçin gulplamak ulanylmaýar"
+
+#: apt-pkg/contrib/fileutl.cc
+#, c-format
+msgid "Could not get lock %s. It is held by process %d"
+msgstr "%s gulpuny alyp bolmady. Ol %d prosesiň elinde"
+
+#: apt-pkg/contrib/fileutl.cc
+#, c-format
+msgid "Could not get lock %s. It is held by process %d (%s)"
+msgstr "%s gulpuny alyp bolmady. Ol %d prosesiň (%s) elinde"
+
+#: apt-pkg/contrib/fileutl.cc
+#, c-format
+msgid "Could not get lock %s"
+msgstr "%s gulpuny alyp bolmady"
+
+#: apt-pkg/contrib/fileutl.cc
+msgid ""
+"Be aware that removing the lock file is not a solution and may break your "
+"system."
+msgstr ""
+"Gulp faýlyny pozmagyň çözgüt däldigini we ulgamyňyzy bozup biljekdigini "
+"unutmaň."
+
+#: apt-pkg/contrib/fileutl.cc
+#, c-format
+msgid "List of files can't be created as '%s' is not a directory"
+msgstr "Faýllaryň sanawyny döredip bolmaýar, sebäbi '%s' bukja däl"
+
+#: apt-pkg/contrib/fileutl.cc
+#, c-format
+msgid "Ignoring '%s' in directory '%s' as it is not a regular file"
+msgstr "'%2$s' bukjasyndaky '%1$s' äsgerilmedi, sebäbi ol adaty faýl däl"
+
+#: apt-pkg/contrib/fileutl.cc
+#, c-format
+msgid "Ignoring file '%s' in directory '%s' as it has no filename extension"
+msgstr ""
+"'%2$s' bukjasyndaky '%1$s' faýly äsgerilmedi, sebäbi onuň faýl ady "
+"giňeltmesi ýok"
+
+#: apt-pkg/contrib/fileutl.cc
+#, c-format
+msgid ""
+"Ignoring file '%s' in directory '%s' as it has an invalid filename extension"
+msgstr ""
+"'%2$s' bukjasyndaky '%1$s' faýly äsgerilmedi, sebäbi onuň faýl ady "
+"giňeltmesi nädogry"
+
+#: apt-pkg/contrib/fileutl.cc apt-pkg/contrib/gpgv.cc apt-pkg/deb/debsystem.cc
+#: cmdline/apt-dump-solver.cc
+#, c-format
+msgid "Waited for %s but it wasn't there"
+msgstr "%s garaşyldy, ýöne ol ýokdy"
+
+#: apt-pkg/contrib/fileutl.cc
+#, c-format
+msgid "Sub-process %s received a segmentation fault."
+msgstr "%s kiçi prosesi segmentasiýa ýalňyşlygyny aldy."
+
+#: apt-pkg/contrib/fileutl.cc
+#, c-format
+msgid "Sub-process %s received signal %u."
+msgstr "%s kiçi prosesi %u signalyny aldy."
+
+#. we forward the statuscode, so don't generate a message on the fd in this
+#. case
+#: apt-pkg/contrib/fileutl.cc apt-pkg/contrib/gpgv.cc
+#, c-format
+msgid "Sub-process %s returned an error code (%u)"
+msgstr "%s kiçi prosesi ýalňyşlyk koduny gaýtardy (%u)"
+
+#: apt-pkg/contrib/fileutl.cc apt-pkg/contrib/gpgv.cc
+#, c-format
+msgid "Sub-process %s exited unexpectedly"
+msgstr "%s kiçi prosesi garaşylmadyk ýerden çykdy"
+
+#: apt-pkg/contrib/fileutl.cc
+msgid "Read error"
+msgstr "Okamak ýalňyşlygy"
+
+#: apt-pkg/contrib/fileutl.cc
+msgid "Write error"
+msgstr "Ýazmak ýalňyşlygy"
+
+#: apt-pkg/contrib/fileutl.cc
+#, c-format
+msgid "Problem closing the gzip file %s"
+msgstr "%s gzip faýlyny ýapmakda mesele"
+
+#: apt-pkg/contrib/fileutl.cc
+msgid "Unexpected end of file"
+msgstr "Faýl garaşylmadyk ýerden gutardy"
+
+#: apt-pkg/contrib/fileutl.cc
+msgid "Failed to create subprocess IPC"
+msgstr "Kiçi proses IPC-ni döredip bolmady"
+
+#: apt-pkg/contrib/fileutl.cc
+msgid "Failed to exec compressor "
+msgstr "Gysyjyny işledip bolmady "
+
+#: apt-pkg/contrib/fileutl.cc
+#, c-format
+msgid "Could not open file %s"
+msgstr "%s faýlyny açyp bolmady"
+
+#: apt-pkg/contrib/fileutl.cc
+#, c-format
+msgid "Could not open file descriptor %d"
+msgstr "%d faýl deskriptoryny açyp bolmady"
+
+#: apt-pkg/contrib/fileutl.cc
+#, c-format
+msgid "read, still have %llu to read but none left"
+msgstr "okamak, ýene %llu okamaly, ýöne hiç zat galmady"
+
+#: apt-pkg/contrib/fileutl.cc
+#, c-format
+msgid "write, still have %llu to write but couldn't"
+msgstr "ýazmak, ýene %llu ýazmaly, ýöne ýazyp bolmady"
+
+#: apt-pkg/contrib/fileutl.cc
+#, c-format
+msgid "Problem closing the file %s"
+msgstr "%s faýlyny ýapmakda mesele"
+
+#: apt-pkg/contrib/fileutl.cc
+#, c-format
+msgid "Problem renaming the file %s to %s"
+msgstr "%s faýlyny %s diýip adyny üýtgetmekde mesele"
+
+#: apt-pkg/contrib/fileutl.cc
+msgid "Problem syncing the file"
+msgstr "Faýly sinhronlamakda mesele"
+
+#: apt-pkg/contrib/fileutl.cc
+#, c-format
+msgid "Unable to mkstemp %s"
+msgstr "%s üçin mkstemp şowsuz boldy"
+
+#: apt-pkg/contrib/fileutl.cc
+#, c-format
+msgid "Unable to write to %s"
+msgstr "%s-a ýazyp bolmady"
+
+#: apt-pkg/contrib/mmap.cc
+msgid "Can't mmap an empty file"
+msgstr "Boş faýly mmap edip bolmaýar"
+
+#: apt-pkg/contrib/mmap.cc
+#, c-format
+msgid "Couldn't make mmap of %llu bytes"
+msgstr "%llu baýtlyk mmap döredip bolmady"
+
+#: apt-pkg/contrib/mmap.cc
+#, c-format
+msgid "Couldn't duplicate file descriptor %i"
+msgstr "%i faýl deskriptoryny göçürip bolmady"
+
+#: apt-pkg/contrib/mmap.cc
+msgid "Unable to close mmap"
+msgstr "mmap ýapyp bolmady"
+
+#: apt-pkg/contrib/mmap.cc
+msgid "Unable to synchronize mmap"
+msgstr "mmap sinhronlap bolmady"
+
+#: apt-pkg/contrib/mmap.cc
+#, c-format
+msgid "Couldn't make mmap of %lu bytes"
+msgstr "%lu baýtlyk mmap döredip bolmady"
+
+#: apt-pkg/contrib/mmap.cc
+msgid "Failed to truncate file"
+msgstr "Faýly gysgaldyp bolmady"
+
+#: apt-pkg/contrib/mmap.cc
+#, c-format
+msgid ""
+"Dynamic MMap ran out of room. Please increase the size of APT::Cache-Start. "
+"Current value: %lu. (man 5 apt.conf)"
+msgstr ""
+"Dinamiki MMap üçin ýer gutardy. APT::Cache-Start ölçegini artdyryň. Häzirki "
+"baha: %lu. (man 5 apt.conf)"
+
+#: apt-pkg/contrib/mmap.cc
+#, c-format
+msgid ""
+"Unable to increase the size of the MMap as the limit of %lu bytes is already"
+" reached."
+msgstr "MMap ölçegini artdyryp bolmaýar, sebäbi %lu baýt çägine ýetildi."
+
+#: apt-pkg/contrib/mmap.cc
+msgid ""
+"Unable to increase size of the MMap as automatic growing is disabled by "
+"user."
+msgstr ""
+"MMap ölçegini artdyryp bolmaýar, sebäbi awtomatik ösüş ulanyjy tarapyndan "
+"öçürilen."
+
+#: apt-pkg/contrib/netrc.cc
+#, c-format
+msgid ""
+"%s: Credentials for %s match, but the protocol is not encrypted. Annotate "
+"with %s:// to use."
+msgstr ""
+"%s: %s üçin hasap maglumatlary gabat geldi, ýöne protokol şifrlenmedik. "
+"Ulanmak üçin %s:// bilen belläň."
+
+#: apt-pkg/contrib/progress.cc
+#, c-format
+msgid "%c%s... Error!"
+msgstr "%c%s... Ýalňyşlyk!"
+
+#: apt-pkg/contrib/progress.cc
+#, c-format
+msgid "%c%s... Done"
+msgstr "%c%s... Taýýar"
+
+#: apt-pkg/contrib/progress.cc
+msgid "..."
+msgstr "..."
+
+#: apt-pkg/contrib/progress.cc
+#, c-format
+msgid "%c%s... %llu/%llus"
+msgstr "%c%s... %llu/%llus"
+
+#: apt-pkg/contrib/progress.cc
+#, c-format
+msgid "%c%s... %llus"
+msgstr "%c%s... %llus"
+
+#: apt-pkg/contrib/progress.cc
+#, c-format
+msgid "%c%s... %u%%"
+msgstr "%c%s... %u%%"
+
+#. TRANSLATOR: d means days, h means hours, min means minutes, s means seconds
+#: apt-pkg/contrib/strutl.cc
+#, c-format
+msgid "%lid %lih %limin %lis"
+msgstr "%lig %lisag %limin %lisek"
+
+#. TRANSLATOR: h means hours, min means minutes, s means seconds
+#: apt-pkg/contrib/strutl.cc
+#, c-format
+msgid "%lih %limin %lis"
+msgstr "%lisag %limin %lisek"
+
+#. TRANSLATOR: min means minutes, s means seconds
+#: apt-pkg/contrib/strutl.cc
+#, c-format
+msgid "%limin %lis"
+msgstr "%limin %lisek"
+
+#. TRANSLATOR: s means seconds
+#: apt-pkg/contrib/strutl.cc
+#, c-format
+msgid "%lis"
+msgstr "%lisek"
+
+#: apt-pkg/contrib/strutl.cc
+#, c-format
+msgid "Selection %s not found"
+msgstr "%s saýlawy tapylmady"
+
+#: apt-pkg/deb/debfile.cc
+#, c-format
+msgid "This is not a valid DEB archive, missing '%s' member"
+msgstr "Bu dogry DEB arhiwi däl, '%s' agzasy ýok"
+
+#: apt-pkg/deb/debfile.cc
+#, c-format
+msgid "Internal error, could not locate member %s"
+msgstr "Içki ýalňyşlyk, %s agzasyny tapyp bolmady"
+
+#: apt-pkg/deb/debfile.cc
+msgid "Unparsable control file"
+msgstr "Dolandyryş faýlyny derňäp bolmaýar"
+
+#: apt-pkg/deb/debindexfile.cc
+#, c-format
+msgid "Could not read meta data from %s"
+msgstr "%s-dan meta maglumatlary okap bolmady"
+
+#. TRANSLATOR: an identifier like Packages; Releasefile key indicating
+#. a file like main/binary-amd64/Packages; another identifier like Contents;
+#. filename and linenumber of the sources.list entry currently parsed
+#: apt-pkg/deb/debmetaindex.cc
+#, c-format
+msgid "Target %s wants to acquire the same file (%s) as %s from source %s"
+msgstr "%s maksady %s bilen birmeňzeş faýly (%s) %s çeşmesinden almakçy"
+
+#. TRANSLATOR: an identifier like Packages; Releasefile key indicating
+#. a file like main/binary-amd64/Packages; filename and linenumber of
+#. two sources.list entries
+#: apt-pkg/deb/debmetaindex.cc
+#, c-format
+msgid "Target %s (%s) is configured multiple times in %s and %s"
+msgstr "%s maksady (%s) %s we %s-de birnäçe gezek sazlanan"
+
+#: apt-pkg/deb/debmetaindex.cc
+#, c-format
+msgid "Unable to parse Release file %s"
+msgstr "%s Release faýlyny derňäp bolmady"
+
+#: apt-pkg/deb/debmetaindex.cc
+#, c-format
+msgid "No sections in Release file %s"
+msgstr "%s Release faýlynda bölümler ýok"
+
+#: apt-pkg/deb/debmetaindex.cc
+#, c-format
+msgid "No Hash entry in Release file %s"
+msgstr "%s Release faýlynda Hash ýazgysy ýok"
+
+#: apt-pkg/deb/debmetaindex.cc
+#, c-format
+msgid ""
+"No Hash entry in Release file %s which is considered strong enough for "
+"security purposes"
+msgstr "%s Release faýlynda howpsuzlyk üçin ýeterlik güýçli Hash ýazgysy ýok"
+
+#: apt-pkg/deb/debmetaindex.cc
+#, c-format
+msgid "Invalid '%s' entry in Release file %s"
+msgstr "%2$s Release faýlynda '%1$s' ýazgysy nädogry"
+
+#. TRANSLATOR: The first is an option name from sources.list manpage, the
+#. other two URI and Suite
+#: apt-pkg/deb/debmetaindex.cc
+#, c-format
+msgid "Conflicting values set for option %s regarding source %s %s"
+msgstr ""
+"%2$s %3$s çeşmesi boýunça %1$s opsiýasy üçin gapma-garşy bahalar berlen"
+
+#: apt-pkg/deb/debmetaindex.cc
+#, c-format
+msgid "Invalid value set for option %s regarding source %s %s (%s)"
+msgstr ""
+"%2$s %3$s çeşmesi boýunça %1$s opsiýasy üçin nädogry baha berlen (%4$s)"
+
+#: apt-pkg/deb/debmetaindex.cc
+#, c-format
+msgid "Conflicting values set for option %s regarding source %s %s: %s != %s"
+msgstr ""
+"%2$s %3$s çeşmesi boýunça %1$s opsiýasy üçin gapma-garşy bahalar berlen: "
+"%4$s != %5$s"
+
+#: apt-pkg/deb/debrecords.cc apt-pkg/tagfile.cc
+#, c-format
+msgid "Unable to parse package file %s (%d)"
+msgstr "%s paket faýlyny derňäp bolmady (%d)"
+
+#: apt-pkg/deb/debsystem.cc
+#, c-format
+msgid "Waiting for cache lock: %s"
+msgstr "Keş gulpuna garaşylýar: %s"
+
+#: apt-pkg/deb/debsystem.cc
+#, c-format
+msgid ""
+"Unable to acquire the dpkg frontend lock (%s), is another process using it?"
+msgstr "dpkg frontend gulpuny (%s) alyp bolmady, ony başga proses ulanýarmy?"
+
+#: apt-pkg/deb/debsystem.cc
+#, c-format
+msgid "Unable to acquire the dpkg frontend lock (%s), are you root?"
+msgstr "dpkg frontend gulpuny (%s) alyp bolmady, siz root-mysyňyz?"
+
+#. TRANSLATORS: the %s contains the recovery command, usually
+#. dpkg --configure -a
+#: apt-pkg/deb/debsystem.cc
+#, c-format
+msgid ""
+"dpkg was interrupted, you must manually run '%s' to correct the problem. "
+msgstr ""
+"dpkg kesildi, meseläni düzetmek üçin '%s' buýrugyny el bilen işletmeli. "
+
+#: apt-pkg/deb/debsystem.cc
+#, c-format
+msgid ""
+"Unable to lock the administration directory (%s), is another process using "
+"it?"
+msgstr ""
+"Dolandyryş bukjasyny (%s) gulplap bolmady, ony başga proses ulanýarmy?"
+
+#: apt-pkg/deb/debsystem.cc
+#, c-format
+msgid "Unable to lock the administration directory (%s), are you root?"
+msgstr "Dolandyryş bukjasyny (%s) gulplap bolmady, siz root-mysyňyz?"
+
+#: apt-pkg/deb/debsystem.cc
+msgid "Not locked"
+msgstr "Gulplanmadyk"
+
+#: apt-pkg/deb/debsystem.cc
+msgid ""
+"The dpkg executable set in Dir::Bin::dpkg is missing, falling back to using "
+"default dpkg."
+msgstr ""
+"Dir::Bin::dpkg-de görkezilen dpkg programmasy ýok, deslapky dpkg ulanylýar."
+
+#. we don't care for the difference
+#: apt-pkg/deb/dpkgpm.cc
+#, c-format
+msgid "Preparing %s"
+msgstr "%s taýýarlanýar"
+
+#: apt-pkg/deb/dpkgpm.cc
+#, c-format
+msgid "Preparing to configure %s"
+msgstr "%s sazlamaga taýýarlanylýar"
+
+#: apt-pkg/deb/dpkgpm.cc
+#, c-format
+msgid "Preparing for removal of %s"
+msgstr "%s aýyrmaga taýýarlanylýar"
+
+#: apt-pkg/deb/dpkgpm.cc
+#, c-format
+msgid "Preparing to completely remove %s"
+msgstr "%s doly aýyrmaga taýýarlanylýar"
+
+#: apt-pkg/deb/dpkgpm.cc
+#, c-format
+msgid "Noting disappearance of %s"
+msgstr "%s ýitendigi bellenilýär"
+
+#: apt-pkg/deb/dpkgpm.cc
+#, c-format
+msgid "Running post-installation trigger %s"
+msgstr "Gurnamadan soňky %s trigeri işledilýär"
+
+#: apt-pkg/deb/dpkgpm.cc
+#, c-format
+msgid "Installed %s"
+msgstr "%s gurnaldy"
+
+#: apt-pkg/deb/dpkgpm.cc
+#, c-format
+msgid "Configuring %s"
+msgstr "%s sazlanýar"
+
+#. FIXME: use a better string after freeze
+#: apt-pkg/deb/dpkgpm.cc
+#, c-format
+msgid "Directory '%s' missing"
+msgstr "'%s' bukjasy ýok"
+
+#: apt-pkg/deb/dpkgpm.cc apt-pkg/edsp.cc
+#, c-format
+msgid "Could not open file '%s'"
+msgstr "'%s' faýlyny açyp bolmady"
+
+#: apt-pkg/deb/dpkgpm.cc
+#, c-format
+msgid "Unpacking %s"
+msgstr "%s açylýar"
+
+#: apt-pkg/deb/dpkgpm.cc
+#, c-format
+msgid "Installing %s"
+msgstr "%s gurnalýar"
+
+#: apt-pkg/deb/dpkgpm.cc
+#, c-format
+msgid "Removing %s"
+msgstr "%s aýrylýar"
+
+#: apt-pkg/deb/dpkgpm.cc
+#, c-format
+msgid "Completely removing %s"
+msgstr "%s doly aýrylýar"
+
+#: apt-pkg/deb/dpkgpm.cc
+#, c-format
+msgid "Completely removed %s"
+msgstr "%s doly aýryldy"
+
+#: apt-pkg/deb/dpkgpm.cc
+#, c-format
+msgid "Can not write log (%s)"
+msgstr "Žurnaly ýazyp bolmady (%s)"
+
+#: apt-pkg/deb/dpkgpm.cc
+msgid "Is /dev/pts mounted?"
+msgstr "/dev/pts birikdirilenmi?"
+
+#: apt-pkg/deb/dpkgpm.cc
+msgid "Operation was interrupted before it could finish"
+msgstr "Amal gutarmanka kesildi"
+
+#: apt-pkg/deb/dpkgpm.cc
+msgid "No apport report written because MaxReports is reached already"
+msgstr "apport hasabaty ýazylmady, sebäbi MaxReports eýýäm ýetildi"
+
+#. check if its not a follow up error
+#: apt-pkg/deb/dpkgpm.cc
+msgid "dependency problems - leaving unconfigured"
+msgstr "baglylyk meseleleri - sazlanmadyk galdyrylýar"
+
+#: apt-pkg/deb/dpkgpm.cc
+msgid ""
+"No apport report written because the error message indicates its a followup "
+"error from a previous failure."
+msgstr ""
+"apport hasabaty ýazylmady, sebäbi ýalňyşlyk habary munuň öňki näsazlykdan "
+"gelip çykan ýalňyşlykdygyny görkezýär."
+
+#: apt-pkg/deb/dpkgpm.cc
+msgid ""
+"No apport report written because the error message indicates a disk full "
+"error"
+msgstr ""
+"apport hasabaty ýazylmady, sebäbi ýalňyşlyk habary diskiň dolandygyny "
+"görkezýär"
+
+#: apt-pkg/deb/dpkgpm.cc
+msgid ""
+"No apport report written because the error message indicates a out of memory"
+" error"
+msgstr ""
+"apport hasabaty ýazylmady, sebäbi ýalňyşlyk habary ýadyň ýetmezçiligini "
+"görkezýär"
+
+#: apt-pkg/deb/dpkgpm.cc
+msgid ""
+"No apport report written because the error message indicates an issue on the"
+" local system"
+msgstr ""
+"apport hasabaty ýazylmady, sebäbi ýalňyşlyk habary ýerli ulgamdaky meseläni "
+"görkezýär"
+
+#: apt-pkg/deb/dpkgpm.cc
+msgid ""
+"No apport report written because the error message indicates a dpkg I/O "
+"error"
+msgstr ""
+"apport hasabaty ýazylmady, sebäbi ýalňyşlyk habary dpkg I/O ýalňyşlygyny "
+"görkezýär"
+
+#: apt-pkg/depcache.cc
+msgid "Building dependency tree"
+msgstr "Baglylyklar agajy gurulýar"
+
+#: apt-pkg/depcache.cc
+msgid "Candidate versions"
+msgstr "Dalaşgär wersiýalar"
+
+#: apt-pkg/depcache.cc
+msgid "Dependency generation"
+msgstr "Baglylyklary döretmek"
+
+#: apt-pkg/depcache.cc
+msgid "Reading state information"
+msgstr "Ýagdaý maglumaty okalýar"
+
+#: apt-pkg/depcache.cc
+#, c-format
+msgid "Failed to open StateFile %s"
+msgstr "%s StateFile açyp bolmady"
+
+#: apt-pkg/depcache.cc
+#, c-format
+msgid "Failed to write temporary StateFile %s"
+msgstr "%s wagtlaýyn StateFile ýazyp bolmady"
+
+#: apt-pkg/dirstream.cc
+#, c-format
+msgid "Failed to write file %s"
+msgstr "%s faýlyny ýazyp bolmady"
+
+#: apt-pkg/dirstream.cc
+#, c-format
+msgid "Failed to close file %s"
+msgstr "%s faýlyny ýapyp bolmady"
+
+#: apt-pkg/edsp.cc
+msgid "Send scenario to solver"
+msgstr "Ssenariýany çözüjä ibermek"
+
+#: apt-pkg/edsp.cc
+msgid "Send request to solver"
+msgstr "Haýyşy çözüjä ibermek"
+
+#: apt-pkg/edsp.cc
+msgid "Prepare for receiving solution"
+msgstr "Çözgüdi kabul etmäge taýýarlanmak"
+
+#: apt-pkg/edsp.cc
+msgid "External solver failed without a proper error message"
+msgstr "Daşky çözüji degişli ýalňyşlyk habarsyz şowsuz boldy"
+
+#: apt-pkg/edsp.cc apt-pkg/upgrade.cc
+msgid "Calculating upgrade"
+msgstr "Täzelemek hasaplanýar"
+
+#: apt-pkg/edsp.cc
+msgid "Solving dependencies"
+msgstr "Baglylyklar çözülýär"
+
+#: apt-pkg/edsp.cc
+msgid "Execute external solver"
+msgstr "Daşky çözüjini işletmek"
+
+#: apt-pkg/edsp.cc
+msgid "Execute external planner"
+msgstr "Daşky meýilleşdirijini işletmek"
+
+#: apt-pkg/edsp.cc
+msgid "Send request to planner"
+msgstr "Haýyşy meýilleşdirijä ibermek"
+
+#: apt-pkg/edsp.cc
+msgid "Send scenario to planner"
+msgstr "Ssenariýany meýilleşdirijä ibermek"
+
+#: apt-pkg/edsp.cc
+msgid "External planner failed without a proper error message"
+msgstr "Daşky meýilleşdiriji degişli ýalňyşlyk habarsyz şowsuz boldy"
+
+#: apt-pkg/history.cc
+#, c-format
+msgid "Unknown flag: %s"
+msgstr "Näbelli baýdak: %s"
+
+#: apt-pkg/history.cc
+#, c-format
+msgid "Cannot find history files: %s"
+msgstr "Taryh faýllaryny tapyp bolmady: %s"
+
+#: apt-pkg/history.cc
+#, c-format
+msgid "Could not open file: %s"
+msgstr "Faýly açyp bolmady: %s"
+
+#: apt-pkg/history.cc
+#, c-format
+msgid "Could not parse file: %s"
+msgstr "Faýly derňäp bolmady: %s"
+
+#: apt-pkg/history.cc
+#, c-format
+msgid "Could not close file: %s"
+msgstr "Faýly ýapyp bolmady: %s"
+
+#: apt-pkg/indexcopy.cc
+#, c-format
+msgid "Wrote %i records.\n"
+msgstr "%i ýazgy ýazyldy.\n"
+
+#: apt-pkg/indexcopy.cc
+#, c-format
+msgid "Wrote %i records with %i missing files.\n"
+msgstr "%i ýazgy ýazyldy, %i faýl ýok.\n"
+
+#: apt-pkg/indexcopy.cc
+#, c-format
+msgid "Wrote %i records with %i mismatched files\n"
+msgstr "%i ýazgy ýazyldy, %i faýl gabat gelmedi\n"
+
+#: apt-pkg/indexcopy.cc
+#, c-format
+msgid "Wrote %i records with %i missing files and %i mismatched files\n"
+msgstr "%i ýazgy ýazyldy, %i faýl ýok we %i faýl gabat gelmedi\n"
+
+#: apt-pkg/indexcopy.cc
+#, c-format
+msgid "Can't find authentication record for: %s"
+msgstr "Tanamak ýazgysy tapylmady: %s"
+
+#: apt-pkg/indexcopy.cc
+#, c-format
+msgid "Hash mismatch for: %s"
+msgstr "Haş gabat gelmedi: %s"
+
+#: apt-pkg/init.cc
+#, c-format
+msgid "Packaging system '%s' is not supported"
+msgstr "'%s' paket ulgamy goldanmaýar"
+
+#: apt-pkg/init.cc
+msgid "Unable to determine a suitable packaging system type"
+msgstr "Laýyk paket ulgamynyň görnüşini kesgitläp bolmady"
+
+#: apt-pkg/install-progress.cc
+#, c-format
+msgid "Progress: [%3li%%]"
+msgstr "Ösüş: [%3li%%]"
+
+#. send status information that we are about to fork dpkg
+#: apt-pkg/install-progress.cc
+msgid "Running dpkg"
+msgstr "dpkg işledilýär"
+
+#: apt-pkg/packagemanager.cc
+#, c-format
+msgid ""
+"Could not perform immediate configuration on '%s'. Please see man 5 apt.conf"
+" under APT::Immediate-Configure for details. (%d)"
+msgstr ""
+"'%s' üçin derrew sazlamany ýerine ýetirip bolmady. Jikme-jiklikler üçin man "
+"5 apt.conf-daky APT::Immediate-Configure bölümine serediň. (%d)"
+
+#: apt-pkg/packagemanager.cc
+#, c-format
+msgid "Could not configure '%s'. "
+msgstr "'%s' sazlap bolmady. "
+
+#: apt-pkg/packagemanager.cc
+#, c-format
+msgid ""
+"This installation run will require temporarily removing the essential "
+"package %s due to a Conflicts/Pre-Depends loop. This is often bad, but if "
+"you really want to do it, activate the APT::Force-LoopBreak option."
+msgstr ""
+"Bu gurnama Conflicts/Pre-Depends halkasy sebäpli %s möhüm paketini wagtlaýyn"
+" aýyrmagy talap eder. Bu köplenç erbet, ýöne hakykatdanam muny isleseňiz, "
+"APT::Force-LoopBreak opsiýasyny işjeňleşdiriň."
+
+#: apt-pkg/pkgcache.cc
+msgid "Empty package cache"
+msgstr "Paket keşi boş"
+
+#: apt-pkg/pkgcache.cc
+msgid "The package cache file is corrupted"
+msgstr "Paket keş faýly zaýalanan"
+
+#: apt-pkg/pkgcache.cc
+msgid "The package cache file is an incompatible version"
+msgstr "Paket keş faýly gabat gelmeýän wersiýada"
+
+#: apt-pkg/pkgcache.cc
+#, c-format
+msgid "This APT does not support the versioning system '%s'"
+msgstr "Bu APT '%s' wersiýalaşdyryş ulgamyny goldamaýar"
+
+#: apt-pkg/pkgcache.cc
+#, c-format
+msgid "The package cache was built for different architectures: %s vs %s"
+msgstr "Paket keşi başga arhitekturalar üçin gurlan: %s we %s"
+
+#: apt-pkg/pkgcache.cc
+msgid "The package cache file is corrupted, it has the wrong hash"
+msgstr "Paket keş faýly zaýalanan, onuň haşy nädogry"
+
+#: apt-pkg/pkgcache.cc
+msgid "Depends"
+msgstr "Bagly"
+
+#: apt-pkg/pkgcache.cc
+msgid "PreDepends"
+msgstr "Öňünden bagly"
+
+#: apt-pkg/pkgcache.cc
+msgid "Suggests"
+msgstr "Teklip edýär"
+
+#: apt-pkg/pkgcache.cc
+msgid "Conflicts"
+msgstr "Gapma-garşy"
+
+#: apt-pkg/pkgcache.cc
+msgid "Recommends"
+msgstr "Maslahat berýär"
+
+#: apt-pkg/pkgcache.cc
+msgid "Replaces"
+msgstr "Çalşyrýar"
+
+#: apt-pkg/pkgcache.cc
+msgid "Breaks"
+msgstr "Bozýar"
+
+#: apt-pkg/pkgcache.cc
+msgid "Enhances"
+msgstr "Giňeldýär"
+
+#: apt-pkg/pkgcache.cc
+msgid "Obsoletes"
+msgstr "Könelýär"
+
+#: apt-pkg/pkgcache.cc
+msgid "important"
+msgstr "möhüm"
+
+#: apt-pkg/pkgcache.cc
+msgid "required"
+msgstr "zerur"
+
+#: apt-pkg/pkgcache.cc
+msgid "standard"
+msgstr "standart"
+
+#: apt-pkg/pkgcache.cc
+msgid "extra"
+msgstr "goşmaça"
+
+#: apt-pkg/pkgcache.cc
+msgid "optional"
+msgstr "islege görä"
+
+#: apt-pkg/pkgcachegen.cc
+msgid "Cache has an incompatible versioning system"
+msgstr "Keşde gabat gelmeýän wersiýalaşdyryş ulgamy bar"
+
+#. TRANSLATOR: The first placeholder is a package name,
+#. the other two should be copied verbatim as they include debug info
+#: apt-pkg/pkgcachegen.cc
+#, c-format
+msgid "Error occurred while processing %s (%s%d)"
+msgstr "%s işlenende ýalňyşlyk ýüze çykdy (%s%d)"
+
+#: apt-pkg/pkgcachegen.cc
+msgid "Wow, you exceeded the number of package names this APT is capable of."
+msgstr ""
+"Wah, siz bu APT-niň götermäge ukyply paket atlarynyň sanyndan geçdiňiz."
+
+#: apt-pkg/pkgcachegen.cc
+msgid "Wow, you exceeded the number of versions this APT is capable of."
+msgstr ""
+"Wah, siz bu APT-niň götermäge ukyply wersiýalarynyň sanyndan geçdiňiz."
+
+#: apt-pkg/pkgcachegen.cc
+msgid "Wow, you exceeded the number of descriptions this APT is capable of."
+msgstr ""
+"Wah, siz bu APT-niň götermäge ukyply düşündirişleriniň sanyndan geçdiňiz."
+
+#: apt-pkg/pkgcachegen.cc
+msgid "Wow, you exceeded the number of dependencies this APT is capable of."
+msgstr ""
+"Wah, siz bu APT-niň götermäge ukyply baglylyklarynyň sanyndan geçdiňiz."
+
+#: apt-pkg/pkgcachegen.cc
+msgid "Reading package lists"
+msgstr "Paket sanawlary okalýar"
+
+#: apt-pkg/pkgcachegen.cc
+msgid "IO Error saving source cache"
+msgstr "Çeşme keşini saklamakda IO ýalňyşlygy"
+
+#: apt-pkg/pkgrecords.cc
+#, c-format
+msgid "Index file type '%s' is not supported"
+msgstr "'%s' indeks faýly görnüşi goldanmaýar"
+
+#: apt-pkg/policy.cc
+#, c-format
+msgid ""
+"The value '%s' is invalid for APT::Default-Release as such a release is not "
+"available in the sources"
+msgstr ""
+"'%s' bahasy APT::Default-Release üçin nädogry, sebäbi beýle çykyş çeşmelerde"
+" ýok"
+
+#: apt-pkg/policy.cc
+#, c-format
+msgid "Invalid record in the preferences file %s, no Package header"
+msgstr "%s ileri tutmalar faýlynda nädogry ýazgy, Package sözbaşysy ýok"
+
+#: apt-pkg/policy.cc
+#, c-format
+msgid "Did not understand pin type %s"
+msgstr "%s pin görnüşine düşünilmedi"
+
+#: apt-pkg/policy.cc
+#, c-format
+msgid ""
+"%s: The special 'Pin-Priority: %s' can only be used for 'Package: *' records"
+msgstr ""
+"%s: Ýörite 'Pin-Priority: %s' diňe 'Package: *' ýazgylary üçin ulanylyp "
+"bilner"
+
+#: apt-pkg/policy.cc
+#, c-format
+msgid "%s: Value %s is outside the range of valid pin priorities (%d to %d)"
+msgstr ""
+"%s: %s bahasy dogry pin ileri tutulyşlarynyň aralygyndan daşarda (%d-dan "
+"%d-a çenli)"
+
+#: apt-pkg/policy.cc
+msgid "No priority (or zero) specified for pin"
+msgstr "Pin üçin ileri tutulyş (ýa-da nol) görkezilmedik"
+
+#. TRANSLATOR: %u is a line number, the first %s is a filename of a file with
+#. the extension "second %s" and the third %s is a unique identifier for
+#. bugreports
+#: apt-pkg/sourcelist.cc
+#, c-format
+msgid "Malformed entry %u in %s file %s (%s)"
+msgstr "%3$s %2$s faýlynda %1$u-nji ýazgy nädogry düzülen (%4$s)"
+
+#: apt-pkg/sourcelist.cc
+#, c-format
+msgid "Malformed line %u in source list %s (type)"
+msgstr "%2$s çeşmeler sanawynda %1$u-nji setir nädogry düzülen (görnüş)"
+
+#: apt-pkg/sourcelist.cc
+#, c-format
+msgid "Type '%s' is not known on line %u in source list %s"
+msgstr "'%1$s' görnüşi %3$s çeşmeler sanawynyň %2$u-nji setirinde näbelli"
+
+#: apt-pkg/sourcelist.cc
+#, c-format
+msgid "Malformed stanza %u in source list %s (type)"
+msgstr "%2$s çeşmeler sanawynda %1$u-nji bölek nädogry düzülen (görnüş)"
+
+#: apt-pkg/sourcelist.cc
+#, c-format
+msgid "Type '%s' is not known on stanza %u in source list %s"
+msgstr "'%1$s' görnüşi %3$s çeşmeler sanawynyň %2$u-nji böleginde näbelli"
+
+#: apt-pkg/sourcelist.cc apt-private/private-install.cc
+#, c-format
+msgid "Unsupported file %s given on commandline"
+msgstr "Buýruk setirinde goldanylmaýan %s faýly berildi"
+
+#: apt-pkg/srcrecords.cc
+msgid "You must put some 'deb-src' URIs in your sources.list"
+msgstr "sources.list-e birnäçe 'deb-src' URI goşmaly"
+
+#: apt-pkg/tagfile.cc
+#, c-format
+msgid "Cannot convert %s to integer: out of range"
+msgstr "%s bitin sana öwrülip bilmedi: aralykdan daşarda"
+
+#: apt-pkg/update.cc
+msgid ""
+"Some index files failed to download. They have been ignored, or old ones "
+"used instead."
+msgstr ""
+"Käbir indeks faýllaryny ýükläp bolmady. Olar äsgerilmedi ýa-da ýerine "
+"köneleri ulanyldy."
+
+#. TRANSLATOR: Very short word to be displayed before unchanged files in 'apt-
+#. get update'
+#: apt-private/acqprogress.cc
+#, c-format
+msgid "Hit:%lu %s"
+msgstr "Bar:%lu %s"
+
+#. TRANSLATOR: Very short word to be displayed for files processed in 'apt-get
+#. update'
+#. Potentially replaced later by "Hit:", "Ign:" or "Err:" if something (bad)
+#. happens
+#: apt-private/acqprogress.cc
+#, c-format
+msgid "Get:%lu %s"
+msgstr "Al:%lu %s"
+
+#. TRANSLATOR: Very short word to be displayed for files in 'apt-get update'
+#. which failed to download, but the error is ignored (compare "Err:")
+#: apt-private/acqprogress.cc
+#, c-format
+msgid "Ign:%lu %s"
+msgstr "Äsg.:%lu %s"
+
+#. TRANSLATOR: Very short word to be displayed for files in 'apt-get update'
+#. which failed to download and the error is critical (compare "Ign:")
+#: apt-private/acqprogress.cc
+#, c-format
+msgid "Err:%lu %s"
+msgstr "Ýalň:%lu %s"
+
+#: apt-private/acqprogress.cc
+#, c-format
+msgid "Fetched %sB in %s (%sB/s)\n"
+msgstr "%sB %s-da alyndy (%sB/s)\n"
+
+#: apt-private/acqprogress.cc
+msgid " [Working]"
+msgstr " [Işleýär]"
+
+#: apt-private/acqprogress.cc
+#, c-format
+msgid ""
+"Media change: please insert the disc labeled\n"
+" '%s'\n"
+"in the drive '%s' and press [Enter]\n"
+msgstr ""
+"Disk çalyşmak: '%2$s' sürüjisine\n"
+" '%1$s'\n"
+"bellikli diski salyň we [Enter] basyň\n"
+
+#: apt-private/acqprogress.cc
+msgid ""
+"Do you want to accept these changes and continue updating from this "
+"repository?"
+msgstr "Bu üýtgeşmeleri kabul edip, şu ammardan täzelemegi dowam etdirjekmi?"
+
+#: apt-private/private-cachefile.cc
+msgid "Correcting dependencies..."
+msgstr "Baglylyklar düzedilýär..."
+
+#: apt-private/private-cachefile.cc
+msgid " failed."
+msgstr " şowsuz boldy."
+
+#: apt-private/private-cachefile.cc
+msgid "Unable to correct dependencies"
+msgstr "Baglylyklary düzedip bolmady"
+
+#: apt-private/private-cachefile.cc
+msgid "Unable to minimize the upgrade set"
+msgstr "Täzeleme toplumyny azaldyp bolmady"
+
+#: apt-private/private-cachefile.cc
+msgid " Done"
+msgstr " Taýýar"
+
+#: apt-private/private-cachefile.cc apt-private/private-install.cc
+msgid "You might want to run 'apt --fix-broken install' to correct these."
+msgstr "Bulary düzetmek üçin 'apt --fix-broken install' işledip bilersiňiz."
+
+#: apt-private/private-cachefile.cc apt-private/private-install.cc
+msgid ""
+"Unmet dependencies. Try 'apt --fix-broken install' with no packages (or "
+"specify a solution)."
+msgstr ""
+"Kanagatlandyrylmadyk baglylyklar. Paketsiz 'apt --fix-broken install' synap "
+"görüň (ýa-da çözgüt görkeziň)."
+
+#: apt-private/private-cacheset.cc apt-private/private-search.cc
+msgid "Sorting"
+msgstr "Tertiplenýär"
+
+#: apt-private/private-cacheset.cc
+#, c-format
+msgid "Note, selecting '%s' for task '%s'\n"
+msgstr "Bellik, '%2$s' işi üçin '%1$s' saýlanýar\n"
+
+#: apt-private/private-cacheset.cc
+#, c-format
+msgid "Note, selecting '%s' for glob '%s'\n"
+msgstr "Bellik, '%2$s' glob üçin '%1$s' saýlanýar\n"
+
+#: apt-private/private-cacheset.cc
+#, c-format
+msgid "Note, selecting '%s' for regex '%s'\n"
+msgstr "Bellik, '%2$s' regex üçin '%1$s' saýlanýar\n"
+
+#: apt-private/private-cacheset.cc
+#, c-format
+msgid "Package %s is a virtual package provided by:\n"
+msgstr "%s paketi wirtual paket, ony şular berýär:\n"
+
+#: apt-private/private-cacheset.cc
+msgid " [Installed]"
+msgstr " [Gurnalan]"
+
+#: apt-private/private-cacheset.cc
+msgid " [Not candidate version]"
+msgstr " [Dalaşgär wersiýa däl]"
+
+#: apt-private/private-cacheset.cc
+msgid "You should explicitly select one to install."
+msgstr "Gurnamak üçin birini anyk saýlamaly."
+
+#: apt-private/private-cacheset.cc
+#, c-format
+msgid ""
+"Package %s is not available, but is referred to by another package.\n"
+"This may mean that the package is missing, has been obsoleted, or\n"
+"is only available from another source\n"
+msgstr ""
+"%s paketi elýeterli däl, ýöne başga paket oňa salgylanýar.\n"
+"Bu paketiň ýitendigini, könelendigini ýa-da\n"
+"diňe başga çeşmede bardygyny aňladyp biler\n"
+
+#: apt-private/private-cacheset.cc
+msgid "However the following packages replace it:"
+msgstr "Emma şu paketler onuň ornuny tutýar:"
+
+#: apt-private/private-cacheset.cc
+#, c-format
+msgid "Package '%s' has no installation candidate"
+msgstr "'%s' paketiniň gurnama dalaşgäri ýok"
+
+#: apt-private/private-cacheset.cc
+#, c-format
+msgid "Virtual packages like '%s' can't be removed\n"
+msgstr "'%s' ýaly wirtual paketleri aýryp bolmaýar\n"
+
+#. TRANSLATORS: Note, this is not an interactive question
+#: apt-private/private-cacheset.cc apt-private/private-install.cc
+#, c-format
+msgid "Package '%s' is not installed, so not removed. Did you mean '%s'?\n"
+msgstr "'%s' paketi gurnalmadyk, şonuň üçin aýrylmady. '%s' diýmekçimidiňiz?\n"
+
+#: apt-private/private-cacheset.cc apt-private/private-install.cc
+#, c-format
+msgid "Package '%s' is not installed, so not removed\n"
+msgstr "'%s' paketi gurnalmadyk, şonuň üçin aýrylmady\n"
+
+#: apt-private/private-cacheset.cc
+#, c-format
+msgid "Note, selecting '%s' instead of '%s'\n"
+msgstr "Bellik, '%2$s' ýerine '%1$s' saýlanýar\n"
+
+#: apt-private/private-cmndline.cc
+msgid "Most used commands:"
+msgstr "Iň köp ulanylýan buýruklar:"
+
+#: apt-private/private-cmndline.cc
+#, c-format
+msgid "See %s for more information about the available commands."
+msgstr "Bar bolan buýruklar barada has köp maglumat üçin %s serediň."
+
+#: apt-private/private-cmndline.cc
+msgid ""
+"Configuration options and syntax is detailed in apt.conf(5).\n"
+"Information about how to configure sources can be found in sources.list(5).\n"
+"Package and version choices can be expressed via apt_preferences(5).\n"
+"Security details are available in apt-secure(8).\n"
+msgstr ""
+"Sazlama opsiýalary we sintaksis apt.conf(5)-de jikme-jik beýan edilýär.\n"
+"Çeşmeleri sazlamak barada maglumaty sources.list(5)-de tapyp bolýar.\n"
+"Paket we wersiýa saýlawlary apt_preferences(5) arkaly beýan edilip bilner.\n"
+"Howpsuzlyk jikme-jiklikleri apt-secure(8)-de berilýär.\n"
+
+#: apt-private/private-cmndline.cc
+msgid "This APT has Super Cow Powers."
+msgstr "Bu APT-de Super Sygyr Güýçleri bar."
+
+#: apt-private/private-cmndline.cc
+msgid "This APT helper has Super Meep Powers."
+msgstr "Bu APT kömekçisinde Super Meep Güýçleri bar."
+
+#: apt-private/private-cmndline.cc
+msgid ""
+"--force-yes is deprecated, use one of the options starting with --allow "
+"instead."
+msgstr ""
+"--force-yes könelen, ýerine --allow bilen başlanýan opsiýalaryň birini "
+"ulanyň."
+
+#: apt-private/private-depends.cc apt-private/private-download.cc
+#: apt-private/private-show.cc cmdline/apt-mark.cc
+msgid "No packages found"
+msgstr "Hiç hili paket tapylmady"
+
+#: apt-private/private-download.cc
+msgid "WARNING: The following packages cannot be authenticated!"
+msgstr "DUÝDURYŞ: Şu paketleri tanap bolmaýar!"
+
+#: apt-private/private-download.cc
+msgid "Authentication warning overridden.\n"
+msgstr "Tanamak duýduryşy aýlanyp geçildi.\n"
+
+#: apt-private/private-download.cc
+msgid "Some packages could not be authenticated"
+msgstr "Käbir paketleri tanap bolmady"
+
+#: apt-private/private-download.cc
+msgid "Install these packages without verification?"
+msgstr "Bu paketler barlagsyz gurnalsynmy?"
+
+#: apt-private/private-download.cc
+msgid ""
+"There were unauthenticated packages and -y was used without --allow-"
+"unauthenticated"
+msgstr "Tanalmadyk paketler bardy we -y --allow-unauthenticated-syz ulanyldy"
+
+#: apt-private/private-download.cc
+#, c-format
+msgid "Couldn't determine free space in %s"
+msgstr "%s-daky boş ýeri kesgitläp bolmady"
+
+#: apt-private/private-download.cc
+#, c-format
+msgid "You don't have enough free space in %s."
+msgstr "%s-da ýeterlik boş ýer ýok."
+
+#: apt-private/private-download.cc
+msgid "Unable to lock the download directory"
+msgstr "Ýükleme bukjasyny gulplap bolmady"
+
+#: apt-private/private-history.cc
+msgid "Install"
+msgstr "Gurnamak"
+
+#: apt-private/private-history.cc
+msgid "Reinstall"
+msgstr "Täzeden gurnamak"
+
+#: apt-private/private-history.cc
+msgid "Upgrade"
+msgstr "Täzelemek"
+
+#: apt-private/private-history.cc
+msgid "Downgrade"
+msgstr "Peseltmek"
+
+#: apt-private/private-history.cc
+msgid "Remove"
+msgstr "Aýyrmak"
+
+#: apt-private/private-history.cc
+msgid "Purge"
+msgstr "Arassalap aýyrmak"
+
+#: apt-private/private-history.cc
+msgid "Undefined"
+msgstr "Kesgitlenmedik"
+
+#: apt-private/private-history.cc
+msgid "ID"
+msgstr "ID"
+
+#: apt-private/private-history.cc
+msgid "Command line"
+msgstr "Buýruk setiri"
+
+#. NOTE: if date format is different,
+#. this width needs to change
+#: apt-private/private-history.cc
+msgid "Date and Time"
+msgstr "Sene we wagt"
+
+#. width for datestring
+#: apt-private/private-history.cc
+msgid "Action"
+msgstr "Amal"
+
+#. 9 chars longest action type
+#: apt-private/private-history.cc
+msgid "Changes"
+msgstr "Üýtgeşmeler"
+
+#: apt-private/private-history.cc
+msgid "automatic"
+msgstr "awtomatik"
+
+#: apt-private/private-history.cc
+msgid "Transaction ID"
+msgstr "Tranzaksiýa ID"
+
+#: apt-private/private-history.cc
+msgid "Start time"
+msgstr "Başlanma wagty"
+
+#: apt-private/private-history.cc
+msgid "End time"
+msgstr "Gutarma wagty"
+
+#: apt-private/private-history.cc
+msgid "Requested by"
+msgstr "Haýyş eden"
+
+#: apt-private/private-history.cc
+msgid "Error"
+msgstr "Ýalňyşlyk"
+
+#: apt-private/private-history.cc
+msgid "Comment"
+msgstr "Bellik"
+
+#. For each performed action, print what it did to each package
+#: apt-private/private-history.cc
+msgid "Packages changed"
+msgstr "Üýtgän paketler"
+
+#: apt-private/private-history.cc
+#, c-format
+msgid "Could not find package %s"
+msgstr "%s paketi tapylmady"
+
+#: apt-private/private-history.cc
+#, c-format
+msgid "Tried to remove %s, but it is not installed"
+msgstr "%s aýyrmaga synanyşyldy, ýöne ol gurnalmadyk"
+
+#: apt-private/private-history.cc
+#, c-format
+msgid "Could not find given version %s of %s"
+msgstr "%2$s paketiniň berlen %1$s wersiýasy tapylmady"
+
+#: apt-private/private-history.cc
+msgid "Incorrect usage, no ID was given."
+msgstr "Nädogry ulanyş, ID berilmedi."
+
+#: apt-private/private-history.cc
+#, c-format
+msgid "'%s' not a valid ID."
+msgstr "'%s' dogry ID däl."
+
+#: apt-private/private-history.cc
+#, c-format
+msgid "Transaction ID '%ld' out of bounds."
+msgstr "'%ld' tranzaksiýa ID-si çäkden daşarda."
+
+#: apt-private/private-history.cc
+#, c-format
+msgid "Could not read %s"
+msgstr "%s okap bolmady"
+
+#: apt-private/private-history.cc
+#, c-format
+msgid "Could not read: %s"
+msgstr "Okap bolmady: %s"
+
+#: apt-private/private-install.cc
+msgid ""
+"Some packages could not be installed. This may mean that you have\n"
+"requested an impossible situation or if you are using the unstable\n"
+"distribution that some required packages have not yet been created\n"
+"or been moved out of Incoming."
+msgstr ""
+"Käbir paketleri gurnap bolmady. Bu mümkin däl ýagdaýy\n"
+"haýyş edendigiňizi ýa-da unstable distribusiýany ulanýan bolsaňyz,\n"
+"käbir zerur paketleriň heniz döredilmändigini ýa-da Incoming-den\n"
+"göçürilmändigini aňladyp biler."
+
+#. if (Packages == 1)
+#. {
+#. c1out << std::endl;
+#. c1out <<
+#. _("Since you only requested a single operation it is extremely likely
+#. that\n"
+#. "the package is simply not installable and a bug report against\n"
+#. "that package should be filed.") << std::endl;
+#. }
+#: apt-private/private-install.cc
+msgid "The following information may help to resolve the situation:"
+msgstr "Şu maglumat ýagdaýy çözmäge kömek edip biler:"
+
+#: apt-private/private-install.cc
+msgid "Broken packages"
+msgstr "Bozuk paketler"
+
+#: apt-private/private-install.cc
+msgid "Writing error report"
+msgstr "Ýalňyşlyk hasabaty ýazylýar"
+
+#: apt-private/private-install.cc
+msgid ""
+"Unmerged usr is no longer supported, use usrmerge to convert to a merged-usr"
+" system."
+msgstr ""
+"Birleşdirilmedik usr indi goldanmaýar, merged-usr ulgamyna geçmek üçin "
+"usrmerge ulanyň."
+
+#. TRANSLATORS: %s is a url to a page describing merged-usr (bookworm release
+#. notes)
+#: apt-private/private-install.cc
+#, c-format
+msgid "See %s for more details."
+msgstr "Jikme-jik maglumat üçin %s serediň."
+
+#: apt-private/private-install.cc
+msgid ""
+"Unable to fetch some archives, maybe run apt update or try with --fix-"
+"missing?"
+msgstr ""
+"Käbir arhiwleri alyp bolmady, apt update işledip ýa-da --fix-missing bilen "
+"synap görersiňizmi?"
+
+#: apt-private/private-install.cc
+msgid "Internal error, InstallPackages was called with broken packages!"
+msgstr "Içki ýalňyşlyk, InstallPackages bozuk paketler bilen çagyryldy!"
+
+#: apt-private/private-install.cc
+msgid "Packages need to be removed but remove is disabled."
+msgstr "Paketleri aýyrmaly, ýöne aýyrmak öçürilen."
+
+#: apt-private/private-install.cc
+msgid ""
+"Essential packages were removed and -y was used without --allow-remove-"
+"essential."
+msgstr "Möhüm paketler aýryldy we -y --allow-remove-essential-syz ulanyldy."
+
+#: apt-private/private-install.cc
+msgid "Packages were downgraded and -y was used without --allow-downgrades."
+msgstr "Paketler peseldildi we -y --allow-downgrades-syz ulanyldy."
+
+#: apt-private/private-install.cc
+msgid ""
+"Held packages were changed and -y was used without --allow-change-held-"
+"packages."
+msgstr ""
+"Saklanýan paketler üýtgedildi we -y --allow-change-held-packages-syz "
+"ulanyldy."
+
+#: apt-private/private-install.cc
+msgid "Internal error, Ordering didn't finish"
+msgstr "Içki ýalňyşlyk, tertiplemek gutarmady"
+
+#: apt-private/private-install.cc
+msgid "How odd... The sizes didn't match, email apt@packages.debian.org"
+msgstr ""
+"Geň... Ölçegler gabat gelmedi, apt@packages.debian.org salgysyna ýazyň"
+
+#: apt-private/private-install.cc
+#, c-format
+msgid "  Download size: %sB / %sB\n"
+msgstr "  Ýükleme ölçegi: %sB / %sB\n"
+
+#. TRANSLATOR: The required space between number and unit is already included
+#. in the replacement strings, so %sB will be correctly translate in e.g. 1,5
+#. MB
+#: apt-private/private-install.cc
+#, c-format
+msgid "Need to get %sB/%sB of archives.\n"
+msgstr "%sB/%sB arhiw almaly.\n"
+
+#: apt-private/private-install.cc
+#, c-format
+msgid "  Download size: %sB\n"
+msgstr "  Ýükleme ölçegi: %sB\n"
+
+#. TRANSLATOR: The required space between number and unit is already included
+#. in the replacement string, so %sB will be correctly translate in e.g. 1,5
+#. MB
+#: apt-private/private-install.cc
+#, c-format
+msgid "Need to get %sB of archives.\n"
+msgstr "%sB arhiw almaly.\n"
+
+#: apt-private/private-install.cc
+#, c-format
+msgid "After this operation, %sB of additional disk space will be used.\n"
+msgstr "Bu amaldan soň goşmaça %sB disk ýeri ulanylar.\n"
+
+#. TRANSLATOR: The required space between number and unit is already included
+#. in the replacement string, so %sB will be correctly translate in e.g. 1,5
+#. MB
+#: apt-private/private-install.cc
+#, c-format
+msgid "Space needed: %sB / %sB available\n"
+msgstr "Gerekli ýer: %sB / %sB bar\n"
+
+#. TRANSLATOR: The required space between number and unit is already included
+#. in the replacement string, so %sB will be correctly translate in e.g. 1,5
+#. MB
+#: apt-private/private-install.cc
+#, c-format
+msgid "More space needed than available: %sB > %sB, installation may fail"
+msgstr "Bardan köp ýer gerek: %sB > %sB, gurnama şowsuz bolup biler"
+
+#. TRANSLATOR: The required space between number and unit is already included
+#. in the replacement string, so %sB will be correctly translate in e.g. 1,5
+#. MB -
+#. The first %s is the location of the boot directory (determined from
+#. Dir::Boot),
+#. and it tells the space being needed there.
+#. (We have two spaces to align with parent "space needed:"for /boot)
+#: apt-private/private-install.cc
+#, c-format
+msgid "in %s:  %sB / %sB available\n"
+msgstr "%s-da:  %sB / %sB bar\n"
+
+#. TRANSLATOR: The required space between number and unit is already included
+#. in the replacement string, so %sB will be correctly translate in e.g. 1,5
+#. MB
+#. The first %s is the location of the boot directory (determined from
+#. Dir::Boot)
+#: apt-private/private-install.cc
+#, c-format
+msgid ""
+"More space needed in %s than available: %sB > %sB, installation may fail"
+msgstr "%s-da bardan köp ýer gerek: %sB > %sB, gurnama şowsuz bolup biler"
+
+#: apt-private/private-install.cc
+#, c-format
+msgid "Space needed: %sB\n"
+msgstr "Gerekli ýer: %sB\n"
+
+#: apt-private/private-install.cc
+#, c-format
+msgid "  Freed space: %sB\n"
+msgstr "  Boşadylan ýer: %sB\n"
+
+#. TRANSLATOR: The required space between number and unit is already included
+#. in the replacement string, so %sB will be correctly translate in e.g. 1,5
+#. MB
+#: apt-private/private-install.cc
+#, c-format
+msgid "After this operation, %sB disk space will be freed.\n"
+msgstr "Bu amaldan soň %sB disk ýeri boşadylar.\n"
+
+#: apt-private/private-install.cc
+msgid "Trivial Only specified but this is not a trivial operation."
+msgstr "Diňe Trivial görkezildi, ýöne bu ýönekeý amal däl."
+
+#: apt-private/private-install.cc
+msgid ""
+"Removing essential system-critical packages is not permitted. This might "
+"break the system."
+msgstr ""
+"Ulgam üçin durmuşy möhüm paketleri aýyrmaga rugsat ýok. Bu ulgamy bozup "
+"biler."
+
+#: apt-private/private-install.cc
+msgid "Continue anyway?"
+msgstr "Şonda-da dowam edilsinmi?"
+
+#: apt-private/private-install.cc
+msgid "Continue?"
+msgstr "Dowam edilsinmi?"
+
+#: apt-private/private-install.cc cmdline/apt-mark.cc
+msgid "Do you want to continue?"
+msgstr "Dowam etmek isleýärsiňizmi?"
+
+#: apt-private/private-install.cc
+msgid "Abort."
+msgstr "Bes edildi."
+
+#: apt-private/private-install.cc
+msgid "Some files failed to download"
+msgstr "Käbir faýllary ýükläp bolmady"
+
+#: apt-private/private-install.cc apt-private/private-source.cc
+msgid "Download complete and in download only mode"
+msgstr "Ýüklemek tamamlandy, diňe ýükleme tertibinde"
+
+#: apt-private/private-install.cc
+msgid "--fix-missing and media swapping is not currently supported"
+msgstr "--fix-missing we disk çalyşmak häzirlikçe goldanmaýar"
+
+#: apt-private/private-install.cc
+msgid "Unable to correct missing packages."
+msgstr "Ýetmeýän paketleri düzedip bolmady."
+
+#: apt-private/private-install.cc
+msgid "Aborting install."
+msgstr "Gurnama bes edilýär."
+
+#: apt-private/private-install.cc
+msgid ""
+"The following package disappeared from your system as\n"
+"all files have been overwritten by other packages:"
+msgid_plural ""
+"The following packages disappeared from your system as\n"
+"all files have been overwritten by other packages:"
+msgstr[0] ""
+"Şu paketler ulgamyňyzdan ýitdi, sebäbi\n"
+"olaryň ähli faýllary başga paketler tarapyndan täzeden ýazyldy:"
+
+#: apt-private/private-install.cc
+msgid "Note: This is done automatically and on purpose by dpkg."
+msgstr "Bellik: Muny dpkg awtomatik we bilkastlaýyn edýär."
+
+#: apt-private/private-install.cc
+msgid "We are not supposed to delete stuff, can't start AutoRemover"
+msgstr "Biz zatlary pozmaly däl, AutoRemover işledip bolmaýar"
+
+#: apt-private/private-install.cc
+msgid ""
+"Hmm, seems like the AutoRemover destroyed something which really\n"
+"shouldn't happen. Please file a bug report against apt."
+msgstr ""
+"Hmm, AutoRemover hakykatdanam bolmaly däl bir\n"
+"zady bozan ýaly. apt boýunça ýalňyşlyk hasabatyny iberiň."
+
+#: apt-private/private-install.cc
+msgid "Internal Error, AutoRemover broke stuff"
+msgstr "Içki ýalňyşlyk, AutoRemover zatlary bozdy"
+
+#: apt-private/private-install.cc
+#, c-format
+msgid "Use '%s' to remove it."
+msgid_plural "Use '%s' to remove them."
+msgstr[0] "Olary aýyrmak üçin '%s' ulanyň."
+
+#: apt-private/private-install.cc
+msgid ""
+"The following package was automatically installed and is no longer required:"
+msgid_plural ""
+"The following packages were automatically installed and are no longer "
+"required:"
+msgstr[0] "Şu paketler awtomatik gurnalan we indi gerek däl:"
+
+#: apt-private/private-install.cc
+#, c-format
+msgid "%lu package was automatically installed and is no longer required.\n"
+msgid_plural ""
+"%lu packages were automatically installed and are no longer required.\n"
+msgstr[0] "%lu paket awtomatik gurnalan we indi gerek däl.\n"
+
+#: apt-private/private-install.cc
+msgid "Result calculated by the 3.0 solver."
+msgstr "Netije 3.0 çözüji tarapyndan hasaplandy."
+
+#: apt-private/private-install.cc
+msgid "Suggested packages:"
+msgstr "Teklip edilýän paketler:"
+
+#: apt-private/private-install.cc
+msgid "Recommended packages:"
+msgstr "Maslahat berilýän paketler:"
+
+#: apt-private/private-install.cc
+msgid "The following additional packages will be installed:"
+msgstr "Şu goşmaça paketler gurnalar:"
+
+#: apt-private/private-install.cc
+#, c-format
+msgid "Skipping %s, it is already installed and upgrade is not set.\n"
+msgstr "%s geçilýär, ol eýýäm gurnalan we täzelemek bellenmedik.\n"
+
+#: apt-private/private-install.cc
+#, c-format
+msgid "Skipping %s, it is not installed and only upgrades are requested.\n"
+msgstr "%s geçilýär, ol gurnalmadyk we diňe täzelemeler soralýar.\n"
+
+#: apt-private/private-install.cc
+#, c-format
+msgid "Reinstallation of %s is not possible, it cannot be downloaded.\n"
+msgstr "%s täzeden gurnap bolmaýar, ony ýükläp bolmaýar.\n"
+
+#. TRANSLATORS: First string is package name, second is version
+#: apt-private/private-install.cc
+#, c-format
+msgid "%s is already the newest version (%s).\n"
+msgstr "%s eýýäm iň täze wersiýada (%s).\n"
+
+#: apt-private/private-install.cc cmdline/apt-get.cc cmdline/apt-mark.cc
+#, c-format
+msgid "%s set to manually installed.\n"
+msgstr "%s el bilen gurnalan diýip bellendi.\n"
+
+#: apt-private/private-install.cc
+#, c-format
+msgid "Selected version '%s' (%s) for '%s'\n"
+msgstr "'%3$s' üçin '%1$s' (%2$s) wersiýasy saýlandy\n"
+
+#: apt-private/private-install.cc
+#, c-format
+msgid "Selected version '%s' (%s) for '%s' because of '%s'\n"
+msgstr "'%4$s' sebäpli '%3$s' üçin '%1$s' (%2$s) wersiýasy saýlandy\n"
+
+#: apt-private/private-list.cc
+msgid "Listing"
+msgstr "Sanaw düzülýär"
+
+#: apt-private/private-list.cc
+#, c-format
+msgid "There is %i additional version. Please use the '-a' switch to see it"
+msgid_plural ""
+"There are %i additional versions. Please use the '-a' switch to see them."
+msgstr[0] "Ýene %i wersiýa bar. Olary görmek üçin '-a' açaryny ulanyň."
+
+#. TRANSLATORS: placeholder is a binary name like apt or apt-get
+#: apt-private/private-main.cc
+#, c-format
+msgid ""
+"NOTE: This is only a simulation!\n"
+"      %s needs root privileges for real execution.\n"
+"      Keep also in mind that locking is deactivated,\n"
+"      so don't depend on the relevance to the real current situation!\n"
+msgstr ""
+"BELLIK: Bu diňe simulýasiýa!\n"
+"      Hakyky ýerine ýetirmek üçin %s-a root hukuklary gerek.\n"
+"      Şuny-da ýatda saklaň, gulplamak öçürilen,\n"
+"      şonuň üçin muňa hakyky häzirki ýagdaý hökmünde bil baglamaň!\n"
+
+#: apt-private/private-output.cc apt-private/private-show.cc
+msgid "unknown"
+msgstr "näbelli"
+
+#: apt-private/private-output.cc
+#, c-format
+msgid "[installed,upgradable to: %s]"
+msgstr "[gurnalan, täzeläp bolýar: %s]"
+
+#: apt-private/private-output.cc
+msgid "[installed,local]"
+msgstr "[gurnalan, ýerli]"
+
+#: apt-private/private-output.cc
+msgid "[installed,auto-removable]"
+msgstr "[gurnalan, awto-aýrylýan]"
+
+#: apt-private/private-output.cc
+msgid "[installed,automatic]"
+msgstr "[gurnalan, awtomatik]"
+
+#: apt-private/private-output.cc
+msgid "[installed]"
+msgstr "[gurnalan]"
+
+#: apt-private/private-output.cc
+#, c-format
+msgid "[upgradable from: %s]"
+msgstr "[täzeläp bolýar: %s-dan]"
+
+#: apt-private/private-output.cc
+msgid "[residual-config]"
+msgstr "[galyndy-sazlama]"
+
+#: apt-private/private-output.cc
+#, c-format
+msgid "but %s is installed"
+msgstr "ýöne %s gurnalan"
+
+#: apt-private/private-output.cc
+#, c-format
+msgid "but %s is to be installed"
+msgstr "ýöne %s gurnalmaly"
+
+#: apt-private/private-output.cc
+msgid "but it is not installable"
+msgstr "ýöne ony gurnap bolmaýar"
+
+#: apt-private/private-output.cc
+msgid "but it is a virtual package"
+msgstr "ýöne ol wirtual paket"
+
+#: apt-private/private-output.cc
+msgid "but it is not going to be installed"
+msgstr "ýöne ol gurnalmaz"
+
+#: apt-private/private-output.cc
+msgid "but it is not installed"
+msgstr "ýöne ol gurnalmadyk"
+
+#: apt-private/private-output.cc
+msgid " or"
+msgstr " ýa-da"
+
+#: apt-private/private-output.cc
+msgid "The following packages have unmet dependencies:"
+msgstr "Şu paketlerde kanagatlandyrylmadyk baglylyklar bar:"
+
+#: apt-private/private-output.cc
+msgid "Unsatisfied dependencies:"
+msgstr "Kanagatlandyrylmadyk baglylyklar:"
+
+#: apt-private/private-output.cc
+msgid "The following NEW packages will be installed:"
+msgstr "Şu TÄZE paketler gurnalar:"
+
+#: apt-private/private-output.cc
+msgid "Installing:"
+msgstr "Gurnalýar:"
+
+#: apt-private/private-output.cc
+msgid "Installing dependencies:"
+msgstr "Baglylyklar gurnalýar:"
+
+#: apt-private/private-output.cc
+msgid "REMOVING:"
+msgstr "AÝRYLÝAR:"
+
+#: apt-private/private-output.cc
+msgid "The following packages will be REMOVED:"
+msgstr "Şu paketler AÝRYLAR:"
+
+#: apt-private/private-output.cc
+msgid "The following upgrades have been deferred due to phasing:"
+msgstr "Şu täzelemeler tapgyrlaýyn çykarylyş sebäpli yza süýşürildi:"
+
+#: apt-private/private-output.cc
+msgid "Not upgrading yet due to phasing:"
+msgstr "Tapgyrlaýyn çykarylyş sebäpli heniz täzelenmeýär:"
+
+#: apt-private/private-output.cc
+msgid "Not upgrading:"
+msgstr "Täzelenmeýär:"
+
+#: apt-private/private-output.cc
+msgid "The following packages have been kept back:"
+msgstr "Şu paketler saklanyp galdy:"
+
+#: apt-private/private-output.cc
+msgid "The following packages will be upgraded:"
+msgstr "Şu paketler täzelener:"
+
+#: apt-private/private-output.cc
+msgid "Upgrading:"
+msgstr "Täzelenýär:"
+
+#: apt-private/private-output.cc
+msgid "DOWNGRADING:"
+msgstr "PESELDILÝÄR:"
+
+#: apt-private/private-output.cc
+msgid "The following packages will be DOWNGRADED:"
+msgstr "Şu paketler PESELDILER:"
+
+#: apt-private/private-output.cc
+msgid "Changing held packages:"
+msgstr "Saklanýan paketler üýtgedilýär:"
+
+#: apt-private/private-output.cc
+msgid "The following held packages will be changed:"
+msgstr "Şu saklanýan paketler üýtgediler:"
+
+#: apt-private/private-output.cc
+#, c-format
+msgid "%s (due to %s)"
+msgstr "%s (%s sebäpli)"
+
+#: apt-private/private-output.cc
+msgid ""
+"WARNING: The following essential packages will be removed.\n"
+"This should NOT be done unless you know exactly what you are doing!"
+msgstr ""
+"DUÝDURYŞ: Şu möhüm paketler aýrylar.\n"
+"Näme edýändigiňizi anyk bilmeseňiz, muny ETMELI DÄL!"
+
+#: apt-private/private-output.cc
+msgid "Summary:"
+msgstr "Jemleýji:"
+
+#: apt-private/private-output.cc
+#, c-format
+msgid "%lu upgraded, %lu newly installed, "
+msgstr "%lu täzelendi, %lu täze gurnaldy, "
+
+#: apt-private/private-output.cc
+#, c-format
+msgid "Upgrading: %lu, Installing: %lu, "
+msgstr "Täzelenýär: %lu, Gurnalýar: %lu, "
+
+#: apt-private/private-output.cc
+#, c-format
+msgid "%lu reinstalled, "
+msgstr "%lu täzeden gurnaldy, "
+
+#: apt-private/private-output.cc
+#, c-format
+msgid "Reinstalling: %lu, "
+msgstr "Täzeden gurnalýar: %lu, "
+
+#: apt-private/private-output.cc
+#, c-format
+msgid "%lu downgraded, "
+msgstr "%lu peseldildi, "
+
+#: apt-private/private-output.cc
+#, c-format
+msgid "Downgrading: %lu, "
+msgstr "Peseldilýär: %lu, "
+
+#: apt-private/private-output.cc
+#, c-format
+msgid "%lu to remove and %lu not upgraded.\n"
+msgstr "%lu aýrylar we %lu täzelenmez.\n"
+
+#: apt-private/private-output.cc
+#, c-format
+msgid "Removing: %lu, Not Upgrading: %lu\n"
+msgstr "Aýrylýar: %lu, Täzelenmeýär: %lu\n"
+
+#: apt-private/private-output.cc
+#, c-format
+msgid "%lu not fully installed or removed.\n"
+msgstr "%lu doly gurnalmadyk ýa-da aýrylmadyk.\n"
+
+#. TRANSLATOR: Yes/No question help-text: defaulting to Y[es]
+#. e.g. "Do you want to continue? [Y/n] "
+#. The user has to answer with an input matching the
+#. YESEXPR/NOEXPR defined in your l10n.
+#: apt-private/private-output.cc
+msgid "[Y/n]"
+msgstr "[H/ý]"
+
+#. TRANSLATOR: Yes/No question help-text: defaulting to N[o]
+#. e.g. "Should this file be removed? [y/N] "
+#. The user has to answer with an input matching the
+#. YESEXPR/NOEXPR defined in your l10n.
+#: apt-private/private-output.cc
+msgid "[y/N]"
+msgstr "[h/Ý]"
+
+#. TRANSLATOR: "Yes" answer printed for a yes/no question if --assume-yes is
+#. set
+#: apt-private/private-output.cc
+msgid "Y"
+msgstr "H"
+
+#. TRANSLATOR: "No" answer printed for a yes/no question if --assume-no is set
+#: apt-private/private-output.cc apt-private/private-sources.cc
+msgid "N"
+msgstr "Ý"
+
+#: apt-private/private-search.cc
+msgid "You must give at least one search pattern"
+msgstr "Iň bolmanda bir gözleg nusgasyny bermeli"
+
+#: apt-private/private-search.cc
+msgid "Full Text Search"
+msgstr "Doly tekst gözlegi"
+
+#: apt-private/private-show.cc
+#, c-format
+msgid "There is %i additional record. Please use the '-a' switch to see it"
+msgid_plural ""
+"There are %i additional records. Please use the '-a' switch to see them."
+msgstr[0] "Ýene %i ýazgy bar. Olary görmek üçin '-a' açaryny ulanyň."
+
+#: apt-private/private-show.cc
+msgid "not a real package (virtual)"
+msgstr "hakyky paket däl (wirtual)"
+
+#: apt-private/private-show.cc
+msgid "Package files:"
+msgstr "Paket faýllary:"
+
+#: apt-private/private-show.cc
+msgid "Cache is out of sync, can't x-ref a package file"
+msgstr "Keş sinhron däl, paket faýlyna salgylanyp bolmaýar"
+
+#. Show any packages have explicit pins
+#: apt-private/private-show.cc
+msgid "Pinned packages:"
+msgstr "Berkidilen paketler:"
+
+#. Print the package name and the version we are forcing to
+#: apt-private/private-show.cc
+#, c-format
+msgid "%s -> %s with priority %d\n"
+msgstr "%s -> %s, ileri tutulyş %d\n"
+
+#: apt-private/private-show.cc
+msgid "  Installed: "
+msgstr "  Gurnalan: "
+
+#: apt-private/private-show.cc
+msgid "  Candidate: "
+msgstr "  Dalaşgär: "
+
+#: apt-private/private-show.cc
+msgid "(none)"
+msgstr "(ýok)"
+
+#. Show the priority tables
+#: apt-private/private-show.cc
+msgid "  Version table:"
+msgstr "  Wersiýalar tablisasy:"
+
+#: apt-private/private-show.cc
+msgid "phased"
+msgstr "tapgyrlaýyn"
+
+#: apt-private/private-source.cc
+#, c-format
+msgid "Can not find a package for architecture '%s'"
+msgstr "'%s' arhitekturasy üçin paket tapylmady"
+
+#: apt-private/private-source.cc
+#, c-format
+msgid "Can not find a package '%s' with version '%s'"
+msgstr "'%2$s' wersiýaly '%1$s' paketi tapylmady"
+
+#: apt-private/private-source.cc
+#, c-format
+msgid "Can not find a package '%s' with release '%s'"
+msgstr "'%2$s' çykyşly '%1$s' paketi tapylmady"
+
+#: apt-private/private-source.cc
+#, c-format
+msgid "Picking '%s' as source package instead of '%s'\n"
+msgstr "'%2$s' ýerine çeşme paketi hökmünde '%1$s' saýlanýar\n"
+
+#: apt-private/private-source.cc
+#, c-format
+msgid "Can not find version '%s' of package '%s'"
+msgstr "'%2$s' paketiniň '%1$s' wersiýasy tapylmady"
+
+#: apt-private/private-source.cc
+msgid "Must specify at least one package to fetch source for"
+msgstr "Çeşmesini almak üçin iň bolmanda bir paket görkezmeli"
+
+#: apt-private/private-source.cc
+#, c-format
+msgid "Unable to find a source package for %s"
+msgstr "%s üçin çeşme paketi tapylmady"
+
+#: apt-private/private-source.cc
+#, c-format
+msgid ""
+"NOTICE: '%s' packaging is maintained in the '%s' version control system at:\n"
+"%s\n"
+msgstr ""
+"ÜNS BERIŇ: '%s' paketlemesi '%s' wersiýa dolandyryş ulgamynda şu salgyda alnyp barylýar:\n"
+"%s\n"
+
+#: apt-private/private-source.cc
+#, c-format
+msgid ""
+"Please use:\n"
+"%s\n"
+"to retrieve the latest (possibly unreleased) updates to the package.\n"
+msgstr ""
+"Paketiň iň soňky (belki çykarylmadyk) täzelenmelerini almak üçin\n"
+"%s\n"
+"buýrugyny ulanyň.\n"
+
+#: apt-private/private-source.cc
+#, c-format
+msgid "Skipping already downloaded file '%s'\n"
+msgstr "Eýýäm ýüklenen '%s' faýly geçilýär\n"
+
+#. TRANSLATOR: The required space between number and unit is already included
+#. in the replacement strings, so %sB will be correctly translate in e.g. 1,5
+#. MB
+#: apt-private/private-source.cc
+#, c-format
+msgid "Need to get %sB/%sB of source archives.\n"
+msgstr "%sB/%sB çeşme arhiwlerini almaly.\n"
+
+#. TRANSLATOR: The required space between number and unit is already included
+#. in the replacement string, so %sB will be correctly translate in e.g. 1,5
+#. MB
+#: apt-private/private-source.cc
+#, c-format
+msgid "Need to get %sB of source archives.\n"
+msgstr "%sB çeşme arhiwlerini almaly.\n"
+
+#: apt-private/private-source.cc
+#, c-format
+msgid "Fetch source %s\n"
+msgstr "%s çeşmesini almak\n"
+
+#: apt-private/private-source.cc
+msgid "Failed to fetch some archives."
+msgstr "Käbir arhiwleri alyp bolmady."
+
+#: apt-private/private-source.cc
+#, c-format
+msgid "Skipping unpack of already unpacked source in %s\n"
+msgstr "%s-daky eýýäm açylan çeşmäni açmak geçilýär\n"
+
+#: apt-private/private-source.cc
+#, c-format
+msgid "Unpack command '%s' failed.\n"
+msgstr "'%s' açmak buýrugy şowsuz boldy.\n"
+
+#: apt-private/private-source.cc
+msgid "Check if the 'dpkg-dev' package is installed.\n"
+msgstr "'dpkg-dev' paketiniň gurnalandygyny barlaň.\n"
+
+#: apt-private/private-source.cc
+#, c-format
+msgid "Build command '%s' failed.\n"
+msgstr "'%s' gurmak buýrugy şowsuz boldy.\n"
+
+#: apt-private/private-source.cc
+#, c-format
+msgid "Unable to get build-dependency information for %s"
+msgstr "%s üçin gurluş baglylygy maglumatyny alyp bolmady"
+
+#: apt-private/private-source.cc
+#, c-format
+msgid "%s has no build depends.\n"
+msgstr "%s paketiniň gurluş baglylyklary ýok.\n"
+
+#: apt-private/private-source.cc
+#, c-format
+msgid ""
+"No architecture information available for %s. See apt.conf(5) "
+"APT::Architectures for setup"
+msgstr ""
+"%s üçin arhitektura maglumaty ýok. Sazlamak üçin apt.conf(5)-daky "
+"APT::Architectures serediň"
+
+#: apt-private/private-source.cc
+msgid "Must specify at least one package to check builddeps for"
+msgstr "Gurluş baglylyklaryny barlamak üçin iň bolmanda bir paket görkezmeli"
+
+#: apt-private/private-source.cc
+#, c-format
+msgid ""
+"Invalid operator '%c' at offset %d, did you mean '%c%c' or '%c='? - in: %s"
+msgstr ""
+"%2$d orunda nädogry '%1$c' operatory, '%3$c%4$c' ýa-da '%5$c=' "
+"diýmekçimidiňiz? - içinde: %6$s"
+
+#: apt-private/private-source.cc
+#, c-format
+msgid "Note, using directory '%s' to get the build dependencies\n"
+msgstr "Bellik, gurluş baglylyklaryny almak üçin '%s' bukjasy ulanylýar\n"
+
+#: apt-private/private-source.cc
+#, c-format
+msgid "Note, using file '%s' to get the build dependencies\n"
+msgstr "Bellik, gurluş baglylyklaryny almak üçin '%s' faýly ulanylýar\n"
+
+#: apt-private/private-source.cc
+msgid "Failed to process build dependencies"
+msgstr "Gurluş baglylyklaryny işläp bolmady"
+
+#: apt-private/private-sources.cc
+#, c-format
+msgid "Failed to parse %s. Edit again? "
+msgstr "%s derňäp bolmady. Täzeden düzedilsinmi? "
+
+#: apt-private/private-sources.cc
+#, c-format
+msgid "Your '%s' file changed, please run 'apt-get update'.\n"
+msgstr "'%s' faýlyňyz üýtgedi, 'apt-get update' işlediň.\n"
+
+#: apt-private/private-sources.cc
+#, c-format
+msgid "Rewrite %zu sources?"
+msgstr "%zu çeşme täzeden ýazylsynmy?"
+
+#: apt-private/private-unmet.cc
+#, c-format
+msgid "Package %s version %s has an unmet dep:\n"
+msgstr "%s paketiniň %s wersiýasynda kanagatlandyrylmadyk baglylyk bar:\n"
+
+#: apt-private/private-update.cc
+msgid "The update command takes no arguments"
+msgstr "update buýrugy argument kabul etmeýär"
+
+#. TRANSLATOR: the first two are manpage references, the last the URI from a
+#. sources.list
+#: apt-private/private-update.cc
+#, c-format
+msgid ""
+"Usage of %s should be preferred over embedding login information directly in"
+" the %s entry for '%s'"
+msgstr ""
+"'%3$s' üçin %2$s ýazgysyna giriş maglumatlaryny göni ýerleşdirmekden %1$s "
+"ulanmak gowy"
+
+#. TRANSLATOR: the first is manpage reference, the last the URI from a
+#. sources.list
+#: apt-private/private-update.cc
+#, c-format
+msgid "The %s entry for '%s' should be upgraded to deb822 .sources"
+msgstr "'%2$s' üçin %1$s ýazgysyny deb822 .sources görnüşine täzelemeli"
+
+#. TRANSLATOR: the first is manpage reference, the last the URI from a
+#. sources.list
+#: apt-private/private-update.cc
+#, c-format
+msgid "Missing Signed-By in the %s entry for '%s'"
+msgstr "'%2$s' üçin %1$s ýazgysynda Signed-By ýok"
+
+#: apt-private/private-update.cc
+msgid ""
+"Consider migrating all sources.list(5) entries to the deb822 .sources format"
+msgstr ""
+"Ähli sources.list(5) ýazgylaryny deb822 .sources formatyna geçirmegi göz "
+"öňünde tutuň"
+
+#: apt-private/private-update.cc
+msgid ""
+"The deb822 .sources format supports both embedded as well as external "
+"OpenPGP keys"
+msgstr ""
+"deb822 .sources formaty hem içki, hem daşky OpenPGP açarlaryny goldaýar"
+
+#: apt-private/private-update.cc
+msgid ""
+"See apt-secure(8) for best practices in configuring repository signing."
+msgstr "Ammar goluny sazlamagyň iň gowy usullary üçin apt-secure(8) serediň."
+
+#: apt-private/private-update.cc
+msgid "Some sources can be modernized. Run 'apt modernize-sources' to do so."
+msgstr ""
+"Käbir çeşmeleri döwrebaplaşdyryp bolýar. Munuň üçin 'apt modernize-sources' "
+"işlediň."
+
+#: apt-private/private-update.cc
+#, c-format
+msgid "%i package can be upgraded. Run 'apt list --upgradable' to see it.\n"
+msgid_plural ""
+"%i packages can be upgraded. Run 'apt list --upgradable' to see them.\n"
+msgstr[0] ""
+"%i paketi täzeläp bolýar. Olary görmek üçin 'apt list --upgradable' "
+"işlediň.\n"
+
+#: apt-private/private-update.cc
+msgid "All packages are up to date."
+msgstr "Ähli paketler täze."
+
+#: cmdline/apt-cache.cc cmdline/apt-mark.cc
+#, c-format
+msgid "%s does not take any arguments"
+msgstr "%s hiç hili argument kabul etmeýär"
+
+#: cmdline/apt-cache.cc
+msgid "Total package names: "
+msgstr "Jemi paket atlary: "
+
+#: cmdline/apt-cache.cc
+msgid "Total package structures: "
+msgstr "Jemi paket gurluşlary: "
+
+#: cmdline/apt-cache.cc
+msgid "  Normal packages: "
+msgstr "  Adaty paketler: "
+
+#: cmdline/apt-cache.cc
+msgid "  Pure virtual packages: "
+msgstr "  Arassa wirtual paketler: "
+
+#: cmdline/apt-cache.cc
+msgid "  Single virtual packages: "
+msgstr "  Ýeke wirtual paketler: "
+
+#: cmdline/apt-cache.cc
+msgid "  Mixed virtual packages: "
+msgstr "  Garyşyk wirtual paketler: "
+
+#: cmdline/apt-cache.cc
+msgid "  Missing: "
+msgstr "  Ýok: "
+
+#: cmdline/apt-cache.cc
+msgid "Total distinct source versions: "
+msgstr "Jemi aýratyn çeşme wersiýalary: "
+
+#: cmdline/apt-cache.cc
+msgid "Total distinct versions: "
+msgstr "Jemi aýratyn wersiýalar: "
+
+#: cmdline/apt-cache.cc
+msgid "Total distinct descriptions: "
+msgstr "Jemi aýratyn düşündirişler: "
+
+#: cmdline/apt-cache.cc
+msgid "Total dependencies: "
+msgstr "Jemi baglylyklar: "
+
+#: cmdline/apt-cache.cc
+msgid "Total ver/file relations: "
+msgstr "Jemi wersiýa/faýl baglanyşyklary: "
+
+#: cmdline/apt-cache.cc
+msgid "Total Desc/File relations: "
+msgstr "Jemi düşündiriş/faýl baglanyşyklary: "
+
+#: cmdline/apt-cache.cc
+msgid "Total Provides mappings: "
+msgstr "Jemi Provides gabatlaşmalary: "
+
+#: cmdline/apt-cache.cc
+msgid "Total globbed strings: "
+msgstr "Jemi glob setirleri: "
+
+#: cmdline/apt-cache.cc
+msgid "Total slack space: "
+msgstr "Jemi boş ýer: "
+
+#: cmdline/apt-cache.cc
+msgid "Total space accounted for: "
+msgstr "Jemi hasaba alnan ýer: "
+
+#: cmdline/apt-cache.cc
+msgid "This command is deprecated. Please use 'apt-mark showauto' instead."
+msgstr "Bu buýruk könelen. Ýerine 'apt-mark showauto' ulanyň."
+
+#: cmdline/apt-cache.cc
+msgid ""
+"Usage: apt-cache [options] command\n"
+"       apt-cache [options] show pkg1 [pkg2 ...]\n"
+"\n"
+"apt-cache queries and displays available information about installed\n"
+"and installable packages. It works exclusively on the data acquired\n"
+"into the local cache via the 'update' command of e.g. apt-get. The\n"
+"displayed information may therefore be outdated if the last update was\n"
+"too long ago, but in exchange apt-cache works independently of the\n"
+"availability of the configured sources (e.g. offline).\n"
+msgstr ""
+"Ulanylyşy: apt-cache [options] command\n"
+"       apt-cache [options] show pkg1 [pkg2 ...]\n"
+"\n"
+"apt-cache gurnalan we gurnap bolýan paketler barada maglumatlary\n"
+"sorag edýär we görkezýär. Ol diňe meselem apt-get-iň 'update'\n"
+"buýrugy arkaly ýerli keşe alnan maglumatlar bilen işleýär. Şonuň üçin\n"
+"soňky täzeleme köp wagt öň bolan bolsa, görkezilýän maglumat könelen\n"
+"bolup biler, ýöne munuň deregine apt-cache sazlanan çeşmeleriň\n"
+"elýeterliliginden garaşsyz işleýär (meselem, oflaýn).\n"
+
+#: cmdline/apt-cache.cc
+msgid "Show source records"
+msgstr "Çeşme ýazgylaryny görkezmek"
+
+#: cmdline/apt-cache.cc
+msgid "Search the package list for a regex pattern"
+msgstr "Paket sanawyndan regex nusgasy boýunça gözlemek"
+
+#: cmdline/apt-cache.cc
+msgid "Show raw dependency information for a package"
+msgstr "Paket üçin çig baglylyk maglumatyny görkezmek"
+
+#: cmdline/apt-cache.cc
+msgid "Show reverse dependency information for a package"
+msgstr "Paket üçin ters baglylyk maglumatyny görkezmek"
+
+#: cmdline/apt-cache.cc
+msgid "Show a readable record for the package"
+msgstr "Paket üçin okalýan ýazgyny görkezmek"
+
+#: cmdline/apt-cache.cc
+msgid "List the names of all packages in the system"
+msgstr "Ulgamdaky ähli paketleriň atlaryny sanamak"
+
+#: cmdline/apt-cache.cc
+msgid "Show policy settings"
+msgstr "Syýasat sazlamalaryny görkezmek"
+
+#: cmdline/apt-cdrom.cc
+msgid "Please provide a name for this Disc, such as 'Debian 5.0.3 Disk 1'"
+msgstr "Bu Disk üçin at beriň, meselem 'Debian 5.0.3 Disk 1'"
+
+#: cmdline/apt-cdrom.cc
+msgid "Please insert a Disc in the drive and press [Enter]"
+msgstr "Sürüjä disk salyň we [Enter] basyň"
+
+#: cmdline/apt-cdrom.cc
+#, c-format
+msgid "Failed to mount '%s' to '%s'"
+msgstr "'%s' '%s'-a birikdirip bolmady"
+
+#: cmdline/apt-cdrom.cc
+msgid ""
+"No CD-ROM could be auto-detected or found using the default mount point.\n"
+"You may try the --cdrom option to set the CD-ROM mount point.\n"
+"See 'man apt-cdrom' for more information about the CD-ROM auto-detection and mount point."
+msgstr ""
+"Hiç hili CD-ROM awtomatik kesgitlenmedi ýa-da deslapky birikdiriş nokadynda tapylmady.\n"
+"CD-ROM birikdiriş nokadyny bellemek üçin --cdrom opsiýasyny synap görüp bilersiňiz.\n"
+"CD-ROM-y awtomatik kesgitlemek we birikdiriş nokady barada has köp maglumat üçin 'man apt-cdrom' serediň."
+
+#: cmdline/apt-cdrom.cc
+msgid "Repeat this process for the rest of the CDs in your set."
+msgstr "Bu işi toplumyňyzdaky galan CD-ler üçin gaýtalaň."
+
+#: cmdline/apt-cdrom.cc
+msgid ""
+"Usage: apt-cdrom [options] command\n"
+"\n"
+"apt-cdrom is used to add CDROM's, USB flashdrives and other removable\n"
+"media types as package sources to APT. The mount point and device\n"
+"information is taken from apt.conf(5), udev(7) and fstab(5).\n"
+msgstr ""
+"Ulanylyşy: apt-cdrom [options] command\n"
+"\n"
+"apt-cdrom CDROM, USB fleşkalary we beýleki aýrylýan\n"
+"göteriji görnüşlerini APT üçin paket çeşmeleri hökmünde goşmak üçin ulanylýar.\n"
+"Birikdiriş nokady we enjam maglumaty apt.conf(5), udev(7) we fstab(5)-den alynýar.\n"
+
+#: cmdline/apt-config.cc
+msgid "Arguments not in pairs"
+msgstr "Argumentler jübüt däl"
+
+#: cmdline/apt-config.cc
+msgid ""
+"Usage: apt-config [options] command\n"
+"\n"
+"apt-config is an interface to the configuration settings used by\n"
+"all APT tools, mainly intended for debugging and shell scripting.\n"
+msgstr ""
+"Ulanylyşy: apt-config [options] command\n"
+"\n"
+"apt-config ähli APT gurallarynyň ulanýan sazlamalarynyň interfeýsi bolup,\n"
+"esasan näsazlyklary düzetmek we shell skriptleri üçin niýetlenendir.\n"
+
+#: cmdline/apt-config.cc
+msgid "get configuration values via shell evaluation"
+msgstr "sazlama bahalaryny shell arkaly almak"
+
+#: cmdline/apt-config.cc
+msgid "show the active configuration setting"
+msgstr "işjeň sazlamany görkezmek"
+
+#: cmdline/apt-dump-solver.cc
+msgid ""
+"Usage: apt-dump-solver\n"
+"\n"
+"apt-dump-solver is an interface to store an EDSP scenario in\n"
+"a file and optionally forwards it to another solver.\n"
+msgstr ""
+"Ulanylyşy: apt-dump-solver\n"
+"\n"
+"apt-dump-solver EDSP ssenariýasyny faýla saklamak we ony islege görä\n"
+"başga çözüjä geçirmek üçin interfeýs.\n"
+
+#: cmdline/apt-extracttemplates.cc
+msgid ""
+"Usage: apt-extracttemplates file1 [file2 ...]\n"
+"\n"
+"apt-extracttemplates is used to extract config and template files\n"
+"from debian packages. It is used mainly by debconf(1) to prompt for\n"
+"configuration questions before installation of packages.\n"
+msgstr ""
+"Ulanylyşy: apt-extracttemplates file1 [file2 ...]\n"
+"\n"
+"apt-extracttemplates debian paketlerinden sazlama we şablon faýllaryny\n"
+"çykarmak üçin ulanylýar. Ol esasan debconf(1) tarapyndan paketler\n"
+"gurnalmazdan öň sazlama soraglaryny bermek üçin ulanylýar.\n"
+
+#: cmdline/apt-extracttemplates.cc
+msgid "Cannot get debconf version. Is debconf installed?"
+msgstr "debconf wersiýasyny alyp bolmady. debconf gurnalanmy?"
+
+#: cmdline/apt-get.cc
+#, c-format
+msgid "Couldn't find package %s"
+msgstr "%s paketi tapylmady"
+
+#: cmdline/apt-get.cc cmdline/apt-mark.cc
+#, c-format
+msgid "%s set to automatically installed.\n"
+msgstr "%s awtomatik gurnalan diýip bellendi.\n"
+
+#: cmdline/apt-get.cc cmdline/apt-mark.cc
+msgid ""
+"This command is deprecated. Please use 'apt-mark auto' and 'apt-mark manual'"
+" instead."
+msgstr ""
+"Bu buýruk könelen. Ýerine 'apt-mark auto' we 'apt-mark manual' ulanyň."
+
+#: cmdline/apt-get.cc
+msgid "Internal error, problem resolver broke stuff"
+msgstr "Içki ýalňyşlyk, mesele çözüji zatlary bozdy"
+
+#: cmdline/apt-get.cc
+msgid "Supported modules:"
+msgstr "Goldanylýan modullar:"
+
+#: cmdline/apt-get.cc
+msgid ""
+"Usage: apt-get [options] command\n"
+"       apt-get [options] install|remove pkg1 [pkg2 ...]\n"
+"       apt-get [options] source pkg1 [pkg2 ...]\n"
+"\n"
+"apt-get is a command line interface for retrieval of packages\n"
+"and information about them from authenticated sources and\n"
+"for installation, upgrade and removal of packages together\n"
+"with their dependencies.\n"
+msgstr ""
+"Ulanylyşy: apt-get [options] command\n"
+"       apt-get [options] install|remove pkg1 [pkg2 ...]\n"
+"       apt-get [options] source pkg1 [pkg2 ...]\n"
+"\n"
+"apt-get tanalan çeşmelerden paketleri we olar barada maglumaty\n"
+"almak hem-de\n"
+"paketleri baglylyklary bilen bile gurnamak,\n"
+"täzelemek we aýyrmak üçin buýruk setiri interfeýsi.\n"
+
+#: cmdline/apt-get.cc
+msgid "Retrieve new lists of packages"
+msgstr "Täze paket sanawlaryny almak"
+
+#: cmdline/apt-get.cc
+msgid "Perform an upgrade"
+msgstr "Täzelemäni ýerine ýetirmek"
+
+#: cmdline/apt-get.cc
+msgid "Install new packages (pkg is libc6 not libc6.deb)"
+msgstr "Täze paketleri gurnamak (pkg - libc6, libc6.deb däl)"
+
+#: cmdline/apt-get.cc
+msgid "Reinstall packages (pkg is libc6 not libc6.deb)"
+msgstr "Paketleri täzeden gurnamak (pkg - libc6, libc6.deb däl)"
+
+#: cmdline/apt-get.cc
+msgid "Remove packages"
+msgstr "Paketleri aýyrmak"
+
+#: cmdline/apt-get.cc
+msgid "Remove packages and config files"
+msgstr "Paketleri we sazlama faýllaryny aýyrmak"
+
+#: cmdline/apt-get.cc
+msgid "Remove automatically all unused packages"
+msgstr "Ulanylmaýan ähli paketleri awtomatik aýyrmak"
+
+#: cmdline/apt-get.cc
+msgid "Distribution upgrade, see apt-get(8)"
+msgstr "Distribusiýany täzelemek, apt-get(8) serediň"
+
+#: cmdline/apt-get.cc
+msgid "Follow dselect selections"
+msgstr "dselect saýlawlaryna eýermek"
+
+#: cmdline/apt-get.cc
+msgid "Configure build-dependencies for source packages"
+msgstr "Çeşme paketleri üçin gurluş baglylyklaryny sazlamak"
+
+#: cmdline/apt-get.cc
+msgid "Satisfy dependency strings"
+msgstr "Baglylyk setirlerini kanagatlandyrmak"
+
+#: cmdline/apt-get.cc
+msgid "Erase downloaded archive files"
+msgstr "Ýüklenen arhiw faýllaryny pozmak"
+
+#: cmdline/apt-get.cc
+msgid "Erase old downloaded archive files"
+msgstr "Köne ýüklenen arhiw faýllaryny pozmak"
+
+#: cmdline/apt-get.cc
+msgid "Verify that there are no broken dependencies"
+msgstr "Bozuk baglylyklaryň ýokdugyny barlamak"
+
+#: cmdline/apt-get.cc
+msgid "Download source archives"
+msgstr "Çeşme arhiwlerini ýüklemek"
+
+#: cmdline/apt-get.cc
+msgid "Download the binary package into the current directory"
+msgstr "Ikilik paketi häzirki bukja ýüklemek"
+
+#: cmdline/apt-get.cc
+msgid "Download and display the changelog for the given package"
+msgstr "Berlen paketiň üýtgeşmeler žurnalyny ýüklemek we görkezmek"
+
+#: cmdline/apt-helper.cc
+msgid "Need one URL as argument"
+msgstr "Argument hökmünde bir URL gerek"
+
+#: cmdline/apt-helper.cc
+msgid "Must specify at least one pair url/filename"
+msgstr "Iň bolmanda bir url/faýl ady jübütini görkezmeli"
+
+#: cmdline/apt-helper.cc
+msgid "Download Failed"
+msgstr "Ýüklemek şowsuz boldy"
+
+#: cmdline/apt-helper.cc
+#, c-format
+msgid "GetSrvRec failed for %s"
+msgstr "%s üçin GetSrvRec şowsuz boldy"
+
+#: cmdline/apt-helper.cc
+msgid ""
+"Usage: apt-helper [options] command\n"
+"       apt-helper [options] cat-file file ...\n"
+"       apt-helper [options] download-file uri target-path\n"
+"\n"
+"apt-helper bundles a variety of commands for shell scripts to use\n"
+"e.g. the same proxy configuration or acquire system as APT would.\n"
+msgstr ""
+"Ulanylyşy: apt-helper [options] command\n"
+"       apt-helper [options] cat-file file ...\n"
+"       apt-helper [options] download-file uri target-path\n"
+"\n"
+"apt-helper shell skriptleriniň ulanmagy üçin dürli buýruklary jemleýär,\n"
+"meselem, APT-niň ulanýan proksi sazlamasy ýa-da alyş ulgamy.\n"
+
+#: cmdline/apt-helper.cc
+msgid "download the given uri to the target-path"
+msgstr "berlen uri-ni maksat-ýola ýüklemek"
+
+#: cmdline/apt-helper.cc
+msgid "lookup a SRV record (e.g. _http._tcp.ftp.debian.org)"
+msgstr "SRV ýazgysyny gözlemek (meselem, _http._tcp.ftp.debian.org)"
+
+#: cmdline/apt-helper.cc
+msgid "concatenate files, with automatic decompression"
+msgstr "faýllary awtomatik açmak bilen birleşdirmek"
+
+#: cmdline/apt-helper.cc
+msgid "hash file"
+msgstr "faýl haşy"
+
+#: cmdline/apt-helper.cc
+msgid "detect proxy using apt.conf"
+msgstr "apt.conf arkaly proksini kesgitlemek"
+
+#: cmdline/apt-helper.cc
+msgid "wait for system to be online"
+msgstr "ulgamyň onlaýn bolmagyna garaşmak"
+
+#: cmdline/apt-helper.cc
+msgid "drop privileges before running given command"
+msgstr "berlen buýrugy işletmezden öň hukuklardan ýüz öwürmek"
+
+#: cmdline/apt-helper.cc
+msgid "analyse a pattern"
+msgstr "nusgany derňemek"
+
+#: cmdline/apt-internal-planner.cc
+msgid ""
+"Usage: apt-internal-planner\n"
+"\n"
+"apt-internal-planner is an interface to use the current internal\n"
+"installation planner for the APT family like an external one,\n"
+"for debugging or the like.\n"
+msgstr ""
+"Ulanylyşy: apt-internal-planner\n"
+"\n"
+"apt-internal-planner häzirki içki gurnama meýilleşdirijisini APT\n"
+"maşgalasy üçin daşky meýilleşdiriji ýaly ulanmak üçin interfeýs,\n"
+"näsazlyklary düzetmek we şuňa meňzeşler üçin.\n"
+
+#: cmdline/apt-internal-solver.cc
+msgid ""
+"Usage: apt-internal-solver\n"
+"\n"
+"apt-internal-solver is an interface to use the current internal\n"
+"resolver for the APT family like an external one, for debugging or\n"
+"the like.\n"
+msgstr ""
+"Ulanylyşy: apt-internal-solver\n"
+"\n"
+"apt-internal-solver häzirki içki çözüjini APT maşgalasy üçin\n"
+"daşky çözüji ýaly ulanmak üçin interfeýs, näsazlyklary\n"
+"düzetmek we şuňa meňzeşler üçin.\n"
+
+#: cmdline/apt-mark.cc
+#, c-format
+msgid "%s can not be marked as it is not installed.\n"
+msgstr "%s bellenip bilinmeýär, sebäbi ol gurnalmadyk.\n"
+
+#: cmdline/apt-mark.cc
+#, c-format
+msgid "%s was already set to manually installed.\n"
+msgstr "%s eýýäm el bilen gurnalan diýip bellenen.\n"
+
+#: cmdline/apt-mark.cc
+#, c-format
+msgid "%s was already set to automatically installed.\n"
+msgstr "%s eýýäm awtomatik gurnalan diýip bellenen.\n"
+
+#: cmdline/apt-mark.cc
+msgid "No changes necessary"
+msgstr "Üýtgeşme gerek däl"
+
+#: cmdline/apt-mark.cc
+msgid "The following packages will be marked as automatically installed:"
+msgstr "Şu paketler awtomatik gurnalan diýip bellener:"
+
+#: cmdline/apt-mark.cc
+#, c-format
+msgid "%s was already set on hold.\n"
+msgstr "%s eýýäm saklanýar.\n"
+
+#: cmdline/apt-mark.cc
+#, c-format
+msgid "%s was already not on hold.\n"
+msgstr "%s eýýäm saklanmaýar.\n"
+
+#: cmdline/apt-mark.cc
+msgid "Executing dpkg failed. Are you root?"
+msgstr "dpkg işledip bolmady. Siz root-mysyňyz?"
+
+#: cmdline/apt-mark.cc
+#, c-format
+msgid "%s set on hold.\n"
+msgstr "%s saklanýan diýip bellendi.\n"
+
+#: cmdline/apt-mark.cc
+#, c-format
+msgid "Canceled hold on %s.\n"
+msgstr "%s saklamak ýatyryldy.\n"
+
+#: cmdline/apt-mark.cc
+#, c-format
+msgid "Selected %s for purge.\n"
+msgstr "%s arassalap aýyrmak üçin saýlandy.\n"
+
+#: cmdline/apt-mark.cc
+#, c-format
+msgid "Selected %s for removal.\n"
+msgstr "%s aýyrmak üçin saýlandy.\n"
+
+#: cmdline/apt-mark.cc
+#, c-format
+msgid "Selected %s for installation.\n"
+msgstr "%s gurnamak üçin saýlandy.\n"
+
+#: cmdline/apt-mark.cc
+msgid ""
+"Usage: apt-mark [options] {auto|manual} pkg1 [pkg2 ...]\n"
+"\n"
+"apt-mark is a simple command line interface for marking packages\n"
+"as manually or automatically installed. It can also be used to\n"
+"manipulate the dpkg(1) selection states of packages, and to list\n"
+"all packages with or without a certain marking.\n"
+msgstr ""
+"Ulanylyşy: apt-mark [options] {auto|manual} pkg1 [pkg2 ...]\n"
+"\n"
+"apt-mark paketleri el bilen ýa-da awtomatik gurnalan diýip bellemek\n"
+"üçin ýönekeý buýruk setiri interfeýsi. Ol şeýle hem paketleriň dpkg(1)\n"
+"saýlaw ýagdaýlaryny dolandyrmak we belli bir belligi bolan ýa-da\n"
+"bolmadyk ähli paketleri sanamak üçin ulanylyp bilner.\n"
+
+#: cmdline/apt-mark.cc
+msgid "Mark the given packages as automatically installed"
+msgstr "Berlen paketleri awtomatik gurnalan diýip bellemek"
+
+#: cmdline/apt-mark.cc
+msgid "Mark the given packages as manually installed"
+msgstr "Berlen paketleri el bilen gurnalan diýip bellemek"
+
+#: cmdline/apt-mark.cc
+msgid "Mark all dependencies of meta packages as automatically installed."
+msgstr ""
+"Meta paketleriň ähli baglylyklaryny awtomatik gurnalan diýip bellemek."
+
+#: cmdline/apt-mark.cc
+msgid "Mark a package as held back"
+msgstr "Paketi saklanýan diýip bellemek"
+
+#: cmdline/apt-mark.cc
+msgid "Unset a package set as held back"
+msgstr "Saklanýan paket belligini aýyrmak"
+
+#: cmdline/apt-mark.cc
+msgid "Print the list of automatically installed packages"
+msgstr "Awtomatik gurnalan paketleriň sanawyny çykarmak"
+
+#: cmdline/apt-mark.cc
+msgid "Print the list of manually installed packages"
+msgstr "El bilen gurnalan paketleriň sanawyny çykarmak"
+
+#: cmdline/apt-mark.cc
+msgid "Print the list of packages on hold"
+msgstr "Saklanýan paketleriň sanawyny çykarmak"
+
+#: cmdline/apt-sortpkgs.cc
+msgid "Unknown package record!"
+msgstr "Näbelli paket ýazgysy!"
+
+#: cmdline/apt-sortpkgs.cc
+msgid ""
+"Usage: apt-sortpkgs [options] file1 [file2 ...]\n"
+"\n"
+"apt-sortpkgs is a simple tool to sort package information files.\n"
+"By default it sorts by binary package information, but the -s option\n"
+"can be used to switch to source package ordering instead.\n"
+msgstr ""
+"Ulanylyşy: apt-sortpkgs [options] file1 [file2 ...]\n"
+"\n"
+"apt-sortpkgs paket maglumat faýllaryny tertiplemek üçin ýönekeý gural.\n"
+"Deslapky ýagdaýda ol ikilik paket maglumaty boýunça tertipleýär, ýöne -s\n"
+"opsiýasy bilen çeşme paketi tertibine geçip bolýar.\n"
+
+#: cmdline/apt.cc
+msgid ""
+"Usage: apt [options] command\n"
+"\n"
+"apt is a commandline package manager and provides commands for\n"
+"searching and managing as well as querying information about packages.\n"
+"It provides the same functionality as the specialized APT tools,\n"
+"like apt-get and apt-cache, but enables options more suitable for\n"
+"interactive use by default.\n"
+msgstr ""
+"Ulanylyşy: apt [options] command\n"
+"\n"
+"apt buýruk setiriniň paket dolandyryjysy bolup, paketleri gözlemek we dolandyrmak\n"
+"hem-de olar barada maglumat soramak üçin buýruklary hödürleýär.\n"
+"Ol apt-get we apt-cache ýaly ýörite APT gurallary bilen birmeňzeş\n"
+"mümkinçilikleri berýär, ýöne deslapky ýagdaýda interaktiw ulanyş üçin\n"
+"has laýyk opsiýalary işjeňleşdirýär.\n"
+
+#. query
+#: cmdline/apt.cc
+msgid "list packages based on package names"
+msgstr "paketleri atlary boýunça sanamak"
+
+#: cmdline/apt.cc
+msgid "search in package descriptions"
+msgstr "paket düşündirişlerinde gözlemek"
+
+#: cmdline/apt.cc
+msgid "show package details"
+msgstr "paket jikme-jikliklerini görkezmek"
+
+#. package stuff
+#: cmdline/apt.cc
+msgid "install packages"
+msgstr "paketleri gurnamak"
+
+#: cmdline/apt.cc
+msgid "reinstall packages"
+msgstr "paketleri täzeden gurnamak"
+
+#: cmdline/apt.cc
+msgid "remove packages"
+msgstr "paketleri aýyrmak"
+
+#: cmdline/apt.cc
+msgid "automatically remove all unused packages"
+msgstr "ulanylmaýan ähli paketleri awtomatik aýyrmak"
+
+#. system wide stuff
+#: cmdline/apt.cc
+msgid "update list of available packages"
+msgstr "bar paketleriň sanawyny täzelemek"
+
+#: cmdline/apt.cc
+msgid "upgrade the system by installing/upgrading packages"
+msgstr "paketleri gurnamak/täzelemek arkaly ulgamy täzelemek"
+
+#: cmdline/apt.cc
+msgid "upgrade the system by removing/installing/upgrading packages"
+msgstr "paketleri aýyrmak/gurnamak/täzelemek arkaly ulgamy täzelemek"
+
+#. history stuff
+#: cmdline/apt.cc
+msgid "show list of history"
+msgstr "taryh sanawyny görkezmek"
+
+#: cmdline/apt.cc
+msgid "show info on specific transactions"
+msgstr "belli tranzaksiýalar barada maglumat görkezmek"
+
+#: cmdline/apt.cc
+msgid "redo transactions"
+msgstr "tranzaksiýalary gaýtadan ýerine ýetirmek"
+
+#: cmdline/apt.cc
+msgid "undo transactions"
+msgstr "tranzaksiýalary yzyna almak"
+
+#: cmdline/apt.cc
+msgid "rollback transactions"
+msgstr "tranzaksiýalary yza gaýtarmak"
+
+#. misc
+#: cmdline/apt.cc
+msgid "edit the source information file"
+msgstr "çeşme maglumat faýlyny düzetmek"
+
+#: cmdline/apt.cc
+msgid "modernize .list files to .sources files"
+msgstr ".list faýllaryny .sources faýllaryna döwrebaplaşdyrmak"
+
+#: cmdline/apt.cc
+msgid "satisfy dependency strings"
+msgstr "baglylyk setirlerini kanagatlandyrmak"
+
+#: cmdline/apt.cc
+msgid "produce a reason trace for the current state of the package"
+msgstr "paketiň häzirki ýagdaýy üçin sebäpler yzyny çykarmak"
+
+#: dselect/install
+msgid "Bad default setting!"
+msgstr "Deslapky sazlama nädogry!"
+
+#: dselect/install dselect/update
+msgid "Press [Enter] to continue."
+msgstr "Dowam etmek üçin [Enter] basyň."
+
+#: dselect/install
+msgid "Do you want to erase any previously downloaded .deb files?"
+msgstr "Öň ýüklenen .deb faýllaryny pozmak isleýärsiňizmi?"
+
+#: dselect/install
+msgid "Some errors occurred while unpacking. Packages that were installed"
+msgstr "Açmakda käbir ýalňyşlyklar ýüze çykdy. Gurnalan paketler"
+
+#: dselect/install
+msgid "will be configured. This may result in duplicate errors"
+msgstr "sazlanar. Bu gaýtalanýan ýalňyşlyklara"
+
+#: dselect/install
+msgid "or errors caused by missing dependencies. This is OK, only the errors"
+msgstr ""
+"ýa-da ýetmeýän baglylyklaryň sebäp bolan ýalňyşlyklaryna getirip biler. Bu "
+"kadaly, diňe"
+
+#: dselect/install
+msgid ""
+"above this message are important. Please fix them and run [I]nstall again"
+msgstr ""
+"şu habardan ýokardaky ýalňyşlyklar möhüm. Olary düzediň we [I]nstall täzeden"
+" işlediň"
+
+#: dselect/update
+msgid "Merging available information"
+msgstr "Bar maglumatlar birleşdirilýär"
+
+#: ftparchive/apt-ftparchive.cc
+msgid "Package extension list is too long"
+msgstr "Paket giňeltmeleriniň sanawy gaty uzyn"
+
+#: ftparchive/apt-ftparchive.cc
+#, c-format
+msgid "Error processing directory %s"
+msgstr "%s bukjasyny işlemekde ýalňyşlyk"
+
+#: ftparchive/apt-ftparchive.cc
+msgid "Source extension list is too long"
+msgstr "Çeşme giňeltmeleriniň sanawy gaty uzyn"
+
+#: ftparchive/apt-ftparchive.cc
+msgid "Error writing header to contents file"
+msgstr "Mazmun faýlyna sözbaşy ýazmakda ýalňyşlyk"
+
+#: ftparchive/apt-ftparchive.cc
+#, c-format
+msgid "Error processing contents %s"
+msgstr "%s mazmunyny işlemekde ýalňyşlyk"
+
+#: ftparchive/apt-ftparchive.cc
+msgid ""
+"Usage: apt-ftparchive [options] command\n"
+"Commands: packages binarypath [overridefile [pathprefix]]\n"
+"          sources srcpath [overridefile [pathprefix]]\n"
+"          contents path\n"
+"          release path\n"
+"          generate config [groups]\n"
+"          clean config\n"
+"\n"
+"apt-ftparchive generates index files for Debian archives. It supports\n"
+"many styles of generation from fully automated to functional replacements\n"
+"for dpkg-scanpackages and dpkg-scansources\n"
+"\n"
+"apt-ftparchive generates Package files from a tree of .debs. The\n"
+"Package file contains the contents of all the control fields from\n"
+"each package as well as the MD5 hash and filesize. An override file\n"
+"is supported to force the value of Priority and Section.\n"
+"\n"
+"Similarly apt-ftparchive generates Sources files from a tree of .dscs.\n"
+"The --source-override option can be used to specify a src override file\n"
+"\n"
+"The 'packages' and 'sources' command should be run in the root of the\n"
+"tree. BinaryPath should point to the base of the recursive search and \n"
+"override file should contain the override flags. Pathprefix is\n"
+"appended to the filename fields if present. Example usage from the \n"
+"Debian archive:\n"
+"   apt-ftparchive packages dists/potato/main/binary-i386/ > \\\n"
+"               dists/potato/main/binary-i386/Packages\n"
+"\n"
+"Options:\n"
+"  -h    This help text\n"
+"  --md5 Control MD5 generation\n"
+"  -s=?  Source override file\n"
+"  -q    Quiet\n"
+"  -d=?  Select the optional caching database\n"
+"  --no-delink Enable delinking debug mode\n"
+"  --contents  Control contents file generation\n"
+"  -c=?  Read this configuration file\n"
+"  -o=?  Set an arbitrary configuration option"
+msgstr ""
+"Ulanylyşy: apt-ftparchive [options] command\n"
+"Buýruklar: packages binarypath [overridefile [pathprefix]]\n"
+"          sources srcpath [overridefile [pathprefix]]\n"
+"          contents path\n"
+"          release path\n"
+"          generate config [groups]\n"
+"          clean config\n"
+"\n"
+"apt-ftparchive Debian arhiwleri üçin indeks faýllaryny döredýär. Ol doly\n"
+"awtomatikden başlap dpkg-scanpackages we dpkg-scansources-yň funksional\n"
+"ornuny tutujylaryna çenli köp döretmek usullaryny goldaýar\n"
+"\n"
+"apt-ftparchive .deb-leriň agajyndan Package faýllaryny döredýär.\n"
+"Package faýlynda her paketiň ähli dolandyryş meýdançalarynyň mazmuny,\n"
+"şeýle hem MD5 haşy we faýl ölçegi bolýar. Priority we Section\n"
+"bahalaryny mejbur etmek üçin override faýly goldanylýar.\n"
+"\n"
+"Şuňa meňzeşlikde apt-ftparchive .dsc-leriň agajyndan Sources faýllaryny döredýär.\n"
+"src override faýlyny görkezmek üçin --source-override opsiýasyny ulanyp bolýar\n"
+"\n"
+"'packages' we 'sources' buýruklary agajyň kökünde işledilmeli.\n"
+"BinaryPath rekursiw gözlegiň esasyny görkezmeli, override\n"
+"faýlynda bolsa override baýdaklary bolmaly. Pathprefix, eger\n"
+"berlen bolsa, faýl ady meýdançalaryna goşulýar. Debian arhiwinden\n"
+"ulanyş mysaly:\n"
+"   apt-ftparchive packages dists/potato/main/binary-i386/ > \\\n"
+"               dists/potato/main/binary-i386/Packages\n"
+"\n"
+"Opsiýalar:\n"
+"  -h    Şu kömek teksti\n"
+"  --md5 MD5 döretmegi dolandyrmak\n"
+"  -s=?  Çeşme override faýly\n"
+"  -q    Sessiz\n"
+"  -d=?  Islege bagly keş maglumatlar bazasyny saýlamak\n"
+"  --no-delink Delinking näsazlyk tertibini işjeňleşdirmek\n"
+"  --contents  Mazmun faýlyny döretmegi dolandyrmak\n"
+"  -c=?  Şu sazlama faýlyny okamak\n"
+"  -o=?  Islendik sazlama opsiýasyny bellemek"
+
+#: ftparchive/apt-ftparchive.cc
+msgid "No selections matched"
+msgstr "Hiç hili saýlaw gabat gelmedi"
+
+#: ftparchive/apt-ftparchive.cc
+#, c-format
+msgid "Some files are missing in the package file group `%s'"
+msgstr "`%s' paket faýllary toparynda käbir faýllar ýok"
+
+#: ftparchive/cachedb.cc
+#, c-format
+msgid "DB was corrupted, file renamed to %s.old"
+msgstr "DB zaýalanypdy, faýlyň ady %s.old diýip üýtgedildi"
+
+#: ftparchive/cachedb.cc
+#, c-format
+msgid "DB is old, attempting to upgrade %s"
+msgstr "DB köne, %s täzelemäge synanyşylýar"
+
+#: ftparchive/cachedb.cc
+msgid ""
+"DB format is invalid. If you upgraded from an older version of apt, please "
+"remove and re-create the database."
+msgstr ""
+"DB formaty nädogry. Eger apt-yň köne wersiýasyndan täzelän bolsaňyz, "
+"maglumatlar bazasyny pozuň we täzeden dörediň."
+
+#: ftparchive/cachedb.cc
+#, c-format
+msgid "Unable to open DB file %s: %s"
+msgstr "%s DB faýlyny açyp bolmady: %s"
+
+#: ftparchive/cachedb.cc
+msgid "Failed to read .dsc"
+msgstr ".dsc okap bolmady"
+
+#: ftparchive/cachedb.cc
+msgid "Archive has no control record"
+msgstr "Arhiwde dolandyryş ýazgysy ýok"
+
+#: ftparchive/cachedb.cc
+msgid "Unable to get a cursor"
+msgstr "Kursor alyp bolmady"
+
+#: ftparchive/contents.cc
+msgid "realloc - Failed to allocate memory"
+msgstr "realloc - Ýat bölüp bolmady"
+
+#: ftparchive/multicompress.cc
+#, c-format
+msgid "Unknown compression algorithm '%s'"
+msgstr "Näbelli gysyş algoritmi '%s'"
+
+#: ftparchive/multicompress.cc
+#, c-format
+msgid "Compressed output %s needs a compression set"
+msgstr "%s gysylan çykyşy üçin gysyş toplumy gerek"
+
+#: ftparchive/multicompress.cc
+msgid "Failed to create IPC pipe to subprocess"
+msgstr "Kiçi prosese IPC turbasyny döredip bolmady"
+
+#: ftparchive/multicompress.cc
+msgid "Failed to fork"
+msgstr "fork şowsuz boldy"
+
+#: ftparchive/multicompress.cc
+msgid "Compress child"
+msgstr "Gysyş kiçi prosesi"
+
+#: ftparchive/multicompress.cc
+#, c-format
+msgid "Internal error, failed to create %s"
+msgstr "Içki ýalňyşlyk, %s döredip bolmady"
+
+#: ftparchive/multicompress.cc
+msgid "IO to subprocess/file failed"
+msgstr "Kiçi prosese/faýla IO şowsuz boldy"
+
+#: ftparchive/multicompress.cc
+msgid "Failed to read while computing MD5"
+msgstr "MD5 hasaplananda okap bolmady"
+
+#: ftparchive/multicompress.cc
+#, c-format
+msgid "Failed to rename %s to %s"
+msgstr "%s adyny %s diýip üýtgedip bolmady"
+
+#: ftparchive/override.cc
+#, c-format
+msgid "Unable to open %s"
+msgstr "%s açyp bolmady"
+
+#. skip spaces
+#. find end of word
+#: ftparchive/override.cc
+#, c-format
+msgid "Malformed override %s line %llu (%s)"
+msgstr "%s override %llu-nji setiri nädogry düzülen (%s)"
+
+#: ftparchive/override.cc
+#, c-format
+msgid "Failed to read the override file %s"
+msgstr "%s override faýlyny okap bolmady"
+
+#: ftparchive/override.cc
+#, c-format
+msgid "Malformed override %s line %llu #1"
+msgstr "%s override %llu-nji setiri nädogry düzülen #1"
+
+#: ftparchive/override.cc
+#, c-format
+msgid "Malformed override %s line %llu #2"
+msgstr "%s override %llu-nji setiri nädogry düzülen #2"
+
+#: ftparchive/override.cc
+#, c-format
+msgid "Malformed override %s line %llu #3"
+msgstr "%s override %llu-nji setiri nädogry düzülen #3"
+
+#: ftparchive/writer.cc
+#, c-format
+msgid "W: Unable to read directory %s\n"
+msgstr "D: %s bukjasyny okap bolmady\n"
+
+#: ftparchive/writer.cc
+#, c-format
+msgid "W: Unable to stat %s\n"
+msgstr "D: %s üçin stat şowsuz boldy\n"
+
+#: ftparchive/writer.cc
+msgid "E: "
+msgstr "Ý: "
+
+#: ftparchive/writer.cc
+msgid "W: "
+msgstr "D: "
+
+#: ftparchive/writer.cc
+msgid "E: Errors apply to file "
+msgstr "Ý: Ýalňyşlyklar şu faýla degişli "
+
+#: ftparchive/writer.cc
+#, c-format
+msgid "Failed to resolve %s"
+msgstr "%s kesgitläp bolmady"
+
+#: ftparchive/writer.cc
+msgid "Tree walking failed"
+msgstr "Agajyň üstünden geçmek şowsuz boldy"
+
+#: ftparchive/writer.cc
+#, c-format
+msgid "Failed to open %s"
+msgstr "%s açyp bolmady"
+
+#: ftparchive/writer.cc
+#, c-format
+msgid " DeLink %s [%s]\n"
+msgstr " DeLink %s [%s]\n"
+
+#: ftparchive/writer.cc
+#, c-format
+msgid "*** Failed to link %s to %s"
+msgstr "*** %s-ni %s-a baglap bolmady"
+
+#: ftparchive/writer.cc
+#, c-format
+msgid " DeLink limit of %sB hit.\n"
+msgstr " %sB DeLink çägine ýetildi.\n"
+
+#: ftparchive/writer.cc
+msgid "Archive had no package field"
+msgstr "Arhiwde package meýdançasy ýokdy"
+
+#: ftparchive/writer.cc
+#, c-format
+msgid "  %.*s has no override entry\n"
+msgstr "  %.*s üçin override ýazgysy ýok\n"
+
+#: ftparchive/writer.cc
+#, c-format
+msgid "  %.*s maintainer is %.*s not %s\n"
+msgstr "  %.*s goldaýjysy %.*s, %s däl\n"
+
+#: ftparchive/writer.cc
+#, c-format
+msgid "  %.*s has no source override entry\n"
+msgstr "  %.*s üçin çeşme override ýazgysy ýok\n"
+
+#: ftparchive/writer.cc
+#, c-format
+msgid "  %.*s has no binary override entry either\n"
+msgstr "  %.*s üçin ikilik override ýazgysy hem ýok\n"
+
+#: methods/basehttp.cc
+msgid "Waiting for headers"
+msgstr "Sözbaşylara garaşylýar"
+
+#: methods/basehttp.cc
+msgid "The HTTP server sent an invalid reply header"
+msgstr "HTTP serwer nädogry jogap sözbaşysyny iberdi"
+
+#: methods/basehttp.cc
+msgid "Bad header line"
+msgstr "Nädogry sözbaşy setiri"
+
+#: methods/basehttp.cc
+msgid "The HTTP server sent an invalid Content-Length header"
+msgstr "HTTP serwer nädogry Content-Length sözbaşysyny iberdi"
+
+#: methods/basehttp.cc
+msgid "The HTTP server sent an invalid Content-Range header"
+msgstr "HTTP serwer nädogry Content-Range sözbaşysyny iberdi"
+
+#: methods/basehttp.cc
+msgid "This HTTP server has broken range support"
+msgstr "Bu HTTP serweriň aralyk goldawy bozuk"
+
+#: methods/basehttp.cc
+msgid "Unknown date format"
+msgstr "Näbelli sene formaty"
+
+#: methods/basehttp.cc
+msgid "Bad header data"
+msgstr "Nädogry sözbaşy maglumaty"
+
+#: methods/basehttp.cc
+msgid "Connection failed"
+msgstr "Birikmek şowsuz boldy"
+
+#: methods/basehttp.cc methods/http.cc
+#, c-format
+msgid "File has unexpected size (%llu != %llu). Mirror sync in progress?"
+msgstr "Faýlyň ölçegi garaşylmadyk (%llu != %llu). Aýna sinhronlanýarmy?"
+
+#: methods/basehttp.cc
+#, c-format
+msgid ""
+"Automatically disabled %s due to incorrect response from server/proxy. (man "
+"5 apt.conf)"
+msgstr ""
+"Serwerden/proksiden nädogry jogap gelendigi sebäpli %s awtomatik öçürildi. "
+"(man 5 apt.conf)"
+
+#: methods/basehttp.cc
+msgid "Internal error"
+msgstr "Içki ýalňyşlyk"
+
+#: methods/cdrom.cc
+#, c-format
+msgid "Unable to read the cdrom database %s"
+msgstr "%s cdrom maglumatlar bazasyny okap bolmady"
+
+#: methods/cdrom.cc
+msgid ""
+"Please use apt-cdrom to make this CD-ROM recognized by APT. apt-get update "
+"cannot be used to add new CD-ROMs"
+msgstr ""
+"Bu CD-ROM-y APT-niň tanamagy üçin apt-cdrom ulanyň. Täze CD-ROM goşmak üçin "
+"apt-get update ulanyp bolmaýar"
+
+#: methods/cdrom.cc
+msgid "Wrong CD-ROM"
+msgstr "Nädogry CD-ROM"
+
+#: methods/cdrom.cc
+#, c-format
+msgid "Unable to unmount the CD-ROM in %s, it may still be in use."
+msgstr "%s-daky CD-ROM-y aýryp bolmady, ol heniz ulanylýan bolmagy mümkin."
+
+#: methods/cdrom.cc
+msgid "Disk not found."
+msgstr "Disk tapylmady."
+
+#: methods/cdrom.cc methods/file.cc
+msgid "File not found"
+msgstr "Faýl tapylmady"
+
+#. TRANSLATOR: %s is e.g. Tor's ".onion" which would likely fail or leak info
+#. (RFC7686)
+#: methods/connect.cc
+#, c-format
+msgid "Direct connection to %s domains is blocked by default."
+msgstr "%s domenlerine göni birikmek deslapky ýagdaýda petiklenen."
+
+#: methods/connect.cc
+#, c-format
+msgid "[IP: %s %s]"
+msgstr "[IP: %s %s]"
+
+#: methods/connect.cc
+#, c-format
+msgid "Connected to %s (%s)"
+msgstr "%s (%s) bilen birikdi"
+
+#: methods/connect.cc methods/http.cc
+#, c-format
+msgid "Connecting to %s (%s)"
+msgstr "%s (%s) bilen birikýär"
+
+#: methods/connect.cc
+#, c-format
+msgid "Could not create a socket for %s (f=%u t=%u p=%u)"
+msgstr "%s üçin soket döredip bolmady (f=%u t=%u p=%u)"
+
+#: methods/connect.cc
+#, c-format
+msgid "Cannot initiate the connection to %s:%s (%s)."
+msgstr "%s:%s bilen birikmäni başlap bolmady (%s)."
+
+#: methods/connect.cc
+msgid "Failed"
+msgstr "Şowsuz"
+
+#: methods/connect.cc
+#, c-format
+msgid "Could not connect to %s:%s (%s)."
+msgstr "%s:%s bilen birigip bolmady (%s)."
+
+#: methods/connect.cc
+#, c-format
+msgid "Could not connect to %s:%s (%s), connection timed out"
+msgstr "%s:%s bilen birigip bolmady (%s), birikme wagty gutardy"
+
+#: methods/connect.cc
+#, c-format
+msgid "Connecting to %s"
+msgstr "%s bilen birikýär"
+
+#: methods/connect.cc
+#, c-format
+msgid "Could not resolve '%s'"
+msgstr "'%s' kesgitläp bolmady"
+
+#: methods/connect.cc
+#, c-format
+msgid "Temporary failure resolving '%s'"
+msgstr "'%s' kesgitlemekde wagtlaýyn şowsuzlyk"
+
+#: methods/connect.cc
+#, c-format
+msgid "System error resolving '%s:%s'"
+msgstr "'%s:%s' kesgitlemekde ulgam ýalňyşlygy"
+
+#: methods/connect.cc
+#, c-format
+msgid "Something wicked happened resolving '%s:%s' (%i - %s)"
+msgstr "'%s:%s' kesgitlenende erbet zat ýüze çykdy (%i - %s)"
+
+#: methods/connect.cc
+#, c-format
+msgid "Unable to connect to %s:%s:"
+msgstr "%s:%s bilen birigip bolmady:"
+
+#: methods/copy.cc
+msgid "Failed to stat"
+msgstr "stat şowsuz boldy"
+
+#: methods/file.cc
+msgid "Invalid URI, local URIS must not start with //"
+msgstr "Nädogry URI, ýerli URI-ler // bilen başlanmaly däl"
+
+#: methods/gpgv.cc
+#, c-format
+msgid "untrusted public key algorithm: %s"
+msgstr "ynamsyz açyk açar algoritmi: %s"
+
+#: methods/gpgv.cc
+#, c-format
+msgid "%s will be deprecated in a future release"
+msgstr "%s geljekki çykyşda könelen diýip bellener"
+
+#. TRANSLATORS: %s is a single techy word like 'NODATA'
+#: methods/gpgv.cc
+#, c-format
+msgid ""
+"Signed file isn't valid, got '%s' (does the network require authentication?)"
+msgstr "Gol çekilen faýl nädogry, '%s' alyndy (tor tanamagy talap edýärmi?)"
+
+#: methods/gpgv.cc
+msgid "At least one invalid signature was encountered."
+msgstr "Iň bolmanda bir nädogry gol tapyldy."
+
+#: methods/gpgv.cc
+msgid ""
+"Internal error: Good signature, but could not determine key fingerprint?!"
+msgstr ""
+"Içki ýalňyşlyk: Gol gowy, ýöne açaryň barmak yzyny kesgitläp bolmadymy?!"
+
+#: methods/gpgv.cc
+msgid "Could not execute 'gpgv' to verify signature (is gnupg installed?)"
+msgstr "Goly barlamak üçin 'gpgv' işledip bolmady (gnupg gurnalanmy?)"
+
+#: methods/gpgv.cc
+msgid "Unknown error executing gpgv"
+msgstr "gpgv işledilende näbelli ýalňyşlyk"
+
+#. TRANSLATORS: The second %s is the reason and is untranslated for repository
+#. owners.
+#: methods/gpgv.cc
+#, c-format
+msgid "Signature by key %s uses weak algorithm (%s)"
+msgstr "%s açarynyň goly gowşak algoritmi ulanýar (%s)"
+
+#: methods/gpgv.cc
+msgid "The following signatures were invalid:\n"
+msgstr "Şu gollar nädogrydy:\n"
+
+#: methods/gpgv.cc
+msgid ""
+"The following signatures couldn't be verified because the public key is not "
+"available:\n"
+msgstr "Şu gollary barlap bolmady, sebäbi açyk açar ýok:\n"
+
+#: methods/http.cc
+msgid "Error reading from server. Remote end closed connection"
+msgstr "Serwerden okamakda ýalňyşlyk. Uzakdaky tarap birikmäni ýapdy"
+
+#: methods/http.cc
+msgid "Error reading from server"
+msgstr "Serwerden okamakda ýalňyşlyk"
+
+#: methods/http.cc
+msgid "Error writing to file"
+msgstr "Faýla ýazmakda ýalňyşlyk"
+
+#: methods/http.cc
+msgid "Select failed"
+msgstr "select şowsuz boldy"
+
+#: methods/http.cc
+msgid "Connection timed out"
+msgstr "Birikme wagty gutardy"
+
+#: methods/http.cc
+msgid "Problem hashing file"
+msgstr "Faýly haşlamakda mesele"
+
+#: methods/rred.cc
+msgid "Failed to set modification time"
+msgstr "Üýtgetme wagtyny bellep bolmady"
+
+#: methods/store.cc
+msgid "Empty files can't be valid archives"
+msgstr "Boş faýllar dogry arhiw bolup bilmeýär"

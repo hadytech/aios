@@ -1,0 +1,698 @@
+# Turkmen translation for gnome-clocks, made for AIOS.
+# This file is distributed under the same license as the gnome-clocks package.
+# Draft: machine-assisted by Claude, needs review by native speakers.
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-clocks master\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-clocks/issues/\n"
+"POT-Creation-Date: 2025-03-26 14:06+0000\n"
+"PO-Revision-Date: 2026-12-29 07:14+0000\n"
+"Last-Translator: AIOS translation team\n"
+"Language-Team: AIOS Türkmen dili\n"
+"Language: tk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: AIOS build_po.py\n"
+
+#: data/org.gnome.clocks.desktop.in.in:3 data/org.gnome.clocks.desktop.in.in:4
+#: data/org.gnome.clocks.metainfo.xml.in.in:6 data/ui/window.ui:27
+#: src/main.vala:26 src/window.vala:252 src/window.vala:307
+#: src/world-standalone.vala:24
+msgid "Clocks"
+msgstr "Sagatlar"
+
+#: data/org.gnome.clocks.desktop.in.in:5
+msgid "Clocks for world times, plus alarms, stopwatch and a timer"
+msgstr "Dünýä wagty, oýarýan sagatlar, sekundomer we taýmer üçin sagatlar"
+
+#. Translators: Search terms to find this application. Do NOT translate or
+#. localize the semicolons! The list MUST also end with a semicolon!
+#: data/org.gnome.clocks.desktop.in.in:7
+msgid "time;timer;alarm;world clock;stopwatch;time zone;"
+msgstr "wagt;taýmer;oýarýan sagat;dünýä sagady;sekundomer;sagat guşagy;"
+
+#: data/org.gnome.clocks.desktop.in.in:17
+msgid "Allows world clocks to be displayed for your time zone."
+msgstr "Sagat guşagyňyz üçin dünýä sagatlaryny görkezmäge rugsat berýär."
+
+#: data/org.gnome.clocks.gschema.xml.in:5
+msgid "Configured world clocks"
+msgstr "Sazlanan dünýä sagatlary"
+
+#: data/org.gnome.clocks.gschema.xml.in:6
+msgid "List of world clocks to show."
+msgstr "Görkeziljek dünýä sagatlarynyň sanawy."
+
+#: data/org.gnome.clocks.gschema.xml.in:12
+msgid "Configured alarms"
+msgstr "Sazlanan oýarýan sagatlar"
+
+#: data/org.gnome.clocks.gschema.xml.in:13
+msgid "List of alarms set."
+msgstr "Bellenen oýarýan sagatlaryň sanawy."
+
+#: data/org.gnome.clocks.gschema.xml.in:19
+msgid "Configured Timers"
+msgstr "Sazlanan taýmerler"
+
+#: data/org.gnome.clocks.gschema.xml.in:20
+msgid "List of timers set."
+msgstr "Bellenen taýmerleriň sanawy."
+
+#: data/org.gnome.clocks.gschema.xml.in:26
+msgid "Geolocation support"
+msgstr "Geoýerleşiş goldawy"
+
+#: data/org.gnome.clocks.gschema.xml.in:27
+msgid "Turn geolocation support on and off."
+msgstr "Geoýerleşiş goldawyny aç ýa-da ýap."
+
+#: data/org.gnome.clocks.gschema.xml.in:44
+msgid "Window maximized"
+msgstr "Penjire ulaldylan"
+
+#: data/org.gnome.clocks.gschema.xml.in:45
+msgid "Whether the window is maximized."
+msgstr "Penjiräniň ulaldylandygy."
+
+#: data/org.gnome.clocks.gschema.xml.in:51
+msgid "Window width and height"
+msgstr "Penjiräniň ini we beýikligi"
+
+#: data/org.gnome.clocks.gschema.xml.in:52
+msgid "Width and height of the window."
+msgstr "Penjiräniň ini we beýikligi."
+
+#: data/org.gnome.clocks.gschema.xml.in:58
+msgid "Panel state"
+msgstr "Panel ýagdaýy"
+
+#: data/org.gnome.clocks.gschema.xml.in:59
+msgid "Current clock panel."
+msgstr "Häzirki sagat paneli."
+
+#: data/org.gnome.clocks.metainfo.xml.in.in:7
+msgid "Keep track of time"
+msgstr "Wagty yzarlaň"
+
+#: data/org.gnome.clocks.metainfo.xml.in.in:9
+msgid ""
+"A simple and elegant clock application. It includes world clocks, alarms, a "
+"stopwatch, and timers."
+msgstr ""
+"Ýönekeý we owadan sagat programmasy. Onda dünýä sagatlary, oýarýan sagatlar,"
+" sekundomer we taýmerler bar."
+
+#: data/org.gnome.clocks.metainfo.xml.in.in:14
+msgid "Show the time in different cities around the world"
+msgstr "Dünýäniň dürli şäherlerindäki wagty görkez"
+
+#: data/org.gnome.clocks.metainfo.xml.in.in:15
+msgid "Set alarms to wake you up"
+msgstr "Sizi oýarmak üçin oýarýan sagat goýuň"
+
+#: data/org.gnome.clocks.metainfo.xml.in.in:16
+msgid "Measure elapsed time with an accurate stopwatch"
+msgstr "Geçen wagty takyk sekundomer bilen ölçäň"
+
+#: data/org.gnome.clocks.metainfo.xml.in.in:17
+msgid "Set timers to properly cook your food"
+msgstr "Naharyňyzy dogry bişirmek üçin taýmer goýuň"
+
+#: data/org.gnome.clocks.metainfo.xml.in.in:34
+msgid "Initial screen"
+msgstr "Başlangyç ekran"
+
+#: data/org.gnome.clocks.metainfo.xml.in.in:38
+msgid "Alarms screen"
+msgstr "Oýarýan sagatlar ekrany"
+
+#: data/org.gnome.clocks.metainfo.xml.in.in:42
+msgid "Stopwatch screen"
+msgstr "Sekundomer ekrany"
+
+#: data/org.gnome.clocks.metainfo.xml.in.in:46
+msgid "Timer screen"
+msgstr "Taýmer ekrany"
+
+#. developer_name tag deprecated with Appstream 1.0
+#: data/org.gnome.clocks.metainfo.xml.in.in:195 src/window.vala:254
+msgid "The GNOME Project"
+msgstr "GNOME taslamasy"
+
+#: data/gtk/help-overlay.ui:11
+msgctxt "shortcut window"
+msgid "General"
+msgstr "Umumy"
+
+#: data/gtk/help-overlay.ui:15
+msgctxt "shortcut window"
+msgid "Show Help"
+msgstr "Kömegi görkez"
+
+#: data/gtk/help-overlay.ui:21
+msgctxt "shortcut window"
+msgid "Open Menu"
+msgstr "Menýuny aç"
+
+#: data/gtk/help-overlay.ui:27
+msgctxt "shortcut window"
+msgid "Keyboard Shortcuts"
+msgstr "Klawiatura gysga ýollary"
+
+#: data/gtk/help-overlay.ui:33
+msgctxt "shortcut window"
+msgid "Quit"
+msgstr "Çyk"
+
+#: data/gtk/help-overlay.ui:39
+msgctxt "shortcut window"
+msgid "Go to the Next Section"
+msgstr "Indiki bölüme geç"
+
+#: data/gtk/help-overlay.ui:45
+msgctxt "shortcut window"
+msgid "Go to the Previous Section"
+msgstr "Öňki bölüme geç"
+
+#: data/gtk/help-overlay.ui:51
+msgctxt "shortcut window"
+msgid "Go to the World Section"
+msgstr "Dünýä bölümine geç"
+
+#: data/gtk/help-overlay.ui:57
+msgctxt "shortcut window"
+msgid "Go to the Alarms Section"
+msgstr "Oýarýan sagatlar bölümine geç"
+
+#: data/gtk/help-overlay.ui:63
+msgctxt "shortcut window"
+msgid "Go to the Stopwatch Section"
+msgstr "Sekundomer bölümine geç"
+
+#: data/gtk/help-overlay.ui:69
+msgctxt "shortcut window"
+msgid "Go to the Timer Section"
+msgstr "Taýmer bölümine geç"
+
+#: data/gtk/help-overlay.ui:77
+msgctxt "shortcut window"
+msgid "World Clocks"
+msgstr "Dünýä sagatlary"
+
+#: data/gtk/help-overlay.ui:81
+msgctxt "shortcut window"
+msgid "Add a World Clock"
+msgstr "Dünýä sagadyny goş"
+
+#: data/gtk/help-overlay.ui:89
+msgctxt "shortcut window"
+msgid "Alarm"
+msgstr "Oýarýan sagat"
+
+#: data/gtk/help-overlay.ui:93
+msgctxt "shortcut window"
+msgid "Add an Alarm"
+msgstr "Oýarýan sagat goş"
+
+#: data/gtk/help-overlay.ui:101
+msgctxt "shortcut window"
+msgid "Stopwatch"
+msgstr "Sekundomer"
+
+#: data/gtk/help-overlay.ui:105
+msgctxt "shortcut window"
+msgid "Pause All"
+msgstr "Hemmesini säginmä goý"
+
+#: data/gtk/help-overlay.ui:113
+msgctxt "shortcut window"
+msgid "Timer"
+msgstr "Taýmer"
+
+#: data/gtk/help-overlay.ui:117
+msgctxt "shortcut window"
+msgid "Reset"
+msgstr "Başlangyç ýagdaýa getir"
+
+#: data/gtk/help-overlay.ui:123
+msgctxt "shortcut window"
+msgid "New Timer"
+msgstr "Täze taýmer"
+
+#: data/ui/alarm-day-picker-row.ui:17
+msgid "Repeat"
+msgstr "Gaýtala"
+
+#: data/ui/alarm-face.ui:14
+msgid "Add A_larm…"
+msgstr "Oýarýan sagat _goş…"
+
+#: data/ui/alarm-ringing-panel.ui:26 src/alarm-item.vala:195
+msgid "Stop"
+msgstr "Sakla"
+
+#: data/ui/alarm-ringing-panel.ui:41 src/alarm-item.vala:196
+msgid "Snooze"
+msgstr "Gaýtadan oýar"
+
+#: data/ui/alarm-row.ui:47
+msgid "Repeats"
+msgstr "Gaýtalanýar"
+
+#: data/ui/alarm-row.ui:67
+msgid "Enable Alarm"
+msgstr "Oýarýan sagady aç"
+
+#: data/ui/alarm-row.ui:72 data/ui/timer-row.ui:152 data/ui/world-row.ui:19
+msgid "Delete"
+msgstr "Poz"
+
+#. Translators: Tooltip for the + button
+#: data/ui/alarm-setup-dialog.ui:6 src/alarm-face.vala:28
+#: src/alarm-setup-dialog.vala:110
+msgid "New Alarm"
+msgstr "Täze oýarýan sagat"
+
+#: data/ui/alarm-setup-dialog.ui:16 data/ui/world-location-dialog.ui:15
+msgid "_Cancel"
+msgstr "_Ýatyr"
+
+#: data/ui/alarm-setup-dialog.ui:23 data/ui/world-location-dialog.ui:23
+msgid "_Add"
+msgstr "_Goş"
+
+#: data/ui/alarm-setup-dialog.ui:38
+msgid "You already have an alarm for this time"
+msgstr "Bu wagt üçin eýýäm oýarýan sagadyňyz bar"
+
+#: data/ui/alarm-setup-dialog.ui:116
+msgid "Name"
+msgstr "Ady"
+
+#: data/ui/alarm-setup-dialog.ui:123
+msgid "Ring Duration"
+msgstr "Jyňňyrdama dowamlylygy"
+
+#: data/ui/alarm-setup-dialog.ui:129
+msgid "Snooze Duration"
+msgstr "Gaýtadan oýarma aralygy"
+
+#: data/ui/alarm-setup-dialog.ui:138
+msgid "R_emove Alarm"
+msgstr "Oýarýan sagady _aýyr"
+
+#: data/ui/header-bar.ui:6
+msgid "_Keyboard Shortcuts"
+msgstr "_Klawiatura gysga ýollary"
+
+#: data/ui/header-bar.ui:10
+msgid "_Help"
+msgstr "_Kömek"
+
+#: data/ui/header-bar.ui:14
+msgid "_About Clocks"
+msgstr "Sagatlar _hakynda"
+
+#: data/ui/header-bar.ui:56
+msgid "Main Menu"
+msgstr "Esasy menýu"
+
+#: data/ui/stopwatch-face.ui:100 data/ui/timer-face.ui:27
+#: src/stopwatch-face.vala:202
+msgid "St_art"
+msgstr "_Başla"
+
+#: data/ui/stopwatch-face.ui:115 src/stopwatch-face.vala:185
+msgid "_Clear"
+msgstr "_Arassala"
+
+#: data/ui/stopwatch-laps-row.ui:14
+msgid "Time"
+msgstr "Wagt"
+
+#: data/ui/stopwatch-laps-row.ui:25
+msgid "Difference"
+msgstr "Tapawut"
+
+#: data/ui/timer-row.ui:32
+msgid "Title…"
+msgstr "Ady…"
+
+#: data/ui/timer-row.ui:74
+msgid "Pause"
+msgstr "Säginme"
+
+#: data/ui/timer-row.ui:92 data/ui/timer-setup-dialog.ui:21
+msgid "Start"
+msgstr "Başla"
+
+#: data/ui/timer-row.ui:119
+msgid "Reset"
+msgstr "Başlangyç ýagdaýa getir"
+
+#. Translators: Tooltip for the + button
+#: data/ui/timer-setup-dialog.ui:4 src/timer-face.vala:39
+msgid "New Timer"
+msgstr "Täze taýmer"
+
+#: data/ui/timer-setup.ui:31
+msgid "Quick Start"
+msgstr "Çalt başlangyç"
+
+#: data/ui/timer-setup.ui:47
+msgid "1 m"
+msgstr "1 m"
+
+#: data/ui/timer-setup.ui:58
+msgid "2 m"
+msgstr "2 m"
+
+#: data/ui/timer-setup.ui:69
+msgid "3 m"
+msgstr "3 m"
+
+#: data/ui/timer-setup.ui:80
+msgid "5 m"
+msgstr "5 m"
+
+#: data/ui/timer-setup.ui:91
+msgid "30 m"
+msgstr "30 m"
+
+#: data/ui/timer-setup.ui:102
+msgid "15 m"
+msgstr "15 m"
+
+#: data/ui/timer-setup.ui:113
+msgid "45 m"
+msgstr "45 m"
+
+#: data/ui/timer-setup.ui:124
+msgid "1 h"
+msgstr "1 s"
+
+#: data/ui/timer-setup.ui:137
+msgid "Set Timer"
+msgstr "Taýmer goý"
+
+#: data/ui/timer-setup.ui:163 data/ui/timer-setup.ui:195
+#: data/ui/timer-setup.ui:228
+msgid "0"
+msgstr "0"
+
+#: data/ui/timer-setup.ui:264
+msgid "Title"
+msgstr "Ady"
+
+#: data/ui/window.ui:44
+msgid "_World"
+msgstr "_Dünýä"
+
+#: data/ui/window.ui:55
+msgid "Ala_rms"
+msgstr "_Oýarýan sagatlar"
+
+#: data/ui/window.ui:66
+msgid "_Stopwatch"
+msgstr "_Sekundomer"
+
+#: data/ui/window.ui:77
+msgid "_Timer"
+msgstr "_Taýmer"
+
+#: data/ui/window.ui:98
+msgid "Clock"
+msgstr "Sagat"
+
+#: data/ui/window.ui:106
+msgid "Alarm Ringing"
+msgstr "Oýarýan sagat jyňňyrdaýar"
+
+#: data/ui/world-face.ui:15
+msgid "_Add World Clock…"
+msgstr "Dünýä sagadyny _goş…"
+
+#: data/ui/world-location-dialog.ui:4
+msgid "Add a New World Clock"
+msgstr "Täze dünýä sagadyny goş"
+
+#: data/ui/world-location-dialog.ui:52
+msgid "Search for a City"
+msgstr "Şäher gözle"
+
+#: data/ui/world-standalone.ui:97
+msgid "Sunrise"
+msgstr "Gün dogşy"
+
+#: data/ui/world-standalone.ui:109
+msgid "Sunset"
+msgstr "Gün ýaşşy"
+
+#: src/alarm-face.vala:157
+#, c-format
+msgid "Alarm set for %s from now"
+msgstr "Oýarýan sagat %s soňra goýuldy"
+
+#. Prior to 3.36 unamed alarms would just be called "Alarm",
+#. pretend alarms called "Alarm" don't have a name (of course
+#. this fails if the language/translation has since changed)
+#: src/alarm-item.vala:192 src/alarm-row.vala:90 src/window.vala:303
+msgid "Alarm"
+msgstr "Oýarýan sagat"
+
+#. Translators: The alarm for the time %s titled %s has been "snoozed"
+#: src/alarm-row.vala:97
+#, c-format
+msgid "%s: Snoozed until %s"
+msgstr "%s: %s çenli yza süýşürildi"
+
+#. Translators: %s is a time
+#: src/alarm-row.vala:100
+#, c-format
+msgid "Snoozed until %s"
+msgstr "%s çenli yza süýşürildi"
+
+#. Translators: The alarm titled %s was "missed"
+#: src/alarm-row.vala:107
+#, c-format
+msgid "Alarm %s was missed"
+msgstr "%s oýarýan sagady sypdyryldy"
+
+#: src/alarm-row.vala:109
+msgid "Alarm was missed"
+msgstr "Oýarýan sagat sypdyryldy"
+
+#: src/alarm-setup-dialog.vala:41
+msgid "1 minute"
+msgstr "1 minut"
+
+#: src/alarm-setup-dialog.vala:42
+msgid "5 minutes"
+msgstr "5 minut"
+
+#: src/alarm-setup-dialog.vala:43
+msgid "10 minutes"
+msgstr "10 minut"
+
+#: src/alarm-setup-dialog.vala:44
+msgid "15 minutes"
+msgstr "15 minut"
+
+#: src/alarm-setup-dialog.vala:45
+msgid "20 minutes"
+msgstr "20 minut"
+
+#: src/alarm-setup-dialog.vala:46
+msgid "30 minutes"
+msgstr "30 minut"
+
+#: src/alarm-setup-dialog.vala:110
+msgid "Edit Alarm"
+msgstr "Oýarýan sagady üýtget"
+
+#: src/alarm-setup-dialog.vala:113
+msgid "_Done"
+msgstr "_Taýýar"
+
+#: src/application.vala:23
+msgid "Print version information and exit"
+msgstr "Wersiýa maglumatyny görkez we çyk"
+
+#: src/stopwatch-face.vala:165
+msgid "_Pause"
+msgstr "_Säginme"
+
+#: src/stopwatch-face.vala:169 src/stopwatch-face.vala:206
+msgid "_Lap"
+msgstr "_Aýlaw"
+
+#: src/stopwatch-face.vala:181
+msgid "R_esume"
+msgstr "_Dowam et"
+
+#: src/stopwatch-laps-row.vala:48
+#, c-format
+msgid "Lap %i"
+msgstr "%i-nji aýlaw"
+
+#: src/timer-face.vala:82
+msgid "Time is up!"
+msgstr "Wagt doldy!"
+
+#: src/timer-face.vala:83
+msgid "Timer countdown finished"
+msgstr "Taýmeriň yzygiderli sanawy tamamlandy"
+
+#. Translators: The time is the same as the local time
+#: src/utils.vala:67
+msgid "Current timezone"
+msgstr "Häzirki sagat guşagy"
+
+#. Translators: The (possibly fractical) number hours in the past
+#. (relative to local) the clock/location is
+#: src/utils.vala:72
+#, c-format
+msgid "%s hour behind"
+msgid_plural "%s hours behind"
+msgstr[0] "%s sagat yzda"
+
+#. Translators: The (possibly fractical) number hours in the
+#. future (relative to local) the clock/location is
+#: src/utils.vala:78
+#, c-format
+msgid "%s hour ahead"
+msgid_plural "%s hours ahead"
+msgstr[0] "%s sagat öňde"
+
+#: src/utils.vala:103
+#, c-format
+msgid "%s day"
+msgid_plural "%s days"
+msgstr[0] "%s gün"
+
+#: src/utils.vala:105 src/utils.vala:112
+msgid " and "
+msgstr " we "
+
+#: src/utils.vala:110
+#, c-format
+msgid "%s hour"
+msgid_plural "%s hours"
+msgstr[0] "%s sagat"
+
+#: src/utils.vala:117
+#, c-format
+msgid "%s minute"
+msgid_plural "%s minutes"
+msgstr[0] "%s minut"
+
+#. Translators: This is used in the repeat toggle for Monday
+#: src/utils.vala:277
+msgctxt "Alarm|Repeat-On|Monday"
+msgid "M"
+msgstr "D"
+
+#. Translators: This is used in the repeat toggle for Tuesday
+#: src/utils.vala:279
+msgctxt "Alarm|Repeat-On|Tuesday"
+msgid "T"
+msgstr "S"
+
+#. Translators: This is used in the repeat toggle for Wednesday
+#: src/utils.vala:281
+msgctxt "Alarm|Repeat-On|Wednesday"
+msgid "W"
+msgstr "Ç"
+
+#. Translators: This is used in the repeat toggle for Thursday
+#: src/utils.vala:283
+msgctxt "Alarm|Repeat-On|Thursday"
+msgid "T"
+msgstr "P"
+
+#. Translators: This is used in the repeat toggle for Friday
+#: src/utils.vala:285
+msgctxt "Alarm|Repeat-On|Friday"
+msgid "F"
+msgstr "A"
+
+#. Translators: This is used in the repeat toggle for Saturday
+#: src/utils.vala:287
+msgctxt "Alarm|Repeat-On|Saturday"
+msgid "S"
+msgstr "Ş"
+
+#. Translators: This is used in the repeat toggle for Sunday
+#: src/utils.vala:289
+msgctxt "Alarm|Repeat-On|Sunday"
+msgid "S"
+msgstr "Ý"
+
+#: src/utils.vala:303
+msgid "Mondays"
+msgstr "Duşenbe günleri"
+
+#: src/utils.vala:304
+msgid "Tuesdays"
+msgstr "Sişenbe günleri"
+
+#: src/utils.vala:305
+msgid "Wednesdays"
+msgstr "Çarşenbe günleri"
+
+#: src/utils.vala:306
+msgid "Thursdays"
+msgstr "Penşenbe günleri"
+
+#: src/utils.vala:307
+msgid "Fridays"
+msgstr "Anna günleri"
+
+#: src/utils.vala:308
+msgid "Saturdays"
+msgstr "Şenbe günleri"
+
+#: src/utils.vala:309
+msgid "Sundays"
+msgstr "Ýekşenbe günleri"
+
+#: src/utils.vala:435
+msgid "Every Day"
+msgstr "Her gün"
+
+#: src/utils.vala:437
+msgid "Weekdays"
+msgstr "Iş günleri"
+
+#: src/utils.vala:439
+msgid "Weekends"
+msgstr "Dynç günleri"
+
+#: src/window.vala:260
+msgid "translator-credits"
+msgstr "AIOS terjime topary"
+
+#. Translators: Tooltip for the + button
+#: src/world-face.vala:29
+msgid "Add Location"
+msgstr "Ýer goş"
+
+#. If it is Jan 1st there, and not Jan 2nd here, then it must be
+#. Dec 31st here, so return "tomorrow"
+#: src/world-item.vala:177 src/world-item.vala:181
+msgid "Tomorrow"
+msgstr "Ertir"
+
+#. If it is Jan 1st here, and not Jan 2nd there, then it must be
+#. Dec 31st there, so return "yesterday"
+#: src/world-item.vala:177 src/world-item.vala:181
+msgid "Yesterday"
+msgstr "Düýn"
+
+#. Translators: This clock represents the local time
+#: src/world-row.vala:47
+msgid "Current location"
+msgstr "Häzirki ýer"

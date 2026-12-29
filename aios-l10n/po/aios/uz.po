@@ -1,0 +1,668 @@
+# AIOS own screens: assistant, voice match, first start, updates.
+# License: same as AIOS (open source).
+msgid ""
+msgstr ""
+"Project-Id-Version: aios 1.0\n"
+"POT-Creation-Date: 2026-12-29 07:20+0000\n"
+"PO-Revision-Date: 2026-12-29 07:20+0000\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "AIOS Assistant"
+msgstr "AIOS yordamçisi"
+
+msgid "Ask anything. Everything stays on this computer."
+msgstr "Istalgan narsani söra. Hammasi şu kompyuterda qoladi."
+
+msgid "Offline"
+msgstr "Oflayn"
+
+msgid "Thinking…"
+msgstr "Öylanmoqda…"
+
+msgid "Listening…"
+msgstr "Tinglamoqda…"
+
+msgid "Speaking…"
+msgstr "Gapirmoqda…"
+
+msgid "Stop"
+msgstr "Töxtatiş"
+
+msgid "Send"
+msgstr "Yuboriş"
+
+msgid "Type or say a command"
+msgstr "Buyruq yozing yoki ayting"
+
+msgid "Copy answer"
+msgstr "Javobni nusxalaş"
+
+msgid "Run in Terminal"
+msgstr "Terminalda işga tuşiriş"
+
+msgid "Explain this command"
+msgstr "Bu buyruqni tuşuntiriş"
+
+msgid "Explain this error"
+msgstr "Bu xatoni tuşuntiriş"
+
+msgid "Summarize this file"
+msgstr "Bu faylni qisqaça bayon qiliş"
+
+msgid "Ask AIOS about this"
+msgstr "AIOSdan bu haqda söraş"
+
+msgid "Clear conversation"
+msgstr "Suhbatni tozalaş"
+
+msgid "New conversation"
+msgstr "Yangi suhbat"
+
+msgid "The answer may be wrong. Check important facts."
+msgstr "Javob notöğri bölişi mumkin. Muhim faktlarni tekşiring."
+
+#, c-format
+msgid "The assistant wants to run: %s"
+msgstr "Yordamçi buni işga tuşirmoqçi: %s"
+
+msgid "Allow once"
+msgstr "Bir marta ruxsat beriş"
+
+msgid "Deny"
+msgstr "Rad etiş"
+
+msgid ""
+"Not enough memory. The assistant will answer after other apps free memory."
+msgstr ""
+"Xotira yetarli emas. Boşqa ilovalar xotirani böşatgandan söng yordamçi javob"
+" beradi."
+
+msgid "The AI model is loading…"
+msgstr "AI modeli yuklanmoqda…"
+
+msgid "The AI model could not be loaded"
+msgstr "AI modelini yuklab bölmadi"
+
+msgid "AI model"
+msgstr "AI modeli"
+
+#, c-format
+msgid "Model size: %s"
+msgstr "Model hajmi: %s"
+
+msgid "Memory limit for AI"
+msgstr "AI uçun xotira çegarasi"
+
+msgid "Unload the model when idle"
+msgstr "Böş turganda modelni xotiradan çiqariş"
+
+msgid "Voice Assistant"
+msgstr "Ovozli yordamçi"
+
+msgid "Wake word"
+msgstr "Uyğotuvçi söz"
+
+#, c-format
+msgid "Say “%s” to start"
+msgstr "Boşlaş uçun “%s” deng"
+
+msgid "Only the owner's voice is obeyed"
+msgstr "Faqat egasining ovoziga böysunadi"
+
+msgid "Set Up Voice Match"
+msgstr "Ovoz moslığini sozlaş"
+
+msgid "Read the sentence on the screen aloud"
+msgstr "Ekrandagi gapni ovoz çiqarib öqing"
+
+#, c-format
+msgid "Sentence %d of %d"
+msgstr "%d / %d gap"
+
+msgid "Speak a little louder"
+msgstr "Biroz balandroq gapiring"
+
+msgid "Too much background noise. Move to a quieter place."
+msgstr "Atrofda şovqin juda köp. Tinçroq joyga öting."
+
+msgid "Voice match is ready"
+msgstr "Ovoz moslığı tayyor"
+
+msgid ""
+"Your voiceprint is stored encrypted on this computer and never leaves it."
+msgstr ""
+"Ovoz izingiz şu kompyuterda şifrlangan holda saqlanadi va undan heç qayoqqa "
+"çiqmaydi."
+
+msgid "Retrain Voiceprint"
+msgstr "Ovoz izini qayta örgatiş"
+
+msgid "Delete Voiceprint"
+msgstr "Ovoz izini öçiriş"
+
+msgid ""
+"Delete the voiceprint? The voice assistant will stop working until you set "
+"it up again."
+msgstr ""
+"Ovoz izi öçirilsinmi? Qayta sozlamaguningizça ovozli yordamçi işlamaydi."
+
+msgid "Voice not recognized. Command ignored."
+msgstr "Ovoz taninmadi. Buyruq bajarilmadi."
+
+msgid "This sounded like a recording. Command ignored."
+msgstr "Bu yozuvga öxşaydi. Buyruq bajarilmadi."
+
+msgid "Your voice has been hard to match lately. Retrain the voiceprint?"
+msgstr ""
+"Keyingi paytda ovozingizni moslaş qiyin bölmoqda. Ovoz izi qayta "
+"örgatilsinmi?"
+
+msgid "Confirm on screen to continue"
+msgstr "Davom etiş uçun ekranda tasdiqlang"
+
+msgid "Confirm with your PIN or fingerprint"
+msgstr "PIN yoki barmoq izi bilan tasdiqlang"
+
+msgid "Unlock the screen to do this"
+msgstr "Buni bajariş uçun ekran qulfini oçing"
+
+msgid "While the screen is locked, I can only answer simple questions."
+msgstr "Ekran qulflanganda faqat oddiy savollarga javob bera olaman."
+
+msgid "Safe actions"
+msgstr "Xavfsiz amallar"
+
+msgid "Actions that need an unlocked screen"
+msgstr "Oçiq ekran talab qiladigan amallar"
+
+msgid "Actions that need your confirmation"
+msgstr "Tasdiqingizni talab qiladigan amallar"
+
+msgid "Voice action log"
+msgstr "Ovozli amallar jurnali"
+
+#, c-format
+msgid "Done: %s"
+msgstr "Bajarildi: %s"
+
+#, c-format
+msgid "Refused: %s"
+msgstr "Rad etildi: %s"
+
+msgid "Spoken replies"
+msgstr "Ovozli javoblar"
+
+msgid "Reply voice"
+msgstr "Javob ovozi"
+
+msgid "Speaking speed"
+msgstr "Gapiriş tezligi"
+
+msgid "Use the microphone only after the wake word"
+msgstr "Mikrofonni faqat uyğotuvçi sözdan söng işlatiş"
+
+msgid "Microphone is in use by the assistant"
+msgstr "Mikrofonni yordamçi işlatmoqda"
+
+msgid "Hacker Tools"
+msgstr "Haker vositalari"
+
+msgid ""
+"Start an attack tool only against systems you own or have written permission"
+" to test."
+msgstr ""
+"Hujum vositasini faqat özingizga tegişli yoki sinaş uçun yozma ruxsat "
+"olingan tizimlarga qarşi işga tuşiring."
+
+msgid "I have permission to test this target"
+msgstr "Bu nişonni sinaşga ruxsatim bor"
+
+msgid "Network access is off for this tool"
+msgstr "Bu vosita uçun tarmoq ruxsati öçirilgan"
+
+msgid "Privacy"
+msgstr "Maxfiylik"
+
+msgid "No data is sent to the internet"
+msgstr "Internetga heç qanday maʼlumot yuborilmaydi"
+
+msgid "Forget everything the assistant remembers"
+msgstr "Yordamçi eslab qolgan hamma narsani unutiş"
+
+msgid "Assistant memory"
+msgstr "Yordamçi xotirasi"
+
+msgid "Remember things I tell you"
+msgstr "Aytganlarimni eslab qol"
+
+msgid "Language of answers"
+msgstr "Javoblar tili"
+
+msgid "Same as the system"
+msgstr "Tizim bilan bir xil"
+
+msgid "Khorezmian"
+msgstr "Xorazmça"
+
+msgid "Uzbek"
+msgstr "Özbekça"
+
+msgid "Turkmen"
+msgstr "Turkmança"
+
+msgid "Welcome to AIOS"
+msgstr "AIOSga xuş kelibsiz"
+
+msgid "Your computer, your AI, your data."
+msgstr "Kompyuteringiz, AI ingiz, maʼlumotingiz — özingizniki."
+
+msgid "Next"
+msgstr "Keyingi"
+
+msgid "Back"
+msgstr "Ortga"
+
+msgid "Skip"
+msgstr "Ötkazib yuboriş"
+
+msgid "Finish"
+msgstr "Tugatiş"
+
+msgid "Updates"
+msgstr "Yangilanişlar"
+
+msgid "A new system version is ready. Restart to use it."
+msgstr ""
+"Tizimning yangi versiyasi tayyor. Uni işlatiş uçun qayta işga tuşiring."
+
+msgid "Restart Now"
+msgstr "Hozir qayta işga tuşiriş"
+
+msgid "Later"
+msgstr "Keyinroq"
+
+msgid "The update failed. The previous version was restored."
+msgstr "Yangilaş bajarilmadi. Oldingi versiya tiklandi."
+
+#. AIOS assistant, Dec 29 2026
+msgid "Usage: aios ask|explain|why|suggest|summarize|status [text]"
+msgstr "Foydalaniş: aios ask|explain|why|suggest|summarize|status [matn]"
+
+#. AIOS assistant, Dec 29 2026
+msgid "Nothing to send."
+msgstr "Yuboriş uçun hec narsa yöq."
+
+#. AIOS assistant, Dec 29 2026
+msgid "Model: %s"
+msgstr "Model: %s"
+
+#. AIOS assistant, Dec 29 2026
+msgid "Loaded: %s"
+msgstr "Yuklangan: %s"
+
+#. AIOS assistant, Dec 29 2026
+msgid "Memory limit for AI: %s"
+msgstr "AI uçun xotira çegarasi: %s"
+
+#. AIOS assistant, Dec 29 2026
+msgid ""
+"Check the command before you run it. The assistant never runs it for you."
+msgstr ""
+"Buyruqni işga tuşirişdan oldin tekşiring. Yordamçi uni hec qaçon özi işga "
+"tuşirmaydi."
+
+#. AIOS assistant, Dec 29 2026
+msgid "yes"
+msgstr "ha"
+
+#. AIOS assistant, Dec 29 2026
+msgid "no"
+msgstr "yöq"
+
+#. AIOS assistant, Dec 29 2026
+msgid "Give a text file to summarize."
+msgstr "Qisqaça mazmuni uçun matn faylini bering."
+
+#. AIOS assistant, Dec 29 2026
+msgid "Unknown command: %s"
+msgstr "Noma’lum buyruq: %s"
+
+#. AIOS assistant, Dec 29 2026
+msgid "The AI model is not installed."
+msgstr "AI modeli örnatilmagan."
+
+#. AIOS assistant, Dec 29 2026
+msgid ""
+"Not enough memory to start the AI model. Close some apps and try again."
+msgstr ""
+"AI modelini işga tuşiriş uçun xotira yetmaydi. Ba’zi dasturlarni yopib, "
+"qaytadan urinib köring."
+
+#. AIOS assistant, Dec 29 2026
+msgid "The AI model file is damaged. Reinstall it."
+msgstr "AI modeli fayli buzilgan. Uni qaytadan örnating."
+
+#. AIOS assistant, Dec 29 2026
+msgid "The AI engine is not installed."
+msgstr "AI dvigateli örnatilmagan."
+
+#. AIOS assistant, Dec 29 2026
+msgid "The AI model could not be started."
+msgstr "AI modelini işga tuşirib bölmadi."
+
+#. AIOS assistant, Dec 29 2026
+msgid "The AI model stopped with an error."
+msgstr "AI modeli xato bilan töxtadi."
+
+#. AIOS assistant, Dec 29 2026
+msgid "The request could not be read."
+msgstr "Sörovni öqib bölmadi."
+
+#. AIOS assistant, Dec 29 2026
+msgid "Stopped."
+msgstr "Töxtatildi."
+
+#. AIOS assistant, Dec 29 2026
+msgid "The AI service is not running."
+msgstr "AI xizmati işlamayapti."
+
+#. AIOS assistant, Dec 29 2026
+msgid "Opening %s"
+msgstr "%s oçilmoqda"
+
+#. AIOS assistant, Dec 29 2026
+msgid "I could not find an app called %s."
+msgstr "%s degan dasturni topa olmadim."
+
+#. AIOS assistant, Dec 29 2026
+msgid "Ask the assistant"
+msgstr "Yordamçidan söraş"
+
+#. AIOS assistant, Dec 29 2026
+msgid "I can't do this by voice. Do it on the screen."
+msgstr "Buni ovoz bilan qila olmayman. Ekranda bajaring."
+
+#. AIOS assistant, Dec 29 2026
+msgid "The command is on the screen. Check it before you run it."
+msgstr "Buyruq ekranda. Işga tuşirişdan oldin tekşiring."
+
+#. AIOS assistant, Dec 29 2026
+msgid "I could not hear you. Please try again closer to the microphone."
+msgstr ""
+"Sizni eşita olmadim. Mikrofonga yaqinroq bölib qaytadan urinib köring."
+
+#. AIOS assistant, Dec 29 2026
+msgid "That did not sound like the same voice. Please try again."
+msgstr "Bu öşa ovozga öxşamadi. Qaytadan urinib köring."
+
+#. AIOS assistant, Dec 29 2026
+msgid "Please try again"
+msgstr "Qaytadan urinib köring"
+
+#. AIOS assistant, Dec 29 2026
+msgid ""
+"The voiceprint could not be saved. Unlock the login keyring and try again."
+msgstr ""
+"Ovoz izini saqlab bölmadi. Kiriş kalitlar töplamini oçib, qaytadan urinib "
+"köring."
+
+#. AIOS assistant, Dec 29 2026
+msgid "(Answer in two or three short spoken sentences.)"
+msgstr "(Ikki-uç qisqa, aytib beriladigan gap bilan javob ber.)"
+
+#. AIOS assistant, Dec 29 2026
+msgid "The voice model could not be loaded."
+msgstr "Ovoz modelini yuklab bölmadi."
+
+#. AIOS assistant, Dec 29 2026
+msgid "Clear the conversation"
+msgstr "Suhbatni tozalaş"
+
+#. AIOS assistant, Dec 29 2026
+msgid "Assistant settings"
+msgstr "Yordamçi sozlamalari"
+
+#. AIOS assistant, Dec 29 2026
+msgid "Ask"
+msgstr "Söraş"
+
+#. AIOS assistant, Dec 29 2026
+msgid "Suggest a command"
+msgstr "Buyruq taklif qiliş"
+
+#. AIOS assistant, Dec 29 2026
+msgid "AI service is off"
+msgstr "AI xizmati öçiq"
+
+#. AIOS assistant, Dec 29 2026
+msgid "Keep the conversation on this computer between sessions"
+msgstr "Suhbatni şu kompyuterda saqlab qoliş"
+
+#. AIOS assistant, Dec 29 2026
+msgid "Unload the model now"
+msgstr "Modelni hozir xotiradan çiqariş"
+
+#. AIOS assistant, Dec 29 2026
+msgid "Frees memory; the model loads again on the next question"
+msgstr "Xotirani böşatadi; model keyingi savolda qaytadan yuklanadi"
+
+#. AIOS assistant, Dec 29 2026
+msgid "Unload"
+msgstr "Çiqariş"
+
+#. AIOS assistant, Dec 29 2026
+msgid "How to speak to it"
+msgstr "U bilan qanday gaplaşiş"
+
+#. AIOS assistant, Dec 29 2026
+msgid "Record"
+msgstr "Yozib oliş"
+
+#. AIOS assistant, Dec 29 2026
+msgid "Copy"
+msgstr "Nusxa oliş"
+
+#. AIOS assistant, Dec 29 2026
+msgid "Press Super+Alt+Space and speak"
+msgstr "Super+Alt+Space bosib gapiring"
+
+#. AIOS assistant, Dec 29 2026
+msgid "The microphone opens only after you press the keys"
+msgstr "Mikrofon faqat tugmalarni bosganingizdan keyin oçiladi"
+
+#. AIOS assistant, Dec 29 2026
+msgid "The voice service is not running"
+msgstr "Ovoz xizmati işlamayapti"
+
+#. AIOS assistant, Dec 29 2026
+msgid "After %d minutes"
+msgstr "%d daqiqadan keyin"
+
+#. AIOS assistant, Dec 29 2026
+msgid "ready"
+msgstr "tayyor"
+
+#. AIOS assistant, Dec 29 2026
+msgid "No terminal app found"
+msgstr "Terminal dasturi topilmadi"
+
+#. AIOS assistant, Dec 29 2026
+msgid "This file could not be read"
+msgstr "Bu faylni öqib bölmadi"
+
+#. AIOS security, Dec 29 2026
+msgid "Press Enter to close."
+msgstr "Yopiş uçun Enter bosing."
+
+#. AIOS security, Dec 29 2026
+msgid "This computer has no encrypted disk."
+msgstr "Bu kompyuterda şifrlangan disk yöq."
+
+#. AIOS security, Dec 29 2026
+msgid "The security chip no longer unlocks the disk."
+msgstr "Xavfsizlik çipi endi diskni oçmaydi."
+
+#. AIOS security, Dec 29 2026
+msgid ""
+"No security chip (TPM 2.0) was found. Turn it on in the firmware settings, "
+"or keep using the passphrase."
+msgstr ""
+"Xavfsizlik çipi (TPM 2.0) topilmadi. Uni proşivka sozlamalarida yoqing yoki "
+"parol bilan davom eting."
+
+#. AIOS security, Dec 29 2026
+msgid ""
+"Secure Boot is off. Turn it on in the firmware settings first, so the chip "
+"can check the boot chain."
+msgstr ""
+"Xavfsiz yuklaniş (Secure Boot) öçiq. Çip yuklaniş zanjirini tekşira olsin "
+"uçun, avval uni proşivka sozlamalarida yoqing."
+
+#. AIOS security, Dec 29 2026
+msgid ""
+"Step 1 of 2: a recovery key. Write it down and keep it away from the "
+"computer. It unlocks the disk if the chip or the PIN fails."
+msgstr ""
+"2 qadamdan 1-si: tiklaş kaliti. Uni yozib oling va kompyuterdan uzoqda "
+"saqlang. Çip yoki PIN işlamasa, u diskni oçadi."
+
+#. AIOS security, Dec 29 2026
+msgid ""
+"Step 2 of 2: enter the disk passphrase, then choose a PIN of at least 6 "
+"characters."
+msgstr ""
+"2 qadamdan 2-si: disk parolini kiriting, keyin kamida 6 belgili PIN tanlang."
+
+#. AIOS security, Dec 29 2026
+msgid "Done. From the next start, type your PIN to unlock the disk."
+msgstr ""
+"Tayyor. Keyingi işga tuşirişdan boşlab, diskni oçiş uçun PIN kiriting."
+
+#. AIOS security, Dec 29 2026
+msgid ""
+"The security chip was not set up. The passphrase still unlocks the disk."
+msgstr "Xavfsizlik çipi sozlanmadi. Diskni hali ham parol oçadi."
+
+#. AIOS security, Dec 29 2026
+msgid "Unlock the disk with a PIN"
+msgstr "Diskni PIN bilan oçiş"
+
+#. AIOS security, Dec 29 2026
+msgid ""
+"This computer has a security chip. Open “Disk unlock with the security chip”"
+" to use a short PIN instead of the long passphrase."
+msgstr ""
+"Bu kompyuterda xavfsizlik çipi bor. Uzun parol örniga qisqa PIN işlatiş uçun"
+" “Diskni xavfsizlik çipi bilan oçiş” dasturini oçing."
+
+#. AIOS updates, Dec 29 2026
+msgid "A security fix is installed. It protects you after the next restart."
+msgstr ""
+"Xavfsizlik tuzatmasi örnatildi. U keyingi qayta işga tuşirişdan keyin sizni "
+"himoya qiladi."
+
+#. AIOS updates, Dec 29 2026
+msgid "AIOS is already on $NEW."
+msgstr "AIOS allaqaçon $NEW ustida."
+
+#. AIOS updates, Dec 29 2026
+msgid "AIOS is now on Debian $NEW. Restart to finish."
+msgstr "AIOS endi Debian $NEW ustida. Yakunlaş uçun qayta işga tuşiring."
+
+#. AIOS updates, Dec 29 2026
+msgid "At least 8 GB of free space is needed."
+msgstr "Kamida 8 GB böş joy kerak."
+
+#. AIOS updates, Dec 29 2026
+msgid "Connect the charger first."
+msgstr "Avval quvvatlagiçni ulang."
+
+#. AIOS updates, Dec 29 2026
+msgid "Debian $NEW is not the stable release yet. AIOS waits for it."
+msgstr "Debian $NEW hali barqaror versiya emas. AIOS uni kutadi."
+
+#. AIOS updates, Dec 29 2026
+msgid "Give the code name of the new Debian release."
+msgstr "Yangi Debian versiyasining kod nomini bering."
+
+#. AIOS updates, Dec 29 2026
+msgid "Install the current updates first, then start again."
+msgstr "Avval hozirgi yangilanişlarni örnating, keyin qaytadan boşlang."
+
+#. AIOS updates, Dec 29 2026
+msgid ""
+"No snapshot is possible on this disk. Back up your files before going on."
+msgstr ""
+"Bu disk uçun tiklaş nuqtasini yaratib bölmaydi. Davom etişdan oldin "
+"fayllaringizning zaxira nusxasini oling."
+
+#. AIOS updates, Dec 29 2026
+msgid "Ready to upgrade."
+msgstr "Yangilanişga tayyor."
+
+#. AIOS updates, Dec 29 2026
+msgid "Restart to finish the security update"
+msgstr "Xavfsizlik yangilanişini yakunlaş uçun qayta işga tuşiring"
+
+#. AIOS updates, Dec 29 2026
+msgid ""
+"Some packages are half installed. Repair them first: sudo dpkg --configure "
+"-a"
+msgstr ""
+"Ba’zi paketlar yarim örnatilgan. Avval ularni tuzating: sudo dpkg "
+"--configure -a"
+
+#. AIOS updates, Dec 29 2026
+msgid "The snapshot failed, so nothing was changed."
+msgstr "Tiklaş nuqtasi yaratilmadi, şuning uçun hec narsa özgarmadi."
+
+#. AIOS updates, Dec 29 2026
+msgid ""
+"The upgrade finished, but an AIOS check failed. Run aios-release-upgrade "
+"again, or go back to the snapshot in Timeshift."
+msgstr ""
+"Yangilaniş yakunlandi, lekin AIOS tekşiruvlaridan biri ötmadi. aios-release-"
+"upgrade ni qaytadan işga tuşiring yoki Timeshift da tiklaş nuqtasiga "
+"qayting."
+
+#. AIOS updates, Dec 29 2026
+msgid "Type yes to go on:"
+msgstr "Davom etiş uçun yes deb yozing:"
+
+#. AIOS USB, Dec 29 2026
+msgid "Allow this USB device?"
+msgstr "Bu USB qurilmaga ruxsat berasizmi?"
+
+#. AIOS USB, Dec 29 2026
+msgid "A USB device was plugged in while the screen was locked"
+msgstr "Ekran qulflanganda USB qurilma ulandi"
+
+#. AIOS USB, Dec 29 2026
+msgid "%s is blocked until you allow it."
+msgstr "Siz ruxsat bermaguningizça %s bloklangan."
+
+#. AIOS USB, Dec 29 2026
+msgid ""
+"It says it is a keyboard or mouse and also something else. If you plugged in"
+" a flash drive, do not allow it."
+msgstr ""
+"U özini klaviatura yoki siçqonça, ham boşqa narsa deb körsatadi. Fleşka "
+"ulagan bölsangiz, ruxsat bermang."
+
+#. AIOS USB, Dec 29 2026
+msgid ""
+"It is a keyboard or mouse. Allow it only if you plugged it in yourself."
+msgstr ""
+"Bu klaviatura yoki siçqonça. Faqat özingiz ulagan bölsangiz ruxsat bering."
+
+#. AIOS USB, Dec 29 2026
+msgid "Allow"
+msgstr "Ruxsat beriş"
+
+#. AIOS USB, Dec 29 2026
+msgid "Keep blocked"
+msgstr "Bloklangan qoldiriş"

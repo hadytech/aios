@@ -1,0 +1,3 @@
+# Super+Alt+Space: speak to the voice assistant. Super+Space stays the keyboard layout switch.
+[org.gnome.settings-daemon.plugins.media-keys]
+custom-keybindings=['/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/aios-voice/', '/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/aios-assistant/']

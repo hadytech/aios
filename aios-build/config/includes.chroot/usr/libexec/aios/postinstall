@@ -1,0 +1,81 @@
+#!/bin/sh
+# Runs inside the freshly installed system at the end of installation.
+set -u
+# Apt sources: Debian 13 with all components, security updates and backports (newest kernel).
+rm -f /etc/apt/sources.list
+cat > /etc/apt/sources.list.d/debian.sources <<'SRC'
+Types: deb
+URIs: http://deb.debian.org/debian
+Suites: trixie trixie-updates trixie-backports
+Components: main contrib non-free non-free-firmware
+Signed-By: /usr/share/keyrings/debian-archive-keyring.gpg
+
+Types: deb
+URIs: http://security.debian.org/debian-security
+Suites: trixie-security
+Components: main contrib non-free non-free-firmware
+Signed-By: /usr/share/keyrings/debian-archive-keyring.gpg
+SRC
+# Live-session leftovers
+rm -f /usr/share/applications/aios-install.desktop /etc/xdg/autostart/aios-install-autostart.desktop /usr/share/glib-2.0/schemas/95_aios-live.gschema.override
+# Make sure AIOS defaults and look are active
+locale-gen >/dev/null 2>&1 || true
+glib-compile-schemas /usr/share/glib-2.0/schemas >/dev/null 2>&1 || true
+dconf update >/dev/null 2>&1 || true
+plymouth-set-default-theme aios >/dev/null 2>&1 || true
+systemctl enable ufw.service apparmor.service systemd-oomd.service unattended-upgrades.service >/dev/null 2>&1 || true
+# Disk unlock: with /boot not encrypted, no key file may sit next to the kernel. Calamares
+# skips it in this layout; if one was made anyway, take it out of the disk and the system.
+if [ -f /crypto_keyfile.bin ] && grep -qE '^[^#][^[:space:]]*[[:space:]]+/boot[[:space:]]' /etc/fstab; then
+  if true; then
+    for dev in $(awk '!/^#/ && $2 ~ /^UUID=/ {print $2}' /etc/crypttab); do
+      cryptsetup luksRemoveKey "$dev" --key-file /crypto_keyfile.bin 2>/dev/null || true
+    done
+    shred -u /crypto_keyfile.bin 2>/dev/null || rm -f /crypto_keyfile.bin
+    sed -i 's#/crypto_keyfile.bin#none#' /etc/crypttab
+    rm -f /etc/cryptsetup-initramfs/conf-hook.d/*keyfile* 2>/dev/null || true
+  fi
+fi
+# Let the security chip unlock the disk once the owner sets it up (aios-security-chip).
+# tpm2-device=auto does nothing until a TPM key is enrolled; the passphrase keeps working.
+sed -i -E '/^[^#]/ { /tpm2-device=/! s/([[:space:]])(luks[^[:space:]]*)$/\1\2,tpm2-device=auto/ }' /etc/crypttab 2>/dev/null || true
+# dracut (with systemd-cryptsetup) replaces initramfs-tools, because only it can unlock with the TPM.
+if ls /usr/share/aios/pool/*.deb >/dev/null 2>&1; then
+  DEBIAN_FRONTEND=noninteractive apt-get install -y --no-download /usr/share/aios/pool/*.deb >/dev/null 2>&1 \
+    && dracut --regenerate-all --force >/dev/null 2>&1 || echo "AIOS: dracut switch failed; disk unlocks with the passphrase only"
+fi
+rm -rf /usr/share/aios/pool
+systemctl enable usbguard.service usbguard-dbus.service aios-flatpak-update.timer apt-daily.timer apt-daily-upgrade.timer >/dev/null 2>&1 || true
+# Snapshots: Timeshift on the btrfs system, so every update can be undone (5 update snapshots, 3 daily).
+if [ "$(findmnt -no FSTYPE /)" = btrfs ] && command -v timeshift >/dev/null; then
+  uuid=$(findmnt -no UUID /)
+  mkdir -p /etc/timeshift
+  cat > /etc/timeshift/timeshift.json <<TS
+{
+  "backup_device_uuid" : "$uuid",
+  "btrfs_mode" : "true",
+  "include_btrfs_home_for_backup" : "false",
+  "include_btrfs_home_for_restore" : "false",
+  "stop_cron_emails" : "true",
+  "schedule_monthly" : "false",
+  "schedule_weekly" : "false",
+  "schedule_daily" : "true",
+  "schedule_hourly" : "false",
+  "schedule_boot" : "false",
+  "count_daily" : "3",
+  "count_ondemand" : "5"
+}
+TS
+fi
+# Translations follow the chosen language from the first login, for GDM, the console and ssh too.
+. /etc/default/locale 2>/dev/null || true
+case "${LANG:-}" in
+  uz_UZ*@xorazm) L="uz@xorazm:uz@aios:uz:tk@aios" ;;
+  tk_TM*)        L="tk@aios:tk:uz@xorazm:uz@aios" ;;
+  uz_UZ*)        L="uz@aios:uz:uz@xorazm" ;;
+  *)             L="" ;;
+esac
+[ -n "$L" ] && { sed -i '/^LANGUAGE=/d' /etc/default/locale; echo "LANGUAGE=$L" >> /etc/default/locale; }
+/usr/libexec/aios/l10n-refresh >/dev/null 2>&1 || true
+/usr/libexec/aios/make-os-release >/dev/null 2>&1 || true
+exit 0

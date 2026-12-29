@@ -1,0 +1,830 @@
+{
+"0": [
+"Şriftler",
+"Şriftla"
+],
+"1": [
+"Ulgamyňyzdaky şriftleri gör",
+"Tizimingizdägi şriftlanı köriş"
+],
+"2": [
+"Şriftler kompýuteriňizde gurnalan şriftleri kiçi suratlar görnüşinde görkezýär. Islendik kiçi suraty saýlasaňyz, şriftiň dürli ölçeglerde nähili görünjekdigi doly görkeziler.",
+"Şriftla kompyuteringizdä ornatılğan şriftlanı kiçik suratla şaklidä körsätädir. Istälgän kiçik suratnı saylasangız, şriftnıng har xil ölçämlärdä qanday körinişi toliq körsätiladir."
+],
+"3": [
+"Şriftler .ttf we beýleki formatlarda ýüklenen täze şrift faýllaryny gurnamagy hem goldaýar. Şriftler diňe siziň üçin gurnalyp ýa-da kompýuteriň ähli ulanyjylary üçin elýeterli edilip bilner.",
+"Şriftla .ttf va başqa formatlarda yüklänğän yangı şrift fayllarını ornatışnı ham qollaydır. Şriftla tek siz üçün ornatılışı yaki kompyuterdägi bütün faydalanuvçılarğa oçıq qılınışı mumkin."
+],
+"4": [
+"GNOME taslamasy",
+"GNOME loyihası"
+],
+"5": [
+"şriftler;şrift görnüşi;",
+"şriftla;şrift turi;"
+],
+"6": [
+"Kiçi surat üçin tekst (deslapky: Aa)",
+"Kiçik surat üçün matn (dastlabki: Aa)"
+],
+"7": [
+"TEXT",
+"TEXT"
+],
+"8": [
+"Kiçi suratyň ölçegi (deslapky: 128)",
+"Kiçik surat ölçämi (dastlabki: 128)"
+],
+"9": [
+"SIZE",
+"SIZE"
+],
+"10": [
+"FONT-FILE OUTPUT-FILE",
+"FONT-FILE OUTPUT-FILE"
+],
+"11": [
+"Şrifti görkezip bolmady",
+"Şriftnı körsätip bolmadı"
+],
+"12": [
+"AIOS terjime topary",
+"AIOS tarjima jamaası"
+],
+"13": [
+"Şowsuz",
+"Bajarılmadı"
+],
+"14": [
+"Gurnaldy",
+"Ornatıldı"
+],
+"15": [
+"Gurnalýar",
+"Ornatılış"
+],
+"16": [
+"_Gurna",
+"_Ornatış"
+],
+"17": [
+"%s %g — %g, deslapky %g",
+"%s %g — %g, dastlabki %g"
+],
+"18": [
+"%d-nji nusga",
+"%d-nusxa"
+],
+"19": [
+", ",
+", "
+],
+"20": [
+"Ady",
+"Atı"
+],
+"21": [
+"Ýeri",
+"Jayı"
+],
+"22": [
+"Stili",
+"Uslubı"
+],
+"23": [
+"Görnüşi",
+"Turi"
+],
+"24": [
+"Wersiýasy",
+"Versiyası"
+],
+"25": [
+"Awtorlyk hukugy",
+"Mualliflik huquqı"
+],
+"26": [
+"Beýany",
+"Tavsifi"
+],
+"27": [
+"Öndüriji",
+"Işlab çıqaruvçı"
+],
+"28": [
+"Dizaýner",
+"Dizayner"
+],
+"29": [
+"Ygtyýarnama",
+"Litsenziya"
+],
+"30": [
+"Glif sany",
+"Glif sanı"
+],
+"31": [
+"Reňkli glifler",
+"Rangli glifla"
+],
+"32": [
+"hawa",
+"hä"
+],
+"33": [
+"ýok",
+"yoq"
+],
+"34": [
+"Ýerleşiş aýratynlyklary",
+"Jaylaşuv xususiyatları"
+],
+"35": [
+"Üýtgeýiş oklary",
+"Özgäriş oqları"
+],
+"36": [
+"Atlandyrylan stiller",
+"Atlı uslubla"
+],
+"37": [
+"Şrifti gurnap bolmady",
+"Şriftnı ornatıp bolmadı"
+],
+"38": [
+"Ähli şriftler",
+"Bütün şriftla"
+],
+"39": [
+"Gözleg",
+"Qıdırış"
+],
+"40": [
+"Şriftler hakynda",
+"Şriftla haqıda"
+],
+"41": [
+"Şriftleri gözle",
+"Şriftlanı qıdırış"
+],
+"42": [
+"Şrift gurna",
+"Şrift ornatış"
+],
+"43": [
+"_Maglumat",
+"_Maʼlumat"
+],
+"44": [
+"Şriftiň jikme-jiklikleri",
+"Şrift tafsilatları"
+],
+"45": [
+"_Ýap",
+"_Yapış"
+],
+"46": [
+"GNOME şriftleri",
+"GNOME şriftları"
+],
+"47": [
+"Programmanyň wersiýasyny görkez",
+"Ilava versiyasını görsätiş"
+],
+"48": [
+"Ähli alternatiwalara giriş",
+"Bütün muqobillägä kiriş"
+],
+"49": [
+"Esasyň ýokarsyndaky görnüşler",
+"Asos üstidägi şakllä"
+],
+"50": [
+"Esasyň ýokarsyndaky belgi ýerleşişi",
+"Asos üstidägi belgi jaylaşuvı"
+],
+"51": [
+"Esasyň ýokarsyndaky çalyşmalar",
+"Asos üstidägi almaştırışla"
+],
+"52": [
+"Alternatiw droblar",
+"Muqobil kasrla"
+],
+"53": [
+"Akhandlar",
+"Akhandla"
+],
+"54": [
+"Esasyň aşagyndaky görnüşler",
+"Asos tagıdagı şakllä"
+],
+"55": [
+"Esasyň aşagyndaky belgi ýerleşişi",
+"Asos tagıdagı belgi jaylaşuvı"
+],
+"56": [
+"Esasyň aşagyndaky çalyşmalar",
+"Asos tagıdagı almaştırışla"
+],
+"57": [
+"Kontekst alternatiwalary",
+"Kontekst muqobilläri"
+],
+"58": [
+"Harp ululygyna duýgur görnüşler",
+"Harf kattalığıgä sezgir şakllä"
+],
+"59": [
+"Glif düzülişi / dargadylyşy",
+"Glif tüzilişi / ajratılışı"
+],
+"60": [
+"Ro-dan soňky birleşik görnüşi",
+"Ro dan songgı birikmä şakli"
+],
+"61": [
+"Birleşik görnüşler",
+"Birikmä şakllä"
+],
+"62": [
+"Kontekst ligaturalary",
+"Kontekst ligaturaları"
+],
+"63": [
+"Merkezlenen CJK dyngy belgileri",
+"Markazlanğan CJK tinış belgiläri"
+],
+"64": [
+"Baş harp aralyklary",
+"Baş harf oralıqları"
+],
+"65": [
+"Kontekst bezegleri",
+"Kontekst bezäkläri"
+],
+"66": [
+"Ýazuw ýerleşişi",
+"Qol yazuv jaylaşuvı"
+],
+"67": [
+"Baş harplardan kiçi baş harplar (petite)",
+"Baş harfladan kiçik bas harfla (petite)"
+],
+"68": [
+"Baş harplardan kiçi baş harplar",
+"Baş harfladan kiçik bas harfla"
+],
+"69": [
+"Nyşan görnüşi 1",
+"Belgi variantı 1"
+],
+"70": [
+"Nyşan görnüşi 2",
+"Belgi variantı 2"
+],
+"71": [
+"Nyşan görnüşi 3",
+"Belgi variantı 3"
+],
+"72": [
+"Nyşan görnüşi 4",
+"Belgi variantı 4"
+],
+"73": [
+"Nyşan görnüşi 5",
+"Belgi variantı 5"
+],
+"74": [
+"Nyşan görnüşi 6",
+"Belgi variantı 6"
+],
+"75": [
+"Nyşan görnüşi 7",
+"Belgi variantı 7"
+],
+"76": [
+"Nyşan görnüşi 8",
+"Belgi variantı 8"
+],
+"77": [
+"Nyşan görnüşi 9",
+"Belgi variantı 9"
+],
+"78": [
+"Nyşan görnüşi 10",
+"Belgi variantı 10"
+],
+"79": [
+"Nyşan görnüşi 11",
+"Belgi variantı 11"
+],
+"80": [
+"Nyşan görnüşi 12",
+"Belgi variantı 12"
+],
+"81": [
+"Nyşan görnüşi 13",
+"Belgi variantı 13"
+],
+"82": [
+"Nyşan görnüşi 14",
+"Belgi variantı 14"
+],
+"83": [
+"Nyşan görnüşi 15",
+"Belgi variantı 15"
+],
+"84": [
+"Nyşan görnüşi 16",
+"Belgi variantı 16"
+],
+"85": [
+"Nyşan görnüşi 17",
+"Belgi variantı 17"
+],
+"86": [
+"Nyşan görnüşi 18",
+"Belgi variantı 18"
+],
+"87": [
+"Nyşan görnüşi 19",
+"Belgi variantı 19"
+],
+"88": [
+"Aralyklar",
+"Masofala"
+],
+"89": [
+"Islege bagly ligaturalar",
+"Ixtiyoriy ligaturala"
+],
+"90": [
+"Maýdalawjylar",
+"Mahrajla"
+],
+"91": [
+"Nokatsyz görnüşler",
+"Nuqtasız şakllä"
+],
+"92": [
+"Hünärmen görnüşleri",
+"Mutaxassis şaklläri"
+],
+"93": [
+"Setiriň soňky glif alternatiwalary",
+"Satr ahırıdagı glif muqobilläri"
+],
+"94": [
+"Soňky görnüşler #2",
+"Ahırgı şakllä #2"
+],
+"95": [
+"Soňky görnüşler #3",
+"Ahırgı şakllä #3"
+],
+"96": [
+"Soňky görnüşler",
+"Ahırgı şakllä"
+],
+"97": [
+"Tekizlenen aksent görnüşleri",
+"Tekislänğän urğu şaklläri"
+],
+"98": [
+"Droblar",
+"Kasrla"
+],
+"99": [
+"Doly inler",
+"Toliq englä"
+],
+"100": [
+"Ýarym görnüşler",
+"Yarım şakllä"
+],
+"101": [
+"Halant görnüşleri",
+"Halant şaklläri"
+],
+"102": [
+"Alternatiw ýarym inler",
+"Muqobil yarım englä"
+],
+"103": [
+"Taryhy görnüşler",
+"Tarixiy şakllä"
+],
+"104": [
+"Keseligine kana alternatiwalary",
+"Gorizontal kana muqobilläri"
+],
+"105": [
+"Taryhy ligaturalar",
+"Tarixiy ligaturala"
+],
+"106": [
+"Hangul",
+"Hangul"
+],
+"107": [
+"Hojo kanji görnüşleri",
+"Hojo kanji şaklläri"
+],
+"108": [
+"Ýarym inler",
+"Yarım englä"
+],
+"109": [
+"Başdaky görnüşler",
+"Baştagı şakllä"
+],
+"110": [
+"Aýratyn görnüşler",
+"Alohida şakllä"
+],
+"111": [
+"Kursiwler",
+"Kursivla"
+],
+"112": [
+"Deňleşdirme alternatiwalary",
+"Tekisläş muqobilläri"
+],
+"113": [
+"JIS78 görnüşleri",
+"JIS78 şaklläri"
+],
+"114": [
+"JIS83 görnüşleri",
+"JIS83 şaklläri"
+],
+"115": [
+"JIS90 görnüşleri",
+"JIS90 şaklläri"
+],
+"116": [
+"JIS2004 görnüşleri",
+"JIS2004 şaklläri"
+],
+"117": [
+"Kerning",
+"Kerning"
+],
+"118": [
+"Çep serhetler",
+"Çap çegarala"
+],
+"119": [
+"Standart ligaturalar",
+"Standart ligaturala"
+],
+"120": [
+"Başdaky jamo görnüşleri",
+"Baştagı jamo şaklläri"
+],
+"121": [
+"Setir sanlary",
+"Satr raqamları"
+],
+"122": [
+"Ýerlileşdirilen görnüşler",
+"Mahalliylaştırılğan şakllä"
+],
+"123": [
+"Çepden saga alternatiwalar",
+"Çapdan ongğa muqobilla"
+],
+"124": [
+"Çepden saga aýna görnüşler",
+"Çapdan ongğa aks şakllä"
+],
+"125": [
+"Belgi ýerleşişi",
+"Belgi jaylaşuvı"
+],
+"126": [
+"Ortadaky görnüşler #2",
+"Ortadagı şakllä #2"
+],
+"127": [
+"Ortadaky görnüşler",
+"Ortadagı şakllä"
+],
+"128": [
+"Matematiki grek",
+"Matematik yunon"
+],
+"129": [
+"Belgiden belgä ýerleşiş",
+"Belgidän belgigä jaylaşuv"
+],
+"130": [
+"Çalyşma arkaly belgi ýerleşişi",
+"Almaştırış orqalı belgi jaylaşuvı"
+],
+"131": [
+"Alternatiw bellik görnüşleri",
+"Muqobil izoh şaklläri"
+],
+"132": [
+"NLC kanji görnüşleri",
+"NLC kanji şaklläri"
+],
+"133": [
+"Nukta görnüşleri",
+"Nukta şaklläri"
+],
+"134": [
+"Sanawjylar",
+"Kasr suratları"
+],
+"135": [
+"Köne stil sanlar",
+"Eski uslub raqamla"
+],
+"136": [
+"Optiki serhetler",
+"Optik çegarala"
+],
+"137": [
+"Tertip sanlary",
+"Tartib sanları"
+],
+"138": [
+"Bezegler",
+"Bezäkla"
+],
+"139": [
+"Proporsional alternatiw inler",
+"Proportsional muqobil englä"
+],
+"140": [
+"Kiçi baş harplar (petite)",
+"Kiçik bas harfla (petite)"
+],
+"141": [
+"Proporsional kana",
+"Proportsional kana"
+],
+"142": [
+"Proporsional sanlar",
+"Proportsional raqamla"
+],
+"143": [
+"Esasdan öňki görnüşler",
+"Asosdan aldıngı şakllä"
+],
+"144": [
+"Esasdan öňki çalyşmalar",
+"Asosdan aldıngı almaştırışla"
+],
+"145": [
+"Esasdan soňky görnüşler",
+"Asosdan songgı şakllä"
+],
+"146": [
+"Esasdan soňky çalyşmalar",
+"Asosdan songgı almaştırışla"
+],
+"147": [
+"Proporsional inler",
+"Proportsional englä"
+],
+"148": [
+"Çärýek inler",
+"Çärak englä"
+],
+"149": [
+"Tötänleýin",
+"Tasodifiy"
+],
+"150": [
+"Hökmany kontekst alternatiwalary",
+"Majburiy kontekst muqobilläri"
+],
+"151": [
+"Rakar görnüşleri",
+"Rakar şaklläri"
+],
+"152": [
+"Hökmany ligaturalar",
+"Majburiy ligaturala"
+],
+"153": [
+"Reph görnüşleri",
+"Reph şaklläri"
+],
+"154": [
+"Sag serhetler",
+"Ong çegarala"
+],
+"155": [
+"Sagdan çepe alternatiwalar",
+"Ongdan çapqa muqobilla"
+],
+"156": [
+"Sagdan çepe aýna görnüşler",
+"Ongdan çapqa aks şakllä"
+],
+"157": [
+"Ruby bellik görnüşleri",
+"Ruby izoh şaklläri"
+],
+"158": [
+"Hökmany üýtgeýiş alternatiwalary",
+"Majburiy variatsiya muqobilläri"
+],
+"159": [
+"Stil alternatiwalary",
+"Uslub muqobilläri"
+],
+"160": [
+"Ylmy aşaky indeksler",
+"Ilmiy past indekslä"
+],
+"161": [
+"Optiki ölçeg",
+"Optik ölçäm"
+],
+"162": [
+"Kiçi baş harplar",
+"Kiçik bas harfla"
+],
+"163": [
+"Ýönekeýleşdirilen görnüşler",
+"Soddalaştırılğan şakllä"
+],
+"164": [
+"Stil toplumy 1",
+"Uslub toplamı 1"
+],
+"165": [
+"Stil toplumy 2",
+"Uslub toplamı 2"
+],
+"166": [
+"Stil toplumy 3",
+"Uslub toplamı 3"
+],
+"167": [
+"Stil toplumy 4",
+"Uslub toplamı 4"
+],
+"168": [
+"Stil toplumy 5",
+"Uslub toplamı 5"
+],
+"169": [
+"Stil toplumy 6",
+"Uslub toplamı 6"
+],
+"170": [
+"Stil toplumy 7",
+"Uslub toplamı 7"
+],
+"171": [
+"Stil toplumy 8",
+"Uslub toplamı 8"
+],
+"172": [
+"Stil toplumy 9",
+"Uslub toplamı 9"
+],
+"173": [
+"Stil toplumy 10",
+"Uslub toplamı 10"
+],
+"174": [
+"Stil toplumy 11",
+"Uslub toplamı 11"
+],
+"175": [
+"Stil toplumy 12",
+"Uslub toplamı 12"
+],
+"176": [
+"Stil toplumy 13",
+"Uslub toplamı 13"
+],
+"177": [
+"Stil toplumy 14",
+"Uslub toplamı 14"
+],
+"178": [
+"Stil toplumy 15",
+"Uslub toplamı 15"
+],
+"179": [
+"Stil toplumy 16",
+"Uslub toplamı 16"
+],
+"180": [
+"Stil toplumy 17",
+"Uslub toplamı 17"
+],
+"181": [
+"Stil toplumy 18",
+"Uslub toplamı 18"
+],
+"182": [
+"Stil toplumy 19",
+"Uslub toplamı 19"
+],
+"183": [
+"Stil toplumy 20",
+"Uslub toplamı 20"
+],
+"184": [
+"Matematiki ýazuw stil alternatiwalary",
+"Matematik yazuv uslubı muqobilläri"
+],
+"185": [
+"Uzalýan glif dargadylyşy",
+"Çozıladığan glif ajratılışı"
+],
+"186": [
+"Aşaky indeks",
+"Past indeks"
+],
+"187": [
+"Ýokarky indeks",
+"Yuqarı indeks"
+],
+"188": [
+"Bezeg",
+"Bezäk"
+],
+"189": [
+"Sözbaşy",
+"Sarlavha"
+],
+"190": [
+"Soňky jamo görnüşleri",
+"Ahırgı jamo şaklläri"
+],
+"191": [
+"Däp bolan at görnüşleri",
+"Anʼanaviy at şaklläri"
+],
+"192": [
+"Tablisa sanlary",
+"Jadval raqamları"
+],
+"193": [
+"Däp bolan görnüşler",
+"Anʼanaviy şakllä"
+],
+"194": [
+"Üçden bir inler",
+"Üçdän bir englä"
+],
+"195": [
+"Bir registr",
+"Bir registr"
+],
+"196": [
+"Alternatiw dik ölçegler",
+"Muqobil vertikal ölçämlä"
+],
+"197": [
+"Wattu görnüşleri",
+"Vattu variantları"
+],
+"198": [
+"Dik ýazuw",
+"Vertikal yazuv"
+],
+"199": [
+"Alternatiw dik ýarym ölçegler",
+"Muqobil vertikal yarım ölçämlä"
+],
+"200": [
+"Çekimli jamo görnüşleri",
+"Unli jamo şaklläri"
+],
+"201": [
+"Dik kana alternatiwalary",
+"Vertikal kana muqobilläri"
+],
+"202": [
+"Dik kerning",
+"Vertikal kerning"
+],
+"203": [
+"Proporsional alternatiw dik ölçegler",
+"Proportsional muqobil vertikal ölçämlä"
+],
+"204": [
+"Dik alternatiwalar we aýlaw",
+"Vertikal muqobilla va aylantırış"
+],
+"205": [
+"Aýlaw üçin dik alternatiwalar",
+"Aylantırış üçün vertikal muqobilla"
+],
+"206": [
+"Çyzykly nol",
+"Çiziqlı nol"
+]
+}

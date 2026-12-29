@@ -1,0 +1,547 @@
+# AIOS own screens: assistant, voice match, first start, updates.
+# License: same as AIOS (open source).
+msgid ""
+msgstr ""
+"Project-Id-Version: aios 1.0\n"
+"POT-Creation-Date: 2026-12-29 07:20+0000\n"
+"PO-Revision-Date: 2026-12-29 07:20+0000\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "AIOS Assistant"
+msgstr ""
+
+msgid "Ask anything. Everything stays on this computer."
+msgstr ""
+
+msgid "Offline"
+msgstr ""
+
+msgid "Thinking…"
+msgstr ""
+
+msgid "Listening…"
+msgstr ""
+
+msgid "Speaking…"
+msgstr ""
+
+msgid "Stop"
+msgstr ""
+
+msgid "Send"
+msgstr ""
+
+msgid "Type or say a command"
+msgstr ""
+
+msgid "Copy answer"
+msgstr ""
+
+msgid "Run in Terminal"
+msgstr ""
+
+msgid "Explain this command"
+msgstr ""
+
+msgid "Explain this error"
+msgstr ""
+
+msgid "Summarize this file"
+msgstr ""
+
+msgid "Ask AIOS about this"
+msgstr ""
+
+msgid "Clear conversation"
+msgstr ""
+
+msgid "New conversation"
+msgstr ""
+
+msgid "The answer may be wrong. Check important facts."
+msgstr ""
+
+#, c-format
+msgid "The assistant wants to run: %s"
+msgstr ""
+
+msgid "Allow once"
+msgstr ""
+
+msgid "Deny"
+msgstr ""
+
+msgid ""
+"Not enough memory. The assistant will answer after other apps free memory."
+msgstr ""
+
+msgid "The AI model is loading…"
+msgstr ""
+
+msgid "The AI model could not be loaded"
+msgstr ""
+
+msgid "AI model"
+msgstr ""
+
+#, c-format
+msgid "Model size: %s"
+msgstr ""
+
+msgid "Memory limit for AI"
+msgstr ""
+
+msgid "Unload the model when idle"
+msgstr ""
+
+msgid "Voice Assistant"
+msgstr ""
+
+msgid "Wake word"
+msgstr ""
+
+#, c-format
+msgid "Say “%s” to start"
+msgstr ""
+
+msgid "Only the owner's voice is obeyed"
+msgstr ""
+
+msgid "Set Up Voice Match"
+msgstr ""
+
+msgid "Read the sentence on the screen aloud"
+msgstr ""
+
+#, c-format
+msgid "Sentence %d of %d"
+msgstr ""
+
+msgid "Speak a little louder"
+msgstr ""
+
+msgid "Too much background noise. Move to a quieter place."
+msgstr ""
+
+msgid "Voice match is ready"
+msgstr ""
+
+msgid ""
+"Your voiceprint is stored encrypted on this computer and never leaves it."
+msgstr ""
+
+msgid "Retrain Voiceprint"
+msgstr ""
+
+msgid "Delete Voiceprint"
+msgstr ""
+
+msgid ""
+"Delete the voiceprint? The voice assistant will stop working until you set "
+"it up again."
+msgstr ""
+
+msgid "Voice not recognized. Command ignored."
+msgstr ""
+
+msgid "This sounded like a recording. Command ignored."
+msgstr ""
+
+msgid "Your voice has been hard to match lately. Retrain the voiceprint?"
+msgstr ""
+
+msgid "Confirm on screen to continue"
+msgstr ""
+
+msgid "Confirm with your PIN or fingerprint"
+msgstr ""
+
+msgid "Unlock the screen to do this"
+msgstr ""
+
+msgid "While the screen is locked, I can only answer simple questions."
+msgstr ""
+
+msgid "Safe actions"
+msgstr ""
+
+msgid "Actions that need an unlocked screen"
+msgstr ""
+
+msgid "Actions that need your confirmation"
+msgstr ""
+
+msgid "Voice action log"
+msgstr ""
+
+#, c-format
+msgid "Done: %s"
+msgstr ""
+
+#, c-format
+msgid "Refused: %s"
+msgstr ""
+
+msgid "Spoken replies"
+msgstr ""
+
+msgid "Reply voice"
+msgstr ""
+
+msgid "Speaking speed"
+msgstr ""
+
+msgid "Use the microphone only after the wake word"
+msgstr ""
+
+msgid "Microphone is in use by the assistant"
+msgstr ""
+
+msgid "Hacker Tools"
+msgstr ""
+
+msgid ""
+"Start an attack tool only against systems you own or have written permission"
+" to test."
+msgstr ""
+
+msgid "I have permission to test this target"
+msgstr ""
+
+msgid "Network access is off for this tool"
+msgstr ""
+
+msgid "Privacy"
+msgstr ""
+
+msgid "No data is sent to the internet"
+msgstr ""
+
+msgid "Forget everything the assistant remembers"
+msgstr ""
+
+msgid "Assistant memory"
+msgstr ""
+
+msgid "Remember things I tell you"
+msgstr ""
+
+msgid "Language of answers"
+msgstr ""
+
+msgid "Same as the system"
+msgstr ""
+
+msgid "Khorezmian"
+msgstr ""
+
+msgid "Uzbek"
+msgstr ""
+
+msgid "Turkmen"
+msgstr ""
+
+msgid "Welcome to AIOS"
+msgstr ""
+
+msgid "Your computer, your AI, your data."
+msgstr ""
+
+msgid "Next"
+msgstr ""
+
+msgid "Back"
+msgstr ""
+
+msgid "Skip"
+msgstr ""
+
+msgid "Finish"
+msgstr ""
+
+msgid "Updates"
+msgstr ""
+
+msgid "A new system version is ready. Restart to use it."
+msgstr ""
+
+msgid "Restart Now"
+msgstr ""
+
+msgid "Later"
+msgstr ""
+
+msgid "The update failed. The previous version was restored."
+msgstr ""
+
+msgid "Usage: aios ask|explain|why|suggest|summarize|status [text]"
+msgstr ""
+
+msgid "Nothing to send."
+msgstr ""
+
+msgid "Model: %s"
+msgstr ""
+
+msgid "Loaded: %s"
+msgstr ""
+
+msgid "Memory limit for AI: %s"
+msgstr ""
+
+msgid ""
+"Check the command before you run it. The assistant never runs it for you."
+msgstr ""
+
+msgid "yes"
+msgstr ""
+
+msgid "no"
+msgstr ""
+
+msgid "Give a text file to summarize."
+msgstr ""
+
+msgid "Unknown command: %s"
+msgstr ""
+
+msgid "The AI model is not installed."
+msgstr ""
+
+msgid ""
+"Not enough memory to start the AI model. Close some apps and try again."
+msgstr ""
+
+msgid "The AI model file is damaged. Reinstall it."
+msgstr ""
+
+msgid "The AI engine is not installed."
+msgstr ""
+
+msgid "The AI model could not be started."
+msgstr ""
+
+msgid "The AI model stopped with an error."
+msgstr ""
+
+msgid "The request could not be read."
+msgstr ""
+
+msgid "Stopped."
+msgstr ""
+
+msgid "The AI service is not running."
+msgstr ""
+
+msgid "Opening %s"
+msgstr ""
+
+msgid "I could not find an app called %s."
+msgstr ""
+
+msgid "Ask the assistant"
+msgstr ""
+
+msgid "I can't do this by voice. Do it on the screen."
+msgstr ""
+
+msgid "The command is on the screen. Check it before you run it."
+msgstr ""
+
+msgid "I could not hear you. Please try again closer to the microphone."
+msgstr ""
+
+msgid "That did not sound like the same voice. Please try again."
+msgstr ""
+
+msgid "Please try again"
+msgstr ""
+
+msgid ""
+"The voiceprint could not be saved. Unlock the login keyring and try again."
+msgstr ""
+
+msgid "(Answer in two or three short spoken sentences.)"
+msgstr ""
+
+msgid "The voice model could not be loaded."
+msgstr ""
+
+msgid "Clear the conversation"
+msgstr ""
+
+msgid "Assistant settings"
+msgstr ""
+
+msgid "Ask"
+msgstr ""
+
+msgid "Suggest a command"
+msgstr ""
+
+msgid "AI service is off"
+msgstr ""
+
+msgid "Keep the conversation on this computer between sessions"
+msgstr ""
+
+msgid "Unload the model now"
+msgstr ""
+
+msgid "Frees memory; the model loads again on the next question"
+msgstr ""
+
+msgid "Unload"
+msgstr ""
+
+msgid "How to speak to it"
+msgstr ""
+
+msgid "Record"
+msgstr ""
+
+msgid "Copy"
+msgstr ""
+
+msgid "Press Super+Alt+Space and speak"
+msgstr ""
+
+msgid "The microphone opens only after you press the keys"
+msgstr ""
+
+msgid "The voice service is not running"
+msgstr ""
+
+msgid "After %d minutes"
+msgstr ""
+
+msgid "ready"
+msgstr ""
+
+msgid "No terminal app found"
+msgstr ""
+
+msgid "This file could not be read"
+msgstr ""
+
+msgid "Press Enter to close."
+msgstr ""
+
+msgid "This computer has no encrypted disk."
+msgstr ""
+
+msgid "The security chip no longer unlocks the disk."
+msgstr ""
+
+msgid ""
+"No security chip (TPM 2.0) was found. Turn it on in the firmware settings, "
+"or keep using the passphrase."
+msgstr ""
+
+msgid ""
+"Secure Boot is off. Turn it on in the firmware settings first, so the chip "
+"can check the boot chain."
+msgstr ""
+
+msgid ""
+"Step 1 of 2: a recovery key. Write it down and keep it away from the "
+"computer. It unlocks the disk if the chip or the PIN fails."
+msgstr ""
+
+msgid ""
+"Step 2 of 2: enter the disk passphrase, then choose a PIN of at least 6 "
+"characters."
+msgstr ""
+
+msgid "Done. From the next start, type your PIN to unlock the disk."
+msgstr ""
+
+msgid ""
+"The security chip was not set up. The passphrase still unlocks the disk."
+msgstr ""
+
+msgid "Unlock the disk with a PIN"
+msgstr ""
+
+msgid ""
+"This computer has a security chip. Open “Disk unlock with the security chip”"
+" to use a short PIN instead of the long passphrase."
+msgstr ""
+
+msgid "A security fix is installed. It protects you after the next restart."
+msgstr ""
+
+msgid "AIOS is already on $NEW."
+msgstr ""
+
+msgid "AIOS is now on Debian $NEW. Restart to finish."
+msgstr ""
+
+msgid "At least 8 GB of free space is needed."
+msgstr ""
+
+msgid "Connect the charger first."
+msgstr ""
+
+msgid "Debian $NEW is not the stable release yet. AIOS waits for it."
+msgstr ""
+
+msgid "Give the code name of the new Debian release."
+msgstr ""
+
+msgid "Install the current updates first, then start again."
+msgstr ""
+
+msgid ""
+"No snapshot is possible on this disk. Back up your files before going on."
+msgstr ""
+
+msgid "Ready to upgrade."
+msgstr ""
+
+msgid "Restart to finish the security update"
+msgstr ""
+
+msgid ""
+"Some packages are half installed. Repair them first: sudo dpkg --configure "
+"-a"
+msgstr ""
+
+msgid "The snapshot failed, so nothing was changed."
+msgstr ""
+
+msgid ""
+"The upgrade finished, but an AIOS check failed. Run aios-release-upgrade "
+"again, or go back to the snapshot in Timeshift."
+msgstr ""
+
+msgid "Type yes to go on:"
+msgstr ""
+
+msgid "Allow this USB device?"
+msgstr ""
+
+msgid "A USB device was plugged in while the screen was locked"
+msgstr ""
+
+msgid "%s is blocked until you allow it."
+msgstr ""
+
+msgid ""
+"It says it is a keyboard or mouse and also something else. If you plugged in"
+" a flash drive, do not allow it."
+msgstr ""
+
+msgid ""
+"It is a keyboard or mouse. Allow it only if you plugged it in yourself."
+msgstr ""
+
+msgid "Allow"
+msgstr ""
+
+msgid "Keep blocked"
+msgstr ""

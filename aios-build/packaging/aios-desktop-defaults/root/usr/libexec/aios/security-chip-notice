@@ -1,0 +1,14 @@
+#!/bin/sh
+# Once, after install: if the disk is encrypted, a TPM 2.0 is present and not yet used, say so.
+mark="${XDG_STATE_HOME:-$HOME/.local/state}/aios/security-chip-notice"
+[ -e "$mark" ] && exit 0
+mkdir -p "$(dirname "$mark")"; touch "$mark"
+[ -s /etc/crypttab ] || exit 0
+ls /sys/class/tpm/tpm0 >/dev/null 2>&1 || exit 0
+[ "$(cat /sys/class/tpm/tpm0/tpm_version_major 2>/dev/null)" = 2 ] || exit 0
+. gettext.sh; export TEXTDOMAIN=aios
+gdbus call --session --dest org.freedesktop.Notifications --object-path /org/freedesktop/Notifications \
+  --method org.freedesktop.Notifications.Notify AIOS 0 security-high-symbolic \
+  "$(gettext 'Unlock the disk with a PIN')" \
+  "$(gettext 'This computer has a security chip. Open “Disk unlock with the security chip” to use a short PIN instead of the long passphrase.')" \
+  '[]' '{}' 15000 >/dev/null 2>&1 || true

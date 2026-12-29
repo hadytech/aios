@@ -1,0 +1,5 @@
+// AIOS checks for security fixes every hour (the apt timers run hourly, see apt-daily*.timer.d).
+APT::Periodic::Update-Package-Lists "always";
+APT::Periodic::Unattended-Upgrade "always";
+APT::Periodic::Download-Upgradeable-Packages "1";
+APT::Periodic::AutocleanInterval "7";

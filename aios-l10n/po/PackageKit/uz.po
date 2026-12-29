@@ -1,0 +1,2361 @@
+# Uzbek translation (new Latin alphabet) for PackageKit, made for AIOS from the upstream template.
+msgid ""
+msgstr ""
+"Project-Id-Version: PackageKit\n"
+"Report-Msgid-Bugs-To: packagekit@lists.freedesktop.org\n"
+"POT-Creation-Date: 2026-12-20 09:53+0100\n"
+"PO-Revision-Date: 2026-11-13 05:51+0000\n"
+"Last-Translator: AIOS translation team\n"
+"Language-Team: Uzbek (AIOS)\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Weblate 2026.12.dev0\n"
+
+#. TRANSLATORS: this is a percentage value we use in messages, e.g. "90%"
+#: client/pk-offline-update.c:167
+#, c-format
+msgid "%i%%"
+msgstr "%i%%"
+
+#. TRANSLATORS: this is the message we send plymouth to
+#. * advise of the new percentage completion when installing OS upgrades
+#: client/pk-offline-update.c:173
+msgid "Installing System Upgrade"
+msgstr "Tizim yangilanişi örnatilmoqda"
+
+#. TRANSLATORS: this is the message we send plymouth to
+#. * advise of the new percentage completion when installing updates
+#: client/pk-offline-update.c:177
+msgid "Installing Updates"
+msgstr "Yangilanişlar örnatilmoqda"
+
+#. TRANSLATORS: we've finished doing offline updates
+#: client/pk-offline-update.c:214
+msgid "Shutting down after installing updates…"
+msgstr "Yangilanişlar örnatilgaç öçirilmoqda…"
+
+#. TRANSLATORS: we've finished doing offline updates
+#: client/pk-offline-update.c:217
+msgid "Rebooting after installing updates…"
+msgstr "Yangilanişlar örnatilgaç qayta işga tuşirilmoqda…"
+
+#. TRANSLATORS: we've started doing offline updates
+#: client/pk-offline-update.c:434
+msgid "Installing updates; this could take a while..."
+msgstr "Yangilanişlar örnatilmoqda; bu biroz vaqt olişi mumkin..."
+
+#. TRANSLATORS: we've started doing an offline OS upgrade
+#: client/pk-offline-update.c:465
+msgid "Installing operating system upgrade; this could take a while..."
+msgstr ""
+"Operatsion tizim yangilanişi örnatilmoqda; bu biroz vaqt olişi mumkin..."
+
+#. TRANSLATORS: This is when the daemon crashed, and we are up
+#. * shit creek without a paddle
+#: client/pkgc-context.c:130
+msgid "The daemon crashed mid-transaction!"
+msgstr "Xizmat tranzaksiya örtasida işdan çiqdi!"
+
+#. TRANSLATORS: command line argument, do we just download or apply changes
+#: client/pkgc-manage.c:83
+msgid "Only download the packages, do not change anything"
+msgstr "Faqat paketlarni yuklab oliş, heç narsani özgartirmaslik"
+
+#. TRANSLATORS: command line argument, apply the changes in the offline update
+#. mode
+#: client/pkgc-manage.c:90
+msgid ""
+"Download everything and schedule it to be applied offline, while the system "
+"restarts"
+msgstr ""
+"Hammasini yuklab oliş va tizim qayta işga tuşganda oflayn qöllaşni "
+"rejalaştiriş"
+
+#. TRANSLATORS: command line argument, do we allow package downgrades
+#: client/pkgc-manage.c:97
+msgid "Allow package downgrades"
+msgstr "Paketlarni eski versiyaga qaytarişga ruxsat beriş"
+
+#. TRANSLATORS: command line argument, do we allow package re-installations
+#: client/pkgc-manage.c:104
+msgid "Allow package re-installations"
+msgstr "Paketlarni qayta örnatişga ruxsat beriş"
+
+#. TRANSLATORS: command line argument
+#: client/pkgc-manage.c:111
+msgid "Allow installation of untrusted packages"
+msgstr "Işonçsiz paketlarni örnatişga ruxsat beriş"
+
+#. TRANSLATORS: command line argument
+#: client/pkgc-manage.c:118
+msgid "Do not automatically remove unused dependencies"
+msgstr "Işlatilmagan boğliqliklarni avtomatik olib taşlamaslik"
+
+#. TRANSLATORS: command line argument, remove configuration files too
+#: client/pkgc-manage.c:125
+msgid ""
+"Also remove residual data (config files, databases, etc.) when removing "
+"packages"
+msgstr ""
+"Paketlarni olib taşlaganda qoldiq maʼlumotlarni (sozlama fayllari, "
+"maʼlumotlar bazalari va h.k.) ham olib taşlaş"
+
+#. TRANSLATORS: command line argument
+#: client/pkgc-manage.c:132
+msgid "Maximum metadata cache age in seconds (default: 3 days)"
+msgstr "Metamaʼlumotlar keşining maksimal yoşi, soniyada (standart: 3 kun)"
+
+#: client/pkgc-manage.c:132
+msgid "SECONDS"
+msgstr "SECONDS"
+
+#: client/pkgc-manage.c:204
+msgid "A system restart is required to complete the changes."
+msgstr "Özgarişlarni yakunlaş uçun tizimni qayta işga tuşiriş kerak."
+
+#: client/pkgc-manage.c:209
+msgid "You need to log out and back in to complete the changes."
+msgstr "Özgarişlarni yakunlaş uçun tizimdan çiqib, qayta kirişingiz kerak."
+
+#: client/pkgc-manage.c:215
+msgid "Affected applications need to be restarted to complete the changes."
+msgstr ""
+"Özgarişlarni yakunlaş uçun taʼsirlangan ilovalarni qayta işga tuşiriş kerak."
+
+#. TRANSLATORS: Description for pkgcli refresh
+#: client/pkgc-manage.c:298
+msgid "Refresh the package metadata cache."
+msgstr "Paket metamaʼlumotlari keşini yangilaş."
+
+#: client/pkgc-manage.c:324
+msgid "Package metadata refreshed"
+msgstr "Paket metamaʼlumotlari yangilandi"
+
+#. TRANSLATORS: Description for pkgcli install
+#: client/pkgc-manage.c:349
+msgid "Install one or more packages or local package files."
+msgstr "Bir yoki bir neçta paket yoki mahalliy paket faylini örnatiş."
+
+#. TRANSLATORS: There was an error finding a package
+#. * for installation. The detailed error follows.
+#. TRANSLATORS: We were unable to find a package for installation.
+#: client/pkgc-manage.c:411 client/pkgc-manage.c:425
+#, c-format
+msgid "Could not find any available package: %s"
+msgstr "Mavjud paket topilmadi: %s"
+
+#: client/pkgc-manage.c:430
+msgid "The selected package is already installed."
+msgstr "Tanlangan paket allaqaçon örnatilgan."
+
+#: client/pkgc-manage.c:486 client/pkgc-util.c:1702
+#, c-format
+msgid "Package not found: %s"
+msgstr "Paket topilmadi: %s"
+
+#. TRANSLATORS: Description for pkgcli remove
+#: client/pkgc-manage.c:527
+msgid "Remove one or more packages from the system."
+msgstr "Tizimdan bir yoki bir neçta paketni olib taşlaş."
+
+#: client/pkgc-manage.c:548
+#, c-format
+msgid "Could not find installed packages: %s"
+msgstr "Örnatilgan paketlar topilmadi: %s"
+
+#. TRANSLATORS: Description for pkgcli download
+#: client/pkgc-manage.c:590
+msgid "Download packages to the specified directory without installing."
+msgstr "Paketlarni örnatmasdan körsatilgan jildga yuklab oliş."
+
+#. TRANSLATORS: There was an error getting the
+#. * details about the package. The detailed error follows
+#: client/pkgc-manage.c:603 client/pkgc-query.c:545 client/pkgc-query.c:889
+#, c-format
+msgid "Could not find packages: %s"
+msgstr "Paketlar topilmadi: %s"
+
+#: client/pkgc-manage.c:611
+#, c-format
+msgid "Directory does not exist: %s"
+msgstr "Jild mavjud emas: %s"
+
+#. TRANSLATORS: Description for pkgcli update
+#: client/pkgc-manage.c:655
+msgid "Update all packages or specific packages to their latest versions."
+msgstr ""
+"Barça paketlarni yoki maʼlum paketlarni eng sönggi versiyalariga yangilaş."
+
+#: client/pkgc-manage.c:678
+#, c-format
+msgid "Could not find packages to update: %s"
+msgstr "Yangilanadigan paketlar topilmadi: %s"
+
+#: client/pkgc-manage.c:708 client/pkgc-manage.c:1035
+#, c-format
+msgid "Failed to get updates: %s"
+msgstr "Yangilanişlarni olib bölmadi: %s"
+
+#: client/pkgc-manage.c:720 client/pkgc-manage.c:1043
+msgid "No packages require updating"
+msgstr "Heç bir paket yangilanişni talab qilmaydi"
+
+#: client/pkgc-manage.c:758 client/pkgc-manage.c:895
+msgid "No offline update is scheduled."
+msgstr "Oflayn yangilaniş rejalaştirilmagan."
+
+#: client/pkgc-manage.c:761
+#, c-format
+msgid "Failed to trigger offline update: %s"
+msgstr "Oflayn yangilanişni işga tuşirib bölmadi: %s"
+
+#: client/pkgc-manage.c:765
+msgid "Offline update triggered. It is applied on the next boot."
+msgstr "Oflayn yangilaniş işga tuşirildi. U keyingi yuklaşda qöllanadi."
+
+#. TRANSLATORS: Do not translate "offline-update trigger"
+#: client/pkgc-manage.c:786
+msgid ""
+"The offline update is scheduled, but the next boot does not apply it. Run "
+"'offline-update trigger' to change that."
+msgstr ""
+"Oflayn yangilaniş rejalaştirilgan, lekin keyingi yuklaşda qöllanmaydi. Buni "
+"özgartiriş uçun 'offline-update trigger' ni işga tuşiring."
+
+#: client/pkgc-manage.c:792
+msgid ""
+"Offline update scheduled. To apply it, shut down or reboot with the option "
+"to install updates, e.g. with 'systemctl reboot --apply-offline-update'."
+msgstr ""
+"Oflayn yangilaniş rejalaştirildi. Uni qöllaş uçun yangilanişlarni örnatiş "
+"varianti bilan öçiring yoki qayta işga tuşiring, masalan 'systemctl reboot "
+"--apply-offline-update' bilan."
+
+#. TRANSLATORS: Description of pkgcli upgrade-os. Do not translate "list-os-
+#. upgrades"/"update"
+#: client/pkgc-manage.c:816
+msgid ""
+"Upgrade the operating system to the release with the given upgrade ID.\n"
+"The available upgrade IDs are shown by `list-os-upgrades`.\n"
+"This command does not update packages within the current release, use `update` for that."
+msgstr ""
+"Operatsion tizimni berilgan yangilaniş ID siga ega relizga yangilaş.\n"
+"Mavjud yangilaniş ID lari `list-os-upgrades' bilan körsatiladi.\n"
+"Bu buyruq joriy relizdagi paketlarni yangilamaydi, buning uçun `update' dan foydalaning."
+
+#. TRANSLATORS: two command line options that exclude each other
+#: client/pkgc-manage.c:829
+#, c-format
+msgid "The options %s and %s can not be used together."
+msgstr "%s va %s variantlarini birga işlatib bölmaydi."
+
+#: client/pkgc-manage.c:876
+#, c-format
+msgid "Failed to read the offline update status: %s"
+msgstr "Oflayn yangilaniş holatini öqib bölmadi: %s"
+
+#: client/pkgc-manage.c:885
+#, c-format
+msgid "Offline update is triggered. Action after update: %s"
+msgstr "Oflayn yangilaniş işga tuşirilgan. Yangilanişdan keyingi amal: %s"
+
+#: client/pkgc-manage.c:888
+msgid ""
+"Offline update is scheduled. It is applied on request, when the system is "
+"shut down or rebooted."
+msgstr ""
+"Oflayn yangilaniş rejalaştirilgan. U sörov böyiça, tizim öçirilganda yoki "
+"qayta işga tuşirilganda qöllanadi."
+
+#: client/pkgc-manage.c:892
+msgid "Offline update is scheduled, but not triggered."
+msgstr "Oflayn yangilaniş rejalaştirilgan, lekin işga tuşirilmagan."
+
+#. TRANSLATORS: Packages that are scheduled for an offline update
+#: client/pkgc-manage.c:909
+msgid "Scheduled packages:"
+msgstr "Rejalaştirilgan paketlar:"
+
+#. TRANSLATORS: A system upgrade that is scheduled, e.g. "fedora-42"
+#: client/pkgc-manage.c:925
+#, c-format
+msgid "Scheduled system upgrade: %s"
+msgstr "Rejalaştirilgan tizim yangilanişi: %s"
+
+#: client/pkgc-manage.c:931
+msgid "No results from last offline update available."
+msgstr "Oxirgi oflayn yangilaniş natijalari mavjud emas."
+
+#: client/pkgc-manage.c:938
+#, c-format
+msgid "Last offline update failed: %s: %s"
+msgstr "Oxirgi oflayn yangilaniş muvaffaqiyatsiz: %s: %s"
+
+#: client/pkgc-manage.c:945
+msgid "Last offline update completed successfully"
+msgstr "Oxirgi oflayn yangilaniş muvaffaqiyatli yakunlandi"
+
+#: client/pkgc-manage.c:955
+#, c-format
+msgid "Updated: %s"
+msgstr "Yangilandi: %s"
+
+#. TRANSLATORS: Description of the pkgcli offline-update command.
+#. * The request values (trigger, prepare, etc.) are parameters and MUST NOT
+#. be translated.
+#: client/pkgc-manage.c:979
+msgid ""
+"Trigger & manage offline system updates.\n"
+"\n"
+"You can select one of these requests:\n"
+"  prepare - download all updates and schedule them as offline update (default)\n"
+"  trigger - make the next boot apply the scheduled offline update\n"
+"  cancel  - cancel the scheduled offline update\n"
+"  status  - show status information about a scheduled or finished offline update"
+msgstr ""
+"Oflayn tizim yangilanişlarini işga tuşiriş va boşqariş.\n"
+"\n"
+"Quyidagi sörovlardan birini tanlaşingiz mumkin:\n"
+"  prepare - barça yangilanişlarni yuklab oliş va oflayn yangilaniş sifatida rejalaştiriş (standart)\n"
+"  trigger - keyingi yuklaşda rejalaştirilgan oflayn yangilanişni qöllaş\n"
+"  cancel  - rejalaştirilgan oflayn yangilanişni bekor qiliş\n"
+"  status  - rejalaştirilgan yoki yakunlangan oflayn yangilaniş holatini körsatiş"
+
+#: client/pkgc-manage.c:1006
+#, c-format
+msgid "Failed to cancel offline update: %s"
+msgstr "Oflayn yangilanişni bekor qilib bölmadi: %s"
+
+#: client/pkgc-manage.c:1010
+msgid "Offline update cancelled"
+msgstr "Oflayn yangilaniş bekor qilindi"
+
+#: client/pkgc-manage.c:1064
+#, c-format
+msgid "Unknown offline-update request: %s"
+msgstr "Nomaʼlum offline-update sörovi: %s"
+
+#. TRANSLATORS: Description for pkgcli trust-key
+#: client/pkgc-manage.c:1085
+msgid "Trust the signing key with the given ID for verifying packages."
+msgstr "Paketlarni tekşiriş uçun berilgan ID li imzo kalitiga işoniş."
+
+#. TRANSLATORS: Description for pkgcli repair
+#: client/pkgc-manage.c:1120
+msgid "Attempt to repair the package management system."
+msgstr "Paketlarni boşqariş tizimini tuzatişga uriniş."
+
+#: client/pkgc-manage.c:1136
+msgid "System repaired successfully"
+msgstr "Tizim muvaffaqiyatli tuzatildi"
+
+#. TRANSLATORS: Description for pkgcli yield
+#: client/pkgc-manage.c:1158
+msgid ""
+"Cancel all queued package management tasks of all users and make the daemon "
+"quit as soon as the running tasks are done."
+msgstr ""
+"Barça foydalanuvçilarning navbatdagi paket boşqaruvi vazifalarini bekor "
+"qiliş va işlayotgan vazifalar tugagaç xizmatni töxtatiş."
+
+#: client/pkgc-manage.c:1168
+#, c-format
+msgid "Failed to make the daemon yield: %s"
+msgstr "Xizmatni böşatib bölmadi: %s"
+
+#. TRANSLATORS: Description for refresh command in pkgcli help
+#: client/pkgc-manage.c:1188
+msgid "Refresh package metadata"
+msgstr "Paket metamaʼlumotlarini yangilaş"
+
+#. TRANSLATORS: Description for install command in pkgcli help
+#: client/pkgc-manage.c:1195
+msgid "Install packages"
+msgstr "Paketlarni örnatiş"
+
+#. TRANSLATORS: Description for remove command in pkgcli help
+#: client/pkgc-manage.c:1202
+msgid "Remove packages"
+msgstr "Paketlarni olib taşlaş"
+
+#. TRANSLATORS: Description for update command in pkgcli help
+#: client/pkgc-manage.c:1209
+msgid "Update packages"
+msgstr "Paketlarni yangilaş"
+
+#. TRANSLATORS: Description for upgrade-os command in pkgcli help
+#: client/pkgc-manage.c:1216
+msgid "Upgrade the operating system to a new release"
+msgstr "Operatsion tizimni yangi relizga yangilaş"
+
+#. TRANSLATORS: Description for download command in pkgcli help
+#: client/pkgc-manage.c:1223
+msgid "Download packages"
+msgstr "Paketlarni yuklab oliş"
+
+#. TRANSLATORS: Description for offline-update command in pkgcli help
+#: client/pkgc-manage.c:1230
+msgid "Manage offline system updates"
+msgstr "Oflayn tizim yangilanişlarini boşqariş"
+
+#. TRANSLATORS: Description for trust-key command in pkgcli help
+#: client/pkgc-manage.c:1237
+msgid "Trust a package signing key"
+msgstr "Paket imzo kalitiga işoniş"
+
+#. TRANSLATORS: Description for repair command in pkgcli help
+#: client/pkgc-manage.c:1244
+msgid "Repair package system"
+msgstr "Paket tizimini tuzatiş"
+
+#. TRANSLATORS: Description for yield command in pkgcli help
+#: client/pkgc-manage.c:1251
+msgid "Stop all pending tasks and quit the daemon"
+msgstr "Kutilayotgan barça vazifalarni töxtatiş va xizmatdan çiqiş"
+
+#: client/pkgc-monitor.c:384
+msgid "Failed to get daemon state"
+msgstr "Xizmat holatini olib bölmadi"
+
+#: client/pkgc-monitor.c:454
+msgid "Failed to get properties"
+msgstr "Xususiyatlarni olib bölmadi"
+
+#. TRANSLATORS: Description for pkgcli monitor
+#: client/pkgc-monitor.c:476
+msgid "Monitor PackageKit D-Bus events"
+msgstr "PackageKit D-Bus hodisalarini kuzatiş"
+
+#. TRANSLATORS: Description for monitor command in pkgcli help
+#: client/pkgc-monitor.c:594
+msgid "Monitor PackageKit bus events"
+msgstr "PackageKit şina hodisalarini kuzatiş"
+
+#: client/pkgc-query.c:127
+msgid "There are no OS upgrades available."
+msgstr "Mavjud OT yangilanişlari yöq."
+
+#. TRANSLATORS: Description for pkgcli backend
+#: client/pkgc-query.c:256
+msgid "Show PackageKit backend information."
+msgstr "PackageKit backend maʼlumotini körsatiş."
+
+#: client/pkgc-query.c:300
+#, c-format
+msgid "Backend: %s"
+msgstr "Backend: %s"
+
+#: client/pkgc-query.c:303
+#, c-format
+msgid "Description: %s"
+msgstr "Tavsif: %s"
+
+#: client/pkgc-query.c:306
+#, c-format
+msgid "Author: %s"
+msgstr "Muallif: %s"
+
+#. add some extra space before the potentially long roles list
+#. TRANSLATORS: List of backend-roles
+#: client/pkgc-query.c:312
+#, c-format
+msgid "Roles: %s"
+msgstr "Rollar: %s"
+
+#. TRANSLATORS: Option of pkgcli history
+#: client/pkgc-query.c:335
+msgid "Show all details of every transaction"
+msgstr "Har bir tranzaksiyaning barça tafsilotlarini körsatiş"
+
+#. TRANSLATORS: Description for pkgcli history
+#: client/pkgc-query.c:346
+msgid "Show recent package management transactions."
+msgstr "Sönggi paket boşqaruvi tranzaksiyalarini körsatiş."
+
+#. TRANSLATORS: Description of the pkgcli search command. MODE values must not
+#. be translated!
+#: client/pkgc-query.c:390
+msgid ""
+"Search for packages matching the given patterns. If MODE is not specified, \n"
+"'details' search is performed.\n"
+"Possible search MODEs are:\n"
+"  name    - search by package name\n"
+"  details - search by package details (default)\n"
+"  file    - search by file name\n"
+"  group   - search by package group"
+msgstr ""
+"Berilgan namunalarga mos paketlarni qidiriş. Agar REJIM körsatilmasa, \n"
+"'details' qidiruvi bajariladi.\n"
+"Mumkin bölgan qidiruv REJIMlari:\n"
+"  name    - paket nomi böyiça qidiriş\n"
+"  details - paket tafsilotlari böyiça qidiriş (standart)\n"
+"  file    - fayl nomi böyiça qidiriş\n"
+"  group   - paket guruhi böyiça qidiriş"
+
+#: client/pkgc-query.c:418
+msgid "No search pattern specified"
+msgstr "Qidiruv namunasi körsatilmagan"
+
+#. TRANSLATORS: Description for pkgcli list
+#: client/pkgc-query.c:479
+msgid "List all packages or those matching a pattern."
+msgstr "Barça paketlar yoki namunaga mos paketlar röyxati."
+
+#. TRANSLATORS: Description for pkgcli show
+#: client/pkgc-query.c:524
+msgid "Show information about one or more packages."
+msgstr "Bir yoki bir neçta paket haqida maʼlumot körsatiş."
+
+#: client/pkgc-query.c:583 client/pkgc-query.c:869
+msgid "Check dependencies recursively"
+msgstr "Boğliqliklarni rekursiv tekşiriş"
+
+#. TRANSLATORS: Description for pkgcli list-dependencies
+#: client/pkgc-query.c:594
+msgid "Show dependencies for one or more packages."
+msgstr "Bir yoki bir neçta paket boğliqliklarini körsatiş."
+
+#: client/pkgc-query.c:602 client/pkgc-query.c:686 client/pkgc-query.c:800
+#, c-format
+msgid "Could not resolve packages: %s"
+msgstr "Paketlarni aniqlab bölmadi: %s"
+
+#. TRANSLATORS: Description for pkgcli what-provides
+#: client/pkgc-query.c:635
+msgid "Show which packages provide the specified capability."
+msgstr "Körsatilgan imkoniyatni qaysi paketlar taʼminlaşini körsatiş."
+
+#. TRANSLATORS: Description for pkgcli files
+#: client/pkgc-query.c:667
+msgid "List all files contained in one or more packages."
+msgstr "Bir yoki bir neçta paketdagi barça fayllar röyxati."
+
+#. TRANSLATORS: Description for pkgcli list-updates
+#: client/pkgc-query.c:760
+msgid "List all currently available package updates."
+msgstr "Hozirda mavjud barça paket yangilanişlari röyxati."
+
+#. TRANSLATORS: Description for pkgcli show-update
+#: client/pkgc-query.c:793
+msgid "Show detailed information about the specified package update."
+msgstr "Körsatilgan paket yangilanişi haqida batafsil maʼlumot körsatiş."
+
+#. TRANSLATORS: Description for pkgcli resolve
+#: client/pkgc-query.c:832
+msgid "Resolve package names to package IDs."
+msgstr "Paket nomlarini paket ID lariga aylantiriş."
+
+#. TRANSLATORS: Description for pkgcli list-requiring
+#: client/pkgc-query.c:880
+msgid "Show which packages require the specified packages."
+msgstr "Körsatilgan paketlarni qaysi paketlar talab qilişini körsatiş."
+
+#. TRANSLATORS: Description for pkgcli organization
+#: client/pkgc-query.c:924
+msgid "List all available filters and groups for package organization."
+msgstr "Paketlarni tartiblaş uçun barça mavjud filtr va guruhlar röyxati."
+
+#. TRANSLATORS: Header for list of available package filters
+#: client/pkgc-query.c:932
+msgid "Filters:"
+msgstr "Filtrlar:"
+
+#. TRANSLATORS: Header for list of available package groups
+#: client/pkgc-query.c:944
+msgid "Groups:"
+msgstr "Guruhlar:"
+
+#. TRANSLATORS: Description for pkgcli list-os-upgrades
+#: client/pkgc-query.c:967
+msgid "List the operating system releases this system can be upgraded to."
+msgstr ""
+"Bu tizim yangilanişi mumkin bölgan operatsion tizim relizlari röyxati."
+
+#. TRANSLATORS: we keep a database updated with the time that an
+#. * action was last executed
+#: client/pkgc-query.c:999
+msgid "Failed to get the time since this action was last completed"
+msgstr "Bu amal oxirgi marta bajarilganidan beri ötgan vaqtni olib bölmadi"
+
+#. TRANSLATORS: this is the time since this role was used
+#: client/pkgc-query.c:1012
+msgid "Elapsed time"
+msgstr "Ötgan vaqt"
+
+#. TRANSLATORS: Description for pkgcli last-time
+#: client/pkgc-query.c:1037
+msgid "Get time in seconds since the last specified action."
+msgstr "Körsatilgan oxirgi amaldan beri ötgan vaqtni soniyalarda oliş."
+
+#. TRANSLATORS: The user didn't specify what action to use
+#: client/pkgc-query.c:1048
+msgid "An action, e.g. 'update-packages' is required"
+msgstr "Amal kerak, masalan 'update-packages'"
+
+#. TRANSLATORS: The user specified an invalid action
+#: client/pkgc-query.c:1056
+msgid "A correct role is required"
+msgstr "Töğri rol kerak"
+
+#. TRANSLATORS: Description for backend command in pkgcli help
+#: client/pkgc-query.c:1080
+msgid "Show backend information"
+msgstr "Backend maʼlumotini körsatiş"
+
+#. TRANSLATORS: Description for history command in pkgcli help
+#: client/pkgc-query.c:1087
+msgid "Show transaction history"
+msgstr "Tranzaksiyalar tarixini körsatiş"
+
+#. TRANSLATORS: Description for search command in pkgcli help
+#: client/pkgc-query.c:1094
+msgid "Search for packages"
+msgstr "Paketlarni qidiriş"
+
+#. TRANSLATORS: Description for list command in pkgcli help
+#: client/pkgc-query.c:1101
+msgid "List packages"
+msgstr "Paketlar röyxati"
+
+#. TRANSLATORS: Description for show command in pkgcli help
+#: client/pkgc-query.c:1108
+msgid "Show package information"
+msgstr "Paket maʼlumotini körsatiş"
+
+#. TRANSLATORS: Description for list-dependencies command in pkgcli help
+#: client/pkgc-query.c:1115
+msgid "List dependencies of the specified package(s)"
+msgstr "Körsatilgan paket(lar) boğliqliklari röyxati"
+
+#. TRANSLATORS: Description for list-requiring command in pkgcli help
+#: client/pkgc-query.c:1123
+msgid "List other packages requiring the specified package(s)"
+msgstr "Körsatilgan paket(lar)ni talab qiladigan boşqa paketlar röyxati"
+
+#. TRANSLATORS: Description for what-provides command in pkgcli help
+#: client/pkgc-query.c:1131
+msgid "List packages providing a capability"
+msgstr "Imkoniyatni taʼminlovçi paketlar röyxati"
+
+#. TRANSLATORS: Description for files command in pkgcli help
+#: client/pkgc-query.c:1138
+msgid "Show files in package"
+msgstr "Paketdagi fayllarni körsatiş"
+
+#. TRANSLATORS: Description for list-updates command in pkgcli help
+#: client/pkgc-query.c:1145
+msgid "Get available updates"
+msgstr "Mavjud yangilanişlarni oliş"
+
+#. TRANSLATORS: Description for show-update command in pkgcli help
+#: client/pkgc-query.c:1152
+msgid "Get update details"
+msgstr "Yangilaniş tafsilotlarini oliş"
+
+#. TRANSLATORS: Description for resolve command in pkgcli help
+#: client/pkgc-query.c:1159
+msgid "Resolve package names"
+msgstr "Paket nomlarini aniqlaş"
+
+#. TRANSLATORS: Description for organization command in pkgcli help
+#: client/pkgc-query.c:1166
+msgid "List available filters and groups"
+msgstr "Mavjud filtr va guruhlar röyxati"
+
+#. TRANSLATORS: Description for list-os-upgrades command in pkgcli help
+#: client/pkgc-query.c:1173
+msgid "List available operating system upgrades"
+msgstr "Mavjud operatsion tizim yangilanişlari röyxati"
+
+#. TRANSLATORS: Description for last-time command in pkgcli help
+#: client/pkgc-query.c:1180
+msgid "Get time since last action"
+msgstr "Oxirgi amaldan beri ötgan vaqtni oliş"
+
+#. TRANSLATORS: Description for pkgcli repo-list
+#: client/pkgc-repo.c:79
+msgid "List all configured package repositories."
+msgstr "Barça sozlangan paket omborlari röyxati."
+
+#. TRANSLATORS: Description for pkgcli repo-enable
+#: client/pkgc-repo.c:113
+msgid "Enable the specified repository."
+msgstr "Körsatilgan omborni yoqiş."
+
+#: client/pkgc-repo.c:132
+#, c-format
+msgid "Repository '%s' enabled"
+msgstr "'%s' ombori yoqildi"
+
+#. TRANSLATORS: Description for pkgcli repo-disable
+#: client/pkgc-repo.c:154
+msgid "Disable the specified repository."
+msgstr "Körsatilgan omborni öçiriş."
+
+#: client/pkgc-repo.c:173
+#, c-format
+msgid "Repository '%s' disabled"
+msgstr "'%s' ombori öçirildi"
+
+#: client/pkgc-repo.c:196
+msgid "Automatically remove orphaned packages"
+msgstr "Yetim paketlarni avtomatik olib taşlaş"
+
+#. TRANSLATORS: Description for pkgcli repo-remove
+#: client/pkgc-repo.c:208
+msgid "Remove the specified repository."
+msgstr "Körsatilgan omborni olib taşlaş."
+
+#: client/pkgc-repo.c:228
+#, c-format
+msgid "Repository '%s' removed"
+msgstr "'%s' ombori olib taşlandi"
+
+#. TRANSLATORS: Description for repo-list command in pkgcli help
+#: client/pkgc-repo.c:246
+msgid "List repositories"
+msgstr "Omborlar röyxati"
+
+#. TRANSLATORS: Description for repo-enable command in pkgcli help
+#: client/pkgc-repo.c:253
+msgid "Enable a repository"
+msgstr "Omborni yoqiş"
+
+#. TRANSLATORS: Description for repo-disable command in pkgcli help
+#: client/pkgc-repo.c:260
+msgid "Disable a repository"
+msgstr "Omborni öçiriş"
+
+#. TRANSLATORS: Description for repo-remove command in pkgcli help
+#: client/pkgc-repo.c:267
+msgid "Remove a repository"
+msgstr "Omborni olib taşlaş"
+
+#: client/pkgc-util.c:110
+msgid "Not connected to PackageKit daemon"
+msgstr "PackageKit xizmatiga ulanmagan"
+
+#. TRANSLATORS: A duration in seconds
+#: client/pkgc-util.c:209
+#, c-format
+msgid "%u seconds"
+msgstr "%u soniya"
+
+#. TRANSLATORS: A duration in minutes & seconds
+#: client/pkgc-util.c:215
+#, c-format
+msgid "%u min %u sec"
+msgstr "%u daq %u son"
+
+#. TRANSLATORS: A duration in minutes
+#: client/pkgc-util.c:218
+#, c-format
+msgid "%u min"
+msgstr "%u daq"
+
+#. TRANSLATORS: A duration in hours & remaining minutes
+#: client/pkgc-util.c:225
+#, c-format
+msgid "%u h %u min"
+msgstr "%u soat %u daq"
+
+#. TRANSLATORS: A duration in hours
+#: client/pkgc-util.c:228
+#, c-format
+msgid "%u h"
+msgstr "%u soat"
+
+#. TRANSLATORS: A duration in days & remaining hours
+#: client/pkgc-util.c:235
+#, c-format
+msgid "%u days %u h"
+msgstr "%u kun %u soat"
+
+#. TRANSLATORS: A duration in days
+#: client/pkgc-util.c:238
+#, c-format
+msgid "%u days"
+msgstr "%u kun"
+
+#: client/pkgc-util.c:362
+msgid "Error"
+msgstr "Xato"
+
+#. TRANSLATORS: A warning message prefix, displayed on the command-line
+#: client/pkgc-util.c:394
+msgid "Warning:"
+msgstr "Ogohlantiriş:"
+
+#. TRANSLATORS: Shown in the help of a command, %s is a shorter alternative
+#. name for it
+#: client/pkgc-util.c:493
+#, c-format
+msgid "Alias: %s"
+msgstr "Taxallus: %s"
+
+#. TRANSLATORS: Failed to parse command-line options in pkgcli
+#: client/pkgc-util.c:527 client/pkgcli.c:194
+#, c-format
+msgid "Failed to parse options: %s"
+msgstr "Variantlarni tahlil qilib bölmadi: %s"
+
+#. TRANSLATORS: Usage summary in pkgcli if the user has provided the wrong
+#. number of parameters
+#: client/pkgc-util.c:535
+#, c-format
+msgid "Usage: %s %s %s"
+msgstr "Işlatilişi: %s %s %s"
+
+#. TRANSLATORS: the severity of a package update, keep this short
+#: client/pkgc-util.c:635
+msgid "high"
+msgstr "yuqori"
+
+#. TRANSLATORS: the severity of a package update, keep this short
+#: client/pkgc-util.c:640
+msgid "critical"
+msgstr "jiddiy"
+
+#. TRANSLATORS: Label for the package name in package details
+#. TRANSLATORS: Label for package update infos
+#: client/pkgc-util.c:813 client/pkgc-util.c:994
+msgid "Package:"
+msgstr "Paket:"
+
+#. TRANSLATORS: Label for the package version in package details
+#. TRANSLATORS: Label for the version of an OS release, e.g. "44"
+#: client/pkgc-util.c:817 client/pkgc-util.c:1185
+msgid "Version:"
+msgstr "Versiya:"
+
+#. TRANSLATORS: Label for the package summary in package details
+#. TRANSLATORS: Label for the summary of an OS upgrade
+#: client/pkgc-util.c:823 client/pkgc-util.c:1206
+msgid "Summary:"
+msgstr "Qisqaça:"
+
+#. TRANSLATORS: Label for the package description in package details
+#: client/pkgc-util.c:835
+msgid "Description:"
+msgstr "Tavsif:"
+
+#. TRANSLATORS: Label for the package license in package details
+#: client/pkgc-util.c:846
+msgid "License:"
+msgstr "Litsenziya:"
+
+#. TRANSLATORS: Label for the package URL in package details
+#. TRANSLATORS: Label for the release notes URL of an OS upgrade
+#: client/pkgc-util.c:853 client/pkgc-util.c:1201
+msgid "URL:"
+msgstr "URL:"
+
+#. TRANSLATORS: Label for the package group in package details
+#: client/pkgc-util.c:860
+msgid "Group:"
+msgstr "Guruh:"
+
+#. TRANSLATORS: Label for the package size in package details
+#: client/pkgc-util.c:870
+msgid "Installed Size:"
+msgstr "Örnatilgan hajmi:"
+
+#. TRANSLATORS: Label for the package download size in package details
+#: client/pkgc-util.c:879
+msgid "Download Size:"
+msgstr "Yuklab oliş hajmi:"
+
+#. TRANSLATORS: Header for the update details section
+#: client/pkgc-util.c:990
+msgid "Update Details:"
+msgstr "Yangilaniş tafsilotlari:"
+
+#. TRANSLATORS: Label for update details
+#: client/pkgc-util.c:1001
+msgid "Updates:"
+msgstr "Yangilanişlar:"
+
+#. TRANSLATORS: Label for obsoleted packages in update details
+#: client/pkgc-util.c:1010
+msgid "Obsoletes:"
+msgstr "Eskirtiradi:"
+
+#. TRANSLATORS: Label for issue tracker entries in update details
+#: client/pkgc-util.c:1021
+msgid "Issues:"
+msgstr "Muammolar:"
+
+#. TRANSLATORS: Label for CVE records in update details
+#: client/pkgc-util.c:1023
+msgid "CVEs:"
+msgstr "CVE lar:"
+
+#. TRANSLATORS: Label for the distributor's advisory in update details
+#: client/pkgc-util.c:1025
+msgid "Advisory:"
+msgstr "Tavsiyanoma:"
+
+#. TRANSLATORS: Label for references of unknown kind in update details
+#: client/pkgc-util.c:1027
+msgid "References:"
+msgstr "Havolalar:"
+
+#. TRANSLATORS: Label for restart information in update details
+#: client/pkgc-util.c:1064
+msgid "Restart:"
+msgstr "Qayta işga tuşiriş:"
+
+#. TRANSLATORS: Label for update text in update details
+#: client/pkgc-util.c:1080
+msgid "Update text:"
+msgstr "Yangilaniş matni:"
+
+#. TRANSLATORS: Label for changelog in update details
+#: client/pkgc-util.c:1098
+msgid "Changes:"
+msgstr "Özgarişlar:"
+
+#. TRANSLATORS: Label for update state in update details
+#: client/pkgc-util.c:1109
+msgid "State:"
+msgstr "Holat:"
+
+#. TRANSLATORS: Label for issued date in update details
+#: client/pkgc-util.c:1118
+msgid "Issued:"
+msgstr "Çiqarilgan:"
+
+#. TRANSLATORS: Label for the ID of an OS upgrade, e.g. "fedora-44"
+#: client/pkgc-util.c:1167
+msgid "Upgrade:"
+msgstr "Yangilaniş:"
+
+#. TRANSLATORS: Label for the human readable name of an OS release, e.g.
+#. "Fedora 44"
+#: client/pkgc-util.c:1173
+msgid "Name:"
+msgstr "Nom:"
+
+#. TRANSLATORS: Label for the AppStream component ID of the OS, e.g.
+#. "org.fedoraproject.fedora"
+#: client/pkgc-util.c:1179
+msgid "Operating system:"
+msgstr "Operatsion tizim:"
+
+#. TRANSLATORS: Label for the kind of an OS release, e.g. "stable"
+#: client/pkgc-util.c:1189
+msgid "Kind:"
+msgstr "Turi:"
+
+#. TRANSLATORS: Label for the download size of an OS upgrade
+#: client/pkgc-util.c:1195
+msgid "Download size:"
+msgstr "Yuklab oliş hajmi:"
+
+#. TRANSLATORS: state of a repository in the repository list
+#: client/pkgc-util.c:1282
+msgid "enabled"
+msgstr "yoqilgan"
+
+#. TRANSLATORS: state of a repository in the repository list
+#: client/pkgc-util.c:1285
+msgid "disabled"
+msgstr "öçirilgan"
+
+#. TRANSLATORS: Label for transaction information
+#: client/pkgc-util.c:1401
+msgid "Transaction:"
+msgstr "Tranzaksiya:"
+
+#. TRANSLATORS: Label for system time of the transaction
+#: client/pkgc-util.c:1405
+msgid "System time:"
+msgstr "Tizim vaqti:"
+
+#. TRANSLATORS: Label for transaction success status
+#: client/pkgc-util.c:1409
+msgid "Succeeded:"
+msgstr "Muvaffaqiyatli:"
+
+#: client/pkgc-util.c:1413
+msgid "True"
+msgstr "Ha"
+
+#: client/pkgc-util.c:1414
+msgid "False"
+msgstr "Yöq"
+
+#. TRANSLATORS: Label for transaction role
+#: client/pkgc-util.c:1418
+msgid "Role:"
+msgstr "Rol:"
+
+#. TRANSLATORS: Label for transaction duration
+#: client/pkgc-util.c:1425
+msgid "Duration:"
+msgstr "Davomiyligi:"
+
+#. TRANSLATORS: Label for transaction command line
+#: client/pkgc-util.c:1432
+msgid "Command line:"
+msgstr "Buyruq qatori:"
+
+#. TRANSLATORS: Label for transaction user ID
+#: client/pkgc-util.c:1438
+msgid "User ID:"
+msgstr "Foydalanuvçi ID si:"
+
+#. TRANSLATORS: Label for transaction username
+#: client/pkgc-util.c:1447
+msgid "Username:"
+msgstr "Foydalanuvçi nomi:"
+
+#. TRANSLATORS: Label for transaction real name
+#: client/pkgc-util.c:1453
+msgid "Real name:"
+msgstr "Haqiqiy ismi:"
+
+#. TRANSLATORS: Label for affected packages in transaction
+#: client/pkgc-util.c:1465
+msgid "Affected packages:"
+msgstr "Taʼsirlangan paketlar:"
+
+#. TRANSLATORS: column header in the transaction history
+#: client/pkgc-util.c:1506
+msgid "Date"
+msgstr "Sana"
+
+#. TRANSLATORS: column header in the transaction history
+#: client/pkgc-util.c:1508
+msgid "Action"
+msgstr "Amal"
+
+#. TRANSLATORS: column header in the transaction history
+#: client/pkgc-util.c:1511
+msgid "Packages"
+msgstr "Paketlar"
+
+#. TRANSLATORS: column header in the transaction history
+#: client/pkgc-util.c:1513
+msgid "Duration"
+msgstr "Davomiyligi"
+
+#. TRANSLATORS: column header in the transaction history
+#: client/pkgc-util.c:1515
+msgid "User"
+msgstr "Foydalanuvçi"
+
+#: client/pkgc-util.c:1646
+msgid "More than one package matches:"
+msgstr "Bir neçta paket mos keladi:"
+
+#. prompt user for selection
+#: client/pkgc-util.c:1658
+#, c-format
+msgid "Please choose the correct package: "
+msgstr "Töğri paketni tanlang: "
+
+#. TRANSLATORS: command line argument, just show the version string
+#: client/pkgcli.c:79
+msgid "Show pkgcli version"
+msgstr "pkcli versiyasini körsatiş"
+
+#: client/pkgcli.c:81
+msgid "Show help"
+msgstr "Yordamni körsatiş"
+
+#: client/pkgcli.c:83
+msgid "Only provide minimal output"
+msgstr "Faqat minimal çiqiş"
+
+#: client/pkgcli.c:85
+msgid "Show more detailed output"
+msgstr "Batafsilroq çiqiş"
+
+#: client/pkgcli.c:87
+msgid "Output in JSON format"
+msgstr "JSON formatida çiqiş"
+
+#: client/pkgcli.c:89
+msgid "Disable colored output"
+msgstr "Rangli çiqişni öçiriş"
+
+#. TRANSLATORS: command line argument, do we ask questions
+#: client/pkgcli.c:92
+msgid "Answer 'yes' to all questions"
+msgstr "Barça savollarga 'ha' deb javob beriş"
+
+#: client/pkgcli.c:95
+msgid "FILTER"
+msgstr "FILTER"
+
+#. TRANSLATORS: command line argument, use a filter to narrow down results
+#: client/pkgcli.c:95
+msgid "Filter packages (installed, available, etc.)"
+msgstr "Paketlarni filtrlaş (örnatilgan, mavjud va h.k.)"
+
+#. TRANSLATORS: command line argument, this command is not a priority
+#: client/pkgcli.c:98
+msgid "Run the command using idle network bandwidth and also using less power"
+msgstr ""
+"Buyruqni böş tarmoq kengligidan foydalanib va kamroq quvvat sarflab bajariş"
+
+#: client/pkgcli.c:122
+msgid "No command specified. Use --help for usage information."
+msgstr ""
+"Buyruq körsatilmagan. Işlatiş haqida maʼlumot uçun --help dan foydalaning."
+
+#: client/pkgcli.c:130
+#, c-format
+msgid "Unknown command: %s"
+msgstr "Nomaʼlum buyruq: %s"
+
+#: client/pkgcli.c:140
+#, c-format
+msgid "Failed to connect to PackageKit: %s"
+msgstr "PackageKit ga ulanib bölmadi: %s"
+
+#: client/pkgcli.c:202
+#, c-format
+msgid "Version: %s"
+msgstr "Versiya: %s"
+
+#: client/pkgcli.c:217
+msgid "Available Commands:"
+msgstr "Mavjud buyruqlar:"
+
+#: client/pkgcli.c:223
+msgid "Use 'pkgcli COMMAND --help' for command-specific help."
+msgstr "Buyruqqa oid yordam uçun 'pkgcli BUYRUQ --help' dan foydalaning."
+
+#. TRANSLATORS: The user specified
+#. * an incorrect filter
+#: client/pkgcli.c:261
+msgid "The filter specified was invalid"
+msgstr "Körsatilgan filtr notöğri"
+
+#. TRANSLATORS: downloading repo data so we can search
+#: contrib/command-not-found/pk-command-not-found.c:425
+msgid "Downloading details about the software repositories."
+msgstr "Dastur omborlari haqidagi maʼlumotlar yuklab olinmoqda."
+
+#. TRANSLATORS: downloading file lists so we can search
+#: contrib/command-not-found/pk-command-not-found.c:429
+msgid "Downloading filelists (this may take some time to complete)."
+msgstr "Fayllar röyxatlari yuklab olinmoqda (bu biroz vaqt olişi mumkin)."
+
+#. TRANSLATORS: waiting for native lock
+#: contrib/command-not-found/pk-command-not-found.c:433
+msgid "Waiting for package manager lock."
+msgstr "Paket boşqaruvçisi qulfi kutilmoqda."
+
+#. TRANSLATORS: loading package cache so we can search
+#: contrib/command-not-found/pk-command-not-found.c:437
+msgid "Loading list of packages."
+msgstr "Paketlar röyxati yuklanmoqda."
+
+#. TRANSLATORS: we failed to find the package, this shouldn't happen
+#: contrib/command-not-found/pk-command-not-found.c:501
+msgid "Failed to search for file"
+msgstr "Faylni qidirib bölmadi"
+
+#. TRANSLATORS: the transaction failed in a way we could not expect
+#: contrib/command-not-found/pk-command-not-found.c:515
+msgid "Getting the list of files failed"
+msgstr "Fayllar röyxatini olib bölmadi"
+
+#. TRANSLATORS: we failed to launch the executable, the error follows
+#: contrib/command-not-found/pk-command-not-found.c:668
+msgid "Failed to launch:"
+msgstr "Işga tuşirib bölmadi:"
+
+#. TRANSLATORS: we failed to install the package
+#: contrib/command-not-found/pk-command-not-found.c:695
+msgid "Failed to install packages"
+msgstr "Paketlarni örnatib bölmadi"
+
+#. TRANSLATORS: the transaction failed in a way we could not expect
+#: contrib/command-not-found/pk-command-not-found.c:704
+msgid "The transaction failed"
+msgstr "Tranzaksiya muvaffaqiyatsiz"
+
+#. TRANSLATORS: the prefix of all the output telling the user
+#. * why it's not executing. NOTE: this is lowercase to mimic
+#. * the style of bash itself -- apologies
+#: contrib/command-not-found/pk-command-not-found.c:820
+msgid "command not found"
+msgstr "buyruq topilmadi"
+
+#. TRANSLATORS: tell the user what we think the command is
+#: contrib/command-not-found/pk-command-not-found.c:840
+msgid "Similar command is:"
+msgstr "Öxşaş buyruq:"
+
+#. TRANSLATORS: Ask the user if we should run the similar command
+#: contrib/command-not-found/pk-command-not-found.c:853
+msgid "Run similar command:"
+msgstr "Öxşaş buyruqni işga tuşiriş:"
+
+#. TRANSLATORS: show the user a list of commands that they could have meant
+#. TRANSLATORS: show the user a list of commands we could run
+#: contrib/command-not-found/pk-command-not-found.c:865
+#: contrib/command-not-found/pk-command-not-found.c:874
+msgid "Similar commands are:"
+msgstr "Öxşaş buyruqlar:"
+
+#. TRANSLATORS: ask the user to choose a file to run
+#: contrib/command-not-found/pk-command-not-found.c:881
+msgid "Please choose a command to run"
+msgstr "Işga tuşiriladigan buyruqni tanlang"
+
+#. TRANSLATORS: tell the user what package provides the command
+#: contrib/command-not-found/pk-command-not-found.c:903
+msgid "The package providing this file is:"
+msgstr "Bu faylni taʼminlovçi paket:"
+
+#. TRANSLATORS: as the user if we want to install a package to provide the
+#. command
+#: contrib/command-not-found/pk-command-not-found.c:912
+#, c-format
+msgid "Install package '%s' to provide command '%s'?"
+msgstr "'%2$s' buyruğini taʼminlaş uçun '%1$s' paketi örnatilsinmi?"
+
+#. TRANSLATORS: Show the user a list of packages that provide this command
+#: contrib/command-not-found/pk-command-not-found.c:939
+msgid "Packages providing this file are:"
+msgstr "Bu faylni taʼminlovçi paketlar:"
+
+#. TRANSLATORS: Show the user a list of packages that they can install to
+#. provide this command
+#: contrib/command-not-found/pk-command-not-found.c:949
+msgid "Suitable packages are:"
+msgstr "Mos paketlar:"
+
+#. TRANSLATORS: ask the user to choose a file to install
+#: contrib/command-not-found/pk-command-not-found.c:957
+msgid "Please choose a package to install"
+msgstr "Örnatiladigan paketni tanlang"
+
+#: contrib/command-not-found/pk-command-not-found.c:960
+msgid "User aborted selection"
+msgstr "Foydalanuvçi tanlovni bekor qildi"
+
+#. SECURITY:
+#. - Used by native package managers that need the package database
+#. for themselves. It stops the waiting and background tasks of all
+#. users and refuses new ones until the daemon has quit. If this
+#. action were available without authentication, any user could keep
+#. the system from ever being updated.
+#: data/policy/org.freedesktop.packagekit.policy.in:25
+msgid "Stop all software tasks and quit"
+msgstr "Barça dastur vazifalarini töxtatiş va çiqiş"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:26
+msgid ""
+"Authentication is required to stop all pending package management tasks of "
+"all users and quit the management daemon"
+msgstr ""
+"Barça foydalanuvçilarning kutilayotgan paket boşqaruvi vazifalarini töxtatiş"
+" va boşqaruv xizmatidan çiqiş uçun autentifikatsiya talab qilinadi"
+
+#. SECURITY:
+#. - Normal users need authentication to install signed packages
+#. from signed repositories, because otherwise the system is
+#. only as secure as the least-secure package available in the
+#. repositories.
+#: data/policy/org.freedesktop.packagekit.policy.in:42
+msgid "Install signed package"
+msgstr "Imzolangan paketni örnatiş"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:43
+msgid "Authentication is required to install software"
+msgstr "Dastur örnatiş uçun autentifikatsiya talab qilinadi"
+
+#. SECURITY:
+#. - Normal users require admin authentication to install untrusted or
+#. unrecognised packages from a repository, as allowing users to do
+#. this without a password would be a massive security hole.
+#. - Local package files have actions of their own.
+#. - This is not retained as each package should be authenticated.
+#: data/policy/org.freedesktop.packagekit.policy.in:60
+msgid "Install untrusted package"
+msgstr "Işonçsiz paketni örnatiş"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:61
+msgid "Authentication is required to install untrusted software"
+msgstr "Işonçsiz dastur örnatiş uçun autentifikatsiya talab qilinadi"
+
+#. SECURITY:
+#. - Normal users require admin authentication to install a local
+#. package file. Unlike a package from a repository, the file is
+#. something the user brought along: even with a valid signature
+#. it can be an outdated version with known security issues, or
+#. come from a source the administrator never enabled.
+#. - This is not retained, as whoever may do this without a password
+#. can choose what gets installed on the system as root.
+#: data/policy/org.freedesktop.packagekit.policy.in:81
+msgid "Install local package file"
+msgstr "Mahalliy paket faylini örnatiş"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:82
+msgid "Authentication is required to install a local package file"
+msgstr "Mahalliy paket faylini örnatiş uçun autentifikatsiya talab qilinadi"
+
+#. SECURITY:
+#. - Normal users require admin authentication to install a local
+#. package file that is not trusted. Nothing is known about where
+#. such a file comes from, and its scripts run as root, so allowing
+#. this without a password is equivalent to handing out root access.
+#. - This is not retained as each package should be authenticated.
+#: data/policy/org.freedesktop.packagekit.policy.in:99
+msgid "Install untrusted local package file"
+msgstr "Işonçsiz mahalliy paket faylini örnatiş"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:100
+msgid "Authentication is required to install an untrusted local package file"
+msgstr ""
+"Işonçsiz mahalliy paket faylini örnatiş uçun autentifikatsiya talab qilinadi"
+
+#. SECURITY
+#. - Normal users require admin authentication to reinstall packages.
+#. - Authorization to install packages does not imply permissions to
+#. reinstall them and vice versa.
+#. - If a package in question is not trusted, user's permission to install
+#. untrusted package will be checked as well.
+#: data/policy/org.freedesktop.packagekit.policy.in:118
+msgid "Install already installed package again"
+msgstr "Örnatilgan paketni qayta örnatiş"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:119
+msgid "Authentication is required to reinstall software"
+msgstr "Dasturni qayta örnatiş uçun autentifikatsiya talab qilinadi"
+
+#. SECURITY
+#. - Normal users require admin authentication to downgrade packages.
+#. - User authorized to downgrade signed packages is authorized to install
+#. them as well.
+#. - If a package in question is not trusted, user's permission to install
+#. untrusted package will be checked as well.
+#: data/policy/org.freedesktop.packagekit.policy.in:136
+msgid "Install older version of installed package"
+msgstr "Örnatilgan paketning eski versiyasini örnatiş"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:137
+msgid "Authentication is required to downgrade software"
+msgstr "Dasturni eski versiyaga qaytariş uçun autentifikatsiya talab qilinadi"
+
+#. SECURITY:
+#. - Normal users require admin authentication to add signing keys.
+#. - This implies adding an explicit trust, and should not be granted
+#. without a secure authentication.
+#. - This is not kept as each package should be authenticated.
+#: data/policy/org.freedesktop.packagekit.policy.in:154
+msgid "Trust a key used for signing software"
+msgstr "Dasturni imzolaş uçun işlatiladigan kalitga işoniş"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:155
+msgid ""
+"Authentication is required to consider a key used for signing software as "
+"trusted"
+msgstr ""
+"Dasturni imzolaş uçun işlatiladigan kalitni işonçli deb hisoblaş uçun "
+"autentifikatsiya talab qilinadi"
+
+#. SECURITY:
+#. - Normal users do not require admin authentication to accept new
+#. licence agreements.
+#. - Change this to 'auth_admin' for environments where users should not
+#. be given the option to make legal decisions.
+#: data/policy/org.freedesktop.packagekit.policy.in:171
+msgid "Accept EULA"
+msgstr "EULA ni qabul qiliş"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:172
+msgid "Authentication is required to accept a EULA"
+msgstr "EULA ni qabul qiliş uçun autentifikatsiya talab qilinadi"
+
+#. SECURITY:
+#. - Normal users require admin authentication to remove packages as
+#. this can make the system unbootable or stop other applications from
+#. working.
+#. - Be sure to close the tool used to remove the packages after the
+#. admin authentication has been obtained, otherwise packages can still
+#. be removed. If this is not possible, change this authentication to
+#. 'auth_admin'.
+#. - This action is also required for any transaction that carries the
+#. purge flag (e.g. UpdatePackages), as purging deletes the
+#. configuration files and data of every package the transaction
+#. removes.
+#. TRANSLATORS: command description
+#: data/policy/org.freedesktop.packagekit.policy.in:195 src/pk-direct.c:464
+msgid "Remove package"
+msgstr "Paketni olib taşlaş"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:196
+msgid "Authentication is required to remove software"
+msgstr "Dasturni olib taşlaş uçun autentifikatsiya talab qilinadi"
+
+#. SECURITY:
+#. - Normal users do not require admin authentication to update the
+#. system as the packages will be signed, and the action is required
+#. to update the system when unattended.
+#. - Changing this to anything other than 'yes' will break unattended
+#. updates.
+#: data/policy/org.freedesktop.packagekit.policy.in:214
+msgid "Update software"
+msgstr "Dasturni yangilaş"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:215
+msgid "Authentication is required to update software"
+msgstr "Dasturni yangilaş uçun autentifikatsiya talab qilinadi"
+
+#. SECURITY:
+#. - Normal users require admin authentication to enable or disable
+#. software repositories as this can be used to enable new updates or
+#. install different versions of software.
+#: data/policy/org.freedesktop.packagekit.policy.in:230
+msgid "Change software repository parameters"
+msgstr "Dastur ombori parametrlarini özgartiriş"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:231
+msgid "Authentication is required to change software repository parameters"
+msgstr ""
+"Dastur ombori parametrlarini özgartiriş uçun autentifikatsiya talab qilinadi"
+
+#. SECURITY:
+#. - Normal users do not require admin authentication to refresh the
+#. cache, as this doesn't actually install or remove software.
+#: data/policy/org.freedesktop.packagekit.policy.in:245
+msgid "Refresh system repositories"
+msgstr "Tizim omborlarini yangilaş"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:246
+msgid "Authentication is required to refresh the system repositories"
+msgstr "Tizim omborlarini yangilaş uçun autentifikatsiya talab qilinadi"
+
+#. SECURITY:
+#. - Normal users do not require admin authentication to set the proxy
+#. used for downloading packages.
+#: data/policy/org.freedesktop.packagekit.policy.in:260
+msgid "Set network proxy"
+msgstr "Tarmoq proksisini örnatiş"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:261
+msgid ""
+"Authentication is required to set the network proxy used for downloading "
+"software"
+msgstr ""
+"Dastur yuklab oliş uçun işlatiladigan tarmoq proksisini örnatiş uçun "
+"autentifikatsiya talab qilinadi"
+
+#. SECURITY:
+#. - Normal users require admin authentication to upgrade the operating
+#. system to a new release as this can make the system unbootable or
+#. stop other applications from working.
+#. - If untrusted packages are allowed for the upgrade, user's permission
+#. to install untrusted packages will be checked as well.
+#: data/policy/org.freedesktop.packagekit.policy.in:278
+msgid "Upgrade the operating system"
+msgstr "Operatsion tizimni yangilaş"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:279
+msgid "Authentication is required to upgrade the operating system"
+msgstr "Operatsion tizimni yangilaş uçun autentifikatsiya talab qilinadi"
+
+#. SECURITY:
+#. - Normal users require admin authentication to repair the system
+#. since this can make the system unbootable or stop other
+#. applications from working.
+#. - If untrusted packages are allowed for the repair, user's permission
+#. to install untrusted packages will be checked as well.
+#: data/policy/org.freedesktop.packagekit.policy.in:296
+msgid "Repair System"
+msgstr "Tizimni tuzatiş"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:297
+msgid "Authentication is required to repair the installed software"
+msgstr "Örnatilgan dasturlarni tuzatiş uçun autentifikatsiya talab qilinadi"
+
+#. SECURITY:
+#. - Normal users are able to schedule updates to be installed
+#. offline, and to cancel updates again, without a password.
+#: data/policy/org.freedesktop.packagekit.policy.in:311
+msgid "Schedule or cancel offline updates"
+msgstr "Oflayn yangilanişlarni rejalaştiriş yoki bekor qiliş"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:312
+msgid "Authentication is required to schedule or cancel offline updates"
+msgstr ""
+"Oflayn yangilanişlarni rejalaştiriş yoki bekor qiliş uçun autentifikatsiya "
+"talab qilinadi"
+
+#. SECURITY:
+#. - Normal users require admin authentication to upgrade the system
+#. to a new distribution since this can make the system unbootable or
+#. stop other applications from working. Cancelling an upgrade that
+#. an admin has scheduled needs the same authentication.
+#: data/policy/org.freedesktop.packagekit.policy.in:328
+msgid "Schedule or cancel an offline upgrade of the operating system"
+msgstr ""
+"Operatsion tizimning oflayn yangilanişini rejalaştiriş yoki bekor qiliş"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:329
+msgid ""
+"Authentication is required to schedule or cancel an offline upgrade of the "
+"operating system"
+msgstr ""
+"Operatsion tizimning oflayn yangilanişini rejalaştiriş yoki bekor qiliş uçun"
+" autentifikatsiya talab qilinadi"
+
+#. SECURITY:
+#. - Normal users are able to clear the results of the last offline
+#. update, which are shown once it has been applied.
+#: data/policy/org.freedesktop.packagekit.policy.in:343
+msgid "Clear the results of offline updates"
+msgstr "Oflayn yangilanişlar natijalarini tozalaş"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:344
+msgid "Authentication is required to clear the results of offline updates"
+msgstr ""
+"Oflayn yangilanişlar natijalarini tozalaş uçun autentifikatsiya talab "
+"qilinadi"
+
+#: lib/pk-console-private.c:737
+#, c-format
+msgid "Please enter a number from 1 to %i: "
+msgstr "1 dan %i gaça raqam kiriting: "
+
+#: lib/pk-console-private.c:844
+msgid "[N/y]"
+msgstr "[Y/h]"
+
+#. TRANSLATORS: shown after a yes/no question, the capital letter is the
+#. * default answer; the letters must match the translated "y" and "n" answers
+#: lib/pk-console-private.c:844
+msgid "[Y/n]"
+msgstr "[H/y]"
+
+#. TRANSLATORS: short "yes" answer, must match [Y/n]
+#: lib/pk-console-private.c:861
+msgctxt "Answer"
+msgid "y"
+msgstr "h"
+
+#. TRANSLATORS: full "yes" answer
+#: lib/pk-console-private.c:865
+msgctxt "Answer"
+msgid "yes"
+msgstr "ha"
+
+#. TRANSLATORS: short "no" answer, must match [N/y]
+#: lib/pk-console-private.c:872
+msgctxt "Answer"
+msgid "n"
+msgstr "y"
+
+#. TRANSLATORS: full "no" answer
+#: lib/pk-console-private.c:876
+msgctxt "Answer"
+msgid "no"
+msgstr "yöq"
+
+#. TRANSLATORS: This is when the transaction status is not known
+#: lib/pk-console-private.c:901
+msgid "Unknown state"
+msgstr "Nomaʼlum holat"
+
+#. TRANSLATORS: transaction state, the daemon is in the process of starting
+#: lib/pk-console-private.c:905
+msgid "Starting"
+msgstr "Boşlanmoqda"
+
+#. TRANSLATORS: transaction state, the transaction is waiting for another to
+#. complete
+#: lib/pk-console-private.c:909
+msgid "Waiting in queue"
+msgstr "Navbatda kutmoqda"
+
+#. TRANSLATORS: transaction state, just started
+#: lib/pk-console-private.c:913
+msgid "Running"
+msgstr "Işlamoqda"
+
+#. TRANSLATORS: transaction state, is querying data
+#: lib/pk-console-private.c:917
+msgid "Querying"
+msgstr "Söralmoqda"
+
+#. TRANSLATORS: transaction state, getting data from a server
+#: lib/pk-console-private.c:921
+msgid "Getting information"
+msgstr "Maʼlumot olinmoqda"
+
+#. TRANSLATORS: transaction state, removing packages
+#: lib/pk-console-private.c:925
+msgid "Removing packages"
+msgstr "Paketlar olib taşlanmoqda"
+
+#. TRANSLATORS: transaction state, downloading package files
+#. TRANSLATORS: The role of the transaction, in present tense
+#: lib/pk-console-private.c:929 lib/pk-enum.c:1205
+msgid "Downloading packages"
+msgstr "Paketlar yuklab olinmoqda"
+
+#. TRANSLATORS: transaction state, installing packages
+#: lib/pk-console-private.c:933
+msgid "Installing packages"
+msgstr "Paketlar örnatilmoqda"
+
+#. TRANSLATORS: transaction state, refreshing internal lists
+#: lib/pk-console-private.c:937
+msgid "Refreshing software list"
+msgstr "Dasturlar röyxati yangilanmoqda"
+
+#. TRANSLATORS: transaction state, installing updates
+#: lib/pk-console-private.c:941
+msgid "Installing updates"
+msgstr "Yangilanişlar örnatilmoqda"
+
+#. TRANSLATORS: transaction state, removing old packages, and cleaning config
+#. files
+#: lib/pk-console-private.c:945
+msgid "Cleaning up packages"
+msgstr "Paketlar tozalanmoqda"
+
+#. TRANSLATORS: transaction state, obsoleting old packages
+#: lib/pk-console-private.c:949
+msgid "Obsoleting packages"
+msgstr "Paketlar eskirtirilmoqda"
+
+#. TRANSLATORS: transaction state, checking the transaction before we do it
+#: lib/pk-console-private.c:953
+msgid "Resolving dependencies"
+msgstr "Boğliqliklar aniqlanmoqda"
+
+#. TRANSLATORS: transaction state, checking if we have all the security keys
+#. for the operation
+#: lib/pk-console-private.c:957
+msgid "Checking signatures"
+msgstr "Imzolar tekşirilmoqda"
+
+#. TRANSLATORS: transaction state, when we're doing a test transaction
+#: lib/pk-console-private.c:961
+msgid "Testing changes"
+msgstr "Özgarişlar sinovdan ötkazilmoqda"
+
+#. TRANSLATORS: transaction state, when we're writing to the system package
+#. database
+#: lib/pk-console-private.c:965
+msgid "Committing changes"
+msgstr "Özgarişlar qöllanmoqda"
+
+#. TRANSLATORS: transaction state, requesting data from a server
+#: lib/pk-console-private.c:969
+msgid "Requesting data"
+msgstr "Maʼlumotlar söralmoqda"
+
+#. TRANSLATORS: transaction state, all done!
+#: lib/pk-console-private.c:973
+msgid "Finished"
+msgstr "Tugadi"
+
+#. TRANSLATORS: transaction state, in the process of cancelling
+#: lib/pk-console-private.c:977
+msgid "Cancelling"
+msgstr "Bekor qilinmoqda"
+
+#. TRANSLATORS: transaction state, downloading metadata
+#: lib/pk-console-private.c:981
+msgid "Downloading repository information"
+msgstr "Ombor maʼlumotlari yuklab olinmoqda"
+
+#. TRANSLATORS: transaction state, downloading metadata
+#: lib/pk-console-private.c:985
+msgid "Downloading list of packages"
+msgstr "Paketlar röyxati yuklab olinmoqda"
+
+#. TRANSLATORS: transaction state, downloading metadata
+#: lib/pk-console-private.c:989
+msgid "Downloading file lists"
+msgstr "Fayllar röyxatlari yuklab olinmoqda"
+
+#. TRANSLATORS: transaction state, downloading metadata
+#: lib/pk-console-private.c:993
+msgid "Downloading lists of changes"
+msgstr "Özgarişlar röyxatlari yuklab olinmoqda"
+
+#. TRANSLATORS: transaction state, downloading metadata
+#: lib/pk-console-private.c:997
+msgid "Downloading update information"
+msgstr "Yangilaniş maʼlumotlari yuklab olinmoqda"
+
+#. TRANSLATORS: transaction state, repackaging delta files
+#: lib/pk-console-private.c:1001
+msgid "Repackaging files"
+msgstr "Fayllar qayta paketlanmoqda"
+
+#. TRANSLATORS: transaction state, loading databases
+#: lib/pk-console-private.c:1005
+msgid "Loading cache"
+msgstr "Keş yuklanmoqda"
+
+#. TRANSLATORS: transaction state, when we're waiting for the native tools to
+#. exit
+#: lib/pk-console-private.c:1009
+msgid "Waiting for package manager lock"
+msgstr "Paket boşqaruvçisi qulfi kutilmoqda"
+
+#. TRANSLATORS: transaction state, waiting for user to type in a password
+#: lib/pk-console-private.c:1013
+msgid "Waiting for authentication"
+msgstr "Autentifikatsiya kutilmoqda"
+
+#. TRANSLATORS: transaction state, we are copying package files before or
+#. after the transaction
+#: lib/pk-console-private.c:1017
+msgid "Copying files"
+msgstr "Fayllar nusxalanmoqda"
+
+#. TRANSLATORS: transaction state, we are running hooks before or after the
+#. transaction
+#: lib/pk-console-private.c:1021
+msgid "Running hooks"
+msgstr "Hooklar işga tuşirilmoqda"
+
+#. TRANSLATORS: turn on all debugging
+#: lib/pk-debug.c:148
+msgid "Show debugging information for all files"
+msgstr "Barça fayllar uçun disk raskadka maʼlumotini körsatiş"
+
+#: lib/pk-debug.c:229
+msgid "Debugging Options"
+msgstr "Disk raskadka variantlari"
+
+#: lib/pk-debug.c:230
+msgid "Show debugging options"
+msgstr "Disk raskadka variantlarini körsatiş"
+
+#. TRANSLATORS: The type of update
+#: lib/pk-enum.c:936
+msgid "Blocked"
+msgstr "Bloklangan"
+
+#. TRANSLATORS: The state of a package
+#. TRANSLATORS: The action of the package, in past tense
+#: lib/pk-enum.c:940 lib/pk-enum.c:1058
+msgid "Installed"
+msgstr "Örnatilgan"
+
+#. TRANSLATORS: The state of a package, i.e. not installed
+#: lib/pk-enum.c:944
+msgid "Available"
+msgstr "Mavjud"
+
+#. TRANSLATORS: The state of a package: to be installed with the next action
+#: lib/pk-enum.c:948
+msgid "Install"
+msgstr "Örnatiş"
+
+#. TRANSLATORS: The state of a package: to be removed with the next action
+#: lib/pk-enum.c:952
+msgid "Remove"
+msgstr "Olib taşlaş"
+
+#. TRANSLATORS: The state of a package: to be reinstalled with the next action
+#: lib/pk-enum.c:956
+msgid "Reinstall"
+msgstr "Qayta örnatiş"
+
+#. TRANSLATORS: The state of a package: package is obsolete
+#: lib/pk-enum.c:960
+msgid "Obsolete"
+msgstr "Eskirgan"
+
+#. TRANSLATORS: The state of a package: package is to be downgraded
+#: lib/pk-enum.c:964
+msgid "Downgrade"
+msgstr "Eski versiyaga qaytariş"
+
+#. TRANSLATORS: The state of a package: package is to be updated
+#: lib/pk-enum.c:968
+msgid "Update"
+msgstr "Yangilaş"
+
+#. TRANSLATORS: The state of a package: to be updated with a security fix
+#: lib/pk-enum.c:972
+msgid "Security update"
+msgstr "Xavfsizlik yangilanişi"
+
+#. TRANSLATORS: The state of a package: to be updated with an enhancement
+#: lib/pk-enum.c:976
+msgid "Enhancement update"
+msgstr "Yaxşilaş yangilanişi"
+
+#. TRANSLATORS: The action of the package, in present tense
+#: lib/pk-enum.c:1001
+msgid "Downloading"
+msgstr "Yuklab olinmoqda"
+
+#. TRANSLATORS: The action of the package, in present tense
+#: lib/pk-enum.c:1005
+msgid "Updating"
+msgstr "Yangilanmoqda"
+
+#. TRANSLATORS: The action of the package, in present tense
+#. TRANSLATORS: The role of the transaction, in present tense
+#: lib/pk-enum.c:1009 lib/pk-enum.c:1144
+msgid "Installing"
+msgstr "Örnatilmoqda"
+
+#. TRANSLATORS: The action of the package, in present tense
+#. TRANSLATORS: The role of the transaction, in present tense
+#: lib/pk-enum.c:1013 lib/pk-enum.c:1140
+msgid "Removing"
+msgstr "Olib taşlanmoqda"
+
+#. TRANSLATORS: The action of the package, in present tense
+#: lib/pk-enum.c:1017
+msgid "Cleaning up"
+msgstr "Tozalanmoqda"
+
+#. TRANSLATORS: The action of the package, in present tense
+#: lib/pk-enum.c:1021
+msgid "Obsoleting"
+msgstr "Eskirtirilmoqda"
+
+#. TRANSLATORS: The action of the package, in present tense
+#: lib/pk-enum.c:1025
+msgid "Reinstalling"
+msgstr "Qayta örnatilmoqda"
+
+#. TRANSLATORS: The action of the package, in past tense
+#: lib/pk-enum.c:1050
+msgid "Downloaded"
+msgstr "Yuklab olindi"
+
+#. TRANSLATORS: The action of the package, in past tense
+#: lib/pk-enum.c:1054
+msgid "Updated"
+msgstr "Yangilandi"
+
+#. TRANSLATORS: The action of the package, in past tense
+#: lib/pk-enum.c:1062
+msgid "Removed"
+msgstr "Olib taşlandi"
+
+#. TRANSLATORS: The action of the package, in past tense
+#: lib/pk-enum.c:1066
+msgid "Cleaned up"
+msgstr "Tozalandi"
+
+#. TRANSLATORS: The action of the package, in past tense
+#: lib/pk-enum.c:1070
+msgid "Obsoleted"
+msgstr "Eskirtirildi"
+
+#. TRANSLATORS: The action of the package, in past tense
+#: lib/pk-enum.c:1074
+msgid "Reinstalled"
+msgstr "Qayta örnatildi"
+
+#. TRANSLATORS: The role of the transaction, in present tense
+#: lib/pk-enum.c:1099
+msgid "Unknown role type"
+msgstr "Nomaʼlum rol turi"
+
+#. TRANSLATORS: The role of the transaction, in present tense
+#: lib/pk-enum.c:1103
+msgid "Getting dependencies"
+msgstr "Boğliqliklar olinmoqda"
+
+#. TRANSLATORS: The role of the transaction, in present tense
+#: lib/pk-enum.c:1107
+msgid "Getting update details"
+msgstr "Yangilaniş tafsilotlari olinmoqda"
+
+#. TRANSLATORS: The role of the transaction, in present tense
+#: lib/pk-enum.c:1112
+msgid "Getting details"
+msgstr "Tafsilotlar olinmoqda"
+
+#. TRANSLATORS: The role of the transaction, in present tense
+#: lib/pk-enum.c:1116
+msgid "Getting dependents"
+msgstr "Boğliq paketlar olinmoqda"
+
+#. TRANSLATORS: The role of the transaction, in present tense
+#: lib/pk-enum.c:1120
+msgid "Getting updates"
+msgstr "Yangilanişlar olinmoqda"
+
+#. TRANSLATORS: The role of the transaction, in present tense
+#: lib/pk-enum.c:1124
+msgid "Searching by details"
+msgstr "Tafsilotlar böyiça qidirilmoqda"
+
+#. TRANSLATORS: The role of the transaction, in present tense
+#: lib/pk-enum.c:1128
+msgid "Searching by file"
+msgstr "Fayl böyiça qidirilmoqda"
+
+#. TRANSLATORS: The role of the transaction, in present tense
+#: lib/pk-enum.c:1132
+msgid "Searching groups"
+msgstr "Guruhlar qidirilmoqda"
+
+#. TRANSLATORS: The role of the transaction, in present tense
+#: lib/pk-enum.c:1136
+msgid "Searching by name"
+msgstr "Nom böyiça qidirilmoqda"
+
+#. TRANSLATORS: The role of the transaction, in present tense
+#: lib/pk-enum.c:1148
+msgid "Installing files"
+msgstr "Fayllar örnatilmoqda"
+
+#. TRANSLATORS: The role of the transaction, in present tense
+#: lib/pk-enum.c:1152
+msgid "Refreshing cache"
+msgstr "Keş yangilanmoqda"
+
+#. TRANSLATORS: The role of the transaction, in present tense
+#: lib/pk-enum.c:1156
+msgid "Updating packages"
+msgstr "Paketlar yangilanmoqda"
+
+#. TRANSLATORS: The role of the transaction, in present tense
+#: lib/pk-enum.c:1160
+msgid "Canceling"
+msgstr "Bekor qilinmoqda"
+
+#. TRANSLATORS: The role of the transaction, in present tense
+#: lib/pk-enum.c:1164
+msgid "Getting repositories"
+msgstr "Omborlar olinmoqda"
+
+#. TRANSLATORS: The role of the transaction, in present tense
+#: lib/pk-enum.c:1168
+msgid "Modifying repository"
+msgstr "Ombor özgartirilmoqda"
+
+#. TRANSLATORS: The role of the transaction, in present tense
+#: lib/pk-enum.c:1172
+msgid "Setting data"
+msgstr "Maʼlumotlar örnatilmoqda"
+
+#. TRANSLATORS: The role of the transaction, in present tense
+#: lib/pk-enum.c:1176
+msgid "Removing repository"
+msgstr "Ombor olib taşlanmoqda"
+
+#. TRANSLATORS: The role of the transaction, in present tense
+#: lib/pk-enum.c:1180
+msgid "Resolving"
+msgstr "Aniqlanmoqda"
+
+#. TRANSLATORS: The role of the transaction, in present tense
+#: lib/pk-enum.c:1185
+msgid "Getting file list"
+msgstr "Fayllar röyxati olinmoqda"
+
+#. TRANSLATORS: The role of the transaction, in present tense
+#: lib/pk-enum.c:1189
+msgid "Getting provides"
+msgstr "Taʼminlovçilar olinmoqda"
+
+#. TRANSLATORS: The role of the transaction, in present tense
+#: lib/pk-enum.c:1193
+msgid "Trusting signing key"
+msgstr "Imzo kalitiga işonilmoqda"
+
+#. TRANSLATORS: The role of the transaction, in present tense
+#: lib/pk-enum.c:1197
+msgid "Getting packages"
+msgstr "Paketlar olinmoqda"
+
+#. TRANSLATORS: The role of the transaction, in present tense
+#: lib/pk-enum.c:1201
+msgid "Accepting EULA"
+msgstr "EULA qabul qilinmoqda"
+
+#. TRANSLATORS: The role of the transaction, in present tense
+#: lib/pk-enum.c:1209
+msgid "Getting system upgrades"
+msgstr "Tizim yangilanişlari olinmoqda"
+
+#. TRANSLATORS: The role of the transaction, in present tense
+#: lib/pk-enum.c:1213
+msgid "Getting transaction history"
+msgstr "Tranzaksiyalar tarixi olinmoqda"
+
+#. TRANSLATORS: The role of the transaction, in present tense
+#: lib/pk-enum.c:1217
+msgid "Upgrading the system"
+msgstr "Tizim yangilanmoqda"
+
+#. TRANSLATORS: The role of the transaction, in present tense
+#: lib/pk-enum.c:1221
+msgid "Repairing system"
+msgstr "Tizim tuzatilmoqda"
+
+#. TRANSLATORS: ask the user if they are comfortable installing insecure
+#. packages
+#: lib/pk-task-text.c:52
+msgid "Do you want to allow installing of unsigned software?"
+msgstr "Imzolanmagan dasturlarni örnatişga ruxsat berasizmi?"
+
+#. TRANSLATORS: tell the user we've not done anything
+#: lib/pk-task-text.c:58
+msgid "The unsigned software will not be installed."
+msgstr "Imzolanmagan dastur örnatilmaydi."
+
+#. TRANSLATORS: the package repository is signed by a key that is not
+#. recognised
+#: lib/pk-task-text.c:110
+msgid "Software source signature required"
+msgstr "Dastur manbasi imzosi talab qilinadi"
+
+#. TRANSLATORS: the package that is not signed by a known key
+#. TRANSLATORS: the package name that was trying to be installed
+#: lib/pk-task-text.c:116 lib/pk-task-text.c:194
+msgid "Package"
+msgstr "Paket"
+
+#. TRANSLATORS: the ID of the package repository
+#: lib/pk-task-text.c:120
+msgid "Software source ID"
+msgstr "Dastur manbasi ID si"
+
+#. TRANSLATORS: the key URL
+#: lib/pk-task-text.c:124
+msgid "Key URL"
+msgstr "Kalit URL i"
+
+#. TRANSLATORS: the username of the key
+#: lib/pk-task-text.c:128
+msgid "Key user"
+msgstr "Kalit foydalanuvçisi"
+
+#. TRANSLATORS: the key ID, usually a few hex digits
+#: lib/pk-task-text.c:132
+msgid "Key ID"
+msgstr "Kalit ID si"
+
+#. TRANSLATORS: the key fingerprint, again, yet more hex
+#: lib/pk-task-text.c:136
+msgid "Key fingerprint"
+msgstr "Kalit barmoq izi"
+
+#. TRANSLATORS: the timestamp (a bit like a machine readable time)
+#: lib/pk-task-text.c:140
+msgid "Key Timestamp"
+msgstr "Kalit vaqt belgisi"
+
+#. TRANSLATORS: ask the user if they want to import
+#: lib/pk-task-text.c:154
+msgid "Do you accept this signature?"
+msgstr "Bu imzoni qabul qilasizmi?"
+
+#. TRANSLATORS: tell the user we've not done anything
+#: lib/pk-task-text.c:159
+msgid "The signature was not accepted."
+msgstr "Imzo qabul qilinmadi."
+
+#. TRANSLATORS: this is another name for a software licence that has to be
+#. read before installing
+#: lib/pk-task-text.c:191
+msgid "End user licence agreement required"
+msgstr "Oxirgi foydalanuvçi litsenziya şartnomasi talab qilinadi"
+
+#. TRANSLATORS: the vendor (e.g. vmware) that is providing the EULA
+#: lib/pk-task-text.c:197
+msgid "Vendor"
+msgstr "Işlab çiqaruvçi"
+
+#. TRANSLATORS: the EULA text itself (long and boring)
+#: lib/pk-task-text.c:201
+msgid "Agreement"
+msgstr "Şartnoma"
+
+#. TRANSLATORS: ask the user if they've read and accepted the EULA
+#: lib/pk-task-text.c:205
+msgid "Do you accept this agreement?"
+msgstr "Bu şartnomani qabul qilasizmi?"
+
+#. TRANSLATORS: tell the user we've not done anything
+#: lib/pk-task-text.c:210
+msgid "The agreement was not accepted."
+msgstr "Şartnoma qabul qilinmadi."
+
+#. TRANSLATORS: When processing with the purge flag, removed packages lose
+#. their configuration files and data too
+#: lib/pk-task-text.c:226
+msgid ""
+"The following packages have to be removed, including their configuration "
+"files and data:"
+msgstr ""
+"Quyidagi paketlar sozlama fayllari va maʼlumotlari bilan birga olib "
+"taşlanişi kerak:"
+
+#. TRANSLATORS: When processing, we might have to remove other dependencies
+#: lib/pk-task-text.c:229
+msgid "The following packages have to be removed:"
+msgstr "Quyidagi paketlar olib taşlanişi kerak:"
+
+#. TRANSLATORS: When processing, we might have to install other dependencies
+#: lib/pk-task-text.c:234
+msgid "The following packages have to be installed:"
+msgstr "Quyidagi paketlar örnatilişi kerak:"
+
+#. TRANSLATORS: When processing, we might have to update other dependencies
+#: lib/pk-task-text.c:239
+msgid "The following packages have to be updated:"
+msgstr "Quyidagi paketlar yangilanişi kerak:"
+
+#. TRANSLATORS: When processing, we might have to reinstall other dependencies
+#: lib/pk-task-text.c:244
+msgid "The following packages have to be reinstalled:"
+msgstr "Quyidagi paketlar qayta örnatilişi kerak:"
+
+#. TRANSLATORS: When processing, we might have to downgrade other dependencies
+#: lib/pk-task-text.c:249
+msgid "The following packages have to be downgraded:"
+msgstr "Quyidagi paketlar eski versiyaga qaytarilişi kerak:"
+
+#. TRANSLATORS: When processing with the purge flag, obsoleted packages lose
+#. their configuration files and data too
+#: lib/pk-task-text.c:255
+msgid ""
+"The following packages have to be obsoleted, including their configuration "
+"files and data:"
+msgstr ""
+"Quyidagi paketlar sozlama fayllari va maʼlumotlari bilan birga eskirtirilişi"
+" kerak:"
+
+#. TRANSLATORS: When processing, we might have to obsolete other dependencies
+#: lib/pk-task-text.c:258
+msgid "The following packages have to be obsoleted:"
+msgstr "Quyidagi paketlar eskirtirilişi kerak:"
+
+#. TRANSLATORS: When processing, untrusted and non-verified packages may be
+#. encountered
+#: lib/pk-task-text.c:263
+msgid "The following packages are untrusted:"
+msgstr "Quyidagi paketlar işonçsiz:"
+
+#. TRANSLATORS: part of the transaction summary, e.g. "2 to install, 1 to
+#. update, 0 to remove"
+#: lib/pk-task-text.c:311
+#, c-format
+msgid "%u to install"
+msgid_plural "%u to install"
+msgstr[0] "%u ta örnatiladi"
+msgstr[1] "%u ta örnatiladi"
+
+#. TRANSLATORS: part of the transaction summary, e.g. "2 to install, 1 to
+#. update, 0 to remove"
+#: lib/pk-task-text.c:315
+#, c-format
+msgid "%u to update"
+msgid_plural "%u to update"
+msgstr[0] "%u ta yangilanadi"
+msgstr[1] "%u ta yangilanadi"
+
+#. TRANSLATORS: part of the transaction summary, e.g. "2 to install, 1 to
+#. update, 0 to remove"
+#: lib/pk-task-text.c:319
+#, c-format
+msgid "%u to remove"
+msgid_plural "%u to remove"
+msgstr[0] "%u ta olib taşlanadi"
+msgstr[1] "%u ta olib taşlanadi"
+
+#. TRANSLATORS: part of the transaction summary, only shown if packages are
+#. downgraded
+#: lib/pk-task-text.c:324
+#, c-format
+msgid "%u to downgrade"
+msgid_plural "%u to downgrade"
+msgstr[0] "%u ta eski versiyaga qaytariladi"
+msgstr[1] "%u ta eski versiyaga qaytariladi"
+
+#. TRANSLATORS: part of the transaction summary, only shown if packages are
+#. reinstalled
+#: lib/pk-task-text.c:331
+#, c-format
+msgid "%u to reinstall"
+msgid_plural "%u to reinstall"
+msgstr[0] "%u ta qayta örnatiladi"
+msgstr[1] "%u ta qayta örnatiladi"
+
+#. TRANSLATORS: separator between the parts of the transaction summary
+#: lib/pk-task-text.c:337
+msgid ", "
+msgstr ", "
+
+#. TRANSLATORS: ask the user if the proposed changes are okay
+#: lib/pk-task-text.c:449
+msgid "Proceed with changes?"
+msgstr "Özgarişlar bilan davom etilsinmi?"
+
+#. TRANSLATORS: tell the user we didn't do anything
+#: lib/pk-task-text.c:454
+msgid "The transaction did not proceed."
+msgstr "Tranzaksiya davom etmadi."
+
+#. TRANSLATORS: this is a command alias
+#: src/pk-direct.c:99
+#, c-format
+msgid "Alias to %s"
+msgstr "%s ga taxallus"
+
+#: src/pk-direct.c:166
+msgid "Command not found, valid commands are:"
+msgstr "Buyruq topilmadi, töğri buyruqlar:"
+
+#. TRANSLATORS: a backend is the system package tool, e.g. dnf, apt
+#: src/pk-direct.c:412 src/pk-main.c:122
+msgid "Packaging backend to use, e.g. dummy"
+msgstr "Işlatiladigan paketlaş backendi, masalan dummy"
+
+#: src/pk-direct.c:415 src/pk-main.c:140
+msgid "FILE"
+msgstr "FILE"
+
+#. TRANSLATORS: path to an alternative configuration file, used for testing
+#: src/pk-direct.c:415 src/pk-main.c:140
+msgid "Use this configuration file instead of the default"
+msgstr "Standart örniga uşbu sozlama faylidan foydalaniş"
+
+#. TRANSLATORS: command description
+#: src/pk-direct.c:434
+msgid "Refresh the cache"
+msgstr "Keşni yangilaş"
+
+#. TRANSLATORS: command description
+#: src/pk-direct.c:439
+msgid "Refresh the cache (forced)"
+msgstr "Keşni yangilaş (majburiy)"
+
+#. TRANSLATORS: command description
+#: src/pk-direct.c:444
+msgid "Search by names"
+msgstr "Nomlar böyiça qidiriş"
+
+#. TRANSLATORS: command description
+#: src/pk-direct.c:449
+msgid "Search by details"
+msgstr "Tafsilotlar böyiça qidiriş"
+
+#. TRANSLATORS: command description
+#: src/pk-direct.c:454
+msgid "Search by files"
+msgstr "Fayllar böyiça qidiriş"
+
+#. TRANSLATORS: command description
+#: src/pk-direct.c:459
+msgid "Install package"
+msgstr "Paketni örnatiş"
+
+#. TRANSLATORS: command description
+#: src/pk-direct.c:469
+msgid "Set repository options"
+msgstr "Ombor variantlarini örnatiş"
+
+#. TRANSLATORS: program name
+#: src/pk-direct.c:480
+msgid "PackageKit"
+msgstr "PackageKit"
+
+#. TRANSLATORS: the user didn't read the man page
+#: src/pk-direct.c:486
+msgid "Failed to parse arguments"
+msgstr "Argumentlarni tahlil qilib bölmadi"
+
+#. TRANSLATORS: probably not yet installed
+#: src/pk-direct.c:495
+msgid "Failed to load the config file"
+msgstr "Sozlama faylini yuklab bölmadi"
+
+#. TRANSLATORS: cannot load the backend the user specified
+#: src/pk-direct.c:531
+msgid "Failed to load the backend"
+msgstr "Backendni yuklab bölmadi"
+
+#. TRANSLATORS: cannot unload the backend the user specified
+#: src/pk-direct.c:582
+msgid "Failed to unload the backend"
+msgstr "Backendni xotiradan çiqarib bölmadi"
+
+#. TRANSLATORS: if we should not monitor how long we are inactive for
+#: src/pk-main.c:125
+msgid "Disable the idle timer"
+msgstr "Böş turiş taymerini öçiriş"
+
+#. TRANSLATORS: show version
+#: src/pk-main.c:128
+msgid "Show version and exit"
+msgstr "Versiyani körsatiş va çiqiş"
+
+#. TRANSLATORS: exit after we've started up, used for user profiling
+#: src/pk-main.c:131
+msgid "Exit after a small delay"
+msgstr "Qisqa keçikişdan keyin çiqiş"
+
+#. TRANSLATORS: exit straight away, used for automatic profiling
+#: src/pk-main.c:134
+msgid "Exit after the engine has loaded"
+msgstr "Dvigatel yuklangandan keyin çiqiş"
+
+#. TRANSLATORS: don't unset environment variables, used for debugging
+#: src/pk-main.c:137
+msgid "Don't clear environment on startup"
+msgstr "Işga tuşişda muhitni tozalamaslik"
+
+#. TRANSLATORS: describing the service that is running
+#: src/pk-main.c:162
+msgid "PackageKit service"
+msgstr "PackageKit xizmati"
+
+#. TRANSLATORS: The placeholder is an error message
+#: src/pk-main.c:191
+#, c-format
+msgid "Failed to load config file: %s"
+msgstr "Sozlama faylini yuklab bölmadi: %s"
+
+#. TRANSLATORS: The placeholder is an error message.
+#. * `auto` is a potential value of the DefaultBackend= configuration key.
+#: src/pk-main.c:239
+#, c-format
+msgid "Failed to resolve auto: %s"
+msgstr "auto ni aniqlab bölmadi: %s"
+
+#. TRANSLATORS: cannot load the backend the user specified
+#: src/pk-main.c:258
+#, c-format
+msgid "Failed to load the backend: %s"
+msgstr "Backendni yuklab bölmadi: %s"
+
+#. TRANSLATORS: is not GPG signed
+#: src/pk-transaction.c:2758
+msgid "The software is not from a trusted source."
+msgstr "Dastur işonçli manbadan emas."
+
+#: src/pk-transaction.c:2766
+msgid "Do not update this package unless you are sure it is safe to do so."
+msgstr "Xavfsiz ekaniga işonçingiz komil bölmasa, bu paketni yangilamang."
+
+#: src/pk-transaction.c:2768
+msgid "Do not update these packages unless you are sure it is safe to do so."
+msgstr "Xavfsiz ekaniga işonçingiz komil bölmasa, bu paketlarni yangilamang."
+
+#: src/pk-transaction.c:2779
+msgid "Do not install this package unless you are sure it is safe to do so."
+msgstr "Xavfsiz ekaniga işonçingiz komil bölmasa, bu paketni örnatmang."
+
+#: src/pk-transaction.c:2781
+msgid "Do not install these packages unless you are sure it is safe to do so."
+msgstr "Xavfsiz ekaniga işonçingiz komil bölmasa, bu paketlarni örnatmang."

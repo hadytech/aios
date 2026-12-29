@@ -1,0 +1,374 @@
+{
+"0": [
+"Bluetooth PIN kodyny tassykla",
+"Bluetooth PIN kodını tasdiqlaş"
+],
+"1": [
+"“%s”-da girizilen PIN kody tassyklaň.",
+"“%s” da kiritilgän PIN kodnı tasdiqlang."
+],
+"2": [
+"_Tassykla",
+"_Tasdiqlaş"
+],
+"3": [
+"“%s” üçin Bluetooth PIN kodyny tassyklaň. Ol adatça enjamyň gollanmasynda bolýar.",
+"“%s” üçün Bluetooth PIN kodını tasdiqlang. U adätdä qurılmanıng qollanmasıda boladır."
+],
+"4": [
+"“%s” jübütlenýär",
+"“%s” juftlanmaqda"
+],
+"5": [
+"Aşakdaky PIN kodyň “%s”-da görkezilen bilen gabat gelýändigini tassyklaň.",
+"Astdağı PIN kod “%s” da körsätilgän bilän bir xil ekänini tasdiqlang."
+],
+"6": [
+"Bluetooth jübütleme haýyşy",
+"Bluetooth juftlaş soravı"
+],
+"7": [
+"“%s” bu enjam bilen jübütlenmek isleýär. Jübütlemä rugsat berýärsiňizmi?",
+"“%s” bu qurılma bilän juftlanmaqçı. Juftlaşqa ruxsat berasızmı?"
+],
+"8": [
+"Bluetooth birikmesini tassykla",
+"Bluetooth ulanışını tasdiqlaş"
+],
+"9": [
+"“%s” bu enjam bilen birikmek isleýär. Rugsat berýärsiňizmi?",
+"“%s” bu qurılma bilän ulanmaqçı. Ruxsat berasızmı?"
+],
+"10": [
+"“%s”-da aşakdaky PIN kody giriziň.",
+"“%s” da astdağı PIN kodnı kiriting."
+],
+"11": [
+"“%s”-da aşakdaky PIN kody giriziň. Soňra klawiaturada “Enter” düwmesine basyň.",
+"“%s” da astdağı PIN kodnı kiriting. Song klaviaturada “Enter” tugmasını basıng."
+],
+"12": [
+"iCade joýstigiňizi aşakdaky ugurlara süýşüriň. Soňra ak düwmeleriň islendik birine basyň.",
+"iCade joystikinggıznı astdağı yönälişlägä süring. Song aq tugmalanıng här qaysı birini basıng."
+],
+"13": [
+"_Rugsat ber",
+"_Ruxsat beriş"
+],
+"14": [
+"_Ýap",
+"_Yapış"
+],
+"15": [
+"_Ýatyr",
+"_Bekar qılış"
+],
+"16": [
+"_Kabul et",
+"_Qabul qılış"
+],
+"17": [
+"Sazlanmadyk",
+"Sazlanmağan"
+],
+"18": [
+"Birikdirilen",
+"Ulanğan"
+],
+"19": [
+"Aýrylan",
+"Uzılğan"
+],
+"20": [
+"Hawa",
+"Hä"
+],
+"21": [
+"Ýok",
+"Yoq"
+],
+"22": [
+"“%s” hökmünde görünýär we Bluetooth arkaly faýl geçirmek üçin elýeterli. Geçirilen faýllar <a href=\"%s\">Downloads</a> bukjasyna goýulýar.",
+"“%s” sıfatıda körinädir va Bluetooth arqalı fayl uzatış üçün tayyar. Uzatılğan faylla <a href=\"%s\">Downloads</a> papkasıgä qoyuladır."
+],
+"23": [
+"Enjamy ýatdan çykarmalymy?",
+"Qurılmanı unutayınmı?"
+],
+"24": [
+"“%s” ýatda saklanan enjamlaryňyzdan aýrylar. Ony ulanmak üçin täzeden sazlamaly bolarsyňyz.",
+"“%s” saqlanğan qurılmalaringgızdan alıp taşlanadır. Unı işlätiş üçün qaytadan sazlaşınggız gäräk boladır."
+],
+"25": [
+"_Ýatdan çykar",
+"_Unutış"
+],
+"26": [
+"Bluetooth arkaly “%s” aldyňyz",
+"Bluetooth arqalı “%s” aldınggız"
+],
+"27": [
+"Faýl aldyňyz",
+"Fayl aldınggız"
+],
+"28": [
+"Faýly aç",
+"Faylnı açış"
+],
+"29": [
+"Saklanan bukjasyny aç",
+"Saqlanğan papkasını açış"
+],
+"30": [
+"Faýl almak tamamlandy",
+"Fayl alış tügädi"
+],
+"31": [
+"%s-dan Bluetooth arkaly faýl geçirmek",
+"%s dan Bluetooth arqalı fayl uzatış"
+],
+"32": [
+"Ret et",
+"Rad etiş"
+],
+"33": [
+"Kabul et",
+"Qabul qılış"
+],
+"34": [
+"Telefon",
+"Telefon"
+],
+"35": [
+"Modem",
+"Modem"
+],
+"36": [
+"Kompýuter",
+"Kompyuter"
+],
+"37": [
+"Tor",
+"Tarmaq"
+],
+"38": [
+"Garnitura",
+"Garnitura"
+],
+"39": [
+"Gulaklyklar",
+"Qulaqçınla"
+],
+"40": [
+"Ses enjamy",
+"Avaz qurılması"
+],
+"41": [
+"Klawiatura",
+"Klaviatura"
+],
+"42": [
+"Syçan",
+"Sıçqan"
+],
+"43": [
+"Kamera",
+"Kamera"
+],
+"44": [
+"Printer",
+"Printer"
+],
+"45": [
+"Joýpad",
+"Joypad"
+],
+"46": [
+"Planşet",
+"Planşet"
+],
+"47": [
+"Wideo enjamy",
+"Video qurılma"
+],
+"48": [
+"Uzakdan dolandyryjy",
+"Pult"
+],
+"49": [
+"Skaner",
+"Skaner"
+],
+"50": [
+"Displeý",
+"Ekran"
+],
+"51": [
+"Geýilýän enjam",
+"Taqıladığan qurılma"
+],
+"52": [
+"Oýnawaç",
+"Oyınçaq"
+],
+"53": [
+"Dinamikler",
+"Dinamikla"
+],
+"54": [
+"Näbelli",
+"Namaʼlum"
+],
+"55": [
+"_Birikme",
+"_Ulanış"
+],
+"56": [
+"Jübütlenen",
+"Juftlanğan"
+],
+"57": [
+"Görnüşi",
+"Turı"
+],
+"58": [
+"Salgy",
+"Manzil"
+],
+"59": [
+"_Syçan we sensor panel sazlamalary",
+"_Sıçqan va sensor panel sazlamaları"
+],
+"60": [
+"_Ses sazlamalary",
+"_Avaz sazlamaları"
+],
+"61": [
+"_Klawiatura sazlamalary",
+"_Klaviatura sazlamaları"
+],
+"62": [
+"_Faýllary iber…",
+"_Fayllanı yiberiş…"
+],
+"63": [
+"Enjamy _ýatdan çykar…",
+"Qurılmanı _unutış…"
+],
+"64": [
+"Enjamlar",
+"Qurılmala"
+],
+"65": [
+"Enjamlar gözlenýär…",
+"Qurılmala izlänmäqdä…"
+],
+"66": [
+"Bluetooth geçirişi",
+"Bluetooth uzatış"
+],
+"67": [
+"Faýllary Bluetooth arkaly iber",
+"Fayllanı Bluetooth arqalı yiberiş"
+],
+"68": [
+"Näbelli ýalňyşlyk ýüze çykdy",
+"Namaʼlum xata çıqtı"
+],
+"69": [
+"Uzakdaky enjamyň açykdygyna we Bluetooth birikmelerini kabul edýändigine göz ýetiriň",
+"Uzaqdağı qurılma yaqılğan va Bluetooth ulanışların qabul qılışını tekşiring"
+],
+"70": [
+"%'d sekunt",
+"%'d sekund"
+],
+"71": [
+"%'d minut",
+"%'d minut"
+],
+"72": [
+"%'d sagat",
+"%'d saat"
+],
+"73": [
+"takmynan %'d sagat",
+"taxminan %'d saat"
+],
+"74": [
+"Birikdirilýär…",
+"Ulanmaqda…"
+],
+"75": [
+"Bluetooth faýl geçirişi",
+"Bluetooth fayl uzatış"
+],
+"76": [
+"_Gaýtadan synan",
+"_Qaytadan sınaş"
+],
+"77": [
+"Kimden:",
+"Kimdän:"
+],
+"78": [
+"Kime:",
+"Kimgä:"
+],
+"79": [
+"%s iberilýär",
+"%s yiberilmäqdä"
+],
+"80": [
+"%2$d faýldan %1$d-nji faýl iberilýär",
+"%2$d fayldan %1$d-fayl yiberilmäqdä"
+],
+"81": [
+"%d kB/s",
+"%d kB/s"
+],
+"82": [
+"%d B/s",
+"%d B/s"
+],
+"83": [
+"%u geçiriş tamamlandy",
+"%u uzatış tügädi"
+],
+"84": [
+"_Ýap",
+"_Yapış"
+],
+"85": [
+"Ýalňyşlyk ýüze çykdy",
+"Xata çıqtı"
+],
+"86": [
+"Iberiljek faýllary saýlaň",
+"Yiberiladığan fayllanı saylang"
+],
+"87": [
+"Saýla",
+"Saylaş"
+],
+"88": [
+"Ulanyljak uzakdaky enjam (hökmany)",
+"Işlätiladığan uzaqdağı qurılma (mäjburiy)"
+],
+"89": [
+"ADDRESS",
+"ADDRESS"
+],
+"90": [
+"Uzakdaky enjamyň ady, interfeýsde bellik hökmünde ulanylýar",
+"Uzaqdağı qurılmanıng atı, interfeysdä yorlıq sıfatıda işlätilädir"
+],
+"91": [
+"NAME",
+"NAME"
+],
+"92": [
+"“--device” opsiýasy hökmany, enjam saýlamak goldanmaýar.",
+"“--device” opsiyası mäjburiy, qurılma saylaş qollanmaydır."
+]
+}

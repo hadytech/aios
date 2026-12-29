@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE wallpapers SYSTEM "gnome-wp-list.dtd">
+<wallpapers>
+  <wallpaper deleted="false">
+    <name>AIOS naqş</name>
+    <filename>/usr/share/backgrounds/aios/aios-naqsh-light.png</filename>
+    <filename-dark>/usr/share/backgrounds/aios/aios-naqsh-dark.png</filename-dark>
+    <options>zoom</options>
+    <shade_type>solid</shade_type>
+    <pcolor>#08112a</pcolor>
+    <scolor>#08112a</scolor>
+  </wallpaper>
+  <wallpaper deleted="false">
+    <name>Registon, Samarqand</name>
+    <filename>/usr/share/backgrounds/aios/01-registon.jpg</filename>
+    <options>zoom</options>
+    <shade_type>solid</shade_type>
+    <pcolor>#08112a</pcolor>
+    <scolor>#08112a</scolor>
+  </wallpaper>
+  <wallpaper deleted="false">
+    <name>Içan qalʼa devori, Xiva</name>
+    <filename>/usr/share/backgrounds/aios/02-ichan-qala-devori.jpg</filename>
+    <options>zoom</options>
+    <shade_type>solid</shade_type>
+    <pcolor>#08112a</pcolor>
+    <scolor>#08112a</scolor>
+  </wallpaper>
+  <wallpaper deleted="false">
+    <name>Köhna Ark, Içan qalʼa, Xiva</name>
+    <filename>/usr/share/backgrounds/aios/03-kohna-ark.jpg</filename>
+    <options>zoom</options>
+    <shade_type>solid</shade_type>
+    <pcolor>#08112a</pcolor>
+    <scolor>#08112a</scolor>
+  </wallpaper>
+  <wallpaper deleted="false">
+    <name>Buxoro Arki</name>
+    <filename>/usr/share/backgrounds/aios/04-buxoro-arki.jpg</filename>
+    <options>zoom</options>
+    <shade_type>solid</shade_type>
+    <pcolor>#08112a</pcolor>
+    <scolor>#08112a</scolor>
+  </wallpaper>
+  <wallpaper deleted="false">
+    <name>Qizilqumda tun</name>
+    <filename>/usr/share/backgrounds/aios/05-qizilqum-tun.jpg</filename>
+    <options>zoom</options>
+    <shade_type>solid</shade_type>
+    <pcolor>#08112a</pcolor>
+    <scolor>#08112a</scolor>
+  </wallpaper>
+  <wallpaper deleted="false">
+    <name>Maydantol yassitoğligi</name>
+    <filename>/usr/share/backgrounds/aios/06-maydantol.jpg</filename>
+    <options>zoom</options>
+    <shade_type>solid</shade_type>
+    <pcolor>#08112a</pcolor>
+    <scolor>#08112a</scolor>
+  </wallpaper>
+  <wallpaper deleted="false">
+    <name>Darvoza gaz krateri</name>
+    <filename>/usr/share/backgrounds/aios/07-darvoza.jpg</filename>
+    <options>zoom</options>
+    <shade_type>solid</shade_type>
+    <pcolor>#08112a</pcolor>
+    <scolor>#08112a</scolor>
+  </wallpaper>
+  <wallpaper deleted="false">
+    <name>Yangiqalʼa kanyoni</name>
+    <filename>/usr/share/backgrounds/aios/08-yangiqala.jpg</filename>
+    <options>zoom</options>
+    <shade_type>solid</shade_type>
+    <pcolor>#08112a</pcolor>
+    <scolor>#08112a</scolor>
+  </wallpaper>
+  <wallpaper deleted="false">
+    <name>Qutlug Temur minorasi, Köneürgenç</name>
+    <filename>/usr/share/backgrounds/aios/09-qutlug-temur.jpg</filename>
+    <options>zoom</options>
+    <shade_type>solid</shade_type>
+    <pcolor>#08112a</pcolor>
+    <scolor>#08112a</scolor>
+  </wallpaper>
+  <wallpaper deleted="false">
+    <name>Köpetdağ</name>
+    <filename>/usr/share/backgrounds/aios/10-kopetdag.jpg</filename>
+    <options>zoom</options>
+    <shade_type>solid</shade_type>
+    <pcolor>#08112a</pcolor>
+    <scolor>#08112a</scolor>
+  </wallpaper>
+</wallpapers>

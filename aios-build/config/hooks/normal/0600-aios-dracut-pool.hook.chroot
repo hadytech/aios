@@ -1,0 +1,11 @@
+#!/bin/sh
+# The live system boots with initramfs-tools (live-boot needs it). The installed system switches
+# to dracut, which can unlock the disk with the TPM. Keep dracut's packages in the image so the
+# installer can switch without internet.
+set -e
+POOL=/usr/share/aios/pool
+mkdir -p "$POOL" /tmp/aios-pool/partial
+apt-get install -y --download-only -o Dir::Cache::archives=/tmp/aios-pool dracut dracut-core
+cp /tmp/aios-pool/*.deb "$POOL/"
+rm -rf /tmp/aios-pool
+ls "$POOL"

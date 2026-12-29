@@ -1,0 +1,489 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-keyring/issues/\n"
+"POT-Creation-Date: 2025-02-14 00:24+0000\n"
+"PO-Revision-Date: 2026-12-29 07:32+0000\n"
+"Last-Translator: AIOS translation team\n"
+"Language-Team: AIOS Türkmen dili\n"
+"Language: tk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: AIOS translation (AI-made, review by a native speaker before submitting)\n"
+
+#: daemon/dbus/gkd-secret-change.c:84 daemon/dbus/gkd-secret-change.c:120
+#: daemon/dbus/gkd-secret-create.c:78
+#: daemon/ssh-agent/gkd-ssh-agent-service.c:254
+#: pkcs11/secret-store/gkm-secret-collection.c:324
+#: pkcs11/wrap-layer/gkm-wrap-login.c:345
+#: pkcs11/wrap-layer/gkm-wrap-prompt.c:672
+msgid "Unnamed"
+msgstr "Atsyz"
+
+#: daemon/dbus/gkd-secret-change.c:89
+#, c-format
+msgid "Enter the old password for the “%s” keyring"
+msgstr "“%s” açar halkasynyň köne açar sözüni giriziň"
+
+#: daemon/dbus/gkd-secret-change.c:93
+#, c-format
+msgid ""
+"An application wants to change the password for the “%s” keyring. Enter the "
+"old password for it."
+msgstr ""
+"Bir programma “%s” açar halkasynyň açar sözüni üýtgetmekçi. Onuň köne açar "
+"sözüni giriziň."
+
+#: daemon/dbus/gkd-secret-change.c:99 daemon/dbus/gkd-secret-change.c:135
+#: daemon/dbus/gkd-secret-change.c:146
+#: pkcs11/wrap-layer/gkm-wrap-prompt.c:1079
+#: pkcs11/wrap-layer/gkm-wrap-prompt.c:1192
+#: pkcs11/wrap-layer/gkm-wrap-prompt.c:1227
+msgid "Continue"
+msgstr "Dowam et"
+
+#: daemon/dbus/gkd-secret-change.c:125
+#, c-format
+msgid "Choose a new password for the “%s” keyring"
+msgstr "“%s” açar halkasy üçin täze açar söz saýlaň"
+
+#: daemon/dbus/gkd-secret-change.c:129
+#, c-format
+msgid ""
+"An application wants to change the password for the “%s” keyring. Choose the"
+" new password you want to use for it."
+msgstr ""
+"Bir programma “%s” açar halkasynyň açar sözüni üýtgetmekçi. Onuň üçin "
+"ulanmak isleýän täze açar sözüňizi saýlaň."
+
+#: daemon/dbus/gkd-secret-change.c:142 daemon/dbus/gkd-secret-create.c:94
+msgid "Store passwords unencrypted?"
+msgstr "Açar sözler şifrlenmezden saklansynmy?"
+
+#: daemon/dbus/gkd-secret-change.c:144 daemon/dbus/gkd-secret-create.c:96
+msgid ""
+"By choosing to use a blank password, your stored passwords will not be "
+"safely encrypted. They will be accessible by anyone with access to your "
+"files."
+msgstr ""
+"Boş açar söz saýlasaňyz, saklanan açar sözleriňiz howpsuz şifrlenmez. "
+"Faýllaryňyza girip bilýän islendik adam olary görüp biler."
+
+#: daemon/dbus/gkd-secret-change.c:152
+msgid "The original password was incorrect"
+msgstr "Öňki açar söz nädogry"
+
+#: daemon/dbus/gkd-secret-change.c:348
+msgid "Change Keyring Password"
+msgstr "Açar halkasynyň açar sözüni üýtget"
+
+#: daemon/dbus/gkd-secret-create.c:80
+#, c-format
+msgid ""
+"An application wants to create a new keyring called “%s”. Choose the "
+"password you want to use for it."
+msgstr ""
+"Bir programma “%s” atly täze açar halkasyny döretmekçi. Onuň üçin ulanmak "
+"isleýän açar sözüňizi saýlaň."
+
+#: daemon/dbus/gkd-secret-create.c:84
+msgid "Choose password for new keyring"
+msgstr "Täze açar halkasy üçin açar söz saýlaň"
+
+#: daemon/dbus/gkd-secret-create.c:309
+msgid "New Keyring Password"
+msgstr "Täze açar halkasynyň açar sözi"
+
+#: daemon/dbus/gkd-secret-portal.c:382
+#, c-format
+msgid "Application key for %s"
+msgstr "%s üçin programma açary"
+
+#: daemon/gnome-keyring-pkcs11.desktop.in.in:4
+msgid "Certificate and Key Storage"
+msgstr "Sertifikat we açar ammary"
+
+#: daemon/gnome-keyring-pkcs11.desktop.in.in:5
+msgid "GNOME Keyring: PKCS#11 Component"
+msgstr "GNOME açar halkasy: PKCS#11 bölegi"
+
+#: daemon/gnome-keyring-secrets.desktop.in.in:4
+msgid "Secret Storage Service"
+msgstr "Gizlinlikleri saklamak hyzmaty"
+
+#: daemon/gnome-keyring-secrets.desktop.in.in:5
+msgid "GNOME Keyring: Secret Service"
+msgstr "GNOME açar halkasy: gizlinlik hyzmaty"
+
+#: daemon/gnome-keyring-ssh.desktop.in.in:4
+msgid "SSH Key Agent"
+msgstr "SSH açar agenti"
+
+#: daemon/gnome-keyring-ssh.desktop.in.in:5
+msgid "GNOME Keyring: SSH Agent"
+msgstr "GNOME açar halkasy: SSH agenti"
+
+#: daemon/login/gkd-login.c:162
+msgid "Login"
+msgstr "Giriş"
+
+#: daemon/login/gkd-login-interaction.c:191
+#: pkcs11/wrap-layer/gkm-wrap-login.c:345
+#, c-format
+msgid "Unlock password for: %s"
+msgstr "Şunuň gulpuny açmak üçin açar söz: %s"
+
+#: daemon/ssh-agent/gkd-ssh-agent-interaction.c:100
+#: pkcs11/wrap-layer/gkm-wrap-prompt.c:573
+msgid "Unlock private key"
+msgstr "Hususy açaryň gulpuny aç"
+
+#: daemon/ssh-agent/gkd-ssh-agent-interaction.c:101
+msgid "Enter password to unlock the private key"
+msgstr "Hususy açaryň gulpuny açmak üçin açar söz giriziň"
+
+#: daemon/ssh-agent/gkd-ssh-agent-interaction.c:104
+#: pkcs11/wrap-layer/gkm-wrap-prompt.c:604
+#, c-format
+msgid "An application wants access to the private key “%s”, but it is locked"
+msgstr "Bir programma “%s” hususy açaryna girmekçi, ýöne ol gulply"
+
+#: daemon/ssh-agent/gkd-ssh-agent-interaction.c:111
+#: pkcs11/wrap-layer/gkm-wrap-prompt.c:589
+msgid "Automatically unlock this key whenever I’m logged in"
+msgstr "Ulgama girenimde bu açaryň gulpuny hemişe awtomatik aç"
+
+#: daemon/ssh-agent/gkd-ssh-agent-interaction.c:113
+#: pkcs11/wrap-layer/gkm-wrap-prompt.c:539
+#: pkcs11/wrap-layer/gkm-wrap-prompt.c:564
+#: pkcs11/wrap-layer/gkm-wrap-prompt.c:579
+#: pkcs11/wrap-layer/gkm-wrap-prompt.c:640
+#: pkcs11/wrap-layer/gkm-wrap-prompt.c:686
+#: pkcs11/wrap-layer/gkm-wrap-prompt.c:718
+msgid "Unlock"
+msgstr "Gulpy aç"
+
+#: daemon/ssh-agent/gkd-ssh-agent-interaction.c:116
+#: pkcs11/wrap-layer/gkm-wrap-prompt.c:684
+msgid "The unlock password was incorrect"
+msgstr "Gulpy açmak üçin açar söz nädogry"
+
+#: egg/dotlock.c:668
+#, c-format
+msgid "failed to create temporary file `%s': %s\n"
+msgstr "`%s' wagtlaýyn faýlyny döredip bolmady: %s\n"
+
+#: egg/dotlock.c:718
+#, c-format
+msgid "error writing to `%s': %s\n"
+msgstr "`%s' faýlyna ýazmakda ýalňyşlyk: %s\n"
+
+#: egg/dotlock.c:782
+#, c-format
+msgid "can't create `%s': %s\n"
+msgstr "`%s' döredip bolmaýar: %s\n"
+
+#: egg/dotlock.c:1048
+#, c-format
+msgid "removing stale lockfile (created by %d)\n"
+msgstr "köne gulp faýly aýrylýar (%d tarapyndan döredilen)\n"
+
+#: egg/dotlock.c:1084
+#, c-format
+msgid "waiting for lock (held by %d%s) %s...\n"
+msgstr "gulpa garaşylýar (%d%s tarapyndan tutulýar) %s...\n"
+
+#: egg/dotlock.c:1085
+msgid "(deadlock?) "
+msgstr "(özara petiklenme?) "
+
+#: egg/dotlock.c:1124
+#, c-format
+msgid "lock `%s' not made: %s\n"
+msgstr "`%s' gulpy döredilmedi: %s\n"
+
+#: egg/dotlock.c:1150
+#, c-format
+msgid "waiting for lock %s...\n"
+msgstr "%s gulpuna garaşylýar...\n"
+
+#: egg/egg-oid.c:40
+msgid "Domain Component"
+msgstr "Domen bölegi"
+
+#: egg/egg-oid.c:42
+msgid "User ID"
+msgstr "Ulanyjy ID-si"
+
+#: egg/egg-oid.c:45
+msgid "Email Address"
+msgstr "E-poçta salgysy"
+
+#: egg/egg-oid.c:53
+msgid "Date of Birth"
+msgstr "Doglan senesi"
+
+#: egg/egg-oid.c:55
+msgid "Place of Birth"
+msgstr "Doglan ýeri"
+
+#: egg/egg-oid.c:57
+msgid "Gender"
+msgstr "Jynsy"
+
+#: egg/egg-oid.c:59
+msgid "Country of Citizenship"
+msgstr "Raýatlyk ýurdy"
+
+#: egg/egg-oid.c:61
+msgid "Country of Residence"
+msgstr "Ýaşaýan ýurdy"
+
+#: egg/egg-oid.c:64
+msgid "Common Name"
+msgstr "Umumy at"
+
+#: egg/egg-oid.c:66
+msgid "Surname"
+msgstr "Familiýasy"
+
+#: egg/egg-oid.c:68
+msgid "Serial Number"
+msgstr "Tertip belgisi"
+
+#: egg/egg-oid.c:70
+msgid "Country"
+msgstr "Ýurt"
+
+#: egg/egg-oid.c:72
+msgid "Locality"
+msgstr "Ýerleşýän ýeri"
+
+#: egg/egg-oid.c:74
+msgid "State"
+msgstr "Welaýat"
+
+#: egg/egg-oid.c:76
+msgid "Street"
+msgstr "Köçe"
+
+#: egg/egg-oid.c:78
+msgid "Organization"
+msgstr "Gurama"
+
+#: egg/egg-oid.c:80
+msgid "Organizational Unit"
+msgstr "Gurama bölümi"
+
+#: egg/egg-oid.c:82
+msgid "Title"
+msgstr "Wezipesi"
+
+#: egg/egg-oid.c:84
+msgid "Telephone Number"
+msgstr "Telefon belgisi"
+
+#: egg/egg-oid.c:86
+msgid "Given Name"
+msgstr "Ady"
+
+#: egg/egg-oid.c:88
+msgid "Initials"
+msgstr "Baş harplary"
+
+#: egg/egg-oid.c:90
+msgid "Generation Qualifier"
+msgstr "Nesil kesgitleýjisi"
+
+#: egg/egg-oid.c:92
+msgid "DN Qualifier"
+msgstr "DN kesgitleýjisi"
+
+#: egg/egg-oid.c:94
+msgid "Pseudonym"
+msgstr "Lakam"
+
+#: egg/egg-oid.c:97
+msgid "RSA"
+msgstr "RSA"
+
+#: egg/egg-oid.c:98
+msgid "MD2 with RSA"
+msgstr "RSA bilen MD2"
+
+#: egg/egg-oid.c:99
+msgid "MD5 with RSA"
+msgstr "RSA bilen MD5"
+
+#: egg/egg-oid.c:100
+msgid "SHA1 with RSA"
+msgstr "RSA bilen SHA1"
+
+#: egg/egg-oid.c:102
+msgid "DSA"
+msgstr "DSA"
+
+#: egg/egg-oid.c:103
+msgid "SHA1 with DSA"
+msgstr "DSA bilen SHA1"
+
+#: egg/egg-oid.c:106
+msgid "Server Authentication"
+msgstr "Serweri tanamak"
+
+#: egg/egg-oid.c:107
+msgid "Client Authentication"
+msgstr "Müşderini tanamak"
+
+#: egg/egg-oid.c:108
+msgid "Code Signing"
+msgstr "Koda gol çekmek"
+
+#: egg/egg-oid.c:109
+msgid "Email Protection"
+msgstr "E-poçtany goramak"
+
+#: egg/egg-oid.c:110
+msgid "Time Stamping"
+msgstr "Wagt belgisini goýmak"
+
+#: pkcs11/gkm/gkm-certificate.c:578
+msgid "Unnamed Certificate"
+msgstr "Atsyz sertifikat"
+
+#: pkcs11/ssh-store/gkm-ssh-private-key.c:341
+msgid "Couldn’t parse public SSH key"
+msgstr "Açyk SSH açaryny derňäp bolmady"
+
+#: pkcs11/wrap-layer/gkm-wrap-prompt.c:529
+msgid "Unlock Login Keyring"
+msgstr "Giriş açar halkasynyň gulpuny aç"
+
+#: pkcs11/wrap-layer/gkm-wrap-prompt.c:530
+#: pkcs11/wrap-layer/gkm-wrap-prompt.c:554
+#: pkcs11/wrap-layer/gkm-wrap-prompt.c:630
+#: pkcs11/wrap-layer/gkm-wrap-prompt.c:706
+#: pkcs11/wrap-layer/gkm-wrap-prompt.c:1186
+msgid "Authentication required"
+msgstr "Tanamak gerek"
+
+#: pkcs11/wrap-layer/gkm-wrap-prompt.c:533
+msgid ""
+"The password you use to log in to your computer no longer matches that of "
+"your login keyring."
+msgstr ""
+"Kompýuteriňize girmek üçin ulanýan açar sözüňiz giriş açar halkaňyzyňky "
+"bilen indi gabat gelmeýär."
+
+#: pkcs11/wrap-layer/gkm-wrap-prompt.c:535
+msgid ""
+"The login keyring did not get unlocked when you logged into your computer."
+msgstr "Kompýuteriňize gireniňizde giriş açar halkasynyň gulpy açylmady."
+
+#: pkcs11/wrap-layer/gkm-wrap-prompt.c:553
+msgid "Unlock Keyring"
+msgstr "Açar halkasynyň gulpuny aç"
+
+#: pkcs11/wrap-layer/gkm-wrap-prompt.c:556
+#, c-format
+msgid "An application wants access to the keyring “%s”, but it is locked"
+msgstr "Bir programma “%s” açar halkasyna girmekçi, ýöne ol gulply"
+
+#: pkcs11/wrap-layer/gkm-wrap-prompt.c:562
+msgid "Automatically unlock this keyring whenever I’m logged in"
+msgstr "Ulgama girenimde bu açar halkasynyň gulpuny hemişe awtomatik aç"
+
+#: pkcs11/wrap-layer/gkm-wrap-prompt.c:575
+msgid "Unlock certificate"
+msgstr "Sertifikatyň gulpuny aç"
+
+#: pkcs11/wrap-layer/gkm-wrap-prompt.c:577
+msgid "Unlock public key"
+msgstr "Açyk açaryň gulpuny aç"
+
+#: pkcs11/wrap-layer/gkm-wrap-prompt.c:591
+msgid "Automatically unlock this certificate whenever I’m logged in"
+msgstr "Ulgama girenimde bu sertifikatyň gulpuny hemişe awtomatik aç"
+
+#: pkcs11/wrap-layer/gkm-wrap-prompt.c:593
+#: pkcs11/wrap-layer/gkm-wrap-prompt.c:715
+#: pkcs11/wrap-layer/gkm-wrap-prompt.c:1076
+#: pkcs11/wrap-layer/gkm-wrap-prompt.c:1225
+msgid "Automatically unlock whenever I’m logged in"
+msgstr "Ulgama girenimde hemişe awtomatik aç"
+
+#: pkcs11/wrap-layer/gkm-wrap-prompt.c:607
+#, c-format
+msgid "An application wants access to the certificate “%s”, but it is locked"
+msgstr "Bir programma “%s” sertifikatyna girmekçi, ýöne ol gulply"
+
+#: pkcs11/wrap-layer/gkm-wrap-prompt.c:610
+#, c-format
+msgid "An application wants access to the public key “%s”, but it is locked"
+msgstr "Bir programma “%s” açyk açaryna girmekçi, ýöne ol gulply"
+
+#: pkcs11/wrap-layer/gkm-wrap-prompt.c:613
+#, c-format
+msgid "An application wants access to “%s”, but it is locked"
+msgstr "Bir programma “%s” girmekçi, ýöne ol gulply"
+
+#: pkcs11/wrap-layer/gkm-wrap-prompt.c:705
+msgid "Unlock certificate/key storage"
+msgstr "Sertifikat/açar ammarynyň gulpuny aç"
+
+#: pkcs11/wrap-layer/gkm-wrap-prompt.c:709
+#, c-format
+msgid ""
+"An application wants access to the certificate/key storage “%s”, but it is "
+"locked"
+msgstr "Bir programma “%s” sertifikat/açar ammaryna girmekçi, ýöne ol gulply"
+
+#: pkcs11/wrap-layer/gkm-wrap-prompt.c:1067
+msgid "New Password Required"
+msgstr "Täze açar söz gerek"
+
+#: pkcs11/wrap-layer/gkm-wrap-prompt.c:1068
+msgid "New password required"
+msgstr "Täze açar söz gerek"
+
+#: pkcs11/wrap-layer/gkm-wrap-prompt.c:1070
+#, c-format
+msgid ""
+"In order to prepare “%s” for storage of certificates or keys, a password is "
+"required"
+msgstr ""
+"“%s” sertifikatlary ýa-da açarlary saklamaga taýýarlamak üçin açar söz gerek"
+
+#: pkcs11/wrap-layer/gkm-wrap-prompt.c:1185
+#: pkcs11/wrap-layer/gkm-wrap-prompt.c:1216
+msgid "Change Password"
+msgstr "Açar sözi üýtget"
+
+#: pkcs11/wrap-layer/gkm-wrap-prompt.c:1188
+#, c-format
+msgid "To change the password for “%s”, the original password is required"
+msgstr "“%s” açar sözüni üýtgetmek üçin öňki açar söz gerek"
+
+#: pkcs11/wrap-layer/gkm-wrap-prompt.c:1217
+msgid "Change password"
+msgstr "Açar sözi üýtget"
+
+#: pkcs11/wrap-layer/gkm-wrap-prompt.c:1219
+#, c-format
+msgid "Type a new password for “%s”"
+msgstr "“%s” üçin täze açar söz ýazyň"
+
+#: tool/gkr-tool.c:100
+msgid "usage: gnome-keyring command [options]\n"
+msgstr "ulanylyşy: gnome-keyring buýruk [opsiýalar]\n"
+
+#: tool/gkr-tool.c:102
+msgid "commands: "
+msgstr "buýruklar: "
+
+#: tool/gkr-tool.c:106
+msgid "          "
+msgstr "          "

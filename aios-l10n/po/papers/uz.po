@@ -1,0 +1,1987 @@
+# Uzbek (Latin) translation for papers.
+# Copyright (C) 2025 papers's COPYRIGHT HOLDER
+# This file is distributed under the same license as the papers package.
+# Baxrom Raxmatov <magdiyevbahrom@gmail.com>,  2025.
+#
+# Converted to the Uzbek new Latin alphabet (Ö Ğ Ş Ç) for AIOS.
+msgid ""
+msgstr ""
+"Project-Id-Version: papers gnome-47\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/Incubator/papers/issues/\n"
+"POT-Creation-Date: 2025-03-21 19:33+0000\n"
+"PO-Revision-Date: 2025-04-05 20:14+0500\n"
+"Last-Translator: \n"
+"Language-Team: Uzbek (Latin) <uz@li.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.6\n"
+
+#. Manually set name and icon
+#: data/org.gnome.Papers.desktop.in.in:3
+#: data/org.gnome.Papers.metainfo.xml.in.in:23
+#: previewer/pps-previewer-window.c:477 shell/pps-document-view.c:1218
+#: shell/pps-document-view.ui:73 shell/pps-loader-view.ui:10
+#: shell-rs/src/application.rs:41 shell-rs/src/application.rs:64
+#: shell-rs/src/application.rs:295
+msgid "Papers"
+msgstr "Qoğozlar"
+
+#: data/org.gnome.Papers.desktop.in.in:4
+msgid "View multi-page documents"
+msgstr "Köp betli hujjatlarni köriş"
+
+#. Translators: Search terms to find this application. Do NOT translate or
+#. localize the semicolons! The list MUST also end with a semicolon!
+#: data/org.gnome.Papers.desktop.in.in:6
+msgid "pdf;ps;postscript;xps;djvu;tiff;document;presentation;viewer;papers;"
+msgstr "pdf;ps;postscript;xps;djvu;tiff;hujjat;taqdimot;köruvçi;qoğozlar;"
+
+#: data/org.gnome.Papers.desktop.in.in:21
+msgid "New Window"
+msgstr "Yangi oyna"
+
+#: data/org.gnome.Papers.gschema.xml:14
+msgid "Override document restrictions"
+msgstr "Hujjat çeklanganlarini bekor qiliş"
+
+#: data/org.gnome.Papers.gschema.xml:15
+msgid "Override document restrictions, like restriction to copy or to print."
+msgstr ""
+"Nusxa oliş yoki çop qiliş çeklovlariga öxşagan hujjat çeklovlarini qabul "
+"qilmaslik."
+
+#: data/org.gnome.Papers.gschema.xml:19
+msgid "The URI of the directory last used to open or save a document"
+msgstr ""
+"Hujjatni oxirgi marta oçiş yoki saqlaşda foydalanilgan direktoriyaning URIʼ "
+"i"
+
+#: data/org.gnome.Papers.gschema.xml:23
+msgid "The URI of the directory last used to save a picture"
+msgstr "Rasmni saqlaş uçun oxirgi marta işlatilgan direktoriyaning URIʼ i"
+
+#: data/org.gnome.Papers.gschema.xml:27
+msgid "Page cache size in MiB"
+msgstr "MiB formatida sahifa keşining ölçami"
+
+#: data/org.gnome.Papers.gschema.xml:28
+msgid ""
+"The maximum size that will be used to cache rendered pages, limits maximum "
+"zoom level."
+msgstr ""
+"Körsatilgan sahifalarni keşlaş uçun işlatiladigan maksimal ölçam maksimal "
+"kattalaştiriş darajasini çeklaydi."
+
+#: data/org.gnome.Papers.gschema.xml:32
+msgid ""
+"Show a dialog to confirm that the user wants to activate the caret "
+"navigation."
+msgstr ""
+"Foydalanuvçi caret navigatsiyasini faollaştirişni xohlaşini tasdiqlaş uçun "
+"dialog körsatiş."
+
+#: data/org.gnome.Papers.gschema.xml:36
+msgid "Allow links to change the zoom level."
+msgstr "Boğlamalarga kattalaştiriş darajasini özgartirişga ruxsat beriş."
+
+#: data/org.gnome.Papers.gschema.xml:44
+msgid "Check spelling when writing annotation notes or filling text forms."
+msgstr ""
+"Izohlar yozganda yoki matnli şakllarni töldirişda imlo qoidalarini "
+"tekşiring."
+
+#: data/org.gnome.Papers.gschema.xml:48
+msgid "Show a side bar next to the document to help navigate the document."
+msgstr "Hujjatda navigatsiya qiliş uçun hujjat yonidagi yon panelni körsatiş."
+
+#: data/org.gnome.Papers.gschema.xml:61
+msgid "Set the default zoom level to display a document."
+msgstr "Hujjatni körsatiş uçun andoza masştabni örnatiş."
+
+#: data/org.gnome.Papers.gschema.xml:68
+msgid ""
+"Display the document as a continuous stream of pages instead of page at a "
+"time."
+msgstr ""
+"Hujjatni bir kunda sahifa örniga uzluksiz sahifalar körinişida körsatiş."
+
+#: data/org.gnome.Papers.gschema.xml:72
+msgid "Show two pages side by side."
+msgstr "Ikki betni yonma-yon körsatiş."
+
+#: data/org.gnome.Papers.gschema.xml:76
+msgid ""
+"Show the first page (odd page) on the left (when displaying two pages side "
+"by side)"
+msgstr ""
+"Birinçi sahifani çap tomonda körsatiş (ikki betni yonma-yon körsatişda)"
+
+#: data/org.gnome.Papers.metainfo.xml.in.in:24
+msgid "Read documents"
+msgstr "Hujjatlarni öqiş"
+
+#: data/org.gnome.Papers.metainfo.xml.in.in:26
+msgid ""
+"A document viewer for the GNOME desktop. You can view, search or annotate "
+"documents in many different formats."
+msgstr ""
+"GNOME iş stoli uçun hujjat köruvçi. Siz turli xil formatlarda hujjatlarni "
+"körişingiz, qidirişingiz yoki izohlaşingiz mumkin."
+
+#: data/org.gnome.Papers.metainfo.xml.in.in:27
+msgid ""
+"Papers supports documents in: PDF, PS, EPS, XPS, DjVu, TIFF, and Comic Books"
+" archives (CBR, CBT, CBZ, CB7)."
+msgstr ""
+"Hujjatlar PDF, PS, EPS, XPS, DjVu, TIFF va Comic Books arxivlari (CBR, CBT, "
+"CBZ, CB7) hujjatlarini qöllab-quvvatlaydi."
+
+#: data/org.gnome.Papers.metainfo.xml.in.in:43
+msgid "A clear, simple, and modern UI"
+msgstr "Aniq, sodda va zamonaviy interfeys"
+
+#: data/org.gnome.Papers.metainfo.xml.in.in:47
+msgid "A mobile-friendly UI"
+msgstr "Mobil aloqa uçun qulay interfeys"
+
+#: data/org.gnome.Papers.metainfo.xml.in.in:51
+msgid "A modern and colorful annotation list"
+msgstr "Zamonaviy va rangli izohlar röyxati"
+
+#: data/org.gnome.Papers.metainfo.xml.in.in:55
+msgid "Big thumbnails in the sidebar"
+msgstr "Yon panelidagi katta miniatyuralar"
+
+#: data/org.gnome.Papers.metainfo.xml.in.in:59
+msgid "All search actions are contained in the sidebar"
+msgstr "Qidiriş amallari yon panelda joylaşgan"
+
+#: data/org.gnome.Papers-previewer.desktop.in.in:3
+msgid "Print Preview"
+msgstr "Bosib çiqarişni körib çiqiş"
+
+#: data/org.gnome.Papers-previewer.desktop.in.in:4
+msgid "Preview before printing"
+msgstr "Bosib çiqarişdan oldin körib çiqiş"
+
+#: libdocument/backend/comics/comics-document.c:194
+#: libdocument/backend/comics/comics-document.c:263
+msgid "File is corrupted"
+msgstr "Fayl buzilgan"
+
+#: libdocument/backend/comics/comics-document.c:253
+msgid "Archive is encrypted"
+msgstr "Arxiv kodlanmagan"
+
+#: libdocument/backend/comics/comics-document.c:258
+msgid "No supported images in archive"
+msgstr "Arxivda qöllangan rasmlar yöq"
+
+#: libdocument/backend/comics/comics-document.c:268
+msgid "No files in archive"
+msgstr "Arxivda fayllar yöq"
+
+#: libdocument/backend/comics/comics-document.c:317
+#, c-format
+msgid "Not a comic book MIME type: %s"
+msgstr "Komikslar MIME turi emas: %s"
+
+#: libdocument/backend/comics/comics-document.c:324
+msgid ""
+"libarchive lacks support for this comic book’s compression, please contact "
+"your distributor"
+msgstr ""
+"libarçive uşbu komiksning siqişini qöllab-quvvatlamaydi, iltimos, "
+"distribyutoringizga murojaat qiling"
+
+#: libdocument/backend/comics/comics-document.c:364
+msgid "Can not get local path for archive"
+msgstr "Arxivlaş uçun lokal yölni aniqlab bölmadi"
+
+#: libdocument/backend/comics/comicsdocument.papers-backend.desktop.in.in:4
+#: libdocument/backend/comics/papers-comicsdocument.metainfo.xml.in.in:5
+msgid "Comic Books"
+msgstr "Komikslar"
+
+#: libdocument/backend/comics/papers-comicsdocument.metainfo.xml.in.in:6
+msgid "Adds support for reading comic books"
+msgstr "Komikslarni öqiş uçun yordam qöşadi"
+
+#: libdocument/backend/djvu/djvu-document.c:184
+msgid "DjVu document has incorrect format"
+msgstr "DjVu hujjatining formati xato"
+
+#: libdocument/backend/djvu/djvu-document.c:271
+msgid ""
+"The document is composed of several files. One or more of these files cannot"
+" be accessed."
+msgstr ""
+"Hujjat bir neçta fayllardan iborat. Uşbu fayllardan biriga yoki bir "
+"neçtasiga murojaat qilib bölmaydi."
+
+#: libdocument/backend/djvu/djvudocument.papers-backend.desktop.in.in:4
+#: libdocument/backend/djvu/papers-djvudocument.metainfo.xml.in.in:5
+msgid "DjVu Documents"
+msgstr "DjVu hujjatlariName"
+
+#: libdocument/backend/djvu/papers-djvudocument.metainfo.xml.in.in:6
+msgid "Adds support for reading DjVu documents"
+msgstr "DjVu hujjatlarini öqiş uçun yordam qöşiş"
+
+#: libdocument/backend/pdf/papers-pdfdocument.metainfo.xml.in.in:5
+#: libdocument/backend/pdf/pdfdocument.papers-backend.desktop.in.in:5
+msgid "PDF Documents"
+msgstr "PDF Hujjatlar"
+
+#: libdocument/backend/pdf/papers-pdfdocument.metainfo.xml.in.in:6
+msgid "Adds support for reading PDF Documents"
+msgstr "PDF hujjatlarini öqiş uçun qöllab-quvvatlaydi"
+
+#. translators: this is the document security state
+#: libdocument/backend/pdf/pps-poppler.c:742
+#: libdocument/backend/pdf/pps-poppler.c:748
+#: nautilus/pps-nautilus-extension.c:121
+#: shell-rs/src/properties_general.rs:170
+msgid "Yes"
+msgstr "Xa"
+
+#. translators: this is the document security state
+#: libdocument/backend/pdf/pps-poppler.c:745
+#: libdocument/backend/pdf/pps-poppler.c:748
+#: nautilus/pps-nautilus-extension.c:123
+#: shell-rs/src/properties_general.rs:171
+msgid "No"
+msgstr "Yöq"
+
+#: libdocument/backend/pdf/pps-poppler.c:856
+msgid "Type 1"
+msgstr "1-tur"
+
+#: libdocument/backend/pdf/pps-poppler.c:858
+msgid "Type 1C"
+msgstr "1C turi"
+
+#: libdocument/backend/pdf/pps-poppler.c:860
+msgid "Type 3"
+msgstr "3-tur"
+
+#: libdocument/backend/pdf/pps-poppler.c:862
+msgid "TrueType"
+msgstr "Haqiqiy turi"
+
+#: libdocument/backend/pdf/pps-poppler.c:864
+msgid "Type 1 (CID)"
+msgstr "1-tur (CID)"
+
+#: libdocument/backend/pdf/pps-poppler.c:866
+msgid "Type 1C (CID)"
+msgstr "1C turi (CID)"
+
+#: libdocument/backend/pdf/pps-poppler.c:868
+msgid "TrueType (CID)"
+msgstr "TrueType (CID) Name"
+
+#: libdocument/backend/pdf/pps-poppler.c:870
+msgid "Unknown font type"
+msgstr "Nomaʼlum şrift turi"
+
+#: libdocument/backend/pdf/pps-poppler.c:914
+msgid ""
+"This document contains non-embedded fonts that are not from the PDF Standard"
+" 14 fonts. If the substitute fonts selected by fontconfig are not the same "
+"as the fonts used to create the PDF, the rendering may not be correct."
+msgstr ""
+"Uşbu hujjat PDF Standard 14 şriftlaridan bölmagan şriftlarni öz içiga oladi."
+" Agar fontconfig tomonidan tanlangan almaştiruvçi şriftlar PDF-ni yaratiş "
+"uçun işlatiladigan şriftlar bilan bir xil bölmasa, render töğri bölmasligi "
+"mumkin."
+
+#: libdocument/backend/pdf/pps-poppler.c:919
+msgid "All fonts are either standard or embedded."
+msgstr "Hamma şriftlar andoza yoki içiga örnatilgan."
+
+#: libdocument/backend/pdf/pps-poppler.c:950
+msgid "No name"
+msgstr "Ism yöq"
+
+#. translators: When a font type does not have
+#. encoding information or it is unknown.  Example:
+#. Encoding: None
+#. translators: Value for 'Page Scaling:' to not scale the document pages on
+#. printing
+#: libdocument/backend/pdf/pps-poppler.c:959
+#: libview/pps-print-operation.c:2643 shell-rs/src/properties_general.rs:82
+#: shell-rs/src/properties_general.rs:199
+msgid "None"
+msgstr "Heç biri"
+
+#: libdocument/backend/pdf/pps-poppler.c:967
+msgid "Embedded subset"
+msgstr "Içki töplam"
+
+#: libdocument/backend/pdf/pps-poppler.c:969
+msgid "Embedded"
+msgstr "Kömilgan"
+
+#: libdocument/backend/pdf/pps-poppler.c:971
+msgid "Not embedded"
+msgstr "Köşilmagan"
+
+#. Translators: string starting with a space
+#. * because it is directly appended to the font
+#. * type. Example:
+#. * "Type 1 (One of the Standard 14 Fonts)"
+#: libdocument/backend/pdf/pps-poppler.c:978
+msgid " (One of the Standard 14 Fonts)"
+msgstr " (Standart 14 şriftlardan biri)"
+
+#. Translators: string starting with a space
+#. * because it is directly appended to the font
+#. * type. Example:
+#. * "TrueType (Not one of the Standard 14 Fonts)"
+#: libdocument/backend/pdf/pps-poppler.c:985
+msgid " (Not one of the Standard 14 Fonts)"
+msgstr " (Standart 14 şriftlaridan biri emas)"
+
+#. Translators: string is a concatenation of previous
+#. * translated strings to indicate the fonts properties
+#. * in a PDF document.
+#. *
+#. * Example:
+#. * Type 1 (One of the standard 14 Fonts)
+#. * Not embedded
+#. * Substituting with TeXGyreTermes-Regular
+#. * (/usr/share/textmf/.../texgyretermes-regular.otf)
+#: libdocument/backend/pdf/pps-poppler.c:1004
+#, c-format
+msgid ""
+"%s%s\n"
+"Encoding: %s\n"
+"%s\n"
+"Substituting with <b>%s</b>\n"
+"(%s)"
+msgstr ""
+"%s%s\n"
+"& Kodlaş %s\n"
+"%s\n"
+"Bilan <b>%s</b> almaştiriş\n"
+"(%s)"
+
+#. Translators: string is a concatenation of previous
+#. * translated strings to indicate the fonts properties
+#. * in a PDF document.
+#. *
+#. * Example:
+#. * TrueType (CID)
+#. * Encoding: Custom
+#. * Embedded subset
+#: libdocument/backend/pdf/pps-poppler.c:1022
+#, c-format
+msgid ""
+"%s%s\n"
+"Encoding: %s\n"
+"%s"
+msgstr ""
+"%s%s\n"
+"Kodlaş: %s\n"
+"%s"
+
+#: libdocument/backend/ps/papers-psdocument.metainfo.xml.in.in:5
+#: libdocument/backend/ps/psdocument.papers-backend.desktop.in.in:5
+msgid "PostScript Documents"
+msgstr "PostScript hujjatlariName"
+
+#: libdocument/backend/ps/papers-psdocument.metainfo.xml.in.in:6
+msgid "Adds support for reading PostScript documents"
+msgstr "PostScript hujjatlarini öqiş uçun yordam qöşib qöydi"
+
+#: libdocument/backend/ps/pps-spectre.c:96
+#, c-format
+msgid "Failed to load document “%s”"
+msgstr "\"%s\" hujjatini yuklab bölmadi"
+
+#: libdocument/backend/ps/pps-spectre.c:129
+#, c-format
+msgid "Failed to save document “%s”"
+msgstr "\"%s\" hujjatini saqlab bölmadi"
+
+#: libdocument/backend/tiff/papers-tiffdocument.metainfo.xml.in.in:5
+#: libdocument/backend/tiff/tiffdocument.papers-backend.desktop.in.in:4
+msgid "TIFF Documents"
+msgstr "TIFF hujjatlari"
+
+#: libdocument/backend/tiff/papers-tiffdocument.metainfo.xml.in.in:6
+msgid "Adds support for reading TIFF documents"
+msgstr "TIFF hujjatlarini öqiş uçun yordam qöşadi"
+
+#: libdocument/backend/tiff/tiff-document.c:109
+msgid "Invalid document"
+msgstr "Yaroqsiz hujjat"
+
+#: libdocument/backend/xps/papers-xpsdocument.metainfo.xml.in.in:5
+#: libdocument/backend/xps/xpsdocument.papers-backend.desktop.in.in:5
+msgid "XPS Documents"
+msgstr "XPS hujjatlariComment"
+
+#: libdocument/backend/xps/papers-xpsdocument.metainfo.xml.in.in:6
+msgid "Adds support for reading XPS documents"
+msgstr "XPS hujjatlarini körsatişni qöşadi"
+
+#: libdocument/pps-attachment.c:304 libdocument/pps-attachment.c:325
+#, c-format
+msgid "Couldn’t save attachment “%s”: %s"
+msgstr "\"%s\" ilova faylini saqlab bölmadi: %s"
+
+#: libdocument/pps-attachment.c:363
+#, c-format
+msgid "Couldn’t open attachment “%s”: %s"
+msgstr "\"%s\" ilovasini oçib bölmadi: %s"
+
+#: libdocument/pps-attachment.c:400
+#, c-format
+msgid "Couldn’t open attachment “%s”"
+msgstr "\"%s\" ilova oçilmadi"
+
+#: libdocument/pps-document-factory.c:104
+#, c-format
+msgid "File type %s (%s) is not supported"
+msgstr "%s (%s) fayl turi qöllanilmaydi"
+
+#: libdocument/pps-document-factory.c:375 libdocument/pps-file-helpers.c:408
+#: libdocument/pps-file-helpers.c:454 libdocument/pps-file-helpers.c:463
+#: libdocument/pps-file-helpers.c:544 libdocument/pps-file-helpers.c:553
+msgid "Unknown MIME Type"
+msgstr "Nomaʼlum MIME turi"
+
+#: libdocument/pps-document-factory.c:507
+msgid "All Documents"
+msgstr "Hamma hujjatlar"
+
+#: libdocument/pps-document-factory.c:535
+msgid "All Files"
+msgstr "Barça fayllar"
+
+#. Translate to the default units to use for presenting
+#. * lengths to the user. Translate to default:inch if you
+#. * want inches, otherwise translate to default:mm.
+#. * Do *not* translate it to "predefinito:mm", if it
+#. * it isn't default:mm or default:inch it will not work
+#: libdocument/pps-document-info.c:212
+msgid "default:mm"
+msgstr "default:mm"
+
+#: libdocument/pps-document-info.c:264
+#, c-format
+msgid "%.0f × %.0f mm"
+msgstr "%.0f × %.0f mm"
+
+#: libdocument/pps-document-info.c:268
+#, c-format
+msgid "%.2f × %.2f inch"
+msgstr "%.2f × %.2f dyuym"
+
+#. Note to translators: first placeholder is the paper name (eg.
+#. * A4), second placeholder is the paper size (eg. 297x210 mm)
+#: libdocument/pps-document-info.c:292
+#, c-format
+msgid "%s, Portrait (%s)"
+msgstr "%s, Portret (%s)"
+
+#. Note to translators: first placeholder is the paper name (eg.
+#. * A4), second placeholder is the paper size (eg. 297x210 mm)
+#: libdocument/pps-document-info.c:299
+#, c-format
+msgid "%s, Landscape (%s)"
+msgstr "%s, Landşaft (%s)"
+
+#: libdocument/pps-file-helpers.c:148
+#, c-format
+msgid "Failed to create a temporary file: %s"
+msgstr "Vaqtinçalik fayl yaratiş muvaffaqiyatsiz yakunlandi: %s"
+
+#: libdocument/pps-file-helpers.c:225
+#, c-format
+msgid "Failed to create a temporary directory: %s"
+msgstr "Vaqtinçalik direktoriya yaratiş muvaffaqiyatsiz yakunlandi: %s"
+
+#: libdocument/pps-xmp.c:202
+msgid "This work is in the Public Domain"
+msgstr "Uşbu iş Jamoat domenida"
+
+#: libview/context/pps-attachment-context.c:346
+msgid "Save Attachment"
+msgid_plural "Save Attachments"
+msgstr[0] "Ilovani saqlaş"
+msgstr[1] "Ilovalarni & saqlaş"
+
+#: libview/context/pps-history.c:488 previewer/pps-page-selector.c:194
+#: shell/pps-document-view.c:656 shell/pps-document-view.c:2719
+#: shell/pps-sidebar-bookmarks.c:339
+#, c-format
+msgid "Page %s"
+msgstr "%s Sahifasi"
+
+#: libview/pps-jobs.c:418
+#, c-format
+msgid "Failed to render page %d: %s"
+msgstr "%d %s betini körsatib bölmadi"
+
+#: libview/pps-jobs.c:425
+#, c-format
+msgid "Failed to render page %d"
+msgstr "%d sahifasini körsatib bölmadi"
+
+#: libview/pps-jobs.c:643
+#, c-format
+msgid "Failed to create thumbnail for page %d"
+msgstr "%d uçun miniatyura yaratiş muvaffaqiyatsiz tugadi"
+
+#: libview/pps-jobs.c:1618
+#, c-format
+msgid "Failed to print page %d: %s"
+msgstr "%d: %s sahifasini bosib çiqariş muvaffaqiyatsiz yakunlandi"
+
+#. Initial state
+#: libview/pps-print-operation.c:348
+msgid "Preparing preview…"
+msgstr "Körib çiqiş tayyorlanmoqda…"
+
+#: libview/pps-print-operation.c:350 libview/pps-print-operation.c:360
+msgid "Finishing…"
+msgstr "Tugallanmoqda…"
+
+#: libview/pps-print-operation.c:352
+#, c-format
+msgid "Generating preview: page %d of %d"
+msgstr "Oldindan körib çiqiş: %d sahifa %d"
+
+#. Initial state
+#: libview/pps-print-operation.c:358
+msgid "Preparing to print…"
+msgstr "Çop etişga tayyorlanmoqda…"
+
+#: libview/pps-print-operation.c:362
+#, c-format
+msgid "Printing page %d of %d…"
+msgstr "%d sahifadan %d-sahifa çop etilmoqda…"
+
+#: libview/pps-print-operation.c:1544 libview/pps-print-operation.c:1999
+msgid "Your print range selection does not include any pages"
+msgstr "Çop qiliş doirasi tarkibida sahifalar mavjud emas"
+
+#. translators: Title of the print dialog
+#: libview/pps-print-operation.c:1685 libview/pps-print-operation.c:1783
+#: libview/pps-print-operation.c:2048
+msgid "Print"
+msgstr "Çop etiş"
+
+#: libview/pps-print-operation.c:1979
+msgid "Requested format is not supported by this printer."
+msgstr "Talab qilingan format uşbu printer bilan işlamaydi."
+
+#: libview/pps-print-operation.c:1998
+msgid "Invalid Page Selection"
+msgstr "Sahifa tanlangani notöğri"
+
+#: libview/pps-print-operation.c:2000
+#: shell/pps-annotation-properties-dialog.ui:87 shell/pps-document-view.ui:640
+#: shell/pps-window.ui:163
+msgid "_Close"
+msgstr "_Yopiş"
+
+#: libview/pps-print-operation.c:2637
+msgid "Page Scaling:"
+msgstr "Betni öldiriş:"
+
+#: libview/pps-print-operation.c:2644
+msgid "Shrink to Printable Area"
+msgstr "Çop qiliş hududiga kengaytiriş"
+
+#: libview/pps-print-operation.c:2645
+msgid "Fit to Printable Area"
+msgstr "Çop qiliş maydoniga joylaştiriş"
+
+#: libview/pps-print-operation.c:2648
+msgid ""
+"Scale document pages to fit the selected printer page. Select from one of the following:\n"
+"\n"
+"• “None”: No page scaling is performed.\n"
+"\n"
+"• “Shrink to Printable Area”: Document pages larger than the printable area are reduced to fit the printable area of the printer page.\n"
+"\n"
+"• “Fit to Printable Area”: Document pages are enlarged or reduced as required to fit the printable area of the printer page.\n"
+msgstr ""
+"Hujjat sahifalarini tanlangan printer sahifasiga moslaştiriş. Quyidagilardan birini tanlang:\n"
+"\n"
+"• \"Yöq\": Sahifa masştablaş amalga oşirilmaydi.\n"
+"\n"
+"• \"Çop etiladigan maydonga qisqartiriş\": Hujjat sahifalari çop etiladigan maydondan kattaroq bölib, printer sahifasining çop etiladigan maydoniga mos ravişda kamayadi.\n"
+"\n"
+"• \"Çop etiş maydoniga moslaş\": Hujjat sahifalari printer sahifasining çop etiladigan maydoniga moslaşiş uçun zarur bölganda kattalaştiriladi yoki qisqartiriladi.\n"
+
+#: libview/pps-print-operation.c:2660
+msgid "Auto Rotate and Center"
+msgstr "Avtomatik buriş va markazlaştiriş"
+
+#: libview/pps-print-operation.c:2663
+msgid ""
+"Rotate printer page orientation of each page to match orientation of each "
+"document page. Document pages will be centered within the printer page."
+msgstr ""
+"Har bir hujjat sahifasiga moslab printer sahifasini buriş. Hujjat sahifalari"
+" printer sahifasida markazlaştiriladi."
+
+#: libview/pps-print-operation.c:2668
+msgid "Select page size using document page size"
+msgstr "Hujjat beti ölçamidan foydalanib betning ölçamini tanlaş"
+
+#: libview/pps-print-operation.c:2670
+msgid ""
+"When enabled, each page will be printed on the same size paper as the "
+"document page."
+msgstr ""
+"Agar yoqilsa, har bir sahifa hujjat sahifasi bilan bir xil qoğoz hajmida çop"
+" qilinadi."
+
+#: libview/pps-print-operation.c:2675
+msgid "Draw border around pages"
+msgstr "Betlarning çegarasini köriş"
+
+#: libview/pps-print-operation.c:2677
+msgid "When enabled, a border will be drawn around each page."
+msgstr "Agar belgilansa, betning çegarasi böylab rasm çiziladi."
+
+#: libview/pps-print-operation.c:2771
+msgid "Page Handling"
+msgstr "Sahifalarni qayta işlaş"
+
+#: libview/pps-view-accessible.c:43
+msgid "Scroll Up"
+msgstr "Yuqoriga ötiş"
+
+#: libview/pps-view-accessible.c:44
+msgid "Scroll Down"
+msgstr "Pastga varaqlaş"
+
+#: libview/pps-view-accessible.c:50
+msgid "Scroll View Up"
+msgstr "Yuqoriga varaqlab köriş"
+
+#: libview/pps-view-accessible.c:51
+msgid "Scroll View Down"
+msgstr "Pastga varaqlab köriş"
+
+#: libview/pps-view-accessible.c:132
+msgid "Document View"
+msgstr "Hujjat körinişi"
+
+#: libview/pps-view.c:2127
+msgid "Go to first page"
+msgstr "Birinçi sahifaga ötiş"
+
+#: libview/pps-view.c:2129
+msgid "Go to previous page"
+msgstr "Oldingi sahifaga ötiş"
+
+#: libview/pps-view.c:2131
+msgid "Go to next page"
+msgstr "Keyingi sahifaga ötiş"
+
+#: libview/pps-view.c:2133
+msgid "Go to last page"
+msgstr "Söngi sahifaga ötiş"
+
+#: libview/pps-view.c:2135
+msgid "Go to page"
+msgstr "Sahifaga ötiş"
+
+#: libview/pps-view.c:2137
+msgid "Find"
+msgstr "Indekslangan xususiyatlar topilmadi"
+
+#: libview/pps-view.c:2166
+#, c-format
+msgid "Go to page %s"
+msgstr "%s sahifaga ötiş"
+
+#: libview/pps-view.c:2172
+#, c-format
+msgid "Go to %s on file “%s”"
+msgstr "\"%s\" faylidagi %s ga ötiş"
+
+#: libview/pps-view.c:2175
+#, c-format
+msgid "Go to file “%s”"
+msgstr "\"%s\" faylga ötiş"
+
+#: libview/pps-view.c:2183
+#, c-format
+msgid "Launch %s"
+msgstr "%s işga tuşiriş"
+
+#: libview/pps-view.c:2190
+#, c-format
+msgid "Reset form"
+msgstr "Şaklni tiklaş"
+
+#: libview/pps-view-presentation.c:837
+msgid "Running in presentation mode"
+msgstr "Namoyiş usulida işlamoqda"
+
+#: libview/pps-view-presentation.c:888
+msgid "End of presentation. Press Esc or click to exit."
+msgstr "Taqdimot oxiri. Çiqiş uçun Esc tugmasini bosing yoki bosing."
+
+#: libview/pps-view-presentation.ui:57
+msgid "Jump to page:"
+msgstr "Sahifaga ötiş:"
+
+#: previewer/pps-page-selector.c:80 previewer/pps-page-selector.c:119
+#, c-format
+msgid "(%d of %d)"
+msgstr "%d of %d"
+
+#: previewer/pps-page-selector.c:82 previewer/pps-page-selector.c:123
+#, c-format
+msgid "of %d"
+msgstr "/ %d"
+
+#: previewer/pps-page-selector.ui:12 shell/pps-page-selector.ui:12
+msgid "Select page"
+msgstr "Sahifani tanlang"
+
+#: previewer/pps-previewer.c:48
+msgid "Delete the temporary file"
+msgstr "Vaqtinçalik faylni öçiriş"
+
+#: previewer/pps-previewer.c:50
+msgid "File specifying print settings"
+msgstr "Bosib çiqariş moslamalarini tasdiqlovçi fayl"
+
+#: previewer/pps-previewer.c:50
+msgid "FILE"
+msgstr "FILE"
+
+#: previewer/pps-previewer.c:52
+msgid "File descriptor of input file"
+msgstr "Kiritilgan faylning descriptori"
+
+#: previewer/pps-previewer.c:52 previewer/pps-previewer.c:56
+msgid "FD"
+msgstr "FD"
+
+#: previewer/pps-previewer.c:54
+msgid "MIME type of input file"
+msgstr "MIME usuli"
+
+#: previewer/pps-previewer.c:54
+msgid "TYPE"
+msgstr "TYPE"
+
+#: previewer/pps-previewer.c:56
+msgid "File descriptor of print settings file"
+msgstr "Bosib çiqariş moslamalari faylining descriptori"
+
+#: previewer/pps-previewer.c:257 previewer/pps-previewer.c:273
+msgid "GNOME Document Previewer"
+msgstr "GNOME hujjatlarni köruvçisi"
+
+#: previewer/pps-previewer-window.c:78
+msgid "Failed to print document"
+msgstr "Hujjatni bosib çiqariş muvaffaqiyatsiz yakunlandi"
+
+#: previewer/pps-previewer-window.c:187 previewer/pps-previewer-window.c:499
+msgid "Papers Document Viewer"
+msgstr "Qoğozlar hujjat köruvçi"
+
+#: previewer/pps-previewer-window.c:223
+#, c-format
+msgid "The selected printer “%s” could not be found"
+msgstr "Tanlangan printer \"%s\" topilmadi"
+
+#: previewer/pps-previewer-window.ui:17
+msgid "Previous Page"
+msgstr "Oldingi sahifa"
+
+#: previewer/pps-previewer-window.ui:24
+msgid "Next Page"
+msgstr "Keyingi sahifa"
+
+#: previewer/pps-previewer-window.ui:31 shell/pps-document-view.ui:224
+msgid "Page Count"
+msgstr "Sahifalar soni"
+
+#: previewer/pps-previewer-window.ui:37
+msgid "_Print"
+msgstr "_Çop etiş"
+
+#: previewer/pps-previewer-window.ui:38
+msgid "Print This Document"
+msgstr "Skanerlangan hujjatni çop etiş"
+
+#: previewer/pps-previewer-window.ui:48 shell/pps-document-view.ui:303
+msgid "Zoom Out"
+msgstr "Kiçraytiriş"
+
+#: previewer/pps-previewer-window.ui:55
+msgid "Normal Size"
+msgstr "Örtaça ölçam"
+
+#: previewer/pps-previewer-window.ui:62 shell/pps-document-view.ui:290
+msgid "Zoom In"
+msgstr "Kattalaştiriş"
+
+#: nautilus/pps-nautilus-extension.c:125
+#: shell/pps-annotation-properties-dialog.ui:59
+#: shell-rs/src/properties_general.rs:172
+msgid "Unknown"
+msgstr "Nomaʼlum"
+
+#: nautilus/pps-nautilus-extension.c:170
+msgid "Document Properties"
+msgstr "Hujjat xususiyatlari"
+
+#: nautilus/pps-nautilus-extension.h:59 shell-rs/src/properties_general.rs:142
+msgid "Title"
+msgstr "Sarlavha"
+
+#: nautilus/pps-nautilus-extension.h:60
+msgid "Location"
+msgstr "Joylaşuvi"
+
+#: nautilus/pps-nautilus-extension.h:61 shell-rs/src/properties_general.rs:143
+msgid "Subject"
+msgstr "Mavzu"
+
+#: nautilus/pps-nautilus-extension.h:62
+#: shell/pps-annotation-properties-dialog.ui:9
+#: shell-rs/src/properties_general.rs:144
+msgid "Author"
+msgstr "Muallif"
+
+#: nautilus/pps-nautilus-extension.h:63 shell-rs/src/properties_general.rs:145
+msgid "Keywords"
+msgstr "Kalit sözlar"
+
+#: nautilus/pps-nautilus-extension.h:64 shell-rs/src/properties_general.rs:146
+msgid "Producer"
+msgstr "Işlab çiqaruvçi"
+
+#: nautilus/pps-nautilus-extension.h:65 shell-rs/src/properties_general.rs:147
+msgid "Creator"
+msgstr "Tuzuvçi"
+
+#: nautilus/pps-nautilus-extension.h:66 shell-rs/src/properties_general.rs:154
+msgid "Created"
+msgstr "Yaratildi"
+
+#: nautilus/pps-nautilus-extension.h:67 shell-rs/src/properties_general.rs:155
+msgid "Modified"
+msgstr "%d özgartirildi"
+
+#: nautilus/pps-nautilus-extension.h:68 shell-rs/src/properties_general.rs:163
+msgid "Number of Pages"
+msgstr "Betlar soni"
+
+#: nautilus/pps-nautilus-extension.h:69 shell-rs/src/properties_general.rs:164
+msgid "Optimized"
+msgstr "Optimallaştirilgan"
+
+#: nautilus/pps-nautilus-extension.h:70 shell-rs/src/properties_general.rs:160
+#: shell-rs/src/properties_general.rs:162
+msgid "Format"
+msgstr "Format"
+
+#: nautilus/pps-nautilus-extension.h:71 shell-rs/src/properties_general.rs:165
+msgid "Security"
+msgstr "Xavfsizlik konteksti"
+
+#: nautilus/pps-nautilus-extension.h:72 shell-rs/src/properties_general.rs:174
+msgid "Contains Javascript"
+msgstr "Javascript mavjud"
+
+#: nautilus/pps-nautilus-extension.h:73 shell-rs/src/properties_general.rs:166
+msgid "Paper Size"
+msgstr "Qoğoz ölçami"
+
+#: nautilus/pps-nautilus-extension.h:74 shell-rs/src/properties_general.rs:132
+msgid "Size"
+msgstr "Ölçam"
+
+#: shell/help-overlay.ui:11
+msgctxt "shortcut window"
+msgid "Opening, Closing, Saving and Printing"
+msgstr "Oçiliş, yopiş, saqlaş va çop etiş"
+
+#: shell/help-overlay.ui:14
+msgctxt "shortcut window"
+msgid "Open Document"
+msgstr "Hujjatni oçiş"
+
+#: shell/help-overlay.ui:20
+msgctxt "shortcut window"
+msgid "Open Copy of Current Document"
+msgstr "Joriy hujjat nusxasini oçiş"
+
+#: shell/help-overlay.ui:26
+msgctxt "shortcut window"
+msgid "Open With…"
+msgstr "Bu bilan oçiş…"
+
+#: shell/help-overlay.ui:32
+msgctxt "shortcut window"
+msgid "Save Copy of Current Document"
+msgstr "Joriy hujjat nusxasini saqlaş"
+
+#: shell/help-overlay.ui:38
+msgctxt "shortcut window"
+msgid "Print Current Document"
+msgstr "Joriy hujjatni bosib çiqariş"
+
+#: shell/help-overlay.ui:44
+msgctxt "shortcut window"
+msgid "Close Current Document Window"
+msgstr "Joriy hujjat oynasini yopiş"
+
+#: shell/help-overlay.ui:52
+msgctxt "shortcut window"
+msgid "Window"
+msgstr "Oyna"
+
+#: shell/help-overlay.ui:55
+msgctxt "shortcut window"
+msgid "Fullscreen"
+msgstr "Töliq ekran"
+
+#: shell/help-overlay.ui:61
+msgctxt "shortcut window"
+msgid "Enter Presentation Mode"
+msgstr "Namoyiş usuliga ötiş"
+
+#: shell/help-overlay.ui:67
+msgctxt "shortcut window"
+msgid "Side Pane"
+msgstr "Yon panel"
+
+#: shell/help-overlay.ui:73
+msgctxt "shortcut window"
+msgid "Caret Navigation"
+msgstr "Caret navigatsiya xizmatiComment"
+
+#: shell/help-overlay.ui:81
+msgctxt "shortcut window"
+msgid "Selecting and Copying Text"
+msgstr "Matn tanlaş va nusxa oliş"
+
+#: shell/help-overlay.ui:84
+msgctxt "shortcut window"
+msgid "Copy"
+msgstr "Nusxalaş"
+
+#: shell/help-overlay.ui:90
+msgctxt "shortcut window"
+msgid "Select All"
+msgstr "Hammasini belgilaş"
+
+#: shell/help-overlay.ui:98
+msgctxt "shortcut window"
+msgid "Rotating and Zooming"
+msgstr "Buriş va kattalaştiriş"
+
+#: shell/help-overlay.ui:101
+msgctxt "shortcut window"
+msgid "Rotate Page 90 Degrees Counter-Clockwise"
+msgstr "Sahifani soat körsatgiçiga qarşi 90 darajaga buriş"
+
+#: shell/help-overlay.ui:107
+msgctxt "shortcut window"
+msgid "Rotate Page 90 Degrees Clockwise"
+msgstr "Soat körsatgiçiga 90 darajaga buriş"
+
+#: shell/help-overlay.ui:113 shell/help-overlay.ui:377
+msgctxt "shortcut window"
+msgid "Zoom In"
+msgstr "Kattalaştiriş"
+
+#: shell/help-overlay.ui:119 shell/help-overlay.ui:383
+msgctxt "shortcut window"
+msgid "Zoom Out"
+msgstr "Kiçraytiriş"
+
+#: shell/help-overlay.ui:125
+msgctxt "shortcut window"
+msgid "Normal Size"
+msgstr "Örtaça ölçam"
+
+#: shell/help-overlay.ui:131
+msgctxt "shortcut window"
+msgid "Zoom In (Alternative)"
+msgstr "Kattalaştiriş (muqobil)"
+
+#: shell/help-overlay.ui:137
+msgctxt "shortcut window"
+msgid "Fit Page"
+msgstr "Betga moslaş"
+
+#: shell/help-overlay.ui:143
+msgctxt "shortcut window"
+msgid "Fit Width"
+msgstr "Eniga moslaş"
+
+#: shell/help-overlay.ui:149
+msgctxt "shortcut window"
+msgid "Automatic Zoom"
+msgstr "Avtomatik masştablaş"
+
+#: shell/help-overlay.ui:157
+msgctxt "shortcut window"
+msgid "Moving Around Document"
+msgstr "Hujjat böyiça köçiriş"
+
+#: shell/help-overlay.ui:160 shell/help-overlay.ui:166
+msgctxt "shortcut window"
+msgid "Move Around Page"
+msgstr "Betni aylana köçiriş"
+
+#: shell/help-overlay.ui:172
+msgctxt "shortcut window"
+msgid "Move Up/Down Page Several Lines"
+msgstr "Bir neça satr böyiça yuqoriga/pastga köçiriş"
+
+#: shell/help-overlay.ui:178 shell/help-overlay.ui:395
+msgctxt "shortcut window"
+msgid "Previous Page"
+msgstr "Oldingi sahifa"
+
+#: shell/help-overlay.ui:184 shell/help-overlay.ui:389
+msgctxt "shortcut window"
+msgid "Next Page"
+msgstr "Keyingi sahifa"
+
+#: shell/help-overlay.ui:190
+msgctxt "shortcut window"
+msgid "Go to Page Number"
+msgstr "Sahifa raqamiga ötiş"
+
+#: shell/help-overlay.ui:196
+msgctxt "shortcut window"
+msgid "Previous Page (Fast)"
+msgstr "Oldingi sahifa (Fayanst)"
+
+#: shell/help-overlay.ui:202
+msgctxt "shortcut window"
+msgid "Next Page (Fast)"
+msgstr "Keyingi sahifa (tez)"
+
+#: shell/help-overlay.ui:208
+msgctxt "shortcut window"
+msgid "Previous Visited Page"
+msgstr "Oldingi körilgan sahifa"
+
+#: shell/help-overlay.ui:214
+msgctxt "shortcut window"
+msgid "Next Visited Page"
+msgstr "Keyingi körilgan sahifa"
+
+#: shell/help-overlay.ui:220
+msgctxt "shortcut window"
+msgid "Go to Page Beginning/End"
+msgstr "Betning böşi/oxiriga ötiş"
+
+#: shell/help-overlay.ui:226
+msgctxt "shortcut window"
+msgid "Go to Document Start"
+msgstr "Hujjat boşiga ötiş"
+
+#: shell/help-overlay.ui:232
+msgctxt "shortcut window"
+msgid "Go to Document End"
+msgstr "Hujjatning oxiriga ötiş"
+
+#: shell/help-overlay.ui:240
+msgctxt "shortcut window"
+msgid "Document View and Handling"
+msgstr "Hujjatni köriş va işlatiş"
+
+#: shell/help-overlay.ui:243
+msgctxt "shortcut window"
+msgid "Add Bookmark"
+msgstr "Xatçöpni qöşiş"
+
+#: shell/help-overlay.ui:249
+msgctxt "shortcut window"
+msgid "Remove Bookmark"
+msgstr "Xatçöpni olib taşlaş"
+
+#: shell/help-overlay.ui:255
+msgctxt "shortcut window"
+msgid "Night Mode"
+msgstr "Tungi rejim"
+
+#: shell/help-overlay.ui:261
+msgctxt "shortcut window"
+msgid "Continuous Scrolling"
+msgstr "Doimiy varaqlaş"
+
+#: shell/help-overlay.ui:267
+msgctxt "shortcut window"
+msgid "Dual Page"
+msgstr "Ikki sahifali"
+
+#: shell/help-overlay.ui:273
+msgctxt "shortcut window"
+msgid "Odd Pages Left"
+msgstr "Toq betlar"
+
+#: shell/help-overlay.ui:279
+msgctxt "shortcut window"
+msgid "Document Properties"
+msgstr "Hujjat xususiyatlari"
+
+#: shell/help-overlay.ui:285
+msgctxt "shortcut window"
+msgid "Add Text Annotation"
+msgstr "Matnga annotatsiya qöşiş"
+
+#: shell/help-overlay.ui:291
+msgctxt "shortcut window"
+msgid "Highlight Text"
+msgstr "Matnni ajratiş"
+
+#: shell/help-overlay.ui:299
+msgctxt "shortcut window"
+msgid "Finding Text"
+msgstr "Matn qidiriş"
+
+#: shell/help-overlay.ui:302
+msgctxt "shortcut window"
+msgid "Find"
+msgstr "Indekslangan xususiyatlar topilmadi"
+
+#: shell/help-overlay.ui:308
+msgctxt "shortcut window"
+msgid "Find Next"
+msgstr "Keyingisini qidiriş"
+
+#: shell/help-overlay.ui:314
+msgctxt "shortcut window"
+msgid "Find Previous"
+msgstr "Oldingini qidiriş"
+
+#: shell/help-overlay.ui:322
+msgctxt "shortcut window"
+msgid "General"
+msgstr "Umumiy"
+
+#: shell/help-overlay.ui:325
+msgctxt "shortcut window"
+msgid "Help"
+msgstr "Yordam"
+
+#: shell/help-overlay.ui:331
+msgctxt "shortcut window"
+msgid "Menu"
+msgstr "Menyu"
+
+#: shell/help-overlay.ui:337
+msgctxt "shortcut window"
+msgid "Keyboard Shortcuts"
+msgstr "Klaviatura yorliqlari"
+
+#: shell/help-overlay.ui:343
+msgctxt "shortcut window"
+msgid "New Window"
+msgstr "Yangi oyna"
+
+#: shell/help-overlay.ui:349
+msgctxt "shortcut window"
+msgid "Close Window"
+msgstr "Oynani yopiş"
+
+#: shell/help-overlay.ui:357
+msgctxt "shortcut window"
+msgid "Presentation Mode"
+msgstr "Namoyiş usuli"
+
+#: shell/help-overlay.ui:360
+msgctxt "shortcut window"
+msgid "Black Screen"
+msgstr "Qora ekran"
+
+#: shell/help-overlay.ui:366
+msgctxt "shortcut window"
+msgid "White Screen"
+msgstr "Oq ekran"
+
+#: shell/help-overlay.ui:374
+msgctxt "shortcut window"
+msgid "Touchpad Gestures"
+msgstr "Sensorli panel işoralari"
+
+#: shell/pps-annotation-properties-dialog.ui:4
+#: shell/pps-sidebar-annotations.ui:75
+msgid "Annotation Properties"
+msgstr "Annotatsiya xossalari"
+
+#: shell/pps-annotation-properties-dialog.ui:14
+msgid "Color"
+msgstr "Rang"
+
+#: shell/pps-annotation-properties-dialog.ui:26
+msgid "Opacity"
+msgstr "Şaffoflik"
+
+#: shell/pps-annotation-properties-dialog.ui:40
+msgid "Initially Opened"
+msgstr "Dastlab oçilgan"
+
+#: shell/pps-annotation-properties-dialog.ui:46
+msgid "Icon"
+msgstr "Belgi"
+
+#: shell/pps-annotation-properties-dialog.ui:50
+msgid "Note"
+msgstr "Eslatma"
+
+#: shell/pps-annotation-properties-dialog.ui:51
+msgid "Comment"
+msgstr "Izoh"
+
+#: shell/pps-annotation-properties-dialog.ui:52
+msgid "Key"
+msgstr "Kalit"
+
+#: shell/pps-annotation-properties-dialog.ui:53
+msgid "Help"
+msgstr "Yordam"
+
+#: shell/pps-annotation-properties-dialog.ui:54
+msgid "New Paragraph"
+msgstr "Yangi paragraf"
+
+#: shell/pps-annotation-properties-dialog.ui:55
+msgid "Paragraph"
+msgstr "Satr boşi"
+
+#: shell/pps-annotation-properties-dialog.ui:56
+msgid "Insert"
+msgstr "Biriktiriş"
+
+#: shell/pps-annotation-properties-dialog.ui:57
+msgid "Cross"
+msgstr "Özaro faoliyat"
+
+#: shell/pps-annotation-properties-dialog.ui:58
+msgid "Circle"
+msgstr "Aylana"
+
+#: shell/pps-annotation-properties-dialog.ui:69
+msgid "Markup Type"
+msgstr "Yozuv turi"
+
+#: shell/pps-annotation-properties-dialog.ui:73
+msgid "Highlight"
+msgstr "Ajratiş"
+
+#: shell/pps-annotation-properties-dialog.ui:74
+msgid "Strike out"
+msgstr "Usti çizilgan"
+
+#: shell/pps-annotation-properties-dialog.ui:75
+msgid "Underline"
+msgstr "Ostki çiziq"
+
+#: shell/pps-annotation-properties-dialog.ui:76
+msgid "Squiggly"
+msgstr "Qisqiçbaqasimon"
+
+#: shell/pps-annotation-properties-dialog.ui:88
+msgid "_Apply"
+msgstr "_Qöllamoq"
+
+#: shell/pps-document-view.c:497 shell-rs/src/window.rs:486
+msgid "View Details"
+msgstr "_Tafsilotlarni köriş"
+
+#: shell/pps-document-view.c:1253
+msgid "The document contains no pages"
+msgstr "Hujjatda sahifalar mavjud emas"
+
+#: shell/pps-document-view.c:1256
+msgid "The document contains only empty pages"
+msgstr "Hujjatda faqat böş sahifalar mavjud"
+
+#: shell/pps-document-view.c:1489
+msgid "File Saved"
+msgstr "Fayl saqlangan"
+
+#: shell/pps-document-view.c:1499 shell/pps-document-view.c:1552
+#, c-format
+msgid "The file could not be saved as “%s”."
+msgstr "Fayl \"%s\" sifatida saqlanmadi."
+
+#: shell/pps-document-view.c:1614
+msgid "Save As…"
+msgstr "Boşqaça saqlaş…"
+
+#: shell/pps-document-view.c:1920
+#, c-format
+msgid "%d pending job in queue"
+msgid_plural "%d pending jobs in queue"
+msgstr[0] "%d kutilayotgan vazifa navbatda"
+msgstr[1] "%d navbatda kutilayotgan vazifalar"
+
+#: shell/pps-document-view.c:1959
+msgid "Failed to Print Document"
+msgstr "Hujjatni bosib çiqariş muvaffaqiyatsiz yakunlandi"
+
+#: shell/pps-document-view.c:2013
+#, c-format
+msgid "Printing job “%s”"
+msgstr "Bosib çiqariş vazifasi \"%s\""
+
+#: shell/pps-document-view.c:2016 shell/pps-loader-view.ui:45
+msgid "C_ancel"
+msgstr "_Bekor qiliş"
+
+#: shell/pps-document-view.c:2205 shell-rs/src/window.rs:268
+msgid "Document contains form fields that have been filled out."
+msgstr "Hujjatda töldirilgan şakllar qatori mavjud."
+
+#: shell/pps-document-view.c:2208 shell-rs/src/window.rs:269
+msgid "Document contains new or modified annotations."
+msgstr "Hujjat yangi yoki özgartirilgan annotatsiyalarni öz içiga oladi."
+
+#: shell/pps-document-view.c:2215
+msgid "Save Changes to a Copy?"
+msgstr "Özgarişlarni nusxasiga saqlaşni istaysizmi?"
+
+#: shell/pps-document-view.c:2216
+msgid "If you don’t save a copy, changes will be permanently lost."
+msgstr "Agar nusxasini saqlamasangiz, özgarişlar butunlay yöqoladi."
+
+#: shell/pps-document-view.c:2219
+msgid "Close _Without Saving"
+msgstr "Saqlangan _Without yopiş"
+
+#: shell/pps-document-view.c:2220 shell/pps-document-view.c:3445
+#: shell/pps-document-view.c:3581 shell/pps-document-view.ui:620
+#: shell/pps-document-view.ui:632
+msgid "_Cancel"
+msgstr "_Bekor qiliş"
+
+#: shell/pps-document-view.c:2221
+msgid "_Save a Copy"
+msgstr "_Save nusxasi"
+
+#: shell/pps-document-view.c:3442
+#, c-format
+msgid "Please enter password for %s"
+msgstr "%s uçun parolni kiriting"
+
+#: shell/pps-document-view.c:3444 shell/pps-password-dialog.ui:4
+#: shell/pps-password-view.ui:10 shell/pps-password-view.ui:19
+msgid "Password Required"
+msgstr "Maxfiy söz talab qilinmaydi"
+
+#: shell/pps-document-view.c:3446
+msgid "_Login"
+msgstr "_Kiriş"
+
+#: shell/pps-document-view.c:3545
+msgid "Save Signed File"
+msgstr "Imzolangan faylni saqlaş"
+
+#: shell/pps-document-view.c:3580
+msgid "Draw a rectangle to insert a signature field"
+msgstr "Imzo maydonini qöyiş uçun töğri burçak çirsatiş"
+
+#: shell/pps-document-view.c:3605
+#, c-format
+msgid ""
+"Digitally signed by %s\n"
+"Date: %s"
+msgstr ""
+"Raqamli imzo %s\n"
+"Sana: %s"
+
+#: shell/pps-document-view.c:3641
+msgid "Certificate Required"
+msgstr "Sertifikat talab qilinadi"
+
+#: shell/pps-document-view.c:3642 shell/pps-password-dialog.ui:7
+msgid "Cancel"
+msgstr "Bekor qiliş"
+
+#: shell/pps-document-view.c:3648
+msgid "Select signing certificate"
+msgstr "Imzolaş sertifikatini tanlang"
+
+#: shell/pps-document-view.c:3649
+msgid "Select"
+msgstr "Tanlaş"
+
+#: shell/pps-document-view.c:3686
+msgid "No certificates found!"
+msgstr "Sertifikatlar topilmadi!"
+
+#: shell/pps-document-view.c:3714
+msgid "Selection too small"
+msgstr "Tanlaş darajasi kiçkina"
+
+#: shell/pps-document-view.c:3715
+msgid ""
+"A signature of this size may be too small to read. If you would like to "
+"create a potentially more readable signature, press `Start over` and draw a "
+"bigger rectangle."
+msgstr ""
+"Uşbu ölçamdagi imzo öqiş uçun juda kiçik bölişi mumkin. Agar siz potentsial "
+"yanada öqiladigan imzo yaratmoqçi bölsangiz, \"Boşidan boşlaş\" tugmasini "
+"bosing va kattaroq törtburçak çizing."
+
+#: shell/pps-document-view.c:3717
+msgid "Start _Over"
+msgstr "Işga _Over"
+
+#: shell/pps-document-view.c:3717
+msgid "_Sign"
+msgstr "_Tizimga kiriş"
+
+#: shell/pps-document-view.c:4000
+#, c-format
+msgid ""
+"Security alert: this document has been prevented from opening the file “%s”"
+msgstr "Ogohlantiriş: uşbu hujjat \"%s\" faylini oçib bölmadi"
+
+#: shell/pps-document-view.c:4061
+msgid "Unable to open external link"
+msgstr "Taşqi havolani oçib bölmadi"
+
+#: shell/pps-document-view.c:4286
+msgid "Couldn’t find appropriate format to save image"
+msgstr "Rasmni saqlaş uçun mos xil formatni topib bölmadi"
+
+#: shell/pps-document-view.c:4316
+msgid "The image could not be saved."
+msgstr "Rasmni saqlab bölmadi."
+
+#: shell/pps-document-view.c:4352
+msgid "Save Image"
+msgstr "Rasmni saqlaş"
+
+#: shell/pps-document-view.c:4523
+msgid "Unable to open attachment"
+msgstr "Ilovani oçib bölmadi"
+
+#: shell/pps-document-view.c:4542
+msgid "The attachment could not be saved."
+msgstr "Ilovani saqlab bölmadi."
+
+#: shell/pps-document-view.ui:64
+msgid "Search"
+msgstr "Qidiruv"
+
+#: shell/pps-document-view.ui:79 shell/pps-window.ui:36
+msgid "Main Menu"
+msgstr "Asosiy menyu"
+
+#: shell/pps-document-view.ui:98
+msgid "Thumbnails"
+msgstr "Miniatyuralar"
+
+#: shell/pps-document-view.ui:111
+msgid "Outline"
+msgstr "Közça"
+
+#: shell/pps-document-view.ui:126
+msgid "Annotations"
+msgstr "Izohlar"
+
+#: shell/pps-document-view.ui:141
+msgid "Bookmarks"
+msgstr "Xatçöplar"
+
+#: shell/pps-document-view.ui:155
+msgid "Attachments"
+msgstr "Qöşimçalar juda katta"
+
+#: shell/pps-document-view.ui:174
+msgid "Layers"
+msgstr "Qatlamlar"
+
+#: shell/pps-document-view.ui:211
+msgid "Toggle Sidebar"
+msgstr "Öçiriş paneli"
+
+#: shell/pps-document-view.ui:217
+msgid "Document Menu"
+msgstr "Hujjat menyusi"
+
+#: shell/pps-document-view.ui:270
+msgid "Fit Automatically"
+msgstr "& Avtomatik moslaş"
+
+#: shell/pps-document-view.ui:362
+msgid "Loading…"
+msgstr "Yuklanmoqda…"
+
+#: shell/pps-document-view.ui:611
+msgid "Enable Caret Navigation?"
+msgstr "Caret navigatsiyasini yoqişingiz kerakmi?"
+
+#: shell/pps-document-view.ui:612
+msgid ""
+"Pressing F7 turns the caret navigation on or off. This feature places a "
+"moveable cursor in text pages, allowing you to move around and select text "
+"with your keyboard."
+msgstr ""
+"F7 tugmasi karet navigatsiyasini yoqadi yoki öçiradi. Uşbu xususiyat matn "
+"sahifalarida harakatlanuvçi kursorni joylaştiradi, bu sizning klaviaturangiz"
+" bilan matnni tanlaş imkonini beradi."
+
+#: shell/pps-document-view.ui:615
+msgid "Don’t show this message again"
+msgstr "Uşbu xabar boşqa körsatilmasin"
+
+#: shell/pps-document-view.ui:621
+msgid "_Enable"
+msgstr "_Yoqiş"
+
+#: shell/pps-document-view.ui:627
+msgid "Abort Printing?"
+msgstr "Çop etiş töxtatilsinmi?"
+
+#: shell/pps-document-view.ui:628
+msgid ""
+"There is one or more active print jobs. If the window is closed, pending "
+"print jobs will not be printed."
+msgstr ""
+"Bir yoki bir neçta aktiv bosib çiqariş vazifalari mavjud. Agar oyna yopilsa,"
+" çop qiliş vazifalari çop qilinmaydi."
+
+#: shell/pps-document-view.ui:631
+msgid "Abort _Print and Close"
+msgstr "Bekor _Print va yopiş"
+
+#: shell/pps-document-view.ui:633
+msgid "Close _After Printing"
+msgstr "Bosib çiqarişni yopiş _After"
+
+#: shell/pps-document-view.ui:647
+msgid "Open"
+msgstr "Oçing"
+
+#: shell/pps-document-view.ui:653
+msgid "Ni_ght Mode"
+msgstr "_Tungi rejim"
+
+#: shell/pps-document-view.ui:659 shell/pps-window.ui:170
+msgid "_Keyboard Shortcuts"
+msgstr "_Klaviatura yorliqlari"
+
+#: shell/pps-document-view.ui:663 shell/pps-window.ui:174
+msgid "_Help"
+msgstr "_Yordam"
+
+#: shell/pps-document-view.ui:667 shell/pps-window.ui:178
+msgid "_About Papers"
+msgstr "_About Hujjatlar"
+
+#: shell/pps-document-view.ui:675
+msgid "_Print…"
+msgstr "_Çop etiş…"
+
+#: shell/pps-document-view.ui:679
+msgid "Fullscreen"
+msgstr "Töliq ekran"
+
+#: shell/pps-document-view.ui:683
+msgid "Present as Slideshow"
+msgstr "Slayd-şou sifatida körsatiş"
+
+#: shell/pps-document-view.ui:689
+msgid "Sign D_igitally…"
+msgstr "D_igitally imzolaş…"
+
+#: shell/pps-document-view.ui:695
+msgid "Open a C_opy"
+msgstr "_Nusxasini oçiş"
+
+#: shell/pps-document-view.ui:699
+msgid "Open With…"
+msgstr "_Bu bilan oçiş…"
+
+#: shell/pps-document-view.ui:703
+msgid "_Save As…"
+msgstr "Boşqaça saqlaş…"
+
+#: shell/pps-document-view.ui:709
+msgid "_Continuous"
+msgstr "_Continuous"
+
+#: shell/pps-document-view.ui:713
+msgid "_Dual"
+msgstr "_Dual"
+
+#: shell/pps-document-view.ui:717
+msgid "_Odd Pages Left"
+msgstr "_Odd sahifalar qölda"
+
+#: shell/pps-document-view.ui:721
+msgid "Right to Left Document"
+msgstr "Hujjat öngdan çapga"
+
+#: shell/pps-document-view.ui:727
+msgid "Ro_tate ⤵"
+msgstr "Ro_tate ⤵"
+
+#: shell/pps-document-view.ui:733
+msgid "Document Prop_erties"
+msgstr "Hujjat Prop_erties"
+
+#: shell/pps-document-view.ui:742
+msgid "_Open Link"
+msgstr "Havolani oçing"
+
+#: shell/pps-document-view.ui:747
+msgid "_Copy Link Address"
+msgstr "_Copy boğlaniş manzili"
+
+#: shell/pps-document-view.ui:752
+msgid "_Go To"
+msgstr "_Boring"
+
+#: shell/pps-document-view.ui:757
+msgid "Open in New _Window"
+msgstr "Yangi oyna oçing"
+
+#: shell/pps-document-view.ui:764
+msgid "_Previous Page"
+msgstr "Oldingi sahifa"
+
+#: shell/pps-document-view.ui:768
+msgid "_Next Page"
+msgstr "Keyingi sahifa"
+
+#: shell/pps-document-view.ui:774
+msgid "_Copy"
+msgstr "Nusxalaş"
+
+#: shell/pps-document-view.ui:778
+msgid "Select _All"
+msgstr "Hammasini tanlang"
+
+#: shell/pps-document-view.ui:784
+msgid "_Save Image As…"
+msgstr "_Rasmni şunday saqlaş…"
+
+#: shell/pps-document-view.ui:789
+msgid "Copy _Image"
+msgstr "Nusxa _Image"
+
+#: shell/pps-document-view.ui:796 shell/pps-document-view.ui:833
+#: shell/pps-sidebar-annotations.ui:85
+msgid "_Open Attachment"
+msgstr "_Open ilova"
+
+#: shell/pps-document-view.ui:801 shell/pps-document-view.ui:837
+#: shell/pps-sidebar-annotations.ui:90
+msgid "_Save Attachment As…"
+msgstr "_Save ilova sifatida qöşilişi mumkin…"
+
+#: shell/pps-document-view.ui:808
+msgid "Annotation _Properties…"
+msgstr "Izoh _xususiyatlari…"
+
+#: shell/pps-document-view.ui:813
+msgid "R_emove Annotation"
+msgstr "Izohni _olib taşlaş"
+
+#: shell/pps-document-view.ui:820
+msgid "_Add Text Annotation"
+msgstr "_Add matn izohi"
+
+#: shell/pps-document-view.ui:825
+msgid "_Highlight Selected Text"
+msgstr "_Highlight Belgilangan matn"
+
+#: shell/pps-find-sidebar.ui:70
+msgid "No Results Found"
+msgstr "Heç qanday natija topilmadi"
+
+#: shell/pps-find-sidebar.ui:71
+msgid "Try a different search"
+msgstr "Boşqa qidiruvni sinab köring"
+
+#: shell/pps-find-sidebar.ui:85
+msgid "Perform a Search"
+msgstr "Qidirişni amalga oşiriş"
+
+#: shell/pps-find-sidebar.ui:86
+msgid "The search results will appear here"
+msgstr "Qidiruv natijalari şu yerda paydo böladi"
+
+#: shell/pps-loader-view.ui:18
+msgid "Loading Document"
+msgstr "Hujjat yuklanmoqda"
+
+#: shell/pps-password-dialog.ui:8
+msgid "Unlock"
+msgstr "Qulfni oçiş"
+
+#: shell/pps-password-dialog.ui:17
+msgid "Password"
+msgstr "Parol"
+
+#: shell/pps-password-dialog.ui:32
+msgid "Invalid password"
+msgstr "Parol notöğri"
+
+#: shell/pps-password-dialog.ui:48
+msgid "Forget password _immediately"
+msgstr "Maxfiy sözni unutiş _immediately"
+
+#: shell/pps-password-dialog.ui:56
+msgid "Remember _forever"
+msgstr "Eslab _forever"
+
+#: shell/pps-password-view.ui:20
+msgid ""
+"This document is locked and can only be read by entering the correct "
+"password"
+msgstr ""
+"Uşbu hujjat qulflangan va töğri maxfiy söz kiritgandan söng öqiş mumkin"
+
+#: shell/pps-password-view.ui:25
+msgid "_Unlock Document"
+msgstr "_Unlock hujjati"
+
+#: shell/pps-properties-license.ui:21
+msgid "Usage Terms"
+msgstr "Foydalaniş şartlari"
+
+#: shell/pps-properties-license.ui:56
+msgid "Text License"
+msgstr "Matn litsenziyasi"
+
+#: shell/pps-properties-license.ui:84
+msgid "Further Information"
+msgstr "Qöşimça maʼlumot"
+
+#: shell/pps-properties-window.ui:4
+msgid "Properties"
+msgstr "Xususiyatlari"
+
+#: shell/pps-properties-window.ui:25
+msgid "_Document"
+msgstr "_Hujjat"
+
+#: shell/pps-properties-window.ui:40
+msgid "_Fonts"
+msgstr "_Şriftlar"
+
+#: shell/pps-properties-window.ui:51
+msgid "License"
+msgstr "Litsenziya"
+
+#: shell/pps-search-box.ui:15
+msgid "Search in document"
+msgstr "Hujjat fayllarini qidiriş"
+
+#: shell/pps-search-box.ui:34
+msgid "Search Options"
+msgstr "Qidiriş parametrlari"
+
+#: shell/pps-search-box.ui:43
+msgid "_Whole Words Only"
+msgstr "_Whole sözlar"
+
+#: shell/pps-search-box.ui:47
+msgid "C_ase Sensitive"
+msgstr "_Harf kattaligiga sezgir"
+
+#: shell/pps-sidebar-annotations.ui:16
+msgid "No Annotations"
+msgstr "Annotatsiya yöq"
+
+#: shell/pps-sidebar-annotations.ui:80
+msgid "Remove Annotation"
+msgstr "Annotani olib taşlaş"
+
+#: shell/pps-sidebar-bookmarks.ui:63
+msgid "Add Bookmark"
+msgstr "Xatçöpni qöşiş"
+
+#: shell/pps-sidebar-bookmarks.ui:72
+msgid "Remove Bookmark"
+msgstr "Xatçöpni olib taşlaş"
+
+#: shell/pps-sidebar-bookmarks.ui:100
+msgid "_Open Bookmark"
+msgstr "_Open xatçöp"
+
+#: shell/pps-sidebar-bookmarks.ui:106
+msgid "_Rename Bookmark"
+msgstr "_Rename xatçöp"
+
+#: shell/pps-sidebar-bookmarks.ui:110
+msgid "_Delete Bookmark"
+msgstr "_Delete xatçöp"
+
+#: shell/pps-sidebar-links.ui:52
+msgid "Collapse all tree"
+msgstr "Hamma daraxtni yiğiş"
+
+#: shell/pps-sidebar-links.ui:56
+msgid "Expand all tree"
+msgstr "Daraxtni yoyiş"
+
+#: shell/pps-sidebar-links.ui:60
+msgid "Expand all under this element"
+msgstr "Hammasini şu element ostida yoyiş"
+
+#: shell/pps-sidebar-links.ui:66
+msgid "Print this section…"
+msgstr "Uşbu bölimni bosib çiqariş…"
+
+#: shell/pps-sidebar-thumbnails.ui:46
+msgid "Previews"
+msgstr "Körib çiqiş"
+
+#: shell/pps-window.ui:46 shell/pps-window.ui:54
+msgid "Open a Document"
+msgstr "Hujjatni oçiş"
+
+#: shell/pps-window.ui:47
+msgid "Drag and drop documents here"
+msgstr "Hujjatlarni şu yerga uşlab olib qöyiş"
+
+#: shell/pps-window.ui:52
+msgid "_Open…"
+msgstr "_Oçing…"
+
+#: shell/pps-window.ui:78
+msgid "Unable to Open Document"
+msgstr "Hujjatni oçib bölmadi"
+
+#: shell/pps-window.ui:83
+msgid "_Open Other File…"
+msgstr "_Boşqa faylni oçiş…"
+
+#: shell-rs/src/application.rs:199
+msgid "© 1996–2024 The Papers authors"
+msgstr "© 1996–2024: Hujjatlar mualliflari"
+
+#: shell-rs/src/application.rs:200
+msgid "translator-credits"
+msgstr "Baxrom Raxmatov <magdiyevbahrom@gmail.com>"
+
+#: shell-rs/src/application.rs:302
+msgid "The page label of the document to display."
+msgstr "Körsatiladigan hujjatning yorliği."
+
+#: shell-rs/src/application.rs:303
+msgid "PAGE"
+msgstr "PAGE"
+
+#: shell-rs/src/application.rs:311
+msgid "The page number of the document to display."
+msgstr "Körsatiladigan hujjatning sahifa raqami."
+
+#: shell-rs/src/application.rs:312
+msgid "NUMBER"
+msgstr "NUMBER"
+
+#: shell-rs/src/application.rs:320
+msgid "Named destination to display."
+msgstr "Körsatiş uçun nomlangan manzil."
+
+#: shell-rs/src/application.rs:321
+msgid "DEST"
+msgstr "DEST"
+
+#: shell-rs/src/application.rs:329
+msgid "Run papers in fullscreen mode."
+msgstr "Qoğozlarni butun ekran usulida işlating."
+
+#: shell-rs/src/application.rs:338
+msgid "Run papers in presentation mode."
+msgstr "Qoğozlarni taqdimot usulida işga tuşiriş."
+
+#: shell-rs/src/application.rs:347
+msgid "Show the version of the program."
+msgstr "Dastur versiyasini körsatiş."
+
+#: shell-rs/src/application.rs:357
+msgid "[FILE…]"
+msgstr "[FILE…]"
+
+#: shell-rs/src/page_selector.rs:77 shell-rs/src/sidebar_annotations_row.rs:82
+msgid "Page {}"
+msgstr "{}-sahifa"
+
+#: shell-rs/src/page_selector.rs:226 shell-rs/src/page_selector.rs:244
+msgid "({} of {})"
+msgstr "({} of {})"
+
+#: shell-rs/src/page_selector.rs:228 shell-rs/src/page_selector.rs:246
+msgid "of {}"
+msgstr "{}"
+
+#: shell-rs/src/password_view.rs:145
+msgid ""
+"The document “{}” is locked and requires a password before it can be opened"
+msgstr ""
+"\"{}\" hujjati qulflangan va uni oçişdan oldin maxfiy söz kiritişingiz kerak"
+" böladi"
+
+#: shell-rs/src/properties_general.rs:73
+msgid "File"
+msgstr "Fayl"
+
+#: shell-rs/src/properties_general.rs:85
+msgid "Folder"
+msgstr "Katalog"
+
+#: shell-rs/src/properties_general.rs:140
+msgid "Content"
+msgstr "Tarkibi"
+
+#: shell-rs/src/properties_general.rs:152
+msgid "Date &amp; Time"
+msgstr "Sana &amp; _Vaqt"
+
+#: shell-rs/src/window.rs:267
+msgid ""
+"Document contains new or modified annotations and form fields that have been"
+" filled out."
+msgstr ""
+"Hujjat yangi yoki özgartirilgan annotatsiyalarni va töldirilgan şakl "
+"maydonlarini öz içiga oladi."
+
+#: shell-rs/src/window.rs:279
+msgid "If you reload the document, changes will be permanently lost."
+msgstr "Hujjatni qaytadan yuklasangiz, özgarişlar butunlay yöqoladi."
+
+#: shell-rs/src/window.rs:280
+msgid "File changed outside Papers. Reload document?"
+msgstr "Fayl taşqarida özgartirildi Qoğozlar. Hujjatni qaytadan yuklaymi?"
+
+#: shell-rs/src/window.rs:288
+msgid "_No"
+msgstr "_Yöq"
+
+#: shell-rs/src/window.rs:288
+msgid "_Reload"
+msgstr "_Qayta yuklaş"
+
+#: shell-rs/src/window.rs:588
+msgid "Failed to Load Remote File."
+msgstr "Masofadagi faylni yuklaş muvaffaqiyatsiz yakunlandi."
+
+#: shell-rs/src/window.rs:751
+msgid "Failed to Reload Document."
+msgstr "Hujjatni qayta yuklaş muvaffaqiyatsiz yakunlandi."

@@ -1,0 +1,3347 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-shell main\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-shell/issues/\n"
+"POT-Creation-Date: 2025-03-31 14:45+0000\n"
+"PO-Revision-Date: 2026-12-29 06:35+0000\n"
+"Last-Translator: AIOS translation team\n"
+"Language-Team: AIOS Türkmen dili\n"
+"Language: tk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: AIOS translation (AI-made, review by a native speaker before submitting)\n"
+
+#: data/50-gnome-shell-launchers.xml:6
+msgid "Launchers"
+msgstr "Işe giriziji"
+
+#: data/50-gnome-shell-launchers.xml:10
+msgid "Activate pinned app 1"
+msgstr "Berkidilen 1-nji programmany işjeňleşdir"
+
+#: data/50-gnome-shell-launchers.xml:14
+msgid "Activate pinned app 2"
+msgstr "Berkidilen 2-nji programmany işjeňleşdir"
+
+#: data/50-gnome-shell-launchers.xml:18
+msgid "Activate pinned app 3"
+msgstr "Berkidilen 3-nji programmany işjeňleşdir"
+
+#: data/50-gnome-shell-launchers.xml:22
+msgid "Activate pinned app 4"
+msgstr "Berkidilen 4-nji programmany işjeňleşdir"
+
+#: data/50-gnome-shell-launchers.xml:26
+msgid "Activate pinned app 5"
+msgstr "Berkidilen 5-nji programmany işjeňleşdir"
+
+#: data/50-gnome-shell-launchers.xml:30
+msgid "Activate pinned app 6"
+msgstr "Berkidilen 6-njy programmany işjeňleşdir"
+
+#: data/50-gnome-shell-launchers.xml:34
+msgid "Activate pinned app 7"
+msgstr "Berkidilen 7-nji programmany işjeňleşdir"
+
+#: data/50-gnome-shell-launchers.xml:38
+msgid "Activate pinned app 8"
+msgstr "Berkidilen 8-nji programmany işjeňleşdir"
+
+#: data/50-gnome-shell-launchers.xml:42
+msgid "Activate pinned app 9"
+msgstr "Berkidilen 9-njy programmany işjeňleşdir"
+
+#: data/50-gnome-shell-launchers.xml:46
+msgid "Open new window of pinned app 1"
+msgstr "Berkidilen 1-nji programmanyň täze penjiresini aç"
+
+#: data/50-gnome-shell-launchers.xml:50
+msgid "Open new window of pinned app 2"
+msgstr "Berkidilen 2-nji programmanyň täze penjiresini aç"
+
+#: data/50-gnome-shell-launchers.xml:54
+msgid "Open new window of pinned app 3"
+msgstr "Berkidilen 3-nji programmanyň täze penjiresini aç"
+
+#: data/50-gnome-shell-launchers.xml:58
+msgid "Open new window of pinned app 4"
+msgstr "Berkidilen 4-nji programmanyň täze penjiresini aç"
+
+#: data/50-gnome-shell-launchers.xml:62
+msgid "Open new window of pinned app 5"
+msgstr "Berkidilen 5-nji programmanyň täze penjiresini aç"
+
+#: data/50-gnome-shell-launchers.xml:66
+msgid "Open new window of pinned app 6"
+msgstr "Berkidilen 6-njy programmanyň täze penjiresini aç"
+
+#: data/50-gnome-shell-launchers.xml:70
+msgid "Open new window of pinned app 7"
+msgstr "Berkidilen 7-nji programmanyň täze penjiresini aç"
+
+#: data/50-gnome-shell-launchers.xml:74
+msgid "Open new window of pinned app 8"
+msgstr "Berkidilen 8-nji programmanyň täze penjiresini aç"
+
+#: data/50-gnome-shell-launchers.xml:78
+msgid "Open new window of pinned app 9"
+msgstr "Berkidilen 9-njy programmanyň täze penjiresini aç"
+
+#: data/50-gnome-shell-screenshots.xml:6 js/ui/screenshot.js:2275
+msgid "Screenshots"
+msgstr "Ekran suratlary"
+
+#: data/50-gnome-shell-screenshots.xml:9
+#: data/org.gnome.shell.gschema.xml.in:267
+msgid "Take a screenshot interactively"
+msgstr "Ekran suratyny saýlap al"
+
+#: data/50-gnome-shell-screenshots.xml:12
+#: data/org.gnome.shell.gschema.xml.in:279
+msgid "Take a screenshot"
+msgstr "Ekran suratyny al"
+
+#: data/50-gnome-shell-screenshots.xml:15
+#: data/org.gnome.shell.gschema.xml.in:275
+msgid "Take a screenshot of a window"
+msgstr "Penjiräniň ekran suratyny al"
+
+#: data/50-gnome-shell-screenshots.xml:18
+#: data/org.gnome.shell.gschema.xml.in:271
+msgid "Record a screencast interactively"
+msgstr "Ekrany saýlap ýazga al"
+
+#: data/50-gnome-shell-system.xml:6
+#: data/X-GNOME-Shell-System.directory.desktop.in:3 js/ui/messageTray.js:1307
+msgid "System"
+msgstr "Ulgam"
+
+#: data/50-gnome-shell-system.xml:9
+msgid "Show the notification list"
+msgstr "Bildirişleriň sanawyny görkez"
+
+#: data/50-gnome-shell-system.xml:12
+msgid "Open the quick settings menu"
+msgstr "Çalt sazlamalar menýusyny aç"
+
+#: data/50-gnome-shell-system.xml:15
+msgid "Focus the active notification"
+msgstr "Işjeň bildirişe ünsi geçir"
+
+#: data/50-gnome-shell-system.xml:18
+msgid "Show the overview"
+msgstr "Umumy syny görkez"
+
+#: data/50-gnome-shell-system.xml:21
+msgid "Show all apps"
+msgstr "Ähli programmalary görkez"
+
+#: data/org.gnome.Shell.desktop.in.in:4
+msgid "GNOME Shell"
+msgstr "GNOME Shell"
+
+#: data/org.gnome.Shell.desktop.in.in:5
+msgid "Window management and application launching"
+msgstr "Penjireleri dolandyrmak we programmalary işe girizmek"
+
+#: data/org.gnome.shell.gschema.xml.in:6
+msgid "Enable internal tools useful for developers and testers from Alt-F2"
+msgstr "Alt-F2 arkaly işläp düzüjiler we synagçylar üçin içki gurallary açmak"
+
+#: data/org.gnome.shell.gschema.xml.in:9
+msgid ""
+"Allows access to internal debugging and monitoring tools using the Alt-F2 "
+"dialog."
+msgstr ""
+"Alt-F2 penjiresi arkaly içki näsazlyk agtaryş we gözegçilik gurallaryna "
+"girmäge rugsat berýär."
+
+#: data/org.gnome.shell.gschema.xml.in:16
+msgid "UUIDs of extensions to enable"
+msgstr "Açylmaly giňeltmeleriň UUID-leri"
+
+#: data/org.gnome.shell.gschema.xml.in:17
+msgid ""
+"GNOME Shell extensions have a UUID property; this key lists extensions which"
+" should be loaded. Any extension that wants to be loaded needs to be in this"
+" list. You can also manipulate this list with the EnableExtension and "
+"DisableExtension D-Bus methods on org.gnome.Shell."
+msgstr ""
+"GNOME Shell giňeltmeleriniň UUID häsiýeti bar; bu açar ýüklenmeli "
+"giňeltmeleri sanaýar. Ýüklenmeli islendik giňeltme bu sanawda bolmaly. Bu "
+"sanawy org.gnome.Shell-däki EnableExtension we DisableExtension D-Bus "
+"usullary bilen hem üýtgedip bilersiňiz."
+
+#: data/org.gnome.shell.gschema.xml.in:26
+msgid "UUIDs of extensions to force disabling"
+msgstr "Hökmany öçürilmeli giňeltmeleriň UUID-leri"
+
+#: data/org.gnome.shell.gschema.xml.in:27
+msgid ""
+"GNOME Shell extensions have a UUID property; this key lists extensions which"
+" should be disabled, even if loaded as part of the current mode. You can "
+"also manipulate this list with the EnableExtension and DisableExtension "
+"D-Bus methods on org.gnome.Shell. This key takes precedence over the "
+"“enabled-extensions” setting."
+msgstr ""
+"GNOME Shell giňeltmeleriniň UUID häsiýeti bar; bu açar häzirki tertibiň bir "
+"bölegi hökmünde ýüklenen hem bolsa öçürilmeli giňeltmeleri sanaýar. Bu "
+"sanawy org.gnome.Shell-däki EnableExtension we DisableExtension D-Bus "
+"usullary bilen hem üýtgedip bilersiňiz. Bu açar “enabled-extensions” "
+"sazlamasyndan öňde durýar."
+
+#: data/org.gnome.shell.gschema.xml.in:37
+msgid "Disable user extensions"
+msgstr "Ulanyjy giňeltmelerini öçür"
+
+#: data/org.gnome.shell.gschema.xml.in:38
+msgid ""
+"Disable all extensions the user has enabled without affecting the “enabled-"
+"extension” setting."
+msgstr ""
+"Ulanyjynyň açan ähli giňeltmelerini “enabled-extension” sazlamasyna täsir "
+"etmezden öçür."
+
+#: data/org.gnome.shell.gschema.xml.in:45
+msgid "Allow extension installation"
+msgstr "Giňeltme gurnamaga rugsat ber"
+
+#: data/org.gnome.shell.gschema.xml.in:46
+msgid ""
+"Allow users to install extensions in their home folder. If disabled, the "
+"InstallRemoteExtension D-Bus method will fail, and extensions are only "
+"loaded from system directories on startup. It does not affect extensions "
+"that are already loaded, so a change only takes full effect on the next "
+"login."
+msgstr ""
+"Ulanyjylara öý bukjasyna giňeltme gurnamaga rugsat ber. Öçürilse, "
+"InstallRemoteExtension D-Bus usuly işlemez we giňeltmeler diňe başlangyçda "
+"ulgam bukjalaryndan ýüklener. Bu eýýäm ýüklenen giňeltmelere täsir etmeýär, "
+"şonuň üçin üýtgeşme diňe indiki girişde doly güýje girer."
+
+#: data/org.gnome.shell.gschema.xml.in:56
+msgid "Disables the validation of extension version compatibility"
+msgstr "Giňeltme wersiýasynyň gabat gelşini barlamagy öçürýär"
+
+#: data/org.gnome.shell.gschema.xml.in:57
+msgid ""
+"GNOME Shell will only load extensions that claim to support the current "
+"running version. Enabling this option will disable this check and try to "
+"load all extensions regardless of the versions they claim to support."
+msgstr ""
+"GNOME Shell diňe häzirki işleýän wersiýany goldaýandygyny aýdýan "
+"giňeltmeleri ýükleýär. Bu opsiýany açmak bu barlagy öçürer we goldaýan "
+"wersiýalaryna garamazdan ähli giňeltmeleri ýüklemäge synanyşar."
+
+#: data/org.gnome.shell.gschema.xml.in:67
+msgid "List of desktop file IDs for favorite applications"
+msgstr "Halanýan programmalar üçin iş stoly faýl ID-leriniň sanawy"
+
+#: data/org.gnome.shell.gschema.xml.in:68
+msgid ""
+"The applications corresponding to these identifiers will be displayed in the"
+" favorites area."
+msgstr ""
+"Bu identifikatorlara degişli programmalar halanlar meýdançasynda görkeziler."
+
+#: data/org.gnome.shell.gschema.xml.in:75
+msgid "History for command (Alt-F2) dialog"
+msgstr "Buýruk (Alt-F2) penjiresiniň taryhy"
+
+#: data/org.gnome.shell.gschema.xml.in:80
+msgid "History for the looking glass dialog"
+msgstr "Looking glass penjiresiniň taryhy"
+
+#: data/org.gnome.shell.gschema.xml.in:84
+msgid "Always show the “Log Out” action in the system menu"
+msgstr "Ulgam menýusynda “Çykyş” hereketini hemişe görkez"
+
+#: data/org.gnome.shell.gschema.xml.in:85
+msgid ""
+"This key overrides the automatic hiding of the “Log out” action in the "
+"system menu for logged-in situations where there is a single, local, non-"
+"system user and only a single available session type (e.g. GNOME on "
+"Wayland)."
+msgstr ""
+"Bu açar diňe bir ýerli, ulgam däl ulanyjy we diňe bir elýeterli sessiýa "
+"görnüşi (meselem, Wayland-daky GNOME) bolan ýagdaýlarda ulgam menýusyndaky "
+"“Çykyş” hereketiniň awtomatik gizlenmegini ýatyrýar."
+
+#: data/org.gnome.shell.gschema.xml.in:94
+msgid ""
+"Whether to remember password for mounting encrypted or remote filesystems"
+msgstr ""
+"Şifrlenen ýa-da uzakdaky faýl ulgamlaryny birikdirmek üçin açar sözi ýatda "
+"saklamalymy"
+
+#: data/org.gnome.shell.gschema.xml.in:95
+msgid ""
+"The shell will request a password when an encrypted device or a remote "
+"filesystem is mounted. If the password can be saved for future use a "
+"“Remember Password” checkbox will be present. This key sets the default "
+"state of the checkbox."
+msgstr ""
+"Şifrlenen enjam ýa-da uzakdaky faýl ulgamy birikdirilende ulgam açar söz "
+"sorar. Açar söz geljekde ulanmak üçin saklanyp bilinýän bolsa, “Açar sözi "
+"ýatda sakla” belligi görkeziler. Bu açar belligiň deslapky ýagdaýyny "
+"kesgitleýär."
+
+#: data/org.gnome.shell.gschema.xml.in:104
+msgid "The last selected non-default power profile"
+msgstr "Soňky saýlanan deslapky däl kuwwat tertibi"
+
+#: data/org.gnome.shell.gschema.xml.in:105
+msgid ""
+"Some systems support more than two power profiles. In order to still support"
+" toggling between two profiles, this key records the last selected non-"
+"default profile."
+msgstr ""
+"Käbir ulgamlar ikiden köp kuwwat tertibini goldaýar. Iki tertibiň arasynda "
+"geçişi saklamak üçin bu açar soňky saýlanan deslapky däl tertibi ýazýar."
+
+#: data/org.gnome.shell.gschema.xml.in:113
+msgid "The last version the “Welcome to GNOME” dialog was shown for"
+msgstr "“GNOME-a hoş geldiňiz” penjiresiniň soňky görkezilen wersiýasy"
+
+#: data/org.gnome.shell.gschema.xml.in:114
+msgid ""
+"This key determines for which version the “Welcome to GNOME” dialog was last"
+" shown. An empty string represents the oldest possible version, and a huge "
+"number will represent versions that do not exist yet. This huge number can "
+"be used to effectively disable the dialog."
+msgstr ""
+"Bu açar “GNOME-a hoş geldiňiz” penjiresiniň iň soňky haýsy wersiýa üçin "
+"görkezilendigini kesgitleýär. Boş setir iň köne wersiýany, örän uly san "
+"bolsa entek ýok wersiýalary aňladýar. Bu uly san penjiräni doly öçürmek üçin"
+" ulanylyp bilner."
+
+#: data/org.gnome.shell.gschema.xml.in:125
+msgid "Layout of the app picker"
+msgstr "Programma saýlaýjynyň ýerleşişi"
+
+#: data/org.gnome.shell.gschema.xml.in:126
+msgid ""
+"Layout of the app picker. Each entry in the array is a page. Pages are "
+"stored in the order they appear in GNOME Shell. Each page contains an "
+"“application id” → 'data' pair. Currently, the following values are stored "
+"as 'data': • “position”: the position of the application icon in the page"
+msgstr ""
+"Programma saýlaýjynyň ýerleşişi. Massiwdäki her ýazgy bir sahypa. Sahypalar "
+"GNOME Shell-de görünýän tertibinde saklanýar. Her sahypada “application id” "
+"→ 'data' jübüti bar. Häzirki wagtda 'data' hökmünde şu bahalar saklanýar: • "
+"“position”: sahypada programma nyşanynyň ýeri"
+
+#: data/org.gnome.shell.gschema.xml.in:145
+#: data/org.gnome.shell.gschema.xml.in:152
+msgid "Keybinding to shift between overview states"
+msgstr "Umumy syn ýagdaýlarynyň arasynda geçmek üçin düwme utgaşmasy"
+
+#: data/org.gnome.shell.gschema.xml.in:146
+msgid "Keybinding to shift between session, window picker and app grid"
+msgstr ""
+"Sessiýa, penjire saýlaýjy we programma toruň arasynda geçmek üçin düwme "
+"utgaşmasy"
+
+#: data/org.gnome.shell.gschema.xml.in:153
+msgid "Keybinding to shift between app grid, window picker and session"
+msgstr ""
+"Programma tory, penjire saýlaýjy we sessiýanyň arasynda geçmek üçin düwme "
+"utgaşmasy"
+
+#: data/org.gnome.shell.gschema.xml.in:159
+msgid "Keybinding to open the “Show Applications” view"
+msgstr "“Programmalary görkez” görnüşini açmak üçin düwme utgaşmasy"
+
+#: data/org.gnome.shell.gschema.xml.in:160
+msgid ""
+"Keybinding to open the “Show Applications” view of the Activities Overview."
+msgstr ""
+"Işjeňlikler umumy synynyň “Programmalary görkez” görnüşini açmak üçin düwme "
+"utgaşmasy."
+
+#: data/org.gnome.shell.gschema.xml.in:167
+msgid "Keybinding to open the overview"
+msgstr "Umumy syny açmak üçin düwme utgaşmasy"
+
+#: data/org.gnome.shell.gschema.xml.in:168
+msgid "Keybinding to open the Activities Overview."
+msgstr "Işjeňlikler umumy synyny açmak üçin düwme utgaşmasy."
+
+#: data/org.gnome.shell.gschema.xml.in:174
+msgid "Keybinding to toggle the visibility of the notification list"
+msgstr "Bildirişler sanawynyň görünmegini üýtgetmek üçin düwme utgaşmasy"
+
+#: data/org.gnome.shell.gschema.xml.in:175
+msgid "Keybinding to toggle the visibility of the notification list."
+msgstr "Bildirişler sanawynyň görünmegini üýtgetmek üçin düwme utgaşmasy."
+
+#: data/org.gnome.shell.gschema.xml.in:181
+msgid "Keybinding to toggle the quick settings menu"
+msgstr "Çalt sazlamalar menýusyny açyp-ýapmak üçin düwme utgaşmasy"
+
+#: data/org.gnome.shell.gschema.xml.in:182
+msgid "Keybinding to toggle the quick settings menu."
+msgstr "Çalt sazlamalar menýusyny açyp-ýapmak üçin düwme utgaşmasy."
+
+#: data/org.gnome.shell.gschema.xml.in:188
+msgid "Keybinding to focus the active notification"
+msgstr "Işjeň bildirişe ünsi geçirmek üçin düwme utgaşmasy"
+
+#: data/org.gnome.shell.gschema.xml.in:189
+msgid "Keybinding to focus the active notification."
+msgstr "Işjeň bildirişe ünsi geçirmek üçin düwme utgaşmasy."
+
+#: data/org.gnome.shell.gschema.xml.in:195
+msgid "Switch to application 1"
+msgstr "1-nji programma geç"
+
+#: data/org.gnome.shell.gschema.xml.in:199
+msgid "Switch to application 2"
+msgstr "2-nji programma geç"
+
+#: data/org.gnome.shell.gschema.xml.in:203
+msgid "Switch to application 3"
+msgstr "3-nji programma geç"
+
+#: data/org.gnome.shell.gschema.xml.in:207
+msgid "Switch to application 4"
+msgstr "4-nji programma geç"
+
+#: data/org.gnome.shell.gschema.xml.in:211
+msgid "Switch to application 5"
+msgstr "5-nji programma geç"
+
+#: data/org.gnome.shell.gschema.xml.in:215
+msgid "Switch to application 6"
+msgstr "6-njy programma geç"
+
+#: data/org.gnome.shell.gschema.xml.in:219
+msgid "Switch to application 7"
+msgstr "7-nji programma geç"
+
+#: data/org.gnome.shell.gschema.xml.in:223
+msgid "Switch to application 8"
+msgstr "8-nji programma geç"
+
+#: data/org.gnome.shell.gschema.xml.in:227
+msgid "Switch to application 9"
+msgstr "9-njy programma geç"
+
+#: data/org.gnome.shell.gschema.xml.in:231
+msgid "Open a new instance of application 1"
+msgstr "1-nji programmanyň täze nusgasyny aç"
+
+#: data/org.gnome.shell.gschema.xml.in:235
+msgid "Open a new instance of application 2"
+msgstr "2-nji programmanyň täze nusgasyny aç"
+
+#: data/org.gnome.shell.gschema.xml.in:239
+msgid "Open a new instance of application 3"
+msgstr "3-nji programmanyň täze nusgasyny aç"
+
+#: data/org.gnome.shell.gschema.xml.in:243
+msgid "Open a new instance of application 4"
+msgstr "4-nji programmanyň täze nusgasyny aç"
+
+#: data/org.gnome.shell.gschema.xml.in:247
+msgid "Open a new instance of application 5"
+msgstr "5-nji programmanyň täze nusgasyny aç"
+
+#: data/org.gnome.shell.gschema.xml.in:251
+msgid "Open a new instance of application 6"
+msgstr "6-njy programmanyň täze nusgasyny aç"
+
+#: data/org.gnome.shell.gschema.xml.in:255
+msgid "Open a new instance of application 7"
+msgstr "7-nji programmanyň täze nusgasyny aç"
+
+#: data/org.gnome.shell.gschema.xml.in:259
+msgid "Open a new instance of application 8"
+msgstr "8-nji programmanyň täze nusgasyny aç"
+
+#: data/org.gnome.shell.gschema.xml.in:263
+msgid "Open a new instance of application 9"
+msgstr "9-njy programmanyň täze nusgasyny aç"
+
+#: data/org.gnome.shell.gschema.xml.in:288
+#: data/org.gnome.shell.gschema.xml.in:315
+msgid "Limit switcher to current workspace."
+msgstr "Geçirijini häzirki iş meýdany bilen çäklendir."
+
+#: data/org.gnome.shell.gschema.xml.in:289
+msgid ""
+"If true, only applications that have windows on the current workspace are "
+"shown in the switcher. Otherwise, all applications are included."
+msgstr ""
+"Dogry bolsa, geçirijide diňe häzirki iş meýdanynda penjiresi bolan "
+"programmalar görkezilýär. Bolmasa, ähli programmalar goşulýar."
+
+#: data/org.gnome.shell.gschema.xml.in:306
+msgid "The application icon mode."
+msgstr "Programma nyşanynyň tertibi."
+
+#: data/org.gnome.shell.gschema.xml.in:307
+msgid ""
+"Configures how the windows are shown in the switcher. Valid possibilities "
+"are “thumbnail-only” (shows a thumbnail of the window), “app-icon-only” "
+"(shows only the application icon) or “both”."
+msgstr ""
+"Geçirijide penjireleriň nähili görkezilýändigini sazlaýar. Mümkin bahalar: "
+"“thumbnail-only” (penjiräniň kiçi suratyny görkezýär), “app-icon-only” (diňe"
+" programma nyşanyny görkezýär) ýa-da “both”."
+
+#: data/org.gnome.shell.gschema.xml.in:316
+msgid ""
+"If true, only windows from the current workspace are shown in the switcher. "
+"Otherwise, all windows are included."
+msgstr ""
+"Dogry bolsa, geçirijide diňe häzirki iş meýdanynyň penjireleri görkezilýär. "
+"Bolmasa, ähli penjireler goşulýar."
+
+#: data/org.gnome.shell.gschema.xml.in:326
+msgid "Locations"
+msgstr "Ýerler"
+
+#: data/org.gnome.shell.gschema.xml.in:327
+msgid "The locations to show in world clocks"
+msgstr "Dünýä sagatlarynda görkeziljek ýerler"
+
+#: data/org.gnome.shell.gschema.xml.in:337
+msgid "Automatic location"
+msgstr "Awtomatik ýerleşiş"
+
+#: data/org.gnome.shell.gschema.xml.in:338
+msgid "Whether to fetch the current location or not"
+msgstr "Häzirki ýerleşişi almalymy ýa-da ýok"
+
+#: data/org.gnome.shell.gschema.xml.in:345
+msgid "Location"
+msgstr "Ýerleşiş"
+
+#: data/org.gnome.shell.gschema.xml.in:346
+msgid "The location for which to show a forecast"
+msgstr "Howa çaklamasy görkeziljek ýer"
+
+#: data/org.gnome.Shell.Extensions.desktop.in.in:5
+#: subprojects/extensions-app/data/metainfo/org.gnome.Extensions.metainfo.xml.in:5
+#: subprojects/extensions-app/data/org.gnome.Extensions.desktop.in.in:4
+#: subprojects/extensions-app/data/ui/extensions-window.ui:57
+msgid "Extensions"
+msgstr "Giňeltmeler"
+
+#: data/org.gnome.Shell.PortalHelper.desktop.in.in:3
+msgid "Network Login"
+msgstr "Tora giriş"
+
+#: data/X-GNOME-Shell-Utilities.directory.desktop.in:3
+msgid "Utilities"
+msgstr "Kömekçi gurallar"
+
+#: js/dbusServices/extensions/ui/extension-error-page.ui:15
+#: subprojects/extensions-app/data/ui/extensions-window.ui:275
+msgid "Something’s gone wrong"
+msgstr "Bir zat nädogry boldy"
+
+#: js/dbusServices/extensions/ui/extension-error-page.ui:23
+msgid ""
+"We’re very sorry, but there’s been a problem: the settings for this "
+"extension can’t be displayed. We recommend that you report the issue to the "
+"extension authors."
+msgstr ""
+"Bagyşlaň, bir mesele ýüze çykdy: bu giňeltmäniň sazlamalaryny görkezip "
+"bolmaýar. Meseläni giňeltmäniň awtorlaryna habar bermegiňizi maslahat "
+"berýäris."
+
+#: js/dbusServices/extensions/ui/extension-error-page.ui:48
+msgid "Technical Details"
+msgstr "Tehniki jikme-jiklikler"
+
+#: js/dbusServices/extensions/ui/extension-error-page.ui:90
+msgid "Homepage"
+msgstr "Esasy sahypa"
+
+#: js/dbusServices/extensions/ui/extension-error-page.ui:91
+msgid "Visit extension homepage"
+msgstr "Giňeltmäniň esasy sahypasyna gir"
+
+#: js/gdm/authPrompt.js:155 js/gdm/loginDialog.js:468
+#: js/ui/audioDeviceSelection.js:60 js/ui/components/networkAgent.js:114
+#: js/ui/components/polkitAgent.js:144 js/ui/endSessionDialog.js:437
+#: js/ui/extensionDownloader.js:276 js/ui/shellMountOperation.js:382
+#: js/ui/shellMountOperation.js:392
+msgid "Cancel"
+msgstr "Ýatyr"
+
+#: js/gdm/authPrompt.js:323 js/ui/components/networkAgent.js:214
+#: js/ui/components/networkAgent.js:234 js/ui/components/networkAgent.js:266
+#: js/ui/components/networkAgent.js:299 js/ui/components/networkAgent.js:338
+#: js/ui/components/networkAgent.js:351 js/ui/components/polkitAgent.js:286
+#: js/ui/shellMountOperation.js:332
+msgid "Password"
+msgstr "Açar söz"
+
+#: js/gdm/loginDialog.js:328
+msgid "Choose Session"
+msgstr "Sessiýany saýla"
+
+#: js/gdm/loginDialog.js:426
+#, javascript-format
+msgid ""
+"Remote login is not possible because a remote session is already running for"
+" %s. To login remotely, you must log out from the remote session or force "
+"stop it."
+msgstr ""
+"%s üçin uzakdaky sessiýa eýýäm işleýänligi sebäpli uzakdan girip bolmaýar. "
+"Uzakdan girmek üçin uzakdaky sessiýadan çykmaly ýa-da ony mejbury "
+"togtatmaly."
+
+#: js/gdm/loginDialog.js:429
+#, javascript-format
+msgid ""
+"Login is not possible because a remote session is already running for %s. To"
+" login, you must log out from the remote session or force stop it."
+msgstr ""
+"%s üçin uzakdaky sessiýa eýýäm işleýänligi sebäpli girip bolmaýar. Girmek "
+"üçin uzakdaky sessiýadan çykmaly ýa-da ony mejbury togtatmaly."
+
+#: js/gdm/loginDialog.js:432
+#, javascript-format
+msgid ""
+"Remote login is not possible because a local session is already running for "
+"%s. To login remotely, you must log out from the local session or force stop"
+" it."
+msgstr ""
+"%s üçin ýerli sessiýa eýýäm işleýänligi sebäpli uzakdan girip bolmaýar. "
+"Uzakdan girmek üçin ýerli sessiýadan çykmaly ýa-da ony mejbury togtatmaly."
+
+#: js/gdm/loginDialog.js:435
+#, javascript-format
+msgid ""
+"Login is not possible because a session is already running for %s. To login,"
+" you must log out from the session or force stop it."
+msgstr ""
+"%s üçin sessiýa eýýäm işleýänligi sebäpli girip bolmaýar. Girmek üçin "
+"sessiýadan çykmaly ýa-da ony mejbury togtatmaly."
+
+#: js/gdm/loginDialog.js:444
+msgid "Session Already Running"
+msgstr "Sessiýa eýýäm işleýär"
+
+#: js/gdm/loginDialog.js:456
+msgid ""
+"Force stopping will quit any running apps and processes, and could result in"
+" data loss"
+msgstr ""
+"Mejbury togtatmak işleýän ähli programmalary we prosesleri ýapar we "
+"maglumatlaryň ýitmegine getirip biler"
+
+#: js/gdm/loginDialog.js:476
+msgid "Force Stop"
+msgstr "Mejbury togtat"
+
+#: js/gdm/loginDialog.js:554
+msgid "Not listed?"
+msgstr "Sanawda ýokmy?"
+
+#: js/gdm/loginDialog.js:1071
+#, javascript-format
+msgid "(e.g., user or %s)"
+msgstr "(meselem, ulanyjy ýa-da %s)"
+
+#: js/gdm/loginDialog.js:1076 js/ui/components/networkAgent.js:258
+#: js/ui/components/networkAgent.js:293 js/ui/components/networkAgent.js:327
+msgid "Username"
+msgstr "Ulanyjy ady"
+
+#: js/gdm/loginDialog.js:1142
+msgid "Login Attempt Timed Out"
+msgstr "Giriş synanyşygynyň wagty geçdi"
+
+#: js/gdm/loginDialog.js:1143
+msgid "Login took too long, please try again"
+msgstr "Giriş örän uzaga çekdi, gaýtadan synanyşyň"
+
+#: js/gdm/loginDialog.js:1492
+msgid "Login Window"
+msgstr "Giriş penjiresi"
+
+#: js/gdm/util.js:498
+msgid "Authentication error"
+msgstr "Şahsyýeti tassyklamak ýalňyşlygy"
+
+#: js/gdm/util.js:729
+msgid "(or swipe finger across reader)"
+msgstr "(ýa-da barmagyňyzy okaýjynyň üstünden geçiriň)"
+
+#: js/gdm/util.js:734
+msgid "(or place finger on reader)"
+msgstr "(ýa-da barmagyňyzy okaýjynyň üstünde goýuň)"
+
+#: js/misc/breakManager.js:765
+msgid "Break complete sound"
+msgstr "Arakesme tamamlandy sesi"
+
+#: js/misc/breakManager.js:982
+#, javascript-format
+msgid "%d second"
+msgid_plural "%d seconds"
+msgstr[0] "%d sekunt"
+
+#: js/misc/breakManager.js:988
+#, javascript-format
+msgid "%d minute"
+msgid_plural "%d minutes"
+msgstr[0] "%d minut"
+
+#: js/misc/breakManager.js:994
+#, javascript-format
+msgid "%d hour"
+msgid_plural "%d hours"
+msgstr[0] "%d sagat"
+
+#: js/misc/breakManager.js:1000
+#, javascript-format
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] "%d gün"
+
+#: js/misc/breakManager.js:1083
+#, javascript-format
+msgid "It will be time for a break in %s"
+msgid_plural "It will be time for a break in %s"
+msgstr[0] "Arakesmä %s galdy"
+
+#: js/misc/breakManager.js:1091
+msgid "Movement Break Soon"
+msgstr "Hereket arakesmesi ýakynlaşýar"
+
+#: js/misc/breakManager.js:1094
+msgid "Eyesight Break Soon"
+msgstr "Göz arakesmesi ýakynlaşýar"
+
+#: js/misc/breakManager.js:1097
+msgid "Break Soon"
+msgstr "Arakesme ýakynlaşýar"
+
+#: js/misc/breakManager.js:1141
+msgid "Movement Break in Progress"
+msgstr "Hereket arakesmesi dowam edýär"
+
+#: js/misc/breakManager.js:1144
+#, javascript-format
+msgid "Continue moving around for %s"
+msgid_plural "Continue moving around for %s"
+msgstr[0] "Ýene %s hereket etmegi dowam etdiriň"
+
+#: js/misc/breakManager.js:1150
+msgid "Eyesight Break in Progress"
+msgstr "Göz arakesmesi dowam edýär"
+
+#: js/misc/breakManager.js:1153
+#, javascript-format
+msgid "Continue looking away for %s"
+msgid_plural "Continue looking away for %s"
+msgstr[0] "Ýene %s uzaga seretmegi dowam etdiriň"
+
+#: js/misc/breakManager.js:1159
+msgid "Break in Progress"
+msgstr "Arakesme dowam edýär"
+
+#: js/misc/breakManager.js:1162
+#, javascript-format
+msgid "%s left in your break"
+msgid_plural "%s left in your break"
+msgstr[0] "Arakesmäňizden %s galdy"
+
+#: js/misc/breakManager.js:1201
+msgid "Time for a Movement Break"
+msgstr "Hereket arakesmesiniň wagty"
+
+#: js/misc/breakManager.js:1204
+#, javascript-format
+msgid "Take a break from the device and move around for %s"
+msgid_plural "Take a break from the device and move around for %s"
+msgstr[0] "Enjamdan arakesme alyň we %s hereket ediň"
+
+#: js/misc/breakManager.js:1210
+msgid "Time for an Eyesight Break"
+msgstr "Göz arakesmesiniň wagty"
+
+#: js/misc/breakManager.js:1213
+#, javascript-format
+msgid ""
+"Take a break from the screen. Look at least 6 meters away for at least %s"
+msgid_plural ""
+"Take a break from the screen. Look at least 6 meters away for at least %s"
+msgstr[0] ""
+"Ekrandan arakesme alyň. Iň azyndan %s iň azyndan 6 metr uzaklyga serediň"
+
+#: js/misc/breakManager.js:1219
+msgid "Time for a Break"
+msgstr "Arakesme wagty"
+
+#: js/misc/breakManager.js:1222
+#, javascript-format
+msgid "It’s time to take a break. Get away from the device for %s!"
+msgid_plural "It’s time to take a break. Get away from the device for %s!"
+msgstr[0] "Arakesme wagty geldi. %s enjamdan daşlaşyň!"
+
+#: js/misc/breakManager.js:1244
+#, javascript-format
+msgid "You were due to take a break %s ago"
+msgid_plural "You were due to take a break %s ago"
+msgstr[0] "%s öň arakesme almalydyňyz"
+
+#: js/misc/breakManager.js:1250
+msgid "Break Overdue"
+msgstr "Gijikdirilen arakesme"
+
+#: js/misc/breakManager.js:1264
+#, javascript-format
+msgid "There is %s remaining in your break"
+msgid_plural "There are %s remaining in your break"
+msgstr[0] "Arakesmäňizden %s galdy"
+
+#: js/misc/breakManager.js:1270
+msgid "Break Interrupted"
+msgstr "Arakesme bölündi"
+
+#: js/misc/breakManager.js:1341
+msgid "Delay"
+msgstr "Gijikdir"
+
+#: js/misc/breakManager.js:1362 js/ui/welcomeDialog.js:61
+msgid "Skip"
+msgstr "Geç"
+
+#: js/misc/breakManager.js:1383
+msgid "Take"
+msgstr "Al"
+
+#: js/misc/breakManager.js:1446
+#, javascript-format
+msgid "Break in %d second"
+msgid_plural "Break in %d seconds"
+msgstr[0] "Arakesmä %d sekunt"
+
+#: js/misc/systemActions.js:91
+msgctxt "search-result"
+msgid "Power Off"
+msgstr "Öçür"
+
+#: js/misc/systemActions.js:94
+msgid "power off;poweroff;shutdown;halt;stop"
+msgstr "öçür;öçürmek;ýap;togtat;durdur"
+
+#: js/misc/systemActions.js:99
+msgctxt "search-result"
+msgid "Restart"
+msgstr "Täzeden başla"
+
+#: js/misc/systemActions.js:102
+msgid "reboot;restart;"
+msgstr "täzeden başla;gaýtadan ýükle;"
+
+#: js/misc/systemActions.js:107
+msgctxt "search-result"
+msgid "Lock Screen"
+msgstr "Ekrany gulpla"
+
+#: js/misc/systemActions.js:110
+msgid "lock screen"
+msgstr "ekrany gulpla"
+
+#: js/misc/systemActions.js:115
+msgctxt "search-result"
+msgid "Log Out"
+msgstr "Çykyş"
+
+#: js/misc/systemActions.js:118
+msgid "logout;log out;sign off"
+msgstr "çykyş;çyk;hasapdan çyk"
+
+#: js/misc/systemActions.js:123
+msgctxt "search-result"
+msgid "Suspend"
+msgstr "Uky ýagdaýy"
+
+#: js/misc/systemActions.js:126
+msgid "suspend;sleep"
+msgstr "uky;ýatmak;garaş"
+
+#: js/misc/systemActions.js:131
+msgctxt "search-result"
+msgid "Switch User"
+msgstr "Ulanyjyny çalyş"
+
+#: js/misc/systemActions.js:134
+msgid "switch user"
+msgstr "ulanyjyny çalyş"
+
+#: js/misc/systemActions.js:141
+msgid "lock orientation;unlock orientation;screen;rotation"
+msgstr "ugry gulpla;ugry aç;ekran;aýlanma"
+
+#: js/misc/systemActions.js:146
+msgctxt "search-result"
+msgid "Take a Screenshot"
+msgstr "Ekran suratyny al"
+
+#: js/misc/systemActions.js:149
+msgid "screenshot;screencast;snip;capture;record"
+msgstr "ekran suraty;ekran ýazgysy;kes;surata al;ýazga al"
+
+#: js/misc/systemActions.js:249
+msgctxt "search-result"
+msgid "Unlock Screen Rotation"
+msgstr "Ekranyň aýlanmagyny aç"
+
+#: js/misc/systemActions.js:250
+msgctxt "search-result"
+msgid "Lock Screen Rotation"
+msgstr "Ekranyň aýlanmagyny gulpla"
+
+#: js/misc/timeLimitsManager.js:338
+msgid "GNOME needs to save screen time data"
+msgstr "GNOME ekran wagty maglumatlaryny saklamaly"
+
+#: js/misc/timeLimitsManager.js:1102
+#, javascript-format
+msgid "Screen Time Limit in %d Minute"
+msgid_plural "Screen Time Limit in %d Minutes"
+msgstr[0] "Ekran wagty çägine %d minut galdy"
+
+#: js/misc/timeLimitsManager.js:1109
+msgid "Your screen time limit is approaching"
+msgstr "Ekran wagty çägiňiz ýakynlaşýar"
+
+#: js/misc/timeLimitsManager.js:1123
+msgid "Screen Time Limit Reached"
+msgstr "Ekran wagty çägine ýetildi"
+
+#: js/misc/timeLimitsManager.js:1124
+msgid "It’s time to stop using the device"
+msgstr "Enjamy ulanmagy bes etmegiň wagty geldi"
+
+#: js/misc/util.js:130
+msgid "Command not found"
+msgstr "Buýruk tapylmady"
+
+#: js/misc/util.js:168
+#, javascript-format
+msgid "Execution of “%s” failed:"
+msgstr "“%s” ýerine ýetirilmedi:"
+
+#: js/misc/dateUtils.js:69
+msgid "Just now"
+msgstr "Ýaňy"
+
+#: js/misc/dateUtils.js:72
+#, javascript-format
+msgid "%d minute ago"
+msgid_plural "%d minutes ago"
+msgstr[0] "%d minut öň"
+
+#: js/misc/dateUtils.js:79
+#, javascript-format
+msgid "%d hour ago"
+msgid_plural "%d hours ago"
+msgstr[0] "%d sagat öň"
+
+#: js/misc/dateUtils.js:85 js/ui/dateMenu.js:183
+msgid "Yesterday"
+msgstr "Düýn"
+
+#: js/misc/dateUtils.js:88
+#, javascript-format
+msgid "%d day ago"
+msgid_plural "%d days ago"
+msgstr[0] "%d gün öň"
+
+#: js/misc/dateUtils.js:95
+#, javascript-format
+msgid "%d week ago"
+msgid_plural "%d weeks ago"
+msgstr[0] "%d hepde öň"
+
+#: js/misc/dateUtils.js:102
+#, javascript-format
+msgid "%d month ago"
+msgid_plural "%d months ago"
+msgstr[0] "%d aý öň"
+
+#: js/misc/dateUtils.js:108
+#, javascript-format
+msgid "%d year ago"
+msgid_plural "%d years ago"
+msgstr[0] "%d ýyl öň"
+
+#: js/misc/dateUtils.js:155
+msgid "%H∶%M"
+msgstr "%H∶%M"
+
+#: js/misc/dateUtils.js:161
+#, no-c-format
+msgid "Yesterday, %H∶%M"
+msgstr "Düýn, %H∶%M"
+
+#: js/misc/dateUtils.js:167
+#, no-c-format
+msgid "%A, %H∶%M"
+msgstr "%A, %H∶%M"
+
+#: js/misc/dateUtils.js:173
+#, no-c-format
+msgid "%B %-d, %H∶%M"
+msgstr "%-d %B, %H∶%M"
+
+#: js/misc/dateUtils.js:179
+#, no-c-format
+msgid "%B %-d %Y, %H∶%M"
+msgstr "%-d %B %Y, %H∶%M"
+
+#: js/misc/dateUtils.js:184
+msgid "%l∶%M %p"
+msgstr "%l∶%M %p"
+
+#: js/misc/dateUtils.js:190
+#, no-c-format
+msgid "Yesterday, %l∶%M %p"
+msgstr "Düýn, %l∶%M %p"
+
+#: js/misc/dateUtils.js:196
+#, no-c-format
+msgid "%A, %l∶%M %p"
+msgstr "%A, %l∶%M %p"
+
+#: js/misc/dateUtils.js:202
+#, no-c-format
+msgid "%B %-d, %l∶%M %p"
+msgstr "%-d %B, %l∶%M %p"
+
+#: js/misc/dateUtils.js:208
+#, no-c-format
+msgid "%B %-d %Y, %l∶%M %p"
+msgstr "%-d %B %Y, %l∶%M %p"
+
+#: js/portalHelper/main.js:98
+msgid "Your connection seems to be secure"
+msgstr "Birikmäňiz howpsuz ýaly"
+
+#: js/portalHelper/main.js:104
+msgid ""
+"Your connection to this hotspot login is not secure. Passwords or other "
+"information you enter on this page can be viewed by people nearby."
+msgstr ""
+"Bu giriş nokadyna birikmäňiz howpsuz däl. Bu sahypada girizýän açar "
+"sözleriňizi ýa-da beýleki maglumatlaryňyzy golaýdaky adamlar görüp biler."
+
+#: js/portalHelper/main.js:115
+msgid "Hotspot Login"
+msgstr "Giriş nokadyna gir"
+
+#: js/ui/accessDialog.js:51 js/ui/inhibitShortcutsDialog.js:92
+msgid "Deny"
+msgstr "Ret et"
+
+#: js/ui/accessDialog.js:52 js/ui/inhibitShortcutsDialog.js:101
+msgid "Allow"
+msgstr "Rugsat ber"
+
+#: js/ui/appDisplay.js:1762
+msgid "Unnamed Folder"
+msgstr "Atsyz bukja"
+
+#: js/ui/appFavorites.js:163
+#, javascript-format
+msgid "%s has been pinned to the dash."
+msgstr "%s panele berkidildi."
+
+#: js/ui/appFavorites.js:194
+#, javascript-format
+msgid "%s has been unpinned from the dash."
+msgstr "%s panelden aýryldy."
+
+#: js/ui/appFavorites.js:208 js/ui/main.js:309
+msgid "Undo"
+msgstr "Yzyna al"
+
+#: js/ui/appMenu.js:49
+msgid "Open Windows"
+msgstr "Açyk penjireler"
+
+#: js/ui/appMenu.js:57
+msgid "New Window"
+msgstr "Täze penjire"
+
+#: js/ui/appMenu.js:84
+msgid "App Details"
+msgstr "Programma maglumatlary"
+
+#: js/ui/appMenu.js:100
+msgid "Quit"
+msgstr "Çyk"
+
+#: js/ui/appMenu.js:160 js/ui/dash.js:248
+msgid "Unpin"
+msgstr "Aýyr"
+
+#: js/ui/appMenu.js:161
+msgid "Pin to Dash"
+msgstr "Panele berkit"
+
+#: js/ui/appMenu.js:178
+msgid "Launch using Integrated Graphics Card"
+msgstr "Içki wideokarta bilen işe gir"
+
+#: js/ui/appMenu.js:179
+msgid "Launch using Discrete Graphics Card"
+msgstr "Aýratyn wideokarta bilen işe gir"
+
+#: js/ui/audioDeviceSelection.js:46
+msgid "Select Audio Device"
+msgstr "Ses enjamyny saýla"
+
+#: js/ui/audioDeviceSelection.js:67 js/ui/status/volume.js:81
+msgid "Sound Settings"
+msgstr "Ses sazlamalary"
+
+#: js/ui/audioDeviceSelection.js:75
+msgid "Headphones"
+msgstr "Gulaklyklar"
+
+#: js/ui/audioDeviceSelection.js:77
+msgid "Headset"
+msgstr "Mikrofonly gulaklyk"
+
+#: js/ui/audioDeviceSelection.js:79 js/ui/status/volume.js:366
+msgid "Microphone"
+msgstr "Mikrofon"
+
+#: js/ui/backgroundMenu.js:13
+msgid "Change Background…"
+msgstr "Fony üýtget…"
+
+#: js/ui/backgroundMenu.js:15
+msgid "Display Settings"
+msgstr "Displeý sazlamalary"
+
+#: js/ui/backgroundMenu.js:16
+msgid "Settings"
+msgstr "Sazlamalar"
+
+#: js/ui/calendar.js:33
+msgctxt "calendar-no-work"
+msgid "06"
+msgstr "06"
+
+#: js/ui/calendar.js:59
+msgctxt "grid sunday"
+msgid "S"
+msgstr "Ý"
+
+#: js/ui/calendar.js:61
+msgctxt "grid monday"
+msgid "M"
+msgstr "D"
+
+#: js/ui/calendar.js:63
+msgctxt "grid tuesday"
+msgid "T"
+msgstr "S"
+
+#: js/ui/calendar.js:65
+msgctxt "grid wednesday"
+msgid "W"
+msgstr "Ç"
+
+#: js/ui/calendar.js:67
+msgctxt "grid thursday"
+msgid "T"
+msgstr "P"
+
+#: js/ui/calendar.js:69
+msgctxt "grid friday"
+msgid "F"
+msgstr "A"
+
+#: js/ui/calendar.js:71
+msgctxt "grid saturday"
+msgid "S"
+msgstr "Ş"
+
+#: js/ui/calendar.js:422
+msgid "%OB"
+msgstr "%OB"
+
+#: js/ui/calendar.js:432
+msgid "%OB %Y"
+msgstr "%OB %Y"
+
+#: js/ui/calendar.js:494
+msgid "Previous month"
+msgstr "Öňki aý"
+
+#: js/ui/calendar.js:512
+msgid "Next month"
+msgstr "Indiki aý"
+
+#: js/ui/calendar.js:663
+#, no-javascript-format
+msgctxt "date day number format"
+msgid "%d"
+msgstr "%d"
+
+#: js/ui/calendar.js:722
+msgid "Week %V"
+msgstr "%V-nji hepde"
+
+#: js/ui/calendar.js:774
+msgid "No Notifications"
+msgstr "Bildiriş ýok"
+
+#: js/ui/calendar.js:832
+msgid "Do Not Disturb"
+msgstr "Biynjalyk etme"
+
+#: js/ui/calendar.js:853
+msgid "Clear"
+msgstr "Arassala"
+
+#: js/ui/calendar.js:857
+msgctxt "action"
+msgid "Clear all notifications"
+msgstr "Ähli bildirişleri arassala"
+
+#: js/ui/closeDialog.js:42
+#, javascript-format
+msgid "“%s” Is Not Responding"
+msgstr "“%s” jogap bermeýär"
+
+#: js/ui/closeDialog.js:43
+msgid ""
+"You may choose to wait a short while for it to continue or force the app to "
+"quit entirely"
+msgstr ""
+"Dowam etmegi üçin biraz garaşyp bilersiňiz ýa-da programmany doly ýapmaga "
+"mejbur edip bilersiňiz"
+
+#: js/ui/closeDialog.js:71
+msgid "Force Quit"
+msgstr "Mejbury ýap"
+
+#: js/ui/closeDialog.js:76
+msgid "Wait"
+msgstr "Garaş"
+
+#: js/ui/components/automountManager.js:82
+msgid "External drive connected"
+msgstr "Daşky disk birikdirildi"
+
+#: js/ui/components/automountManager.js:94
+msgid "External drive disconnected"
+msgstr "Daşky disk aýryldy"
+
+#: js/ui/components/automountManager.js:208
+msgid "Unable to unlock volume"
+msgstr "Tomy açyp bolmady"
+
+#: js/ui/components/automountManager.js:209
+msgid "The installed udisks version does not support the PIM setting"
+msgstr "Gurnalan udisks wersiýasy PIM sazlamasyny goldamaýar"
+
+#: js/ui/components/autorunManager.js:189
+#, javascript-format
+msgid "“%s” connected"
+msgstr "“%s” birikdirildi"
+
+#: js/ui/components/autorunManager.js:190
+msgid "Disk can now be used"
+msgstr "Diski indi ulanyp bolýar"
+
+#: js/ui/components/autorunManager.js:202
+#, javascript-format
+msgid "Open with %s"
+msgstr "%s bilen aç"
+
+#: js/ui/components/networkAgent.js:96
+msgid ""
+"Alternatively you can connect by pushing the “WPS” button on your router"
+msgstr "Ýa-da routeriňizdäki “WPS” düwmesine basyp birigip bilersiňiz"
+
+#: js/ui/components/networkAgent.js:108 js/ui/status/bluetooth.js:246
+#: js/ui/status/network.js:360 js/ui/status/network.js:444
+msgid "Connect"
+msgstr "Birikdir"
+
+#: js/ui/components/networkAgent.js:223
+msgid "Key"
+msgstr "Açar"
+
+#: js/ui/components/networkAgent.js:274 js/ui/components/networkAgent.js:313
+msgid "Private key password"
+msgstr "Şahsy açaryň açar sözi"
+
+#: js/ui/components/networkAgent.js:307
+msgid "Identity"
+msgstr "Şahsyýet"
+
+#: js/ui/components/networkAgent.js:333
+msgid "Service"
+msgstr "Hyzmat"
+
+#: js/ui/components/networkAgent.js:371 js/ui/components/networkAgent.js:407
+#: js/ui/components/networkAgent.js:745 js/ui/components/networkAgent.js:766
+msgid "Authentication required"
+msgstr "Şahsyýeti tassyklamak gerek"
+
+#: js/ui/components/networkAgent.js:372 js/ui/components/networkAgent.js:746
+#, javascript-format
+msgid ""
+"Passwords or encryption keys are required to access the wireless network "
+"“%s”"
+msgstr ""
+"“%s” simsiz toruna girmek üçin açar sözler ýa-da şifrleme açarlary gerek"
+
+#: js/ui/components/networkAgent.js:376 js/ui/components/networkAgent.js:750
+msgid "Wired 802.1X authentication"
+msgstr "Simli 802.1X tassyklamasy"
+
+#: js/ui/components/networkAgent.js:379
+msgid "Network name"
+msgstr "Toruň ady"
+
+#: js/ui/components/networkAgent.js:387 js/ui/components/networkAgent.js:754
+msgid "DSL authentication"
+msgstr "DSL tassyklamasy"
+
+#: js/ui/components/networkAgent.js:394 js/ui/components/networkAgent.js:759
+msgid "PIN code required"
+msgstr "PIN kod gerek"
+
+#: js/ui/components/networkAgent.js:395 js/ui/components/networkAgent.js:760
+msgid "PIN code is needed for the mobile broadband device"
+msgstr "Mobil giň zolakly enjam üçin PIN kod gerek"
+
+#: js/ui/components/networkAgent.js:397
+msgid "PIN"
+msgstr "PIN"
+
+#: js/ui/components/networkAgent.js:408 js/ui/components/networkAgent.js:751
+#: js/ui/components/networkAgent.js:755 js/ui/components/networkAgent.js:767
+#: js/ui/components/networkAgent.js:771
+#, javascript-format
+msgid "A password is required to connect to “%s”"
+msgstr "“%s” bilen birikmek üçin açar söz gerek"
+
+#: js/ui/components/networkAgent.js:770
+msgid "VPN password"
+msgstr "VPN açar sözi"
+
+#: js/ui/components/polkitAgent.js:44
+msgid "Authentication Required"
+msgstr "Şahsyýeti tassyklamak gerek"
+
+#: js/ui/components/polkitAgent.js:84
+msgid "Administrator"
+msgstr "Administrator"
+
+#: js/ui/components/polkitAgent.js:149
+msgid "Authenticate"
+msgstr "Tassykla"
+
+#: js/ui/components/polkitAgent.js:263 js/ui/shellMountOperation.js:415
+msgid "Sorry, that didn’t work. Please try again."
+msgstr "Bagyşlaň, bu işlemedi. Gaýtadan synanyşyň."
+
+#: js/ui/ctrlAltTab.js:23 js/ui/overviewControls.js:404
+msgid "Windows"
+msgstr "Penjireler"
+
+#: js/ui/dash.js:204 js/ui/dash.js:250
+msgid "Show Apps"
+msgstr "Programmalary görkez"
+
+#: js/ui/dash.js:408
+msgid "Dash"
+msgstr "Panel"
+
+#: js/ui/dateMenu.js:99
+msgid "%B %-d %Y"
+msgstr "%-d %B %Y"
+
+#: js/ui/dateMenu.js:106
+msgid "%A %B %e %Y"
+msgstr "%A, %e %B %Y"
+
+#: js/ui/dateMenu.js:172
+msgctxt "calendar heading"
+msgid "%B %-d"
+msgstr "%-d %B"
+
+#: js/ui/dateMenu.js:175
+msgctxt "calendar heading"
+msgid "%B %-d %Y"
+msgstr "%-d %B %Y"
+
+#: js/ui/dateMenu.js:181
+msgid "Today"
+msgstr "Şu gün"
+
+#: js/ui/dateMenu.js:185
+msgid "Tomorrow"
+msgstr "Ertir"
+
+#: js/ui/dateMenu.js:216
+msgctxt "event list time"
+msgid "All Day"
+msgstr "Bütin gün"
+
+#: js/ui/dateMenu.js:238
+msgid "%m/%d"
+msgstr "%d.%m"
+
+#: js/ui/dateMenu.js:289
+msgid "No Events"
+msgstr "Waka ýok"
+
+#: js/ui/dateMenu.js:411
+msgid "Add World Clocks…"
+msgstr "Dünýä sagatlaryny goş…"
+
+#: js/ui/dateMenu.js:412
+msgid "World Clocks"
+msgstr "Dünýä sagatlary"
+
+#: js/ui/dateMenu.js:702
+msgid "Loading…"
+msgstr "Ýüklenýär…"
+
+#: js/ui/dateMenu.js:712
+msgid "Go Online for Weather Information"
+msgstr "Howa maglumaty üçin internete birikiň"
+
+#: js/ui/dateMenu.js:714
+msgid "Weather Information Unavailable"
+msgstr "Howa maglumaty elýeterli däl"
+
+#: js/ui/dateMenu.js:724
+msgid "Weather"
+msgstr "Howa"
+
+#: js/ui/dateMenu.js:726
+msgid "Select Weather Location…"
+msgstr "Howa üçin ýeri saýla…"
+
+#: js/ui/endSessionDialog.js:47
+#, javascript-format
+msgctxt "title"
+msgid "Log Out %s"
+msgstr "%s çykyş"
+
+#: js/ui/endSessionDialog.js:48
+msgctxt "title"
+msgid "Log Out"
+msgstr "Çykyş"
+
+#: js/ui/endSessionDialog.js:51
+#, javascript-format
+msgid "%s will be logged out automatically in %d second"
+msgid_plural "%s will be logged out automatically in %d seconds"
+msgstr[0] "%s %d sekuntdan awtomatik çykar"
+
+#: js/ui/endSessionDialog.js:57
+#, javascript-format
+msgid "You will be logged out automatically in %d second"
+msgid_plural "You will be logged out automatically in %d seconds"
+msgstr[0] "%d sekuntdan awtomatik çykarsyňyz"
+
+#: js/ui/endSessionDialog.js:64
+msgctxt "button"
+msgid "Log Out"
+msgstr "Çykyş"
+
+#: js/ui/endSessionDialog.js:70 js/ui/status/system.js:174
+msgctxt "title"
+msgid "Power Off"
+msgstr "Öçür"
+
+#: js/ui/endSessionDialog.js:71
+msgctxt "title"
+msgid "Install Updates & Power Off"
+msgstr "Täzelenmeleri gurna we öçür"
+
+#: js/ui/endSessionDialog.js:74
+#, javascript-format
+msgid "The system will power off automatically in %d second"
+msgid_plural "The system will power off automatically in %d seconds"
+msgstr[0] "Ulgam %d sekuntdan awtomatik öçer"
+
+#: js/ui/endSessionDialog.js:78 js/ui/endSessionDialog.js:97
+msgctxt "checkbox"
+msgid "Install pending software updates"
+msgstr "Garaşýan programma täzelenmelerini gurna"
+
+#: js/ui/endSessionDialog.js:82
+msgctxt "button"
+msgid "Power Off"
+msgstr "Öçür"
+
+#: js/ui/endSessionDialog.js:89
+msgctxt "title"
+msgid "Restart"
+msgstr "Täzeden başla"
+
+#: js/ui/endSessionDialog.js:90
+msgctxt "title"
+msgid "Install Updates & Restart"
+msgstr "Täzelenmeleri gurna we täzeden başla"
+
+#: js/ui/endSessionDialog.js:93
+#, javascript-format
+msgid "The system will restart automatically in %d second"
+msgid_plural "The system will restart automatically in %d seconds"
+msgstr[0] "Ulgam %d sekuntdan awtomatik täzeden başlar"
+
+#: js/ui/endSessionDialog.js:101
+msgctxt "button"
+msgid "Restart"
+msgstr "Täzeden başla"
+
+#: js/ui/endSessionDialog.js:109
+msgctxt "title"
+msgid "Restart & Install Updates"
+msgstr "Täzeden başla we täzelenmeleri gurna"
+
+#: js/ui/endSessionDialog.js:112
+#, javascript-format
+msgid "The system will automatically restart and install updates in %d second"
+msgid_plural ""
+"The system will automatically restart and install updates in %d seconds"
+msgstr[0] ""
+"Ulgam %d sekuntdan awtomatik täzeden başlar we täzelenmeleri gurnar"
+
+#: js/ui/endSessionDialog.js:119 js/ui/endSessionDialog.js:140
+msgctxt "button"
+msgid "Restart & Install"
+msgstr "Täzeden başla we gurna"
+
+#: js/ui/endSessionDialog.js:121
+msgctxt "button"
+msgid "Install & Power Off"
+msgstr "Gurna we öçür"
+
+#: js/ui/endSessionDialog.js:122
+msgctxt "checkbox"
+msgid "Power off after updates are installed"
+msgstr "Täzelenmeler gurnalandan soň öçür"
+
+#: js/ui/endSessionDialog.js:129
+msgctxt "title"
+msgid "Restart & Install Upgrade"
+msgstr "Täzeden başla we täze wersiýany gurna"
+
+#: js/ui/endSessionDialog.js:134
+#, javascript-format
+msgid ""
+"%s %s will be installed after restart. Upgrade installation can take a long "
+"time: ensure that you have backed up and that the computer is plugged in."
+msgstr ""
+"%s %s täzeden başlanandan soň gurnalar. Täze wersiýany gurnamak uzak wagt "
+"alyp biler: ätiýaçlyk nusga alandygyňyza we kompýuteriň toga "
+"birikdirilendigine göz ýetiriň."
+
+#: js/ui/endSessionDialog.js:283
+msgid "Low battery power: please plug in before installing updates"
+msgstr "Batareýa az: täzelenmeleri gurnamazdan öň toga birikdiriň"
+
+#: js/ui/endSessionDialog.js:292
+msgid "Some applications are busy or have unsaved work"
+msgstr "Käbir programmalar meşgul ýa-da saklanmadyk işleri bar"
+
+#: js/ui/endSessionDialog.js:297
+msgid "Other users are logged in"
+msgstr "Beýleki ulanyjylar giripdir"
+
+#: js/ui/endSessionDialog.js:467
+msgctxt "button"
+msgid "Boot Options"
+msgstr "Ýükleme opsiýalary"
+
+#: js/ui/endSessionDialog.js:672
+#, javascript-format
+msgid "%s (remote)"
+msgstr "%s (uzakdaky)"
+
+#: js/ui/endSessionDialog.js:675
+#, javascript-format
+msgid "%s (console)"
+msgstr "%s (konsol)"
+
+#: js/ui/extensionDownloader.js:280
+msgid "Install"
+msgstr "Gurna"
+
+#: js/ui/extensionDownloader.js:286
+msgid "Install Extension"
+msgstr "Giňeltmäni gurna"
+
+#: js/ui/extensionDownloader.js:287
+#, javascript-format
+msgid "Download and install “%s” from extensions.gnome.org?"
+msgstr "“%s” extensions.gnome.org-dan ýüklenip gurnalsynmy?"
+
+#: js/ui/extensionSystem.js:354
+msgid "Extension Updates Available"
+msgstr "Giňeltme täzelenmeleri bar"
+
+#: js/ui/extensionSystem.js:355
+msgid "Extension updates are ready to be installed"
+msgstr "Giňeltme täzelenmeleri gurnamaga taýyn"
+
+#: js/ui/inhibitShortcutsDialog.js:70
+msgid "Allow inhibiting shortcuts"
+msgstr "Gysga ýollary böwetlemäge rugsat ber"
+
+#: js/ui/inhibitShortcutsDialog.js:73
+#, javascript-format
+msgid "The app %s wants to inhibit shortcuts"
+msgstr "%s programmasy gysga ýollary böwetlemek isleýär"
+
+#: js/ui/inhibitShortcutsDialog.js:74
+msgid "An app wants to inhibit shortcuts"
+msgstr "Bir programma gysga ýollary böwetlemek isleýär"
+
+#: js/ui/inhibitShortcutsDialog.js:81
+#, javascript-format
+msgid "You can restore shortcuts by pressing %s"
+msgstr "Gysga ýollary %s basyp dikeldip bilersiňiz"
+
+#: js/ui/kbdA11yDialog.js:34
+msgid "Slow Keys Turned On"
+msgstr "Haýal düwmeler açyldy"
+
+#: js/ui/kbdA11yDialog.js:35
+msgid "Slow Keys Turned Off"
+msgstr "Haýal düwmeler öçürildi"
+
+#: js/ui/kbdA11yDialog.js:36
+msgid ""
+"You just held down the Shift key for 8 seconds. This is the shortcut for the"
+" Slow Keys feature, which affects the way your keyboard works."
+msgstr ""
+"Shift düwmesini 8 sekunt basyp sakladyňyz. Bu klawiaturanyň işleýşine täsir "
+"edýän Haýal düwmeler aýratynlygynyň gysga ýoludyr."
+
+#: js/ui/kbdA11yDialog.js:42
+msgid "Sticky Keys Turned On"
+msgstr "Ýapyşýan düwmeler açyldy"
+
+#: js/ui/kbdA11yDialog.js:43
+msgid "Sticky Keys Turned Off"
+msgstr "Ýapyşýan düwmeler öçürildi"
+
+#: js/ui/kbdA11yDialog.js:45
+msgid ""
+"You just pressed the Shift key 5 times in a row. This is the shortcut for "
+"the Sticky Keys feature, which affects the way your keyboard works."
+msgstr ""
+"Shift düwmesini yzly-yzyna 5 gezek basdyňyz. Bu klawiaturanyň işleýşine "
+"täsir edýän Ýapyşýan düwmeler aýratynlygynyň gysga ýoludyr."
+
+#: js/ui/kbdA11yDialog.js:47
+msgid ""
+"You just pressed two keys at once, or pressed the Shift key 5 times in a "
+"row. This turns off the Sticky Keys feature, which affects the way your "
+"keyboard works."
+msgstr ""
+"Iki düwmäni birden basdyňyz ýa-da Shift düwmesini yzly-yzyna 5 gezek "
+"basdyňyz. Bu klawiaturanyň işleýşine täsir edýän Ýapyşýan düwmeler "
+"aýratynlygyny öçürýär."
+
+#: js/ui/kbdA11yDialog.js:57
+msgid "Leave On"
+msgstr "Açyk galdyr"
+
+#: js/ui/kbdA11yDialog.js:57
+msgid "Turn On"
+msgstr "Aç"
+
+#: js/ui/kbdA11yDialog.js:67 js/ui/status/network.js:455
+msgid "Turn Off"
+msgstr "Öçür"
+
+#: js/ui/kbdA11yDialog.js:67
+msgid "Leave Off"
+msgstr "Öçük galdyr"
+
+#: js/ui/keyboard.js:180 js/ui/status/keyboard.js:901
+msgid "Keyboard Settings"
+msgstr "Klawiatura sazlamalary"
+
+#: js/ui/lookingGlass.js:742
+msgid "No extensions installed"
+msgstr "Giňeltme gurnalmadyk"
+
+#: js/ui/lookingGlass.js:805
+#, javascript-format
+msgid "%s has not emitted any errors"
+msgstr "%s hiç hili ýalňyşlyk bermedi"
+
+#: js/ui/lookingGlass.js:811
+msgid "Hide Errors"
+msgstr "Ýalňyşlyklary gizle"
+
+#: js/ui/lookingGlass.js:815 js/ui/lookingGlass.js:895
+msgid "Show Errors"
+msgstr "Ýalňyşlyklary görkez"
+
+#: js/ui/lookingGlass.js:824
+msgid "Active"
+msgstr "Işjeň"
+
+#: js/ui/lookingGlass.js:827
+msgid "Inactive"
+msgstr "Işjeň däl"
+
+#: js/ui/lookingGlass.js:829
+msgid "Error"
+msgstr "Ýalňyşlyk"
+
+#: js/ui/lookingGlass.js:831
+msgid "Out of date"
+msgstr "Köne"
+
+#: js/ui/lookingGlass.js:833
+msgid "Downloading"
+msgstr "Ýüklenýär"
+
+#: js/ui/lookingGlass.js:835
+msgid "Deactivating"
+msgstr "Öçürilýär"
+
+#: js/ui/lookingGlass.js:837
+msgid "Activating"
+msgstr "Işjeňleşdirilýär"
+
+#: js/ui/lookingGlass.js:873
+msgid "View Source"
+msgstr "Çeşmäni gör"
+
+#: js/ui/lookingGlass.js:884
+msgid "Web Page"
+msgstr "Web sahypa"
+
+#: js/ui/main.js:305
+msgid "System was put in unsafe mode"
+msgstr "Ulgam howpsuz däl tertibe geçirildi"
+
+#: js/ui/main.js:306
+msgid "Apps now have unrestricted access"
+msgstr "Programmalaryň indi çäklendirilmedik elýeterliligi bar"
+
+#: js/ui/main.js:366
+msgid "Logged in as a privileged user"
+msgstr "Ýörite hukukly ulanyjy hökmünde girildi"
+
+#: js/ui/main.js:367
+msgid ""
+"Running a session as a privileged user should be avoided for security "
+"reasons. If possible, you should log in as a normal user."
+msgstr ""
+"Howpsuzlyk sebäpli sessiýany ýörite hukukly ulanyjy hökmünde işletmekden "
+"gaça duruň. Mümkin bolsa, adaty ulanyjy hökmünde giriň."
+
+#: js/ui/main.js:415
+msgid "Screen Lock disabled"
+msgstr "Ekran gulpy öçürildi"
+
+#: js/ui/main.js:416
+msgid "Screen Locking requires the GNOME display manager"
+msgstr "Ekrany gulplamak üçin GNOME displeý dolandyryjysy gerek"
+
+#: js/ui/messageList.js:409
+msgid "Unknown App"
+msgstr "Näbelli programma"
+
+#: js/ui/messageTray.js:325 js/ui/messageTray.js:327
+msgid "Notification sound"
+msgstr "Bildiriş sesi"
+
+#: js/ui/mpris.js:144
+msgid "Unknown artist"
+msgstr "Näbelli ýerine ýetiriji"
+
+#: js/ui/mpris.js:154
+msgid "Unknown title"
+msgstr "Näbelli at"
+
+#: js/ui/overviewControls.js:328
+msgid "Type to search"
+msgstr "Gözlemek üçin ýazyň"
+
+#: js/ui/overviewControls.js:392
+msgid "Apps"
+msgstr "Programmalar"
+
+#: js/ui/overview.js:33
+msgid "Overview"
+msgstr "Umumy syn"
+
+#: js/ui/padOsd.js:98
+msgid "New shortcut…"
+msgstr "Täze gysga ýol…"
+
+#: js/ui/padOsd.js:151
+msgid "App defined"
+msgstr "Programma tarapyndan kesgitlenen"
+
+#: js/ui/padOsd.js:152
+msgid "Show on-screen help"
+msgstr "Ekrandaky kömegi görkez"
+
+#: js/ui/padOsd.js:153
+msgid "Switch monitor"
+msgstr "Monitory çalyş"
+
+#: js/ui/padOsd.js:154
+msgid "Assign keystroke"
+msgstr "Düwme basyşyny belle"
+
+#: js/ui/padOsd.js:223
+msgid "Done"
+msgstr "Taýýar"
+
+#: js/ui/padOsd.js:727
+msgid "Edit…"
+msgstr "Üýtget…"
+
+#: js/ui/padOsd.js:774
+msgid "None"
+msgstr "Hiç biri"
+
+#: js/ui/padOsd.js:845
+msgid "Press a button to configure"
+msgstr "Sazlamak üçin düwmä basyň"
+
+#: js/ui/padOsd.js:846
+msgid "Press Esc to exit"
+msgstr "Çykmak üçin Esc basyň"
+
+#: js/ui/padOsd.js:849
+msgid "Press any key to exit"
+msgstr "Çykmak üçin islendik düwmä basyň"
+
+#: js/ui/panel.js:423
+msgid "Activities"
+msgstr "Işjeňlikler"
+
+#: js/ui/panel.js:504
+msgctxt "System menu in the top bar"
+msgid "System"
+msgstr "Ulgam"
+
+#: js/ui/panel.js:678
+msgid "Top Bar"
+msgstr "Ýokarky panel"
+
+#: js/ui/quickSettings.js:185 js/ui/quickSettings.js:340
+msgid "Open menu"
+msgstr "Menýuny aç"
+
+#: js/ui/runDialog.js:61
+msgid "Run a Command"
+msgstr "Buýruk işlet"
+
+#: js/ui/runDialog.js:76
+msgid "Press ESC to close"
+msgstr "Ýapmak üçin ESC basyň"
+
+#: js/ui/runDialog.js:253
+msgid "Restart is not available on Wayland"
+msgstr "Wayland-da täzeden başlamak elýeterli däl"
+
+#: js/ui/runDialog.js:258
+msgid "Restarting…"
+msgstr "Täzeden başlanýar…"
+
+#: js/ui/screenShield.js:233
+msgid "GNOME needs to lock the screen"
+msgstr "GNOME ekrany gulplamaly"
+
+#: js/ui/screenShield.js:274 js/ui/screenShield.js:667
+msgid "Unable to lock"
+msgstr "Gulplap bolmady"
+
+#: js/ui/screenShield.js:275 js/ui/screenShield.js:668
+msgid "Lock was blocked by an app"
+msgstr "Gulplamagy bir programma böwetledi"
+
+#: js/ui/screenshot.js:1250
+msgid "Selection"
+msgstr "Saýlaw"
+
+#: js/ui/screenshot.js:1260
+msgid "Area Selection"
+msgstr "Meýdany saýla"
+
+#: js/ui/screenshot.js:1265
+msgid "Screen"
+msgstr "Ekran"
+
+#: js/ui/screenshot.js:1275
+msgid "Screen Selection"
+msgstr "Ekrany saýla"
+
+#: js/ui/screenshot.js:1280
+msgid "Window"
+msgstr "Penjire"
+
+#: js/ui/screenshot.js:1290
+msgid "Window Selection"
+msgstr "Penjiräni saýla"
+
+#: js/ui/screenshot.js:1315 js/ui/status/system.js:111
+msgid "Take Screenshot"
+msgstr "Ekran suratyny al"
+
+#: js/ui/screenshot.js:1331
+msgid "Record Screen"
+msgstr "Ekrany ýazga al"
+
+#: js/ui/screenshot.js:1348
+msgid "Capture"
+msgstr "Surata al"
+
+#: js/ui/screenshot.js:1370
+msgid "Show Pointer"
+msgstr "Görkeziji görkez"
+
+#: js/ui/screenshot.js:1994
+msgid "Screencasts"
+msgstr "Ekran ýazgylary"
+
+#: js/ui/screenshot.js:1999
+#, no-c-format
+msgid "Screencast From %d %t"
+msgstr "%d %t ekran ýazgysy"
+
+#: js/ui/screenshot.js:2045
+msgid "Screencast recorded"
+msgstr "Ekran ýazgysy ýazyldy"
+
+#: js/ui/screenshot.js:2058
+msgid "Screencast failed to start"
+msgstr "Ekran ýazgysy başlamady"
+
+#: js/ui/screenshot.js:2064
+msgid "Screencast ended: Out of disk space"
+msgstr "Ekran ýazgysy gutardy: diskde ýer ýok"
+
+#: js/ui/screenshot.js:2070
+msgid "Screencast ended unexpectedly, please try again"
+msgstr "Ekran ýazgysy garaşylmadyk ýagdaýda gutardy, gaýtadan synanyşyň"
+
+#: js/ui/screenshot.js:2073
+msgid "Screencast ended unexpectedly"
+msgstr "Ekran ýazgysy garaşylmadyk ýagdaýda gutardy"
+
+#: js/ui/screenshot.js:2083 js/ui/screenshot.js:2330
+msgid "Screenshot"
+msgstr "Ekran suraty"
+
+#: js/ui/screenshot.js:2090
+msgid "Click here to view the video."
+msgstr "Wideony görmek üçin şu ýere basyň."
+
+#: js/ui/screenshot.js:2098 js/ui/screenshot.js:2346
+msgid "Show in Files"
+msgstr "Faýllarda görkez"
+
+#: js/ui/screenshot.js:2288
+#, javascript-format
+msgid "Screenshot From %s"
+msgstr "%s ekran suraty"
+
+#: js/ui/screenshot.js:2336
+msgid "Screenshot captured"
+msgstr "Ekran suraty alyndy"
+
+#: js/ui/screenshot.js:2338
+msgid "You can paste the image from the clipboard."
+msgstr "Suraty alyş-çalyş buferinden goýup bilersiňiz."
+
+#: js/ui/screenshot.js:2397 js/ui/screenshot.js:2561
+msgid "Screenshot taken"
+msgstr "Ekran suraty alyndy"
+
+#: js/ui/search.js:832
+msgid "Searching…"
+msgstr "Gözlenýär…"
+
+#: js/ui/search.js:834
+msgid "No results"
+msgstr "Netije ýok"
+
+#: js/ui/search.js:965
+#, javascript-format
+msgid "%d more"
+msgid_plural "%d more"
+msgstr[0] "ýene %d"
+
+#: js/ui/searchController.js:87
+#: subprojects/extensions-app/data/ui/extensions-window.ui:73
+msgid "Search"
+msgstr "Gözleg"
+
+#: js/ui/shellEntry.js:21
+msgid "Copy"
+msgstr "Göçür"
+
+#: js/ui/shellEntry.js:26
+msgid "Paste"
+msgstr "Goý"
+
+#: js/ui/shellEntry.js:78
+msgid "Show Text"
+msgstr "Teksti görkez"
+
+#: js/ui/shellEntry.js:80
+msgid "Hide Text"
+msgstr "Teksti gizle"
+
+#: js/ui/shellEntry.js:174
+msgid "Caps lock is on"
+msgstr "Caps lock açyk"
+
+#: js/ui/shellMountOperation.js:286
+msgid "Hidden Volume"
+msgstr "Gizlin tom"
+
+#: js/ui/shellMountOperation.js:289
+msgid "Windows System Volume"
+msgstr "Windows ulgam tomy"
+
+#: js/ui/shellMountOperation.js:292
+msgid "Uses Keyfiles"
+msgstr "Açar faýllary ulanýar"
+
+#: js/ui/shellMountOperation.js:300
+#, javascript-format
+msgid ""
+"To unlock a volume that uses keyfiles, use the <i>%s</i> utility instead"
+msgstr "Açar faýllary ulanýan tomy açmak üçin <i>%s</i> guralyny ulanyň"
+
+#: js/ui/shellMountOperation.js:304
+msgid ""
+"You need an external utility like <i>Disks</i> to unlock a volume that uses "
+"keyfiles"
+msgstr ""
+"Açar faýllary ulanýan tomy açmak üçin <i>Diskler</i> ýaly daşky gural gerek"
+
+#: js/ui/shellMountOperation.js:312
+msgid "PIM Number"
+msgstr "PIM belgisi"
+
+#: js/ui/shellMountOperation.js:371
+msgid "Remember Password"
+msgstr "Açar sözi ýatda sakla"
+
+#: js/ui/shellMountOperation.js:386
+msgid "Unlock"
+msgstr "Gulpy aç"
+
+#: js/ui/shellMountOperation.js:400
+#, javascript-format
+msgid "Open %s"
+msgstr "%s aç"
+
+#: js/ui/shellMountOperation.js:436
+msgid "The PIM must be a number or empty"
+msgstr "PIM san ýa-da boş bolmaly"
+
+#: js/ui/status/accessibility.js:34
+msgid "Accessibility"
+msgstr "Elýeterlilik"
+
+#: js/ui/status/accessibility.js:44
+msgid "High Contrast"
+msgstr "Ýokary kontrast"
+
+#: js/ui/status/accessibility.js:47
+msgid "Zoom"
+msgstr "Ulaltmak"
+
+#: js/ui/status/accessibility.js:54
+msgid "Screen Reader"
+msgstr "Ekran okaýjy"
+
+#: js/ui/status/accessibility.js:58
+msgid "Screen Keyboard"
+msgstr "Ekran klawiaturasy"
+
+#: js/ui/status/accessibility.js:62
+msgid "Visual Alerts"
+msgstr "Görüş duýduryşlary"
+
+#: js/ui/status/accessibility.js:66
+msgid "Sticky Keys"
+msgstr "Ýapyşýan düwmeler"
+
+#: js/ui/status/accessibility.js:70
+msgid "Slow Keys"
+msgstr "Haýal düwmeler"
+
+#: js/ui/status/accessibility.js:74
+msgid "Bounce Keys"
+msgstr "Gaýtalanmaýan düwmeler"
+
+#: js/ui/status/accessibility.js:78
+msgid "Mouse Keys"
+msgstr "Syçan düwmeleri"
+
+#: js/ui/status/accessibility.js:83
+msgid "Accessibility Settings"
+msgstr "Elýeterlilik sazlamalary"
+
+#: js/ui/status/accessibility.js:123
+msgid "Large Text"
+msgstr "Uly tekst"
+
+#: js/ui/status/autoRotate.js:14
+msgid "Auto Rotate"
+msgstr "Awtomatik aýlanma"
+
+#: js/ui/status/backgroundApps.js:156
+msgctxt "title"
+msgid "Background Apps"
+msgstr "Fon programmalary"
+
+#: js/ui/status/backgroundApps.js:171
+msgid "Apps known to be running without a window"
+msgstr "Penjiresiz işleýän programmalar"
+
+#: js/ui/status/backgroundApps.js:182
+msgid "App Settings"
+msgstr "Programma sazlamalary"
+
+#: js/ui/status/backgroundApps.js:239
+msgid "No Background Apps"
+msgstr "Fon programmasy ýok"
+
+#: js/ui/status/backgroundApps.js:241
+#, javascript-format
+msgid "%d Background App"
+msgid_plural "%d Background Apps"
+msgstr[0] "%d fon programmasy"
+
+#: js/ui/status/backlight.js:39
+msgid "Keyboard Brightness"
+msgstr "Klawiatura ýagtylygy"
+
+#: js/ui/status/backlight.js:87
+msgid "Off"
+msgstr "Öçük"
+
+#: js/ui/status/backlight.js:88
+msgid "Low"
+msgstr "Pes"
+
+#: js/ui/status/backlight.js:89
+msgid "High"
+msgstr "Ýokary"
+
+#: js/ui/status/backlight.js:162 js/ui/status/keyboard.js:883
+msgid "Keyboard"
+msgstr "Klawiatura"
+
+#: js/ui/status/bluetooth.js:246 js/ui/status/network.js:360
+msgid "Disconnect"
+msgstr "Aýyr"
+
+#: js/ui/status/bluetooth.js:267 js/ui/status/network.js:354
+#, javascript-format
+msgid "Disconnect %s"
+msgstr "%s aýyr"
+
+#: js/ui/status/bluetooth.js:269 js/ui/status/network.js:356
+#, javascript-format
+msgid "Connect to %s"
+msgstr "%s bilen birikdir"
+
+#: js/ui/status/bluetooth.js:276 js/ui/status/bluetooth.js:278
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+#: js/ui/status/bluetooth.js:301 js/ui/status/network.js:1909
+msgid "Bluetooth Settings"
+msgstr "Bluetooth sazlamalary"
+
+#: js/ui/status/bluetooth.js:348
+msgid "No available or connected devices"
+msgstr "Elýeterli ýa-da birikdirilen enjam ýok"
+
+#: js/ui/status/bluetooth.js:349
+msgid "Turn on Bluetooth to connect to devices"
+msgstr "Enjamlara birikmek üçin Bluetooth-y açyň"
+
+#: js/ui/status/bluetooth.js:413
+#, javascript-format
+msgid "%d Connected"
+msgid_plural "%d Connected"
+msgstr[0] "%d birikdirilen"
+
+#: js/ui/status/brightness.js:32
+msgid "Brightness"
+msgstr "Ýagtylyk"
+
+#: js/ui/status/darkMode.js:12
+msgid "Dark Style"
+msgstr "Garaňky stil"
+
+#: js/ui/status/dwellClick.js:15
+msgid "Single Click"
+msgstr "Bir gezek basmak"
+
+#: js/ui/status/dwellClick.js:20
+msgid "Double Click"
+msgstr "Iki gezek basmak"
+
+#: js/ui/status/dwellClick.js:25
+msgid "Drag"
+msgstr "Süýräp geçirmek"
+
+#: js/ui/status/dwellClick.js:30
+msgid "Secondary Click"
+msgstr "Ikinji basyş"
+
+#: js/ui/status/dwellClick.js:39
+msgid "Dwell Click"
+msgstr "Garaşyp basmak"
+
+#: js/ui/status/keyboard.js:900
+msgid "Show Keyboard Layout"
+msgstr "Klawiatura ýerleşişini görkez"
+
+#: js/ui/status/location.js:337
+msgid "Allow location access"
+msgstr "Ýerleşişe girmäge rugsat ber"
+
+#: js/ui/status/location.js:339
+#, javascript-format
+msgid "The app %s wants to access your location"
+msgstr "%s programmasy ýerleşişiňize girmek isleýär"
+
+#: js/ui/status/location.js:349
+msgid "Location access can be changed at any time from the privacy settings"
+msgstr ""
+"Ýerleşişe girmegi islendik wagt gizlinlik sazlamalaryndan üýtgedip bolýar"
+
+#: js/ui/status/location.js:357
+msgid "Deny Access"
+msgstr "Girmegi ret et"
+
+#: js/ui/status/location.js:362
+msgid "Grant Access"
+msgstr "Girmäge rugsat ber"
+
+#: js/ui/status/network.js:62
+msgid "<unknown>"
+msgstr "<näbelli>"
+
+#: js/ui/status/network.js:1059
+msgid "Secure"
+msgstr "Howpsuz"
+
+#: js/ui/status/network.js:1059
+msgid "Not secure"
+msgstr "Howpsuz däl"
+
+#: js/ui/status/network.js:1060
+#, javascript-format
+msgid "Signal strength %s%%"
+msgstr "Signal güýji %s%%"
+
+#: js/ui/status/network.js:1062
+#, javascript-format
+msgid "%s, %s, %s"
+msgstr "%s, %s, %s"
+
+#: js/ui/status/network.js:1164
+#, javascript-format
+msgid "%s Hotspot"
+msgstr "%s giriş nokady"
+
+#: js/ui/status/network.js:1435
+#, javascript-format
+msgid "%d connected"
+msgid_plural "%d connected"
+msgstr[0] "%d birikdirilen"
+
+#: js/ui/status/network.js:1533 js/ui/status/network.js:1549
+msgid "VPN"
+msgstr "VPN"
+
+#: js/ui/status/network.js:1534
+msgid "VPN Settings"
+msgstr "VPN sazlamalary"
+
+#: js/ui/status/network.js:1794
+msgid "Wi–Fi"
+msgstr "Wi–Fi"
+
+#: js/ui/status/network.js:1796
+msgid "All Networks"
+msgstr "Ähli torlar"
+
+#: js/ui/status/network.js:1893
+msgid "Wired Connections"
+msgstr "Simli birikmeler"
+
+#: js/ui/status/network.js:1894
+msgid "Wired Settings"
+msgstr "Simli sazlamalar"
+
+#: js/ui/status/network.js:1908
+msgid "Bluetooth Tethers"
+msgstr "Bluetooth arkaly internet paýlaşmak"
+
+#: js/ui/status/network.js:1915
+msgid "Tether"
+msgstr "Internet paýlaşmak"
+
+#: js/ui/status/network.js:1928
+msgid "Mobile Connections"
+msgstr "Mobil birikmeler"
+
+#: js/ui/status/network.js:1930
+msgid "Mobile Broadband Settings"
+msgstr "Mobil giň zolakly sazlamalar"
+
+#: js/ui/status/network.js:1939
+msgid "Mobile"
+msgstr "Mobil"
+
+#: js/ui/status/network.js:1973
+msgid "Sign Into Wi–Fi Network"
+msgstr "Wi–Fi toruna gir"
+
+#: js/ui/status/network.js:2160
+msgid "Connection failed"
+msgstr "Birikme şowsuz boldy"
+
+#: js/ui/status/network.js:2161
+msgid "Activation of network connection failed"
+msgstr "Tor birikmesini işjeňleşdirip bolmady"
+
+#: js/ui/status/nightLight.js:19
+msgid "Night Light"
+msgstr "Gijeki ýagtylyk"
+
+#: js/ui/status/powerProfiles.js:19
+msgctxt "Power profile"
+msgid "Performance"
+msgstr "Öndürijilik"
+
+#: js/ui/status/powerProfiles.js:24
+msgctxt "Power profile"
+msgid "Balanced"
+msgstr "Deňagramly"
+
+#: js/ui/status/powerProfiles.js:29
+msgctxt "Power profile"
+msgid "Power Saver"
+msgstr "Kuwwat tygşytlaýjy"
+
+#: js/ui/status/powerProfiles.js:39 js/ui/status/powerProfiles.js:69
+msgid "Power Mode"
+msgstr "Kuwwat tertibi"
+
+#: js/ui/status/powerProfiles.js:71
+msgid "Power Settings"
+msgstr "Kuwwat sazlamalary"
+
+#: js/ui/status/remoteAccess.js:74
+msgid "Stop Screencast"
+msgstr "Ekran ýazgysyny togtat"
+
+#: js/ui/status/remoteAccess.js:144
+msgid "Stop Screen Sharing"
+msgstr "Ekran paýlaşmagy togtat"
+
+#: js/ui/status/rfkill.js:99
+msgid "Airplane Mode"
+msgstr "Uçar tertibi"
+
+#: js/ui/status/system.js:168
+msgid "Power Off Menu"
+msgstr "Öçürmek menýusy"
+
+#: js/ui/status/system.js:176
+msgid "Suspend"
+msgstr "Uky ýagdaýy"
+
+#: js/ui/status/system.js:181
+msgid "Restart…"
+msgstr "Täzeden başla…"
+
+#: js/ui/status/system.js:186
+msgid "Power Off…"
+msgstr "Öçür…"
+
+#: js/ui/status/system.js:193
+#: subprojects/extensions-app/data/ui/extensions-window.ui:124
+msgid "Log Out…"
+msgstr "Çykyş…"
+
+#: js/ui/status/system.js:198
+msgid "Switch User…"
+msgstr "Ulanyjyny çalyş…"
+
+#: js/ui/status/system.js:242
+msgctxt "action"
+msgid "Lock Screen"
+msgstr "Ekrany gulpla"
+
+#: js/ui/status/thunderbolt.js:308
+msgid "Unknown Thunderbolt device"
+msgstr "Näbelli Thunderbolt enjamy"
+
+#: js/ui/status/thunderbolt.js:309
+msgid ""
+"New device has been detected while you were away. Please disconnect and "
+"reconnect the device to start using it."
+msgstr ""
+"Siz ýokkaňyz täze enjam tapyldy. Ony ulanyp başlamak üçin enjamy aýryp, "
+"täzeden birikdiriň."
+
+#: js/ui/status/thunderbolt.js:312
+msgid "Unauthorized Thunderbolt device"
+msgstr "Rugsatsyz Thunderbolt enjamy"
+
+#: js/ui/status/thunderbolt.js:313
+msgid ""
+"New device has been detected and needs to be authorized by an administrator"
+msgstr "Täze enjam tapyldy we oňa administrator rugsat bermeli"
+
+#: js/ui/status/thunderbolt.js:319
+msgid "Thunderbolt authorization error"
+msgstr "Thunderbolt rugsat ýalňyşlygy"
+
+#: js/ui/status/thunderbolt.js:320
+#, javascript-format
+msgid "Could not authorize the Thunderbolt device: %s"
+msgstr "Thunderbolt enjamyna rugsat berip bolmady: %s"
+
+#: js/ui/status/volume.js:218
+msgid "Volume changed"
+msgstr "Ses güýji üýtgedildi"
+
+#: js/ui/status/volume.js:231
+msgid "Unmute"
+msgstr "Sesi aç"
+
+#: js/ui/status/volume.js:231
+msgid "Mute"
+msgstr "Sesi öçür"
+
+#: js/ui/status/volume.js:293
+msgid "Volume"
+msgstr "Ses güýji"
+
+#: js/ui/status/volume.js:309
+msgid "Sound Output"
+msgstr "Ses çykyşy"
+
+#: js/ui/status/volume.js:384
+msgid "Sound Input"
+msgstr "Ses girişi"
+
+#: js/ui/switchMonitor.js:20
+msgid "Mirror"
+msgstr "Aýna"
+
+#: js/ui/switchMonitor.js:29
+msgid "Join Displays"
+msgstr "Displeýleri birleşdir"
+
+#: js/ui/switchMonitor.js:39
+msgid "External Only"
+msgstr "Diňe daşky"
+
+#: js/ui/switchMonitor.js:47
+msgid "Built-in Only"
+msgstr "Diňe içki"
+
+#: js/ui/unlockDialog.js:384
+msgid "%A %B %-d"
+msgstr "%A, %-d %B"
+
+#: js/ui/unlockDialog.js:390
+msgid "Swipe up to unlock"
+msgstr "Gulpy açmak üçin ýokary süýşüriň"
+
+#: js/ui/unlockDialog.js:391
+msgid "Click or press a key to unlock"
+msgstr "Gulpy açmak üçin basyň ýa-da bir düwmä basyň"
+
+#: js/ui/unlockDialog.js:576
+msgid "Unlock Window"
+msgstr "Gulpy açmak penjiresi"
+
+#: js/ui/unlockDialog.js:585
+msgid "Log in as another user"
+msgstr "Başga ulanyjy hökmünde gir"
+
+#: js/ui/welcomeDialog.js:47
+#, javascript-format
+msgid "GNOME %s"
+msgstr "GNOME %s"
+
+#: js/ui/welcomeDialog.js:51
+#, javascript-format
+msgid "Welcome to %s"
+msgstr "%s ulgamyna hoş geldiňiz"
+
+#: js/ui/welcomeDialog.js:52
+msgid "If you want to learn your way around, check out the tour"
+msgstr "Ulgam bilen tanyşmak isleseňiz, gezelenje serediň"
+
+#: js/ui/welcomeDialog.js:66
+msgid "Take Tour"
+msgstr "Gezelenji başla"
+
+#: js/ui/windowAttentionHandler.js:18
+#, javascript-format
+msgid "“%s” is ready"
+msgstr "“%s” taýýar"
+
+#: js/ui/windowManager.js:68
+msgid "Keep these display settings?"
+msgstr "Bu displeý sazlamalary saklansynmy?"
+
+#: js/ui/windowManager.js:78
+msgid "Revert Settings"
+msgstr "Sazlamalary yzyna gaýtar"
+
+#: js/ui/windowManager.js:83
+msgid "Keep Changes"
+msgstr "Üýtgeşmeleri sakla"
+
+#: js/ui/windowManager.js:103
+#, javascript-format
+msgid "Settings changes will revert in %d second"
+msgid_plural "Settings changes will revert in %d seconds"
+msgstr[0] "Sazlama üýtgeşmeleri %d sekuntdan yzyna gaýdar"
+
+#: js/ui/windowManager.js:500
+#, javascript-format
+msgid "%d × %d"
+msgstr "%d × %d"
+
+#: js/ui/windowMenu.js:28
+msgctxt "window-menu"
+msgid "Take Screenshot"
+msgstr "Ekran suratyny al"
+
+#: js/ui/windowMenu.js:40
+msgid "Hide"
+msgstr "Gizle"
+
+#: js/ui/windowMenu.js:47
+msgid "Restore"
+msgstr "Dikelt"
+
+#: js/ui/windowMenu.js:51
+msgid "Maximize"
+msgstr "Giňelt"
+
+#: js/ui/windowMenu.js:58
+msgid "Move"
+msgstr "Süýşür"
+
+#: js/ui/windowMenu.js:78
+msgid "Resize"
+msgstr "Ölçegini üýtget"
+
+#: js/ui/windowMenu.js:98
+msgid "Always on Top"
+msgstr "Hemişe ýokarda"
+
+#: js/ui/windowMenu.js:117
+msgid "Always on Visible Workspace"
+msgstr "Hemişe görünýän iş meýdanynda"
+
+#: js/ui/windowMenu.js:131
+msgid "Move to Workspace Left"
+msgstr "Çepdäki iş meýdanyna geçir"
+
+#: js/ui/windowMenu.js:137
+msgid "Move to Workspace Right"
+msgstr "Sagdaky iş meýdanyna geçir"
+
+#: js/ui/windowMenu.js:143
+msgid "Move to Workspace Up"
+msgstr "Ýokarky iş meýdanyna geçir"
+
+#: js/ui/windowMenu.js:149
+msgid "Move to Workspace Down"
+msgstr "Aşaky iş meýdanyna geçir"
+
+#: js/ui/windowMenu.js:167
+msgid "Move to Monitor Up"
+msgstr "Ýokarky monitora geçir"
+
+#: js/ui/windowMenu.js:176
+msgid "Move to Monitor Down"
+msgstr "Aşaky monitora geçir"
+
+#: js/ui/windowMenu.js:185
+msgid "Move to Monitor Left"
+msgstr "Çepdäki monitora geçir"
+
+#: js/ui/windowMenu.js:194
+msgid "Move to Monitor Right"
+msgstr "Sagdaky monitora geçir"
+
+#: js/ui/windowMenu.js:202
+msgid "Close"
+msgstr "Ýap"
+
+#: src/main.c:512 subprojects/extensions-tool/src/main.c:336
+msgid "Print version"
+msgstr "Wersiýany çap et"
+
+#: src/main.c:518
+msgid "Mode used by GDM for login screen"
+msgstr "GDM-iň giriş ekrany üçin ulanýan tertibi"
+
+#: src/main.c:524
+msgid "Use a specific mode, e.g. “gdm” for login screen"
+msgstr "Belli bir tertibi ulan, meselem, giriş ekrany üçin “gdm”"
+
+#: src/main.c:530
+msgid "List possible modes"
+msgstr "Mümkin tertipleri sana"
+
+#: src/main.c:536
+msgid "Force animations to be enabled"
+msgstr "Animasiýalary mejbury aç"
+
+#: src/shell-app.c:267
+msgctxt "program"
+msgid "Unknown"
+msgstr "Näbelli"
+
+#: src/shell-app.c:518
+#, c-format
+msgid "Failed to launch “%s”"
+msgstr "“%s” işe girizilmedi"
+
+#: src/shell-keyring-prompt.c:779
+msgid "Passwords do not match"
+msgstr "Açar sözler gabat gelmeýär"
+
+#: src/shell-keyring-prompt.c:787
+msgid "Password cannot be blank"
+msgstr "Açar söz boş bolup bilmez"
+
+#: src/shell-polkit-authentication-agent.c:344
+msgid "Authentication dialog was dismissed by the user"
+msgstr "Tassyklama penjiresini ulanyjy ýapdy"
+
+#: src/st/st-icon-theme.c:1859
+#, c-format
+msgid "Icon '%s' not present in theme %s"
+msgstr "'%s' nyşany %s temasynda ýok"
+
+#: src/st/st-icon-theme.c:3452 src/st/st-icon-theme.c:3755
+msgid "Failed to load icon"
+msgstr "Nyşany ýükläp bolmady"
+
+#: subprojects/extensions-app/data/metainfo/org.gnome.Extensions.metainfo.xml.in:6
+msgid "Manage your GNOME Extensions"
+msgstr "GNOME giňeltmeleriňizi dolandyryň"
+
+#: subprojects/extensions-app/data/metainfo/org.gnome.Extensions.metainfo.xml.in:20
+msgid "The GNOME Project"
+msgstr "GNOME taslamasy"
+
+#: subprojects/extensions-app/data/metainfo/org.gnome.Extensions.metainfo.xml.in:52
+msgid ""
+"GNOME Extensions handles updating extensions, configuring extension "
+"preferences and removing or disabling unwanted extensions."
+msgstr ""
+"GNOME Giňeltmeler programmasy giňeltmeleri täzeleýär, olaryň sazlamalaryny "
+"düzýär we gereksiz giňeltmeleri aýyrýar ýa-da öçürýär."
+
+#: subprojects/extensions-app/data/metainfo/org.gnome.Extensions.metainfo.xml.in:68
+msgid "Main Window"
+msgstr "Esasy penjire"
+
+#: subprojects/extensions-app/data/metainfo/org.gnome.Extensions.metainfo.xml.in:72
+msgid "Available Updates"
+msgstr "Elýeterli täzelenmeler"
+
+#: subprojects/extensions-app/data/metainfo/org.gnome.Extensions.metainfo.xml.in:76
+msgid "Search View"
+msgstr "Gözleg görnüşi"
+
+#: subprojects/extensions-app/data/org.gnome.Extensions.desktop.in.in:7
+msgid "Configure GNOME Shell Extensions"
+msgstr "GNOME Shell giňeltmelerini sazla"
+
+#: subprojects/extensions-app/js/extensionManager.js:237
+#, javascript-format
+msgid ""
+"The installed version of this extension (%s) is incompatible with the "
+"current version of GNOME (%s). The extension has been disabled."
+msgstr ""
+"Bu giňeltmäniň gurnalan wersiýasy (%s) GNOME-yň häzirki wersiýasy (%s) bilen"
+" gabat gelmeýär. Giňeltme öçürildi."
+
+#: subprojects/extensions-app/js/extensionManager.js:238
+#, javascript-format
+msgid ""
+"The installed version of this extension is incompatible with the current "
+"version of GNOME (%s). The extension has been disabled."
+msgstr ""
+"Bu giňeltmäniň gurnalan wersiýasy GNOME-yň häzirki wersiýasy (%s) bilen "
+"gabat gelmeýär. Giňeltme öçürildi."
+
+#: subprojects/extensions-app/js/extensionManager.js:242
+msgid ""
+"An error has occurred in this extension. This could cause issues elsewhere "
+"in the system. It is recommended to turn the extension off until the error "
+"is resolved."
+msgstr ""
+"Bu giňeltmede ýalňyşlyk ýüze çykdy. Bu ulgamyň başga ýerlerinde hem "
+"meselelere sebäp bolup biler. Ýalňyşlyk düzedilýänçä giňeltmäni öçürmek "
+"maslahat berilýär."
+
+#: subprojects/extensions-app/js/extensionManager.js:248
+msgid "Error details:"
+msgstr "Ýalňyşlygyň jikme-jiklikleri:"
+
+#: subprojects/extensions-app/js/extensionRow.js:82
+#, javascript-format
+msgid "Version %s"
+msgstr "%s wersiýa"
+
+#: subprojects/extensions-app/js/extensionsWindow.js:113
+#, javascript-format
+msgid "Remove “%s”?"
+msgstr "“%s” aýrylsynmy?"
+
+#: subprojects/extensions-app/js/extensionsWindow.js:114
+msgid ""
+"If you remove the extension, you need to return to download it if you want "
+"to enable it again"
+msgstr ""
+"Giňeltmäni aýyrsaňyz, ony täzeden açmak üçin gaýtadan ýüklemeli bolarsyňyz"
+
+#: subprojects/extensions-app/js/extensionsWindow.js:117
+msgid "_Cancel"
+msgstr "_Ýatyr"
+
+#: subprojects/extensions-app/js/extensionsWindow.js:118
+msgid "_Remove"
+msgstr "_Aýyr"
+
+#: subprojects/extensions-app/js/extensionsWindow.js:158
+msgid "translator-credits"
+msgstr "AIOS terjime topary"
+
+#: subprojects/extensions-app/js/extensionsWindow.js:203
+#, javascript-format
+msgid "%d extension will be updated on next login."
+msgid_plural "%d extensions will be updated on next login."
+msgstr[0] "%d giňeltme indiki girişde täzeleniler."
+
+#: subprojects/extensions-app/data/ui/extension-row.ui:13
+msgid "Error Details"
+msgstr "Ýalňyşlygyň jikme-jiklikleri"
+
+#: subprojects/extensions-app/data/ui/extension-row.ui:51
+msgid "Updates Details"
+msgstr "Täzelenme jikme-jiklikleri"
+
+#: subprojects/extensions-app/data/ui/extension-row.ui:68
+msgid ""
+"A new version of this extension is ready and will be loaded on next login."
+msgstr "Bu giňeltmäniň täze wersiýasy taýýar we indiki girişde ýüklener."
+
+#: subprojects/extensions-app/data/ui/extension-row.ui:100
+msgid "Extension Details"
+msgstr "Giňeltme jikme-jiklikleri"
+
+#: subprojects/extensions-app/data/ui/extension-row.ui:188
+msgid "_Website"
+msgstr "_Web sahypa"
+
+#: subprojects/extensions-app/data/ui/extension-row.ui:215
+msgid "_Settings"
+msgstr "_Sazlamalar"
+
+#: subprojects/extensions-app/data/ui/extension-row.ui:242
+msgid "_Remove…"
+msgstr "_Aýyr…"
+
+#: subprojects/extensions-app/data/ui/extensions-window.ui:6
+msgid "Keyboard Shortcuts"
+msgstr "Klawiatura gysga ýollary"
+
+#: subprojects/extensions-app/data/ui/extensions-window.ui:10
+msgid "About Extensions"
+msgstr "Giňeltmeler hakynda"
+
+#: subprojects/extensions-app/data/ui/extensions-window.ui:64
+msgid "Main Menu"
+msgstr "Esasy menýu"
+
+#: subprojects/extensions-app/data/ui/extensions-window.ui:106
+msgid "Search extensions"
+msgstr "Giňeltmeleri gözle"
+
+#: subprojects/extensions-app/data/ui/extensions-window.ui:134
+msgid "_Extensions"
+msgstr "_Giňeltmeler"
+
+#: subprojects/extensions-app/data/ui/extensions-window.ui:139
+msgid "More Information"
+msgstr "Has köp maglumat"
+
+#: subprojects/extensions-app/data/ui/extensions-window.ui:151
+msgid ""
+"Extensions can cause performance and stability issues. It is recommended to "
+"disable all extensions if you experience problems with your system."
+msgstr ""
+"Giňeltmeler öndürijilik we durnuklylyk meselelerine sebäp bolup biler. "
+"Ulgamda mesele ýüze çyksa, ähli giňeltmeleri öçürmek maslahat berilýär."
+
+#: subprojects/extensions-app/data/ui/extensions-window.ui:178
+msgid "User Extensions"
+msgstr "Ulanyjy giňeltmeleri"
+
+#: subprojects/extensions-app/data/ui/extensions-window.ui:198
+msgid "System Extensions"
+msgstr "Ulgam giňeltmeleri"
+
+#: subprojects/extensions-app/data/ui/extensions-window.ui:233
+msgid "Search Results"
+msgstr "Gözleg netijeleri"
+
+#: subprojects/extensions-app/data/ui/extensions-window.ui:252
+msgid "No Results Found"
+msgstr "Netije tapylmady"
+
+#: subprojects/extensions-app/data/ui/extensions-window.ui:253
+msgid "Try a different search"
+msgstr "Başga gözleg synanyşyň"
+
+#: subprojects/extensions-app/data/ui/extensions-window.ui:264
+msgid "No Installed Extensions"
+msgstr "Gurnalan giňeltme ýok"
+
+#: subprojects/extensions-app/data/ui/extensions-window.ui:265
+msgid ""
+"To find and add extensions, visit <a "
+"href=\"https://extensions.gnome.org\">extensions.gnome.org</a>."
+msgstr ""
+"Giňeltmeleri tapmak we goşmak üçin <a "
+"href=\"https://extensions.gnome.org\">extensions.gnome.org</a> sahypasyna "
+"giriň."
+
+#: subprojects/extensions-app/data/ui/extensions-window.ui:276
+msgid ""
+"We’re very sorry, but it was not possible to get the list of installed "
+"extensions. Make sure you are logged into GNOME and try again."
+msgstr ""
+"Bagyşlaň, gurnalan giňeltmeleriň sanawyny alyp bolmady. GNOME-a "
+"girendigiňize göz ýetiriň we gaýtadan synanyşyň."
+
+#: subprojects/extensions-app/data/ui/help-overlay.ui:9
+msgctxt "shortcut window"
+msgid "General"
+msgstr "Umumy"
+
+#: subprojects/extensions-app/data/ui/help-overlay.ui:12
+msgctxt "shortcut window"
+msgid "Open Menu"
+msgstr "Menýuny aç"
+
+#: subprojects/extensions-app/data/ui/help-overlay.ui:18
+msgctxt "shortcut window"
+msgid "Toggle Search"
+msgstr "Gözlegi aç-ýap"
+
+#: subprojects/extensions-app/data/ui/help-overlay.ui:24
+msgctxt "shortcut window"
+msgid "Show Shortcuts"
+msgstr "Gysga ýollary görkez"
+
+#: subprojects/extensions-app/data/ui/help-overlay.ui:30
+msgctxt "shortcut window"
+msgid "Quit"
+msgstr "Çyk"
+
+#: subprojects/extensions-tool/src/command-create.c:284
+#, c-format
+msgid "The new extension was successfully created in %s.\n"
+msgstr "Täze giňeltme %s-de üstünlikli döredildi.\n"
+
+#: subprojects/extensions-tool/src/command-create.c:376
+#, c-format
+msgid ""
+"Name should be a very short (ideally descriptive) string.\n"
+"Examples are: %s"
+msgstr ""
+"Ady örän gysga (gowusy düşündirijli) setir bolmaly.\n"
+"Mysallar: %s"
+
+#: subprojects/extensions-tool/src/command-create.c:382
+#: subprojects/extensions-tool/src/main.c:243
+msgid "Name"
+msgstr "Ady"
+
+#: subprojects/extensions-tool/src/command-create.c:396
+#, c-format
+msgid ""
+"Description is a single-sentence explanation of what your extension does.\n"
+"Examples are: %s"
+msgstr ""
+"Düşündiriş giňeltmäňiziň näme edýändigini bir sözlem bilen düşündirýär.\n"
+"Mysallar: %s"
+
+#: subprojects/extensions-tool/src/command-create.c:402
+#: subprojects/extensions-tool/src/main.c:246
+msgid "Description"
+msgstr "Düşündiriş"
+
+#: subprojects/extensions-tool/src/command-create.c:416
+msgid ""
+"UUID is a globally-unique identifier for your extension.\n"
+"This should be in the format of an email address (clicktofocus@janedoe.example.com)\n"
+msgstr ""
+"UUID giňeltmäňiz üçin bütin dünýäde gaýtalanmaýan identifikatordyr.\n"
+"Ol e-poçta salgysy görnüşinde bolmaly (clicktofocus@janedoe.example.com)\n"
+
+#: subprojects/extensions-tool/src/command-create.c:443
+msgid "Choose one of the available templates:\n"
+msgstr "Elýeterli şablonlaryň birini saýlaň:\n"
+
+#: subprojects/extensions-tool/src/command-create.c:457
+msgid "Template"
+msgstr "Şablon"
+
+#: subprojects/extensions-tool/src/command-create.c:515
+msgid "The unique identifier of the new extension"
+msgstr "Täze giňeltmäniň gaýtalanmaýan identifikatory"
+
+#: subprojects/extensions-tool/src/command-create.c:518
+msgid "NAME"
+msgstr "NAME"
+
+#: subprojects/extensions-tool/src/command-create.c:519
+msgid "The user-visible name of the new extension"
+msgstr "Täze giňeltmäniň ulanyja görünýän ady"
+
+#: subprojects/extensions-tool/src/command-create.c:521
+msgid "DESCRIPTION"
+msgstr "DESCRIPTION"
+
+#: subprojects/extensions-tool/src/command-create.c:523
+msgid "A short description of what the extension does"
+msgstr "Giňeltmäniň näme edýändiginiň gysga düşündirişi"
+
+#: subprojects/extensions-tool/src/command-create.c:525
+#: subprojects/extensions-tool/src/command-pack.c:455
+msgid "DOMAIN"
+msgstr "DOMAIN"
+
+#: subprojects/extensions-tool/src/command-create.c:527
+msgid "The gettext domain used by the extension"
+msgstr "Giňeltmäniň ulanýan gettext domeni"
+
+#: subprojects/extensions-tool/src/command-create.c:529
+#: subprojects/extensions-tool/src/command-pack.c:448
+msgid "SCHEMA"
+msgstr "SCHEMA"
+
+#: subprojects/extensions-tool/src/command-create.c:531
+msgid "The GSettings schema used by the extension"
+msgstr "Giňeltmäniň ulanýan GSettings shemasy"
+
+#: subprojects/extensions-tool/src/command-create.c:534
+msgid "TEMPLATE"
+msgstr "TEMPLATE"
+
+#: subprojects/extensions-tool/src/command-create.c:535
+msgid "The template to use for the new extension"
+msgstr "Täze giňeltme üçin ulanyljak şablon"
+
+#: subprojects/extensions-tool/src/command-create.c:538
+msgid "Include prefs.js template"
+msgstr "prefs.js şablonyny goş"
+
+#: subprojects/extensions-tool/src/command-create.c:544
+msgid "Enter extension information interactively"
+msgstr "Giňeltme maglumatlaryny yzygiderli soraglar bilen giriz"
+
+#: subprojects/extensions-tool/src/command-create.c:552
+msgid "Create a new extension"
+msgstr "Täze giňeltme döret"
+
+#: subprojects/extensions-tool/src/command-create.c:570
+#: subprojects/extensions-tool/src/command-list.c:190
+msgid "Unknown arguments"
+msgstr "Näbelli argumentler"
+
+#: subprojects/extensions-tool/src/command-create.c:595
+msgid "UUID, name and description are required"
+msgstr "UUID, at we düşündiriş gerek"
+
+#: subprojects/extensions-tool/src/command-disable.c:62
+#: subprojects/extensions-tool/src/command-enable.c:62
+#, c-format
+msgid "Extension “%s” does not exist\n"
+msgstr "“%s” giňeltmesi ýok\n"
+
+#: subprojects/extensions-tool/src/command-disable.c:98
+msgid "Disable an extension"
+msgstr "Giňeltmäni öçür"
+
+#: subprojects/extensions-tool/src/command-disable.c:116
+#: subprojects/extensions-tool/src/command-enable.c:116
+#: subprojects/extensions-tool/src/command-info.c:103
+#: subprojects/extensions-tool/src/command-prefs.c:105
+#: subprojects/extensions-tool/src/command-reset.c:76
+#: subprojects/extensions-tool/src/command-uninstall.c:104
+msgid "No UUID given"
+msgstr "UUID berilmedi"
+
+#: subprojects/extensions-tool/src/command-disable.c:121
+#: subprojects/extensions-tool/src/command-enable.c:121
+#: subprojects/extensions-tool/src/command-info.c:108
+#: subprojects/extensions-tool/src/command-prefs.c:110
+#: subprojects/extensions-tool/src/command-reset.c:81
+#: subprojects/extensions-tool/src/command-uninstall.c:109
+msgid "More than one UUID given"
+msgstr "Birden köp UUID berildi"
+
+#: subprojects/extensions-tool/src/command-enable.c:98
+msgid "Enable an extension"
+msgstr "Giňeltmäni aç"
+
+#: subprojects/extensions-tool/src/command-info.c:50
+#: subprojects/extensions-tool/src/command-list.c:66
+#: subprojects/extensions-tool/src/main.c:150
+msgid "Failed to connect to GNOME Shell\n"
+msgstr "GNOME Shell bilen birigip bolmady\n"
+
+#: subprojects/extensions-tool/src/command-info.c:59
+#: subprojects/extensions-tool/src/main.c:159
+#, c-format
+msgid "Extension “%s” doesn't exist\n"
+msgstr "“%s” giňeltmesi ýok\n"
+
+#: subprojects/extensions-tool/src/command-info.c:85
+msgid "Show extensions info"
+msgstr "Giňeltmeler barada maglumat görkez"
+
+#: subprojects/extensions-tool/src/command-install.c:190
+msgid "Overwrite an existing extension"
+msgstr "Bar bolan giňeltmäniň üstünden ýaz"
+
+#: subprojects/extensions-tool/src/command-install.c:192
+msgid "EXTENSION_BUNDLE"
+msgstr "EXTENSION_BUNDLE"
+
+#: subprojects/extensions-tool/src/command-install.c:201
+msgid "Install an extension bundle"
+msgstr "Giňeltme toplumyny gurna"
+
+#: subprojects/extensions-tool/src/command-install.c:219
+msgid "No extension bundle specified"
+msgstr "Giňeltme toplumy görkezilmedi"
+
+#: subprojects/extensions-tool/src/command-install.c:225
+msgid "More than one extension bundle specified"
+msgstr "Birden köp giňeltme toplumy görkezildi"
+
+#: subprojects/extensions-tool/src/command-list.c:140
+msgid "Show user-installed extensions"
+msgstr "Ulanyjy gurnan giňeltmeleri görkez"
+
+#: subprojects/extensions-tool/src/command-list.c:143
+msgid "Show system-installed extensions"
+msgstr "Ulgamda gurnalan giňeltmeleri görkez"
+
+#: subprojects/extensions-tool/src/command-list.c:146
+msgid "Show enabled extensions"
+msgstr "Açyk giňeltmeleri görkez"
+
+#: subprojects/extensions-tool/src/command-list.c:149
+msgid "Show disabled extensions"
+msgstr "Öçük giňeltmeleri görkez"
+
+#: subprojects/extensions-tool/src/command-list.c:152
+msgid "Show extensions in active state"
+msgstr "Işjeň ýagdaýdaky giňeltmeleri görkez"
+
+#: subprojects/extensions-tool/src/command-list.c:155
+msgid "Show extensions in inactive state"
+msgstr "Işjeň däl ýagdaýdaky giňeltmeleri görkez"
+
+#: subprojects/extensions-tool/src/command-list.c:158
+msgid "Show extensions with preferences"
+msgstr "Sazlamalary bolan giňeltmeleri görkez"
+
+#: subprojects/extensions-tool/src/command-list.c:161
+msgid "Show extensions with updates"
+msgstr "Täzelenmesi bolan giňeltmeleri görkez"
+
+#: subprojects/extensions-tool/src/command-list.c:164
+msgid "Print extension details"
+msgstr "Giňeltme jikme-jikliklerini çap et"
+
+#: subprojects/extensions-tool/src/command-list.c:172
+msgid "List installed extensions"
+msgstr "Gurnalan giňeltmeleri sana"
+
+#: subprojects/extensions-tool/src/command-pack.c:444
+msgid "FILE"
+msgstr "FILE"
+
+#: subprojects/extensions-tool/src/command-pack.c:445
+msgid "Additional source to include in the bundle"
+msgstr "Topluma goşmak üçin goşmaça çeşme"
+
+#: subprojects/extensions-tool/src/command-pack.c:449
+msgid "A GSettings schema that should be included"
+msgstr "Goşulmaly GSettings shemasy"
+
+#: subprojects/extensions-tool/src/command-pack.c:451
+#: subprojects/extensions-tool/src/command-pack.c:462
+msgid "DIRECTORY"
+msgstr "DIRECTORY"
+
+#: subprojects/extensions-tool/src/command-pack.c:453
+msgid "The directory where translations are found"
+msgstr "Terjimeleriň ýerleşýän bukjasy"
+
+#: subprojects/extensions-tool/src/command-pack.c:457
+msgid "The gettext domain to use for translations"
+msgstr "Terjimeler üçin ulanyljak gettext domeni"
+
+#: subprojects/extensions-tool/src/command-pack.c:460
+msgid "Overwrite an existing pack"
+msgstr "Bar bolan bukjanyň üstünden ýaz"
+
+#: subprojects/extensions-tool/src/command-pack.c:464
+msgid "The directory where the pack should be created"
+msgstr "Bukjanyň dörediljek ýeri"
+
+#: subprojects/extensions-tool/src/command-pack.c:466
+msgid "SOURCE_DIRECTORY"
+msgstr "SOURCE_DIRECTORY"
+
+#: subprojects/extensions-tool/src/command-pack.c:475
+msgid "Create an extension bundle"
+msgstr "Giňeltme toplumyny döret"
+
+#: subprojects/extensions-tool/src/command-pack.c:495
+msgid "More than one source directory specified"
+msgstr "Birden köp çeşme bukjasy görkezildi"
+
+#: subprojects/extensions-tool/src/command-prefs.c:47
+#, c-format
+msgid "Extension “%s” doesn't have preferences\n"
+msgstr "“%s” giňeltmesiniň sazlamalary ýok\n"
+
+#: subprojects/extensions-tool/src/command-prefs.c:62
+#, c-format
+msgid "Failed to open prefs for extension “%s”: %s\n"
+msgstr "“%s” giňeltmesiniň sazlamalaryny açyp bolmady: %s\n"
+
+#: subprojects/extensions-tool/src/command-prefs.c:87
+msgid "Opens extension preferences"
+msgstr "Giňeltme sazlamalaryny açýar"
+
+#: subprojects/extensions-tool/src/command-reset.c:58
+msgid "Reset an extension"
+msgstr "Giňeltmäni başlangyç ýagdaýa getir"
+
+#: subprojects/extensions-tool/src/command-uninstall.c:49
+msgid "Cannot uninstall system extensions\n"
+msgstr "Ulgam giňeltmelerini aýyryp bolmaýar\n"
+
+#: subprojects/extensions-tool/src/command-uninstall.c:64
+#, c-format
+msgid "Failed to uninstall “%s”\n"
+msgstr "“%s” aýrylmady\n"
+
+#: subprojects/extensions-tool/src/command-uninstall.c:86
+msgid "Uninstall an extension"
+msgstr "Giňeltmäni aýyr"
+
+#: subprojects/extensions-tool/src/main.c:76
+msgid "Do not print error messages"
+msgstr "Ýalňyşlyk habarlaryny çap etme"
+
+#: subprojects/extensions-tool/src/main.c:249
+msgid "Path"
+msgstr "Ýol"
+
+#: subprojects/extensions-tool/src/main.c:252
+msgid "URL"
+msgstr "URL"
+
+#: subprojects/extensions-tool/src/main.c:255
+msgid "Original author"
+msgstr "Asyl awtory"
+
+#: subprojects/extensions-tool/src/main.c:261
+#: subprojects/extensions-tool/src/main.c:263
+#: subprojects/extensions-tool/src/main.c:265
+msgid "Version"
+msgstr "Wersiýa"
+
+#: subprojects/extensions-tool/src/main.c:268
+msgid "Enabled"
+msgstr "Açyk"
+
+#: subprojects/extensions-tool/src/main.c:268
+msgid "Yes"
+msgstr "Hawa"
+
+#: subprojects/extensions-tool/src/main.c:268
+msgid "No"
+msgstr "Ýok"
+
+#: subprojects/extensions-tool/src/main.c:271
+msgid "State"
+msgstr "Ýagdaý"
+
+#: subprojects/extensions-tool/src/main.c:309
+msgid "“version” takes no arguments"
+msgstr "“version” argument kabul etmeýär"
+
+#: subprojects/extensions-tool/src/main.c:311
+#: subprojects/extensions-tool/src/main.c:331
+msgid "Usage:"
+msgstr "Ulanylyşy:"
+
+#: subprojects/extensions-tool/src/main.c:314
+msgid "Print version information and exit."
+msgstr "Wersiýa maglumatyny çap et we çyk."
+
+#: subprojects/extensions-tool/src/main.c:329
+#: subprojects/extensions-tool/src/main.c:332
+msgid "COMMAND"
+msgstr "COMMAND"
+
+#: subprojects/extensions-tool/src/main.c:332
+msgid "[ARGS…]"
+msgstr "[ARGUMENTLER…]"
+
+#: subprojects/extensions-tool/src/main.c:334
+msgid "Commands:"
+msgstr "Buýruklar:"
+
+#: subprojects/extensions-tool/src/main.c:335
+msgid "Print help"
+msgstr "Kömegi çap et"
+
+#: subprojects/extensions-tool/src/main.c:337
+msgid "Enable extension"
+msgstr "Giňeltmäni aç"
+
+#: subprojects/extensions-tool/src/main.c:338
+msgid "Disable extension"
+msgstr "Giňeltmäni öçür"
+
+#: subprojects/extensions-tool/src/main.c:339
+msgid "Reset extension"
+msgstr "Giňeltmäni başlangyç ýagdaýa getir"
+
+#: subprojects/extensions-tool/src/main.c:340
+msgid "Uninstall extension"
+msgstr "Giňeltmäni aýyr"
+
+#: subprojects/extensions-tool/src/main.c:341
+msgid "List extensions"
+msgstr "Giňeltmeleri sana"
+
+#: subprojects/extensions-tool/src/main.c:342
+#: subprojects/extensions-tool/src/main.c:343
+msgid "Show extension info"
+msgstr "Giňeltme maglumatyny görkez"
+
+#: subprojects/extensions-tool/src/main.c:344
+msgid "Open extension preferences"
+msgstr "Giňeltme sazlamalaryny aç"
+
+#: subprojects/extensions-tool/src/main.c:345
+msgid "Create extension"
+msgstr "Giňeltme döret"
+
+#: subprojects/extensions-tool/src/main.c:346
+msgid "Package extension"
+msgstr "Giňeltmäni toplumla"
+
+#: subprojects/extensions-tool/src/main.c:347
+msgid "Install extension bundle"
+msgstr "Giňeltme toplumyny gurna"
+
+#: subprojects/extensions-tool/src/main.c:349
+#, c-format
+msgid "Use “%s” to get detailed help.\n"
+msgstr "Jikme-jik kömek üçin “%s” ulanyň.\n"
+
+#: subprojects/extensions-tool/src/templates/00-plain.desktop.in:4
+msgid "Plain"
+msgstr "Ýönekeý"
+
+#: subprojects/extensions-tool/src/templates/00-plain.desktop.in:5
+msgid "An empty extension"
+msgstr "Boş giňeltme"
+
+#: subprojects/extensions-tool/src/templates/indicator.desktop.in:4
+msgid "Indicator"
+msgstr "Görkeziji"
+
+#: subprojects/extensions-tool/src/templates/indicator.desktop.in:5
+msgid "Add an icon to the top bar"
+msgstr "Ýokarky panele nyşan goş"
+
+#: subprojects/extensions-tool/src/templates/quick-settings.desktop.in:4
+msgid "Quick Settings Item"
+msgstr "Çalt sazlamalar elementi"
+
+#: subprojects/extensions-tool/src/templates/quick-settings.desktop.in:5
+msgid "Add an item to quick settings"
+msgstr "Çalt sazlamalara element goş"
+
+#: subprojects/gvc/gvc-mixer-control.c:1872
+msgid "Disabled"
+msgstr "Öçük"
+
+#: subprojects/gvc/gvc-mixer-control.c:1879
+#, c-format
+msgid "%u Output"
+msgid_plural "%u Outputs"
+msgstr[0] "%u çykyş"
+
+#: subprojects/gvc/gvc-mixer-control.c:1889
+#, c-format
+msgid "%u Input"
+msgid_plural "%u Inputs"
+msgstr[0] "%u giriş"
+
+#: subprojects/gvc/gvc-mixer-control.c:2872
+msgid "System Sounds"
+msgstr "Ulgam sesleri"

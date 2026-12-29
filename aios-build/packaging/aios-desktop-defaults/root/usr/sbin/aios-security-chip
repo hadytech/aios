@@ -1,0 +1,43 @@
+#!/bin/sh
+# AIOS: unlock the encrypted disk with the computer's security chip (TPM 2.0) and a PIN.
+# The chip releases the key only when Secure Boot is on and the boot chain is unchanged
+# (PCR 7), and only after the PIN. A recovery key is made first; the passphrase keeps working.
+#   aios-security-chip          set up (asks the disk passphrase, then a new PIN)
+#   aios-security-chip --remove stop using the chip; only the passphrase and recovery key unlock
+set -u
+. gettext.sh
+export TEXTDOMAIN=aios TEXTDOMAINDIR=/usr/share/locale
+say() { printf '%s\n' "$1"; }
+pause() { printf '\n%s' "$(gettext 'Press Enter to close.')"; read -r _; }
+[ "$(id -u)" -eq 0 ] || exec pkexec "$0" "$@"
+
+dev=$(awk '!/^#/ && NF>=2 {print $2; exit}' /etc/crypttab 2>/dev/null)
+case "$dev" in UUID=*) dev="/dev/disk/by-uuid/${dev#UUID=}";; esac
+if [ -z "$dev" ] || ! cryptsetup isLuks "$dev" 2>/dev/null; then
+    say "$(gettext 'This computer has no encrypted disk.')"; pause; exit 1
+fi
+if [ "${1:-}" = "--remove" ]; then
+    systemd-cryptenroll --wipe-slot=tpm2 "$dev" && say "$(gettext 'The security chip no longer unlocks the disk.')"
+    pause; exit 0
+fi
+if ! systemd-cryptenroll --tpm2-device=list 2>/dev/null | grep -q /dev/; then
+    say "$(gettext 'No security chip (TPM 2.0) was found. Turn it on in the firmware settings, or keep using the passphrase.')"
+    pause; exit 1
+fi
+if ! mokutil --sb-state 2>/dev/null | grep -qi enabled; then
+    say "$(gettext 'Secure Boot is off. Turn it on in the firmware settings first, so the chip can check the boot chain.')"
+    pause; exit 1
+fi
+say "$(gettext 'Step 1 of 2: a recovery key. Write it down and keep it away from the computer. It unlocks the disk if the chip or the PIN fails.')"
+say ""
+systemd-cryptenroll --recovery-key "$dev" || { pause; exit 1; }
+say ""
+say "$(gettext 'Step 2 of 2: enter the disk passphrase, then choose a PIN of at least 6 characters.')"
+if systemd-cryptenroll --wipe-slot=tpm2 --tpm2-device=auto --tpm2-pcrs=7 --tpm2-with-pin=yes "$dev"; then
+    dracut --regenerate-all --force >/dev/null 2>&1 || true
+    say ""
+    say "$(gettext 'Done. From the next start, type your PIN to unlock the disk.')"
+else
+    say "$(gettext 'The security chip was not set up. The passphrase still unlocks the disk.')"
+fi
+pause

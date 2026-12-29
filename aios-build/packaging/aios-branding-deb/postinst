@@ -1,0 +1,19 @@
+#!/bin/sh
+set -e
+if [ "$1" = "triggered" ]; then
+  /usr/libexec/aios/make-os-release || true
+  exit 0
+fi
+if [ "$1" = "configure" ]; then
+  /usr/libexec/aios/make-os-release || true
+  [ -e /etc/issue.net ] || echo "AIOS 1" > /etc/issue.net
+  fc-cache -f >/dev/null 2>&1 || true
+  glib-compile-schemas /usr/share/glib-2.0/schemas >/dev/null 2>&1 || true
+  dconf update >/dev/null 2>&1 || true
+  if command -v plymouth-set-default-theme >/dev/null; then plymouth-set-default-theme aios || true; fi
+  # the boot screen lives in the initramfs: dracut on installed AIOS, initramfs-tools on the live USB
+  if command -v dracut >/dev/null && ls /boot/vmlinuz-* >/dev/null 2>&1; then dracut --regenerate-all --force >/dev/null 2>&1 || true
+  elif command -v update-initramfs >/dev/null && ls /boot/vmlinuz-* >/dev/null 2>&1; then update-initramfs -u -k all >/dev/null 2>&1 || true; fi
+  if command -v update-grub >/dev/null && [ -e /boot/grub/grub.cfg ]; then update-grub >/dev/null 2>&1 || true; fi
+fi
+exit 0

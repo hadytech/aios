@@ -1,0 +1,4 @@
+#!/bin/sh
+# Which programs gained text in a Debian update that AIOS has not translated yet.
+f=/var/lib/aios/l10n-missing.tsv
+[ -s "$f" ] && column -t -s "$(printf '\t')" "$f" || echo "-"

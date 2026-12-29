@@ -1,0 +1,450 @@
+# Turkmen translation for gnome-bluetooth, made for AIOS.
+# This file is distributed under the same license as the gnome-bluetooth package.
+# Draft: machine-assisted by Claude, needs review by native speakers.
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-bluetooth\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-bluetooth/issues\n"
+"POT-Creation-Date: 2025-12-14 16:04+0000\n"
+"PO-Revision-Date: 2026-12-29 09:59+0000\n"
+"Last-Translator: AIOS translation team\n"
+"Language-Team: AIOS Türkmen dili\n"
+"Language: tk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: AIOS build_po.py\n"
+
+#: lib/bluetooth-pairing-dialog.c:87 lib/bluetooth-pairing-dialog.c:94
+#: lib/bluetooth-pairing-dialog.c:108
+msgid "Confirm Bluetooth PIN"
+msgstr "Bluetooth PIN kodyny tassykla"
+
+#: lib/bluetooth-pairing-dialog.c:88
+#, c-format
+msgid "Please confirm the PIN that was entered on “%s”."
+msgstr "“%s”-da girizilen PIN kody tassyklaň."
+
+#: lib/bluetooth-pairing-dialog.c:92 lib/bluetooth-pairing-dialog.c:105
+#: lib/bluetooth-pairing-dialog.c:153
+msgid "C_onfirm"
+msgstr "_Tassykla"
+
+#: lib/bluetooth-pairing-dialog.c:95
+#, c-format
+msgid ""
+"Confirm the Bluetooth PIN for “%s”. This can usually be found in the "
+"device’s manual."
+msgstr ""
+"“%s” üçin Bluetooth PIN kodyny tassyklaň. Ol adatça enjamyň gollanmasynda "
+"bolýar."
+
+#: lib/bluetooth-pairing-dialog.c:101
+#, c-format
+msgid "Pairing “%s”"
+msgstr "“%s” jübütlenýär"
+
+#: lib/bluetooth-pairing-dialog.c:109
+#, c-format
+msgid ""
+"Please confirm that the following PIN matches the one displayed on “%s”."
+msgstr ""
+"Aşakdaky PIN kodyň “%s”-da görkezilen bilen gabat gelýändigini tassyklaň."
+
+#: lib/bluetooth-pairing-dialog.c:114
+msgid "Bluetooth Pairing Request"
+msgstr "Bluetooth jübütleme haýyşy"
+
+#: lib/bluetooth-pairing-dialog.c:115
+#, c-format
+msgid "“%s” wants to pair with this device. Do you want to allow pairing?"
+msgstr ""
+"“%s” bu enjam bilen jübütlenmek isleýär. Jübütlemä rugsat berýärsiňizmi?"
+
+#: lib/bluetooth-pairing-dialog.c:120
+msgid "Confirm Bluetooth Connection"
+msgstr "Bluetooth birikmesini tassykla"
+
+#: lib/bluetooth-pairing-dialog.c:121
+#, c-format
+msgid "“%s” wants to connect with this device. Do you want to allow it?"
+msgstr "“%s” bu enjam bilen birikmek isleýär. Rugsat berýärsiňizmi?"
+
+#: lib/bluetooth-pairing-dialog.c:129
+#, c-format
+msgid "Please enter the following PIN on “%s”."
+msgstr "“%s”-da aşakdaky PIN kody giriziň."
+
+#: lib/bluetooth-pairing-dialog.c:132
+#, c-format
+msgid ""
+"Please enter the following PIN on “%s”. Then press “Return” on the keyboard."
+msgstr ""
+"“%s”-da aşakdaky PIN kody giriziň. Soňra klawiaturada “Enter” düwmesine "
+"basyň."
+
+#: lib/bluetooth-pairing-dialog.c:137
+msgid ""
+"Please move the joystick of your iCade in the following directions. Then "
+"press any of the white buttons."
+msgstr ""
+"iCade joýstigiňizi aşakdaky ugurlara süýşüriň. Soňra ak düwmeleriň islendik "
+"birine basyň."
+
+#: lib/bluetooth-pairing-dialog.c:145
+msgid "_Allow"
+msgstr "_Rugsat ber"
+
+#: lib/bluetooth-pairing-dialog.c:148
+msgid "_Dismiss"
+msgstr "_Ýap"
+
+#: lib/bluetooth-pairing-dialog.c:156 lib/bluetooth-pairing-dialog.ui:15
+#: lib/bluetooth-settings-widget.c:1311 sendto/main.c:447 sendto/main.c:699
+msgid "_Cancel"
+msgstr "_Ýatyr"
+
+#: lib/bluetooth-pairing-dialog.ui:23
+msgid "_Accept"
+msgstr "_Kabul et"
+
+#: lib/bluetooth-settings-row.c:78 lib/bluetooth-settings-row.ui:12
+msgid "Not Set Up"
+msgstr "Sazlanmadyk"
+
+#: lib/bluetooth-settings-row.c:80
+msgid "Connected"
+msgstr "Birikdirilen"
+
+#: lib/bluetooth-settings-row.c:82
+msgid "Disconnected"
+msgstr "Aýrylan"
+
+#: lib/bluetooth-settings-widget.c:1141 lib/settings.ui:71
+msgid "Yes"
+msgstr "Hawa"
+
+#: lib/bluetooth-settings-widget.c:1141
+msgid "No"
+msgstr "Ýok"
+
+#. translators: first %s is the name of the computer, for example:
+#. * Visible as “Bastien Nocera’s Computer” followed by the
+#. * location of the Downloads folder.
+#: lib/bluetooth-settings-widget.c:1233
+#, c-format
+msgid ""
+"Visible as “%s” and available for Bluetooth file transfers. Transferred "
+"files are placed in the <a href=\"%s\">Downloads</a> folder."
+msgstr ""
+"“%s” hökmünde görünýär we Bluetooth arkaly faýl geçirmek üçin elýeterli. "
+"Geçirilen faýllar <a href=\"%s\">Downloads</a> bukjasyna goýulýar."
+
+#: lib/bluetooth-settings-widget.c:1303
+msgid "Forget Device?"
+msgstr "Enjamy ýatdan çykarmalymy?"
+
+#: lib/bluetooth-settings-widget.c:1306
+#, c-format
+msgid ""
+"“%s” will be removed from your saved devices. You will have to set it up "
+"again to use it."
+msgstr ""
+"“%s” ýatda saklanan enjamlaryňyzdan aýrylar. Ony ulanmak üçin täzeden "
+"sazlamaly bolarsyňyz."
+
+#: lib/bluetooth-settings-widget.c:1312
+msgid "_Forget"
+msgstr "_Ýatdan çykar"
+
+#. Translators: %s is the name of the filename received
+#: lib/bluetooth-settings-obexpush.c:145
+#, c-format
+msgid "You received “%s” via Bluetooth"
+msgstr "Bluetooth arkaly “%s” aldyňyz"
+
+#: lib/bluetooth-settings-obexpush.c:147
+msgid "You received a file"
+msgstr "Faýl aldyňyz"
+
+#: lib/bluetooth-settings-obexpush.c:158
+msgid "Open File"
+msgstr "Faýly aç"
+
+#: lib/bluetooth-settings-obexpush.c:162
+msgid "Open Containing Folder"
+msgstr "Saklanan bukjasyny aç"
+
+#: lib/bluetooth-settings-obexpush.c:179
+msgid "File reception complete"
+msgstr "Faýl almak tamamlandy"
+
+#: lib/bluetooth-settings-obexpush.c:234
+#, c-format
+msgid "Bluetooth file transfer from %s"
+msgstr "%s-dan Bluetooth arkaly faýl geçirmek"
+
+#: lib/bluetooth-settings-obexpush.c:244
+msgid "Decline"
+msgstr "Ret et"
+
+#: lib/bluetooth-settings-obexpush.c:247
+msgid "Accept"
+msgstr "Kabul et"
+
+#: lib/bluetooth-utils.c:56
+msgid "Phone"
+msgstr "Telefon"
+
+#: lib/bluetooth-utils.c:58
+msgid "Modem"
+msgstr "Modem"
+
+#: lib/bluetooth-utils.c:60
+msgid "Computer"
+msgstr "Kompýuter"
+
+#: lib/bluetooth-utils.c:62
+msgid "Network"
+msgstr "Tor"
+
+#. translators: a hands-free headset, a combination of a single speaker with a
+#. microphone
+#: lib/bluetooth-utils.c:65
+msgid "Headset"
+msgstr "Garnitura"
+
+#: lib/bluetooth-utils.c:67
+msgid "Headphones"
+msgstr "Gulaklyklar"
+
+#: lib/bluetooth-utils.c:69
+msgid "Audio device"
+msgstr "Ses enjamy"
+
+#: lib/bluetooth-utils.c:71
+msgid "Keyboard"
+msgstr "Klawiatura"
+
+#: lib/bluetooth-utils.c:73
+msgid "Mouse"
+msgstr "Syçan"
+
+#: lib/bluetooth-utils.c:75
+msgid "Camera"
+msgstr "Kamera"
+
+#: lib/bluetooth-utils.c:77
+msgid "Printer"
+msgstr "Printer"
+
+#: lib/bluetooth-utils.c:79
+msgid "Joypad"
+msgstr "Joýpad"
+
+#: lib/bluetooth-utils.c:81
+msgid "Tablet"
+msgstr "Planşet"
+
+#: lib/bluetooth-utils.c:83
+msgid "Video device"
+msgstr "Wideo enjamy"
+
+#: lib/bluetooth-utils.c:85
+msgid "Remote control"
+msgstr "Uzakdan dolandyryjy"
+
+#: lib/bluetooth-utils.c:87
+msgid "Scanner"
+msgstr "Skaner"
+
+#: lib/bluetooth-utils.c:89
+msgid "Display"
+msgstr "Displeý"
+
+#: lib/bluetooth-utils.c:91
+msgid "Wearable"
+msgstr "Geýilýän enjam"
+
+#: lib/bluetooth-utils.c:93
+msgid "Toy"
+msgstr "Oýnawaç"
+
+#: lib/bluetooth-utils.c:95
+msgid "Speakers"
+msgstr "Dinamikler"
+
+#: lib/bluetooth-utils.c:97
+msgid "Unknown"
+msgstr "Näbelli"
+
+#: lib/settings.ui:49
+msgid "_Connection"
+msgstr "_Birikme"
+
+#: lib/settings.ui:70
+msgid "Paired"
+msgstr "Jübütlenen"
+
+#: lib/settings.ui:79
+msgid "Type"
+msgstr "Görnüşi"
+
+#: lib/settings.ui:87
+msgid "Address"
+msgstr "Salgy"
+
+#: lib/settings.ui:102
+msgid "_Mouse &amp; Touchpad Settings"
+msgstr "_Syçan we sensor panel sazlamalary"
+
+#: lib/settings.ui:109
+msgid "_Sound Settings"
+msgstr "_Ses sazlamalary"
+
+#: lib/settings.ui:116
+msgid "_Keyboard Settings"
+msgstr "_Klawiatura sazlamalary"
+
+#: lib/settings.ui:123
+msgid "Send _Files…"
+msgstr "_Faýllary iber…"
+
+#: lib/settings.ui:129
+msgid "_Forget Device…"
+msgstr "Enjamy _ýatdan çykar…"
+
+#: lib/settings.ui:146 lib/settings.ui:168
+msgid "Devices"
+msgstr "Enjamlar"
+
+#: lib/settings.ui:159
+msgid "Searching for devices…"
+msgstr "Enjamlar gözlenýär…"
+
+#: sendto/bluetooth-sendto.desktop.in:2
+msgid "Bluetooth Transfer"
+msgstr "Bluetooth geçirişi"
+
+#: sendto/bluetooth-sendto.desktop.in:3
+msgid "Send files via Bluetooth"
+msgstr "Faýllary Bluetooth arkaly iber"
+
+#: sendto/main.c:118
+msgid "An unknown error occurred"
+msgstr "Näbelli ýalňyşlyk ýüze çykdy"
+
+#: sendto/main.c:131
+msgid ""
+"Make sure that the remote device is switched on and that it accepts "
+"Bluetooth connections"
+msgstr ""
+"Uzakdaky enjamyň açykdygyna we Bluetooth birikmelerini kabul edýändigine göz"
+" ýetiriň"
+
+#: sendto/main.c:364
+#, c-format
+msgid "%'d second"
+msgid_plural "%'d seconds"
+msgstr[0] "%'d sekunt"
+
+#: sendto/main.c:369 sendto/main.c:382
+#, c-format
+msgid "%'d minute"
+msgid_plural "%'d minutes"
+msgstr[0] "%'d minut"
+
+#: sendto/main.c:380
+#, c-format
+msgid "%'d hour"
+msgid_plural "%'d hours"
+msgstr[0] "%'d sagat"
+
+#: sendto/main.c:390
+#, c-format
+msgid "approximately %'d hour"
+msgid_plural "approximately %'d hours"
+msgstr[0] "takmynan %'d sagat"
+
+#: sendto/main.c:403 sendto/main.c:503
+msgid "Connecting…"
+msgstr "Birikdirilýär…"
+
+#: sendto/main.c:444
+msgid "Bluetooth File Transfer"
+msgstr "Bluetooth faýl geçirişi"
+
+#: sendto/main.c:448
+msgid "_Retry"
+msgstr "_Gaýtadan synan"
+
+#: sendto/main.c:469
+msgid "From:"
+msgstr "Kimden:"
+
+#: sendto/main.c:485
+msgid "To:"
+msgstr "Kime:"
+
+#: sendto/main.c:567
+#, c-format
+msgid "Sending %s"
+msgstr "%s iberilýär"
+
+#: sendto/main.c:574 sendto/main.c:623
+#, c-format
+msgid "Sending file %d of %d"
+msgstr "%2$d faýldan %1$d-nji faýl iberilýär"
+
+#: sendto/main.c:619
+#, c-format
+msgid "%d kB/s"
+msgstr "%d kB/s"
+
+#: sendto/main.c:621
+#, c-format
+msgid "%d B/s"
+msgstr "%d B/s"
+
+#: sendto/main.c:652
+#, c-format
+msgid "%u transfer complete"
+msgid_plural "%u transfers complete"
+msgstr[0] "%u geçiriş tamamlandy"
+
+#: sendto/main.c:659
+msgid "_Close"
+msgstr "_Ýap"
+
+#: sendto/main.c:669
+msgid "There was an error"
+msgstr "Ýalňyşlyk ýüze çykdy"
+
+#: sendto/main.c:693
+msgid "Choose files to send"
+msgstr "Iberiljek faýllary saýlaň"
+
+#: sendto/main.c:700
+msgid "Select"
+msgstr "Saýla"
+
+#: sendto/main.c:736
+msgid "Remote device to use (required)"
+msgstr "Ulanyljak uzakdaky enjam (hökmany)"
+
+#: sendto/main.c:736
+msgid "ADDRESS"
+msgstr "ADDRESS"
+
+#: sendto/main.c:738
+msgid "Remote device’s name, used as a label in the UI"
+msgstr "Uzakdaky enjamyň ady, interfeýsde bellik hökmünde ulanylýar"
+
+#: sendto/main.c:738
+msgid "NAME"
+msgstr "NAME"
+
+#: sendto/main.c:779
+msgid "The “--device” option is required, device selection is not supported."
+msgstr "“--device” opsiýasy hökmany, enjam saýlamak goldanmaýar."

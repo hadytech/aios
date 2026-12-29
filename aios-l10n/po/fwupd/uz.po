@@ -1,0 +1,4968 @@
+# Uzbek translation (new Latin alphabet) for fwupd, made for AIOS from the upstream template.
+msgid ""
+msgstr ""
+"Project-Id-Version: fwupd\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-17 17:10+0000\n"
+"PO-Revision-Date: 2026-12-11 16:51+0000\n"
+"Last-Translator: AIOS translation team\n"
+"Language-Team: Uzbek (AIOS)\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Weblate 2026.12.2.dev0\n"
+
+msgid "Linux Vendor Firmware Service (stable firmware)"
+msgstr "Linux Vendor Firmware Service (barqaror proşivka)"
+
+#. TRANSLATORS: do not translate the variables marked using $
+msgid ""
+"The LVFS is a free service that operates as an independent legal entity and "
+"has no connection with $OS_RELEASE:NAME$. Your distributor may not have "
+"verified any of the firmware updates for compatibility with your system or "
+"connected devices. All firmware is provided only by the original equipment "
+"manufacturer."
+msgstr ""
+"LVFS mustaqil yuridik şaxs sifatida işlaydigan bepul xizmat bölib, "
+"$OS_RELEASE:NAME$ bilan heç qanday aloqasi yöq. Distributoringiz proşivka "
+"yangilanişlarining tizimingiz yoki ulangan qurilmalar bilan mosligini "
+"tekşirmagan bölişi mumkin. Barça proşivkalar faqat asl uskuna işlab "
+"çiqaruvçisi tomonidan taqdim etiladi."
+
+msgid ""
+"Enabling this functionality is done at your own risk, which means you have "
+"to contact your original equipment manufacturer regarding any problems "
+"caused by these updates. Only problems with the update process itself should"
+" be filed at $OS_RELEASE:BUG_REPORT_URL$."
+msgstr ""
+"Bu funksiyani yoqiş öz xavfingiz ostida amalga oşiriladi, yaʼni bu "
+"yangilanişlar sabab bölgan har qanday muammo böyiça asl uskuna işlab "
+"çiqaruvçisiga murojaat qilişingiz kerak. Faqat yangilaş jarayonining özidagi"
+" muammolar haqida $OS_RELEASE:BUG_REPORT_URL$ ga xabar beriş kerak."
+
+msgid "Linux Vendor Firmware Service (testing firmware)"
+msgstr "Linux Vendor Firmware Service (sinovdagi proşivka)"
+
+msgid ""
+"This remote contains firmware which is not embargoed, but is still being "
+"tested by the hardware vendor. You should ensure you have a way to manually "
+"downgrade the firmware if the firmware update fails."
+msgstr ""
+"Bu manbada embargo ostida bölmagan, lekin uskuna işlab çiqaruvçisi hali "
+"sinab körayotgan proşivka bor. Proşivka yangilanişi muvaffaqiyatsiz bölsa, "
+"uni qölda pasaytiriş imkoningiz borligiga işonç hosil qiling."
+
+msgid "Secure Boot"
+msgstr "Xavfsiz yuklaş"
+
+msgid "Firmware Update Opt-in"
+msgstr "Proşivka yangilaşga rozilik"
+
+msgid "Wake on LAN"
+msgstr "Wake on LAN"
+
+msgid "Num Lock"
+msgstr "Num Lock"
+
+msgid "Memory Encryption"
+msgstr "Xotirani şifrlaş"
+
+msgid "Dedicated Video Memory"
+msgstr "Ajratilgan video xotira"
+
+msgid "Camera"
+msgstr "Kamera"
+
+msgid "Microphone"
+msgstr "Mikrofon"
+
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+msgid "Wireless LAN"
+msgstr "Simsiz LAN"
+
+msgid "Fingerprint Reader"
+msgstr "Barmoq izi skaneri"
+
+msgid "Touchscreen"
+msgstr "Sensorli ekran"
+
+msgid "Audio"
+msgstr "Audio"
+
+msgid "Media Card Reader"
+msgstr "Xotira kartasi öquvçisi"
+
+msgid "Keyboard Backlight"
+msgstr "Klaviatura yoritgiçi"
+
+#. TRANSLATORS: description of a BIOS firmware update setting
+msgid "BIOS updates delivered via LVFS or Windows Update"
+msgstr "LVFS yoki Windows Update orqali keladigan BIOS yangilanişlari"
+
+#. TRANSLATORS: description of a BIOS setting
+msgid "Settings will apply after system reboots"
+msgstr "Sozlamalar tizim qayta işga tuşgandan keyin qöllanadi"
+
+msgid "Stop the fwupd service"
+msgstr "fwupd xizmatini töxtatiş"
+
+#. TRANSLATORS: this is the PolicyKit modal dialog
+msgid "Authentication is required to stop the firmware update service"
+msgstr ""
+"Proşivka yangilaş xizmatini töxtatiş uçun autentifikatsiya talab qilinadi"
+
+msgid "Install signed system firmware"
+msgstr "Imzolangan tizim proşivkasini örnatiş"
+
+#. TRANSLATORS: this is the PolicyKit modal dialog
+msgid "Authentication is required to update the firmware on this machine"
+msgstr ""
+"Bu kompyuterdagi proşivkani yangilaş uçun autentifikatsiya talab qilinadi"
+
+msgid "Install unsigned system firmware"
+msgstr "Imzolanmagan tizim proşivkasini örnatiş"
+
+msgid "Install old version of signed system firmware"
+msgstr "Imzolangan tizim proşivkasining eski versiyasini örnatiş"
+
+#. TRANSLATORS: this is the PolicyKit modal dialog
+msgid "Authentication is required to downgrade the firmware on this machine"
+msgstr ""
+"Bu kompyuterdagi proşivkani pasaytiriş uçun autentifikatsiya talab qilinadi"
+
+msgid "Install old version of unsigned system firmware"
+msgstr "Imzolanmagan tizim proşivkasining eski versiyasini örnatiş"
+
+msgid "Install signed device firmware"
+msgstr "Imzolangan qurilma proşivkasini örnatiş"
+
+#. TRANSLATORS: this is the PolicyKit modal dialog
+msgid ""
+"Authentication is required to update the firmware on a removable device"
+msgstr ""
+"Olinadigan qurilmadagi proşivkani yangilaş uçun autentifikatsiya talab "
+"qilinadi"
+
+msgid "Install unsigned device firmware"
+msgstr "Imzolanmagan qurilma proşivkasini örnatiş"
+
+#. TRANSLATORS: this is the PolicyKit modal dialog
+msgid ""
+"Authentication is required to downgrade the firmware on a removable device"
+msgstr ""
+"Olinadigan qurilmadagi proşivkani pasaytiriş uçun autentifikatsiya talab "
+"qilinadi"
+
+msgid "Install device firmware without metadata"
+msgstr "Qurilma proşivkasini metamaʼlumotlarsiz örnatiş"
+
+#. TRANSLATORS: this is the PolicyKit modal dialog
+msgid "Authentication is required to install firmware without metadata"
+msgstr ""
+"Proşivkani metamaʼlumotlarsiz örnatiş uçun autentifikatsiya talab qilinadi"
+
+msgid "Unlock the device to allow access"
+msgstr "Kirişga ruxsat beriş uçun qurilmani qulfdan çiqariş"
+
+#. TRANSLATORS: this is the PolicyKit modal dialog
+msgid "Authentication is required to unlock a device"
+msgstr "Qurilmani qulfdan çiqariş uçun autentifikatsiya talab qilinadi"
+
+msgid "Modify daemon configuration"
+msgstr "Xizmat sozlamasini özgartiriş"
+
+#. TRANSLATORS: this is the PolicyKit modal dialog
+msgid "Authentication is required to modify daemon configuration"
+msgstr "Xizmat sozlamasini özgartiriş uçun autentifikatsiya talab qilinadi"
+
+msgid "Reset daemon configuration"
+msgstr "Xizmat sozlamasini tiklaş"
+
+#. TRANSLATORS: this is the PolicyKit modal dialog
+msgid "Authentication is required to reset daemon configuration to defaults"
+msgstr ""
+"Xizmat sozlamasini standart holatga qaytariş uçun autentifikatsiya talab "
+"qilinadi"
+
+msgid "Modify a device property"
+msgstr "Qurilma xususiyatini özgartiriş"
+
+#. TRANSLATORS: this is the PolicyKit modal dialog
+msgid "Authentication is required to modify a device property"
+msgstr "Qurilma xususiyatini özgartiriş uçun autentifikatsiya talab qilinadi"
+
+msgid "Activate the new firmware on the device"
+msgstr "Qurilmada yangi proşivkani faollaştiriş"
+
+#. TRANSLATORS: this is the PolicyKit modal dialog
+msgid "Authentication is required to switch to the new firmware version"
+msgstr "Yangi proşivka versiyasiga ötiş uçun autentifikatsiya talab qilinadi"
+
+msgid "Restart the system to complete a firmware update"
+msgstr "Proşivka yangilaşni yakunlaş uçun tizimni qayta işga tuşiriş"
+
+#. TRANSLATORS: this is the PolicyKit modal dialog
+msgid ""
+"Authentication is required to restart the system to complete a firmware "
+"update"
+msgstr ""
+"Proşivka yangilaşni yakunlaş uçun tizimni qayta işga tuşiriş uçun "
+"autentifikatsiya talab qilinadi"
+
+msgid "Clear stored firmware update results"
+msgstr "Saqlangan proşivka yangilaş natijalarini tozalaş"
+
+#. TRANSLATORS: this is the PolicyKit modal dialog
+msgid "Authentication is required to clear firmware update results"
+msgstr ""
+"Proşivka yangilaş natijalarini tozalaş uçun autentifikatsiya talab qilinadi"
+
+msgid "Verify device firmware"
+msgstr "Qurilma proşivkasini tekşiriş"
+
+#. TRANSLATORS: this is the PolicyKit modal dialog
+msgid "Authentication is required to verify firmware on a device"
+msgstr "Qurilmadagi proşivkani tekşiriş uçun autentifikatsiya talab qilinadi"
+
+msgid "Update the stored device verification information"
+msgstr "Saqlangan qurilma tekşiruv maʼlumotini yangilaş"
+
+#. TRANSLATORS: this is the PolicyKit modal dialog
+msgid ""
+"Authentication is required to update the stored checksums for the device"
+msgstr ""
+"Qurilma uçun saqlangan nazorat yiğindilarini yangilaş uçun autentifikatsiya "
+"talab qilinadi"
+
+msgid "Get configured remotes"
+msgstr "Sozlangan manbalarni oliş"
+
+#. TRANSLATORS: this is the PolicyKit modal dialog
+msgid ""
+"Authentication is required to get the list of configured remotes used for "
+"firmware updates"
+msgstr ""
+"Proşivka yangilaş uçun sozlangan manbalar röyxatini oliş uçun "
+"autentifikatsiya talab qilinadi"
+
+msgid "Update the metadata for a configured remote"
+msgstr "Sozlangan manba metamaʼlumotlarini yangilaş"
+
+#. TRANSLATORS: this is the PolicyKit modal dialog
+msgid ""
+"Authentication is required to update the metadata for a configured remote "
+"used for firmware updates"
+msgstr ""
+"Proşivka yangilaş uçun sozlangan manba metamaʼlumotlarini yangilaş uçun "
+"autentifikatsiya talab qilinadi"
+
+msgid "Modify a configured remote"
+msgstr "Sozlangan manbani özgartiriş"
+
+#. TRANSLATORS: this is the PolicyKit modal dialog
+msgid ""
+"Authentication is required to enable or disable a configured remote used for"
+" firmware updates"
+msgstr ""
+"Proşivka yangilaş uçun sozlangan manbani yoqiş yoki öçiriş uçun "
+"autentifikatsiya talab qilinadi"
+
+#. TRANSLATORS: this is the PolicyKit modal dialog
+msgid ""
+"Authentication is required to modify a configured remote used for firmware "
+"updates"
+msgstr ""
+"Proşivka yangilaş uçun sozlangan manbani özgartiriş uçun autentifikatsiya "
+"talab qilinadi"
+
+msgid "Clean a configured remote"
+msgstr "Sozlangan manbani tozalaş"
+
+#. TRANSLATORS: this is the PolicyKit modal dialog
+msgid "Authentication is required to delete metadata from a remote"
+msgstr ""
+"Manbadan metamaʼlumotlarni öçiriş uçun autentifikatsiya talab qilinadi"
+
+#. TRANSLATORS: firmware approved by the admin
+msgid "Sets the list of approved firmware"
+msgstr "Tasdiqlangan proşivkalar röyxatini belgilaydi"
+
+#. TRANSLATORS: this is the PolicyKit modal dialog
+msgid "Authentication is required to set the list of approved firmware"
+msgstr ""
+"Tasdiqlangan proşivkalar röyxatini belgilaş uçun autentifikatsiya talab "
+"qilinadi"
+
+msgid "Sign data using the client certificate"
+msgstr "Mijoz sertifikati bilan maʼlumotlarni imzolaş"
+
+#. TRANSLATORS: this is the PolicyKit modal dialog
+msgid "Authentication is required to sign data using the client certificate"
+msgstr ""
+"Mijoz sertifikati bilan maʼlumotlarni imzolaş uçun autentifikatsiya talab "
+"qilinadi"
+
+msgid "Get BIOS settings"
+msgstr "BIOS sozlamalarini oliş"
+
+#. TRANSLATORS: this is the PolicyKit modal dialog
+msgid "Authentication is required to read BIOS settings"
+msgstr "BIOS sozlamalarini öqiş uçun autentifikatsiya talab qilinadi"
+
+msgid "Set one or more BIOS settings"
+msgstr "Bir yoki bir neçta BIOS sozlamasini örnatiş"
+
+#. TRANSLATORS: this is the PolicyKit modal dialog
+msgid "Authentication is required to modify BIOS settings"
+msgstr "BIOS sozlamalarini özgartiriş uçun autentifikatsiya talab qilinadi"
+
+msgid "Security hardening for HSI"
+msgstr "HSI uçun xavfsizlikni kuçaytiriş"
+
+#. TRANSLATORS: this is the PolicyKit modal dialog
+msgid "Authentication is required to fix a host security issue"
+msgstr ""
+"Xost xavfsizlik muammosini tuzatiş uçun autentifikatsiya talab qilinadi"
+
+#. TRANSLATORS: this is the PolicyKit modal dialog
+msgid "Authentication is required to undo the fix for a host security issue"
+msgstr ""
+"Xost xavfsizlik muammosi tuzatişini bekor qiliş uçun autentifikatsiya talab "
+"qilinadi"
+
+#. TRANSLATORS: command description
+msgid "Load device emulation data"
+msgstr "Qurilma emulyatsiya maʼlumotlarini yuklaş"
+
+#. TRANSLATORS: this is the PolicyKit modal dialog
+msgid "Authentication is required to load hardware emulation data"
+msgstr ""
+"Uskuna emulyatsiya maʼlumotlarini yuklaş uçun autentifikatsiya talab "
+"qilinadi"
+
+#. TRANSLATORS: command description
+msgid "Save device emulation data"
+msgstr "Qurilma emulyatsiya maʼlumotlarini saqlaş"
+
+#. TRANSLATORS: this is the PolicyKit modal dialog
+msgid "Authentication is required to save hardware emulation data"
+msgstr ""
+"Uskuna emulyatsiya maʼlumotlarini saqlaş uçun autentifikatsiya talab "
+"qilinadi"
+
+msgid "Enable emulation data collection"
+msgstr "Emulyatsiya maʼlumotlarini yiğişni yoqiş"
+
+#. TRANSLATORS: this is the PolicyKit modal dialog
+msgid "Authentication is required to enable emulation data collection"
+msgstr ""
+"Emulyatsiya maʼlumotlarini yiğişni yoqiş uçun autentifikatsiya talab "
+"qilinadi"
+
+msgid "Install firmware on emulated device"
+msgstr "Emulyatsiya qilingan qurilmaga proşivka örnatiş"
+
+#. TRANSLATORS: this is the PolicyKit modal dialog
+msgid "Authentication is required to install firmware on an emulated device"
+msgstr ""
+"Emulyatsiya qilingan qurilmaga proşivka örnatiş uçun autentifikatsiya talab "
+"qilinadi"
+
+#. TRANSLATORS: this is shown when updating the firmware after the reboot
+msgid "Installing firmware update…"
+msgstr "Proşivka yangilanişi örnatilmoqda…"
+
+#. TRANSLATORS: command line option
+msgid "Show extra debugging information"
+msgstr "Qöşimça nosozlik maʼlumotini körsatiş"
+
+#. TRANSLATORS: command line option
+msgid "Show the calculated version of the dbx"
+msgstr "dbx ning hisoblangan versiyasini körsatiş"
+
+#. TRANSLATORS: command line option
+msgid "List entries in dbx"
+msgstr "dbx dagi yozuvlarni sanab ötiş"
+
+#. TRANSLATORS: command line option
+msgid "Apply update files"
+msgstr "Yangilaş fayllarini qöllaş"
+
+#. TRANSLATORS: command line option
+msgid "Specify the dbx database file"
+msgstr "dbx maʼlumotlar bazasi faylini körsatiş"
+
+#. TRANSLATORS: command argument: uppercase, spaces->dashes
+msgid "FILENAME"
+msgstr "FILENAME"
+
+#. TRANSLATORS: command line option
+msgid "Override the default ESP path"
+msgstr "Standart ESP yölini almaştiriş"
+
+#. TRANSLATORS: command argument: uppercase, spaces->dashes
+msgid "PATH"
+msgstr "PATH"
+
+#. TRANSLATORS: command line option
+msgid "Apply update even when not advised"
+msgstr "Tavsiya etilmasa ham yangilaşni qöllaş"
+
+#. TRANSLATORS: description of dbxtool
+msgid "This tool allows an administrator to apply UEFI dbx updates."
+msgstr ""
+"Bu vosita administratorga UEFI dbx yangilanişlarini qöllaş imkonini beradi."
+
+#. TRANSLATORS: program name
+msgid "UEFI dbx Utility"
+msgstr "UEFI dbx yordamçi dasturi"
+
+#. TRANSLATORS: the user didn't read the man page
+msgid "Failed to parse arguments"
+msgstr "Argumentlarni tahlil qilib bölmadi"
+
+#. TRANSLATORS: could not do the most basic of setup tasks
+msgid "Failed to load context"
+msgstr "Kontekstni yuklab bölmadi"
+
+#. TRANSLATORS: could not read existing system data
+#. TRANSLATORS: could not read file
+msgid "Failed to load local dbx"
+msgstr "Mahalliy dbx ni yuklab bölmadi"
+
+#. TRANSLATORS: could not read existing system data
+msgid "Failed to load system dbx"
+msgstr "Tizim dbx sini yuklab bölmadi"
+
+#. TRANSLATORS: the detected version number of the dbx
+#. TRANSLATORS: device field label: firmware version
+msgid "Version"
+msgstr "Versiya"
+
+#. TRANSLATORS: we're poking around as a power user
+msgid "This program may only work correctly as root"
+msgstr "Bu dastur faqat root sifatida töğri işlaşi mumkin"
+
+#. TRANSLATORS: user did not include a filename parameter
+msgid "Filename required"
+msgstr "Fayl nomi kerak"
+
+#. TRANSLATORS: reading existing dbx from the system
+msgid "Parsing system dbx…"
+msgstr "Tizim dbx si tahlil qilinmoqda…"
+
+#. TRANSLATORS: reading new dbx from the update
+msgid "Parsing dbx update…"
+msgstr "dbx yangilanişi tahlil qilinmoqda…"
+
+#. TRANSLATORS: could not parse file
+msgid "Failed to parse local dbx"
+msgstr "Mahalliy dbx ni tahlil qilib bölmadi"
+
+#. TRANSLATORS: same or newer update already applied
+msgid "Cannot apply as dbx update has already been applied."
+msgstr "Qöllab bölmaydi, çunki dbx yangilanişi allaqaçon qöllangan."
+
+#. TRANSLATORS: ESP refers to the EFI System Partition
+msgid "Validating ESP contents…"
+msgstr "ESP tarkibi tekşirilmoqda…"
+
+#. TRANSLATORS: something with a blocked hash exists
+#. * in the users ESP -- which would be bad!
+msgid "Failed to validate ESP contents"
+msgstr "ESP tarkibini tekşirib bölmadi"
+
+#. TRANSLATORS: actually sending the update to the hardware
+msgid "Applying update…"
+msgstr "Yangilaş qöllanmoqda…"
+
+#. TRANSLATORS: dbx file failed to be applied as an update
+msgid "Failed to apply update"
+msgstr "Yangilaşni qöllab bölmadi"
+
+#. TRANSLATORS: success
+msgid "Done!"
+msgstr "Tayyor!"
+
+#. TRANSLATORS: user did not tell the tool what to do
+msgid "No action specified!"
+msgstr "Heç qanday amal körsatilmagan!"
+
+#. TRANSLATORS: fallback name shown when a BIOS setting has no name
+msgid "Unnamed setting"
+msgstr "Nomsiz sozlama"
+
+#. TRANSLATORS: error shown when an invalid value is entered
+msgid "Choose one of the available values"
+msgstr "Mavjud qiymatlardan birini tanlang"
+
+#. TRANSLATORS: error shown when a non-numeric value is entered
+msgid "Enter a valid integer"
+msgstr "Töğri butun son kiriting"
+
+#. TRANSLATORS: error shown when a number is out of range
+#, python-brace-format
+msgid "Value must be between {lower} and {upper}"
+msgstr "Qiymat {lower} va {upper} orasida bölişi kerak"
+
+#. TRANSLATORS: error shown when a number is not a valid increment
+#, python-brace-format
+msgid "Value must use an increment of {increment}"
+msgstr "Qiymat {increment} qadam bilan özgarişi kerak"
+
+#. TRANSLATORS: error shown when text is the wrong length
+#, python-brace-format
+msgid "Text length must be between {lower} and {upper}"
+msgstr "Matn uzunligi {lower} va {upper} orasida bölişi kerak"
+
+#. TRANSLATORS: error shown when a setting type cannot be edited
+msgid "This setting type cannot be changed"
+msgstr "Bu sozlama turini özgartirib bölmaydi"
+
+#. TRANSLATORS: button to close the editor without saving
+#. TRANSLATORS: button to cancel the confirmation dialog
+#. TRANSLATORS: button to cancel the dialog
+#. TRANSLATORS: this is to abort the interactive prompt
+msgid "Cancel"
+msgstr "Bekor qiliş"
+
+#. TRANSLATORS: button to save the edited setting value
+msgid "Save"
+msgstr "Saqlaş"
+
+#. TRANSLATORS: dialog title for installing a local firmware file
+msgid "Install Local Firmware"
+msgstr "Mahalliy proşivkani örnatiş"
+
+#. TRANSLATORS: input placeholder for the firmware archive path
+msgid "Path to a .cab firmware archive"
+msgstr ".cab proşivka arxiviga yöl"
+
+#. TRANSLATORS: button to proceed with the entered path
+msgid "Continue"
+msgstr "Davom etiş"
+
+#. TRANSLATORS: error shown when the entered path does not exist
+msgid "File not found"
+msgstr "Fayl topilmadi"
+
+#. TRANSLATORS: units for displaying a file size (bytes, kilobytes, etc.)
+msgid "bytes"
+msgstr "bayt"
+
+msgid "KB"
+msgstr "KB"
+
+msgid "MB"
+msgstr "MB"
+
+msgid "GB"
+msgstr "GB"
+
+#. TRANSLATORS: a duration in seconds
+#, python-brace-format
+msgid "{seconds} seconds"
+msgstr "{seconds} soniya"
+
+#. TRANSLATORS: a duration in minutes
+#, python-brace-format
+msgid "{minutes} minutes"
+msgstr "{minutes} daqiqa"
+
+#. TRANSLATORS: host security attribute result: the check passed
+#. TRANSLATORS: Suffix: the HSI result
+msgid "Valid"
+msgstr "Yaroqli"
+
+#. TRANSLATORS: host security attribute result: the check failed
+#. TRANSLATORS: Suffix: the HSI result
+msgid "Invalid"
+msgstr "Yaroqsiz"
+
+#. TRANSLATORS: host security attribute result: the feature is enabled
+#. TRANSLATORS: if the remote is enabled
+#. TRANSLATORS: Suffix: the HSI result
+msgid "Enabled"
+msgstr "Yoqilgan"
+
+#. TRANSLATORS: host security attribute result: the feature is disabled
+#. TRANSLATORS: Plugin is inactive and not used
+#. TRANSLATORS: Suffix: the HSI result
+msgid "Disabled"
+msgstr "Öçirilgan"
+
+#. TRANSLATORS: host security attribute result: the feature is locked
+#. TRANSLATORS: device flag label: the device is locked
+#. TRANSLATORS: Suffix: the HSI result
+msgid "Locked"
+msgstr "Qulflangan"
+
+#. TRANSLATORS: host security attribute result: the feature is unlocked
+#. TRANSLATORS: Suffix: the HSI result
+msgid "Unlocked"
+msgstr "Qulfdan çiqarilgan"
+
+#. TRANSLATORS: host security attribute result: the data is encrypted
+#. TRANSLATORS: Suffix: the HSI result
+msgid "Encrypted"
+msgstr "Şifrlangan"
+
+#. TRANSLATORS: host security attribute result: the data is not encrypted
+#. TRANSLATORS: Suffix: the HSI result
+msgid "Unencrypted"
+msgstr "Şifrlanmagan"
+
+#. TRANSLATORS: host security attribute result: the system is tainted
+#. TRANSLATORS: Suffix: the HSI result
+msgid "Tainted"
+msgstr "Buzilgan"
+
+#. TRANSLATORS: host security attribute result: the system is not tainted
+#. TRANSLATORS: Suffix: the HSI result
+msgid "Untainted"
+msgstr "Buzilmagan"
+
+#. TRANSLATORS: host security attribute result: the feature was found
+#. TRANSLATORS: Suffix: the HSI result
+msgid "Found"
+msgstr "Topildi"
+
+#. TRANSLATORS: host security attribute result: the feature was not found
+#. TRANSLATORS: Suffix: the HSI result
+msgid "Not found"
+msgstr "Topilmadi"
+
+#. TRANSLATORS: host security attribute result: the feature is supported
+#. TRANSLATORS: Suffix: the HSI result
+msgid "Supported"
+msgstr "Qöllanadi"
+
+#. TRANSLATORS: host security attribute result: the feature is not supported
+#. TRANSLATORS: Suffix: the HSI result
+msgid "Not supported"
+msgstr "Qöllanmaydi"
+
+#. TRANSLATORS: host security level label (HSI-1)
+msgid "HSI-1 Critical"
+msgstr "HSI-1 Juda muhim"
+
+#. TRANSLATORS: host security level label (HSI-2)
+msgid "HSI-2 Important"
+msgstr "HSI-2 Muhim"
+
+#. TRANSLATORS: host security level label (HSI-3)
+msgid "HSI-3 Theoretical"
+msgstr "HSI-3 Nazariy"
+
+#. TRANSLATORS: host security level label (HSI-4)
+msgid "HSI-4 System Protection"
+msgstr "HSI-4 Tizim himoyasi"
+
+#. TRANSLATORS: host security level label (HSI-5)
+msgid "HSI-5 System Attestation"
+msgstr "HSI-5 Tizim attestatsiyasi"
+
+#. TRANSLATORS: application title shown in the header
+msgid "fwupd"
+msgstr "fwupd"
+
+#. TRANSLATORS: application subtitle shown in the header
+msgid "Firmware management"
+msgstr "Proşivkani boşqariş"
+
+#. TRANSLATORS: footer label for the key that quits the application
+#. TRANSLATORS: button to quit the application
+msgid "Quit"
+msgstr "Çiqiş"
+
+#. TRANSLATORS: footer label for the key that returns to the home screen
+#. TRANSLATORS: button to return to the home screen
+msgid "Home"
+msgstr "Boş sahifa"
+
+#. TRANSLATORS: footer label for the key that focuses the search box
+msgid "Search"
+msgstr "Qidiriş"
+
+#. TRANSLATORS: footer label for the key that edits the selected setting
+#. TRANSLATORS: button to edit the selected setting
+msgid "Edit"
+msgstr "Tahrirlaş"
+
+#. TRANSLATORS: footer label for the key that applies pending changes
+#. TRANSLATORS: button to apply pending BIOS changes
+msgid "Apply"
+msgstr "Qöllaş"
+
+#. TRANSLATORS: footer label for the key that refreshes the current view
+#. TRANSLATORS: button to reload the list of devices
+#. TRANSLATORS: button to reload the security attributes
+msgid "Refresh"
+msgstr "Yangilaş"
+
+#. TRANSLATORS: title of the home menu
+msgid "Firmware Management"
+msgstr "Proşivkani boşqariş"
+
+#. TRANSLATORS: home screen introductory text
+msgid "Choose what you would like to inspect or change."
+msgstr "Nimani körib çiqiş yoki özgartirişni tanlang."
+
+#. TRANSLATORS: home screen hint on how to navigate the menu
+msgid "Use ↑/↓ and Enter, or press 1, 2, or 3."
+msgstr "↑/↓ va Enter dan foydalaning yoki 1, 2 yoki 3 ni bosing."
+
+#. TRANSLATORS: button to open the BIOS settings view
+msgid "Manage BIOS Settings"
+msgstr "BIOS sozlamalarini boşqariş"
+
+#. TRANSLATORS: button to open the devices view
+msgid "Manage Devices"
+msgstr "Qurilmalarni boşqariş"
+
+#. TRANSLATORS: button to open the host security view
+msgid "View Security Measurement"
+msgstr "Xavfsizlik ölçovini köriş"
+
+#. TRANSLATORS: search box placeholder for BIOS settings
+msgid "Search BIOS settings"
+msgstr "BIOS sozlamalarini qidiriş"
+
+#. TRANSLATORS: tree root label for the BIOS settings list
+msgid "BIOS Settings"
+msgstr "BIOS sozlamalari"
+
+#. TRANSLATORS: placeholder shown before a setting is selected
+msgid "Select a setting to view its details."
+msgstr "Tafsilotlarini köriş uçun sozlamani tanlang."
+
+#. TRANSLATORS: search box placeholder for devices
+msgid "Search devices"
+msgstr "Qurilmalarni qidiriş"
+
+#. TRANSLATORS: tree root label for the devices list
+msgid "Devices"
+msgstr "Qurilmalar"
+
+#. TRANSLATORS: button to refresh firmware metadata
+msgid "Refresh Metadata"
+msgstr "Metamaʼlumotlarni yangilaş"
+
+#. TRANSLATORS: button to enable the LVFS remote
+msgid "Enable LVFS"
+msgstr "LVFS ni yoqiş"
+
+#. TRANSLATORS: button to install firmware from a local file
+msgid "Install Local File"
+msgstr "Mahalliy faylni örnatiş"
+
+#. TRANSLATORS: placeholder shown before a device is selected
+msgid "Select a device to view its details."
+msgstr "Tafsilotlarini köriş uçun qurilmani tanlang."
+
+#. TRANSLATORS: tree root label for the list of releases
+msgid "Available Releases"
+msgstr "Mavjud relizlar"
+
+#. TRANSLATORS: button to unlock the selected device
+msgid "Unlock"
+msgstr "Qulfdan çiqariş"
+
+#. TRANSLATORS: button to verify the device firmware
+msgid "Verify"
+msgstr "Tekşiriş"
+
+#. TRANSLATORS: button to store the device verification data
+msgid "Store"
+msgstr "Saqlaş"
+
+#. TRANSLATORS: button to activate staged device firmware
+msgid "Activate"
+msgstr "Faollaştiriş"
+
+#. TRANSLATORS: button to install the selected release
+msgid "Install"
+msgstr "Örnatiş"
+
+#. TRANSLATORS: tree root label for host security attributes
+msgid "Security Attributes"
+msgstr "Xavfsizlik atributlari"
+
+#. TRANSLATORS: placeholder shown before an attribute is selected
+msgid "Select a security attribute to view its details."
+msgstr "Tafsilotlarini köriş uçun xavfsizlik atributini tanlang."
+
+#. TRANSLATORS: status message when the fwupd daemon is unavailable
+msgid "fwupd is not connected"
+msgstr "fwupd ulanmagan"
+
+#. TRANSLATORS: error message when BIOS settings cannot be read
+#, python-brace-format
+msgid "Failed to load BIOS settings: {error}"
+msgstr "BIOS sozlamalarini yuklab bölmadi: {error}"
+
+#. TRANSLATORS: status message showing how many settings are listed
+#, python-brace-format
+msgid "{count} settings"
+msgstr "{count} ta sozlama"
+
+#. TRANSLATORS: status message when the system has no BIOS settings
+msgid "This system does not expose BIOS settings"
+msgstr "Bu tizim BIOS sozlamalarini oçib bermaydi"
+
+#. TRANSLATORS: dialog text shown when a setting's current value cannot be
+#. read
+msgid "This setting is write-only."
+msgstr "Bu sozlama faqat yoziş uçun."
+
+#. TRANSLATORS: field label for the setting's current value
+msgid "Current value"
+msgstr "Joriy qiymat"
+
+#. TRANSLATORS: field label for a not-yet-applied setting value
+msgid "Pending value"
+msgstr "Kutilayotgan qiymat"
+
+#. TRANSLATORS: heading for the list of values a setting accepts
+msgid "Available values"
+msgstr "Mavjud qiymatlar"
+
+#. TRANSLATORS: dialog text describing the allowed integer range
+#, python-brace-format
+msgid "Range: {lower}–{upper}, increment {increment}"
+msgstr "Oraliq: {lower}–{upper}, qadam {increment}"
+
+#. TRANSLATORS: dialog text describing the allowed text length
+#, python-brace-format
+msgid "Length: {lower}–{upper} characters"
+msgstr "Uzunlik: {lower}–{upper} belgi"
+
+#. TRANSLATORS: dialog text shown when a setting cannot be changed
+msgid "This setting is read-only."
+msgstr "Bu sozlama faqat öqiş uçun."
+
+#. TRANSLATORS: error message when BIOS settings cannot be changed
+#, python-brace-format
+msgid "Failed to modify BIOS settings: {error}"
+msgstr "BIOS sozlamalarini özgartirib bölmadi: {error}"
+
+#. TRANSLATORS: status message after a change that needs a reboot
+msgid "BIOS settings changed successfully; reboot required"
+msgstr ""
+"BIOS sozlamalari muvaffaqiyatli özgartirildi; qayta işga tuşiriş kerak"
+
+#. TRANSLATORS: status message after BIOS settings are changed
+msgid "BIOS settings changed successfully"
+msgstr "BIOS sozlamalari muvaffaqiyatli özgartirildi"
+
+#. TRANSLATORS: error message when the device list cannot be read
+#, python-brace-format
+msgid "Failed to load devices: {error}"
+msgstr "Qurilmalarni yuklab bölmadi: {error}"
+
+#. TRANSLATORS: status message showing how many devices are listed
+#, python-brace-format
+msgid "{count} devices"
+msgstr "{count} ta qurilma"
+
+#. TRANSLATORS: status message when no devices are available
+msgid "No supported devices were found"
+msgstr "Qöllanadigan qurilmalar topilmadi"
+
+#. TRANSLATORS: device flag label: built into the machine
+#. TRANSLATORS: Device cannot be removed easily
+msgid "Internal device"
+msgstr "Içki qurilma"
+
+#. TRANSLATORS: device flag label: firmware can be updated
+#. TRANSLATORS: Device is updatable in this or any other mode
+msgid "Updatable"
+msgstr "Yangilaş mumkin"
+
+#. TRANSLATORS: device flag label: needs mains power to update
+msgid "Requires AC power"
+msgstr "Tarmoq quvvati kerak"
+
+#. TRANSLATORS: device flag label: available from a remote
+msgid "Supported by a remote"
+msgstr "Masofaviy server qöllaydi"
+
+#. TRANSLATORS: device flag label: a reboot is required
+#. TRANSLATORS: the update state of the specific device
+msgid "Needs reboot"
+msgstr "Qayta işga tuşiriş kerak"
+
+#. TRANSLATORS: device flag label: a shutdown is required
+msgid "Needs shutdown"
+msgstr "Öçiriş kerak"
+
+#. TRANSLATORS: device flag label: an activation step is required
+msgid "Needs activation"
+msgstr "Faollaştiriş kerak"
+
+#. TRANSLATORS: device flag label: updates are staged before use
+msgid "Stages updates"
+msgstr "Yangilanişlarni bosqiçma-bosqich tayyorlaydi"
+
+#. TRANSLATORS: device flag label: the device can self-recover
+msgid "Supports self-recovery"
+msgstr "Özini tiklaşni qöllaydi"
+
+#. TRANSLATORS: device flag label: no longer supported by the vendor
+#. TRANSLATORS: the vendor is no longer supporting the device
+msgid "End of life"
+msgstr "Qöllab-quvvatlash tugagan"
+
+#. TRANSLATORS: device flag label: firmware is cryptographically signed
+msgid "Signed payload"
+msgstr "Imzolangan yuk"
+
+#. TRANSLATORS: device flag label: firmware is not signed
+msgid "Unsigned payload"
+msgstr "Imzolanmagan yuk"
+
+#. TRANSLATORS: device flag label: the device is emulated
+msgid "Emulated device"
+msgstr "Emulyatsiya qilingan qurilma"
+
+#. TRANSLATORS: fallback name shown when a device has no name
+msgid "Unnamed device"
+msgstr "Nomsiz qurilma"
+
+#. TRANSLATORS: device field label: lowest allowed version
+#. TRANSLATORS: smallest version number installable on device
+msgid "Minimum Version"
+msgstr "Minimal versiya"
+
+#. TRANSLATORS: device field label: bootloader version
+#. TRANSLATORS: firmware version of bootloader
+msgid "Bootloader Version"
+msgstr "Yuklovçi versiyasi"
+
+#. TRANSLATORS: device field label: hardware vendor
+#. TRANSLATORS: release field label: firmware vendor
+#. TRANSLATORS: manufacturer of hardware
+msgid "Vendor"
+msgstr "Işlab çiqaruvçi"
+
+#. TRANSLATORS: device field label: firmware branch
+#. TRANSLATORS: release field label: firmware branch
+#. TRANSLATORS: the stream of firmware, e.g. nonfree
+msgid "Branch"
+msgstr "Tarmoq"
+
+#. TRANSLATORS: device field label: serial number
+#. TRANSLATORS: serial number of hardware
+msgid "Serial Number"
+msgstr "Seriya raqami"
+
+#. TRANSLATORS: device field label: estimated install time
+#. TRANSLATORS: release field label: estimated install time
+#. TRANSLATORS: length of time the update takes to apply
+msgid "Install Duration"
+msgstr "Örnatiş davomiyligi"
+
+#. TRANSLATORS: device field label: remaining firmware writes
+msgid "Flashes Left"
+msgstr "Qolgan yozişlar soni"
+
+#. TRANSLATORS: device field label: last update error
+#. TRANSLATORS: error message from last update attempt
+msgid "Update Error"
+msgstr "Yangilaş xatosi"
+
+#. TRANSLATORS: heading for the list of device checksums
+#. TRANSLATORS: heading for the list of release checksums
+msgid "Checksums"
+msgstr "Nazorat yiğindilari"
+
+#. TRANSLATORS: heading for the list of device GUIDs
+msgid "GUIDs"
+msgstr "GUID lar"
+
+#. TRANSLATORS: heading for the list of device instance IDs
+msgid "Instance IDs"
+msgstr "Nusxa ID lari"
+
+#. TRANSLATORS: heading for the list of device security issues
+msgid "Security Issues"
+msgstr "Xavfsizlik muammolari"
+
+#. TRANSLATORS: heading for the list of device flags
+#. TRANSLATORS: description of plugin state, e.g. disabled
+msgid "Flags"
+msgstr "Bayroqlar"
+
+#. TRANSLATORS: shown in the release list when a version is unknown
+#. TRANSLATORS: shown when the previous security result is unknown
+#. TRANSLATORS: shown when the new security result is unknown
+#. TRANSLATORS: we don't know the license of the update
+#. TRANSLATORS: unknown release urgency
+#. TRANSLATORS: Suffix: the fallback HSI result
+#. TRANSLATORS: current daemon status is unknown
+msgid "Unknown"
+msgstr "Nomaʼlum"
+
+#. TRANSLATORS: tree root label showing the number of releases
+#, python-brace-format
+msgid "Available Releases ({count})"
+msgstr "Mavjud relizlar ({count})"
+
+#. TRANSLATORS: action label for installing a newer release
+msgid "Update"
+msgstr "Yangilaş"
+
+#. TRANSLATORS: action label for installing an older release
+msgid "Downgrade"
+msgstr "Pasaytiriş"
+
+#. TRANSLATORS: action label for reinstalling the current release
+msgid "Reinstall"
+msgstr "Qayta örnatiş"
+
+#. TRANSLATORS: fallback title shown when a release has no name
+msgid "Firmware"
+msgstr "Proşivka"
+
+#. TRANSLATORS: release field label: the action to perform
+msgid "Action"
+msgstr "Amal"
+
+#. TRANSLATORS: release field label: short summary
+#. TRANSLATORS: one line summary of device
+msgid "Summary"
+msgstr "Qisqaça"
+
+#. TRANSLATORS: release field label: source remote
+msgid "Remote"
+msgstr "Manba"
+
+#. TRANSLATORS: release field label: download size
+#. TRANSLATORS: file size of the download
+msgid "Size"
+msgstr "Hajm"
+
+#. TRANSLATORS: release field label: message shown after updating
+#. TRANSLATORS: helpful messages for the update
+msgid "Update Message"
+msgstr "Yangilaş xabari"
+
+#. TRANSLATORS: heading for the list of known release issues
+msgid "Issues"
+msgstr "Muammolar"
+
+#. TRANSLATORS: warning shown before updating an encrypted device
+msgid "Suspend full-disk encryption protection before continuing."
+msgstr "Davom etişdan oldin töliq disk şifrlaş himoyasini töxtatib turing."
+
+#. TRANSLATORS: warning that the update changes firmware branch
+msgid "This release switches to an alternate firmware branch."
+msgstr "Bu reliz boşqa proşivka tarmoğiga ötadi."
+
+#. TRANSLATORS: warning that the firmware is community-built
+msgid "This firmware was built by the community."
+msgstr "Bu proşivka hamjamiyat tomonidan qurilgan."
+
+#. TRANSLATORS: confirmation dialog text before installing a release
+#, python-brace-format
+msgid "{action} {device} to version {version}?"
+msgstr "{device} {version} versiyasiga {action}?"
+
+#. TRANSLATORS: status message while firmware is being installed
+msgid "Installing firmware"
+msgstr "Proşivka örnatilmoqda"
+
+#. TRANSLATORS: status message after firmware is installed
+msgid "Firmware installation completed"
+msgstr "Proşivka örnatiş tugadi"
+
+#. TRANSLATORS: status message shown while an operation is in progress
+#, python-brace-format
+msgid "{operation}…"
+msgstr "{operation}…"
+
+#. TRANSLATORS: error prefix when a firmware file cannot be read
+msgid "Failed to inspect firmware file"
+msgstr "Proşivka faylini tekşirib bölmadi"
+
+#. TRANSLATORS: status message when a firmware file has no releases
+msgid "The firmware archive contains no installable releases"
+msgstr "Proşivka arxivida örnatiladigan relizlar yöq"
+
+#. TRANSLATORS: placeholder for an unknown firmware version
+msgid "unknown"
+msgstr "nomaʼlum"
+
+#. TRANSLATORS: fallback name for firmware from a local file
+msgid "firmware"
+msgstr "proşivka"
+
+#. TRANSLATORS: confirmation dialog text before installing a local file
+#, python-brace-format
+msgid "Install {name} version {version} from {path}?"
+msgstr "{path} dan {name} {version} versiyasi örnatilsinmi?"
+
+#. TRANSLATORS: status message after a local file is installed
+msgid "Local firmware installation completed"
+msgstr "Mahalliy proşivka örnatiş tugadi"
+
+#. TRANSLATORS: dialog title and button for installing firmware
+msgid "Install Firmware"
+msgstr "Proşivkani örnatiş"
+
+#. TRANSLATORS: status message while firmware metadata is refreshed
+msgid "Refreshing metadata"
+msgstr "Metamaʼlumotlar yangilanmoqda"
+
+#. TRANSLATORS: status message after firmware metadata is refreshed
+msgid "Firmware metadata refreshed"
+msgstr "Proşivka metamaʼlumotlari yangilandi"
+
+#. TRANSLATORS: status message while enabling the LVFS remote
+msgid "Enabling LVFS"
+msgstr "LVFS yoqilmoqda"
+
+#. TRANSLATORS: status message after the LVFS remote is enabled
+msgid "LVFS was enabled and its metadata refreshed"
+msgstr "LVFS yoqildi va uning metamaʼlumotlari yangilandi"
+
+#. TRANSLATORS: fallback security results: passed ("OK") or unknown
+#. TRANSLATORS: Suffix: the HSI result
+msgid "OK"
+msgstr "OK"
+
+#. TRANSLATORS: error message when security attributes cannot be read
+#, python-brace-format
+msgid "Failed to load security attributes: {error}"
+msgstr "Xavfsizlik atributlarini yuklab bölmadi: {error}"
+
+#. TRANSLATORS: tree group label for runtime security attributes
+#. TRANSLATORS:  this is the HSI suffix
+msgid "Runtime Suffix"
+msgstr "Iş vaqti qöşimçasi"
+
+#. TRANSLATORS: fallback name for a security attribute with no name
+msgid "Unknown attribute"
+msgstr "Nomaʼlum atribut"
+
+#. TRANSLATORS: shown when the host security ID cannot be determined
+msgid "Unavailable"
+msgstr "Mavjud emas"
+
+#. TRANSLATORS: field label for the host security ID (HSI)
+msgid "Host Security ID"
+msgstr "Xost xavfsizlik ID"
+
+#. TRANSLATORS: status message showing the number of attributes
+#, python-brace-format
+msgid "{count} security attributes"
+msgstr "{count} ta xavfsizlik atributi"
+
+#. TRANSLATORS: heading for the list of recent security events
+msgid "Recent Security Events"
+msgstr "Sönggi xavfsizlik hodisalari"
+
+#. TRANSLATORS: fallback name for a security event with no name
+#. TRANSLATORS: fallback name for a security attribute with no name
+msgid "Security attribute"
+msgstr "Xavfsizlik atributi"
+
+#. TRANSLATORS: fallback name for a device with no name
+msgid "Unknown device"
+msgstr "Nomaʼlum qurilma"
+
+#. TRANSLATORS: heading for the list of per-device security issues
+msgid "Device Security Issues"
+msgstr "Qurilma xavfsizlik muammolari"
+
+#. TRANSLATORS: shown when there are no recent security events
+msgid "No recent security events"
+msgstr "Sönggi xavfsizlik hodisalari yöq"
+
+#. TRANSLATORS: field label for a security attribute's result
+msgid "Result"
+msgstr "Natija"
+
+#. TRANSLATORS: security attribute field label: HSI level
+msgid "Level"
+msgstr "Daraja"
+
+#. TRANSLATORS: security attribute field label: providing plugin
+msgid "Plugin"
+msgstr "Plagin"
+
+#. TRANSLATORS: security attribute field label: related BIOS setting
+msgid "Firmware Setting"
+msgstr "Proşivka sozlamasi"
+
+#. TRANSLATORS: security attribute field label: current firmware value
+msgid "Current Firmware Value"
+msgstr "Joriy proşivka qiymati"
+
+#. TRANSLATORS: security attribute field label: desired firmware value
+msgid "Target Firmware Value"
+msgstr "Maqsadli proşivka qiymati"
+
+#. TRANSLATORS: security attribute field label: current kernel value
+msgid "Current Kernel Value"
+msgstr "Joriy yadro qiymati"
+
+#. TRANSLATORS: security attribute field label: desired kernel value
+msgid "Target Kernel Value"
+msgstr "Maqsadli yadro qiymati"
+
+#. TRANSLATORS: security attribute field label: link to more info
+msgid "More Information"
+msgstr "Köproq maʼlumot"
+
+#. TRANSLATORS: suggested action to fix a security issue
+msgid "Change the firmware configuration"
+msgstr "Proşivka sozlamasini özgartiriş"
+
+#. TRANSLATORS: suggested action to fix a security issue
+msgid "Change the operating system configuration"
+msgstr "Operatsion tizim sozlamasini özgartiriş"
+
+#. TRANSLATORS: suggested action to fix a security issue
+msgid "Contact the hardware vendor"
+msgstr "Uskuna işlab çiqaruvçisiga murojaat qiliş"
+
+#. TRANSLATORS: heading for the list of suggested actions
+msgid "Suggested Actions"
+msgstr "Tavsiya etilgan amallar"
+
+#. TRANSLATORS: status message while the device is being unlocked
+msgid "Unlocking device"
+msgstr "Qurilma qulfdan çiqarilmoqda"
+
+#. TRANSLATORS: status message after the device is unlocked
+msgid "Device unlocked"
+msgstr "Qurilma qulfdan çiqarildi"
+
+#. TRANSLATORS: status message while firmware is being verified
+msgid "Verifying firmware"
+msgstr "Proşivka tekşirilmoqda"
+
+#. TRANSLATORS: status message after firmware verification succeeds
+msgid "Firmware verification succeeded"
+msgstr "Proşivka tekşiruvi muvaffaqiyatli"
+
+#. TRANSLATORS: status message while verification data is updated
+msgid "Updating verification data"
+msgstr "Tekşiruv maʼlumotlari yangilanmoqda"
+
+#. TRANSLATORS: status message after verification data is updated
+msgid "Verification data updated"
+msgstr "Tekşiruv maʼlumotlari yangilandi"
+
+#. TRANSLATORS: status message while firmware is being activated
+msgid "Activating firmware"
+msgstr "Proşivka faollaştirilmoqda"
+
+#. TRANSLATORS: status message after firmware is activated
+msgid "Device firmware activated"
+msgstr "Qurilma proşivkasi faollaştirildi"
+
+#. TRANSLATORS: command-line help description for the application
+msgid "Manage firmware and platform security in a terminal interface"
+msgstr "Proşivka va platforma xavfsizligini terminal interfeysida boşqariş"
+
+#. TRANSLATORS: error printed when the fwupd daemon cannot be reached
+#, python-brace-format
+msgid "Failed to initialize fwupd: {error}"
+msgstr "fwupd ni işga tuşirib bölmadi: {error}"
+
+#. TRANSLATORS: the vendor did not upload this
+msgid ""
+"This firmware is provided by LVFS community members and is not provided (or "
+"supported) by the original hardware vendor."
+msgstr ""
+"Bu proşivkani LVFS hamjamiyati aʼzolari taqdim etgan, asl uskuna işlab "
+"çiqaruvçisi taqdim etmagan (yoki qöllab-quvvatlamaydi)."
+
+#. TRANSLATORS: if it breaks, you get to keep both pieces
+msgid "Installing this update may also void any device warranty."
+msgstr "Bu yangilanişni örnatiş qurilma kafolatini ham bekor qilişi mumkin."
+
+#. TRANSLATORS: naughty vendor
+msgid "The vendor did not supply any release notes."
+msgstr "Işlab çiqaruvçi reliz eslatmalarini taqdim etmagan."
+
+#. TRANSLATORS: this is the default branch name when unset
+msgid "default"
+msgstr "standart"
+
+#. TRANSLATORS: a specific part of hardware,
+#. * the first %s is the device name, e.g. 'Unifying Receiver`
+#, c-format
+msgid "%s Device Update"
+msgstr "%s qurilma yangilanişi"
+
+#. TRANSLATORS: a specific part of hardware,
+#. * the first %s is the device name, e.g. 'Secure Boot`
+#, c-format
+msgid "%s Configuration Update"
+msgstr "%s sozlama yangilanişi"
+
+#. TRANSLATORS: the entire system, e.g. all internal devices,
+#. * the first %s is the device name, e.g. 'ThinkPad P50`
+#, c-format
+msgid "%s System Update"
+msgstr "%s tizim yangilanişi"
+
+#. TRANSLATORS: the EC is typically the keyboard controller chip,
+#. * the first %s is the device name, e.g. 'ThinkPad P50`
+#, c-format
+msgid "%s Embedded Controller Update"
+msgstr "%s içki kontroller yangilanişi"
+
+#. TRANSLATORS: ME stands for Management Engine, the Intel AMT thing,
+#. * the first %s is the device name, e.g. 'ThinkPad P50`
+#, c-format
+msgid "%s ME Update"
+msgstr "%s ME yangilanişi"
+
+#. TRANSLATORS: ME stands for Management Engine (with Intel AMT),
+#. * where the first %s is the device name, e.g. 'ThinkPad P50`
+#, c-format
+msgid "%s Corporate ME Update"
+msgstr "%s korporativ ME yangilanişi"
+
+#. TRANSLATORS: ME stands for Management Engine, where
+#. * the first %s is the device name, e.g. 'ThinkPad P50`
+#, c-format
+msgid "%s Consumer ME Update"
+msgstr "%s isteʼmolçi ME yangilanişi"
+
+#. TRANSLATORS: the controller is a device that has other devices
+#. * plugged into it, for example ThunderBolt, FireWire or USB,
+#. * the first %s is the device name, e.g. 'Intel ThunderBolt`
+#, c-format
+msgid "%s Controller Update"
+msgstr "%s kontroller yangilanişi"
+
+#. TRANSLATORS: the Thunderbolt controller is a device that
+#. * has other high speed Thunderbolt devices plugged into it;
+#. * the first %s is the system name, e.g. 'ThinkPad P50`
+#, c-format
+msgid "%s Thunderbolt Controller Update"
+msgstr "%s Thunderbolt kontrolleri yangilanişi"
+
+#. TRANSLATORS: the CPU microcode is firmware loaded onto the CPU
+#. * at system boot-up
+#, c-format
+msgid "%s CPU Microcode Update"
+msgstr "%s protsessor mikrokodi yangilanişi"
+
+#. TRANSLATORS: battery refers to the system power source
+#, c-format
+msgid "%s Battery Update"
+msgstr "%s batareya yangilanişi"
+
+#. TRANSLATORS: camera can refer to the laptop internal
+#. * camera in the bezel or external USB webcam
+#, c-format
+msgid "%s Camera Update"
+msgstr "%s kamera yangilanişi"
+
+#. TRANSLATORS: TPM refers to a Trusted Platform Module
+#, c-format
+msgid "%s TPM Update"
+msgstr "%s TPM yangilanişi"
+
+#. TRANSLATORS: TouchPad refers to a flat input device
+#, c-format
+msgid "%s Touchpad Update"
+msgstr "%s sensorli panel yangilanişi"
+
+#. TRANSLATORS: Mouse refers to a handheld input device
+#, c-format
+msgid "%s Mouse Update"
+msgstr "%s siçqonça yangilanişi"
+
+#. TRANSLATORS: Keyboard refers to an input device for typing
+#, c-format
+msgid "%s Keyboard Update"
+msgstr "%s klaviatura yangilanişi"
+
+#. TRANSLATORS: Storage Controller is typically a RAID or SAS adapter
+#, c-format
+msgid "%s Storage Controller Update"
+msgstr "%s saqlaş kontrolleri yangilanişi"
+
+#. TRANSLATORS: Network Interface refers to the physical
+#. * PCI card, not the logical wired connection
+#, c-format
+msgid "%s Network Interface Update"
+msgstr "%s tarmoq interfeysi yangilanişi"
+
+#. TRANSLATORS: Video Display refers to the laptop internal display or
+#. * external monitor
+#, c-format
+msgid "%s Display Update"
+msgstr "%s displey yangilanişi"
+
+#. TRANSLATORS: BMC refers to baseboard management controller which
+#. * is the device that updates all the other firmware on the system
+#, c-format
+msgid "%s BMC Update"
+msgstr "%s BMC yangilanişi"
+
+#. TRANSLATORS: Receiver refers to a radio device, e.g. a tiny Bluetooth
+#. * device that stays in the USB port so the wireless peripheral works
+#, c-format
+msgid "%s USB Receiver Update"
+msgstr "%s USB qabul qilgiç yangilanişi"
+
+#. TRANSLATORS: drive refers to a storage device, e.g. SATA disk
+#, c-format
+msgid "%s Drive Update"
+msgstr "%s disk yangilanişi"
+
+#. TRANSLATORS: flash refers to solid state storage, e.g. UFS or eMMC
+#, c-format
+msgid "%s Flash Drive Update"
+msgstr "%s fleşka yangilanişi"
+
+#. TRANSLATORS: SSD refers to a Solid State Drive, e.g. non-rotating
+#. * SATA or NVMe disk
+#, c-format
+msgid "%s SSD Update"
+msgstr "%s SSD yangilanişi"
+
+#. TRANSLATORS: GPU refers to a Graphics Processing Unit, e.g.
+#. * the "video card"
+#, c-format
+msgid "%s GPU Update"
+msgstr "%s GPU yangilanişi"
+
+#. TRANSLATORS: Dock refers to the port replicator hardware laptops are
+#. * cradled in, or lowered onto
+#, c-format
+msgid "%s Dock Update"
+msgstr "%s dok-stansiya yangilanişi"
+
+#. TRANSLATORS: Dock refers to the port replicator device connected
+#. * by plugging in a USB cable -- which may or may not also provide power
+#, c-format
+msgid "%s USB Dock Update"
+msgstr "%s USB dok-stansiya yangilanişi"
+
+#. TRANSLATORS: a device that can read your fingerprint pattern
+#, c-format
+msgid "%s Fingerprint Reader Update"
+msgstr "%s barmoq izi skaneri yangilanişi"
+
+#. TRANSLATORS: a large pressure-sensitive drawing area typically used
+#. * by artists and digital artists
+#, c-format
+msgid "%s Graphics Tablet Update"
+msgstr "%s grafik planşet yangilanişi"
+
+#. TRANSLATORS: an input device used by gamers, e.g. a joystick
+#, c-format
+msgid "%s Input Controller Update"
+msgstr "%s kiritiş kontrolleri yangilanişi"
+
+#. TRANSLATORS: two miniature speakers attached to your ears
+#, c-format
+msgid "%s Headphones Update"
+msgstr "%s quloqçin yangilanişi"
+
+#. TRANSLATORS: headphones with an integrated microphone
+#, c-format
+msgid "%s Headset Update"
+msgstr "%s garnitura yangilanişi"
+
+#. TRANSLATORS: a display that can detect touch input from a user
+#, c-format
+msgid "%s Touchscreen Update"
+msgstr "%s sensorli ekran yangilanişi"
+
+#. TRANSLATORS: a specific part of hardware,
+#. * the first %s is the device type, e.g. 'HDMI`
+#, c-format
+msgid "%s Expansion Card"
+msgstr "%s kengaytiriş kartasi"
+
+#. TRANSLATORS: this is the fallback where we don't know if the release
+#. * is updating the system, the device, or a device class, or something else
+#. --
+#. * the first %s is the device name, e.g. 'ThinkPad P50`
+#, c-format
+msgid "%s Update"
+msgstr "%s yangilanişi"
+
+#. TRANSLATORS: The BIOS setting can only be changed to fixed values
+msgid "Enumeration"
+msgstr "Sanab ötiş"
+
+#. TRANSLATORS: The BIOS setting only accepts integers in a fixed range
+msgid "Integer"
+msgstr "Butun son"
+
+#. TRANSLATORS: The BIOS setting accepts strings
+msgid "String"
+msgstr "Satr"
+
+#. TRANSLATORS: type of BIOS setting
+msgid "Setting type"
+msgstr "Sozlama turi"
+
+#. TRANSLATORS: value of a BIOS setting cannot be read back
+msgid "Write-only (not readable)"
+msgstr "Faqat yoziş uçun (öqib bölmaydi)"
+
+#, c-format
+msgid "Run without '%s' to see"
+msgstr "Köriş uçun '%s' siz işga tuşiring"
+
+#. TRANSLATORS: current value of a BIOS setting
+msgid "Current Value"
+msgstr "Joriy qiymat"
+
+#. TRANSLATORS: description of BIOS setting
+#. TRANSLATORS: multiline description of device
+msgid "Description"
+msgstr "Tavsif"
+
+#. TRANSLATORS: vendor-neutral AppStream identifier of a BIOS setting
+msgid "AppStream ID"
+msgstr "AppStream ID"
+
+#. TRANSLATORS: icon name for a BIOS setting
+msgid "Icon"
+msgstr "Belgi"
+
+#. TRANSLATORS: item is TRUE
+msgid "True"
+msgstr "Rost"
+
+#. TRANSLATORS: item is FALSE
+msgid "False"
+msgstr "Yolğon"
+
+#. TRANSLATORS: BIOS setting is read only
+msgid "Read Only"
+msgstr "Faqat öqiş uçun"
+
+#. TRANSLATORS: Lowest valid integer for BIOS setting
+msgid "Minimum value"
+msgstr "Minimal qiymat"
+
+#. TRANSLATORS: Highest valid integer for BIOS setting
+msgid "Maximum value"
+msgstr "Maksimal qiymat"
+
+#. TRANSLATORS: Scalar increment for integer BIOS setting
+msgid "Scalar Increment"
+msgstr "Skalyar qadam"
+
+#. TRANSLATORS: Shortest valid string for BIOS setting
+msgid "Minimum length"
+msgstr "Minimal uzunlik"
+
+#. TRANSLATORS: Longest valid string for BIOS setting
+msgid "Maximum length"
+msgstr "Maksimal uzunlik"
+
+#. TRANSLATORS: Possible values for a bios setting
+msgid "Possible Values"
+msgstr "Mumkin qiymatlar"
+
+#. TRANSLATORS: duration in seconds
+#, c-format
+msgid "%u second"
+msgid_plural "%u seconds"
+msgstr[0] "%u soniya"
+msgstr[1] "%u soniya"
+
+#. TRANSLATORS: duration in minutes
+#, c-format
+msgid "%u minute"
+msgid_plural "%u minutes"
+msgstr[0] "%u daqiqa"
+msgstr[1] "%u daqiqa"
+
+#. TRANSLATORS: duration in hours
+#, c-format
+msgid "%u hour"
+msgid_plural "%u hours"
+msgstr[0] "%u soat"
+msgstr[1] "%u soat"
+
+#. TRANSLATORS: duration in days!
+#, c-format
+msgid "%u day"
+msgid_plural "%u days"
+msgstr[0] "%u kun"
+msgstr[1] "%u kun"
+
+#. TRANSLATORS: Must be plugged into an outlet
+msgid "System requires external power source"
+msgstr "Tizimga taşqi quvvat manbai kerak"
+
+#. TRANSLATORS: Is locked and can be unlocked
+msgid "Device is locked"
+msgstr "Qurilma qulflangan"
+
+#. TRANSLATORS: Is found in current metadata
+msgid "Supported on remote server"
+msgstr "Masofaviy serverda qöllanadi"
+
+#. TRANSLATORS: Requires a bootloader mode to be manually enabled by the user
+msgid "Requires a bootloader"
+msgstr "Yuklovçi kerak"
+
+#. TRANSLATORS: Requires a reboot to apply firmware or to reload hardware
+msgid "Needs a reboot after installation"
+msgstr "Örnatişdan keyin qayta işga tuşiriş kerak"
+
+#. TRANSLATORS: Requires system shutdown to apply firmware
+msgid "Needs shutdown after installation"
+msgstr "Örnatişdan keyin öçiriş kerak"
+
+#. TRANSLATORS: Has been reported to a metadata server
+msgid "Reported to remote server"
+msgstr "Masofaviy serverga xabar berildi"
+
+#. TRANSLATORS: User has been notified
+msgid "User has been notified"
+msgstr "Foydalanuvçiga xabar berildi"
+
+#. TRANSLATORS: Is currently in bootloader mode
+msgid "Is in bootloader mode"
+msgstr "Yuklovçi rejimida"
+
+#. TRANSLATORS: the hardware is waiting for the user to do something
+msgid "Device is waiting to be plugged back in"
+msgstr "Qurilma qayta ulanişini kutmoqda"
+
+#. TRANSLATORS: Device update needs to be separately activated
+msgid "Device update needs activation"
+msgstr "Qurilma yangilanişini faollaştiriş kerak"
+
+#. TRANSLATORS: Device will not return after update completes
+msgid "Device will not re-appear after update completes"
+msgstr "Yangilaş tugagandan keyin qurilma qayta paydo bölmaydi"
+
+#. TRANSLATORS: Device supports some form of checksum verification
+msgid "Cryptographic hash verification is available"
+msgstr "Kriptografik haş tekşiruvi mavjud"
+
+#. TRANSLATORS: Device supports a safety mechanism for flashing
+msgid "Device stages updates"
+msgstr "Qurilma yangilanişlarni bosqiçma-bosqich tayyorlaydi"
+
+#. TRANSLATORS: Device supports a safety mechanism for flashing
+msgid "Device can recover flash failures"
+msgstr "Qurilma yoziş nosozliklaridan tiklana oladi"
+
+#. TRANSLATORS: Device remains usable during update
+msgid "Device is usable for the duration of the update"
+msgstr "Qurilmadan yangilaş davomida foydalaniş mumkin"
+
+#. TRANSLATORS: a version check is required for all firmware
+msgid "Device firmware is required to have a version check"
+msgstr "Qurilma proşivkasi versiya tekşiruvidan ötişi şart"
+
+#. TRANSLATORS: the device cannot update from A->C and has to go A->B->C
+msgid "Device is required to install all provided releases"
+msgstr "Qurilma taqdim etilgan barça relizlarni örnatişi şart"
+
+#. TRANSLATORS: there is more than one supplier of the firmware
+msgid "Device supports switching to a different branch of firmware"
+msgstr "Qurilma boşqa proşivka tarmoğiga ötişni qöllaydi"
+
+#. TRANSLATORS: save the old firmware to disk before installing the new one
+msgid "Device will backup firmware before installing"
+msgstr "Qurilma örnatişdan oldin proşivkaning zaxira nusxasini oladi"
+
+#. TRANSLATORS: on some systems certain devices have to have matching
+#. versions,
+#. * e.g. the EFI driver for a given network card cannot be different
+msgid "All devices of the same type will be updated at the same time"
+msgstr "Bir xil turdagi barça qurilmalar bir vaqtda yangilanadi"
+
+#. TRANSLATORS: some devices can only be updated to a new semver and cannot
+#. * be downgraded or reinstalled with the existing version
+msgid "Only version upgrades are allowed"
+msgstr "Faqat versiyani oşirişga ruxsat beriladi"
+
+#. TRANSLATORS: currently unreachable, perhaps because it is in a lower power
+#. state
+#. * or is out of wireless range
+msgid "Device is unreachable"
+msgstr "Qurilmaga ulanib bölmaydi"
+
+#. TRANSLATORS: we might ask the user the recovery key when next booting
+#. Windows
+msgid "Full disk encryption secrets may be invalidated when updating"
+msgstr "Yangilaşda töliq disk şifrlaş sirlari yaroqsiz bölib qolişi mumkin"
+
+#. TRANSLATORS: firmware is verified on-device the payload using strong crypto
+msgid "Signed Payload"
+msgstr "Imzolangan yuk"
+
+#. TRANSLATORS: firmware payload is unsigned and it is possible to modify it
+msgid "Unsigned Payload"
+msgstr "Imzolanmagan yuk"
+
+#. TRANSLATORS: this device is not actually real
+msgid "Emulated"
+msgstr "Emulyatsiya qilingan"
+
+#. TRANSLATORS: we're saving all USB events for emulation
+msgid "Tagged for emulation"
+msgstr "Emulyatsiya uçun belgilangan"
+
+#. TRANSLATORS: stay on one firmware version unless the new version is
+#. explicitly
+#. * specified
+msgid "Installing a specific release is explicitly required"
+msgstr "Muayyan relizni örnatiş aniq talab qilinadi"
+
+#. TRANSLATORS: we can save all device enumeration events for emulation
+msgid "Can tag for emulation"
+msgstr "Emulyatsiya uçun belgilaş mumkin"
+
+#. TRANSLATORS: a raw flash chip written using an external programmer
+msgid "Programmer target"
+msgstr "Dasturlovçi nişoni"
+
+#. TRANSLATORS: the screen might go black, but will come back without user
+#. action
+msgid "Displays may flicker or turn off during the update"
+msgstr "Yangilaş vaqtida displeylar miltillaşi yoki öçişi mumkin"
+
+#. TRANSLATORS: ask the user to do a simple task which should be translated
+msgid "Message"
+msgstr "Xabar"
+
+#. TRANSLATORS: show the user a generic image that can be themed
+msgid "Image"
+msgstr "Rasm"
+
+#. TRANSLATORS: ask the user a question, and it will not be translated
+msgid "Message (custom)"
+msgstr "Xabar (maxsus)"
+
+#. TRANSLATORS: show the user a random image from the internet
+msgid "Image (custom)"
+msgstr "Rasm (maxsus)"
+
+#. TRANSLATORS: the update state of the specific device
+msgid "Pending"
+msgstr "Kutilmoqda"
+
+#. TRANSLATORS: the update state of the specific device
+msgid "Success"
+msgstr "Muvaffaqiyatli"
+
+#. TRANSLATORS: the update state of the specific device
+msgid "Failed"
+msgstr "Bajarilmadi"
+
+#. TRANSLATORS: the update state of the specific device
+msgid "Transient failure"
+msgstr "Vaqtinçalik nosozlik"
+
+#. TRANSLATORS: as in laptop battery power
+msgid "System power is too low"
+msgstr "Tizim quvvati juda past"
+
+#. TRANSLATORS: as in laptop battery power
+#, c-format
+msgid "System power is too low (%u%%, requires %u%%)"
+msgstr "Tizim quvvati juda past (%u%%, %u%% kerak)"
+
+#. TRANSLATORS: for example, a Bluetooth mouse that is in powersave mode
+msgid "Device is unreachable, or out of wireless range"
+msgstr "Qurilmaga ulanib bölmaydi yoki u simsiz aloqa doirasidan taşqarida"
+
+#. TRANSLATORS: for example the batteries *inside* the Bluetooth mouse
+msgid "Device battery power is too low"
+msgstr "Qurilma batareyasi quvvati juda past"
+
+#. TRANSLATORS: for example the batteries *inside* the Bluetooth mouse
+#, c-format
+msgid "Device battery power is too low (%u%%, requires %u%%)"
+msgstr "Qurilma batareyasi quvvati juda past (%u%%, %u%% kerak)"
+
+#. TRANSLATORS: usually this is when we're waiting for a reboot
+msgid "Device is waiting for the update to be applied"
+msgstr "Qurilma yangilaş qöllanişini kutmoqda"
+
+#. TRANSLATORS: as in, wired mains power for a laptop
+msgid "Device requires AC power to be connected"
+msgstr "Qurilmaga tarmoq quvvatini ulaş kerak"
+
+#. TRANSLATORS: lid means "laptop top cover"
+msgid "Device cannot be updated while the lid is closed"
+msgstr "Qopqoq yopiq bölsa, qurilmani yangilab bölmaydi"
+
+#. TRANSLATORS: emulated means we are pretending to be a different model
+msgid "Device is emulated"
+msgstr "Qurilma emulyatsiya qilingan"
+
+#. TRANSLATORS: The device cannot be updated due to missing vendor's license.
+msgid "Device requires a software license to update"
+msgstr "Qurilmani yangilaş uçun dastur litsenziyasi kerak"
+
+#. TRANSLATORS: an application is preventing system updates
+msgid "All devices are prevented from update by system inhibit"
+msgstr "Tizim tösiği tufayli barça qurilmalarni yangilaş taqiqlangan"
+
+#. TRANSLATORS: another application is updating the device already
+msgid "An update is in progress"
+msgstr "Yangilaş davom etmoqda"
+
+#. TRANSLATORS: device cannot be interrupted, for instance taking a phone call
+msgid "Device is in use"
+msgstr "Qurilma işlatilmoqda"
+
+#. TRANSLATORS: device does not have a display connected
+msgid "Device requires a display to be plugged in"
+msgstr "Qurilmaga displey ulaş kerak"
+
+#. TRANSLATORS: we have two ways of communicating with the device, so we hide
+#. one
+msgid "Device is lower priority than an equivalent device"
+msgstr "Qurilma unga teng qurilmadan pastroq ustuvorlikda"
+
+#. TRANSLATORS: firmware is signed with insecure key
+msgid "System has been signed with an insecure key"
+msgstr "Tizim xavfsiz bölmagan kalit bilan imzolangan"
+
+#. TRANSLATORS: firmware is locked from the BIOS
+msgid "Device firmware has been locked"
+msgstr "Qurilma proşivkasi qulflangan"
+
+#. TRANSLATORS: Name of hardware
+msgid "Unknown Device"
+msgstr "Nomaʼlum qurilma"
+
+#. TRANSLATORS: ID for hardware, typically a SHA1 sum
+msgid "Device ID"
+msgstr "Qurilma ID"
+
+#. TRANSLATORS: version number of previous firmware
+msgid "Previous version"
+msgstr "Avvalgi versiya"
+
+#. TRANSLATORS: version number of current firmware
+msgid "Current version"
+msgstr "Joriy versiya"
+
+#. TRANSLATORS: largest version number installable on device
+msgid "Maximum Version"
+msgstr "Maksimal versiya"
+
+#. TRANSLATORS: webpage for the specific device
+msgid "URL"
+msgstr "URL"
+
+#. TRANSLATORS: the stream of firmware, e.g. nonfree
+msgid "Release Branch"
+msgstr "Reliz tarmoği"
+
+#. TRANSLATORS: hardware state, e.g. "pending"
+msgid "Update State"
+msgstr "Yangilaş holati"
+
+#. TRANSLATORS: first percentage is current value, 2nd percentage is the
+#. * lowest limit the firmware update is allowed for the update to happen
+#, c-format
+msgid "%u%% (threshold %u%%)"
+msgstr "%u%% (çegara %u%%)"
+
+#. TRANSLATORS: refers to the battery inside the peripheral device
+msgid "Battery"
+msgstr "Batareya"
+
+#. TRANSLATORS: reasons the device is not updatable
+msgid "Problems"
+msgstr "Muammolar"
+
+#. TRANSLATORS: the original time/date the device was modified
+msgid "Last modified"
+msgstr "Oxirgi özgartirilgan"
+
+#. TRANSLATORS: global ID common to all similar hardware
+msgid "GUID"
+msgid_plural "GUIDs"
+msgstr[0] "GUID"
+msgstr[1] "GUID lar"
+
+#. TRANSLATORS: description of device ability
+msgid "Device Flags"
+msgstr "Qurilma bayroqlari"
+
+#. TRANSLATORS: description of the device requests
+msgid "Device Requests"
+msgstr "Qurilma sörovlari"
+
+#. TRANSLATORS: issue fixed with the release, e.g. CVE
+msgid "Issue"
+msgid_plural "Issues"
+msgstr[0] "Muammo"
+msgstr[1] "Muammolar"
+
+#. TRANSLATORS: Plugin is active only if hardware is found
+msgid "Enabled if hardware matches"
+msgstr "Uskuna mos kelsa yoqiladi"
+
+#. TRANSLATORS: Plugin is active and in use
+msgid "Ready"
+msgstr "Tayyor"
+
+#. TRANSLATORS: not required for this system
+msgid "Required hardware was not found"
+msgstr "Kerakli uskuna topilmadi"
+
+#. TRANSLATORS: system is not booted in UEFI mode
+msgid "UEFI firmware can not be updated in legacy BIOS mode"
+msgstr "Eski BIOS rejimida UEFI proşivkasini yangilab bölmaydi"
+
+#. TRANSLATORS: capsule updates are an optional BIOS feature
+msgid "UEFI capsule updates not available or enabled in firmware setup"
+msgstr ""
+"UEFI capsule yangilanişlari mavjud emas yoki proşivka sozlamalarida "
+"yoqilmagan"
+
+#. TRANSLATORS: user needs to run a command, %1 is 'fwupdmgr unlock'
+#, c-format
+msgid "Firmware updates disabled; run '%s' to enable"
+msgstr "Proşivka yangilanişlari öçirilgan; yoqiş uçun '%s' ni işga tuşiring"
+
+#. TRANSLATORS: user needs to run a command
+msgid "Authentication details are required"
+msgstr "Autentifikatsiya maʼlumotlari kerak"
+
+#. TRANSLATORS: no peeking
+msgid "Configuration is only readable by the system administrator"
+msgstr "Sozlamani faqat tizim administratori öqiy oladi"
+
+#. TRANSLATORS: the plugin was created from a .so object, and was not built-in
+msgid "Loaded from an external module"
+msgstr "Taşqi moduldan yuklangan"
+
+#. TRANSLATORS: check various UEFI and ACPI tables are unchanged after the
+#. update
+msgid "Will measure elements of system integrity around an update"
+msgstr "Yangilaş atrofida tizim yaxlitligi elementlarini ölçaydi"
+
+#. TRANSLATORS: the user is using Gentoo/Arch and has screwed something up
+msgid "Required efivarfs filesystem was not found"
+msgstr "Kerakli efivarfs fayl tizimi topilmadi"
+
+#. TRANSLATORS: partition refers to something on disk, again, hey Arch users
+msgid "UEFI ESP partition not detected or configured"
+msgstr "UEFI ESP bölimi aniqlanmadi yoki sozlanmagan"
+
+#. TRANSLATORS: partition refers to something on disk, again, hey Arch users
+msgid "UEFI ESP partition may not be set up correctly"
+msgstr "UEFI ESP bölimi töğri sozlanmagan bölişi mumkin"
+
+#. TRANSLATORS: Failed to open plugin, hey Arch users
+msgid "Plugin dependencies missing"
+msgstr "Plagin boğliqliklari yöq"
+
+#. TRANSLATORS: The kernel does not support this plugin
+msgid "Running kernel is too old"
+msgstr "Işlayotgan yadro juda eski"
+
+#. TRANSLATORS: The plugin is only for testing
+msgid "Plugin is only for testing"
+msgstr "Plagin faqat sinov uçun"
+
+#. TRANSLATORS: The plugin enumeration might change the device current mode
+msgid "Plugin enumeration may change device state"
+msgstr "Plagin sanab ötişi qurilma holatini özgartirişi mumkin"
+
+#. TRANSLATORS: a non-free software license
+msgid "Proprietary"
+msgstr "Xususiy"
+
+#. TRANSLATORS: the release urgency
+msgid "Low"
+msgstr "Past"
+
+#. TRANSLATORS: the release urgency
+msgid "Medium"
+msgstr "Örta"
+
+#. TRANSLATORS: the release urgency
+msgid "High"
+msgstr "Yuqori"
+
+#. TRANSLATORS: the release urgency
+msgid "Critical"
+msgstr "Juda muhim"
+
+#. TRANSLATORS: We verified the payload against the server
+msgid "Trusted payload"
+msgstr "Işonçli yuk"
+
+#. TRANSLATORS: We verified the metadata against the server
+msgid "Trusted metadata"
+msgstr "Işonçli metamaʼlumotlar"
+
+#. TRANSLATORS: version is newer
+msgid "Is upgrade"
+msgstr "Yangilaş"
+
+#. TRANSLATORS: version is older
+msgid "Is downgrade"
+msgstr "Pasaytiriş"
+
+#. TRANSLATORS: version cannot be installed due to policy
+msgid "Blocked version"
+msgstr "Bloklangan versiya"
+
+#. TRANSLATORS: version cannot be installed due to policy
+msgid "Not approved"
+msgstr "Tasdiqlanmagan"
+
+#. TRANSLATORS: is not the main firmware stream
+msgid "Alternate branch"
+msgstr "Boşqa tarmoq"
+
+#. TRANSLATORS: is not supported by the vendor
+msgid "Community supported"
+msgstr "Hamjamiyat qöllaydi"
+
+#. TRANSLATORS: someone we trust has tested this
+msgid "Tested by trusted vendor"
+msgstr "Işonçli işlab çiqaruvçi sinagan"
+
+#. TRANSLATORS: release came from a local file or directory
+msgid "Local"
+msgstr "Mahalliy"
+
+#. TRANSLATORS: the %s is a vendor name, e.g. Lenovo
+#, c-format
+msgid "Tested by %s"
+msgstr "%s sinagan"
+
+#. TRANSLATORS: when the release was tested
+msgid "Tested"
+msgstr "Sinovdan ötgan"
+
+#. TRANSLATORS: the OS the release was tested on
+msgid "Distribution"
+msgstr "Distributiv"
+
+#. TRANSLATORS: the firmware old version
+msgid "Old version"
+msgstr "Eski versiya"
+
+#. TRANSLATORS: the fwupd version the release was tested on
+msgid "Version[fwupd]"
+msgstr "Versiya"
+
+#. TRANSLATORS: version number of new firmware
+msgid "New version"
+msgstr "Yangi versiya"
+
+#. TRANSLATORS: the server the file is coming from
+#. TRANSLATORS: remote identifier, e.g. lvfs-testing
+msgid "Remote ID"
+msgstr "Manba ID"
+
+#. TRANSLATORS: the exact component on the server
+msgid "Release ID"
+msgstr "Reliz ID"
+
+#. TRANSLATORS: one line variant of release (e.g. 'China')
+msgid "Variant"
+msgstr "Variant"
+
+#. TRANSLATORS: e.g. GPLv2+, Proprietary etc
+msgid "License"
+msgstr "Litsenziya"
+
+#. TRANSLATORS: when the update was built
+msgid "Created"
+msgstr "Yaratilgan"
+
+#. TRANSLATORS: how important the release is
+msgid "Urgency"
+msgstr "Şoşilinçlik"
+
+#. TRANSLATORS: more details about the update link
+msgid "Details"
+msgstr "Tafsilotlar"
+
+#. TRANSLATORS: source (as in code) link
+msgid "Source"
+msgstr "Manba"
+
+#. TRANSLATORS: Software Bill of Materials link
+msgid "SBOM"
+msgstr "SBOM"
+
+#. TRANSLATORS: length of time the update takes to apply
+msgid "Duration"
+msgstr "Davomiylik"
+
+#. TRANSLATORS: helpful image for the update
+msgid "Update Image"
+msgstr "Yangilaş tasviri"
+
+#. TRANSLATORS: release attributes
+msgid "Release Flags"
+msgstr "Reliz bayroqlari"
+
+#. TRANSLATORS: release tag set for release, e.g. lenovo-2021q3
+msgid "Tag"
+msgid_plural "Tags"
+msgstr[0] "Teg"
+msgstr[1] "Teglar"
+
+#. TRANSLATORS: hash to that exact firmware archive
+#. TRANSLATORS: remote checksum
+msgid "Checksum"
+msgstr "Nazorat yiğindisi"
+
+#. TRANSLATORS: remote type, e.g. remote or local
+msgid "Type"
+msgstr "Tur"
+
+#. TRANSLATORS: if we can get metadata from peer-to-peer clients
+msgid "P2P Metadata"
+msgstr "P2P metamaʼlumotlar"
+
+#. TRANSLATORS: if we can get metadata from peer-to-peer clients
+msgid "P2P Firmware"
+msgstr "P2P proşivka"
+
+#. TRANSLATORS: the age of the metadata
+msgid "Age"
+msgstr "Yoş"
+
+#. TRANSLATORS: how often we should refresh the metadata
+msgid "Refresh Interval"
+msgstr "Yangilaş oraliği"
+
+#. TRANSLATORS: the numeric priority
+msgid "Priority"
+msgstr "Ustuvorlik"
+
+#. TRANSLATORS: a username or password is required
+msgid "Requires Auth"
+msgstr "Autentifikatsiya kerak"
+
+#. TRANSLATORS: remote filename base
+msgid "Username"
+msgstr "Foydalanuvçi nomi"
+
+#. TRANSLATORS: the account token, a bit like a password
+msgid "Token"
+msgstr "Token"
+
+#. TRANSLATORS: filename of the local file
+msgid "Filename"
+msgstr "Fayl nomi"
+
+#. TRANSLATORS: filename of the local file
+msgid "Filename Signature"
+msgstr "Fayl nomi imzosi"
+
+#. TRANSLATORS: full path of the remote.conf file
+msgid "Filename Source"
+msgstr "Fayl nomi manbasi"
+
+#. TRANSLATORS: remote URI
+msgid "Metadata URI"
+msgstr "Metamaʼlumot URI"
+
+#. TRANSLATORS: remote URI
+msgid "Metadata Signature"
+msgstr "Metamaʼlumot imzosi"
+
+#. TRANSLATORS: remote URI
+msgid "Firmware Base URI"
+msgstr "Proşivka asosiy URI"
+
+#. TRANSLATORS: URI to send success/failure reports
+msgid "Report URI"
+msgstr "Hisobot URI"
+
+#. TRANSLATORS: Boolean value to automatically send reports
+msgid "Automatic Reporting"
+msgstr "Avtomatik hisobot beriş"
+
+#. TRANSLATORS: message text, with %1 as the device name
+#, c-format
+msgid ""
+"The update will continue when %s has been unplugged and plugged back in."
+msgstr "%s çiqarib qayta ulangandan keyin yangilaş davom etadi."
+
+#. TRANSLATORS: message text
+msgid ""
+"The update will continue when the device has been unplugged and plugged back"
+" in."
+msgstr "Qurilma çiqarib qayta ulangandan keyin yangilaş davom etadi."
+
+#. TRANSLATORS: message text, with %1 as the device name
+#, c-format
+msgid "The update will continue when the USB cable of %s has been unplugged."
+msgstr "%s ning USB kabeli çiqarilgandan keyin yangilaş davom etadi."
+
+#. TRANSLATORS: message text
+msgid "The update will continue when the device USB cable has been unplugged."
+msgstr "Qurilmaning USB kabeli çiqarilgandan keyin yangilaş davom etadi."
+
+#. TRANSLATORS: message text, with %1 as the device name
+#, c-format
+msgid ""
+"The update will continue when the USB cable of %s has been plugged back in."
+msgstr "%s ning USB kabeli qayta ulangandan keyin yangilaş davom etadi."
+
+#. TRANSLATORS: message text
+msgid ""
+"The update will continue when the device USB cable has been plugged back in."
+msgstr "Qurilmaning USB kabeli qayta ulangandan keyin yangilaş davom etadi."
+
+#. TRANSLATORS: warning message
+msgid "Press unlock on the device to continue the update process."
+msgstr ""
+"Yangilaş jarayonini davom ettiriş uçun qurilmada qulfni oçiş tugmasini "
+"bosing."
+
+#. TRANSLATORS: warning message shown after update has been scheduled
+msgid ""
+"Do not turn off your computer or remove the AC adaptor while the update is "
+"in progress."
+msgstr ""
+"Yangilaş davom etayotganda kompyuterni öçirmang va quvvat adapterini uzmang."
+
+#. TRANSLATORS: message text, with %1 as the device name
+#, c-format
+msgid "Unplug %s and replug it to continue the update process."
+msgstr "Yangilaş jarayonini davom ettiriş uçun %s ni çiqarib, qayta ulang."
+
+#. TRANSLATORS: message text
+msgid "Unplug the device and replug it to continue the update process."
+msgstr ""
+"Yangilaş jarayonini davom ettiriş uçun qurilmani çiqarib, qayta ulang."
+
+#. TRANSLATORS: message text, with %1 as the device name
+#, c-format
+msgid ""
+"The update will continue when the power cable of %s has been removed and "
+"plugged back in."
+msgstr ""
+"%s ning quvvat kabeli çiqarib qayta ulangandan keyin yangilaş davom etadi."
+
+#. TRANSLATORS: message text
+msgid ""
+"The update will continue when the device power cable has been removed and "
+"plugged back in."
+msgstr ""
+"Qurilmaning quvvat kabeli çiqarib qayta ulangandan keyin yangilaş davom "
+"etadi."
+
+#. TRANSLATORS: this is shown as a suffix for obsoleted tests
+msgid "(obsoleted)"
+msgstr "(eskirgan)"
+
+#. TRANSLATORS: HSI event title
+msgid "IOMMU device protection enabled"
+msgstr "IOMMU qurilma himoyasi yoqildi"
+
+#. TRANSLATORS: HSI event title
+msgid "IOMMU device protection disabled"
+msgstr "IOMMU qurilma himoyasi öçirildi"
+
+#. TRANSLATORS: HSI event title
+msgid "Kernel is no longer tainted"
+msgstr "Yadro endi buzilmagan"
+
+#. TRANSLATORS: HSI event title
+msgid "Kernel is tainted"
+msgstr "Yadro buzilgan"
+
+#. TRANSLATORS: HSI event title
+msgid "Kernel lockdown disabled"
+msgstr "Yadro qulflaş öçirildi"
+
+#. TRANSLATORS: HSI event title
+msgid "Kernel lockdown enabled"
+msgstr "Yadro qulflaş yoqildi"
+
+#. TRANSLATORS: HSI event title
+msgid "Pre-boot DMA protection is disabled"
+msgstr "Yuklaşdan oldingi DMA himoyasi öçirilgan"
+
+#. TRANSLATORS: HSI event title
+msgid "Pre-boot DMA protection is enabled"
+msgstr "Yuklaşdan oldingi DMA himoyasi yoqilgan"
+
+#. TRANSLATORS: HSI event title
+msgid "Secure Boot disabled"
+msgstr "Xavfsiz yuklaş öçirildi"
+
+#. TRANSLATORS: HSI event title
+msgid "Secure Boot enabled"
+msgstr "Xavfsiz yuklaş yoqildi"
+
+#. TRANSLATORS: HSI event title
+msgid "All TPM PCRs are valid"
+msgstr "Barça TPM PCR lari yaroqli"
+
+#. TRANSLATORS: HSI event title
+msgid "A TPM PCR is now an invalid value"
+msgstr "TPM PCR laridan biri endi yaroqsiz qiymatda"
+
+#. TRANSLATORS: HSI event title
+msgid "All TPM PCRs are now valid"
+msgstr "Barça TPM PCR lari endi yaroqli"
+
+#. TRANSLATORS: HSI event title
+msgid "TPM PCR0 reconstruction is invalid"
+msgstr "TPM PCR0 qayta tiklanişi yaroqsiz"
+
+#. TRANSLATORS: HSI event title
+msgid "TPM PCR0 reconstruction is now valid"
+msgstr "TPM PCR0 qayta tiklanişi endi yaroqli"
+
+#. TRANSLATORS: HSI event title
+msgid "UEFI memory protection is now locked"
+msgstr "UEFI xotira himoyasi endi qulflangan"
+
+#. TRANSLATORS: HSI event title
+msgid "UEFI memory protection is now unlocked"
+msgstr "UEFI xotira himoyasi endi qulfdan çiqarilgan"
+
+#. TRANSLATORS: HSI event title
+msgid "UEFI NX bootloader protection is now enabled"
+msgstr "UEFI NX yuklovçi himoyasi endi yoqilgan"
+
+#. TRANSLATORS: HSI event title
+msgid "UEFI NX bootloader protection is now disabled"
+msgstr "UEFI NX yuklovçi himoyasi endi öçirilgan"
+
+#. TRANSLATORS: HSI event title
+msgid "The UEFI certificate store is now up to date"
+msgstr "UEFI sertifikatlar ombori endi yangi"
+
+#. TRANSLATORS: HSI event title
+msgid "The UEFI certificate store no longer contains a test key"
+msgstr "UEFI sertifikatlar omborida endi sinov kaliti yöq"
+
+#. TRANSLATORS: HSI event title
+msgid "The UEFI certificate store now contains a test key"
+msgstr "UEFI sertifikatlar omborida endi sinov kaliti bor"
+
+#. TRANSLATORS: HSI event title
+msgid "HP SureStart is enabled"
+msgstr "HP SureStart yoqilgan"
+
+#. TRANSLATORS: HSI event title
+msgid "AMD microcode signature vulnerability fixed"
+msgstr "AMD mikrokod imzosi zaifligi tuzatildi"
+
+#. TRANSLATORS: %1 refers to some kind of security test, e.g. "SPI BIOS
+#. region".
+#. %2 refers to a result value, e.g. "Invalid"
+#, c-format
+msgid "%s disappeared: %s"
+msgstr "%s yöqoldi: %s"
+
+#. TRANSLATORS: %1 refers to some kind of security test, e.g. "Encrypted RAM".
+#. %2 refers to a result value, e.g. "Invalid"
+#, c-format
+msgid "%s appeared: %s"
+msgstr "%s paydo böldi: %s"
+
+#. TRANSLATORS: %1 refers to some kind of security test, e.g. "UEFI platform
+#. key".
+#. * %2 and %3 refer to results value, e.g. "Valid" and "Invalid"
+#, c-format
+msgid "%s changed: %s → %s"
+msgstr "%s özgardi: %s → %s"
+
+#. TRANSLATORS: title for host security events
+msgid "Host Security Events"
+msgstr "Xost xavfsizlik hodisalari"
+
+#. TRANSLATORS: now list devices with unfixed high-priority issues
+msgid "There are devices with issues:"
+msgstr "Muammoli qurilmalar bor:"
+
+#. TRANSLATORS: this is instructions on how to improve the HSI security level
+msgid "This system has a low HSI security level."
+msgstr "Bu tizimning HSI xavfsizlik darajasi past."
+
+#. TRANSLATORS: this is instructions on how to improve the HSI suffix
+msgid "This system has HSI runtime issues."
+msgstr "Bu tizimda HSI iş vaqti muammolari bor."
+
+#. TRANSLATORS: this is more background on a security measurement problem
+msgid "The TPM PCR0 differs from reconstruction."
+msgstr "TPM PCR0 qayta tiklanganidan farq qiladi."
+
+#. TRANSLATORS: CLI description
+msgid ""
+"This tool allows an administrator to query and control the fwupd daemon, "
+"allowing them to perform actions such as installing or downgrading firmware."
+msgstr ""
+"Bu vosita administratorga fwupd xizmatini söraş va boşqariş, masalan "
+"proşivkani örnatiş yoki pasaytiriş imkonini beradi."
+
+#. TRANSLATORS: program name
+msgid "Firmware Utility"
+msgstr "Proşivka yordamçi dasturi"
+
+#. TRANSLATORS: error message
+msgid "Unable to connect to service"
+msgstr "Xizmatga ulanib bölmadi"
+
+#. TRANSLATORS: error message
+#, c-format
+msgid "Unsupported daemon version %s, client version is %s"
+msgstr "Xizmat versiyasi %s qöllanmaydi, mijoz versiyasi %s"
+
+#. TRANSLATORS: the user needs to do something, e.g. remove the device
+msgid "Action Required:"
+msgstr "Amal kerak:"
+
+#. TRANSLATORS: %1 is a device name
+#, c-format
+msgid "Updating %s…"
+msgstr "%s yangilanmoqda…"
+
+#. TRANSLATORS: %1 is a device name
+#, c-format
+msgid "Downgrading %s…"
+msgstr "%s pasaytirilmoqda…"
+
+#. TRANSLATORS: %1 is a device name
+#, c-format
+msgid "Installing on %s…"
+msgstr "%s ga örnatilmoqda…"
+
+#. TRANSLATORS: device has been chosen by the daemon for the user
+msgid "Selected device"
+msgstr "Tanlangan qurilma"
+
+#. TRANSLATORS: get interactive prompt
+msgid "Choose device"
+msgstr "Qurilmani tanlang"
+
+#. TRANSLATORS: BKC is the industry name for the best known configuration and
+#. is a set
+#. * of firmware that works together
+#, c-format
+msgid "Your system is set up to the BKC of %s."
+msgstr "Tizimingiz %s ning BKC siga sozlangan."
+
+#. TRANSLATORS: %1 is the current device version number, and %2 is the
+#. command name, e.g. `fwupdmgr sync`
+#, c-format
+msgid ""
+"This device will be reverted back to %s when the %s command is performed."
+msgstr "%2$s buyruği bajarilganda bu qurilma %1$s ga qaytariladi."
+
+#. TRANSLATORS: the best known configuration is a set of software that we know
+#. works
+#. * well together. In the OEM and ODM industries it is often called a BKC
+msgid "Deviate from the best known configuration?"
+msgstr "Eng yaxşi maʼlum sozlamadan çetga çiqilsinmi?"
+
+#. TRANSLATORS: prompt to apply the update
+msgid "Perform operation?"
+msgstr "Amal bajarilsinmi?"
+
+#. TRANSLATORS: message letting the user know an downgrade is available
+#. * %1 is the device name and %2 and %3 are version strings
+#, c-format
+msgid "Downgrade %s from %s to %s?"
+msgstr "%s %s dan %s ga pasaytirilsinmi?"
+
+#. TRANSLATORS: message letting the user know an upgrade is available
+#. * %1 is the device name and %2 and %3 are version strings
+#, c-format
+msgid "Upgrade %s from %s to %s?"
+msgstr "%s %s dan %s ga yangilansinmi?"
+
+#. TRANSLATORS: message letting the user know an upgrade is available
+#. * %1 is the device name and %2 is a version string
+#, c-format
+msgid "Reinstall %s to %s?"
+msgstr "%s %s ga qayta örnatilsinmi?"
+
+#. TRANSLATORS: warn the user before updating, %1 is a device name
+#, c-format
+msgid "%s and all connected devices may not be usable while updating."
+msgstr ""
+"Yangilaş vaqtida %s va unga ulangan barça qurilmalardan foydalanib "
+"bölmasligi mumkin."
+
+#. TRANSLATORS: warn the user before
+#. * updating, %1 is a device name
+#, c-format
+msgid ""
+"%s must remain connected for the duration of the update to avoid damage."
+msgstr "Şikastlanmaslik uçun %s yangilaş davomida ulangan holda qolişi kerak."
+
+#. TRANSLATORS: warn the user before updating, %1 is a machine
+#. * name
+#, c-format
+msgid ""
+"%s must remain plugged into a power source for the duration of the update to"
+" avoid damage."
+msgstr ""
+"Şikastlanmaslik uçun %s yangilaş davomida quvvat manbaiga ulangan holda "
+"qolişi kerak."
+
+#. TRANSLATORS: title text, shown as a warning
+msgid "Displays May Turn Off"
+msgstr "Displeylar öçişi mumkin"
+
+#. TRANSLATORS: a black screen might look like the machine has crashed
+msgid ""
+"One or more displays may flicker or turn off during the update. Wait for the"
+" update to finish, and do not turn off your computer."
+msgstr ""
+"Yangilaş vaqtida bir yoki bir neçta displey miltillaşi yoki öçişi mumkin. "
+"Yangilaş tugaşini kuting va kompyuterni öçirmang."
+
+#. TRANSLATORS: the platform secret is stored in the PCRx registers on the TPM
+msgid ""
+"Some of the platform secrets may be invalidated when updating this firmware."
+msgstr ""
+"Bu proşivkani yangilaşda platformaning baʼzi sirlari yaroqsiz bölib qolişi "
+"mumkin."
+
+#. TRANSLATORS: 'recovery key' here refers to a code, rather than a physical
+#. metal thing
+msgid "Please ensure you have the volume recovery key before continuing."
+msgstr ""
+"Davom etişdan oldin tom tiklaş kalitingiz borligiga işonç hosil qiling."
+
+#. TRANSLATORS: the %1 is a URL to a wiki page
+#, c-format
+msgid "See %s for more details."
+msgstr "Batafsil maʼlumot uçun %s ga qarang."
+
+#. TRANSLATORS: title text, shown as a warning
+msgid "Full Disk Encryption Detected"
+msgstr "Töliq disk şifrlaş aniqlandi"
+
+#. TRANSLATORS: %1 is the firmware vendor, %2 is the device vendor name
+#, c-format
+msgid "The firmware from %s is not supplied by %s, the hardware vendor."
+msgstr "%s dan kelgan proşivkani uskuna işlab çiqaruvçisi %s taqdim etmagan."
+
+#. TRANSLATORS: %1 is the device vendor name
+#, c-format
+msgid ""
+"Your hardware may be damaged using this firmware, and installing this "
+"release may void any warranty with %s."
+msgstr ""
+"Bu proşivka uskunangizga zarar yetkazişi mumkin va bu relizni örnatiş %s "
+"bilan kafolatni bekor qilişi mumkin."
+
+#. TRANSLATORS: show and ask user to confirm --
+#. * %1 is the old branch name, %2 is the new branch name
+#, c-format
+msgid "Switch branch from %s to %s?"
+msgstr "Tarmoq %s dan %s ga almaştirilsinmi?"
+
+#. TRANSLATORS: should the branch be changed
+msgid "Do you understand the consequences of changing the firmware branch?"
+msgstr "Proşivka tarmoğini özgartiriş oqibatlarini tuşunasizmi?"
+
+#. TRANSLATORS: a remote here is like a 'repo' or software source
+msgid "Enable new remote?"
+msgstr "Yangi manba yoqilsinmi?"
+
+#. TRANSLATORS: should the remote still be enabled
+msgid "Agree and enable the remote?"
+msgstr "Rozi bölib, manba yoqilsinmi?"
+
+#. TRANSLATORS: unsupported build of the package
+msgid "This package has not been validated, it may not work properly."
+msgstr "Bu paket tekşirilmagan, u töğri işlamasligi mumkin."
+
+#. TRANSLATORS: a list of failed updates
+msgid "Devices that were previously not updated correctly:"
+msgstr "Avval töğri yangilanmagan qurilmalar:"
+
+#. TRANSLATORS: a list of successful updates
+msgid "Devices that have previously been updated successfully:"
+msgstr "Avval muvaffaqiyatli yangilangan qurilmalar:"
+
+#. TRANSLATORS: explain why we want to upload
+msgid ""
+"Uploading firmware reports helps hardware vendors to quickly identify "
+"failing and successful updates on real devices."
+msgstr ""
+"Proşivka hisobotlarini yuklaş uskuna işlab çiqaruvçilariga haqiqiy "
+"qurilmalardagi muvaffaqiyatsiz va muvaffaqiyatli yangilanişlarni tez "
+"aniqlaşga yordam beradi."
+
+#. TRANSLATORS: ask the user to upload
+msgid "Review and upload report now?"
+msgstr "Hisobot körib çiqilib, hozir yuklansinmi?"
+
+#. TRANSLATORS: metadata is downloaded
+msgid "Requires internet connection"
+msgstr "Internet aloqasi kerak"
+
+#. TRANSLATORS: offer to disable this nag
+msgid "Do you want to disable this feature for future updates?"
+msgstr "Kelgusi yangilanişlar uçun bu funksiyani öçirmoqçimisiz?"
+
+#. TRANSLATORS: offer to stop asking the question
+msgid "Do you want to upload reports automatically for future updates?"
+msgstr "Kelgusi yangilanişlar uçun hisobotlarni avtomatik yuklamoqçimisiz?"
+
+#. TRANSLATORS: explain why
+msgid "An update requires the system to shutdown to complete."
+msgstr "Yangilaşni yakunlaş uçun tizimni öçiriş kerak."
+
+#. TRANSLATORS: shutdown to apply the update
+msgid "Shutdown now?"
+msgstr "Hozir öçirilsinmi?"
+
+#. TRANSLATORS: explain why we want to reboot
+msgid "An update requires a reboot to complete."
+msgstr "Yangilaşni yakunlaş uçun qayta işga tuşiriş kerak."
+
+#. TRANSLATORS: reboot to apply the update
+msgid "Restart now?"
+msgstr "Hozir qayta işga tuşirilsinmi?"
+
+#. TRANSLATORS: no rebooting needed
+msgid "No reboot is necessary"
+msgstr "Qayta işga tuşiriş şart emas"
+
+#. TRANSLATORS: nothing attached that can be upgraded
+msgid "No hardware detected with firmware update capability"
+msgstr "Proşivkani yangilaş imkoniyatiga ega uskuna topilmadi"
+
+#. TRANSLATORS: title: the user needs to do something, e.g. remove the device
+msgid "Action Required"
+msgstr "Amal kerak"
+
+#. TRANSLATORS: this is for the device tests
+msgid "Did not find any devices with matching GUIDs"
+msgstr "Mos GUID li qurilmalar topilmadi"
+
+#. TRANSLATORS: this is for the device tests
+msgid "OK!"
+msgstr "OK!"
+
+#. TRANSLATORS: the inhibit ID is a short string like dbus-123456
+#, c-format
+msgid "Inhibit ID is %s."
+msgstr "Tösiq ID si: %s."
+
+#. TRANSLATORS: we can auto-uninhibit after a timeout
+#, c-format
+msgid "Automatically uninhibiting in %ums…"
+msgstr "%ums dan keyin tösiq avtomatik olib taşlanadi…"
+
+#. TRANSLATORS: CTRL^C [holding control, and then pressing C] will exit the
+#. program
+msgid "Use CTRL^C to cancel."
+msgstr "Bekor qiliş uçun CTRL^C dan foydalaning."
+
+#. TRANSLATORS: this CLI tool is now preventing system updates
+msgid "System Update Inhibited"
+msgstr "Tizim yangilanişi tösib qöyilgan"
+
+#. TRANSLATORS: the device is already connected
+msgid "Device already exists"
+msgstr "Qurilma allaqaçon mavjud"
+
+#. TRANSLATORS: the device showed up in time
+#, c-format
+msgid "Successfully waited %.0fms for device"
+msgstr "Qurilma %.0fms muvaffaqiyatli kutildi"
+
+#. TRANSLATORS: device tests can be specific to a CPU type
+#, c-format
+msgid "%u test was skipped"
+msgid_plural "%u tests were skipped"
+msgstr[0] "%u ta sinov ötkazib yuborildi"
+msgstr[1] "%u ta sinov ötkazib yuborildi"
+
+#. TRANSLATORS: success message
+msgid "Successfully installed firmware"
+msgstr "Proşivka muvaffaqiyatli örnatildi"
+
+#. show the user the entire data blob
+msgid "Target"
+msgstr "Maqsad"
+
+msgid "Payload"
+msgstr "Yuk"
+
+msgid "Signature"
+msgstr "Imzo"
+
+msgid "Proceed with upload?"
+msgstr "Yuklaş davom ettirilsinmi?"
+
+#. TRANSLATORS: the server sent the user a small message
+msgid "Update failure is a known issue, visit this URL for more information:"
+msgstr "Yangilaş xatosi maʼlum muammo, köproq maʼlumot uçun bu URL ga kiring:"
+
+#. TRANSLATORS: success message -- where the user has uploaded
+#. * success and/or failure reports to the remote server
+#, c-format
+msgid "Successfully uploaded %u report"
+msgid_plural "Successfully uploaded %u reports"
+msgstr[0] "%u ta hisobot muvaffaqiyatli yuklandi"
+msgstr[1] "%u ta hisobot muvaffaqiyatli yuklandi"
+
+#. TRANSLATORS: key for a offline report filename
+msgid "Saved report"
+msgstr "Hisobot saqlandi"
+
+#. TRANSLATORS: %1 is a device name, e.g. "ThinkPad Universal
+#. * ThunderBolt 4 Dock" and %2 is "fwupdmgr activate"
+#, c-format
+msgid "%s is pending activation; use %s to complete the update."
+msgstr ""
+"%s faollaştirişni kutmoqda; yangilaşni yakunlaş uçun %s dan foydalaning."
+
+#. TRANSLATORS: where the user has uploaded success and/or failure report to
+#. the server
+msgid "Successfully uploaded report"
+msgstr "Hisobot muvaffaqiyatli yuklandi"
+
+#. TRANSLATORS: success message when user refreshes device checksums
+msgid "Successfully updated device checksums"
+msgstr "Qurilma nazorat yiğindilari muvaffaqiyatli yangilandi"
+
+#. TRANSLATORS: explain why no metadata available
+msgid "No remotes are currently enabled so no metadata is available."
+msgstr "Hozir heç qanday manba yoqilmagan, şuning uçun metamaʼlumot yöq."
+
+#. TRANSLATORS: explain why no metadata available
+msgid "Metadata can be obtained from the Linux Vendor Firmware Service."
+msgstr "Metamaʼlumotlarni Linux Vendor Firmware Service dan oliş mumkin."
+
+#. TRANSLATORS: Turn on the remote
+msgid "Enable this remote?"
+msgstr "Bu manba yoqilsinmi?"
+
+msgid "Updating"
+msgstr "Yangilanmoqda"
+
+#. TRANSLATORS: error message for a user who ran fwupdmgr
+#. * refresh recently -- %1 is '--force'
+#, c-format
+msgid "Metadata is up to date; use %s to refresh again."
+msgstr "Metamaʼlumotlar yangi; qayta yangilaş uçun %s dan foydalaning."
+
+#. TRANSLATORS: success message -- where 'metadata' is information
+#. * about available firmware on the remote server
+msgid "Successfully downloaded new metadata:"
+msgstr "Yangi metamaʼlumotlar muvaffaqiyatli yuklandi:"
+
+#. TRANSLATORS: no devices that can be upgraded with new firmware
+msgid "No devices are updatable"
+msgstr "Yangilanadigan qurilmalar yöq"
+
+#. TRANSLATORS: how many devices could be updated in theory if
+#. we had the firmware locally
+#, c-format
+msgid "%u device is updatable"
+msgid_plural "%u devices are updatable"
+msgstr[0] "%u ta qurilmani yangilaş mumkin"
+msgstr[1] "%u ta qurilmani yangilaş mumkin"
+
+#. TRANSLATORS: how many devices have published updates on
+#. something like the LVFS
+#, c-format
+msgid ""
+"%u device is supported in the enabled remotes (an update has been published)"
+msgid_plural ""
+"%u devices are supported in the enabled remotes (an update has been "
+"published)"
+msgstr[0] ""
+"%u ta qurilma yoqilgan manbalarda qöllanadi (yangilaniş çiqarilgan)"
+msgstr[1] ""
+"%u ta qurilma yoqilgan manbalarda qöllanadi (yangilaniş çiqarilgan)"
+
+#. TRANSLATORS: success message -- the user can do this by-hand too
+msgid "Successfully refreshed metadata manually"
+msgstr "Metamaʼlumotlar qölda muvaffaqiyatli yangilandi"
+
+#. TRANSLATORS: no repositories to download from
+msgid "No releases available"
+msgstr "Mavjud relizlar yöq"
+
+#. TRANSLATORS: no repositories to download from
+msgid "No matching releases for search token"
+msgstr "Qidiruv söziga mos relizlar yöq"
+
+#. TRANSLATORS: get interactive prompt
+msgid "Choose release"
+msgstr "Relizni tanlang"
+
+#. TRANSLATORS: success message when user verified device checksums
+msgid "Successfully verified device checksums"
+msgstr "Qurilma nazorat yiğindilari muvaffaqiyatli tekşirildi"
+
+#. TRANSLATORS: the metadata is very out of date; %u is a number > 1
+#, c-format
+msgid ""
+"Firmware metadata has not been updated for %u day and may not be up to date."
+msgid_plural ""
+"Firmware metadata has not been updated for %u days and may not be up to "
+"date."
+msgstr[0] ""
+"Proşivka metamaʼlumotlari %u kun davomida yangilanmagan va eskirgan bölişi "
+"mumkin."
+msgstr[1] ""
+"Proşivka metamaʼlumotlari %u kun davomida yangilanmagan va eskirgan bölişi "
+"mumkin."
+
+#. TRANSLATORS: ask if we can update metadata
+msgid "Update now?"
+msgstr "Hozir yangilansinmi?"
+
+#. TRANSLATORS: message letting the user know no device
+#. * upgrade available due to missing on LVFS
+#. TRANSLATORS: message letting the user know no
+#. * device upgrade available due to missing on LVFS
+msgid "Devices with no available firmware updates:"
+msgstr "Proşivka yangilanişi mavjud bölmagan qurilmalar:"
+
+#. TRANSLATORS: message letting the user know no device upgrade available
+#. TRANSLATORS: message letting the user know no device
+#. * upgrade available
+msgid "Devices with the latest available firmware version:"
+msgstr "Eng sönggi mavjud proşivka versiyasiga ega qurilmalar:"
+
+#. TRANSLATORS: this is an error string
+msgid "No updatable devices"
+msgstr "Yangilanadigan qurilmalar yöq"
+
+#. TRANSLATORS: this is an error string
+msgid "No updates available"
+msgstr "Yangilanişlar yöq"
+
+#. TRANSLATORS: no repositories to download from
+msgid "No remotes available"
+msgstr "Manbalar yöq"
+
+#. TRANSLATORS: there are reasons the device can't update
+#, c-format
+msgid "%s is not currently updatable:"
+msgstr "%s ni hozirça yangilab bölmaydi:"
+
+#. TRANSLATORS: no update can be installed
+msgid "Nothing to do"
+msgstr "Qiladigan iş yöq"
+
+#. TRANSLATORS: message letting the user there is an update
+#. * waiting, but there is a reason it cannot be deployed
+msgid "Devices with firmware updates that need user action:"
+msgstr ""
+"Foydalanuvçi amalini talab qiladigan proşivka yangilanişli qurilmalar:"
+
+#. TRANSLATORS: success message for a per-remote setting change
+msgid "Successfully modified remote"
+msgstr "Manba muvaffaqiyatli özgartirildi"
+
+#. TRANSLATORS: success message
+msgid "Successfully enabled remote"
+msgstr "Manba muvaffaqiyatli yoqildi"
+
+#. TRANSLATORS: ask if we can update the metadata
+msgid "Do you want to refresh this remote now?"
+msgstr "Bu manbani hozir yangilamoqçimisiz?"
+
+#. TRANSLATORS: success message
+msgid "Successfully enabled and refreshed remote"
+msgstr "Manba muvaffaqiyatli yoqildi va yangilandi"
+
+#. TRANSLATORS: success message
+msgid "Successfully cleaned remote"
+msgstr "Manba muvaffaqiyatli tozalandi"
+
+#. TRANSLATORS: success message
+msgid "Successfully disabled remote"
+msgstr "Manba muvaffaqiyatli öçirildi"
+
+#. TRANSLATORS: this is now useless
+msgid "Delete the now-unused remote cache files?"
+msgstr "Endi işlatilmaydigan manba keş fayllari öçirilsinmi?"
+
+#. TRANSLATORS: message letting the user know no device downgrade available
+#. * %1 is the device name
+#, c-format
+msgid "No downgrades for %s"
+msgstr "%s uçun pasaytirişlar yöq"
+
+#. TRANSLATORS: get interactive prompt, where branch is the
+#. * supplier of the firmware, e.g. "non-free" or "free"
+msgid "Choose branch"
+msgstr "Tarmoqni tanlang"
+
+#. TRANSLATORS: shown when shutting down to switch to the new version
+msgid "Activating firmware update for"
+msgstr "Proşivka yangilanişi faollaştirilmoqda:"
+
+#. TRANSLATORS: success message -- where activation is making the new
+#. * firmware take effect, usually after updating offline
+msgid "Successfully activated all devices"
+msgstr "Barça qurilmalar muvaffaqiyatli faollaştirildi"
+
+#. TRANSLATORS: approved firmware has been checked by
+#. * the domain administrator
+msgid "There is no approved firmware."
+msgstr "Tasdiqlangan proşivka yöq."
+
+#. TRANSLATORS: approved firmware has been checked by
+#. * the domain administrator
+msgid "Approved firmware:"
+msgid_plural "Approved firmware:"
+msgstr[0] "Tasdiqlangan proşivka:"
+msgstr[1] "Tasdiqlangan proşivkalar:"
+
+#. TRANSLATORS: the update protocol is how firmware is deployed to the device
+msgid "No device update protocols found."
+msgstr "Qurilma yangilaş protokollari topilmadi."
+
+#. TRANSLATORS: changes only take effect on restart
+msgid "Restart the daemon to make the change effective?"
+msgstr "Özgariş kuçga kirişi uçun xizmat qayta işga tuşirilsinmi?"
+
+#. TRANSLATORS: success message -- a per-system setting value
+msgid "Successfully modified configuration value"
+msgstr "Sozlama qiymati muvaffaqiyatli özgartirildi"
+
+#. TRANSLATORS: success message -- a per-system setting value
+msgid "Successfully reset configuration values"
+msgstr "Sozlama qiymatlari muvaffaqiyatli tiklandi"
+
+#. TRANSLATORS: ask the user to share, %s is something
+#. * like: "Linux Vendor Firmware Service"
+#, c-format
+msgid "Upload these anonymous results to the %s to help other users?"
+msgstr ""
+"Boşqa foydalanuvçilarga yordam beriş uçun bu anonim natijalar %s ga "
+"yuklansinmi?"
+
+#. TRANSLATORS: success, so say thank you to the user
+msgid "Host Security ID attributes uploaded successfully, thanks!"
+msgstr "Xost xavfsizlik ID atributlari muvaffaqiyatli yuklandi, rahmat!"
+
+#. TRANSLATORS: can we JFDI?
+msgid "Automatically upload every time?"
+msgstr "Har safar avtomatik yuklansinmi?"
+
+#. TRANSLATORS: title prefix for the BIOS settings dialog
+msgid "Configuration Change Suggested"
+msgstr "Sozlamani özgartiriş tavsiya etiladi"
+
+#. TRANSLATORS: the %1 is a BIOS setting name.
+#. * %2 and %3 are the values, e.g. "True" or "Windows10"
+#, c-format
+msgid ""
+"This tool can change the BIOS setting '%s' from '%s' to '%s' automatically, "
+"but it will only be active after restarting the computer."
+msgstr ""
+"Bu vosita BIOS ning '%s' sozlamasini '%s' dan '%s' ga avtomatik özgartira "
+"oladi, lekin u faqat kompyuter qayta işga tuşgandan keyin faollaşadi."
+
+#. TRANSLATORS: the user has to manually recover; we can't do it
+msgid ""
+"You should ensure you are comfortable restoring the setting from the system "
+"firmware setup, as this change may cause the system to not boot into Linux "
+"or cause other system instability."
+msgstr ""
+"Sozlamani tizim proşivkasi sozlamalaridan tiklaşga işonçingiz komil bölişi "
+"kerak, çunki bu özgariş tizimning Linux ga yuklanmasligiga yoki boşqa "
+"beqarorlikka olib kelişi mumkin."
+
+#. TRANSLATORS: the %1 is a kernel command line key=value
+#, c-format
+msgid ""
+"This tool can change the kernel argument from '%s' to '%s', but it will only"
+" be active after restarting the computer."
+msgstr ""
+"Bu vosita yadro argumentini '%s' dan '%s' ga özgartira oladi, lekin u faqat "
+"kompyuter qayta işga tuşgandan keyin faollaşadi."
+
+#. TRANSLATORS: the %1 is a kernel command line key=value
+#, c-format
+msgid ""
+"This tool can add a kernel argument of '%s', but it will only be active "
+"after restarting the computer."
+msgstr ""
+"Bu vosita '%s' yadro argumentini qöşa oladi, lekin u faqat kompyuter qayta "
+"işga tuşgandan keyin faollaşadi."
+
+#. TRANSLATORS: the user has to manually recover; we can't do it
+msgid ""
+"You should ensure you are comfortable restoring the setting from a recovery "
+"or installation disk, as this change may cause the system to not boot into "
+"Linux or cause other system instability."
+msgstr ""
+"Sozlamani tiklaş yoki örnatiş diskidan tiklaşga işonçingiz komil bölişi "
+"kerak, çunki bu özgariş tizimning Linux ga yuklanmasligiga yoki boşqa "
+"beqarorlikka olib kelişi mumkin."
+
+#. TRANSLATORS: this is a string like 'HSI:2-U'
+msgid "Host Security ID:"
+msgstr "Xost xavfsizlik ID:"
+
+#. TRANSLATORS: command line option
+msgid "Show client and daemon versions"
+msgstr "Mijoz va xizmat versiyalarini körsatiş"
+
+#. TRANSLATORS: command line option
+msgid "Set the download retries for transient errors"
+msgstr "Vaqtinçalik xatolar uçun yuklab oliş urinişlari sonini belgilaş"
+
+#. TRANSLATORS: command line option
+msgid "Only use peer-to-peer networking when downloading files"
+msgstr "Fayllarni yuklab olişda faqat peer-to-peer tarmoqdan foydalaniş"
+
+#. TRANSLATORS: command line option
+msgid "Don't prompt for authentication (less details may be shown)"
+msgstr "Autentifikatsiya söramaslik (kamroq tafsilot körsatilişi mumkin)"
+
+#. TRANSLATORS: command line option
+msgid "Output in JSON format (disables all interactive prompts)"
+msgstr "JSON formatida çiqariş (barça interaktiv sörovlarni öçiradi)"
+
+#. TRANSLATORS: command line option
+msgid "Allow reinstalling existing firmware versions"
+msgstr "Mavjud proşivka versiyalarini qayta örnatişga ruxsat beriş"
+
+#. TRANSLATORS: command line option
+msgid "Allow downgrading firmware versions"
+msgstr "Proşivka versiyalarini pasaytirişga ruxsat beriş"
+
+#. TRANSLATORS: command line option
+msgid "Allow switching firmware branch"
+msgstr "Proşivka tarmoğini almaştirişga ruxsat beriş"
+
+#. TRANSLATORS: command line option
+msgid "Force the action by relaxing some runtime checks"
+msgstr "Baʼzi iş vaqti tekşiruvlarini yumşatib, amalni majburlaş"
+
+#. TRANSLATORS: command line option
+msgid "Answer yes to all questions"
+msgstr "Barça savollarga ha deb javob beriş"
+
+#. TRANSLATORS: command line option
+msgid "Sign the uploaded data with the client certificate"
+msgstr "Yuklangan maʼlumotlarni mijoz sertifikati bilan imzolaş"
+
+#. TRANSLATORS: command line option
+msgid "Do not check for unreported history"
+msgstr "Xabar berilmagan tarixni tekşirmaslik"
+
+#. TRANSLATORS: command line option
+msgid "Do not check for old metadata"
+msgstr "Eski metamaʼlumotlarni tekşirmaslik"
+
+#. TRANSLATORS: command line option
+msgid "Do not check if download remotes should be enabled"
+msgstr "Yuklab oliş manbalarini yoqiş kerakligini tekşirmaslik"
+
+#. TRANSLATORS: command line option
+msgid "Do not check or prompt for reboot after update"
+msgstr "Yangilaşdan keyin qayta işga tuşirişni tekşirmaslik va söramaslik"
+
+#. TRANSLATORS: command line option
+msgid "Do not perform device safety checks"
+msgstr "Qurilma xavfsizlik tekşiruvlarini bajarmaslik"
+
+#. TRANSLATORS: command line option
+msgid "Do not prompt for devices"
+msgstr "Qurilmalarni söramaslik"
+
+#. TRANSLATORS: command line option
+msgid "Show all results"
+msgstr "Barça natijalarni körsatiş"
+
+#. TRANSLATORS: command line option
+msgid "Show devices that are not updatable"
+msgstr "Yangilab bölmaydigan qurilmalarni körsatiş"
+
+#. TRANSLATORS: command line option
+msgid "Ignore SSL strict checks when downloading files"
+msgstr "Fayllarni yuklab olişda SSL qatʼiy tekşiruvlarini eʼtiborsiz qoldiriş"
+
+#. TRANSLATORS: command line option
+msgid "Do not prompt to fix security issues"
+msgstr "Xavfsizlik muammolarini tuzatişni söramaslik"
+
+#. TRANSLATORS: command line option
+msgid "Only install onto emulated devices"
+msgstr "Faqat emulyatsiya qilingan qurilmalarga örnatiş"
+
+#. TRANSLATORS: command line option
+msgid "Do not write to the history database"
+msgstr "Tarix maʼlumotlar bazasiga yozmaslik"
+
+#. TRANSLATORS: command line option
+msgid ""
+"Filter with a set of device flags using a ~ prefix to exclude, e.g. "
+"'internal,~needs-reboot'"
+msgstr ""
+"Qurilma bayroqlari töplami bilan saralaş, çiqarib taşlaş uçun ~ prefiksi, "
+"masalan 'internal,~needs-reboot'"
+
+#. TRANSLATORS: command line option
+msgid ""
+"Filter with a set of release flags using a ~ prefix to exclude, e.g. "
+"'trusted-release,~trusted-metadata'"
+msgstr ""
+"Reliz bayroqlari töplami bilan saralaş, çiqarib taşlaş uçun ~ prefiksi, "
+"masalan 'trusted-release,~trusted-metadata'"
+
+#. TRANSLATORS: command line option
+msgid ""
+"Filter to specific protocols, e.g. '~org.uefi.capsule' or 'org.nvmexpress'"
+msgstr ""
+"Muayyan protokollar böyiça saralaş, masalan '~org.uefi.capsule' yoki "
+"'org.nvmexpress'"
+
+#. TRANSLATORS: the user didn't read the man page, %1 is '--filter'
+#. TRANSLATORS: the user didn't read the man page,
+#. * %1 is '--filter-release'
+#, c-format
+msgid "Failed to parse flags for %s"
+msgstr "%s uçun bayroqlarni tahlil qilib bölmadi"
+
+#. TRANSLATORS: for the --verbose arg
+msgid "CLI Options"
+msgstr "Buyruq qatori variantlari"
+
+#. TRANSLATORS: for the --verbose arg
+msgid "Show CLI options"
+msgstr "Buyruq qatori variantlarini körsatiş"
+
+#. TRANSLATORS: this is a command alias, e.g. 'get-devices'
+#, c-format
+msgid "Alias to %s"
+msgstr "%s uçun taxallus"
+
+#. TRANSLATORS: error message
+msgid "Command not found"
+msgstr "Buyruq topilmadi"
+
+#. TRANSLATORS: the user is SOL for support...
+msgid ""
+"The daemon has loaded 3rd party code and is no longer supported by the "
+"upstream developers!"
+msgstr ""
+"Xizmat uçinçi tomon kodini yukladi va endi asosiy işlab çiquvçilar tomonidan"
+" qöllab-quvvatlanmaydi!"
+
+#. TRANSLATORS: %s is a link to a website
+#, c-format
+msgid "See %s for more information."
+msgstr "Köproq maʼlumot uçun %s ga qarang."
+
+#. TRANSLATORS: error message
+msgid "Invalid arguments"
+msgstr "Yaroqsiz argumentlar"
+
+#. TRANSLATORS: Configured a BIOS setting to a value
+#, c-format
+msgid "Set BIOS setting '%s' using '%s'."
+msgstr "BIOS ning '%s' sozlamasini '%s' yordamida örnatiş."
+
+#. TRANSLATORS: error message
+msgid "This system doesn't support firmware settings"
+msgstr "Bu tizim proşivka sozlamalarini qöllamaydi"
+
+#. TRANSLATORS: error message
+msgid "Unable to find attribute"
+msgstr "Atributni topib bölmadi"
+
+#. TRANSLATOR: This is the error message for
+#. * incorrect parameter
+msgid "Invalid arguments, expected an AppStream ID"
+msgstr "Yaroqsiz argumentlar, AppStream ID kutilgan edi"
+
+#. TRANSLATORS: we've fixed a security problem on the machine
+msgid "Fixed successfully"
+msgstr "Muvaffaqiyatli tuzatildi"
+
+#. TRANSLATORS: explain why we want to upload
+#, c-format
+msgid ""
+"Uploading a device list allows the %s team to know what hardware exists, and"
+" allows us to put pressure on vendors that do not upload firmware updates "
+"for their hardware."
+msgstr ""
+"Qurilmalar röyxatini yuklaş %s jamoasiga qanday uskunalar mavjudligini biliş"
+" va öz uskunasi uçun proşivka yangilanişlarini yuklamaydigan işlab "
+"çiqaruvçilarga bosim ötkaziş imkonini beradi."
+
+#. TRANSLATORS: ask the user to upload
+msgid "Upload data now?"
+msgstr "Maʼlumotlar hozir yuklansinmi?"
+
+#. TRANSLATORS: success, so say thank you to the user
+msgid "Device list uploaded successfully, thanks!"
+msgstr "Qurilmalar röyxati muvaffaqiyatli yuklandi, rahmat!"
+
+#. TRANSLATORS: we've fixed a security problem on the machine
+msgid "Fix reverted successfully"
+msgstr "Tuzatiş muvaffaqiyatli bekor qilindi"
+
+#. TRANSLATORS: remote refers to a website
+#. distributing fw, %1 is a name e.g. 'lvfs'
+#, c-format
+msgid "Enter your email address for remote '%s'"
+msgstr "'%s' manbasi uçun elektron poçta manzilingizni kiriting"
+
+#. TRANSLATORS: token refers to a password thing; %1 is a URL
+#, c-format
+msgid "To get a new token please go to %s and click 'Generate Token'"
+msgstr ""
+"Yangi token oliş uçun %s ga öting va 'Generate Token' tugmasini bosing"
+
+#. TRANSLATORS: remote refers to a website
+#. distributing fw, %1 is a name e.g. 'lvfs'
+#, c-format
+msgid "Enter your token for remote '%s'"
+msgstr "'%s' manbasi uçun tokeningizni kiriting"
+
+#. TRANSLATORS: we've gained access to a new firmware remote
+msgid "Remote enabled and refreshed successfully"
+msgstr "Manba muvaffaqiyatli yoqildi va yangilandi"
+
+#. TRANSLATORS: this is from ctrl+c
+msgid "Cancelled"
+msgstr "Bekor qilindi"
+
+#. TRANSLATORS: this is when a device is hotplugged
+msgid "Device added:"
+msgstr "Qurilma qöşildi:"
+
+#. TRANSLATORS: this is when a device is hotplugged
+msgid "Device removed:"
+msgstr "Qurilma olib taşlandi:"
+
+#. TRANSLATORS: this is when a device has been updated
+msgid "Device changed:"
+msgstr "Qurilma özgardi:"
+
+#. TRANSLATORS: this is when the daemon state changes
+msgid "Changed"
+msgstr "Özgardi"
+
+#. TRANSLATORS: command description
+msgid "Get all enabled plugins registered with the system"
+msgstr "Tizimda röyxatdan ötgan barça yoqilgan plaginlarni oliş"
+
+#. TRANSLATORS: command argument: uppercase, spaces->dashes
+msgid "[DEVICE-ID|GUID]"
+msgstr "[DEVICE-ID|GUID]"
+
+#. TRANSLATORS: command description
+msgid "Check if any devices are pending a reboot to complete update"
+msgstr ""
+"Yangilaşni yakunlaş uçun qayta işga tuşirişni kutayotgan qurilmalar "
+"borligini tekşiriş"
+
+#. TRANSLATORS: command description
+msgid "Restart or shut down the system to complete the pending updates"
+msgstr ""
+"Kutilayotgan yangilanişlarni yakunlaş uçun tizimni qayta işga tuşiriş yoki "
+"öçiriş"
+
+#. TRANSLATORS: command description
+msgid "Get all devices that support firmware updates"
+msgstr "Proşivka yangilaşni qöllaydigan barça qurilmalarni oliş"
+
+#. TRANSLATORS: command description
+msgid "Show history of firmware updates"
+msgstr "Proşivka yangilanişlari tarixini körsatiş"
+
+#. TRANSLATORS: command description
+msgid "Share firmware history with the developers"
+msgstr "Proşivka tarixini işlab çiquvçilar bilan baham köriş"
+
+#. TRANSLATORS: command description
+msgid "Export firmware history for manual upload"
+msgstr "Qölda yuklaş uçun proşivka tarixini eksport qiliş"
+
+#. TRANSLATORS: command argument: uppercase, spaces->dashes
+msgid "[DEVICE-ID|GUID] [VERSION]"
+msgstr "[DEVICE-ID|GUID] [VERSION]"
+
+#. TRANSLATORS: command description
+msgid "Install a specific firmware file on all devices that match"
+msgstr "Muayyan proşivka faylini mos keladigan barça qurilmalarga örnatiş"
+
+#. TRANSLATORS: command argument: uppercase, spaces->dashes
+msgid "FILE [DEVICE-ID|GUID]"
+msgstr "FILE [DEVICE-ID|GUID]"
+
+#. TRANSLATORS: command description
+msgid "Install a firmware file in cabinet format on this hardware"
+msgstr "Cabinet formatidagi proşivka faylini bu uskunaga örnatiş"
+
+#. TRANSLATORS: command argument: uppercase, spaces->dashes
+msgid "FILENAME DEVICE-ID [VERSION]"
+msgstr "FILENAME DEVICE-ID [VERSION]"
+
+#. TRANSLATORS: command description
+msgid "Write a raw firmware blob on a device"
+msgstr "Qurilmaga xom proşivka blobini yoziş"
+
+#. TRANSLATORS: command argument: uppercase, spaces->dashes
+msgid "FILE"
+msgstr "FILE"
+
+#. TRANSLATORS: command description
+msgid "Gets details about a firmware file"
+msgstr "Proşivka fayli haqida tafsilotlarni oliş"
+
+#. TRANSLATORS: command description
+msgid ""
+"Gets the list of updates for all specified devices, or all devices if "
+"unspecified"
+msgstr ""
+"Körsatilgan barça qurilmalar uçun, körsatilmagan bölsa barça qurilmalar uçun"
+" yangilanişlar röyxatini oliş"
+
+#. TRANSLATORS: command description
+msgid ""
+"Updates all specified devices to latest firmware version, or all devices if "
+"unspecified"
+msgstr ""
+"Körsatilgan barça qurilmalarni, körsatilmagan bölsa barça qurilmalarni eng "
+"sönggi proşivka versiyasiga yangilaş"
+
+#. TRANSLATORS: command description
+msgid "Checks cryptographic hash matches firmware"
+msgstr "Kriptografik haş proşivkaga mos kelişini tekşiriş"
+
+#. TRANSLATORS: command argument: uppercase, spaces->dashes
+msgid "DEVICE-ID|GUID"
+msgstr "DEVICE-ID|GUID"
+
+#. TRANSLATORS: command description
+msgid "Unlocks the device for firmware access"
+msgstr "Proşivkaga kiriş uçun qurilmani qulfdan çiqariş"
+
+#. TRANSLATORS: command description
+msgid "Clears the results from the last update"
+msgstr "Oxirgi yangilaş natijalarini tozalaş"
+
+#. TRANSLATORS: command description
+msgid "Gets the results from the last update"
+msgstr "Oxirgi yangilaş natijalarini oliş"
+
+#. TRANSLATORS: command description
+msgid "Gets the releases for a device"
+msgstr "Qurilma relizlarini oliş"
+
+#. TRANSLATORS: command argument: uppercase, spaces->dashes
+msgid "WORD"
+msgstr "WORD"
+
+#. TRANSLATORS: command description
+msgid "Finds firmware releases from the metadata"
+msgstr "Metamaʼlumotlardan proşivka relizlarini topiş"
+
+#. TRANSLATORS: command description
+msgid "Gets the configured remotes"
+msgstr "Sozlangan manbalarni oliş"
+
+#. TRANSLATORS: command description
+msgid "Downgrades the firmware on a device"
+msgstr "Qurilmadagi proşivkani pasaytiriş"
+
+#. TRANSLATORS: command argument: uppercase, spaces->dashes
+msgid "[FILE FILE_SIG REMOTE-ID]"
+msgstr "[FILE FILE_SIG REMOTE-ID]"
+
+#. TRANSLATORS: command description
+msgid "Refresh metadata from remote server"
+msgstr "Masofaviy serverdan metamaʼlumotlarni yangilaş"
+
+#. TRANSLATORS: command description
+msgid "Update the stored cryptographic hash with current ROM contents"
+msgstr "Saqlangan kriptografik haşni joriy ROM tarkibi bilan yangilaş"
+
+#. TRANSLATORS: command argument: uppercase, spaces->dashes
+msgid "REMOTE-ID KEY VALUE"
+msgstr "REMOTE-ID KEY VALUE"
+
+#. TRANSLATORS: command description
+msgid "Modifies a given remote"
+msgstr "Berilgan manbani özgartiriş"
+
+#. TRANSLATORS: command argument: uppercase, spaces->dashes
+msgid "REMOTE-ID"
+msgstr "REMOTE-ID"
+
+#. TRANSLATORS: command description
+msgid "Enables a given remote"
+msgstr "Berilgan manbani yoqiş"
+
+#. TRANSLATORS: command description
+msgid "Cleans a given remote"
+msgstr "Berilgan manbani tozalaş"
+
+#. TRANSLATORS: command description
+msgid "Disables a given remote"
+msgstr "Berilgan manbani öçiriş"
+
+#. TRANSLATORS: command argument: uppercase, spaces->dashes
+msgid "[REMOTE-ID] [USERNAME] [TOKEN]"
+msgstr "[REMOTE-ID] [USERNAME] [TOKEN]"
+
+#. TRANSLATORS: command description
+msgid "Enable an authenticated remote"
+msgstr "Autentifikatsiyali manbani yoqiş"
+
+#. TRANSLATORS: command description
+msgid "Activate devices"
+msgstr "Qurilmalarni faollaştiriş"
+
+#. TRANSLATORS: firmware approved by the admin
+msgid "Gets the list of approved firmware"
+msgstr "Tasdiqlangan proşivkalar röyxatini oliş"
+
+#. TRANSLATORS: the update protocol is how firmware is deployed
+msgid "Gets the list of update protocols used by devices"
+msgstr "Qurilmalar işlatadigan yangilaş protokollari röyxatini oliş"
+
+#. TRANSLATORS: command argument: uppercase, spaces->dashes
+msgid "FILENAME|CHECKSUM1[,CHECKSUM2][,CHECKSUM3]"
+msgstr "FILENAME|CHECKSUM1[,CHECKSUM2][,CHECKSUM3]"
+
+#. TRANSLATORS: command argument: uppercase, spaces->dashes
+msgid "[SECTION] KEY VALUE"
+msgstr "[SECTION] KEY VALUE"
+
+#. TRANSLATORS: sets something in the daemon configuration file
+msgid "Modifies a daemon configuration value"
+msgstr "Xizmat sozlama qiymatini özgartiriş"
+
+#. TRANSLATORS: command argument: uppercase, spaces->dashes
+msgid "SECTION"
+msgstr "SECTION"
+
+#. TRANSLATORS: sets something in the daemon configuration file
+msgid "Resets a daemon configuration section"
+msgstr "Xizmat sozlama bölimini tiklaş"
+
+#. TRANSLATORS: command description
+msgid "Reinstall current firmware on the device"
+msgstr "Qurilmaga joriy proşivkani qayta örnatiş"
+
+#. TRANSLATORS: command argument: uppercase, spaces->dashes
+msgid "[DEVICE-ID|GUID] [BRANCH]"
+msgstr "[DEVICE-ID|GUID] [BRANCH]"
+
+#. TRANSLATORS: command description
+msgid "Switch the firmware branch on the device"
+msgstr "Qurilmadagi proşivka tarmoğini almaştiriş"
+
+#. TRANSLATORS: command description
+msgid "Gets the host security attributes"
+msgstr "Xost xavfsizlik atributlarini oliş"
+
+#. TRANSLATORS: command description
+msgid "Sync firmware versions to the chosen configuration"
+msgstr "Proşivka versiyalarini tanlangan sozlamaga moslaştiriş"
+
+#. TRANSLATORS: command argument: uppercase, spaces->dashes
+msgid "LOCATION"
+msgstr "LOCATION"
+
+#. TRANSLATORS: command description
+msgid "Download a file"
+msgstr "Faylni yuklab oliş"
+
+#. TRANSLATORS: command argument: uppercase, spaces->dashes
+msgid "[FILENAME1] [FILENAME2]"
+msgstr "[FILENAME1] [FILENAME2]"
+
+#. TRANSLATORS: command description
+msgid "Test a device using a JSON manifest"
+msgstr "Qurilmani JSON manifest yordamida sinaş"
+
+#. TRANSLATORS: command description
+msgid "Emulate a device using a JSON manifest"
+msgstr "Qurilmani JSON manifest yordamida emulyatsiya qiliş"
+
+#. TRANSLATORS: command argument: uppercase, spaces->dashes
+msgid "[REASON] [TIMEOUT]"
+msgstr "[REASON] [TIMEOUT]"
+
+#. TRANSLATORS: command description
+msgid "Inhibit the system to prevent upgrades"
+msgstr "Yangilanişlarning oldini oliş uçun tizimni tösib qöyiş"
+
+#. TRANSLATORS: command argument: uppercase, spaces->dashes
+msgid "INHIBIT-ID"
+msgstr "INHIBIT-ID"
+
+#. TRANSLATORS: command description
+msgid "Uninhibit the system to allow upgrades"
+msgstr "Yangilanişlarga ruxsat beriş uçun tizim tösiğini olib taşlaş"
+
+#. TRANSLATORS: command argument: uppercase, spaces->dashes
+msgid "GUID|DEVICE-ID"
+msgstr "GUID|DEVICE-ID"
+
+#. TRANSLATORS: command description
+msgid "Wait for a device to appear"
+msgstr "Qurilma paydo bölişini kutiş"
+
+#. TRANSLATORS: command description
+msgid "Asks the daemon to quit"
+msgstr "Xizmatdan çiqişni söraş"
+
+#. TRANSLATORS: command argument: uppercase, spaces->dashes
+msgid "[SETTING1] [SETTING2] [--no-authenticate]"
+msgstr "[SETTING1] [SETTING2] [--no-authenticate]"
+
+#. TRANSLATORS: command description
+msgid ""
+"Retrieve BIOS settings.  If no arguments are passed all settings are "
+"returned"
+msgstr ""
+"BIOS sozlamalarini oliş.  Argument berilmasa, barça sozlamalar qaytariladi"
+
+#. TRANSLATORS: command argument: uppercase, spaces->dashes
+msgid "SETTING1 VALUE1 [SETTING2] [VALUE2]"
+msgstr "SETTING1 VALUE1 [SETTING2] [VALUE2]"
+
+#. TRANSLATORS: command description
+msgid "Sets one or more BIOS settings"
+msgstr "Bir yoki bir neçta BIOS sozlamasini örnatiş"
+
+#. TRANSLATORS: command description
+msgid "Adds devices to watch for future emulation"
+msgstr "Kelgusi emulyatsiya uçun kuzatiladigan qurilmalarni qöşiş"
+
+#. TRANSLATORS: command description
+msgid "Removes devices to watch for future emulation"
+msgstr "Kelgusi emulyatsiya uçun kuzatiladigan qurilmalarni olib taşlaş"
+
+#. TRANSLATORS: command argument: uppercase, spaces->dashes
+msgid "[APPSTREAM_ID]"
+msgstr "[APPSTREAM_ID]"
+
+#. TRANSLATORS: command description
+msgid "Fix a specific host security attribute"
+msgstr "Muayyan xost xavfsizlik atributini tuzatiş"
+
+#. TRANSLATORS: command description
+msgid "Undo the host security attribute fix"
+msgstr "Xost xavfsizlik atributi tuzatişini bekor qiliş"
+
+#. TRANSLATORS: command description
+msgid "Upload the list of updatable devices to a remote server"
+msgstr "Yangilanadigan qurilmalar röyxatini masofaviy serverga yuklaş"
+
+#. TRANSLATORS: command description
+msgid "Return all the hardware IDs for the machine"
+msgstr "Kompyuterning barça uskuna ID larini qaytariş"
+
+#. TRANSLATORS: command description
+msgid "Monitor the daemon for events"
+msgstr "Xizmat hodisalarini kuzatiş"
+
+#. TRANSLATORS: try to help
+msgid ""
+"Ignoring SSL strict checks, to do this automatically in the future export "
+"DISABLE_SSL_STRICT in your environment"
+msgstr ""
+"SSL qatʼiy tekşiruvlari eʼtiborsiz qoldirilmoqda; kelajakda buni avtomatik "
+"qiliş uçun muhitingizda DISABLE_SSL_STRICT ni eksport qiling"
+
+#. TRANSLATORS: try to help
+msgid ""
+"The system clock has not been set correctly and downloading files may fail."
+msgstr ""
+"Tizim soati töğri sozlanmagan, fayllarni yuklab oliş muvaffaqiyatsiz bölişi "
+"mumkin."
+
+#. TRANSLATORS: explain how to get help,
+#. * where $1 is something like 'fwupdmgr --help'
+#, c-format
+msgid "Use %s for help"
+msgstr "Yordam uçun %s dan foydalaning"
+
+#. TRANSLATORS: the user just typed in fwupdmgr with no command
+msgid "No command specified"
+msgstr "Heç qanday buyruq körsatilmagan"
+
+#. TRANSLATORS: a feature is something like "can show an image"
+msgid "Failed to set front-end features"
+msgstr "Front-end imkoniyatlarini örnatib bölmadi"
+
+#. TRANSLATORS: the user isn't reading the question
+#, c-format
+msgid "Please enter a number from 0 to %u:"
+msgstr "0 dan %u gaça son kiriting:"
+
+#. TRANSLATORS: the user isn't reading the question
+#. -- %1 is 'Y' and %2 is 'N'
+#, c-format
+msgid "Please enter either %s or %s:"
+msgstr "%s yoki %s ni kiriting:"
+
+#. TRANSLATORS: daemon is inactive
+msgid "Idle…"
+msgstr "Böş…"
+
+#. TRANSLATORS: decompressing the firmware file
+msgid "Decompressing…"
+msgstr "Oçilmoqda…"
+
+#. TRANSLATORS: parsing the firmware information
+msgid "Loading…"
+msgstr "Yuklanmoqda…"
+
+#. TRANSLATORS: restarting the device to pick up new F/W
+msgid "Restarting device…"
+msgstr "Qurilma qayta işga tuşirilmoqda…"
+
+#. TRANSLATORS: reading from the flash chips
+msgid "Reading…"
+msgstr "Öqilmoqda…"
+
+#. TRANSLATORS: writing to the flash chips
+msgid "Writing…"
+msgstr "Yozilmoqda…"
+
+#. TRANSLATORS: erasing contents of the flash chips
+msgid "Erasing…"
+msgstr "Öçirilmoqda…"
+
+#. TRANSLATORS: verifying we wrote the firmware correctly
+msgid "Verifying…"
+msgstr "Tekşirilmoqda…"
+
+#. TRANSLATORS: scheduling an update to be done on the next boot
+msgid "Scheduling…"
+msgstr "Rejalaştirilmoqda…"
+
+#. TRANSLATORS: downloading from a remote server
+msgid "Downloading…"
+msgstr "Yuklab olinmoqda…"
+
+#. TRANSLATORS: waiting for user to authenticate
+msgid "Authenticating…"
+msgstr "Autentifikatsiya qilinmoqda…"
+
+#. TRANSLATORS: waiting for device to do something
+msgid "Waiting…"
+msgstr "Kutilmoqda…"
+
+#. TRANSLATORS: time remaining for completing firmware flash
+msgid "Less than one minute remaining"
+msgstr "Bir daqiqadan kam qoldi"
+
+#. TRANSLATORS: more than a minute
+#, c-format
+msgid "%.0f minute remaining"
+msgid_plural "%.0f minutes remaining"
+msgstr[0] "%.0f daqiqa qoldi"
+msgstr[1] "%.0f daqiqa qoldi"
+
+#. TRANSLATORS: this is a prefix on the console
+msgid "WARNING"
+msgstr "WARNING"
+
+#. TRANSLATORS: turn on all debugging
+msgid "Show debugging information for all domains"
+msgstr "Barça domenlar uçun nosozlik maʼlumotini körsatiş"
+
+#. TRANSLATORS: turn on all debugging
+msgid "Do not include timestamp prefix"
+msgstr "Vaqt belgisi prefiksini qöşmaslik"
+
+#. TRANSLATORS: turn on all debugging
+msgid "Do not include log domain prefix"
+msgstr "Jurnal domeni prefiksini qöşmaslik"
+
+#. TRANSLATORS: this is for daemon development
+msgid "Show daemon verbose information for a particular domain"
+msgstr "Muayyan domen uçun xizmatning batafsil maʼlumotini körsatiş"
+
+#. TRANSLATORS: for the --verbose arg
+msgid "Debugging Options"
+msgstr "Nosozliklarni tuzatiş variantlari"
+
+#. TRANSLATORS: for the --verbose arg
+msgid "Show debugging options"
+msgstr "Nosozliklarni tuzatiş variantlarini körsatiş"
+
+#. TRANSLATORS: another fwupdtool instance is already running
+msgid "Failed to lock"
+msgstr "Qulflab bölmadi"
+
+#. TRANSLATORS: comment explaining result of command
+msgid "Successfully disabled test devices"
+msgstr "Sinov qurilmalari muvaffaqiyatli öçirildi"
+
+#. TRANSLATORS: comment explaining result of command
+msgid "Successfully enabled test devices"
+msgstr "Sinov qurilmalari muvaffaqiyatli yoqildi"
+
+#. TRANSLATORS: nothing found
+msgid "No firmware IDs found"
+msgstr "Proşivka ID lari topilmadi"
+
+#. TRANSLATORS: nothing found
+msgid "No firmware found"
+msgstr "Proşivka topilmadi"
+
+#. TRANSLATORS: get interactive prompt
+msgid "Choose firmware"
+msgstr "Proşivkani tanlang"
+
+#. TRANSLATORS: decompressing images from a container firmware
+msgid "Writing file:"
+msgstr "Fayl yozilmoqda:"
+
+#. TRANSLATORS: Volume has been chosen by the user
+msgid "Selected volume"
+msgstr "Tanlangan tom"
+
+#. TRANSLATORS: get interactive prompt
+msgid "Choose volume"
+msgstr "Tomni tanlang"
+
+#. TRANSLATORS: error message
+msgid "Invalid arguments, expected INDEX NAME TARGET [MOUNTPOINT]"
+msgstr "Yaroqsiz argumentlar, INDEX NAME TARGET [MOUNTPOINT] kutilgan edi"
+
+#. TRANSLATORS: error message
+msgid "Already exists, and no --force specified"
+msgstr "Allaqaçon mavjud va --force körsatilmagan"
+
+#. TRANSLATORS: error message
+#, c-format
+msgid "No volume matched %s"
+msgstr "%s ga mos tom yöq"
+
+#. TRANSLATORS: error message
+msgid "Invalid arguments, expected base-16 integer"
+msgstr "Yaroqsiz argumentlar, ön oltilik butun son kutilgan edi"
+
+#. TRANSLATORS: error message
+msgid "Invalid arguments, expected INDEX KEY [VALUE]"
+msgstr "Yaroqsiz argumentlar, INDEX KEY [VALUE] kutilgan edi"
+
+#. TRANSLATORS: try to treat the legacy format as a hive
+msgid "The EFI boot entry was not in hive format, falling back"
+msgstr "EFI yuklaş yozuvi hive formatida emas edi, zaxira usulga ötilmoqda"
+
+#. TRANSLATORS: the boot entry was in a legacy format
+msgid ""
+"The EFI boot entry is not in hive format, and shim may not be new enough to "
+"read it."
+msgstr ""
+"EFI yuklaş yozuvi hive formatida emas va shim uni öqiş uçun yetarliça yangi "
+"bölmasligi mumkin."
+
+#. TRANSLATORS: ask the user if it's okay to convert,
+#. * "it" being the data contained in the EFI boot entry
+msgid "Do you want to convert it now?"
+msgstr "Uni hozir aylantirmoqçimisiz?"
+
+#. TRANSLATORS: error message
+msgid "Invalid arguments, expected GUID"
+msgstr "Yaroqsiz argumentlar, GUID kutilgan edi"
+
+#. TRANSLATORS: error message
+msgid "Invalid arguments, expected at least ARCHIVE FIRMWARE METAINFO"
+msgstr "Yaroqsiz argumentlar, kamida ARCHIVE FIRMWARE METAINFO kutilgan edi"
+
+#. TRANSLATORS: command line option
+msgid "Ignore firmware checksum failures"
+msgstr "Proşivka nazorat yiğindisi xatolarini eʼtiborsiz qoldiriş"
+
+#. TRANSLATORS: command line option
+msgid "Ignore firmware hardware mismatch failures"
+msgstr "Proşivka uskunaga mos kelmasligi xatolarini eʼtiborsiz qoldiriş"
+
+#. TRANSLATORS: command line option
+msgid "Ignore non-critical firmware requirements"
+msgstr "Muhim bölmagan proşivka talablarini eʼtiborsiz qoldiriş"
+
+#. TRANSLATORS: command line option
+msgid "Do not search the firmware when parsing"
+msgstr "Tahlil qilişda proşivka içidan qidirmaslik"
+
+#. TRANSLATORS: command line option
+msgid "Manually enable specific plugins"
+msgstr "Muayyan plaginlarni qölda yoqiş"
+
+msgid "Location of public key directories used for JCat verification"
+msgstr "JCat tekşiruvi uçun işlatiladigan oçiq kalit jildlari joylaşuvi"
+
+msgid "Prefix for import and output files"
+msgstr "Import va çiqiş fayllari uçun prefiks"
+
+#. TRANSLATORS: command description
+msgid "Dump SMBIOS data from a file"
+msgstr "SMBIOS maʼlumotlarini fayldan çiqariş"
+
+#. TRANSLATORS: command description
+msgid "Get all device flags supported by fwupd"
+msgstr "fwupd qöllaydigan barça qurilma bayroqlarini oliş"
+
+#. TRANSLATORS: command description
+msgid "Attach to firmware mode"
+msgstr "Proşivka rejimiga ulaniş"
+
+#. TRANSLATORS: command description
+msgid "Get device report metadata"
+msgstr "Qurilma hisoboti metamaʼlumotlarini oliş"
+
+#. TRANSLATORS: command description
+msgid "Detach to bootloader mode"
+msgstr "Yuklovçi rejimiga ötiş"
+
+#. TRANSLATORS: command description
+msgid "Unbind current driver"
+msgstr "Joriy drayverni ajratiş"
+
+#. TRANSLATORS: command argument: uppercase, spaces->dashes
+msgid "SUBSYSTEM DRIVER [DEVICE-ID|GUID]"
+msgstr "SUBSYSTEM DRIVER [DEVICE-ID|GUID]"
+
+#. TRANSLATORS: command description
+msgid "Bind new kernel driver"
+msgstr "Yangi yadro drayverini boğlaş"
+
+#. TRANSLATORS: command argument: uppercase, spaces->dashes
+msgid "HWIDS-FILE"
+msgstr "HWIDS-FILE"
+
+#. TRANSLATORS: command description
+msgid "Save a file that allows generation of hardware IDs"
+msgstr "Uskuna ID larini yaratiş imkonini beradigan faylni saqlaş"
+
+#. TRANSLATORS: command description
+msgid "Load a file that allows generation of hardware IDs"
+msgstr "Uskuna ID larini yaratiş imkonini beradigan faylni yuklaş"
+
+#. TRANSLATORS: command argument: uppercase, spaces->dashes
+msgid "TEXT"
+msgstr "TEXT"
+
+#. TRANSLATORS: command description
+msgctxt "command-description"
+msgid "Sign data using the client certificate"
+msgstr "Mijoz sertifikati bilan maʼlumotlarni imzolaş"
+
+#. TRANSLATORS: command argument: uppercase, spaces->dashes
+msgid "FILENAME CERTIFICATE PRIVATE-KEY"
+msgstr "FILENAME CERTIFICATE PRIVATE-KEY"
+
+#. TRANSLATORS: command description
+msgid "Sign a firmware with a new key"
+msgstr "Proşivkani yangi kalit bilan imzolaş"
+
+#. TRANSLATORS: command argument: uppercase, spaces->dashes
+msgid "FILENAME [DEVICE-ID|GUID]"
+msgstr "FILENAME [DEVICE-ID|GUID]"
+
+#. TRANSLATORS: command description
+msgid "Read a firmware blob from a device"
+msgstr "Qurilmadan proşivka blobini öqiş"
+
+#. TRANSLATORS: command description
+msgid "Read a firmware from a device"
+msgstr "Qurilmadan proşivkani öqiş"
+
+#. TRANSLATORS: command argument: uppercase, spaces->dashes
+msgid "FILENAME OFFSET DATA [FIRMWARE-TYPE]"
+msgstr "FILENAME OFFSET DATA [FIRMWARE-TYPE]"
+
+#. TRANSLATORS: command description
+msgid "Patch a firmware blob at a known offset"
+msgstr "Proşivka blobini maʼlum siljişda yamaş"
+
+#. TRANSLATORS: command argument: uppercase, spaces->dashes
+msgid "FILENAME-SRC FILENAME-DST [FIRMWARE-TYPE-SRC] [FIRMWARE-TYPE-DST]"
+msgstr "FILENAME-SRC FILENAME-DST [FIRMWARE-TYPE-SRC] [FIRMWARE-TYPE-DST]"
+
+#. TRANSLATORS: command description
+msgid "Convert a firmware file"
+msgstr "Proşivka faylini aylantiriş"
+
+#. TRANSLATORS: command argument: uppercase, spaces->dashes
+msgid "BUILDER-JSON FILENAME-DST"
+msgstr "BUILDER-JSON FILENAME-DST"
+
+#. TRANSLATORS: command description
+msgid "Build a firmware file"
+msgstr "Proşivka faylini quriş"
+
+#. TRANSLATORS: command argument: uppercase, spaces->dashes
+msgid "FILENAME [FIRMWARE-TYPE]"
+msgstr "FILENAME [FIRMWARE-TYPE]"
+
+#. TRANSLATORS: command description
+msgid "Parse and show details about a firmware file"
+msgstr "Proşivka faylini tahlil qiliş va tafsilotlarini körsatiş"
+
+#. TRANSLATORS: command description
+msgid "Export a firmware file structure to JSON"
+msgstr "Proşivka fayli tuzilmasini JSON ga eksport qiliş"
+
+#. TRANSLATORS: command description
+msgid "Extract a firmware blob to images"
+msgstr "Proşivka blobini tasvirlarga ajratib oliş"
+
+#. TRANSLATORS: command description
+msgid "List the available firmware types"
+msgstr "Mavjud proşivka turlarini sanab ötiş"
+
+#. TRANSLATORS: command description
+msgid "List the available firmware GTypes"
+msgstr "Mavjud proşivka GType larini sanab ötiş"
+
+#. TRANSLATORS: command description
+msgid "Mounts the ESP"
+msgstr "ESP ni ulaydi"
+
+#. TRANSLATORS: command description
+msgid "Unmounts the ESP"
+msgstr "ESP ni uzadi"
+
+#. TRANSLATORS: command description
+msgid "Lists files on the ESP"
+msgstr "ESP dagi fayllarni sanab ötadi"
+
+#. TRANSLATORS: command description
+msgid "Erase all firmware update history"
+msgstr "Barça proşivka yangilaş tarixini öçiriş"
+
+#. TRANSLATORS: command argument: uppercase, spaces->dashes
+msgid "ARCHIVE FIRMWARE METAINFO [FIRMWARE] [METAINFO] [JCATFILE]"
+msgstr "ARCHIVE FIRMWARE METAINFO [FIRMWARE] [METAINFO] [JCATFILE]"
+
+#. TRANSLATORS: command description
+msgid "Build a cabinet archive from a firmware blob and XML metadata"
+msgstr "Proşivka blobi va XML metamaʼlumotlardan cabinet arxivini quriş"
+
+#. TRANSLATORS: command argument: uppercase, spaces->dashes
+msgctxt "command-argument"
+msgid "GUID"
+msgstr "GUID"
+
+#. TRANSLATORS: command description
+msgid "List EFI variables with a specific GUID"
+msgstr "Muayyan GUID li EFI özgaruvçilarini sanab ötiş"
+
+#. TRANSLATORS: command description
+msgid "List EFI boot parameters"
+msgstr "EFI yuklaş parametrlarini sanab ötiş"
+
+#. TRANSLATORS: command argument: uppercase, spaces->dashes
+msgid "INDEX"
+msgstr "INDEX"
+
+#. TRANSLATORS: command description
+msgid "Set the EFI boot next"
+msgstr "EFI keyingi yuklaşni örnatiş"
+
+#. TRANSLATORS: command argument: uppercase, spaces->dashes
+msgid "INDEX1,INDEX2"
+msgstr "INDEX1,INDEX2"
+
+#. TRANSLATORS: command description
+msgid "Set the EFI boot order"
+msgstr "EFI yuklaş tartibini örnatiş"
+
+#. TRANSLATORS: command description
+msgid "Delete an EFI boot entry"
+msgstr "EFI yuklaş yozuvini öçiriş"
+
+#. TRANSLATORS: command argument: uppercase, spaces->dashes
+msgid "INDEX NAME TARGET [MOUNTPOINT]"
+msgstr "INDEX NAME TARGET [MOUNTPOINT]"
+
+#. TRANSLATORS: command description
+msgid "Create an EFI boot entry"
+msgstr "EFI yuklaş yozuvini yaratiş"
+
+#. TRANSLATORS: command argument: uppercase, spaces->dashes
+msgid "INDEX KEY [VALUE]"
+msgstr "INDEX KEY [VALUE]"
+
+#. TRANSLATORS: command description
+msgid "Set or remove an EFI boot hive entry"
+msgstr "EFI yuklaş hive yozuvini örnatiş yoki olib taşlaş"
+
+#. TRANSLATORS: command description
+msgid "List EFI boot files"
+msgstr "EFI yuklaş fayllarini sanab ötiş"
+
+#. TRANSLATORS: command argument: uppercase, spaces->dashes
+msgid "[DEVICE]"
+msgstr "[DEVICE]"
+
+#. TRANSLATORS: command description
+msgid "Run the post-reboot cleanup action"
+msgstr "Qayta işga tuşgandan keyingi tozalaş amalini bajariş"
+
+#. TRANSLATORS: command description
+msgid "Enables virtual testing devices"
+msgstr "Virtual sinov qurilmalarini yoqadi"
+
+#. TRANSLATORS: command description
+msgid "Disables virtual testing devices"
+msgstr "Virtual sinov qurilmalarini öçiradi"
+
+#. TRANSLATORS: command description
+msgid "Get all known version formats"
+msgstr "Barça maʼlum versiya formatlarini oliş"
+
+#. TRANSLATORS: command argument: uppercase, spaces->dashes
+msgid "VERSION1 VERSION2 [FORMAT]"
+msgstr "VERSION1 VERSION2 [FORMAT]"
+
+#. TRANSLATORS: command description
+msgid "Compares two versions for equality"
+msgstr "Ikki versiyani tenglik uçun soliştiradi"
+
+#. TRANSLATORS: command argument: uppercase, spaces->dashes
+msgid "KIND FILENAME"
+msgstr "KIND FILENAME"
+
+#. TRANSLATORS: command description
+msgid "Calculates a CRC of a file"
+msgstr "Faylning CRC sini hisoblaydi"
+
+#. TRANSLATORS: command argument: uppercase, spaces->dashes
+msgid "CRC FILENAME"
+msgstr "CRC FILENAME"
+
+#. TRANSLATORS: command description
+msgid "Finds an algorithm that matches the file CRC"
+msgstr "Fayl CRC siga mos algoritmni topadi"
+
+#. TRANSLATORS: command argument: uppercase, spaces->dashes
+msgid "[PCR]"
+msgstr "[PCR]"
+
+#. TRANSLATORS: command description
+msgid "Parse the system PCR eventlog"
+msgstr "Tizim PCR hodisalar jurnalini tahlil qiliş"
+
+#. TRANSLATORS: command description
+msgid "Show information about a JCat file"
+msgstr "JCat fayli haqida maʼlumot körsatiş"
+
+#. TRANSLATORS: command argument: uppercase, spaces->dashes
+msgid "FILENAME ID ALIAS_ID"
+msgstr "FILENAME ID ALIAS_ID"
+
+#. TRANSLATORS: command description
+msgid "Add an alias for a specific JCat item"
+msgstr "Muayyan JCat elementi uçun taxallus qöşiş"
+
+#. TRANSLATORS: command description
+msgid "Remove an alias for a specific JCat item"
+msgstr "Muayyan JCat elementi taxallusini olib taşlaş"
+
+#. TRANSLATORS: command argument: uppercase, spaces->dashes
+msgid "FILENAME [KIND]"
+msgstr "FILENAME [KIND]"
+
+#. TRANSLATORS: command description
+msgid "Exports all embedded signatures to files"
+msgstr "Barça içki imzolarni fayllarga eksport qiladi"
+
+#. TRANSLATORS: command argument: uppercase, spaces->dashes
+msgid "FILENAME DATA DETACHED_KEY"
+msgstr "FILENAME DATA DETACHED_KEY"
+
+#. TRANSLATORS: command description
+msgid "Import an existing signature to a JCat file"
+msgstr "Mavjud imzoni JCat fayliga import qiliş"
+
+#. TRANSLATORS: command argument: uppercase, spaces->dashes
+msgid "FILENAME SOURCE [KIND[:VARIANT]] [TARGET]"
+msgstr "FILENAME SOURCE [KIND[:VARIANT]] [TARGET]"
+
+#. TRANSLATORS: command description
+msgid "Add a self-signed signature to a JCat file"
+msgstr "JCat fayliga öz-özidan imzolangan imzo qöşiş"
+
+#. TRANSLATORS: command argument: uppercase, spaces->dashes
+msgid "FILENAME SOURCE CERT PRIVKEY [KIND[:VARIANT]] [TARGET]"
+msgstr "FILENAME SOURCE CERT PRIVKEY [KIND[:VARIANT]] [TARGET]"
+
+#. TRANSLATORS: command description
+msgid "Add a signature to a JCat file"
+msgstr "JCat fayliga imzo qöşiş"
+
+#. TRANSLATORS: command argument: uppercase, spaces->dashes
+msgid "FILENAME [SOURCE]"
+msgstr "FILENAME [SOURCE]"
+
+#. TRANSLATORS: command description
+msgid "Verify a signature from a JCat file"
+msgstr "JCat faylidagi imzoni tekşiriş"
+
+#. TRANSLATORS: CLI description
+msgid ""
+"This tool allows an administrator to use the fwupd plugins without being "
+"installed on the host system."
+msgstr ""
+"Bu vosita administratorga fwupd plaginlaridan ularni xost tizimga "
+"örnatmasdan foydalaniş imkonini beradi."
+
+#. TRANSLATORS: this is shown in the MOTD
+#, c-format
+msgid "%u device has been updated and needs a reboot."
+msgid_plural "%u devices have been updated and need a reboot."
+msgstr[0] "%u ta qurilma yangilandi va qayta işga tuşirişni talab qiladi."
+msgstr[1] "%u ta qurilma yangilandi va qayta işga tuşirişni talab qiladi."
+
+#. TRANSLATORS: this is shown in the MOTD
+#, c-format
+msgid "Reboot to complete the update."
+msgstr "Yangilaşni yakunlaş uçun qayta işga tuşiring."
+
+#. TRANSLATORS: this is shown in the MOTD
+#, c-format
+msgid "%u device is not the best known configuration."
+msgid_plural "%u devices are not the best known configuration."
+msgstr[0] "%u ta qurilma eng yaxşi maʼlum sozlamada emas."
+msgstr[1] "%u ta qurilma eng yaxşi maʼlum sozlamada emas."
+
+#. TRANSLATORS: this is shown in the MOTD -- %1 is the
+#. * command name, e.g. `fwupdmgr sync`
+#, c-format
+msgid "Run `%s` to complete this action."
+msgstr "Bu amalni yakunlaş uçun `%s` ni işga tuşiring."
+
+#. TRANSLATORS: this is shown in the MOTD
+#, c-format
+msgid "%u device has a firmware upgrade available."
+msgid_plural "%u devices have a firmware upgrade available."
+msgstr[0] "%u ta qurilma uçun proşivka yangilanişi mavjud."
+msgstr[1] "%u ta qurilma uçun proşivka yangilanişi mavjud."
+
+#. TRANSLATORS: this is shown in the MOTD -- %1 is the
+#. * command name, e.g. `fwupdmgr get-upgrades`
+#, c-format
+msgid "Run `%s` for more information."
+msgstr "Köproq maʼlumot uçun `%s` ni işga tuşiring."
+
+#. TRANSLATORS: exit after we've started up, used for user profiling
+msgid "Exit after a small delay"
+msgstr "Biroz keçikişdan keyin çiqiş"
+
+#. TRANSLATORS: exit straight away, used for automatic profiling
+msgid "Exit after the engine has loaded"
+msgstr "Dvigatel yuklangandan keyin çiqiş"
+
+#. TRANSLATORS: program name
+msgid "Firmware Update Daemon"
+msgstr "Proşivka yangilaş xizmati"
+
+#. TRANSLATORS: program summary
+msgid "Firmware Update D-Bus Service"
+msgstr "Proşivka yangilaş D-Bus xizmati"
+
+#. TRANSLATORS: show the user a warning
+msgid ""
+"Your distributor may not have verified any of the firmware updates for "
+"compatibility with your system or connected devices."
+msgstr ""
+"Distributoringiz proşivka yangilanişlarining tizimingiz yoki ulangan "
+"qurilmalar bilan mosligini tekşirmagan bölişi mumkin."
+
+#. TRANSLATORS: show the user a warning
+msgid "Enabling this remote is done at your own risk."
+msgstr "Bu manbani yoqiş öz xavfingiz ostida amalga oşiriladi."
+
+#. TRANSLATORS: Title: SPI refers to the flash chip in the computer
+msgid "SPI write"
+msgstr "SPI yoziş"
+
+#. TRANSLATORS: Title: SPI refers to the flash chip in the computer
+msgid "SPI lock"
+msgstr "SPI qulfi"
+
+#. TRANSLATORS: Title: SPI refers to the flash chip in the computer
+msgid "SPI BIOS region"
+msgstr "SPI BIOS hududi"
+
+#. TRANSLATORS: Title: SPI refers to the flash chip in the computer
+msgid "SPI BIOS Descriptor"
+msgstr "SPI BIOS deskriptori"
+
+#. TRANSLATORS: Title: MTD is the acronym for Memory Technology Device
+msgid "Locked MTD"
+msgstr "Qulflangan MTD"
+
+#. TRANSLATORS: Title: TCG is the acronym for 'Trusted Computing Group'
+msgid "Hardware disk encryption"
+msgstr "Apparat disk şifrlaş"
+
+#. TRANSLATORS: Title: DMA as in https://en.wikipedia.org/wiki/DMA_attack
+msgid "Pre-boot DMA protection"
+msgstr "Yuklaşdan oldingi DMA himoyasi"
+
+#. TRANSLATORS: Title: BootGuard is a trademark from Intel
+msgid "Intel BootGuard"
+msgstr "Intel BootGuard"
+
+#. TRANSLATORS: Title: BootGuard is a trademark from Intel,
+#. * verified boot refers to the way the boot process is verified
+msgid "Intel BootGuard verified boot"
+msgstr "Intel BootGuard tekşirilgan yuklaş"
+
+#. TRANSLATORS: Title: BootGuard is a trademark from Intel,
+#. * ACM means to verify the integrity of Initial Boot Block
+msgid "Intel BootGuard ACM protected"
+msgstr "Intel BootGuard ACM himoyalangan"
+
+#. TRANSLATORS: Title: BootGuard is a trademark from Intel,
+#. * error policy is what to do on failure
+msgid "Intel BootGuard error policy"
+msgstr "Intel BootGuard xato siyosati"
+
+#. TRANSLATORS: Title: BootGuard is a trademark from Intel,
+#. * OTP = one time programmable
+msgid "Intel BootGuard OTP fuse"
+msgstr "Intel BootGuard OTP suğurtasi"
+
+#. TRANSLATORS: Title: CET = Control-flow Enforcement Technology,
+#. * enabled means supported by the processor
+msgid "CET Platform"
+msgstr "CET platformasi"
+
+#. TRANSLATORS: Title: CET = Control-flow Enforcement Technology,
+#. * Utilized by OS means the distribution enabled it
+msgid "CET OS Support"
+msgstr "CET OS qöllovi"
+
+#. TRANSLATORS: Title: SMAP = Supervisor Mode Access Prevention
+msgid "SMAP"
+msgstr "SMAP"
+
+#. TRANSLATORS: Title: Memory contents are encrypted, e.g. Intel TME
+msgid "Encrypted RAM"
+msgstr "Şifrlangan RAM"
+
+#. TRANSLATORS: Title:
+#. * https://en.wikipedia.org/wiki/Input%E2%80%93output_memory_management_unit
+msgid "IOMMU"
+msgstr "IOMMU"
+
+#. TRANSLATORS: Title: lockdown is a security mode of the kernel
+msgid "Linux kernel lockdown"
+msgstr "Linux yadrosini qulflaş"
+
+#. TRANSLATORS: Title: if it's tainted or not
+msgid "Linux kernel"
+msgstr "Linux yadrosi"
+
+#. TRANSLATORS: Title: swap space or swap partition
+msgid "Linux swap"
+msgstr "Linux swap"
+
+#. TRANSLATORS: Title: sleep state
+msgid "Suspend-to-ram"
+msgstr "RAM ga uxlatiş"
+
+#. TRANSLATORS: Title: a better sleep state
+msgid "Suspend-to-idle"
+msgstr "Böş holatga uxlatiş"
+
+#. TRANSLATORS: Title: PK is the 'platform key' for the machine
+msgid "UEFI platform key"
+msgstr "UEFI platforma kaliti"
+
+#. TRANSLATORS: Title: SB is a way of locking down UEFI
+msgid "UEFI secure boot"
+msgstr "UEFI xavfsiz yuklaş"
+
+#. TRANSLATORS: Title: Bootservice is when only readable from early-boot
+msgid "UEFI bootservice variables"
+msgstr "UEFI yuklaş xizmati özgaruvçilari"
+
+#. TRANSLATORS: Title: PCRs (Platform Configuration Registers) shouldn't be
+#. empty
+msgid "TPM empty PCRs"
+msgstr "TPM böş PCR lari"
+
+#. TRANSLATORS: Title: the PCR is rebuilt from the TPM event log
+msgid "TPM PCR0 reconstruction"
+msgstr "TPM PCR0 qayta tiklanişi"
+
+#. TRANSLATORS: Title: TPM = Trusted Platform Module
+msgid "TPM v2.0"
+msgstr "TPM v2.0"
+
+#. TRANSLATORS: Title: %s is ME kind, e.g. CSME/TXT
+#, c-format
+msgid "%s manufacturing mode"
+msgstr "%s işlab çiqariş rejimi"
+
+#. TRANSLATORS: Title: MEI = Intel Management Engine
+msgid "MEI manufacturing mode"
+msgstr "MEI işlab çiqariş rejimi"
+
+#. TRANSLATORS: Title: %s is ME kind, e.g. CSME/TXT
+#, c-format
+msgid "%s override"
+msgstr "%s bekor qiliş"
+
+#. TRANSLATORS: Title: MEI = Intel Management Engine, and the
+#. * "override" is the physical PIN that can be driven to
+#. * logic high -- luckily it is probably not accessible to
+#. * end users on consumer boards
+msgid "MEI override"
+msgstr "MEI bekor qiliş"
+
+#. TRANSLATORS: Title: MEI = Intel Management Engine, and key refer
+#. * to the private/public key used to secure loading of firmware
+msgid "MEI key manifest"
+msgstr "MEI kalit manifesti"
+
+#. TRANSLATORS: Title: %1 is ME kind, e.g. CSME/TXT, %2 is a version number
+#, c-format
+msgid "%s v%s"
+msgstr "%s v%s"
+
+#. TRANSLATORS: Title: %s is ME kind, e.g. CSME/TXT
+#, c-format
+msgid "%s version"
+msgstr "%s versiyasi"
+
+msgid "MEI version"
+msgstr "MEI versiyasi"
+
+#. TRANSLATORS: Title: if firmware updates are available
+msgid "Firmware updates"
+msgstr "Proşivka yangilanişlari"
+
+#. TRANSLATORS: Title: if we can verify the firmware checksums
+msgid "Firmware attestation"
+msgstr "Proşivka attestatsiyasi"
+
+#. TRANSLATORS: Title: if the fwupd plugins are all present and correct
+msgid "fwupd plugins"
+msgstr "fwupd plaginlari"
+
+#. TRANSLATORS: Title: Allows debugging of parts using proprietary hardware
+msgid "Platform debugging"
+msgstr "Platforma nosozliklarini tuzatiş"
+
+#. TRANSLATORS: Title: if fwupd supports HSI on this chip
+msgid "Supported CPU"
+msgstr "Qöllanadigan protsessor"
+
+#. TRANSLATORS: Title: if firmware enforces rollback protection
+msgid "Processor rollback protection"
+msgstr "Protsessorni orqaga qaytarişdan himoya"
+
+#. TRANSLATORS: Title: APU is root of trust
+msgid "Platform secure boot"
+msgstr "Platforma xavfsiz yuklaş"
+
+#. TRANSLATORS: Title: if hardware enforces control of SPI replays
+msgid "SPI replay protection"
+msgstr "SPI takrorlaşdan himoya"
+
+#. TRANSLATORS: Title: if hardware enforces control of SPI writes
+msgid "SPI write protection"
+msgstr "SPI yozişdan himoya"
+
+#. TRANSLATORS: Title: if firmware verifies the next firmware stage
+msgid "coreboot verified boot"
+msgstr "coreboot tekşirilgan yuklaş"
+
+#. TRANSLATORS: Title: if the part has been fused
+msgid "Fused platform"
+msgstr "Suğurtalangan platforma"
+
+#. TRANSLATORS: Title: if we are emulating a different host
+msgid "Emulated host"
+msgstr "Emulyatsiya qilingan xost"
+
+#. TRANSLATORS: Title: if firmware enforces rollback protection
+msgid "BIOS rollback protection"
+msgstr "BIOS ni orqaga qaytarişdan himoya"
+
+#. TRANSLATORS: Title: GDS is where the CPU leaks information
+msgid "Intel GDS mitigation"
+msgstr "Intel GDS yumşatiş"
+
+#. TRANSLATORS: Title: Whether BIOS Firmware updates is enabled
+msgid "BIOS firmware updates"
+msgstr "BIOS proşivka yangilanişlari"
+
+#. TRANSLATORS: Title: Whether firmware is locked down
+msgid "SMM locked down"
+msgstr "SMM qulflangan"
+
+#. TRANSLATORS: Title: is UEFI early-boot memory protection turned on
+msgid "UEFI memory protection"
+msgstr "UEFI xotira himoyasi"
+
+#. TRANSLATORS: Title: is UEFI early-boot memory protection turned on
+msgid "UEFI NX protection"
+msgstr "UEFI NX himoyasi"
+
+#. TRANSLATORS: Title: is UEFI db up-to-date
+msgid "UEFI db (Microsoft UEFI)"
+msgstr "UEFI db (Microsoft UEFI)"
+
+#. TRANSLATORS: Title: is UEFI db does not have a test key
+#. TRANSLATORS: Title: is UEFI db up-to-date
+msgid "UEFI db"
+msgstr "UEFI db"
+
+#. TRANSLATORS: Title: HP SureStart is a firmware security feature
+msgid "HP SureStart"
+msgstr "HP SureStart"
+
+#. TRANSLATORS: Title: can a user load malicious CPU microcode patches
+msgid "AMD microcode signature"
+msgstr "AMD mikrokod imzosi"
+
+#. TRANSLATORS: Title: firmware refers to the flash chip in the computer
+msgid "Firmware Write Protection"
+msgstr "Proşivkani yozişdan himoya"
+
+#. TRANSLATORS: Title: firmware refers to the flash chip in the computer
+msgid "Firmware Write Protection Lock"
+msgstr "Proşivkani yozişdan himoya qulfi"
+
+#. TRANSLATORS: Title: SPI refers to the flash chip in the computer
+msgid "Firmware BIOS Region"
+msgstr "Proşivka BIOS hududi"
+
+#. TRANSLATORS: Title: firmware refers to the flash chip in the computer
+msgid "Firmware BIOS Descriptor"
+msgstr "Proşivka BIOS deskriptori"
+
+#. TRANSLATORS: Title: TCG is the acronym for 'Trusted Computing Group'
+msgid "Hardware Disk Encryption"
+msgstr "Apparat disk şifrlaş"
+
+#. TRANSLATORS: Title: DMA as in https://en.wikipedia.org/wiki/DMA_attack
+msgid "Pre-boot DMA Protection"
+msgstr "Yuklaşdan oldingi DMA himoyasi"
+
+#. TRANSLATORS: Title: BootGuard is a trademark from Intel,
+#. * verified boot refers to the way the boot process is verified
+msgid "Intel BootGuard Verified Boot"
+msgstr "Intel BootGuard tekşirilgan yuklaş"
+
+#. TRANSLATORS: Title: BootGuard is a trademark from Intel,
+#. * ACM means to verify the integrity of Initial Boot Block
+msgid "Intel BootGuard ACM Protected"
+msgstr "Intel BootGuard ACM himoyalangan"
+
+#. TRANSLATORS: Title: BootGuard is a trademark from Intel,
+#. * error policy is what to do on failure
+msgid "Intel BootGuard Error Policy"
+msgstr "Intel BootGuard xato siyosati"
+
+#. TRANSLATORS: Title: BootGuard is a trademark from Intel
+msgid "Intel BootGuard Fuse"
+msgstr "Intel BootGuard suğurtasi"
+
+#. TRANSLATORS: Title: CET = Control-flow Enforcement Technology
+msgid "Control-flow Enforcement Technology"
+msgstr "Boşqaruv oqimini nazorat qiliş texnologiyasi"
+
+#. TRANSLATORS: Title: SMAP = Supervisor Mode Access Prevention
+msgid "Supervisor Mode Access Prevention"
+msgstr "Nazoratçi rejimiga kirişni oldini oliş"
+
+#. TRANSLATORS: Title:
+#. * https://en.wikipedia.org/wiki/Input%E2%80%93output_memory_management_unit
+msgid "IOMMU Protection"
+msgstr "IOMMU himoyasi"
+
+#. TRANSLATORS: Title: lockdown is a security mode of the kernel
+msgid "Linux Kernel Lockdown"
+msgstr "Linux yadrosini qulflaş"
+
+#. TRANSLATORS: Title: if it's tainted or not
+msgid "Linux Kernel Verification"
+msgstr "Linux yadrosini tekşiriş"
+
+#. TRANSLATORS: Title: swap space or swap partition
+msgid "Linux Swap"
+msgstr "Linux swap"
+
+#. TRANSLATORS: Title: sleep state
+msgid "Suspend To RAM"
+msgstr "RAM ga uxlatiş"
+
+#. TRANSLATORS: Title: a better sleep state
+msgid "Suspend To Idle"
+msgstr "Böş holatga uxlatiş"
+
+#. TRANSLATORS: Title: PK is the 'platform key' for the machine
+msgid "UEFI Platform Key"
+msgstr "UEFI platforma kaliti"
+
+#. TRANSLATORS: Title: SB is a way of locking down UEFI
+msgid "UEFI Secure Boot"
+msgstr "UEFI xavfsiz yuklaş"
+
+#. TRANSLATORS: Title: Bootservice is when only readable from early-boot
+msgid "UEFI Bootservice Variables"
+msgstr "UEFI yuklaş xizmati özgaruvçilari"
+
+#. TRANSLATORS: Title: PCRs (Platform Configuration Registers) shouldn't be
+#. empty
+msgid "TPM Platform Configuration"
+msgstr "TPM platforma sozlamasi"
+
+#. TRANSLATORS: Title: the PCR is rebuilt from the TPM event log
+msgid "TPM Reconstruction"
+msgstr "TPM qayta tiklaş"
+
+#. TRANSLATORS: Title: MEI = Intel Management Engine
+msgid "Intel Management Engine Manufacturing Mode"
+msgstr "Intel Management Engine işlab çiqariş rejimi"
+
+#. TRANSLATORS: Title: MEI = Intel Management Engine, and the "override" is
+#. enabled
+#. * with a jumper -- luckily it is probably not accessible to end users on
+#. consumer
+#. * boards
+msgid "Intel Management Engine Override"
+msgstr "Intel Management Engine bekor qiliş"
+
+#. TRANSLATORS: Title: MEI = Intel Management Engine, and key refers
+#. * to the private/public key used to secure loading of firmware
+msgid "MEI Key Manifest"
+msgstr "MEI kalit manifesti"
+
+#. TRANSLATORS: Title: MEI = Intel Management Engine
+msgid "Intel Management Engine Version"
+msgstr "Intel Management Engine versiyasi"
+
+#. TRANSLATORS: Title: if firmware updates are available
+msgid "Firmware Updates"
+msgstr "Proşivka yangilanişlari"
+
+#. TRANSLATORS: Title: if we can verify the firmware checksums
+msgid "Firmware Attestation"
+msgstr "Proşivka attestatsiyasi"
+
+#. TRANSLATORS: Title: if the fwupd plugins are all present and correct
+msgid "Firmware Updater Verification"
+msgstr "Proşivka yangilovçisini tekşiriş"
+
+#. TRANSLATORS: Title: Allows debugging of parts using proprietary hardware
+msgid "Platform Debugging"
+msgstr "Platforma nosozliklarini tuzatiş"
+
+#. TRANSLATORS: Title: if fwupd supports HSI on this chip
+msgid "Processor Security Checks"
+msgstr "Protsessor xavfsizlik tekşiruvlari"
+
+#. TRANSLATORS: Title: if firmware enforces rollback protection
+msgid "AMD Secure Processor Rollback Protection"
+msgstr "AMD Secure Processor orqaga qaytarişdan himoya"
+
+#. TRANSLATORS: Title: APU is root of trust
+msgid "AMD Platform Secure Boot"
+msgstr "AMD platforma xavfsiz yuklaş"
+
+#. TRANSLATORS: Title: if hardware enforces control of SPI replays
+msgid "AMD Firmware Replay Protection"
+msgstr "AMD proşivkani takrorlaşdan himoya"
+
+#. TRANSLATORS: Title: if hardware enforces control of SPI writes
+msgid "AMD Firmware Write Protection"
+msgstr "AMD proşivkani yozişdan himoya"
+
+#. TRANSLATORS: Title: if firmware verifies the next firmware stage
+msgid "coreboot Verified Boot"
+msgstr "coreboot tekşirilgan yuklaş"
+
+#. TRANSLATORS: Title: if the part has been fused
+msgid "Fused Platform"
+msgstr "Suğurtalangan platforma"
+
+#. TRANSLATORS: Title: if firmware enforces rollback protection
+msgid "BIOS Rollback Protection"
+msgstr "BIOS ni orqaga qaytarişdan himoya"
+
+#. TRANSLATORS: Title: GDS is where the CPU leaks information
+msgid "Intel GDS Mitigation"
+msgstr "Intel GDS yumşatiş"
+
+#. TRANSLATORS: Title: Whether BIOS Firmware updates is enabled
+msgid "BIOS Firmware Updates"
+msgstr "BIOS proşivka yangilanişlari"
+
+#. TRANSLATORS: Title: Whether firmware is locked down
+msgid "System Management Mode"
+msgstr "Tizimni boşqariş rejimi"
+
+#. TRANSLATORS: Title: is UEFI early-boot memory protection turned on
+msgid "UEFI Memory Protection"
+msgstr "UEFI xotira himoyasi"
+
+#. TRANSLATORS: Title: is UEFI early-boot memory protection turned on
+msgid "UEFI NX Protection"
+msgstr "UEFI NX himoyasi"
+
+#. TRANSLATORS: Title: can a user load malicious CPU microcode patches
+msgid "AMD Microcode Signature"
+msgstr "AMD mikrokod imzosi"
+
+#. TRANSLATORS: longer description
+msgid ""
+"Firmware Write Protection protects device firmware memory from being "
+"tampered with."
+msgstr ""
+"Proşivkani yozişdan himoya qurilma proşivkasi xotirasini özgartirişdan "
+"himoya qiladi."
+
+#. TRANSLATORS: longer description
+msgid ""
+"Firmware BIOS Region protects device firmware memory from being tampered "
+"with."
+msgstr ""
+"Proşivka BIOS hududi qurilma proşivkasi xotirasini özgartirişdan himoya "
+"qiladi."
+
+#. TRANSLATORS: longer description
+msgid ""
+"Firmware BIOS Descriptor protects device firmware memory from being tampered"
+" with."
+msgstr ""
+"Proşivka BIOS deskriptori qurilma proşivkasi xotirasini özgartirişdan himoya"
+" qiladi."
+
+#. TRANSLATORS: longer description
+msgid ""
+"Locked MTD prevents device firmware from being changed after the device has "
+"started."
+msgstr ""
+"Qulflangan MTD qurilma işga tuşgandan keyin uning proşivkasini özgartirişga "
+"yöl qöymaydi."
+
+#. TRANSLATORS: longer description
+msgid ""
+"Hardware disk encryption means that an attacker with physical access cannot "
+"read data from removed NVMe drives."
+msgstr ""
+"Apparat disk şifrlaş jismoniy kiriş imkoniga ega hujumçi olib qöyilgan NVMe "
+"disklardan maʼlumot öqiy olmasligini anglatadi."
+
+#. TRANSLATORS: longer description
+msgid ""
+"Pre-boot DMA protection prevents devices from accessing system memory after "
+"being connected to the computer."
+msgstr ""
+"Yuklaşdan oldingi DMA himoyasi kompyuterga ulangan qurilmalarning tizim "
+"xotirasiga kirişiga yöl qöymaydi."
+
+#. TRANSLATORS: longer description
+msgid ""
+"Intel BootGuard prevents unauthorized device software from operating when "
+"the device is started."
+msgstr ""
+"Intel BootGuard qurilma işga tuşganda ruxsatsiz qurilma dasturining işlaşiga"
+" yöl qöymaydi."
+
+msgid ""
+"Intel BootGuard Error Policy ensures the device does not continue to start "
+"if its device software has been tampered with."
+msgstr ""
+"Intel BootGuard xato siyosati qurilma dasturi özgartirilgan bölsa, qurilma "
+"işga tuşişni davom ettirmasligini taʼminlaydi."
+
+#. TRANSLATORS: longer description
+msgid ""
+"Control-Flow Enforcement Technology detects and prevents certain methods for"
+" running malicious software on the device."
+msgstr ""
+"Boşqaruv oqimini nazorat qiliş texnologiyasi qurilmada zararli dasturlarni "
+"işga tuşirişning baʼzi usullarini aniqlaydi va oldini oladi."
+
+#. TRANSLATORS: longer description
+msgid ""
+"Supervisor Mode Access Prevention ensures critical parts of device memory "
+"are not accessed by less secure programs."
+msgstr ""
+"Nazoratçi rejimiga kirişni oldini oliş qurilma xotirasining muhim qismlariga"
+" kamroq xavfsiz dasturlar kirmasligini taʼminlaydi."
+
+msgid ""
+"Encrypted RAM makes it impossible for information that is stored in device "
+"memory to be read if the memory chip is removed and accessed."
+msgstr ""
+"Şifrlangan RAM xotira çipi olib qöyilib, unga kirilganda qurilma "
+"xotirasidagi maʼlumotni öqib bölmasligini taʼminlaydi."
+
+#. TRANSLATORS: longer description
+msgid ""
+"IOMMU Protection prevents connected devices from accessing unauthorized "
+"parts of system memory."
+msgstr ""
+"IOMMU himoyasi ulangan qurilmalarning tizim xotirasining ruxsatsiz "
+"qismlariga kirişiga yöl qöymaydi."
+
+#. TRANSLATORS: longer description
+msgid ""
+"Linux Kernel Lockdown mode prevents administrator (root) accounts from "
+"accessing and changing critical parts of system software."
+msgstr ""
+"Linux yadrosini qulflaş rejimi administrator (root) hisoblariga tizim "
+"dasturining muhim qismlariga kiriş va ularni özgartirişga yöl qöymaydi."
+
+msgid ""
+"Linux Kernel Verification makes sure that critical system software has not "
+"been tampered with. Using device drivers which are not provided with the "
+"system can prevent this security feature from working correctly."
+msgstr ""
+"Linux yadrosini tekşiriş muhim tizim dasturi özgartirilmaganini taʼminlaydi."
+" Tizim bilan birga kelmaydigan qurilma drayverlaridan foydalaniş bu "
+"xavfsizlik funksiyasining töğri işlaşiga xalaqit berişi mumkin."
+
+msgid ""
+"Linux Kernel Swap temporarily saves information to disk as you work. If the "
+"information is not protected, it could be accessed by someone if they "
+"obtained the disk."
+msgstr ""
+"Linux yadrosi swap işlayotganingizda maʼlumotni vaqtinça diskka saqlaydi. "
+"Maʼlumot himoyalanmagan bölsa, diskni qölga kiritgan kişi unga kira oladi."
+
+#. TRANSLATORS: longer description
+msgid ""
+"Suspend to RAM allows the device to quickly go to sleep in order to save "
+"power. While the device has been suspended, its memory could be physically "
+"removed and its information accessed."
+msgstr ""
+"RAM ga uxlatiş quvvatni tejaş uçun qurilmani tez uxlatadi. Qurilma uxlab "
+"turganda uning xotirasini jismonan olib, maʼlumotiga kiriş mumkin."
+
+#. TRANSLATORS: longer description
+msgid ""
+"Suspend to Idle allows the device to quickly go to sleep in order to save "
+"power. While the device has been suspended, its memory could be physically "
+"removed and its information accessed."
+msgstr ""
+"Böş holatga uxlatiş quvvatni tejaş uçun qurilmani tez uxlatadi. Qurilma "
+"uxlab turganda uning xotirasini jismonan olib, maʼlumotiga kiriş mumkin."
+
+#. TRANSLATORS: longer description
+msgid ""
+"The UEFI Platform Key is used to determine if device software comes from a "
+"trusted source."
+msgstr ""
+"UEFI platforma kaliti qurilma dasturi işonçli manbadan kelganini aniqlaş "
+"uçun işlatiladi."
+
+#. TRANSLATORS: longer description
+msgid ""
+"UEFI Secure Boot prevents malicious software from being loaded when the "
+"device starts."
+msgstr ""
+"UEFI xavfsiz yuklaş qurilma işga tuşganda zararli dasturlar yuklanişiga yöl "
+"qöymaydi."
+
+#. TRANSLATORS: longer description
+msgid "UEFI boot service variables should not be readable from runtime mode."
+msgstr ""
+"UEFI yuklaş xizmati özgaruvçilari iş vaqti rejimida öqilmasligi kerak."
+
+#. TRANSLATORS: longer description
+msgid ""
+"The TPM (Trusted Platform Module) Platform Configuration is used to check "
+"whether the device start process has been modified."
+msgstr ""
+"TPM (Işonçli platforma moduli) platforma sozlamasi qurilmaning işga tuşiş "
+"jarayoni özgartirilganligini tekşiriş uçun işlatiladi."
+
+#. TRANSLATORS: longer description
+msgid ""
+"The TPM (Trusted Platform Module) Reconstruction is used to check whether "
+"the device start process has been modified."
+msgstr ""
+"TPM (Işonçli platforma moduli) qayta tiklaş qurilmaning işga tuşiş jarayoni "
+"özgartirilganligini tekşiriş uçun işlatiladi."
+
+#. TRANSLATORS: longer description
+msgid ""
+"TPM (Trusted Platform Module) is a computer chip that detects when hardware "
+"components have been tampered with."
+msgstr ""
+"TPM (Işonçli platforma moduli) uskuna qismlari özgartirilganini aniqlaydigan"
+" kompyuter çipidir."
+
+#. TRANSLATORS: longer description
+msgid ""
+"Manufacturing Mode is used when the device is manufactured and security "
+"features are not yet enabled."
+msgstr ""
+"Işlab çiqariş rejimi qurilma işlab çiqarilayotganda va xavfsizlik "
+"funksiyalari hali yoqilmaganda işlatiladi."
+
+#. TRANSLATORS: longer description
+msgid ""
+"Intel Management Engine Override disables checks for device software "
+"tampering."
+msgstr ""
+"Intel Management Engine bekor qilişi qurilma dasturi özgartirilganini "
+"tekşirişni öçiradi."
+
+#. TRANSLATORS: longer description
+msgid ""
+"The Intel Management Engine Key Manifest must be valid so that the device "
+"firmware can be trusted by the CPU."
+msgstr ""
+"Protsessor qurilma proşivkasiga işonişi uçun Intel Management Engine kalit "
+"manifesti yaroqli bölişi kerak."
+
+#. TRANSLATORS: longer description
+msgid ""
+"The Intel Management Engine controls device components and needs to have a "
+"recent version to avoid security issues."
+msgstr ""
+"Intel Management Engine qurilma qismlarini boşqaradi va xavfsizlik "
+"muammolaridan qoçiş uçun yangi versiyada bölişi kerak."
+
+#. TRANSLATORS: longer description
+msgid "Device software updates are provided for this device."
+msgstr "Bu qurilma uçun qurilma dasturi yangilanişlari taqdim etiladi."
+
+#. TRANSLATORS: longer description
+msgid ""
+"Firmware Attestation checks device software using a reference copy, to make "
+"sure that it has not been changed."
+msgstr ""
+"Proşivka attestatsiyasi qurilma dasturini özgartirilmaganini tekşiriş uçun "
+"namuna nusxa bilan soliştiradi."
+
+msgid ""
+"Firmware Updater Verification checks that software used for updating has not"
+" been tampered with."
+msgstr ""
+"Proşivka yangilovçisini tekşiriş yangilaş uçun işlatiladigan dastur "
+"özgartirilmaganini tekşiradi."
+
+#. TRANSLATORS: longer description
+msgid ""
+"Platform Debugging allows device security features to be disabled. This "
+"should only be used by hardware manufacturers."
+msgstr ""
+"Platforma nosozliklarini tuzatiş qurilma xavfsizlik funksiyalarini öçiriş "
+"imkonini beradi. Undan faqat uskuna işlab çiqaruvçilari foydalanişi kerak."
+
+#. TRANSLATORS: longer description
+msgid "Each system should have tests to ensure firmware security."
+msgstr ""
+"Har bir tizimda proşivka xavfsizligini taʼminlaydigan sinovlar bölişi kerak."
+
+#. TRANSLATORS: longer description
+msgid ""
+"Rollback Protection prevents device software from being downgraded to an "
+"older version that has security problems."
+msgstr ""
+"Orqaga qaytarişdan himoya qurilma dasturini xavfsizlik muammolari bor eski "
+"versiyaga pasaytirişga yöl qöymaydi."
+
+#. TRANSLATORS: longer description
+msgid ""
+"Platform Secure Boot prevents unsigned software from being loaded when the "
+"device starts."
+msgstr ""
+"Platforma xavfsiz yuklaşi qurilma işga tuşganda imzolanmagan dasturlar "
+"yuklanişiga yöl qöymaydi."
+
+#. TRANSLATORS: longer description
+msgid ""
+"coreboot verified boot prevents unsigned firmware from being loaded when the"
+" device starts."
+msgstr ""
+"coreboot tekşirilgan yuklaş qurilma işga tuşganda imzolanmagan proşivka "
+"yuklanişiga yöl qöymaydi."
+
+#. TRANSLATORS: longer description
+msgid ""
+"CPU Microcode must be updated to mitigate against various information-"
+"disclosure security issues."
+msgstr ""
+"Turli maʼlumot oşkor bölişi xavfsizlik muammolarini yumşatiş uçun protsessor"
+" mikrokodini yangilaş kerak."
+
+#. TRANSLATORS: longer description
+msgid "Enabling firmware updates for the BIOS allows fixing security issues."
+msgstr ""
+"BIOS uçun proşivka yangilanişlarini yoqiş xavfsizlik muammolarini tuzatiş "
+"imkonini beradi."
+
+#. TRANSLATORS: longer description
+msgid ""
+"System management mode is used by the firmware to access resident BIOS code "
+"and data."
+msgstr ""
+"Tizimni boşqariş rejimidan proşivka doimiy BIOS kodi va maʼlumotlariga kiriş"
+" uçun foydalanadi."
+
+#. TRANSLATORS: longer description
+msgid ""
+"The UEFI system can set up memory attributes at boot which prevent common "
+"exploits from running."
+msgstr ""
+"UEFI tizimi yuklaşda keng tarqalgan ekspluatlar işlaşiga yöl qöymaydigan "
+"xotira atributlarini sozlay oladi."
+
+#. TRANSLATORS: longer description
+msgid "The UEFI bootloader compiled with Data Execution Prevention support."
+msgstr ""
+"UEFI yuklovçisi maʼlumotlarni bajarişni oldini oliş qöllovi bilan "
+"kompilyatsiya qilingan."
+
+#. TRANSLATORS: longer description
+msgid ""
+"The UEFI db contains the list of valid certificates that can be used to "
+"authorize what EFI binaries are allowed to run."
+msgstr ""
+"UEFI db qaysi EFI binar fayllar işlaşiga ruxsat berişni belgilaş uçun "
+"işlatiladigan yaroqli sertifikatlar röyxatini öz içiga oladi."
+
+#. TRANSLATORS: longer description
+msgid ""
+"HP SureStart is a firmware security feature that protects the BIOS from "
+"tampering."
+msgstr ""
+"HP SureStart BIOS ni özgartirişdan himoya qiladigan proşivka xavfsizlik "
+"funksiyasidir."
+
+#. TRANSLATORS: longer description
+msgid ""
+"AMD Microcode Signature verification ensures that CPU microcode is authentic"
+" and has not been tampered with."
+msgstr ""
+"AMD mikrokod imzosini tekşiriş protsessor mikrokodi haqiqiy va "
+"özgartirilmaganligini taʼminlaydi."

@@ -1,0 +1,5 @@
+/* AIOS accent for GTK 3 apps (Firefox, LibreOffice, Thunderbird) */
+@define-color theme_selected_bg_color #0f808c;
+@define-color theme_selected_fg_color #ffffff;
+@define-color accent_bg_color #0f808c;
+@define-color accent_color #0c7480;

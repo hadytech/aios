@@ -1,0 +1,7573 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: uz@cyrillic\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gtk/-/issues/\n"
+"POT-Creation-Date: 2025-12-10 19:47+0000\n"
+"PO-Revision-Date: 2025-12-17 11:49+0500\n"
+"Last-Translator: Nurali Abdurahmonov <mavnur@gmail.com>\n"
+"Language-Team: Uzbek\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: AIOS translation (AI-made, review by a native speaker before submitting)\n"
+
+#: gdk/android/gdkandroidclipboard.c:174
+msgid "No compatible formats to transfer contents of content provider."
+msgstr "Kontent manbasining tarkibini uzatish uchun mos format yoʻq."
+
+#: gdk/android/gdkandroidclipboard.c:623 gdk/macos/gdkmacospasteboard.c:161
+#: gdk/wayland/gdkclipboard-wayland.c:245 gdk/wayland/gdkdrop-wayland.c:205
+#: gdk/wayland/gdkprimary-wayland.c:343 gdk/win32/gdkdrop-win32.c:1010
+#: gdk/win32/gdkdrop-win32.c:1059 gdk/x11/gdkclipboard-x11.c:801
+#: gdk/x11/gdkdrop-x11.c:237
+msgid "No compatible transfer format found"
+msgstr "Mos uzatish formati topilmadi"
+
+#: gdk/broadway/gdkbroadway-server.c:131
+#, c-format
+msgid "Broadway display type not supported: %s"
+msgstr "Broadway displey turi qoʻllab-quvvatlanmaydi: %s"
+
+#: gdk/gdkclipboard.c:232
+msgid "This clipboard cannot store data."
+msgstr "Bu almashuv buferi maʼlumot saqlay olmaydi."
+
+#: gdk/gdkclipboard.c:287 gdk/gdkclipboard.c:781 gdk/gdkclipboard.c:1072
+msgid "Cannot read from empty clipboard."
+msgstr "Boʻsh almashuv buferidan oʻqib boʻlmaydi."
+
+#: gdk/gdkclipboard.c:318 gdk/gdkclipboard.c:1122 gdk/gdkdrag.c:606
+msgid "No compatible formats to transfer clipboard contents."
+msgstr "Almashuv buferi tarkibini uzatish uchun mos format yoʻq."
+
+#: gdk/gdkcolorstate.c:1089
+#, c-format
+msgid "cicp: Unspecified parameters not supported"
+msgstr "cicp: koʻrsatilmagan parametrlar qoʻllab-quvvatlanmaydi"
+
+#: gdk/gdkcolorstate.c:1135
+#, c-format
+msgid "cicp: Transfer function %u not supported"
+msgstr "cicp: %u uzatish funksiyasi qoʻllab-quvvatlanmaydi"
+
+#: gdk/gdkcolorstate.c:1166
+#, c-format
+msgid "cicp: Color primaries %u not supported"
+msgstr "cicp: %u asosiy ranglari qoʻllab-quvvatlanmaydi"
+
+#: gdk/gdkcolorstate.c:1193
+#, c-format
+msgid "cicp: Matrix coefficients %u, %s not supported"
+msgstr "cicp: %u, %s matritsa koeffitsiyentlari qoʻllab-quvvatlanmaydi"
+
+#: gdk/gdkcontentprovider.c:106 gdk/gdkcontentproviderimpl.c:313
+#: gdk/gdkcontentproviderimpl.c:532
+#, c-format
+msgid "Cannot provide contents as “%s”"
+msgstr "Tarkibni “%s” sifatida taqdim etib boʻlmaydi"
+
+#: gdk/gdkcontentprovider.c:127
+#, c-format
+msgid "Cannot provide contents as %s"
+msgstr "Tarkibni %s sifatida taqdim etib boʻlmaydi"
+
+#: gdk/gdkdisplay.c:176 gdk/gdkglcontext.c:471
+msgid "The current backend does not support OpenGL"
+msgstr "Joriy backend OpenGL ni qoʻllab-quvvatlamaydi"
+
+#: gdk/gdkdisplay.c:1365 gdk/gdkvulkancontext.c:1962
+msgid "Vulkan support disabled via GDK_DISABLE"
+msgstr "Vulkan qoʻllovi GDK_DISABLE orqali oʻchirilgan"
+
+#: gdk/gdkdisplay.c:1415
+msgid "OpenGL support disabled via GDK_DISABLE"
+msgstr "OpenGL qoʻllovi GDK_DISABLE orqali oʻchirilgan"
+
+#: gdk/gdkdisplay.c:1729
+msgid "No EGL configuration available"
+msgstr "EGL konfiguratsiyasi mavjud emas"
+
+#: gdk/gdkdisplay.c:1737
+msgid "Failed to get EGL configurations"
+msgstr "EGL konfiguratsiyalarini olib boʻlmadi"
+
+#: gdk/gdkdisplay.c:1767
+msgid "No EGL configuration with required features found"
+msgstr "Kerakli xususiyatlarga ega EGL konfiguratsiyasi topilmadi"
+
+#: gdk/gdkdisplay.c:1774
+msgid "No perfect EGL configuration found"
+msgstr "Mukammal EGL konfiguratsiyasi topilmadi"
+
+#: gdk/gdkdisplay.c:1816
+#, c-format
+msgid "EGL implementation is missing extension %s"
+msgid_plural "EGL implementation is missing %2$d extensions: %1$s"
+msgstr[0] "EGL amalga oshirilishida %s kengaytmasi yoʻq"
+msgstr[1] "EGL amalga oshirilishida %2$d ta kengaytma yoʻq: %1$s"
+
+#: gdk/gdkdisplay.c:1865
+msgid "libEGL not available in this sandbox"
+msgstr "Bu sandboxda libEGL mavjud emas"
+
+#: gdk/gdkdisplay.c:1866
+msgid "libEGL not available"
+msgstr "libEGL mavjud emas"
+
+#: gdk/gdkdisplay.c:1876
+msgid "Failed to create EGL display"
+msgstr "EGL displeyini yaratib boʻlmadi"
+
+#: gdk/gdkdisplay.c:1885
+msgid "Could not initialize EGL display"
+msgstr "EGL displeyini ishga tushirib boʻlmadi"
+
+#: gdk/gdkdisplay.c:1895
+#, c-format
+msgid "EGL version %d.%d is too old. GTK requires %d.%d"
+msgstr "EGL %d.%d versiyasi juda eski. GTK uchun %d.%d kerak"
+
+#: gdk/gdkdrop.c:130
+msgid "Drag’n’drop from other applications is not supported."
+msgstr "Boshqa ilovalardan sudrab tashlash qoʻllab-quvvatlanmaydi."
+
+#: gdk/gdkdrop.c:163
+msgid "No compatible formats to transfer contents."
+msgstr "Tarkibni uzatish uchun mos format yoʻq."
+
+#: gdk/gdkglcontext.c:431 gdk/x11/gdkglcontext-glx.c:654
+msgid "No GL API allowed."
+msgstr "Hech qanday GL API ga ruxsat berilmagan."
+
+#: gdk/gdkglcontext.c:454 gdk/win32/gdkglcontext-win32-wgl.c:661
+#: gdk/win32/gdkglcontext-win32-wgl.c:784 gdk/x11/gdkglcontext-glx.c:700
+msgid "Unable to create a GL context"
+msgstr "GL kontekstini yaratib boʻlmadi"
+
+#: gdk/gdkglcontext.c:1439
+msgid "OpenGL ES API disabled via GDK_DISABLE"
+msgstr "OpenGL ES API GDK_DISABLE orqali oʻchirilgan"
+
+#: gdk/gdkglcontext.c:1451
+msgid "OpenGL API disabled via GDK_DISABLE"
+msgstr "OpenGL API GDK_DISABLE orqali oʻchirilgan"
+
+#: gdk/gdkglcontext.c:1462
+#, c-format
+msgid "Application does not support %s API"
+msgstr "Ilova %s API ni qoʻllab-quvvatlamaydi"
+
+#: gdk/gdkglcontext.c:2253
+#, c-format
+msgid "Trying to use %s, but %s is already in use"
+msgstr "%s ishlatishga urinish, lekin %s allaqachon ishlatilmoqda"
+
+#: gdk/gdkglcontext.c:2264
+#, c-format
+msgid "Trying to use %s, but it is disabled via GDK_DISABLE"
+msgstr "%s ishlatishga urinish, lekin u GDK_DISABLE orqali oʻchirilgan"
+
+#: gdk/gdktexture.c:679
+msgid "Unknown image format."
+msgstr "Nomaʼlum rasm formati."
+
+#: gdk/keynamesprivate.h:6899
+msgctxt "keyboard label"
+msgid "MonBrightnessUp"
+msgstr "Ekran yorqinligini oshirish"
+
+#: gdk/keynamesprivate.h:6900
+msgctxt "keyboard label"
+msgid "MonBrightnessDown"
+msgstr "Ekran yorqinligini kamaytirish"
+
+#: gdk/keynamesprivate.h:6901
+msgctxt "keyboard label"
+msgid "KbdBrightnessUp"
+msgstr "Klaviatura yorugʻligini oshirish"
+
+#: gdk/keynamesprivate.h:6902
+msgctxt "keyboard label"
+msgid "KbdBrightnessDown"
+msgstr "Klaviatura yorugʻligini kamaytirish"
+
+#: gdk/keynamesprivate.h:6903
+msgctxt "keyboard label"
+msgid "AudioMute"
+msgstr "Ovozni oʻchirish"
+
+#: gdk/keynamesprivate.h:6904
+msgctxt "keyboard label"
+msgid "AudioMicMute"
+msgstr "Mikrofonni oʻchirish"
+
+#: gdk/keynamesprivate.h:6905
+msgctxt "keyboard label"
+msgid "AudioLowerVolume"
+msgstr "Ovozni pasaytirish"
+
+#: gdk/keynamesprivate.h:6906
+msgctxt "keyboard label"
+msgid "AudioRaiseVolume"
+msgstr "Ovozni balandlatish"
+
+#: gdk/keynamesprivate.h:6907
+msgctxt "keyboard label"
+msgid "AudioPlay"
+msgstr "Ijro"
+
+#: gdk/keynamesprivate.h:6908
+msgctxt "keyboard label"
+msgid "AudioStop"
+msgstr "Toʻxtatish"
+
+#: gdk/keynamesprivate.h:6909
+msgctxt "keyboard label"
+msgid "AudioNext"
+msgstr "Keyingi trek"
+
+#: gdk/keynamesprivate.h:6910
+msgctxt "keyboard label"
+msgid "AudioPrev"
+msgstr "Oldingi trek"
+
+#: gdk/keynamesprivate.h:6911
+msgctxt "keyboard label"
+msgid "AudioRecord"
+msgstr "Yozib olish"
+
+#: gdk/keynamesprivate.h:6912
+msgctxt "keyboard label"
+msgid "AudioPause"
+msgstr "Pauza"
+
+#: gdk/keynamesprivate.h:6913
+msgctxt "keyboard label"
+msgid "AudioRewind"
+msgstr "Orqaga oʻtkazish"
+
+#: gdk/keynamesprivate.h:6914
+msgctxt "keyboard label"
+msgid "AudioMedia"
+msgstr "Media"
+
+#: gdk/keynamesprivate.h:6915
+msgctxt "keyboard label"
+msgid "Eject"
+msgstr "Chiqarish"
+
+#: gdk/keynamesprivate.h:6916
+msgctxt "keyboard label"
+msgid "Explorer"
+msgstr "Fayl menejeri"
+
+#: gdk/keynamesprivate.h:6917
+msgctxt "keyboard label"
+msgid "Calculator"
+msgstr "Kalkulyator"
+
+#: gdk/keynamesprivate.h:6918
+msgctxt "keyboard label"
+msgid "Mail"
+msgstr "Pochta"
+
+#: gdk/keynamesprivate.h:6919
+msgctxt "keyboard label"
+msgid "WWW"
+msgstr "Brauzer"
+
+#: gdk/keynamesprivate.h:6920
+msgctxt "keyboard label"
+msgid "Search"
+msgstr "Qidiruv"
+
+#: gdk/keynamesprivate.h:6921
+msgctxt "keyboard label"
+msgid "Tools"
+msgstr "Asboblar"
+
+#: gdk/keynamesprivate.h:6922
+msgctxt "keyboard label"
+msgid "ScreenSaver"
+msgstr "Ekran saqlovchi"
+
+#: gdk/keynamesprivate.h:6923
+msgctxt "keyboard label"
+msgid "Battery"
+msgstr "Batareya"
+
+#: gdk/keynamesprivate.h:6924
+msgctxt "keyboard label"
+msgid "Launch1"
+msgstr "Ishga tushirish 1"
+
+#: gdk/keynamesprivate.h:6925
+msgctxt "keyboard label"
+msgid "Forward"
+msgstr "Oldinga"
+
+#: gdk/keynamesprivate.h:6926
+msgctxt "keyboard label"
+msgid "Back"
+msgstr "Orqaga"
+
+#: gdk/keynamesprivate.h:6927
+msgctxt "keyboard label"
+msgid "Sleep"
+msgstr "Uyqu"
+
+#: gdk/keynamesprivate.h:6928
+msgctxt "keyboard label"
+msgid "Hibernate"
+msgstr "Gibernatsiya"
+
+#: gdk/keynamesprivate.h:6929
+msgctxt "keyboard label"
+msgid "WLAN"
+msgstr "WLAN"
+
+#: gdk/keynamesprivate.h:6930
+msgctxt "keyboard label"
+msgid "WebCam"
+msgstr "Veb-kamera"
+
+#: gdk/keynamesprivate.h:6931
+msgctxt "keyboard label"
+msgid "Display"
+msgstr "Displey"
+
+#: gdk/keynamesprivate.h:6932
+msgctxt "keyboard label"
+msgid "TouchpadToggle"
+msgstr "Sensor panelni yoqish/oʻchirish"
+
+#: gdk/keynamesprivate.h:6933
+msgctxt "keyboard label"
+msgid "WakeUp"
+msgstr "Uygʻotish"
+
+#: gdk/keynamesprivate.h:6934
+msgctxt "keyboard label"
+msgid "Suspend"
+msgstr "Toʻxtatib turish"
+
+#: gdk/loaders/gdkjpeg.c:71
+#, c-format
+msgid "Error interpreting JPEG image file (%s)"
+msgstr "JPEG rasm faylini oʻqishda xato (%s)"
+
+#: gdk/loaders/gdkjpeg.c:185
+#, c-format
+msgid "Unsupported JPEG colorspace (%d)"
+msgstr "Qoʻllab-quvvatlanmaydigan JPEG rang fazosi (%d)"
+
+#: gdk/loaders/gdkjpeg.c:194 gdk/loaders/gdkpng.c:467
+#: gdk/loaders/gdktiff.c:500
+#, c-format
+msgid "Not enough memory for image size %ux%u"
+msgstr "%ux%u oʻlchamli rasm uchun xotira yetarli emas"
+
+#: gdk/loaders/gdkpng.c:119
+#, c-format
+msgid "Error reading png (%s)"
+msgstr "png ni oʻqishda xato (%s)"
+
+#: gdk/loaders/gdkpng.c:390
+#, c-format
+msgid "Unsupported depth %u in png image"
+msgstr "png rasmda qoʻllab-quvvatlanmaydigan %u chuqurlik"
+
+#: gdk/loaders/gdkpng.c:440
+#, c-format
+msgid "Unsupported color type %u in png image"
+msgstr "png rasmda qoʻllab-quvvatlanmaydigan %u rang turi"
+
+#: gdk/loaders/gdkpng.c:452
+#, c-format
+msgid "Image stride too large for image size %ux%u"
+msgstr "%ux%u oʻlchamli rasm uchun qadam juda katta"
+
+#: gdk/loaders/gdktiff.c:391
+msgid "Failed to load RGB data from TIFF file"
+msgstr "TIFF fayldan RGB maʼlumotlarini yuklab boʻlmadi"
+
+#: gdk/loaders/gdktiff.c:433
+msgid "Could not load TIFF data"
+msgstr "TIFF maʼlumotlarini yuklab boʻlmadi"
+
+#: gdk/loaders/gdktiff.c:514
+#, c-format
+msgid "Reading data failed at row %d"
+msgstr "%d-qatorda maʼlumot oʻqib boʻlmadi"
+
+#: gdk/macos/gdkmacospasteboard.c:255
+#, c-format
+msgid "Failed to decode contents with mime-type of '%s'"
+msgstr "'%s' mime-turidagi tarkibni dekodlab boʻlmadi"
+
+#: gdk/win32/gdkglcontext-win32-wgl.c:853
+#, fuzzy, c-format
+msgid "Unsupported pixel format %d set on Window"
+msgstr "GDI+ uchun qoʻllanilmaydigan rasm formati"
+
+#: gdk/x11/gdkapplaunchcontext-x11.c:299
+#, c-format
+msgid "Starting “%s”"
+msgstr "“%s” ishga tushirilmoqda"
+
+#: gdk/x11/gdkapplaunchcontext-x11.c:312
+#, c-format
+msgid "Opening “%s”"
+msgstr "“%s” ochilmoqda"
+
+#: gdk/x11/gdkclipboard-x11.c:475
+msgid "Clipboard manager could not store selection."
+msgstr "Almashuv buferi menejeri tanlovni saqlay olmadi."
+
+#: gdk/x11/gdkclipboard-x11.c:651
+msgid "Cannot store clipboard. No clipboard manager is active."
+msgstr ""
+"Almashuv buferini saqlab boʻlmaydi. Almashuv buferi menejeri ishlamayapti."
+
+#: gdk/x11/gdkglcontext-glx.c:820
+msgid "No GLX configurations available"
+msgstr "GLX konfiguratsiyalari mavjud emas"
+
+#: gdk/x11/gdkglcontext-glx.c:907
+msgid "No GLX configuration with required features found"
+msgstr "Kerakli xususiyatlarga ega GLX konfiguratsiyasi topilmadi"
+
+#: gdk/x11/gdkglcontext-glx.c:983
+msgid "GLX is not supported"
+msgstr "GLX qoʻllab-quvvatlanmaydi"
+
+#: gdk/x11/gdkselectioninputstream-x11.c:467
+#, c-format
+msgid "Format %s not supported"
+msgstr "%s formati qoʻllab-quvvatlanmaydi"
+
+#: gdk/x11/gdktextlistconverter-x11.c:67
+#: gdk/x11/gdktextlistconverter-x11.c:107
+msgid "Not enough space in destination"
+msgstr "Manzilda joy yetarli emas"
+
+#: gdk/x11/gdktextlistconverter-x11.c:93
+#: gdk/x11/gdktextlistconverter-x11.c:197
+msgid "Need complete input to do conversion"
+msgstr "Oʻgirish uchun toʻliq kiritish kerak"
+
+#: gdk/x11/gdktextlistconverter-x11.c:218
+#: gdk/x11/gdktextlistconverter-x11.c:252
+msgid "Invalid byte sequence in conversion input"
+msgstr "Oʻgiriladigan kiritishda yaroqsiz bayt ketma-ketligi"
+
+#: gdk/x11/gdktextlistconverter-x11.c:244
+msgid "Invalid formats in compound text conversion."
+msgstr "Murakkab matnni oʻgirishda yaroqsiz formatlar."
+
+#: gdk/x11/gdktextlistconverter-x11.c:261
+#, c-format
+msgid "Unsupported encoding “%s”"
+msgstr "Qoʻllab-quvvatlanmaydigan kodlash “%s”"
+
+#: gsk/gpu/gskgldevice.c:253
+#, c-format
+msgid "OpenGL ES 3.0 is not supported by this renderer."
+msgstr "Bu renderer OpenGL ES 3.0 ni qoʻllab-quvvatlamaydi."
+
+#: gsk/gpu/gskglrenderer.c:64
+msgid "OpenGL 3.3 required"
+msgstr "OpenGL 3.3 kerak"
+
+#: gsk/gpu/gskvulkanrenderer.c:159
+msgid "Vulkan support disabled during GTK build"
+msgstr "Vulkan qoʻllovi GTK yigʻilishida oʻchirilgan"
+
+#: gtk/a11y/gtkatspiaction.c:288
+msgctxt "accessibility"
+msgid "Click"
+msgstr "Bosish"
+
+#: gtk/a11y/gtkatspiaction.c:289
+msgctxt "accessibility"
+msgid "Clicks the button"
+msgstr "Tugmani bosadi"
+
+#: gtk/a11y/gtkatspiaction.c:339
+msgctxt "accessibility"
+msgid "Toggle"
+msgstr "Almashtirish"
+
+#: gtk/a11y/gtkatspiaction.c:340
+msgctxt "accessibility"
+msgid "Toggles the switch"
+msgstr "Almashtirgichni oʻzgartiradi"
+
+#: gtk/a11y/gtkatspiaction.c:421
+msgctxt "accessibility"
+msgid "Select"
+msgstr "Tanlash"
+
+#: gtk/a11y/gtkatspiaction.c:422
+msgctxt "accessibility"
+msgid "Selects the color"
+msgstr "Rangni tanlaydi"
+
+#: gtk/a11y/gtkatspiaction.c:429 gtk/a11y/gtkatspiaction.c:490
+#: gtk/a11y/gtkatspiaction.c:546 gtk/a11y/gtkatspiaction.c:654
+#: gtk/a11y/gtkatspiaction.c:741
+msgctxt "accessibility"
+msgid "Activate"
+msgstr "Faollashtirish"
+
+#: gtk/a11y/gtkatspiaction.c:430
+msgctxt "accessibility"
+msgid "Activates the color"
+msgstr "Rangni faollashtiradi"
+
+#: gtk/a11y/gtkatspiaction.c:437
+msgctxt "accessibility"
+msgid "Customize"
+msgstr "Sozlash"
+
+#: gtk/a11y/gtkatspiaction.c:438
+msgctxt "accessibility"
+msgid "Customizes the color"
+msgstr "Rangni sozlaydi"
+
+#: gtk/a11y/gtkatspiaction.c:491
+msgctxt "accessibility"
+msgid "Activates the expander"
+msgstr "Kengaytirgichni faollashtiradi"
+
+#: gtk/a11y/gtkatspiaction.c:547 gtk/a11y/gtkatspiaction.c:655
+#: gtk/a11y/gtkatspiaction.c:742
+msgctxt "accessibility"
+msgid "Activates the entry"
+msgstr "Maydonni faollashtiradi"
+
+#: gtk/a11y/gtkatspiaction.c:554
+msgctxt "accessibility"
+msgid "Activate primary icon"
+msgstr "Asosiy belgini faollashtirish"
+
+#: gtk/a11y/gtkatspiaction.c:555
+msgctxt "accessibility"
+msgid "Activates the primary icon of the entry"
+msgstr "Maydonning asosiy belgisini faollashtiradi"
+
+#: gtk/a11y/gtkatspiaction.c:562
+msgctxt "accessibility"
+msgid "Activate secondary icon"
+msgstr "Ikkinchi belgini faollashtirish"
+
+#: gtk/a11y/gtkatspiaction.c:563
+msgctxt "accessibility"
+msgid "Activates the secondary icon of the entry"
+msgstr "Maydonning ikkinchi belgisini faollashtiradi"
+
+#: gtk/a11y/gtkatspiaction.c:662
+msgctxt "accessibility"
+msgid "Peek"
+msgstr "Koʻrish"
+
+#: gtk/a11y/gtkatspiaction.c:663
+msgctxt "accessibility"
+msgid "Shows the contents of the password entry"
+msgstr "Parol maydoni tarkibini koʻrsatadi"
+
+#: gtk/a11y/gtkatspiaction.c:749
+msgctxt "accessibility"
+msgid "Clear"
+msgstr "Tozalash"
+
+#: gtk/a11y/gtkatspiaction.c:750
+msgctxt "accessibility"
+msgid "Clears the contents of the entry"
+msgstr "Maydon tarkibini tozalaydi"
+
+#: gtk/a11y/gtkatspiroot.c:269 gtk/gtkaccessible.c:906
+msgctxt "accessibility"
+msgid "application"
+msgstr "ilova"
+
+#: gtk/css/gtkcssdataurl.c:69
+#, c-format
+msgid "Not a data: URL"
+msgstr "data: URL emas"
+
+#: gtk/css/gtkcssdataurl.c:82
+#, c-format
+msgid "Malformed data: URL"
+msgstr "Notoʻgʻri tuzilgan data: URL"
+
+#: gtk/css/gtkcssdataurl.c:140
+#, c-format
+msgid "Could not unescape string"
+msgstr "Satrni ochib boʻlmadi"
+
+#: gtk/deprecated/gtkappchooserbutton.c:326
+msgid "Other app…"
+msgstr "Boshqa ilova…"
+
+#: gtk/deprecated/gtkappchooserdialog.c:218
+#: gtk/deprecated/gtkappchooserdialog.c:269
+msgid "Select Application"
+msgstr "Ilovani tanlash"
+
+#: gtk/deprecated/gtkappchooserdialog.c:225
+#, c-format
+msgid "Opening “%s”."
+msgstr "“%s” ochilmoqda."
+
+#: gtk/deprecated/gtkappchooserdialog.c:226
+#, c-format
+msgid "No applications found for “%s”"
+msgstr "“%s” uchun ilova topilmadi"
+
+#: gtk/deprecated/gtkappchooserdialog.c:231
+#, c-format
+msgid "Opening “%s” files."
+msgstr "“%s” fayllari ochilmoqda."
+
+#: gtk/deprecated/gtkappchooserdialog.c:233
+#, c-format
+msgid "No applications found for “%s” files"
+msgstr "“%s” fayllari uchun ilova topilmadi"
+
+#: gtk/deprecated/gtkappchooserdialog.c:435
+msgid "Failed to start GNOME Software"
+msgstr "GNOME Software ni ishga tushirib boʻlmadi"
+
+#: gtk/deprecated/gtkappchooserwidget.c:300
+#, c-format
+msgid "No apps found for “%s”."
+msgstr "“%s” uchun ilova topilmadi."
+
+#: gtk/deprecated/gtkappchooserwidget.c:794
+msgid "Default App"
+msgstr "Standart ilova"
+
+#: gtk/deprecated/gtkappchooserwidget.c:796
+msgid "Recommended Apps"
+msgstr "Tavsiya etilgan ilovalar"
+
+#: gtk/deprecated/gtkappchooserwidget.c:798
+msgid "Related Apps"
+msgstr "Aloqador ilovalar"
+
+#: gtk/deprecated/gtkappchooserwidget.c:800
+msgid "Other Apps"
+msgstr "Boshqa ilovalar"
+
+#: gtk/deprecated/gtkcellrendereraccel.c:304
+msgctxt "Accelerator"
+msgid "Invalid"
+msgstr "Yaroqsiz"
+
+#: gtk/deprecated/gtkcellrendereraccel.c:436
+#: gtk/deprecated/gtkcellrendereraccel.c:729
+msgid "New accelerator…"
+msgstr "Yangi tezkor tugma…"
+
+#: gtk/deprecated/gtkcellrendererprogress.c:132
+#: gtk/deprecated/gtkcellrendererprogress.c:322
+#: gtk/deprecated/gtkcellrendererprogress.c:352
+#, c-format
+msgctxt "progress bar label"
+msgid "%d %%"
+msgstr "%d %%"
+
+#: gtk/deprecated/gtkcolorbutton.c:508 gtk/gtkcolorchooserwidget.c:323
+#: gtk/gtkcolordialogbutton.c:341
+#, c-format
+msgid "Red %d%%, Green %d%%, Blue %d%%, Alpha %d%%"
+msgstr "Qizil %d%%, yashil %d%%, koʻk %d%%, alfa %d%%"
+
+#: gtk/deprecated/gtkcolorbutton.c:514 gtk/gtkcolorchooserwidget.c:329
+#: gtk/gtkcolordialogbutton.c:347
+#, c-format
+msgid "Red %d%%, Green %d%%, Blue %d%%"
+msgstr "Qizil %d%%, yashil %d%%, koʻk %d%%"
+
+#: gtk/deprecated/gtkfontbutton.c:1158 gtk/gtkfontdialogbutton.c:661
+msgctxt "font"
+msgid "None"
+msgstr "Yoʻq"
+
+#: gtk/deprecated/gtklockbutton.c:306 gtk/ui/gtklockbutton.ui:20
+msgid "Lock"
+msgstr "Qulflash"
+
+#: gtk/deprecated/gtklockbutton.c:320 gtk/ui/gtklockbutton.ui:26
+msgid "Unlock"
+msgstr "Qulfdan chiqarish"
+
+#: gtk/deprecated/gtklockbutton.c:334
+msgid ""
+"Dialog is unlocked.\n"
+"Click to prevent further changes"
+msgstr ""
+"Dialog qulfdan chiqarilgan.\n"
+"Boshqa oʻzgarishlarning oldini olish uchun bosing"
+
+#: gtk/deprecated/gtklockbutton.c:348
+msgid ""
+"Dialog is locked.\n"
+"Click to make changes"
+msgstr ""
+"Dialog qulflangan.\n"
+"Oʻzgartirish kiritish uchun bosing"
+
+#: gtk/deprecated/gtklockbutton.c:362
+msgid ""
+"System policy prevents changes.\n"
+"Contact your system administrator"
+msgstr ""
+"Tizim siyosati oʻzgartirishlarga yoʻl qoʻymaydi.\n"
+"Tizim administratoringizga murojaat qiling"
+
+#: gtk/deprecated/gtkshow.c:291
+msgid "Could not show link"
+msgstr "Havolani koʻrsatib boʻlmadi"
+
+#: gtk/deprecated/gtkvolumebutton.c:256
+#, c-format
+msgctxt "volume percentage"
+msgid "%d %%"
+msgstr "%d %%"
+
+#: gtk/gtkaboutdialog.c:128
+msgid "Custom License"
+msgstr "Maxsus litsenziya"
+
+#: gtk/gtkaboutdialog.c:129
+msgid "GNU General Public License, version 2 or later"
+msgstr "GNU General Public License, versiya 2 yoki undan keyingisi"
+
+#: gtk/gtkaboutdialog.c:130
+msgid "GNU General Public License, version 3 or later"
+msgstr "GNU General Public License, versiya 3 yoki undan keyingisi"
+
+#: gtk/gtkaboutdialog.c:131
+msgid "GNU Lesser General Public License, version 2.1 or later"
+msgstr "GNU Lesser General Public License, versiya 2.1 yoki undan keyingisi"
+
+#: gtk/gtkaboutdialog.c:132
+msgid "GNU Lesser General Public License, version 3 or later"
+msgstr "GNU Lesser General Public License, versiya 3 yoki undan keyingisi"
+
+#: gtk/gtkaboutdialog.c:133
+msgid "BSD 2-Clause License"
+msgstr "BSD 2-Clause License"
+
+#: gtk/gtkaboutdialog.c:134
+msgid "The MIT License (MIT)"
+msgstr "The MIT License (MIT)"
+
+#: gtk/gtkaboutdialog.c:135
+msgid "Artistic License 2.0"
+msgstr "Artistic License 2.0"
+
+#: gtk/gtkaboutdialog.c:136
+msgid "GNU General Public License, version 2 only"
+msgstr "GNU General Public License, faqat versiya 2"
+
+#: gtk/gtkaboutdialog.c:137
+msgid "GNU General Public License, version 3 only"
+msgstr "GNU General Public License, faqat versiya 3"
+
+#: gtk/gtkaboutdialog.c:138
+msgid "GNU Lesser General Public License, version 2.1 only"
+msgstr "GNU Lesser General Public License, faqat versiya 2.1"
+
+#: gtk/gtkaboutdialog.c:139
+msgid "GNU Lesser General Public License, version 3 only"
+msgstr "GNU Lesser General Public License, faqat versiya 3"
+
+#: gtk/gtkaboutdialog.c:140
+msgid "GNU Affero General Public License, version 3 or later"
+msgstr "GNU Affero General Public License, versiya 3 yoki undan keyingisi"
+
+#: gtk/gtkaboutdialog.c:141
+msgid "GNU Affero General Public License, version 3 only"
+msgstr "GNU Affero General Public License, faqat versiya 3"
+
+#: gtk/gtkaboutdialog.c:142
+msgid "BSD 3-Clause License"
+msgstr "BSD 3-Clause License"
+
+#: gtk/gtkaboutdialog.c:143
+msgid "Apache License, Version 2.0"
+msgstr "Apache License, versiya 2.0"
+
+#: gtk/gtkaboutdialog.c:144
+msgid "Mozilla Public License 2.0"
+msgstr "Mozilla Public License 2.0"
+
+#: gtk/gtkaboutdialog.c:145
+msgid "BSD Zero-Clause License"
+msgstr "BSD Zero-Clause License"
+
+#: gtk/gtkaboutdialog.c:2165
+msgid "Created by"
+msgstr "Yaratgan"
+
+#: gtk/gtkaboutdialog.c:2168
+msgid "Documented by"
+msgstr "Hujjatlashtirgan"
+
+#: gtk/gtkaboutdialog.c:2183
+msgid "Design by"
+msgstr "Dizayn muallifi"
+
+#: gtk/gtkaboutdialog.c:2348
+#, c-format
+msgid ""
+"This program comes with absolutely no warranty.\n"
+"See the <a href=\"%s\">%s</a> for details."
+msgstr ""
+"Bu dastur hech qanday kafolatsiz taqdim etiladi.\n"
+"Tafsilotlar uchun <a href=\"%s\">%s</a> ga qarang."
+
+#: gtk/gtkaccelgroup.c:902 gtk/deprecated/gtkshortcutlabel.c:115
+#: gtk/deprecated/gtkshortcutlabel.c:145
+msgctxt "keyboard label"
+msgid "Super"
+msgstr "Super"
+
+#: gtk/gtkaccelgroup.c:916 gtk/deprecated/gtkshortcutlabel.c:118
+#: gtk/deprecated/gtkshortcutlabel.c:147
+msgctxt "keyboard label"
+msgid "Hyper"
+msgstr "Hyper"
+
+#: gtk/gtkaccelgroup.c:951
+msgctxt "keyboard label"
+msgid "KP"
+msgstr "KP"
+
+#: gtk/gtkaccessible.c:827
+msgctxt "accessibility"
+msgid "alert"
+msgstr "ogohlantirish"
+
+#: gtk/gtkaccessible.c:828
+msgctxt "accessibility"
+msgid "alert dialog"
+msgstr "ogohlantirish dialogi"
+
+#: gtk/gtkaccessible.c:829
+msgctxt "accessibility"
+msgid "banner"
+msgstr "banner"
+
+#: gtk/gtkaccessible.c:830
+msgctxt "accessibility"
+msgid "button"
+msgstr "tugma"
+
+#: gtk/gtkaccessible.c:831
+msgctxt "accessibility"
+msgid "caption"
+msgstr "izoh yozuvi"
+
+#: gtk/gtkaccessible.c:832
+msgctxt "accessibility"
+msgid "cell"
+msgstr "katak"
+
+#: gtk/gtkaccessible.c:833
+msgctxt "accessibility"
+msgid "checkbox"
+msgstr "belgilash katagi"
+
+#: gtk/gtkaccessible.c:834
+msgctxt "accessibility"
+msgid "column header"
+msgstr "ustun sarlavhasi"
+
+#: gtk/gtkaccessible.c:835
+msgctxt "accessibility"
+msgid "combo box"
+msgstr "ochiladigan roʻyxat"
+
+#: gtk/gtkaccessible.c:836
+msgctxt "accessibility"
+msgid "command"
+msgstr "buyruq"
+
+#: gtk/gtkaccessible.c:837
+msgctxt "accessibility"
+msgid "composite"
+msgstr "tarkibiy element"
+
+#: gtk/gtkaccessible.c:838
+msgctxt "accessibility"
+msgid "dialog"
+msgstr "dialog"
+
+#: gtk/gtkaccessible.c:839
+msgctxt "accessibility"
+msgid "document"
+msgstr "hujjat"
+
+#: gtk/gtkaccessible.c:840
+msgctxt "accessibility"
+msgid "feed"
+msgstr "lenta"
+
+#: gtk/gtkaccessible.c:841
+msgctxt "accessibility"
+msgid "form"
+msgstr "shakl"
+
+#: gtk/gtkaccessible.c:842
+msgctxt "accessibility"
+msgid "generic"
+msgstr "umumiy"
+
+#: gtk/gtkaccessible.c:843
+msgctxt "accessibility"
+msgid "grid"
+msgstr "toʻr"
+
+#: gtk/gtkaccessible.c:844
+msgctxt "accessibility"
+msgid "grid cell"
+msgstr "toʻr katagi"
+
+#: gtk/gtkaccessible.c:845
+msgctxt "accessibility"
+msgid "group"
+msgstr "guruh"
+
+#: gtk/gtkaccessible.c:846
+msgctxt "accessibility"
+msgid "heading"
+msgstr "sarlavha"
+
+#: gtk/gtkaccessible.c:847
+msgctxt "accessibility"
+msgid "image"
+msgstr "rasm"
+
+#: gtk/gtkaccessible.c:848
+msgctxt "accessibility"
+msgid "input"
+msgstr "kiritish"
+
+#: gtk/gtkaccessible.c:849
+msgctxt "accessibility"
+msgid "label"
+msgstr "yorliq"
+
+#: gtk/gtkaccessible.c:850
+msgctxt "accessibility"
+msgid "landmark"
+msgstr "belgi nuqtasi"
+
+#: gtk/gtkaccessible.c:851
+msgctxt "accessibility"
+msgid "legend"
+msgstr "izoh"
+
+#: gtk/gtkaccessible.c:852
+msgctxt "accessibility"
+msgid "link"
+msgstr "havola"
+
+#: gtk/gtkaccessible.c:853
+msgctxt "accessibility"
+msgid "list"
+msgstr "roʻyxat"
+
+#: gtk/gtkaccessible.c:854
+msgctxt "accessibility"
+msgid "list box"
+msgstr "roʻyxat oynasi"
+
+#: gtk/gtkaccessible.c:855
+msgctxt "accessibility"
+msgid "list item"
+msgstr "roʻyxat elementi"
+
+#: gtk/gtkaccessible.c:856
+msgctxt "accessibility"
+msgid "log"
+msgstr "jurnal"
+
+#: gtk/gtkaccessible.c:857
+msgctxt "accessibility"
+msgid "main"
+msgstr "asosiy"
+
+#: gtk/gtkaccessible.c:858
+msgctxt "accessibility"
+msgid "marquee"
+msgstr "yuguruvchi satr"
+
+#: gtk/gtkaccessible.c:859
+msgctxt "accessibility"
+msgid "math"
+msgstr "matematika"
+
+#: gtk/gtkaccessible.c:860
+msgctxt "accessibility"
+msgid "meter"
+msgstr "oʻlchagich"
+
+#: gtk/gtkaccessible.c:861
+msgctxt "accessibility"
+msgid "menu"
+msgstr "menyu"
+
+#: gtk/gtkaccessible.c:862
+msgctxt "accessibility"
+msgid "menu bar"
+msgstr "menyu paneli"
+
+#: gtk/gtkaccessible.c:863
+msgctxt "accessibility"
+msgid "menu item"
+msgstr "menyu elementi"
+
+#: gtk/gtkaccessible.c:864
+msgctxt "accessibility"
+msgid "menu item checkbox"
+msgstr "belgilanadigan menyu elementi"
+
+#: gtk/gtkaccessible.c:865
+msgctxt "accessibility"
+msgid "menu item radio"
+msgstr "tanlov menyu elementi"
+
+#: gtk/gtkaccessible.c:866
+msgctxt "accessibility"
+msgid "navigation"
+msgstr "navigatsiya"
+
+#: gtk/gtkaccessible.c:867
+msgctxt "accessibility"
+msgid "none"
+msgstr "yoʻq"
+
+#: gtk/gtkaccessible.c:868
+msgctxt "accessibility"
+msgid "note"
+msgstr "eslatma"
+
+#: gtk/gtkaccessible.c:869
+msgctxt "accessibility"
+msgid "option"
+msgstr "variant"
+
+#: gtk/gtkaccessible.c:870
+msgctxt "accessibility"
+msgid "presentation"
+msgstr "taqdimot"
+
+#: gtk/gtkaccessible.c:871
+msgctxt "accessibility"
+msgid "progress bar"
+msgstr "jarayon paneli"
+
+#: gtk/gtkaccessible.c:872
+msgctxt "accessibility"
+msgid "radio"
+msgstr "tanlov tugmasi"
+
+#: gtk/gtkaccessible.c:873
+msgctxt "accessibility"
+msgid "radio group"
+msgstr "tanlov guruhi"
+
+#: gtk/gtkaccessible.c:874
+msgctxt "accessibility"
+msgid "range"
+msgstr "oraliq"
+
+#: gtk/gtkaccessible.c:875
+msgctxt "accessibility"
+msgid "region"
+msgstr "hudud"
+
+#: gtk/gtkaccessible.c:876
+msgctxt "accessibility"
+msgid "row"
+msgstr "qator"
+
+#: gtk/gtkaccessible.c:877
+msgctxt "accessibility"
+msgid "row group"
+msgstr "qatorlar guruhi"
+
+#: gtk/gtkaccessible.c:878
+msgctxt "accessibility"
+msgid "row header"
+msgstr "qator sarlavhasi"
+
+#: gtk/gtkaccessible.c:879
+msgctxt "accessibility"
+msgid "scroll bar"
+msgstr "aylantirish paneli"
+
+#: gtk/gtkaccessible.c:880
+msgctxt "accessibility"
+msgid "search"
+msgstr "qidiruv"
+
+#: gtk/gtkaccessible.c:881
+msgctxt "accessibility"
+msgid "search box"
+msgstr "qidiruv maydoni"
+
+#: gtk/gtkaccessible.c:882
+msgctxt "accessibility"
+msgid "section"
+msgstr "boʻlim"
+
+#: gtk/gtkaccessible.c:883
+msgctxt "accessibility"
+msgid "section head"
+msgstr "boʻlim sarlavhasi"
+
+#: gtk/gtkaccessible.c:884
+msgctxt "accessibility"
+msgid "select"
+msgstr "tanlash"
+
+#: gtk/gtkaccessible.c:885
+msgctxt "accessibility"
+msgid "separator"
+msgstr "ajratgich"
+
+#: gtk/gtkaccessible.c:886
+msgctxt "accessibility"
+msgid "slider"
+msgstr "surgich"
+
+#: gtk/gtkaccessible.c:887
+msgctxt "accessibility"
+msgid "spin button"
+msgstr "son tugmasi"
+
+#: gtk/gtkaccessible.c:888
+msgctxt "accessibility"
+msgid "status"
+msgstr "holat"
+
+#: gtk/gtkaccessible.c:889
+msgctxt "accessibility"
+msgid "structure"
+msgstr "tuzilma"
+
+#: gtk/gtkaccessible.c:890
+msgctxt "accessibility"
+msgid "switch"
+msgstr "almashtirgich"
+
+#: gtk/gtkaccessible.c:891
+msgctxt "accessibility"
+msgid "tab"
+msgstr "varaq"
+
+#: gtk/gtkaccessible.c:892
+msgctxt "accessibility"
+msgid "table"
+msgstr "jadval"
+
+#: gtk/gtkaccessible.c:893
+msgctxt "accessibility"
+msgid "tab list"
+msgstr "varaqlar roʻyxati"
+
+#: gtk/gtkaccessible.c:894
+msgctxt "accessibility"
+msgid "tab panel"
+msgstr "varaq paneli"
+
+#: gtk/gtkaccessible.c:895
+msgctxt "accessibility"
+msgid "text box"
+msgstr "matn maydoni"
+
+#: gtk/gtkaccessible.c:896
+msgctxt "accessibility"
+msgid "time"
+msgstr "vaqt"
+
+#: gtk/gtkaccessible.c:897
+msgctxt "accessibility"
+msgid "timer"
+msgstr "taymer"
+
+#: gtk/gtkaccessible.c:898
+msgctxt "accessibility"
+msgid "tool bar"
+msgstr "asboblar paneli"
+
+#: gtk/gtkaccessible.c:899
+msgctxt "accessibility"
+msgid "tool tip"
+msgstr "maslahat"
+
+#: gtk/gtkaccessible.c:900
+msgctxt "accessibility"
+msgid "tree"
+msgstr "daraxt"
+
+#: gtk/gtkaccessible.c:901
+msgctxt "accessibility"
+msgid "tree grid"
+msgstr "daraxtsimon jadval"
+
+#: gtk/gtkaccessible.c:902
+msgctxt "accessibility"
+msgid "tree item"
+msgstr "daraxt elementi"
+
+#: gtk/gtkaccessible.c:903
+msgctxt "accessibility"
+msgid "widget"
+msgstr "vidjet"
+
+#: gtk/gtkaccessible.c:904
+msgctxt "accessibility"
+msgid "window"
+msgstr "oyna"
+
+#: gtk/gtkaccessible.c:905
+msgctxt "accessibility"
+msgid "toggle button"
+msgstr "almashuvchi tugma"
+
+#: gtk/gtkaccessible.c:907
+msgctxt "accessibility"
+msgid "paragraph"
+msgstr "paragraf"
+
+#: gtk/gtkaccessible.c:908
+msgctxt "accessibility"
+msgid "block quote"
+msgstr "iqtibos bloki"
+
+#: gtk/gtkaccessible.c:909
+msgctxt "accessibility"
+msgid "article"
+msgstr "maqola"
+
+#: gtk/gtkaccessible.c:910
+msgctxt "accessibility"
+msgid "comment"
+msgstr "izoh"
+
+#: gtk/gtkaccessible.c:911
+msgctxt "accessibility"
+msgid "terminal"
+msgstr "terminal"
+
+#: gtk/gtkalertdialog.c:666 gtk/print/gtkcustompaperunixdialog.c:322
+#: gtk/gtkmessagedialog.c:169 gtk/ui/gtkassistant.ui:40
+msgid "_Close"
+msgstr "_Yopish"
+
+#: gtk/gtkapplication-dbus.c:384
+msgid "Reason not specified"
+msgstr "Sabab koʻrsatilmagan"
+
+#: gtk/gtkapplicationwindow.c:234
+msgid "Menu bar"
+msgstr "Menyu paneli"
+
+#: gtk/gtkbookmarksmanager.c:53
+#, c-format
+msgid "%s does not exist in the bookmarks list"
+msgstr "%s xatchoʻplar roʻyxatida yoʻq"
+
+#: gtk/gtkbookmarksmanager.c:414
+#, c-format
+msgid "%s already exists in the bookmarks list"
+msgstr "%s xatchoʻplar roʻyxatida allaqachon bor"
+
+#: gtk/gtkbuilder-menus.c:232
+#, c-format
+msgid "Element <%s> not allowed inside <%s>"
+msgstr "<%s> elementiga <%s> ichida ruxsat yoʻq"
+
+#: gtk/gtkbuilder-menus.c:238
+#, c-format
+msgid "Element <%s> not allowed at toplevel"
+msgstr "<%s> elementiga yuqori darajada ruxsat yoʻq"
+
+#: gtk/gtkbuilder-menus.c:329
+#, c-format
+msgid "Text may not appear inside <%s>"
+msgstr "<%s> ichida matn boʻlishi mumkin emas"
+
+#: gtk/gtkcolorchooserwidget.c:386 gtk/gtkcoloreditor.c:171
+#, c-format
+msgid "Color: %s"
+msgstr "Rang: %s"
+
+#: gtk/gtkcolorchooserwidget.c:451
+msgctxt "Color name"
+msgid "Very Light Blue"
+msgstr "Juda och koʻk"
+
+#: gtk/gtkcolorchooserwidget.c:452
+msgctxt "Color name"
+msgid "Light Blue"
+msgstr "Och koʻk"
+
+#: gtk/gtkcolorchooserwidget.c:453
+msgctxt "Color name"
+msgid "Blue"
+msgstr "Koʻk"
+
+#: gtk/gtkcolorchooserwidget.c:454
+msgctxt "Color name"
+msgid "Dark Blue"
+msgstr "Toʻq koʻk"
+
+#: gtk/gtkcolorchooserwidget.c:455
+msgctxt "Color name"
+msgid "Very Dark Blue"
+msgstr "Juda toʻq koʻk"
+
+#: gtk/gtkcolorchooserwidget.c:466
+msgctxt "Color name"
+msgid "Very Light Orange"
+msgstr "Juda och toʻq sariq"
+
+#: gtk/gtkcolorchooserwidget.c:467
+msgctxt "Color name"
+msgid "Light Orange"
+msgstr "Och toʻq sariq"
+
+#: gtk/gtkcolorchooserwidget.c:468
+msgctxt "Color name"
+msgid "Orange"
+msgstr "Toʻq sariq"
+
+#: gtk/gtkcolorchooserwidget.c:469
+msgctxt "Color name"
+msgid "Dark Orange"
+msgstr "Toʻq toʻq sariq"
+
+#: gtk/gtkcolorchooserwidget.c:470
+msgctxt "Color name"
+msgid "Very Dark Orange"
+msgstr "Juda toʻq toʻq sariq"
+
+#: gtk/gtkcolorchooserwidget.c:476
+msgctxt "Color name"
+msgid "Very Light Purple"
+msgstr "Juda och binafsha"
+
+#: gtk/gtkcolorchooserwidget.c:477
+msgctxt "Color name"
+msgid "Light Purple"
+msgstr "Och binafsha"
+
+#: gtk/gtkcolorchooserwidget.c:478
+msgctxt "Color name"
+msgid "Purple"
+msgstr "Binafsha"
+
+#: gtk/gtkcolorchooserwidget.c:479
+msgctxt "Color name"
+msgid "Dark Purple"
+msgstr "Toʻq binafsha"
+
+#: gtk/gtkcolorchooserwidget.c:480
+msgctxt "Color name"
+msgid "Very Dark Purple"
+msgstr "Juda toʻq binafsha"
+
+#: gtk/gtkcolorchooserwidget.c:568
+msgid "Custom"
+msgstr "Maxsus"
+
+#: gtk/gtkcolorchooserwidget.c:582
+msgid "Add Color"
+msgstr "Rang qoʻshish"
+
+#: gtk/gtkcolorchooserwidget.c:604
+#, c-format
+msgid "Custom color %d: %s"
+msgstr "Maxsus rang %d: %s"
+
+#: gtk/gtkcolorswatch.c:230
+msgid "Customize"
+msgstr "Sozlash"
+
+#: gtk/print/gtkcustompaperunixdialog.c:291
+msgid "Margins from Printer…"
+msgstr "Printerdagi chekka maydonlar…"
+
+#: gtk/print/gtkcustompaperunixdialog.c:377
+#: gtk/print/gtkprintunixdialog.c:2952
+msgid "Manage Custom Sizes"
+msgstr "Maxsus oʻlchamlarni boshqarish"
+
+#: gtk/print/gtkcustompaperunixdialog.c:598
+#, c-format
+msgid "Custom Size %d"
+msgstr "Maxsus oʻlcham %d"
+
+#: gtk/gtkeditablelabel.c:171 gtk/gtklabel.c:5949 gtk/gtktext.c:6379
+#: gtk/gtktextview.c:9382
+msgid "_Copy"
+msgstr "_Nusxalash"
+
+#: gtk/gtkeditablelabel.c:344 gtk/gtklabel.c:6009 gtk/gtktext.c:2891
+#: gtk/gtktextview.c:9460
+msgid "Context menu"
+msgstr "Kontekst menyusi"
+
+#: gtk/gtkentry.c:3787
+msgid "Insert Emoji"
+msgstr "Emoji qoʻyish"
+
+#: gtk/gtkfilechooserdialog.c:562
+msgid "_Name"
+msgstr "_Nomi"
+
+#: gtk/gtkfilechoosererrorstack.c:113
+msgid "A folder with that name already exists"
+msgstr "Bunday nomli jild allaqachon bor"
+
+#: gtk/gtkfilechoosererrorstack.c:117
+msgid "A file with that name already exists"
+msgstr "Bunday nomli fayl allaqachon bor"
+
+#: gtk/gtkfilechoosernative.c:522 gtk/gtkfilechoosernative.c:588
+#: gtk/gtkfiledialog.c:886 gtk/gtkplacessidebar.c:3149
+#: gtk/gtkplacessidebar.c:3234 gtk/gtkplacesview.c:1646
+msgid "_Open"
+msgstr "_Ochish"
+
+#: gtk/gtkfilechoosernativeportal.c:500
+#, c-format
+msgid "The session bus is not available"
+msgstr "Seans shinasi mavjud emas"
+
+#: gtk/gtkfilechooserutils.c:365
+#, c-format
+msgid "%1$s on %2$s"
+msgstr "%2$s dagi %1$s"
+
+#: gtk/gtkfilechooserwidget.c:765
+msgid "You need to choose a valid filename."
+msgstr "Yaroqli fayl nomini tanlashingiz kerak."
+
+#: gtk/gtkfilechooserwidget.c:768
+#, c-format
+msgid "Cannot create a file under %s as it is not a folder"
+msgstr "%s ostida fayl yaratib boʻlmaydi, chunki u jild emas"
+
+#: gtk/gtkfilechooserwidget.c:778
+msgid "Cannot create file as the filename is too long"
+msgstr "Fayl nomi juda uzun boʻlgani uchun faylni yaratib boʻlmaydi"
+
+#: gtk/gtkfilechooserwidget.c:789
+msgid "You may only select folders"
+msgstr "Faqat jildlarni tanlashingiz mumkin"
+
+#: gtk/gtkfilechooserwidget.c:815
+msgid "The file could not be deleted"
+msgstr "Faylni oʻchirib boʻlmadi"
+
+#: gtk/gtkfilechooserwidget.c:823
+msgid "The file could not be moved to the Trash"
+msgstr "Faylni axlat qutisiga koʻchirib boʻlmadi"
+
+#: gtk/gtkfilechooserwidget.c:1247
+#, c-format
+msgid "Are you sure you want to permanently delete “%s”?"
+msgstr "“%s” ni butunlay oʻchirishni xohlaysizmi?"
+
+#: gtk/gtkfilechooserwidget.c:1248
+msgid "If you delete an item, it will be permanently lost."
+msgstr "Elementni oʻchirsangiz, u butunlay yoʻqoladi."
+
+#: gtk/gtkfilechooserwidget.c:1249 gtk/gtkfilechooserwidget.c:1852
+#: gtk/gtklabel.c:5951 gtk/gtktext.c:6387 gtk/gtktextview.c:9390
+msgid "_Delete"
+msgstr "_Oʻchirish"
+
+#: gtk/gtkfilechooserwidget.c:1763 gtk/ui/gtkfilechooserwidget.ui:66
+msgid "Grid View"
+msgstr "Toʻr koʻrinishi"
+
+#: gtk/gtkfilechooserwidget.c:1769
+msgid "List View"
+msgstr "Roʻyxat koʻrinishi"
+
+#: gtk/gtkfilechooserwidget.c:1832
+msgid "_Visit File"
+msgstr "Faylga _oʻtish"
+
+#: gtk/gtkfilechooserwidget.c:1840
+msgid "_Copy Location"
+msgstr "Manzilni _nusxalash"
+
+#: gtk/gtkfilechooserwidget.c:1856
+msgid "_Move to Trash"
+msgstr "Axlat qutisiga _koʻchirish"
+
+#: gtk/gtkfilechooserwidget.c:1869
+msgid "Sort _Folders Before Files"
+msgstr "_Jildlarni fayllardan oldin saralash"
+
+#: gtk/gtkfilechooserwidget.c:2077 gtk/gtkplacessidebar.c:1025
+msgid "Home"
+msgstr "Uy"
+
+#: gtk/gtkfilechooserwidget.c:2896 gtk/gtkfilechooserwidget.c:2910
+#, c-format
+msgid "Searching in %s"
+msgstr "%s ichida qidirilmoqda"
+
+#: gtk/gtkfilechooserwidget.c:2916
+msgid "Searching"
+msgstr "Qidirilmoqda"
+
+#: gtk/gtkfilechooserwidget.c:2922
+msgid "Enter location or URL"
+msgstr "Joylashuv yoki URL ni kiriting"
+
+#: gtk/gtkfilechooserwidget.c:3666
+#, c-format
+msgid "Could not read the contents of %s"
+msgstr "%s tarkibini oʻqib boʻlmadi"
+
+#: gtk/gtkfilechooserwidget.c:3670
+msgid "Could not read the contents of the folder"
+msgstr "Jild tarkibini oʻqib boʻlmadi"
+
+#: gtk/gtkfilechooserwidget.c:3795 gtk/gtkfilechooserwidget.c:3838
+msgid "%l:%M %p"
+msgstr "%l:%M %p"
+
+#: gtk/gtkfilechooserwidget.c:3799
+msgid "Yesterday"
+msgstr "Kecha"
+
+#: gtk/gtkfilechooserwidget.c:3808
+#, no-c-format
+msgid "%-e %b"
+msgstr "%-e %b"
+
+#: gtk/gtkfilechooserwidget.c:3812
+msgid "%-e %b %Y"
+msgstr "%-e %b %Y"
+
+#: gtk/gtkfilechooserwidget.c:3857
+msgid "Markup"
+msgstr "Belgilash"
+
+#: gtk/gtkfilechooserwidget.c:4216 gtk/gtkfilechooserwidget.c:5192
+msgid "You do not have access to the specified folder."
+msgstr "Koʻrsatilgan jildga kirish huquqingiz yoʻq."
+
+#: gtk/gtkfilechooserwidget.c:5029 gtk/print/gtkprintunixdialog.c:674
+#, c-format
+msgid "A file named “%s” already exists.  Do you want to replace it?"
+msgstr "“%s” nomli fayl allaqachon bor.  Uni almashtirmoqchimisiz?"
+
+#: gtk/gtkfilechooserwidget.c:5031 gtk/print/gtkprintunixdialog.c:678
+#, c-format
+msgid ""
+"The file already exists in “%s”.  Replacing it will overwrite its contents."
+msgstr ""
+"Fayl “%s” ichida allaqachon bor.  Uni almashtirish tarkibini qayta yozadi."
+
+#: gtk/gtkfilechooserwidget.c:6052
+msgid "Accessed"
+msgstr "Ochilgan"
+
+#: gtk/gtkfilechooserwidget.c:7447
+msgid "_Size"
+msgstr "_Hajmi"
+
+#: gtk/gtkfilechooserwidget.c:7451
+msgid "T_ype"
+msgstr "_Turi"
+
+#: gtk/gtkfilechooserwidget.c:7455
+msgid "_Time"
+msgstr "_Vaqt"
+
+#: gtk/gtkfiledialog.c:887
+msgid "Pick Files"
+msgstr "Fayllarni tanlash"
+
+#: gtk/gtkfiledialog.c:887
+msgid "Pick a File"
+msgstr "Faylni tanlash"
+
+#: gtk/gtkfiledialog.c:892
+msgid "Save a File"
+msgstr "Faylni saqlash"
+
+#: gtk/gtkfiledialog.c:897
+msgid "Select Folders"
+msgstr "Jildlarni tanlash"
+
+#: gtk/gtkfiledialog.c:897
+msgid "Select a Folder"
+msgstr "Jildni tanlash"
+
+#: gtk/gtkfiledialog.c:1413 gtk/gtkfiledialog.c:1533 gtk/gtkfiledialog.c:1645
+msgid "Encoding"
+msgstr "Kodlash"
+
+#: gtk/gtkfiledialog.c:1656
+msgid "Line Ending"
+msgstr "Qator oxiri"
+
+#: gtk/gtkfilefilter.c:1085
+msgid "Unspecified"
+msgstr "Koʻrsatilmagan"
+
+#: gtk/gtkfontchooserdialog.c:195 gtk/gtkfontchooserdialog.c:198
+msgid "Change Font Features"
+msgstr "Shrift xususiyatlarini oʻzgartirish"
+
+#: gtk/gtkfontchooserwidget.c:1491
+msgctxt "Font variation axis"
+msgid "Width"
+msgstr "Kenglik"
+
+#: gtk/gtkfontchooserwidget.c:1492
+msgctxt "Font variation axis"
+msgid "Weight"
+msgstr "Qalinlik"
+
+#: gtk/gtkfontchooserwidget.c:1493
+msgctxt "Font variation axis"
+msgid "Italic"
+msgstr "Kursiv"
+
+#: gtk/gtkfontchooserwidget.c:1494
+msgctxt "Font variation axis"
+msgid "Slant"
+msgstr "Qiyalik"
+
+#: gtk/gtkfontchooserwidget.c:1495
+msgctxt "Font variation axis"
+msgid "Optical Size"
+msgstr "Optik oʻlcham"
+
+#: gtk/gtkfontchooserwidget.c:2053
+msgctxt "Font feature value"
+msgid "Default"
+msgstr "Standart"
+
+#: gtk/gtkfontchooserwidget.c:2070
+msgctxt "Font feature value"
+msgid "Enable"
+msgstr "Yoqish"
+
+#: gtk/gtkfontchooserwidget.c:2406 gtk/inspector/visual.ui:73
+msgid "Default"
+msgstr "Standart"
+
+#: gtk/gtkfontchooserwidget.c:2469
+msgid "Ligatures"
+msgstr "Ligaturalar"
+
+#: gtk/gtkfontchooserwidget.c:2470
+msgid "Letter Case"
+msgstr "Harf registri"
+
+#: gtk/gtkfontchooserwidget.c:2471
+msgid "Number Case"
+msgstr "Raqam registri"
+
+#: gtk/gtkfontchooserwidget.c:2472
+msgid "Number Spacing"
+msgstr "Raqamlar oraligʻi"
+
+#: gtk/gtkfontchooserwidget.c:2473
+msgid "Numeric Extras"
+msgstr "Qoʻshimcha raqam belgilari"
+
+#: gtk/gtkfontchooserwidget.c:2474
+msgid "Fractions"
+msgstr "Kasrlar"
+
+#: gtk/gtkfontchooserwidget.c:2475
+msgid "Style Variations"
+msgstr "Uslub variantlari"
+
+#: gtk/gtkfontchooserwidget.c:2477
+msgid "Character Variations"
+msgstr "Belgi variantlari"
+
+#: gtk/gtkglarea.c:326
+msgid "OpenGL context creation failed"
+msgstr "OpenGL kontekstini yaratib boʻlmadi"
+
+#: gtk/deprecated/gtkinfobar.c:501 gtk/gtkwindowcontrols.c:412
+#: gtk/gtkwindowhandle.c:253
+msgid "Close"
+msgstr "Yopish"
+
+#: gtk/deprecated/gtkinfobar.c:502
+msgid "Close the infobar"
+msgstr "Maʼlumot panelini yopish"
+
+#: gtk/gtklabel.c:5948 gtk/gtktext.c:6375 gtk/gtktextview.c:9378
+msgid "Cu_t"
+msgstr "_Kesish"
+
+#: gtk/gtklabel.c:5950 gtk/gtktext.c:6383 gtk/gtktextview.c:9386
+msgid "_Paste"
+msgstr "_Qoʻyish"
+
+#: gtk/gtklabel.c:5956 gtk/gtktext.c:6396 gtk/gtktextview.c:9411
+msgid "Select _All"
+msgstr "_Hammasini tanlash"
+
+#: gtk/gtklabel.c:5961
+msgid "_Open Link"
+msgstr "_Havolani ochish"
+
+#: gtk/gtklabel.c:5965
+msgid "Copy _Link Address"
+msgstr "_Havola manzilini nusxalash"
+
+#: gtk/gtklinkbutton.c:276
+msgid "_Copy URL"
+msgstr "URL ni _nusxalash"
+
+#: gtk/gtkmediacontrols.c:103
+#, c-format
+msgctxt "long time format"
+msgid "%d:%02d:%02d"
+msgstr "%d:%02d:%02d"
+
+#: gtk/gtkmediacontrols.c:111
+#, c-format
+msgctxt "long time format"
+msgid "-%d:%02d:%02d"
+msgstr "-%d:%02d:%02d"
+
+#: gtk/gtkmediacontrols.c:122
+#, c-format
+msgctxt "short time format"
+msgid "-%d:%02d"
+msgstr "-%d:%02d"
+
+#: gtk/gtkmediacontrols.c:131
+#, c-format
+msgctxt "short time format"
+msgid "%d:%02d"
+msgstr "%d:%02d"
+
+#: gtk/gtkmediacontrols.c:415
+msgctxt "media controls tooltip"
+msgid "Stop"
+msgstr "Toʻxtatish"
+
+#: gtk/gtkmediacontrols.c:420 gtk/ui/gtkmediacontrols.ui:28
+msgctxt "media controls tooltip"
+msgid "Play"
+msgstr "Ijro etish"
+
+#: gtk/gtkmessagedialog.c:165 gtk/gtkmessagedialog.c:183
+#: gtk/print/gtkprintbackend.c:655 gtk/gtkwindow.c:6466
+msgid "_OK"
+msgstr "_OK"
+
+#: gtk/gtkmessagedialog.c:177
+msgid "_No"
+msgstr "_Yoʻq"
+
+#: gtk/gtkmessagedialog.c:178
+msgid "_Yes"
+msgstr "_Ha"
+
+#: gtk/gtkmountoperation.c:676
+msgid "Connect As"
+msgstr "Kim sifatida ulanish"
+
+#: gtk/gtkmountoperation.c:685
+msgid "_Anonymous"
+msgstr "_Anonim"
+
+#: gtk/gtkmountoperation.c:692
+msgid "Registered U_ser"
+msgstr "Roʻyxatdan oʻtgan _foydalanuvchi"
+
+#: gtk/gtkmountoperation.c:702
+msgid "_Username"
+msgstr "_Foydalanuvchi nomi"
+
+#: gtk/gtkmountoperation.c:707
+msgid "_Domain"
+msgstr "_Domen"
+
+#: gtk/gtkmountoperation.c:716
+msgid "Volume type"
+msgstr "Tom turi"
+
+#: gtk/gtkmountoperation.c:726
+msgid "_Hidden"
+msgstr "_Yashirin"
+
+#: gtk/gtkmountoperation.c:729
+msgid "_Windows system"
+msgstr "_Windows tizimi"
+
+#: gtk/gtkmountoperation.c:732
+msgid "_PIM"
+msgstr "_PIM"
+
+#: gtk/gtkmountoperation.c:738
+msgid "_Password"
+msgstr "_Parol"
+
+#: gtk/gtkmountoperation.c:1252
+#, c-format
+msgid "Unknown Application (PID %d)"
+msgstr "Nomaʼlum ilova (PID %d)"
+
+#: gtk/gtkmountoperation.c:1397
+#, c-format
+msgid "Unable to end process"
+msgstr "Jarayonni tugatib boʻlmadi"
+
+#: gtk/gtkmountoperation.c:1547
+msgid "_End Process"
+msgstr "Jarayonni _tugatish"
+
+#: gtk/gtkmountoperation-stub.c:61
+#, c-format
+msgid "Cannot kill process with PID %d. Operation is not implemented."
+msgstr "PID %d jarayonini toʻxtatib boʻlmaydi. Bu amal amalga oshirilmagan."
+
+#: gtk/gtkmountoperation-x11.c:990
+msgid "Terminal Pager"
+msgstr "Terminal sahifalagich"
+
+#: gtk/gtkmountoperation-x11.c:991
+msgid "Top Command"
+msgstr "Top buyrugʻi"
+
+#: gtk/gtkmountoperation-x11.c:992
+msgid "Bourne Again Shell"
+msgstr "Bourne Again Shell"
+
+#: gtk/gtkmountoperation-x11.c:993
+msgid "Bourne Shell"
+msgstr "Bourne Shell"
+
+#: gtk/gtkmountoperation-x11.c:994
+msgid "Z Shell"
+msgstr "Z Shell"
+
+#: gtk/gtkmountoperation-x11.c:1094
+#, c-format
+msgid "Cannot end process with PID %d: %s"
+msgstr "PID %d jarayonini tugatib boʻlmadi: %s"
+
+#: gtk/gtknomediafile.c:48
+msgid "GTK could not find a media module. Check your installation."
+msgstr "GTK media modulini topa olmadi. Oʻrnatishni tekshiring."
+
+#: gtk/gtknotebook.c:3306
+msgid "Previous tab"
+msgstr "Oldingi varaq"
+
+#: gtk/gtknotebook.c:3310
+msgid "Next tab"
+msgstr "Keyingi varaq"
+
+#: gtk/print/gtkpagesetup.c:611 gtk/print/gtkpapersize.c:942
+#: gtk/print/gtkpapersize.c:982
+msgid "Not a valid page setup file"
+msgstr "Sahifa sozlamalari fayli yaroqsiz"
+
+#: gtk/print/gtkpagesetupunixdialog.c:201 gtk/print/gtkprintunixdialog.c:769
+msgid "Manage Custom Sizes…"
+msgstr "Maxsus oʻlchamlarni boshqarish…"
+
+#: gtk/print/gtkpagesetupunixdialog.c:286 gtk/ui/gtkassistant.ui:98
+msgid "_Apply"
+msgstr "_Qoʻllash"
+
+#: gtk/print/gtkpagesetupunixdialog.c:321
+#: gtk/print/gtkpagesetupunixdialog.c:573
+msgid "Any Printer"
+msgstr "Istalgan printer"
+
+#: gtk/print/gtkpagesetupunixdialog.c:322
+msgid "For portable documents"
+msgstr "Koʻchma hujjatlar uchun"
+
+#: gtk/gtkpasswordentry.c:171
+msgid "Hide Text"
+msgstr "Matnni yashirish"
+
+#: gtk/gtkpasswordentry.c:176 gtk/gtkpasswordentry.c:623
+msgid "Show Text"
+msgstr "Matnni koʻrsatish"
+
+#: gtk/gtkpasswordentry.c:699
+msgid "_Show Text"
+msgstr "Matnni _koʻrsatish"
+
+#: gtk/gtkplacessidebar.c:912
+#, c-format
+msgid "Open %s"
+msgstr "%s ni ochish"
+
+#: gtk/gtkplacessidebar.c:1003
+msgid "Recent"
+msgstr "Soʻnggi"
+
+#: gtk/gtkplacessidebar.c:1005
+msgid "Recent files"
+msgstr "Soʻnggi fayllar"
+
+#: gtk/gtkplacessidebar.c:1014
+msgid "Starred"
+msgstr "Yulduzchali"
+
+#: gtk/gtkplacessidebar.c:1016
+msgid "Starred files"
+msgstr "Yulduzchali fayllar"
+
+#: gtk/gtkplacessidebar.c:1027
+msgid "Open your personal folder"
+msgstr "Shaxsiy jildingizni oching"
+
+#: gtk/gtkplacessidebar.c:1042
+msgid "Open the contents of your desktop in a folder"
+msgstr "Ish stoli tarkibini jildda ochish"
+
+#: gtk/gtkplacessidebar.c:1056
+msgid "Enter Location"
+msgstr "Joylashuvni kiritish"
+
+#: gtk/gtkplacessidebar.c:1058
+msgid "Manually enter a location"
+msgstr "Joylashuvni qoʻlda kiritish"
+
+#: gtk/gtkplacessidebar.c:1181 gtk/gtkplacessidebar.c:1209
+#: gtk/gtkplacessidebar.c:1409
+#, c-format
+msgid "Mount and open “%s”"
+msgstr "“%s” ni ulash va ochish"
+
+#: gtk/gtkplacessidebar.c:1304
+msgid "Open the contents of the file system"
+msgstr "Fayl tizimi tarkibini ochish"
+
+#: gtk/gtkplacessidebar.c:1454
+msgid "Other Locations"
+msgstr "Boshqa joylar"
+
+#: gtk/gtkplacessidebar.c:1455
+msgid "Show other locations"
+msgstr "Boshqa joylarni koʻrsatish"
+
+#: gtk/gtkplacessidebar.c:1964 gtk/gtkplacessidebar.c:2984
+#, c-format
+msgid "Unable to start “%s”"
+msgstr "“%s” ni ishga tushirib boʻlmadi"
+
+#: gtk/gtkplacessidebar.c:2000
+#, c-format
+msgid "Error unlocking “%s”"
+msgstr "“%s” ni qulfdan chiqarishda xato"
+
+#: gtk/gtkplacessidebar.c:2002
+#, c-format
+msgid "Unable to access “%s”"
+msgstr "“%s” ga kirib boʻlmadi"
+
+#: gtk/gtkplacessidebar.c:2233
+msgid "This name is already taken"
+msgstr "Bu nom allaqachon band"
+
+#: gtk/gtkplacessidebar.c:2525
+#, c-format
+msgid "Unable to unmount “%s”"
+msgstr "“%s” ni uzib boʻlmadi"
+
+#: gtk/gtkplacessidebar.c:2701
+#, c-format
+msgid "Unable to stop “%s”"
+msgstr "“%s” ni toʻxtatib boʻlmadi"
+
+#: gtk/gtkplacessidebar.c:2730
+#, c-format
+msgid "Unable to eject “%s”"
+msgstr "“%s” ni chiqarib boʻlmadi"
+
+#: gtk/gtkplacessidebar.c:2759 gtk/gtkplacessidebar.c:2788
+#, c-format
+msgid "Unable to eject %s"
+msgstr "%s ni chiqarib boʻlmadi"
+
+#: gtk/gtkplacessidebar.c:2936
+#, c-format
+msgid "Unable to poll “%s” for media changes"
+msgstr "“%s” da media oʻzgarishlarini tekshirib boʻlmadi"
+
+#: gtk/gtkplacessidebar.c:3262
+msgid "_Add Bookmark"
+msgstr "_Xatchoʻp qoʻshish"
+
+#: gtk/gtkplacessidebar.c:3282 gtk/gtkplacesview.c:1680
+msgid "_Mount"
+msgstr "_Ulash"
+
+#: gtk/gtkplacessidebar.c:3291 gtk/gtkplacesview.c:1669
+msgid "_Unmount"
+msgstr "_Uzish"
+
+#: gtk/gtkplacessidebar.c:3298
+msgid "_Eject"
+msgstr "_Chiqarish"
+
+#: gtk/gtkplacessidebar.c:3308
+msgid "_Detect Media"
+msgstr "Media _aniqlash"
+
+#: gtk/gtkplacessidebar.c:3317
+msgid "_Start"
+msgstr "_Ishga tushirish"
+
+#: gtk/gtkplacessidebar.c:3319
+msgid "_Power On"
+msgstr "_Yoqish"
+
+#: gtk/gtkplacessidebar.c:3320
+msgid "_Connect Drive"
+msgstr "Diskni _ulash"
+
+#: gtk/gtkplacessidebar.c:3321
+msgid "_Start Multi-disk Device"
+msgstr "Koʻp diskli qurilmani _ishga tushirish"
+
+#: gtk/gtkplacessidebar.c:3322
+msgid "_Unlock Device"
+msgstr "Qurilmani _qulfdan chiqarish"
+
+#: gtk/gtkplacessidebar.c:3332
+msgid "_Stop"
+msgstr "_Toʻxtatish"
+
+#: gtk/gtkplacessidebar.c:3334
+msgid "_Safely Remove Drive"
+msgstr "Diskni _xavfsiz chiqarish"
+
+#: gtk/gtkplacessidebar.c:3335
+msgid "_Disconnect Drive"
+msgstr "Diskni _uzish"
+
+#: gtk/gtkplacessidebar.c:3336
+msgid "_Stop Multi-disk Device"
+msgstr "Koʻp diskli qurilmani _toʻxtatish"
+
+#: gtk/gtkplacessidebar.c:3337
+msgid "_Lock Device"
+msgstr "Qurilmani _qulflash"
+
+#: gtk/gtkplacesview.c:593
+msgid "Remove server"
+msgstr "Serverni olib tashlash"
+
+#: gtk/gtkplacesview.c:876
+msgid "Searching for network locations"
+msgstr "Tarmoq joylari qidirilmoqda"
+
+#: gtk/gtkplacesview.c:883
+msgid "No network locations found"
+msgstr "Tarmoq joylari topilmadi"
+
+#: gtk/gtkplacesview.c:1197 gtk/gtkplacesview.c:1294
+msgid "Unable to access location"
+msgstr "Joylashuvga kirib boʻlmadi"
+
+#: gtk/gtkplacesview.c:1215 gtk/ui/gtkplacesview.ui:237
+msgid "Con_nect"
+msgstr "_Ulanish"
+
+#: gtk/gtkplacesview.c:1354
+msgid "Unable to unmount volume"
+msgstr "Tomni uzib boʻlmadi"
+
+#: gtk/gtkplacesview.c:1446
+msgid "Cance_l"
+msgstr "_Bekor qilish"
+
+#: gtk/gtkplacesview.c:1593
+msgid "AppleTalk"
+msgstr "AppleTalk"
+
+#: gtk/gtkplacesview.c:1599
+msgid "File Transfer Protocol"
+msgstr "Fayl uzatish protokoli"
+
+#: gtk/gtkplacesview.c:1601
+msgid "ftp:// or ftps://"
+msgstr "ftp:// yoki ftps://"
+
+#: gtk/gtkplacesview.c:1607
+msgid "Network File System"
+msgstr "Tarmoq fayl tizimi"
+
+#: gtk/gtkplacesview.c:1613
+msgid "Samba"
+msgstr "Samba"
+
+#: gtk/gtkplacesview.c:1619
+msgid "SSH File Transfer Protocol"
+msgstr "SSH fayl uzatish protokoli"
+
+#: gtk/gtkplacesview.c:1621
+msgid "sftp:// or ssh://"
+msgstr "sftp:// yoki ssh://"
+
+#: gtk/gtkplacesview.c:1627
+msgid "WebDAV"
+msgstr "WebDAV"
+
+#: gtk/gtkplacesview.c:1629
+msgid "dav:// or davs://"
+msgstr "dav:// yoki davs://"
+
+#: gtk/gtkplacesview.c:1664
+msgid "_Disconnect"
+msgstr "_Uzish"
+
+#: gtk/gtkplacesview.c:1675
+msgid "_Connect"
+msgstr "_Ulanish"
+
+#: gtk/gtkplacesview.c:1895
+msgid "Unable to get remote server location"
+msgstr "Masofaviy server manzilini olib boʻlmadi"
+
+#: gtk/gtkplacesview.c:2039 gtk/gtkplacesview.c:2048
+msgid "Networks"
+msgstr "Tarmoqlar"
+
+#: gtk/gtkplacesview.c:2039 gtk/gtkplacesview.c:2048
+msgid "On This Computer"
+msgstr "Shu kompyuterda"
+
+#: gtk/gtkplacesviewrow.c:135
+#, c-format
+msgid "%s / %s available"
+msgid_plural "%s / %s available"
+msgstr[0] "%s / %s mavjud"
+msgstr[1] "%s / %s mavjud"
+
+#: gtk/gtkplacesviewrow.c:471
+msgid "Disconnect"
+msgstr "Uzish"
+
+#: gtk/gtkplacesviewrow.c:471 gtk/ui/gtkplacesviewrow.ui:53
+#: gtk/ui/gtksidebarrow.ui:54
+msgid "Unmount"
+msgstr "Uzish"
+
+#: gtk/print/backends/gtkprintbackendcpdb.c:496
+#: gtk/print/backends/gtkprintbackendcups.c:5715
+msgctxt "Print job priority"
+msgid "Urgent"
+msgstr "Shoshilinch"
+
+#: gtk/print/backends/gtkprintbackendcpdb.c:497
+#: gtk/print/backends/gtkprintbackendcups.c:5716
+msgctxt "Print job priority"
+msgid "High"
+msgstr "Yuqori"
+
+#: gtk/print/backends/gtkprintbackendcpdb.c:498
+#: gtk/print/backends/gtkprintbackendcups.c:5717
+msgctxt "Print job priority"
+msgid "Medium"
+msgstr "Oʻrta"
+
+#: gtk/print/backends/gtkprintbackendcpdb.c:499
+#: gtk/print/backends/gtkprintbackendcups.c:5718
+msgctxt "Print job priority"
+msgid "Low"
+msgstr "Past"
+
+#: gtk/print/backends/gtkprintbackendcpdb.c:521
+#: gtk/print/backends/gtkprintbackendcups.c:5861
+msgctxt "printer option"
+msgid "Before"
+msgstr "Oldin"
+
+#: gtk/print/backends/gtkprintbackendcpdb.c:528
+#: gtk/print/backends/gtkprintbackendcups.c:5876
+msgctxt "printer option"
+msgid "After"
+msgstr "Keyin"
+
+#: gtk/print/backends/gtkprintbackendcpdb.c:551
+msgid "Print at"
+msgstr "Bosib chiqarish vaqti"
+
+#: gtk/print/backends/gtkprintbackendcpdb.c:561
+msgid "Print at time"
+msgstr "Belgilangan vaqtda bosib chiqarish"
+
+#: gtk/print/backends/gtkprintbackendcpdb.c:624
+msgctxt "print option"
+msgid "Borderless"
+msgstr "Hoshiyasiz"
+
+#: gtk/print/backends/gtkprintbackendcpdb.c:1483
+#: gtk/print/backends/gtkprintbackendcups.c:2650
+msgid "Paused; Rejecting Jobs"
+msgstr "Pauzada; vazifalar qabul qilinmaydi"
+
+#: gtk/print/backends/gtkprintbackendcpdb.c:1489
+#: gtk/print/backends/gtkprintbackendcups.c:2656
+msgid "Rejecting Jobs"
+msgstr "Vazifalar qabul qilinmaydi"
+
+#: gtk/print/backends/gtkprintbackendcups.c:1193
+#: gtk/print/backends/gtkprintbackendcups.c:1483
+#, c-format
+msgid "Authentication is required to print document “%s” on printer %s"
+msgstr ""
+"“%s” hujjatini %s printerida bosib chiqarish uchun autentifikatsiya talab "
+"qilinadi"
+
+#: gtk/print/backends/gtkprintbackendcups.c:1195
+#, c-format
+msgid "Authentication is required to print a document on %s"
+msgstr "%s da hujjat bosib chiqarish uchun autentifikatsiya talab qilinadi"
+
+#: gtk/print/backends/gtkprintbackendcups.c:1199
+#, c-format
+msgid "Authentication is required to get attributes of job “%s”"
+msgstr ""
+"“%s” vazifasi xususiyatlarini olish uchun autentifikatsiya talab qilinadi"
+
+#: gtk/print/backends/gtkprintbackendcups.c:1201
+msgid "Authentication is required to get attributes of a job"
+msgstr "vazifa xususiyatlarini olish uchun autentifikatsiya talab qilinadi"
+
+#: gtk/print/backends/gtkprintbackendcups.c:1205
+#, c-format
+msgid "Authentication is required to get attributes of printer %s"
+msgstr ""
+"%s printeri xususiyatlarini olish uchun autentifikatsiya talab qilinadi"
+
+#: gtk/print/backends/gtkprintbackendcups.c:1207
+msgid "Authentication is required to get attributes of a printer"
+msgstr "printer xususiyatlarini olish uchun autentifikatsiya talab qilinadi"
+
+#: gtk/print/backends/gtkprintbackendcups.c:1210
+#, c-format
+msgid "Authentication is required to get default printer of %s"
+msgstr ""
+"%s ning standart printerini olish uchun autentifikatsiya talab qilinadi"
+
+#: gtk/print/backends/gtkprintbackendcups.c:1213
+#, c-format
+msgid "Authentication is required to get printers from %s"
+msgstr "%s dan printerlarni olish uchun autentifikatsiya talab qilinadi"
+
+#: gtk/print/backends/gtkprintbackendcups.c:1218
+#, c-format
+msgid "Authentication is required to get a file from %s"
+msgstr "%s dan fayl olish uchun autentifikatsiya talab qilinadi"
+
+#: gtk/print/backends/gtkprintbackendcups.c:1220
+#, c-format
+msgid "Authentication is required on %s"
+msgstr "%s da autentifikatsiya talab qilinadi"
+
+#: gtk/print/backends/gtkprintbackendcups.c:1455
+msgid "Domain:"
+msgstr "Domen:"
+
+#: gtk/print/backends/gtkprintbackendcups.c:1485
+#, c-format
+msgid "Authentication is required to print document “%s”"
+msgstr "“%s” hujjatini bosib chiqarish uchun autentifikatsiya talab qilinadi"
+
+#: gtk/print/backends/gtkprintbackendcups.c:1490
+#, c-format
+msgid "Authentication is required to print this document on printer %s"
+msgstr ""
+"Bu hujjatni %s printerida bosib chiqarish uchun autentifikatsiya talab "
+"qilinadi"
+
+#: gtk/print/backends/gtkprintbackendcups.c:1492
+msgid "Authentication is required to print this document"
+msgstr "Bu hujjatni bosib chiqarish uchun autentifikatsiya talab qilinadi"
+
+#: gtk/print/backends/gtkprintbackendcups.c:2582
+#, c-format
+msgid "Printer “%s” is low on toner."
+msgstr "“%s” printerida toner kam qoldi."
+
+#: gtk/print/backends/gtkprintbackendcups.c:2586
+#, c-format
+msgid "Printer “%s” has no toner left."
+msgstr "“%s” printerida toner tugadi."
+
+#: gtk/print/backends/gtkprintbackendcups.c:2591
+#, c-format
+msgid "Printer “%s” is low on developer."
+msgstr "“%s” printerida developer kam qoldi."
+
+#: gtk/print/backends/gtkprintbackendcups.c:2596
+#, c-format
+msgid "Printer “%s” is out of developer."
+msgstr "“%s” printerida developer tugadi."
+
+#: gtk/print/backends/gtkprintbackendcups.c:2601
+#, c-format
+msgid "Printer “%s” is low on at least one marker supply."
+msgstr "“%s” printerida kamida bitta boʻyoq kam qoldi."
+
+#: gtk/print/backends/gtkprintbackendcups.c:2606
+#, c-format
+msgid "Printer “%s” is out of at least one marker supply."
+msgstr "“%s” printerida kamida bitta boʻyoq tugadi."
+
+#: gtk/print/backends/gtkprintbackendcups.c:2610
+#, c-format
+msgid "The cover is open on printer “%s”."
+msgstr "“%s” printerining qopqogʻi ochiq."
+
+#: gtk/print/backends/gtkprintbackendcups.c:2614
+#, c-format
+msgid "The door is open on printer “%s”."
+msgstr "“%s” printerining eshikchasi ochiq."
+
+#: gtk/print/backends/gtkprintbackendcups.c:2618
+#, c-format
+msgid "Printer “%s” is low on paper."
+msgstr "“%s” printerida qogʻoz kam qoldi."
+
+#: gtk/print/backends/gtkprintbackendcups.c:2622
+#, c-format
+msgid "Printer “%s” is out of paper."
+msgstr "“%s” printerida qogʻoz tugadi."
+
+#: gtk/print/backends/gtkprintbackendcups.c:2626
+#, c-format
+msgid "Printer “%s” is currently offline."
+msgstr "“%s” printeri hozir tarmoqda emas."
+
+#: gtk/print/backends/gtkprintbackendcups.c:2630
+#, c-format
+msgid "There is a problem on printer “%s”."
+msgstr "“%s” printerida muammo bor."
+
+#: gtk/print/backends/gtkprintbackendcups.c:2697
+msgid "; "
+msgstr "; "
+
+#: gtk/print/backends/gtkprintbackendcups.c:4645
+#: gtk/print/backends/gtkprintbackendcups.c:4713
+msgctxt "printing option"
+msgid "Two Sided"
+msgstr "Ikki tomonlama"
+
+#: gtk/print/backends/gtkprintbackendcups.c:4646
+msgctxt "printing option"
+msgid "Paper Type"
+msgstr "Qogʻoz turi"
+
+#: gtk/print/backends/gtkprintbackendcups.c:4647
+msgctxt "printing option"
+msgid "Paper Source"
+msgstr "Qogʻoz manbasi"
+
+#: gtk/print/backends/gtkprintbackendcups.c:4648
+#: gtk/print/backends/gtkprintbackendcups.c:4714
+msgctxt "printing option"
+msgid "Output Tray"
+msgstr "Chiqish lotogi"
+
+#: gtk/print/backends/gtkprintbackendcups.c:4649
+msgctxt "printing option"
+msgid "Resolution"
+msgstr "Aniqlik"
+
+#: gtk/print/backends/gtkprintbackendcups.c:4650
+msgctxt "printing option"
+msgid "GhostScript pre-filtering"
+msgstr "GhostScript oldindan filtrlash"
+
+#: gtk/print/backends/gtkprintbackendcups.c:4659
+msgctxt "printing option value"
+msgid "One Sided"
+msgstr "Bir tomonlama"
+
+#: gtk/print/backends/gtkprintbackendcups.c:4661
+msgctxt "printing option value"
+msgid "Long Edge (Standard)"
+msgstr "Uzun cheti boʻyicha (standart)"
+
+#: gtk/print/backends/gtkprintbackendcups.c:4663
+msgctxt "printing option value"
+msgid "Short Edge (Flip)"
+msgstr "Qisqa cheti boʻyicha (aylantirish)"
+
+#: gtk/print/backends/gtkprintbackendcups.c:4665
+#: gtk/print/backends/gtkprintbackendcups.c:4667
+#: gtk/print/backends/gtkprintbackendcups.c:4675
+msgctxt "printing option value"
+msgid "Auto Select"
+msgstr "Avtomatik tanlash"
+
+#: gtk/print/backends/gtkprintbackendcups.c:4669
+#: gtk/print/backends/gtkprintbackendcups.c:4671
+#: gtk/print/backends/gtkprintbackendcups.c:4673
+#: gtk/print/backends/gtkprintbackendcups.c:4677
+msgctxt "printing option value"
+msgid "Printer Default"
+msgstr "Printer standarti"
+
+#: gtk/print/backends/gtkprintbackendcups.c:4679
+msgctxt "printing option value"
+msgid "Embed GhostScript fonts only"
+msgstr "Faqat GhostScript shriftlarini joylash"
+
+#: gtk/print/backends/gtkprintbackendcups.c:4681
+msgctxt "printing option value"
+msgid "Convert to PS level 1"
+msgstr "PS 1-darajaga oʻgirish"
+
+#: gtk/print/backends/gtkprintbackendcups.c:4683
+msgctxt "printing option value"
+msgid "Convert to PS level 2"
+msgstr "PS 2-darajaga oʻgirish"
+
+#: gtk/print/backends/gtkprintbackendcups.c:4685
+msgctxt "printing option value"
+msgid "No pre-filtering"
+msgstr "Oldindan filtrlashsiz"
+
+#: gtk/print/backends/gtkprintbackendcups.c:4694
+msgctxt "printing option group"
+msgid "Miscellaneous"
+msgstr "Turli"
+
+#: gtk/print/backends/gtkprintbackendcups.c:4722
+msgctxt "sides"
+msgid "One Sided"
+msgstr "Bir tomonlama"
+
+#: gtk/print/backends/gtkprintbackendcups.c:4724
+msgctxt "sides"
+msgid "Long Edge (Standard)"
+msgstr "Uzun cheti boʻyicha (standart)"
+
+#: gtk/print/backends/gtkprintbackendcups.c:4726
+msgctxt "sides"
+msgid "Short Edge (Flip)"
+msgstr "Qisqa cheti boʻyicha (aylantirish)"
+
+#: gtk/print/backends/gtkprintbackendcups.c:4729
+msgctxt "output-bin"
+msgid "Top Bin"
+msgstr "Yuqori lotok"
+
+#: gtk/print/backends/gtkprintbackendcups.c:4731
+msgctxt "output-bin"
+msgid "Middle Bin"
+msgstr "Oʻrta lotok"
+
+#: gtk/print/backends/gtkprintbackendcups.c:4733
+msgctxt "output-bin"
+msgid "Bottom Bin"
+msgstr "Pastki lotok"
+
+#: gtk/print/backends/gtkprintbackendcups.c:4735
+msgctxt "output-bin"
+msgid "Side Bin"
+msgstr "Yon lotok"
+
+#: gtk/print/backends/gtkprintbackendcups.c:4737
+msgctxt "output-bin"
+msgid "Left Bin"
+msgstr "Chap lotok"
+
+#: gtk/print/backends/gtkprintbackendcups.c:4739
+msgctxt "output-bin"
+msgid "Right Bin"
+msgstr "Oʻng lotok"
+
+#: gtk/print/backends/gtkprintbackendcups.c:4741
+msgctxt "output-bin"
+msgid "Center Bin"
+msgstr "Markaziy lotok"
+
+#: gtk/print/backends/gtkprintbackendcups.c:4743
+msgctxt "output-bin"
+msgid "Rear Bin"
+msgstr "Orqa lotok"
+
+#: gtk/print/backends/gtkprintbackendcups.c:4745
+msgctxt "output-bin"
+msgid "Face Up Bin"
+msgstr "Yuzi tepaga lotok"
+
+#: gtk/print/backends/gtkprintbackendcups.c:4747
+msgctxt "output-bin"
+msgid "Face Down Bin"
+msgstr "Yuzi pastga lotok"
+
+#: gtk/print/backends/gtkprintbackendcups.c:4749
+msgctxt "output-bin"
+msgid "Large Capacity Bin"
+msgstr "Katta sigʻimli lotok"
+
+#: gtk/print/backends/gtkprintbackendcups.c:4771
+#, c-format
+msgctxt "output-bin"
+msgid "Stacker %d"
+msgstr "Taxlagich %d"
+
+#: gtk/print/backends/gtkprintbackendcups.c:4775
+#, c-format
+msgctxt "output-bin"
+msgid "Mailbox %d"
+msgstr "Pochta qutisi %d"
+
+#: gtk/print/backends/gtkprintbackendcups.c:4779
+msgctxt "output-bin"
+msgid "My Mailbox"
+msgstr "Mening pochta qutim"
+
+#: gtk/print/backends/gtkprintbackendcups.c:4783
+#, c-format
+msgctxt "output-bin"
+msgid "Tray %d"
+msgstr "Lotok %d"
+
+#: gtk/print/backends/gtkprintbackendcups.c:5760
+msgid "Billing Info"
+msgstr "Toʻlov maʼlumoti"
+
+#: gtk/print/backends/gtkprintbackendcups.c:5784
+msgctxt "cover page"
+msgid "None"
+msgstr "Yoʻq"
+
+#: gtk/print/backends/gtkprintbackendcups.c:5785
+msgctxt "cover page"
+msgid "Classified"
+msgstr "Maxfiy"
+
+#: gtk/print/backends/gtkprintbackendcups.c:5786
+msgctxt "cover page"
+msgid "Confidential"
+msgstr "Konfidensial"
+
+#: gtk/print/backends/gtkprintbackendcups.c:5787
+msgctxt "cover page"
+msgid "Secret"
+msgstr "Sir"
+
+#: gtk/print/backends/gtkprintbackendcups.c:5788
+msgctxt "cover page"
+msgid "Standard"
+msgstr "Standart"
+
+#: gtk/print/backends/gtkprintbackendcups.c:5789
+msgctxt "cover page"
+msgid "Top Secret"
+msgstr "Oʻta maxfiy"
+
+#: gtk/print/backends/gtkprintbackendcups.c:5790
+msgctxt "cover page"
+msgid "Unclassified"
+msgstr "Maxfiy emas"
+
+#: gtk/print/backends/gtkprintbackendcups.c:5802
+msgctxt "printer option"
+msgid "Pages per Sheet"
+msgstr "Varaqdagi sahifalar"
+
+#: gtk/print/backends/gtkprintbackendcups.c:5819
+msgctxt "printer option"
+msgid "Page Ordering"
+msgstr "Sahifalar tartibi"
+
+#: gtk/print/backends/gtkprintbackendcups.c:5896
+msgctxt "printer option"
+msgid "Print at"
+msgstr "Bosib chiqarish vaqti"
+
+#: gtk/print/backends/gtkprintbackendcups.c:5907
+msgctxt "printer option"
+msgid "Print at time"
+msgstr "Belgilangan vaqtda bosib chiqarish"
+
+#: gtk/print/backends/gtkprintbackendcups.c:5955
+#, c-format
+msgid "Custom %s×%s"
+msgstr "Maxsus %s×%s"
+
+#: gtk/print/backends/gtkprintbackendcups.c:6067
+msgctxt "printer option"
+msgid "Printer Profile"
+msgstr "Printer profili"
+
+#: gtk/print/backends/gtkprintbackendcups.c:6074
+msgctxt "printer option value"
+msgid "Unavailable"
+msgstr "Mavjud emas"
+
+#: gtk/print/backends/gtkprintbackendfile.c:231
+msgid "output"
+msgstr "chiqish"
+
+#: gtk/print/backends/gtkprintbackendfile.c:643
+msgid "PostScript"
+msgstr "PostScript"
+
+#: gtk/print/backends/gtkprintbackendfile.c:736
+msgid "_Output format"
+msgstr "_Chiqish formati"
+
+#: gtk/print/backends/gtkprintercups.c:245
+msgid "Color management unavailable"
+msgstr "Rang boshqaruvi mavjud emas"
+
+#: gtk/print/backends/gtkprintercups.c:257
+msgid "No profile available"
+msgstr "Profil mavjud emas"
+
+#: gtk/print/backends/gtkprintercups.c:268
+msgid "Unspecified profile"
+msgstr "Koʻrsatilmagan profil"
+
+#: gtk/print/gtkprintbackend.c:653
+msgid "Authentication"
+msgstr "Autentifikatsiya"
+
+#: gtk/print/gtkprintbackend.c:736
+msgid "_Remember password"
+msgstr "Parolni _eslab qolish"
+
+#: gtk/print/gtkprinteroptionwidget.c:576
+msgid "Select a filename"
+msgstr "Fayl nomini tanlang"
+
+#: gtk/print/gtkprintoperation.c:255
+#, c-format
+msgid "%s job #%d"
+msgstr "%s vazifa #%d"
+
+#: gtk/print/gtkprintoperation.c:1705
+msgctxt "print operation status"
+msgid "Generating data"
+msgstr "Maʼlumot yaratilmoqda"
+
+#: gtk/print/gtkprintoperation.c:1708
+msgctxt "print operation status"
+msgid "Blocking on issue"
+msgstr "Muammo tufayli toʻxtab qoldi"
+
+#: gtk/print/gtkprintoperation.c:1711
+msgctxt "print operation status"
+msgid "Finished with error"
+msgstr "Xato bilan tugadi"
+
+#: gtk/print/gtkprintoperation.c:2909
+#, c-format
+msgid "Error creating print preview"
+msgstr "Bosib chiqarishdan oldin koʻrishni yaratishda xato"
+
+#: gtk/print/gtkprintoperation.c:2912
+#, c-format
+msgid ""
+"The most probable reason is that a temporary file could not be created."
+msgstr "Eng ehtimoliy sabab — vaqtinchalik fayl yaratib boʻlmadi."
+
+#: gtk/print/gtkprintoperation-win32.c:626
+msgid "Printer offline"
+msgstr "Printer tarmoqda emas"
+
+#: gtk/print/gtkprintoperation-win32.c:739
+msgid "Custom size"
+msgstr "Maxsus oʻlcham"
+
+#: gtk/print/gtkprintoperation-win32.c:1617
+msgid "Invalid argument to CreateDC"
+msgstr "CreateDC uchun yaroqsiz argument"
+
+#: gtk/print/gtkprintoperation-win32.c:1653
+#: gtk/print/gtkprintoperation-win32.c:1899
+msgid "Error from StartDoc"
+msgstr "StartDoc dan xato"
+
+#: gtk/print/gtkprintoperation-win32.c:1830
+msgid "Invalid argument to PrintDlgEx"
+msgstr "PrintDlgEx uchun yaroqsiz argument"
+
+#: gtk/print/gtkprintoperation-win32.c:1835
+msgid "Invalid pointer to PrintDlgEx"
+msgstr "PrintDlgEx uchun yaroqsiz koʻrsatkich"
+
+#: gtk/print/gtkprintoperation-win32.c:1840
+msgid "Invalid handle to PrintDlgEx"
+msgstr "PrintDlgEx uchun yaroqsiz dastak"
+
+#: gtk/print/gtkprintunixdialog.c:839
+msgid "Pre_view"
+msgstr "Oldindan _koʻrish"
+
+#: gtk/print/gtkprintunixdialog.c:841
+msgid "_Print"
+msgstr "_Bosib chiqarish"
+
+#: gtk/print/gtkprintunixdialog.c:957
+msgid "Getting printer information failed"
+msgstr "Printer maʼlumotlarini olib boʻlmadi"
+
+#: gtk/print/gtkprintunixdialog.c:1881
+msgid "Getting printer information…"
+msgstr "Printer maʼlumotlari olinmoqda…"
+
+#: gtk/print/gtkprintunixdialog.c:2786
+msgid "Top to bottom"
+msgstr "Yuqoridan pastga"
+
+#: gtk/print/gtkprintunixdialog.c:2787
+msgid "Bottom to top"
+msgstr "Pastdan yuqoriga"
+
+#: gtk/gtkprintdialog.c:1766
+msgid "Failed to create the read file descriptor"
+msgstr "Oʻqish fayl deskriptorini yaratib boʻlmadi"
+
+#: gtk/gtkprogressbar.c:631
+#, c-format
+msgctxt "progress bar label"
+msgid "%.0f %%"
+msgstr "%.0f %%"
+
+#: gtk/gtkrecentmanager.c:1030 gtk/gtkrecentmanager.c:1043
+#: gtk/gtkrecentmanager.c:1181 gtk/gtkrecentmanager.c:1191
+#: gtk/gtkrecentmanager.c:1241 gtk/gtkrecentmanager.c:1250
+#, c-format
+msgid "Unable to find an item with URI “%s”"
+msgstr "URI “%s” boʻlgan element topilmadi"
+
+#: gtk/gtkrecentmanager.c:1265
+#, c-format
+msgid "Unable to move the item with URI “%s” to “%s”"
+msgstr "URI “%s” boʻlgan elementni “%s” ga koʻchirib boʻlmadi"
+
+#: gtk/gtkrecentmanager.c:2330
+#, c-format
+msgid "No registered application with name “%s” for item with URI “%s” found"
+msgstr ""
+"“%2$s” URI li element uchun “%1$s” nomli roʻyxatdan oʻtgan ilova topilmadi"
+
+#: gtk/gtksearchentry.c:838
+msgid "Clear Entry"
+msgstr "Maydonni tozalash"
+
+#: gtk/deprecated/gtkshortcutlabel.c:81
+msgctxt "keyboard side marker"
+msgid "L"
+msgstr "Ch"
+
+#: gtk/deprecated/gtkshortcutlabel.c:94
+msgctxt "keyboard side marker"
+msgid "R"
+msgstr "Oʻ"
+
+#: gtk/deprecated/gtkshortcutssection.c:449
+msgid "_Show All"
+msgstr "_Hammasini koʻrsatish"
+
+#: gtk/deprecated/gtkshortcutsshortcut.c:147
+msgid "Two finger pinch"
+msgstr "Ikki barmoq bilan qisish"
+
+#: gtk/deprecated/gtkshortcutsshortcut.c:151
+msgid "Two finger stretch"
+msgstr "Ikki barmoq bilan choʻzish"
+
+#: gtk/deprecated/gtkshortcutsshortcut.c:163
+msgid "Two finger swipe left"
+msgstr "Ikki barmoq bilan chapga surish"
+
+#: gtk/deprecated/gtkshortcutsshortcut.c:167
+msgid "Two finger swipe right"
+msgstr "Ikki barmoq bilan oʻngga surish"
+
+#: gtk/deprecated/gtkshortcutsshortcut.c:171
+msgid "Swipe left"
+msgstr "Chapga surish"
+
+#: gtk/deprecated/gtkshortcutsshortcut.c:175
+msgid "Swipe right"
+msgstr "Oʻngga surish"
+
+#: gtk/deprecated/gtkshortcutswindow.c:912
+#: gtk/deprecated/gtkshortcutswindow.c:979
+#: gtk/deprecated/gtkshortcutswindow.c:985
+msgid "Search Shortcuts"
+msgstr "Tezkor tugmalarni qidirish"
+
+#: gtk/deprecated/gtkshortcutswindow.c:944 gtk/inspector/window.ui:584
+msgid "Shortcuts"
+msgstr "Tezkor tugmalar"
+
+#: gtk/deprecated/gtkshortcutswindow.c:949
+msgid "Search Results"
+msgstr "Qidiruv natijalari"
+
+#: gtk/deprecated/gtkshortcutswindow.c:1047 gtk/ui/gtkemojichooser.ui:352
+#: gtk/ui/gtkfilechooserwidget.ui:253
+msgid "No Results Found"
+msgstr "Natija yoʻq"
+
+#: gtk/deprecated/gtkshortcutswindow.c:1058 gtk/ui/gtkemojichooser.ui:362
+#: gtk/ui/gtkfilechooserwidget.ui:263 gtk/ui/gtkplacesview.ui:207
+msgid "Try a different search"
+msgstr "Boshqa qidiruvni sinab koʻrish"
+
+#: gtk/gtkstacksidebar.c:160
+msgctxt "accessibility"
+msgid "Sidebar"
+msgstr "Yon panel"
+
+#: gtk/gtktext.c:6401
+msgid "Change di_rection"
+msgstr "Yoʻna_lishni oʻzgartirish"
+
+#: gtk/gtktext.c:6406 gtk/gtktextview.c:9416
+msgid "Insert _Emoji"
+msgstr "_Emoji qoʻyish"
+
+#: gtk/gtktextencoding.c:31
+msgctxt "Encoding name"
+msgid "Automatically Detected"
+msgstr "Avtomatik aniqlangan"
+
+#: gtk/gtktextencoding.c:32
+msgctxt "Encoding name"
+msgid "ASCII"
+msgstr "ASCII"
+
+#: gtk/gtktextencoding.c:34 gtk/gtktextencoding.c:47 gtk/gtktextencoding.c:74
+#: gtk/gtktextencoding.c:95
+msgctxt "Encoding name"
+msgid "Western"
+msgstr "Gʻarbiy"
+
+#: gtk/gtktextencoding.c:35 gtk/gtktextencoding.c:75 gtk/gtktextencoding.c:93
+msgctxt "Encoding name"
+msgid "Central European"
+msgstr "Markaziy Yevropa"
+
+#: gtk/gtktextencoding.c:36
+msgctxt "Encoding name"
+msgid "South European"
+msgstr "Janubiy Yevropa"
+
+#: gtk/gtktextencoding.c:37 gtk/gtktextencoding.c:45 gtk/gtktextencoding.c:100
+msgctxt "Encoding name"
+msgid "Baltic"
+msgstr "Boltiq"
+
+#: gtk/gtktextencoding.c:38 gtk/gtktextencoding.c:76 gtk/gtktextencoding.c:83
+#: gtk/gtktextencoding.c:85 gtk/gtktextencoding.c:94
+msgctxt "Encoding name"
+msgid "Cyrillic"
+msgstr "Kirill"
+
+#: gtk/gtktextencoding.c:39 gtk/gtktextencoding.c:79 gtk/gtktextencoding.c:99
+msgctxt "Encoding name"
+msgid "Arabic"
+msgstr "Arab"
+
+#: gtk/gtktextencoding.c:40 gtk/gtktextencoding.c:96
+msgctxt "Encoding name"
+msgid "Greek"
+msgstr "Yunon"
+
+#: gtk/gtktextencoding.c:41
+msgctxt "Encoding name"
+msgid "Hebrew Visual"
+msgstr "Ibroniy vizual"
+
+#: gtk/gtktextencoding.c:42 gtk/gtktextencoding.c:77 gtk/gtktextencoding.c:97
+msgctxt "Encoding name"
+msgid "Turkish"
+msgstr "Turk"
+
+#: gtk/gtktextencoding.c:43
+msgctxt "Encoding name"
+msgid "Nordic"
+msgstr "Shimoliy"
+
+#: gtk/gtktextencoding.c:44 gtk/gtktextencoding.c:89
+msgctxt "Encoding name"
+msgid "Thai"
+msgstr "Tay"
+
+#: gtk/gtktextencoding.c:46
+msgctxt "Encoding name"
+msgid "Celtic"
+msgstr "Kelt"
+
+#: gtk/gtktextencoding.c:48
+msgctxt "Encoding name"
+msgid "Romanian"
+msgstr "Rumin"
+
+#: gtk/gtktextencoding.c:50 gtk/gtktextencoding.c:51 gtk/gtktextencoding.c:52
+#: gtk/gtktextencoding.c:53 gtk/gtktextencoding.c:54 gtk/gtktextencoding.c:55
+#: gtk/gtktextencoding.c:56 gtk/gtktextencoding.c:57
+msgctxt "Encoding name"
+msgid "Unicode"
+msgstr "Unicode"
+
+#: gtk/gtktextencoding.c:59
+msgctxt "Encoding name"
+msgid "Armenian"
+msgstr "Arman"
+
+#: gtk/gtktextencoding.c:60 gtk/gtktextencoding.c:61 gtk/gtktextencoding.c:67
+msgctxt "Encoding name"
+msgid "Chinese Traditional"
+msgstr "Anʼanaviy xitoy"
+
+#: gtk/gtktextencoding.c:62
+msgctxt "Encoding name"
+msgid "Cyrillic/Russian"
+msgstr "Kirill/Rus"
+
+#: gtk/gtktextencoding.c:63 gtk/gtktextencoding.c:64 gtk/gtktextencoding.c:65
+#: gtk/gtktextencoding.c:81 gtk/gtktextencoding.c:87
+msgctxt "Encoding name"
+msgid "Japanese"
+msgstr "Yapon"
+
+#: gtk/gtktextencoding.c:66 gtk/gtktextencoding.c:82 gtk/gtktextencoding.c:84
+#: gtk/gtktextencoding.c:90
+msgctxt "Encoding name"
+msgid "Korean"
+msgstr "Koreys"
+
+#: gtk/gtktextencoding.c:69 gtk/gtktextencoding.c:70 gtk/gtktextencoding.c:71
+msgctxt "Encoding name"
+msgid "Chinese Simplified"
+msgstr "Soddalashtirilgan xitoy"
+
+#: gtk/gtktextencoding.c:72
+msgctxt "Encoding name"
+msgid "Georgian"
+msgstr "Gruzin"
+
+#: gtk/gtktextencoding.c:78 gtk/gtktextencoding.c:98
+msgctxt "Encoding name"
+msgid "Hebrew"
+msgstr "Ibroniy"
+
+#: gtk/gtktextencoding.c:86
+msgctxt "Encoding name"
+msgid "Cyrillic/Ukrainian"
+msgstr "Kirill/Ukrain"
+
+#: gtk/gtktextencoding.c:88 gtk/gtktextencoding.c:91 gtk/gtktextencoding.c:101
+msgctxt "Encoding name"
+msgid "Vietnamese"
+msgstr "Vyetnam"
+
+#: gtk/gtktextencoding.c:163
+msgctxt "Line ending name"
+msgid "Unchanged"
+msgstr "Oʻzgarishsiz"
+
+#: gtk/gtktextencoding.c:164
+msgctxt "Line ending name"
+msgid "Unix/Linux"
+msgstr "Unix/Linux"
+
+#: gtk/gtktextencoding.c:165
+msgctxt "Line ending name"
+msgid "Windows"
+msgstr "Windows"
+
+#: gtk/gtktextencoding.c:166
+msgctxt "Line ending name"
+msgid "Mac OS Classic"
+msgstr "Mac OS Classic"
+
+#: gtk/gtktextview.c:9398
+msgid "_Undo"
+msgstr "_Bekor qilish"
+
+#: gtk/gtktextview.c:9402
+msgid "_Redo"
+msgstr "_Qaytarish"
+
+#: gtk/gtkwindow.c:6454
+#, c-format
+msgid "Do you want to use GTK Inspector?"
+msgstr "GTK Inspector dan foydalanmoqchimisiz?"
+
+#: gtk/gtkwindow.c:6456
+#, c-format
+msgid ""
+"GTK Inspector is an interactive debugger that lets you explore and modify "
+"the internals of any GTK application. Using it may cause the application to "
+"break or crash."
+msgstr ""
+"GTK Inspector — har qanday GTK ilovasining ichki tuzilishini koʻrish va "
+"oʻzgartirish imkonini beruvchi interaktiv nosozliklarni tuzatgich. Undan "
+"foydalanish ilova buzilishiga yoki ishdan chiqishiga olib kelishi mumkin."
+
+#: gtk/gtkwindow.c:6461
+msgid "Don’t show this message again"
+msgstr "Bu xabar boshqa koʻrsatilmasin"
+
+#: gtk/gtkwindowcontrols.c:362 gtk/gtkwindowhandle.c:237
+msgid "Minimize"
+msgstr "Yigʻish"
+
+#: gtk/gtkwindowcontrols.c:364
+msgid "Minimize the window"
+msgstr "Oynani yigʻish"
+
+#: gtk/gtkwindowcontrols.c:389 gtk/gtkwindowhandle.c:243
+msgid "Maximize"
+msgstr "Yoyish"
+
+#: gtk/gtkwindowcontrols.c:391
+msgid "Maximize the window"
+msgstr "Oynani yoyish"
+
+#: gtk/gtkwindowcontrols.c:414
+msgid "Close the window"
+msgstr "Oynani yopish"
+
+#: gtk/inspector/a11y.ui:17
+msgid "Role"
+msgstr "Rol"
+
+#: gtk/inspector/a11y.ui:99 gtk/inspector/misc-info.ui:296
+#: tools/gtk-path-tool-info.c:132
+msgid "Bounds"
+msgstr "Chegaralar"
+
+#: gtk/inspector/a11y.ui:125
+msgid "Object Path"
+msgstr "Obyekt yoʻli"
+
+#: gtk/inspector/a11y.ui:164
+msgid "Attribute"
+msgstr "Atribut"
+
+#: gtk/inspector/a11y.ui:176 gtk/inspector/css-node-tree.ui:70
+#: gtk/inspector/prop-list.ui:57 gtk/inspector/recorder.ui:207
+#: gtk/inspector/recorder.ui:251 gtk/inspector/strv-editor.c:73
+msgid "Value"
+msgstr "Qiymat"
+
+#: gtk/inspector/action-editor.c:133
+msgid "Activate"
+msgstr "Faollashtirish"
+
+#: gtk/inspector/action-editor.c:145
+msgid "Set State"
+msgstr "Holatni oʻrnatish"
+
+#: gtk/inspector/actions.ui:30
+msgid "Enabled"
+msgstr "Yoqilgan"
+
+#: gtk/inspector/actions.ui:42
+msgid "Parameter Type"
+msgstr "Parametr turi"
+
+#: gtk/inspector/actions.ui:53 gtk/inspector/css-node-tree.ui:41
+#: gtk/inspector/misc-info.ui:108
+msgid "State"
+msgstr "Holat"
+
+#: gtk/inspector/clipboard.c:211 gtk/inspector/misc-info.ui:245
+msgid "Show"
+msgstr "Koʻrsatish"
+
+#: gtk/inspector/clipboard.c:228
+msgid "Hover to load"
+msgstr "Yuklash uchun ustiga olib boring"
+
+#: gtk/inspector/clipboard.c:286
+msgctxt "clipboard"
+msgid "empty"
+msgstr "boʻsh"
+
+#: gtk/inspector/clipboard.c:291 gtk/inspector/clipboard.c:344
+msgctxt "clipboard"
+msgid "local"
+msgstr "mahalliy"
+
+#: gtk/inspector/clipboard.c:293 gtk/inspector/clipboard.c:346
+msgctxt "clipboard"
+msgid "remote"
+msgstr "masofaviy"
+
+#: gtk/inspector/clipboard.ui:30
+msgid "Drag and hold here"
+msgstr "Bu yerga sudrab, ushlab turing"
+
+#: gtk/inspector/clipboard.ui:71 gtk/inspector/window.ui:660
+msgid "Clipboard"
+msgstr "Bufer"
+
+#: gtk/inspector/clipboard.ui:107
+msgid "Primary"
+msgstr "Asosiy"
+
+#: gtk/inspector/controllers.c:129
+msgctxt "event phase"
+msgid "Capture"
+msgstr "Ushlash"
+
+#: gtk/inspector/controllers.c:132
+msgctxt "event phase"
+msgid "Bubble"
+msgstr "Koʻtarilish"
+
+#: gtk/inspector/controllers.c:135
+msgctxt "event phase"
+msgid "Target"
+msgstr "Nishon"
+
+#: gtk/inspector/controllers.c:156
+msgctxt "propagation limit"
+msgid "Native"
+msgstr "Mahalliy"
+
+#: gtk/inspector/css-editor.c:139
+msgid "You can type here any CSS rule recognized by GTK."
+msgstr "Bu yerga GTK taniydigan istalgan CSS qoidasini yozishingiz mumkin."
+
+#: gtk/inspector/css-editor.c:140
+msgid ""
+"You can temporarily disable this custom CSS by clicking on the “Pause” "
+"button above."
+msgstr ""
+"Yuqoridagi “Pauza” tugmasini bosib, bu maxsus CSS ni vaqtincha oʻchirib "
+"qoʻyishingiz mumkin."
+
+#: gtk/inspector/css-editor.c:141
+msgid "Changes are applied instantly and globally, for the whole application."
+msgstr "Oʻzgarishlar darhol va butun ilova uchun umumiy qoʻllaniladi."
+
+#: gtk/inspector/css-editor.c:240
+#, c-format
+msgid "Saving CSS failed"
+msgstr "CSS ni saqlab boʻlmadi"
+
+#: gtk/inspector/css-editor.ui:37
+msgid "Disable this custom CSS"
+msgstr "Bu maxsus CSS ni oʻchirish"
+
+#: gtk/inspector/css-editor.ui:52
+msgid "Save the current CSS"
+msgstr "Joriy CSS ni saqlash"
+
+#: gtk/inspector/css-editor.ui:67
+msgid "Show deprecations"
+msgstr "Eskirganlarni koʻrsatish"
+
+#: gtk/inspector/css-node-tree.ui:28 tools/gtk-builder-tool-preview.c:178
+#: tools/gtk-builder-tool-screenshot.c:359
+msgid "ID"
+msgstr "ID"
+
+#: gtk/inspector/css-node-tree.ui:34
+msgid "Style Classes"
+msgstr "Uslub klasslari"
+
+#: gtk/inspector/css-node-tree.ui:64
+msgid "CSS Property"
+msgstr "CSS xususiyati"
+
+#: gtk/inspector/general.c:470
+msgid "IM Context is hardcoded by GTK_IM_MODULE"
+msgstr "IM konteksti GTK_IM_MODULE orqali qatʼiy belgilangan"
+
+#: gtk/inspector/general.c:645
+msgctxt "GL renderer"
+msgid "None"
+msgstr "Yoʻq"
+
+#: gtk/inspector/general.c:742
+msgctxt "GL version"
+msgid "Unknown"
+msgstr "Nomaʼlum"
+
+#: gtk/inspector/general.c:996 gtk/inspector/general.c:1035
+msgctxt "Vulkan device"
+msgid "None"
+msgstr "Yoʻq"
+
+#: gtk/inspector/general.ui:21
+msgid "Copy to clipboard as gitlab markdown"
+msgstr "Buferga gitlab markdown sifatida nusxalash"
+
+#: gtk/inspector/general.ui:53
+msgid "Operating System"
+msgstr "Operatsion tizim"
+
+#: gtk/inspector/general.ui:79
+msgid "GTK Version"
+msgstr "GTK versiyasi"
+
+#: gtk/inspector/general.ui:105
+msgid "GDK Backend"
+msgstr "GDK backend"
+
+#: gtk/inspector/general.ui:131
+msgid "GSK Renderer"
+msgstr "GSK renderer"
+
+#: gtk/inspector/general.ui:157
+msgid "Pango Fontmap"
+msgstr "Pango shrift xaritasi"
+
+#: gtk/inspector/general.ui:183
+msgid "Media Backend"
+msgstr "Media backend"
+
+#: gtk/inspector/general.ui:209
+msgid "Input Method"
+msgstr "Kiritish usuli"
+
+#: gtk/inspector/general.ui:235
+msgid "Accessibility Backend"
+msgstr "Maxsus imkoniyatlar backend"
+
+#: gtk/inspector/general.ui:272
+msgid "Application ID"
+msgstr "Ilova ID si"
+
+#: gtk/inspector/general.ui:298
+msgid "Resource Path"
+msgstr "Resurs yoʻli"
+
+#: gtk/inspector/general.ui:335 gtk/ui/gtkplacesview.ui:63
+msgid "Prefix"
+msgstr "Prefiks"
+
+#: gtk/inspector/general.ui:362
+msgid "Environment"
+msgstr "Muhit"
+
+#: gtk/inspector/general.ui:492
+msgid "RGBA Visual"
+msgstr "RGBA vizual"
+
+#: gtk/inspector/general.ui:522
+msgid "Composited"
+msgstr "Kompozitsiyalangan"
+
+#: gtk/inspector/general.ui:547
+msgid "Protocols"
+msgstr "Protokollar"
+
+#: gtk/inspector/general.ui:603
+msgid "GL Renderer"
+msgstr "GL renderer"
+
+#: gtk/inspector/general.ui:632
+msgid "GL Vendor"
+msgstr "GL ishlab chiqaruvchisi"
+
+#: gtk/inspector/general.ui:661
+msgid "GL Version"
+msgstr "GL versiyasi"
+
+#: gtk/inspector/general.ui:688
+msgid "GL Backend Vendor"
+msgstr "GL backend ishlab chiqaruvchisi"
+
+#: gtk/inspector/general.ui:715
+msgid "GL Backend Version"
+msgstr "GL backend versiyasi"
+
+#: gtk/inspector/general.ui:765
+msgid "GL Full Version"
+msgstr "GL toʻliq versiyasi"
+
+#: gtk/inspector/general.ui:794
+msgid "GLSL Version"
+msgstr "GLSL versiyasi"
+
+#: gtk/inspector/general.ui:823
+msgid "GL Extensions"
+msgstr "GL kengaytmalari"
+
+#: gtk/inspector/general.ui:911
+msgid "EGL Extensions"
+msgstr "EGL kengaytmalari"
+
+#: gtk/inspector/general.ui:998
+msgid "GL Features"
+msgstr "GL imkoniyatlari"
+
+#: gtk/inspector/general.ui:1034
+msgid "Vulkan Device"
+msgstr "Vulkan qurilmasi"
+
+#: gtk/inspector/general.ui:1061
+msgid "Vulkan API Version"
+msgstr "Vulkan API versiyasi"
+
+#: gtk/inspector/general.ui:1088
+msgid "Vulkan Driver Version"
+msgstr "Vulkan drayver versiyasi"
+
+#: gtk/inspector/general.ui:1137
+msgid "Vulkan Layers"
+msgstr "Vulkan qatlamlari"
+
+#: gtk/inspector/general.ui:1206
+msgid "Vulkan Extensions"
+msgstr "Vulkan kengaytmalari"
+
+#: gtk/inspector/general.ui:1293
+msgid "Vulkan Features"
+msgstr "Vulkan imkoniyatlari"
+
+#: gtk/inspector/menu.c:264
+msgid "Unnamed section"
+msgstr "Nomsiz boʻlim"
+
+#: gtk/inspector/menu.ui:31 gtk/inspector/shortcuts.ui:23
+msgid "Action"
+msgstr "Amal"
+
+#: gtk/inspector/menu.ui:36
+msgid "Target"
+msgstr "Nishon"
+
+#: gtk/inspector/menu.ui:41
+msgid "Icon"
+msgstr "Belgi"
+
+#: gtk/inspector/misc-info.ui:82
+msgid "Reference Count"
+msgstr "Havolalar soni"
+
+#: gtk/inspector/misc-info.ui:134
+msgid "Direction"
+msgstr "Yoʻnalish"
+
+#: gtk/inspector/misc-info.ui:160
+msgid "Buildable ID"
+msgstr "Buildable ID"
+
+#: gtk/inspector/misc-info.ui:211
+msgid "Request Mode"
+msgstr "Soʻrov rejimi"
+
+#: gtk/inspector/misc-info.ui:236
+msgid "Measure map"
+msgstr "Oʻlchov xaritasi"
+
+#: gtk/inspector/misc-info.ui:253
+msgid "Expand"
+msgstr "Kengayish"
+
+#: gtk/inspector/misc-info.ui:321
+msgid "Baseline"
+msgstr "Tayanch chiziq"
+
+#: gtk/inspector/misc-info.ui:346
+msgid "Surface"
+msgstr "Sirt"
+
+#: gtk/inspector/misc-info.ui:381
+msgid "Renderer"
+msgstr "Renderer"
+
+#: gtk/inspector/misc-info.ui:416
+msgid "Frame Clock"
+msgstr "Kadr soati"
+
+#: gtk/inspector/misc-info.ui:451
+msgid "Tick Callback"
+msgstr "Tick qayta chaqiruvi"
+
+#: gtk/inspector/misc-info.ui:481
+msgid "Frame Count"
+msgstr "Kadrlar soni"
+
+#: gtk/inspector/misc-info.ui:506
+msgid "Frame Rate"
+msgstr "Kadr tezligi"
+
+#: gtk/inspector/misc-info.ui:531 gtk/inspector/visual.ui:358
+msgid "Scale"
+msgstr "Masshtab"
+
+#: gtk/inspector/misc-info.ui:556
+msgid "Color state"
+msgstr "Rang holati"
+
+#: gtk/inspector/misc-info.ui:581
+msgid "Mapped"
+msgstr "Xaritalangan"
+
+#: gtk/inspector/misc-info.ui:607
+msgid "Realized"
+msgstr "Amalga oshirilgan"
+
+#: gtk/inspector/misc-info.ui:633
+msgid "Is Toplevel"
+msgstr "Yuqori darajadagimi"
+
+#: gtk/inspector/misc-info.ui:659
+msgid "Child Visible"
+msgstr "Bola koʻrinadi"
+
+#: gtk/inspector/prop-editor.c:749
+#, c-format
+msgid "Pointer: %p"
+msgstr "Koʻrsatkich: %p"
+
+#: gtk/inspector/prop-editor.c:874
+#, c-format
+msgid "%s with value \"%s\""
+msgstr "%s, qiymati \"%s\""
+
+#: gtk/inspector/prop-editor.c:885
+#, c-format
+msgid "%s with type %s"
+msgstr "%s, turi %s"
+
+#: gtk/inspector/prop-editor.c:898
+#, c-format
+msgid "%s for %s %p"
+msgstr "%s, %s %p uchun"
+
+#: gtk/inspector/prop-editor.c:928
+#, c-format
+msgid "%s with value type %s"
+msgstr "%s, qiymat turi %s"
+
+#: gtk/inspector/prop-editor.c:1328
+#, c-format
+msgid "Uneditable property type: %s"
+msgstr "Tahrirlab boʻlmaydigan xususiyat turi: %s"
+
+#: gtk/inspector/prop-editor.c:1486
+msgctxt "column number"
+msgid "None"
+msgstr "Yoʻq"
+
+#: gtk/inspector/prop-editor.c:1523
+msgid "Attribute:"
+msgstr "Atribut:"
+
+#: gtk/inspector/prop-editor.c:1526
+msgid "Model"
+msgstr "Model"
+
+#: gtk/inspector/prop-editor.c:1531
+msgid "Column:"
+msgstr "Ustun:"
+
+#: gtk/inspector/prop-editor.c:1630
+#, c-format
+msgid "Action from: %p (%s)"
+msgstr "Amal manbai: %p (%s)"
+
+#: gtk/inspector/prop-editor.c:1685
+msgid "Reset"
+msgstr "Tiklash"
+
+#: gtk/inspector/prop-editor.c:1693
+msgctxt "GtkSettings source"
+msgid "Default"
+msgstr "Standart"
+
+#: gtk/inspector/prop-editor.c:1696
+msgctxt "GtkSettings source"
+msgid "Theme"
+msgstr "Mavzu"
+
+#: gtk/inspector/prop-editor.c:1699
+msgctxt "GtkSettings source"
+msgid "XSettings"
+msgstr "XSettings"
+
+#: gtk/inspector/prop-editor.c:1703
+msgctxt "GtkSettings source"
+msgid "Application"
+msgstr "Ilova"
+
+#: gtk/inspector/prop-editor.c:1706
+msgctxt "GtkSettings source"
+msgid "Unknown"
+msgstr "Nomaʼlum"
+
+#: gtk/inspector/prop-editor.c:1709
+msgid "Source:"
+msgstr "Manba:"
+
+#: gtk/inspector/prop-list.ui:46
+msgid "Defined At"
+msgstr "Belgilangan joyi"
+
+#: gtk/inspector/recorder.c:2212
+#, c-format
+msgid "Saving RenderNode failed"
+msgstr "RenderNode ni saqlab boʻlmadi"
+
+#: gtk/inspector/recorder.ui:28
+msgid "Recording Options"
+msgstr "Yozib olish parametrlari"
+
+#: gtk/inspector/recorder.ui:32
+msgid "Record events"
+msgstr "Hodisalarni yozib olish"
+
+#: gtk/inspector/recorder.ui:36
+msgid "Add debug nodes"
+msgstr "Nosozlik tugunlarini qoʻshish"
+
+#: gtk/inspector/recorder.ui:40
+msgid "Highlight event sequences"
+msgstr "Hodisa ketma-ketliklarini ajratib koʻrsatish"
+
+#: gtk/inspector/recorder.ui:58
+msgid "Record frames"
+msgstr "Kadrlarni yozib olish"
+
+#: gtk/inspector/recorder.ui:73
+msgid "Clear recorded frames"
+msgstr "Yozib olingan kadrlarni tozalash"
+
+#: gtk/inspector/recorder.ui:90
+msgid "Use a dark background"
+msgstr "Qorongʻi fondan foydalanish"
+
+#: gtk/inspector/recorder.ui:106
+msgid "Save selected node"
+msgstr "Tanlangan tugunni saqlash"
+
+#: gtk/inspector/recorder.ui:122
+msgid "Copy to clipboard"
+msgstr "Buferga nusxalash"
+
+#: gtk/inspector/resource-list.ui:75
+msgid "Path"
+msgstr "Yoʻl"
+
+#: gtk/inspector/resource-list.ui:87
+msgid "Count"
+msgstr "Soni"
+
+#: gtk/inspector/shortcuts.ui:17
+msgid "Trigger"
+msgstr "Ishga tushiruvchi"
+
+#: gtk/inspector/size-groups.c:228
+msgctxt "sizegroup mode"
+msgid "None"
+msgstr "Yoʻq"
+
+#: gtk/inspector/size-groups.c:229
+msgctxt "sizegroup mode"
+msgid "Horizontal"
+msgstr "Gorizontal"
+
+#: gtk/inspector/size-groups.c:230
+msgctxt "sizegroup mode"
+msgid "Vertical"
+msgstr "Vertikal"
+
+#: gtk/inspector/size-groups.c:231
+msgctxt "sizegroup mode"
+msgid "Both"
+msgstr "Ikkalasi"
+
+#: gtk/inspector/size-groups.c:243
+msgid "Mode"
+msgstr "Rejim"
+
+#: gtk/inspector/statistics.c:814
+msgid "GLib must be configured with -Dbuildtype=debug"
+msgstr "GLib -Dbuildtype=debug bilan sozlangan boʻlishi kerak"
+
+#: gtk/inspector/statistics.ui:41
+msgid "Self 1"
+msgstr "Oʻzi 1"
+
+#: gtk/inspector/statistics.ui:46
+msgid "Cumulative 1"
+msgstr "Jami 1"
+
+#: gtk/inspector/statistics.ui:51
+msgid "Self 2"
+msgstr "Oʻzi 2"
+
+#: gtk/inspector/statistics.ui:56
+msgid "Cumulative 2"
+msgstr "Jami 2"
+
+#: gtk/inspector/statistics.ui:61
+msgid "Self"
+msgstr "Oʻzi"
+
+#: gtk/inspector/statistics.ui:66
+msgid "Cumulative"
+msgstr "Jami"
+
+#: gtk/inspector/statistics.ui:88
+msgid "Enable statistics with GOBJECT_DEBUG=instance-count"
+msgstr "Statistikani GOBJECT_DEBUG=instance-count bilan yoqing"
+
+#: gtk/inspector/strv-editor.c:83
+#, c-format
+msgid "Remove %s"
+msgstr "%s ni olib tashlash"
+
+#: gtk/inspector/tree-data.ui:10
+msgid "Show data"
+msgstr "Maʼlumotlarni koʻrsatish"
+
+#: gtk/inspector/type-info.ui:14
+msgid "Hierarchy"
+msgstr "Ierarxiya"
+
+#: gtk/inspector/type-info.ui:35
+msgid "Implements"
+msgstr "Amalga oshiradi"
+
+#: gtk/inspector/visual.ui:34
+msgid "GTK Theme"
+msgstr "GTK mavzusi"
+
+#: gtk/inspector/visual.ui:58
+msgid "System Color Scheme"
+msgstr "Tizim rang sxemasi"
+
+#: gtk/inspector/visual.ui:72 gtk/inspector/visual.ui:106
+msgid "Unsupported"
+msgstr "Qoʻllab-quvvatlanmaydi"
+
+#: gtk/inspector/visual.ui:74
+msgid "Dark"
+msgstr "Qorongʻi"
+
+#: gtk/inspector/visual.ui:75
+msgid "Light"
+msgstr "Yorugʻ"
+
+#: gtk/inspector/visual.ui:92
+msgid "System Contrast"
+msgstr "Tizim kontrasti"
+
+#: gtk/inspector/visual.ui:107
+msgid "No Preference"
+msgstr "Afzallik yoʻq"
+
+#: gtk/inspector/visual.ui:108
+msgid "More"
+msgstr "Koʻproq"
+
+#: gtk/inspector/visual.ui:109
+msgid "Less"
+msgstr "Kamroq"
+
+#: gtk/inspector/visual.ui:188
+msgid "Icon Theme"
+msgstr "Belgilar mavzusi"
+
+#: gtk/inspector/visual.ui:213
+msgid "Text Direction"
+msgstr "Matn yoʻnalishi"
+
+#: gtk/inspector/visual.ui:228
+msgid ""
+"Left-to-Right\n"
+"Right-to-Left"
+msgstr ""
+"Chapdan oʻngga\n"
+"Oʻngdan chapga"
+
+#: gtk/inspector/visual.ui:245
+msgid "Animations"
+msgstr "Animatsiyalar"
+
+#: gtk/inspector/visual.ui:270
+msgid "Slowdown"
+msgstr "Sekinlashtirish"
+
+#: gtk/inspector/visual.ui:405
+msgid "Rendering"
+msgstr "Renderlash"
+
+#: gtk/inspector/visual.ui:420
+msgctxt "Font rendering"
+msgid ""
+"Automatic\n"
+"Manual"
+msgstr ""
+"Avtomatik\n"
+"Qoʻlda"
+
+#: gtk/inspector/visual.ui:447
+msgid "Show Framerate"
+msgstr "Kadr tezligini koʻrsatish"
+
+#: gtk/inspector/visual.ui:472
+msgid "Show Graphic Updates"
+msgstr "Grafik yangilanishlarni koʻrsatish"
+
+#: gtk/inspector/visual.ui:492
+msgid ""
+"Tints all the places where the current renderer uses Cairo instead of the "
+"GPU."
+msgstr ""
+"Joriy renderer GPU oʻrniga Cairo ishlatadigan barcha joylarni boʻyaydi."
+
+#: gtk/inspector/visual.ui:498
+msgid "Show Cairo Rendering"
+msgstr "Cairo renderlashni koʻrsatish"
+
+#: gtk/inspector/visual.ui:523
+msgid "Show Baselines"
+msgstr "Tayanch chiziqlarni koʻrsatish"
+
+#: gtk/inspector/visual.ui:551
+msgid "Show Layout Borders"
+msgstr "Joylashuv chegaralarini koʻrsatish"
+
+#: gtk/inspector/visual.ui:616
+msgid "CSS Padding"
+msgstr "CSS ichki chekinishi"
+
+#: gtk/inspector/visual.ui:626
+msgid "CSS Border"
+msgstr "CSS chegarasi"
+
+#: gtk/inspector/visual.ui:636
+msgid "CSS Margin"
+msgstr "CSS tashqi chekinishi"
+
+#: gtk/inspector/visual.ui:646
+msgid "Widget Margin"
+msgstr "Vidjet chekinishi"
+
+#: gtk/inspector/visual.ui:681
+msgid "Show Focus"
+msgstr "Fokusni koʻrsatish"
+
+#: gtk/inspector/visual.ui:706
+msgid "Show Accessibility warnings"
+msgstr "Maxsus imkoniyatlar ogohlantirishlarini koʻrsatish"
+
+#: gtk/inspector/visual.ui:731
+msgid "Show Graphics Offload"
+msgstr "Grafikani yuklashni koʻrsatish"
+
+#: gtk/inspector/visual.ui:766
+msgid "Show Touch UI"
+msgstr "Sensorli interfeysni koʻrsatish"
+
+#: gtk/inspector/visual.ui:797
+msgid "Inspect Inspector"
+msgstr "Inspektorni tekshirish"
+
+#: gtk/inspector/window.ui:50 gtk/inspector/window.ui:131
+msgid "Show Details"
+msgstr "Tafsilotlarni koʻrsatish"
+
+#: gtk/inspector/window.ui:73
+msgid "Show all Objects"
+msgstr "Barcha obyektlarni koʻrsatish"
+
+#: gtk/inspector/window.ui:149
+msgid "Show all Resources"
+msgstr "Barcha resurslarni koʻrsatish"
+
+#: gtk/inspector/window.ui:179
+msgid "Collect Statistics"
+msgstr "Statistika yigʻish"
+
+#: gtk/inspector/window.ui:239
+msgid "Objects"
+msgstr "Obyektlar"
+
+#: gtk/inspector/window.ui:279
+msgid "Toggle Sidebar"
+msgstr "Yon panelni ochish/yopish"
+
+#: gtk/inspector/window.ui:309
+msgid "Refresh action state"
+msgstr "Amal holatini yangilash"
+
+#: gtk/inspector/window.ui:391
+msgid "Previous object"
+msgstr "Oldingi obyekt"
+
+#: gtk/inspector/window.ui:406
+msgid "Child object"
+msgstr "Bola obyekt"
+
+#: gtk/inspector/window.ui:421
+msgid "Previous sibling"
+msgstr "Oldingi qoʻshni"
+
+#: gtk/inspector/window.ui:427
+msgid "List Position"
+msgstr "Roʻyxatdagi oʻrni"
+
+#: gtk/inspector/window.ui:442
+msgid "Next sibling"
+msgstr "Keyingi qoʻshni"
+
+#: gtk/inspector/window.ui:472
+msgid "Miscellaneous"
+msgstr "Turli"
+
+#: gtk/inspector/window.ui:493 gtk/print/ui/gtkprintunixdialog.ui:451
+msgid "Layout"
+msgstr "Joylashuv"
+
+#: gtk/inspector/window.ui:504
+msgid "CSS Nodes"
+msgstr "CSS tugunlari"
+
+#: gtk/inspector/window.ui:515
+msgid "Size Groups"
+msgstr "Oʻlcham guruhlari"
+
+#: gtk/inspector/window.ui:524 gtk/inspector/window.ui:533
+msgid "Data"
+msgstr "Maʼlumotlar"
+
+#: gtk/inspector/window.ui:543
+msgid "Actions"
+msgstr "Amallar"
+
+#: gtk/inspector/window.ui:563
+msgid "Controllers"
+msgstr "Kontrollerlar"
+
+#: gtk/inspector/window.ui:573
+msgid "Magnifier"
+msgstr "Lupa"
+
+#: gtk/inspector/window.ui:594
+msgid "Accessibility"
+msgstr "Maxsus imkoniyatlar"
+
+#: gtk/inspector/window.ui:618
+msgid "Global"
+msgstr "Global"
+
+#: gtk/inspector/window.ui:631
+msgid "Information"
+msgstr "Maʼlumot"
+
+#: gtk/inspector/window.ui:640
+msgid "Settings"
+msgstr "Sozlamalar"
+
+#: gtk/inspector/window.ui:649
+msgid "Resources"
+msgstr "Resurslar"
+
+#: gtk/inspector/window.ui:681
+msgid "Logging"
+msgstr "Jurnal"
+
+#: gtk/inspector/window.ui:696
+msgid "CSS"
+msgstr "CSS"
+
+#: gtk/inspector/window.ui:705
+msgid "Recorder"
+msgstr "Yozib oluvchi"
+
+#: gtk/open-type-layout.h:14
+msgctxt "OpenType layout"
+msgid "Access All Alternates"
+msgstr "Barcha muqobillarga kirish"
+
+#: gtk/open-type-layout.h:15
+msgctxt "OpenType layout"
+msgid "Above-base Forms"
+msgstr "Asos ustidagi shakllar"
+
+#: gtk/open-type-layout.h:16
+msgctxt "OpenType layout"
+msgid "Above-base Mark Positioning"
+msgstr "Asos ustidagi belgilarni joylash"
+
+#: gtk/open-type-layout.h:17
+msgctxt "OpenType layout"
+msgid "Above-base Substitutions"
+msgstr "Asos ustidagi almashtirishlar"
+
+#: gtk/open-type-layout.h:18
+msgctxt "OpenType layout"
+msgid "Alternative Fractions"
+msgstr "Muqobil kasrlar"
+
+#: gtk/open-type-layout.h:19
+msgctxt "OpenType layout"
+msgid "Akhands"
+msgstr "Akhandlar"
+
+#: gtk/open-type-layout.h:20
+msgctxt "OpenType layout"
+msgid "Below-base Forms"
+msgstr "Asos ostidagi shakllar"
+
+#: gtk/open-type-layout.h:21
+msgctxt "OpenType layout"
+msgid "Below-base Mark Positioning"
+msgstr "Asos ostidagi belgilarni joylash"
+
+#: gtk/open-type-layout.h:22
+msgctxt "OpenType layout"
+msgid "Below-base Substitutions"
+msgstr "Asos ostidagi almashtirishlar"
+
+#: gtk/open-type-layout.h:23
+msgctxt "OpenType layout"
+msgid "Contextual Alternates"
+msgstr "Kontekstli muqobillar"
+
+#: gtk/open-type-layout.h:24
+msgctxt "OpenType layout"
+msgid "Case-Sensitive Forms"
+msgstr "Registrga sezgir shakllar"
+
+#: gtk/open-type-layout.h:25
+msgctxt "OpenType layout"
+msgid "Glyph Composition / Decomposition"
+msgstr "Glif tuzish / ajratish"
+
+#: gtk/open-type-layout.h:26
+msgctxt "OpenType layout"
+msgid "Conjunct Form After Ro"
+msgstr "Ro dan keyingi qoʻshma shakl"
+
+#: gtk/open-type-layout.h:27
+msgctxt "OpenType layout"
+msgid "Conjunct Forms"
+msgstr "Qoʻshma shakllar"
+
+#: gtk/open-type-layout.h:28
+msgctxt "OpenType layout"
+msgid "Contextual Ligatures"
+msgstr "Kontekstli ligaturalar"
+
+#: gtk/open-type-layout.h:29
+msgctxt "OpenType layout"
+msgid "Centered CJK Punctuation"
+msgstr "Markazlangan CJK tinish belgilari"
+
+#: gtk/open-type-layout.h:30
+msgctxt "OpenType layout"
+msgid "Capital Spacing"
+msgstr "Bosh harflar oraligʻi"
+
+#: gtk/open-type-layout.h:31
+msgctxt "OpenType layout"
+msgid "Contextual Swash"
+msgstr "Kontekstli bezakli shakllar"
+
+#: gtk/open-type-layout.h:32
+msgctxt "OpenType layout"
+msgid "Cursive Positioning"
+msgstr "Yozma joylash"
+
+#: gtk/open-type-layout.h:33
+msgctxt "OpenType layout"
+msgid "Petite Capitals From Capitals"
+msgstr "Bosh harflardan kichik bosh harflar"
+
+#: gtk/open-type-layout.h:34
+msgctxt "OpenType layout"
+msgid "Small Capitals From Capitals"
+msgstr "Bosh harflardan kichraytirilgan bosh harflar"
+
+#: gtk/open-type-layout.h:35
+msgctxt "OpenType layout"
+msgid "Distances"
+msgstr "Masofalar"
+
+#: gtk/open-type-layout.h:36
+msgctxt "OpenType layout"
+msgid "Discretionary Ligatures"
+msgstr "Ixtiyoriy ligaturalar"
+
+#: gtk/open-type-layout.h:37
+msgctxt "OpenType layout"
+msgid "Denominators"
+msgstr "Maxrajlar"
+
+#: gtk/open-type-layout.h:38
+msgctxt "OpenType layout"
+msgid "Dotless Forms"
+msgstr "Nuqtasiz shakllar"
+
+#: gtk/open-type-layout.h:39
+msgctxt "OpenType layout"
+msgid "Expert Forms"
+msgstr "Ekspert shakllari"
+
+#: gtk/open-type-layout.h:40
+msgctxt "OpenType layout"
+msgid "Final Glyph on Line Alternates"
+msgstr "Qator oxiridagi muqobil glif"
+
+#: gtk/open-type-layout.h:41
+msgctxt "OpenType layout"
+msgid "Terminal Forms #2"
+msgstr "Oxirgi shakllar #2"
+
+#: gtk/open-type-layout.h:42
+msgctxt "OpenType layout"
+msgid "Terminal Forms #3"
+msgstr "Oxirgi shakllar #3"
+
+#: gtk/open-type-layout.h:43
+msgctxt "OpenType layout"
+msgid "Terminal Forms"
+msgstr "Oxirgi shakllar"
+
+#: gtk/open-type-layout.h:44
+msgctxt "OpenType layout"
+msgid "Flattened accent forms"
+msgstr "Yassilangan urgʻu shakllari"
+
+#: gtk/open-type-layout.h:45
+msgctxt "OpenType layout"
+msgid "Fractions"
+msgstr "Kasrlar"
+
+#: gtk/open-type-layout.h:46
+msgctxt "OpenType layout"
+msgid "Full Widths"
+msgstr "Toʻliq kenglik"
+
+#: gtk/open-type-layout.h:47
+msgctxt "OpenType layout"
+msgid "Half Forms"
+msgstr "Yarim shakllar"
+
+#: gtk/open-type-layout.h:48
+msgctxt "OpenType layout"
+msgid "Halant Forms"
+msgstr "Halant shakllari"
+
+#: gtk/open-type-layout.h:49
+msgctxt "OpenType layout"
+msgid "Alternate Half Widths"
+msgstr "Muqobil yarim kenglik"
+
+#: gtk/open-type-layout.h:50
+msgctxt "OpenType layout"
+msgid "Historical Forms"
+msgstr "Tarixiy shakllar"
+
+#: gtk/open-type-layout.h:51
+msgctxt "OpenType layout"
+msgid "Horizontal Kana Alternates"
+msgstr "Gorizontal Kana muqobillari"
+
+#: gtk/open-type-layout.h:52
+msgctxt "OpenType layout"
+msgid "Historical Ligatures"
+msgstr "Tarixiy ligaturalar"
+
+#: gtk/open-type-layout.h:53
+msgctxt "OpenType layout"
+msgid "Hangul"
+msgstr "Hangul"
+
+#: gtk/open-type-layout.h:54
+msgctxt "OpenType layout"
+msgid "Hojo Kanji Forms"
+msgstr "Hojo Kanji shakllari"
+
+#: gtk/open-type-layout.h:55
+msgctxt "OpenType layout"
+msgid "Half Widths"
+msgstr "Yarim kenglik"
+
+#: gtk/open-type-layout.h:56
+msgctxt "OpenType layout"
+msgid "Initial Forms"
+msgstr "Boshlangʻich shakllar"
+
+#: gtk/open-type-layout.h:57
+msgctxt "OpenType layout"
+msgid "Isolated Forms"
+msgstr "Alohida shakllar"
+
+#: gtk/open-type-layout.h:58
+msgctxt "OpenType layout"
+msgid "Italics"
+msgstr "Kursiv"
+
+#: gtk/open-type-layout.h:59
+msgctxt "OpenType layout"
+msgid "Justification Alternates"
+msgstr "Tekislash muqobillari"
+
+#: gtk/open-type-layout.h:60
+msgctxt "OpenType layout"
+msgid "JIS78 Forms"
+msgstr "JIS78 shakllari"
+
+#: gtk/open-type-layout.h:61
+msgctxt "OpenType layout"
+msgid "JIS83 Forms"
+msgstr "JIS83 shakllari"
+
+#: gtk/open-type-layout.h:62
+msgctxt "OpenType layout"
+msgid "JIS90 Forms"
+msgstr "JIS90 shakllari"
+
+#: gtk/open-type-layout.h:63
+msgctxt "OpenType layout"
+msgid "JIS2004 Forms"
+msgstr "JIS2004 shakllari"
+
+#: gtk/open-type-layout.h:64
+msgctxt "OpenType layout"
+msgid "Kerning"
+msgstr "Kerning"
+
+#: gtk/open-type-layout.h:65
+msgctxt "OpenType layout"
+msgid "Left Bounds"
+msgstr "Chap chegaralar"
+
+#: gtk/open-type-layout.h:66
+msgctxt "OpenType layout"
+msgid "Standard Ligatures"
+msgstr "Standart ligaturalar"
+
+#: gtk/open-type-layout.h:67
+msgctxt "OpenType layout"
+msgid "Leading Jamo Forms"
+msgstr "Boshlovchi Jamo shakllari"
+
+#: gtk/open-type-layout.h:68
+msgctxt "OpenType layout"
+msgid "Lining Figures"
+msgstr "Qatorli raqamlar"
+
+#: gtk/open-type-layout.h:69
+msgctxt "OpenType layout"
+msgid "Localized Forms"
+msgstr "Mahalliy shakllar"
+
+#: gtk/open-type-layout.h:70
+msgctxt "OpenType layout"
+msgid "Left-to-right alternates"
+msgstr "Chapdan oʻngga muqobillar"
+
+#: gtk/open-type-layout.h:71
+msgctxt "OpenType layout"
+msgid "Left-to-right mirrored forms"
+msgstr "Chapdan oʻngga koʻzgu shakllar"
+
+#: gtk/open-type-layout.h:72
+msgctxt "OpenType layout"
+msgid "Mark Positioning"
+msgstr "Belgilarni joylash"
+
+#: gtk/open-type-layout.h:73
+msgctxt "OpenType layout"
+msgid "Medial Forms #2"
+msgstr "Oʻrta shakllar #2"
+
+#: gtk/open-type-layout.h:74
+msgctxt "OpenType layout"
+msgid "Medial Forms"
+msgstr "Oʻrta shakllar"
+
+#: gtk/open-type-layout.h:75
+msgctxt "OpenType layout"
+msgid "Mathematical Greek"
+msgstr "Matematik yunon harflari"
+
+#: gtk/open-type-layout.h:76
+msgctxt "OpenType layout"
+msgid "Mark to Mark Positioning"
+msgstr "Belgidan belgiga joylash"
+
+#: gtk/open-type-layout.h:77
+msgctxt "OpenType layout"
+msgid "Mark Positioning via Substitution"
+msgstr "Almashtirish orqali belgilarni joylash"
+
+#: gtk/open-type-layout.h:78
+msgctxt "OpenType layout"
+msgid "Alternate Annotation Forms"
+msgstr "Muqobil izoh shakllari"
+
+#: gtk/open-type-layout.h:79
+msgctxt "OpenType layout"
+msgid "NLC Kanji Forms"
+msgstr "NLC Kanji shakllari"
+
+#: gtk/open-type-layout.h:80
+msgctxt "OpenType layout"
+msgid "Nukta Forms"
+msgstr "Nukta shakllari"
+
+#: gtk/open-type-layout.h:81
+msgctxt "OpenType layout"
+msgid "Numerators"
+msgstr "Suratlar"
+
+#: gtk/open-type-layout.h:82
+msgctxt "OpenType layout"
+msgid "Oldstyle Figures"
+msgstr "Eski uslubdagi raqamlar"
+
+#: gtk/open-type-layout.h:83
+msgctxt "OpenType layout"
+msgid "Optical Bounds"
+msgstr "Optik chegaralar"
+
+#: gtk/open-type-layout.h:84
+msgctxt "OpenType layout"
+msgid "Ordinals"
+msgstr "Tartib sonlari"
+
+#: gtk/open-type-layout.h:85
+msgctxt "OpenType layout"
+msgid "Ornaments"
+msgstr "Bezaklar"
+
+#: gtk/open-type-layout.h:86
+msgctxt "OpenType layout"
+msgid "Proportional Alternate Widths"
+msgstr "Proporsional muqobil kenglik"
+
+#: gtk/open-type-layout.h:87
+msgctxt "OpenType layout"
+msgid "Petite Capitals"
+msgstr "Kichik bosh harflar"
+
+#: gtk/open-type-layout.h:88
+msgctxt "OpenType layout"
+msgid "Proportional Kana"
+msgstr "Proporsional Kana"
+
+#: gtk/open-type-layout.h:89
+msgctxt "OpenType layout"
+msgid "Proportional Figures"
+msgstr "Proporsional raqamlar"
+
+#: gtk/open-type-layout.h:90
+msgctxt "OpenType layout"
+msgid "Pre-Base Forms"
+msgstr "Asosdan oldingi shakllar"
+
+#: gtk/open-type-layout.h:91
+msgctxt "OpenType layout"
+msgid "Pre-base Substitutions"
+msgstr "Asosdan oldingi almashtirishlar"
+
+#: gtk/open-type-layout.h:92
+msgctxt "OpenType layout"
+msgid "Post-base Forms"
+msgstr "Asosdan keyingi shakllar"
+
+#: gtk/open-type-layout.h:93
+msgctxt "OpenType layout"
+msgid "Post-base Substitutions"
+msgstr "Asosdan keyingi almashtirishlar"
+
+#: gtk/open-type-layout.h:94
+msgctxt "OpenType layout"
+msgid "Proportional Widths"
+msgstr "Proporsional kenglik"
+
+#: gtk/open-type-layout.h:95
+msgctxt "OpenType layout"
+msgid "Quarter Widths"
+msgstr "Chorak kenglik"
+
+#: gtk/open-type-layout.h:96
+msgctxt "OpenType layout"
+msgid "Randomize"
+msgstr "Tasodifiy"
+
+#: gtk/open-type-layout.h:97
+msgctxt "OpenType layout"
+msgid "Required Contextual Alternates"
+msgstr "Majburiy kontekstli muqobillar"
+
+#: gtk/open-type-layout.h:98
+msgctxt "OpenType layout"
+msgid "Rakar Forms"
+msgstr "Rakar shakllari"
+
+#: gtk/open-type-layout.h:99
+msgctxt "OpenType layout"
+msgid "Required Ligatures"
+msgstr "Majburiy ligaturalar"
+
+#: gtk/open-type-layout.h:100
+msgctxt "OpenType layout"
+msgid "Reph Forms"
+msgstr "Reph shakllari"
+
+#: gtk/open-type-layout.h:101
+msgctxt "OpenType layout"
+msgid "Right Bounds"
+msgstr "Oʻng chegaralar"
+
+#: gtk/open-type-layout.h:102
+msgctxt "OpenType layout"
+msgid "Right-to-left alternates"
+msgstr "Oʻngdan chapga muqobillar"
+
+#: gtk/open-type-layout.h:103
+msgctxt "OpenType layout"
+msgid "Right-to-left mirrored forms"
+msgstr "Oʻngdan chapga koʻzgu shakllar"
+
+#: gtk/open-type-layout.h:104
+msgctxt "OpenType layout"
+msgid "Ruby Notation Forms"
+msgstr "Ruby yozuvi shakllari"
+
+#: gtk/open-type-layout.h:105
+msgctxt "OpenType layout"
+msgid "Required Variation Alternates"
+msgstr "Majburiy variant muqobillari"
+
+#: gtk/open-type-layout.h:106
+msgctxt "OpenType layout"
+msgid "Stylistic Alternates"
+msgstr "Uslubiy muqobillar"
+
+#: gtk/open-type-layout.h:107
+msgctxt "OpenType layout"
+msgid "Scientific Inferiors"
+msgstr "Ilmiy pastki indekslar"
+
+#: gtk/open-type-layout.h:108
+msgctxt "OpenType layout"
+msgid "Optical size"
+msgstr "Optik oʻlcham"
+
+#: gtk/open-type-layout.h:109
+msgctxt "OpenType layout"
+msgid "Small Capitals"
+msgstr "Kichraytirilgan bosh harflar"
+
+#: gtk/open-type-layout.h:110
+msgctxt "OpenType layout"
+msgid "Simplified Forms"
+msgstr "Soddalashtirilgan shakllar"
+
+#: gtk/open-type-layout.h:111
+msgctxt "OpenType layout"
+msgid "Math script style alternates"
+msgstr "Matematik yozma uslub muqobillari"
+
+#: gtk/open-type-layout.h:112
+msgctxt "OpenType layout"
+msgid "Stretching Glyph Decomposition"
+msgstr "Choʻziladigan glifni ajratish"
+
+#: gtk/open-type-layout.h:113
+msgctxt "OpenType layout"
+msgid "Subscript"
+msgstr "Pastki indeks"
+
+#: gtk/open-type-layout.h:114
+msgctxt "OpenType layout"
+msgid "Superscript"
+msgstr "Yuqori indeks"
+
+#: gtk/open-type-layout.h:115
+msgctxt "OpenType layout"
+msgid "Swash"
+msgstr "Bezakli shakl"
+
+#: gtk/open-type-layout.h:116
+msgctxt "OpenType layout"
+msgid "Titling"
+msgstr "Sarlavha shakllari"
+
+#: gtk/open-type-layout.h:117
+msgctxt "OpenType layout"
+msgid "Trailing Jamo Forms"
+msgstr "Yakunlovchi Jamo shakllari"
+
+#: gtk/open-type-layout.h:118
+msgctxt "OpenType layout"
+msgid "Traditional Name Forms"
+msgstr "Anʼanaviy nom shakllari"
+
+#: gtk/open-type-layout.h:119
+msgctxt "OpenType layout"
+msgid "Tabular Figures"
+msgstr "Jadvalli raqamlar"
+
+#: gtk/open-type-layout.h:120
+msgctxt "OpenType layout"
+msgid "Traditional Forms"
+msgstr "Anʼanaviy shakllar"
+
+#: gtk/open-type-layout.h:121
+msgctxt "OpenType layout"
+msgid "Third Widths"
+msgstr "Uchdan bir kenglik"
+
+#: gtk/open-type-layout.h:122
+msgctxt "OpenType layout"
+msgid "Unicase"
+msgstr "Yagona registr"
+
+#: gtk/open-type-layout.h:123
+msgctxt "OpenType layout"
+msgid "Alternate Vertical Metrics"
+msgstr "Muqobil vertikal oʻlchovlar"
+
+#: gtk/open-type-layout.h:124
+msgctxt "OpenType layout"
+msgid "Vattu Variants"
+msgstr "Vattu variantlari"
+
+#: gtk/open-type-layout.h:125
+msgctxt "OpenType layout"
+msgid "Vertical Writing"
+msgstr "Vertikal yozuv"
+
+#: gtk/open-type-layout.h:126
+msgctxt "OpenType layout"
+msgid "Alternate Vertical Half Metrics"
+msgstr "Muqobil vertikal yarim oʻlchovlar"
+
+#: gtk/open-type-layout.h:127
+msgctxt "OpenType layout"
+msgid "Vowel Jamo Forms"
+msgstr "Unli Jamo shakllari"
+
+#: gtk/open-type-layout.h:128
+msgctxt "OpenType layout"
+msgid "Vertical Kana Alternates"
+msgstr "Vertikal Kana muqobillari"
+
+#: gtk/open-type-layout.h:129
+msgctxt "OpenType layout"
+msgid "Vertical Kerning"
+msgstr "Vertikal kerning"
+
+#: gtk/open-type-layout.h:130
+msgctxt "OpenType layout"
+msgid "Proportional Alternate Vertical Metrics"
+msgstr "Proporsional muqobil vertikal oʻlchovlar"
+
+#: gtk/open-type-layout.h:131
+msgctxt "OpenType layout"
+msgid "Vertical Alternates and Rotation"
+msgstr "Vertikal muqobillar va burish"
+
+#: gtk/open-type-layout.h:132
+msgctxt "OpenType layout"
+msgid "Vertical Alternates for Rotation"
+msgstr "Burish uchun vertikal muqobillar"
+
+#: gtk/open-type-layout.h:133
+msgctxt "OpenType layout"
+msgid "Slashed Zero"
+msgstr "Chiziqli nol"
+
+#: gtk/print/paper_names_offsets.c:5
+msgctxt "paper size"
+msgid "A0×2"
+msgstr "A0×2"
+
+#: gtk/print/paper_names_offsets.c:7
+msgctxt "paper size"
+msgid "A0×3"
+msgstr "A0×3"
+
+#: gtk/print/paper_names_offsets.c:10
+msgctxt "paper size"
+msgid "A1×3"
+msgstr "A1×3"
+
+#: gtk/print/paper_names_offsets.c:11
+msgctxt "paper size"
+msgid "A1×4"
+msgstr "A1×4"
+
+#: gtk/print/paper_names_offsets.c:13
+msgctxt "paper size"
+msgid "A2×3"
+msgstr "A2×3"
+
+#: gtk/print/paper_names_offsets.c:14
+msgctxt "paper size"
+msgid "A2×4"
+msgstr "A2×4"
+
+#: gtk/print/paper_names_offsets.c:15
+msgctxt "paper size"
+msgid "A2×5"
+msgstr "A2×5"
+
+#: gtk/print/paper_names_offsets.c:18
+msgctxt "paper size"
+msgid "A3×3"
+msgstr "A3×3"
+
+#: gtk/print/paper_names_offsets.c:19
+msgctxt "paper size"
+msgid "A3×4"
+msgstr "A3×4"
+
+#: gtk/print/paper_names_offsets.c:20
+msgctxt "paper size"
+msgid "A3×5"
+msgstr "A3×5"
+
+#: gtk/print/paper_names_offsets.c:21
+msgctxt "paper size"
+msgid "A3×6"
+msgstr "A3×6"
+
+#: gtk/print/paper_names_offsets.c:22
+msgctxt "paper size"
+msgid "A3×7"
+msgstr "A3×7"
+
+#: gtk/print/paper_names_offsets.c:26
+msgctxt "paper size"
+msgid "A4×3"
+msgstr "A4×3"
+
+#: gtk/print/paper_names_offsets.c:27
+msgctxt "paper size"
+msgid "A4×4"
+msgstr "A4×4"
+
+#: gtk/print/paper_names_offsets.c:28
+msgctxt "paper size"
+msgid "A4×5"
+msgstr "A4×5"
+
+#: gtk/print/paper_names_offsets.c:29
+msgctxt "paper size"
+msgid "A4×6"
+msgstr "A4×6"
+
+#: gtk/print/paper_names_offsets.c:30
+msgctxt "paper size"
+msgid "A4×7"
+msgstr "A4×7"
+
+#: gtk/print/paper_names_offsets.c:31
+msgctxt "paper size"
+msgid "A4×8"
+msgstr "A4×8"
+
+#: gtk/print/paper_names_offsets.c:32
+msgctxt "paper size"
+msgid "A4×9"
+msgstr "A4×9"
+
+#: gtk/print/paper_names_offsets.c:69
+msgctxt "paper size"
+msgid "RA3"
+msgstr "RA3"
+
+#: gtk/print/paper_names_offsets.c:70
+msgctxt "paper size"
+msgid "RA4"
+msgstr "RA4"
+
+#: gtk/print/paper_names_offsets.c:74
+msgctxt "paper size"
+msgid "SRA3"
+msgstr "SRA3"
+
+#: gtk/print/paper_names_offsets.c:75
+msgctxt "paper size"
+msgid "SRA4"
+msgstr "SRA4"
+
+#: gtk/print/paper_names_offsets.c:91
+msgctxt "paper size"
+msgid "Choukei 40 Envelope"
+msgstr "Konvert Choukei 40"
+
+#: gtk/print/paper_names_offsets.c:92
+msgctxt "paper size"
+msgid "hagaki (postcard)"
+msgstr "hagaki (otkritka)"
+
+#: gtk/print/paper_names_offsets.c:95
+msgctxt "paper size"
+msgid "kaku3 Envelope"
+msgstr "Konvert kaku3"
+
+#: gtk/print/paper_names_offsets.c:96
+msgctxt "paper size"
+msgid "kaku4 Envelope"
+msgstr "Konvert kaku4"
+
+#: gtk/print/paper_names_offsets.c:97
+msgctxt "paper size"
+msgid "kaku5 Envelope"
+msgstr "Konvert kaku5"
+
+#: gtk/print/paper_names_offsets.c:98
+msgctxt "paper size"
+msgid "kaku7 Envelope"
+msgstr "Konvert kaku7"
+
+#: gtk/print/paper_names_offsets.c:99
+msgctxt "paper size"
+msgid "kaku8 Envelope"
+msgstr "Konvert kaku8"
+
+#: gtk/print/paper_names_offsets.c:100
+msgctxt "paper size"
+msgid "oufuku (reply postcard)"
+msgstr "oufuku (javob otkritkasi)"
+
+#: gtk/print/paper_names_offsets.c:102
+msgctxt "paper size"
+msgid "you6 Envelope"
+msgstr "Konvert you6"
+
+#: gtk/print/paper_names_offsets.c:103
+msgctxt "paper size"
+msgid "10×11"
+msgstr "10×11"
+
+#: gtk/print/paper_names_offsets.c:104
+msgctxt "paper size"
+msgid "10×13"
+msgstr "10×13"
+
+#: gtk/print/paper_names_offsets.c:105
+msgctxt "paper size"
+msgid "10×14"
+msgstr "10×14"
+
+#: gtk/print/paper_names_offsets.c:106
+msgctxt "paper size"
+msgid "10×15"
+msgstr "10×15"
+
+#: gtk/print/paper_names_offsets.c:107
+msgctxt "paper size"
+msgid "11×12"
+msgstr "11×12"
+
+#: gtk/print/paper_names_offsets.c:108
+msgctxt "paper size"
+msgid "11×15"
+msgstr "11×15"
+
+#: gtk/print/paper_names_offsets.c:109
+msgctxt "paper size"
+msgid "12×19"
+msgstr "12×19"
+
+#: gtk/print/paper_names_offsets.c:110
+msgctxt "paper size"
+msgid "5×7"
+msgstr "5×7"
+
+#: gtk/print/paper_names_offsets.c:111
+msgctxt "paper size"
+msgid "6×9 Envelope"
+msgstr "Konvert 6×9"
+
+#: gtk/print/paper_names_offsets.c:112
+msgctxt "paper size"
+msgid "7×9 Envelope"
+msgstr "Konvert 7×9"
+
+#: gtk/print/paper_names_offsets.c:113
+msgctxt "paper size"
+msgid "8×10 Envelope"
+msgstr "Konvert 8×10"
+
+#: gtk/print/paper_names_offsets.c:114
+msgctxt "paper size"
+msgid "9×11 Envelope"
+msgstr "Konvert 9×11"
+
+#: gtk/print/paper_names_offsets.c:115
+msgctxt "paper size"
+msgid "9×12 Envelope"
+msgstr "Konvert 9×12"
+
+#: gtk/print/paper_names_offsets.c:118
+msgctxt "paper size"
+msgid "Arch B"
+msgstr "Arch B"
+
+#: gtk/print/paper_names_offsets.c:125
+msgctxt "paper size"
+msgid "d"
+msgstr "d"
+
+#: gtk/print/paper_names_offsets.c:128
+msgctxt "paper size"
+msgid "European edp"
+msgstr "Yevropa edp"
+
+#: gtk/print/paper_names_offsets.c:131
+msgctxt "paper size"
+msgid "Fan-Fold European"
+msgstr "Yevropa buklama"
+
+#: gtk/print/paper_names_offsets.c:132
+msgctxt "paper size"
+msgid "Fan-Fold US"
+msgstr "AQSH buklama"
+
+#: gtk/print/paper_names_offsets.c:133
+msgctxt "paper size"
+msgid "Fan-Fold German Legal"
+msgstr "Nemis Legal buklama"
+
+#: gtk/print/paper_names_offsets.c:136
+msgctxt "paper size"
+msgid "Index 3×5"
+msgstr "Index 3×5"
+
+#: gtk/print/paper_names_offsets.c:137
+msgctxt "paper size"
+msgid "Index 4×6 (postcard)"
+msgstr "Index 4×6 (otkritka)"
+
+#: gtk/print/paper_names_offsets.c:138
+msgctxt "paper size"
+msgid "Index 4×6 ext"
+msgstr "Index 4×6 ext"
+
+#: gtk/print/paper_names_offsets.c:139
+msgctxt "paper size"
+msgid "Index 5×8"
+msgstr "Index 5×8"
+
+#: gtk/print/paper_names_offsets.c:147
+msgctxt "paper size"
+msgid "Monarch Envelope"
+msgstr "Konvert Monarch"
+
+#: gtk/print/paper_names_offsets.c:153
+msgctxt "paper size"
+msgid "Oficio"
+msgstr "Oficio"
+
+#: gtk/print/paper_names_offsets.c:154
+msgctxt "paper size"
+msgid "Personal Envelope"
+msgstr "Shaxsiy konvert"
+
+#: gtk/print/paper_names_offsets.c:159
+msgctxt "paper size"
+msgid "Photo L"
+msgstr "Foto L"
+
+#: gtk/print/paper_names_offsets.c:163
+msgctxt "paper size"
+msgid "Invite Envelope"
+msgstr "Taklifnoma konverti"
+
+#: gtk/print/paper_names_offsets.c:166
+msgctxt "paper size"
+msgid "Large Photo"
+msgstr "Katta foto"
+
+#: gtk/print/paper_names_offsets.c:167
+msgctxt "paper size"
+msgid "Medium Photo"
+msgstr "Oʻrta foto"
+
+#: gtk/print/paper_names_offsets.c:170
+msgctxt "paper size"
+msgid "Small Photo"
+msgstr "Kichik foto"
+
+#: gtk/print/paper_names_offsets.c:171
+msgctxt "paper size"
+msgid "Wide Photo"
+msgstr "Keng foto"
+
+#: gtk/print/paper_names_offsets.c:176
+msgctxt "paper size"
+msgid "prc3 Envelope"
+msgstr "Konvert prc3"
+
+#: gtk/print/paper_names_offsets.c:183
+msgctxt "paper size"
+msgid "prc9 Envelope"
+msgstr "Konvert prc9"
+
+#: gtk/ui/gtkaboutdialog.ui:15
+msgid "Pages"
+msgstr "Sahifalar"
+
+#: gtk/ui/gtkaboutdialog.ui:43
+msgid "Logo"
+msgstr "Logotip"
+
+#: gtk/ui/gtkaboutdialog.ui:68
+msgid "About"
+msgstr "Haqida"
+
+#: gtk/ui/gtkaboutdialog.ui:129 gtk/ui/gtkaboutdialog.ui:157
+msgid "Credits"
+msgstr "Kreditlar"
+
+#: gtk/ui/gtkaboutdialog.ui:221
+msgid "System"
+msgstr "Tizim"
+
+#: gtk/ui/gtkaboutdialog.ui:240
+msgid "System Information"
+msgstr "Tizim maʼlumotlari"
+
+#: gtk/ui/gtkappchooserdialog.ui:4
+msgid "Select App"
+msgstr "Ilovani tanlash"
+
+#: gtk/ui/gtkappchooserdialog.ui:66
+msgid "_View All Apps"
+msgstr "Barcha ilovalarni _koʻrish"
+
+#: gtk/ui/gtkappchooserdialog.ui:72
+msgid "_Find New Apps"
+msgstr "Yangi ilovalarni _topish"
+
+#: gtk/ui/gtkappchooserwidget.ui:40
+msgid "No applications found."
+msgstr "Ilovalar topilmadi."
+
+#: gtk/ui/gtkapplication-quartz.ui:13
+msgid "Preferences"
+msgstr "Afzalliklar"
+
+#: gtk/ui/gtkapplication-quartz.ui:19
+msgid "Services"
+msgstr "Xizmatlar"
+
+#: gtk/ui/gtkapplication-quartz.ui:25
+msgid "Hide %s"
+msgstr "%s ni yashirish"
+
+#: gtk/ui/gtkapplication-quartz.ui:30
+msgid "Hide Others"
+msgstr "Boshqalarni yashirish"
+
+#: gtk/ui/gtkapplication-quartz.ui:35
+msgid "Show All"
+msgstr "Hammasini koʻrsatish"
+
+#: gtk/ui/gtkapplication-quartz.ui:42
+msgid "Quit %s"
+msgstr "%s dan chiqish"
+
+#: gtk/ui/gtkapplication-quartz.ui:53
+msgid "Undo"
+msgstr "Bekor qilish"
+
+#: gtk/ui/gtkapplication-quartz.ui:57
+msgid "Redo"
+msgstr "Qaytarish"
+
+#: gtk/ui/gtkapplication-quartz.ui:63
+msgid "Cut"
+msgstr "Kesish"
+
+#: gtk/ui/gtkapplication-quartz.ui:67
+msgid "Copy"
+msgstr "Nusxalash"
+
+#: gtk/ui/gtkapplication-quartz.ui:71
+msgid "Paste"
+msgstr "Qoʻyish"
+
+#: gtk/ui/gtkapplication-quartz.ui:75
+msgid "Delete"
+msgstr "Oʻchirish"
+
+#: gtk/ui/gtkapplication-quartz.ui:79
+msgid "Select All"
+msgstr "Hammasini tanlash"
+
+#: gtk/ui/gtkapplication-quartz.ui:85
+msgid "_Window"
+msgstr "_Oyna"
+
+#: gtk/ui/gtkassistant.ui:64
+msgid "_Finish"
+msgstr "_Tugatish"
+
+#: gtk/ui/gtkassistant.ui:75
+msgid "_Back"
+msgstr "_Orqaga"
+
+#: gtk/ui/gtkassistant.ui:86
+msgid "_Next"
+msgstr "_Keyingi"
+
+#: gtk/ui/gtkcolorchooserdialog.ui:4
+msgid "Select a Color"
+msgstr "Rang tanlash"
+
+#: gtk/ui/gtkcoloreditor.ui:43 gtk/ui/gtkcoloreditor.ui:53
+msgid "Pick a color from the screen"
+msgstr "Ekrandan rang olish"
+
+#: gtk/ui/gtkcoloreditor.ui:66
+msgid "The current color"
+msgstr "Joriy rang"
+
+#: gtk/ui/gtkcoloreditor.ui:84
+msgid "Hexadecimal color or color name"
+msgstr "Oʻn oltilik rang yoki rang nomi"
+
+#: gtk/ui/gtkcoloreditor.ui:99
+msgid "Hue"
+msgstr "Tus"
+
+#: gtk/ui/gtkcoloreditor.ui:115
+msgid "Alpha value"
+msgstr "Alfa qiymati"
+
+#: gtk/ui/gtkcoloreditor.ui:133
+msgid "Saturation and value"
+msgstr "Toʻyinganlik va qiymat"
+
+#: gtk/ui/gtkcoloreditor.ui:157
+msgctxt "Color channel"
+msgid "A"
+msgstr "A"
+
+#: gtk/ui/gtkcoloreditor.ui:193
+msgctxt "Color channel"
+msgid "H"
+msgstr "H"
+
+#: gtk/ui/gtkcoloreditor.ui:230
+msgctxt "Color Channel"
+msgid "S"
+msgstr "S"
+
+#: gtk/ui/gtkcoloreditor.ui:239
+msgctxt "Color Channel"
+msgid "V"
+msgstr "V"
+
+#: gtk/ui/gtkdropdown.ui:78
+msgid "Search…"
+msgstr "Qidirish…"
+
+#: gtk/ui/gtkemojichooser.ui:70 gtk/ui/gtkemojichooser.ui:240
+msgctxt "emoji category"
+msgid "Smileys & People"
+msgstr "Kulgichlar va hissiyotlar"
+
+#: gtk/ui/gtkemojichooser.ui:95 gtk/ui/gtkemojichooser.ui:249
+msgctxt "emoji category"
+msgid "Body & Clothing"
+msgstr "Tana va kiyim"
+
+#: gtk/ui/gtkemojichooser.ui:120 gtk/ui/gtkemojichooser.ui:258
+msgctxt "emoji category"
+msgid "Animals & Nature"
+msgstr "Hayvonlar va tabiat"
+
+#: gtk/ui/gtkemojichooser.ui:134 gtk/ui/gtkemojichooser.ui:267
+msgctxt "emoji category"
+msgid "Food & Drink"
+msgstr "Ovqat va ichimlik"
+
+#: gtk/ui/gtkemojichooser.ui:148 gtk/ui/gtkemojichooser.ui:276
+msgctxt "emoji category"
+msgid "Travel & Places"
+msgstr "Sayohat va joylar"
+
+#: gtk/ui/gtkemojichooser.ui:162 gtk/ui/gtkemojichooser.ui:285
+msgctxt "emoji category"
+msgid "Activities"
+msgstr "Faoliyat"
+
+#: gtk/ui/gtkemojichooser.ui:176 gtk/ui/gtkemojichooser.ui:294
+msgctxt "emoji category"
+msgid "Objects"
+msgstr "Buyumlar"
+
+#: gtk/ui/gtkemojichooser.ui:190 gtk/ui/gtkemojichooser.ui:303
+msgctxt "emoji category"
+msgid "Symbols"
+msgstr "Belgilar"
+
+#: gtk/ui/gtkemojichooser.ui:204 gtk/ui/gtkemojichooser.ui:312
+msgctxt "emoji category"
+msgid "Flags"
+msgstr "Bayroqlar"
+
+#: gtk/ui/gtkemojichooser.ui:231
+msgctxt "emoji category"
+msgid "Recent"
+msgstr "Soʻnggi"
+
+#: gtk/ui/gtkfilechooserwidget.ui:71
+msgid "Create Folder"
+msgstr "Jild yaratish"
+
+#: gtk/ui/gtkfilechooserwidget.ui:205
+msgid "Remote location — only searching the current folder"
+msgstr "Masofaviy joy — faqat joriy jildda qidiriladi"
+
+#: gtk/ui/gtkfilechooserwidget.ui:301
+msgid "Filter"
+msgstr "Filtr"
+
+#: gtk/ui/gtkfilechooserwidget.ui:334
+msgid "Folder Name"
+msgstr "Jild nomi"
+
+#: gtk/ui/gtkfilechooserwidget.ui:358
+msgid "_Create"
+msgstr "_Yaratish"
+
+#: gtk/ui/gtkfontchooserdialog.ui:4
+msgid "Select Font"
+msgstr "Shrift tanlash"
+
+#: gtk/ui/gtkfontchooserwidget.ui:67 gtk/ui/gtkfontchooserwidget.ui:70
+msgid "Search font name"
+msgstr "Shrift nomini qidirish"
+
+#: gtk/ui/gtkfontchooserwidget.ui:77 gtk/ui/gtkfontchooserwidget.ui:80
+msgid "Filters"
+msgstr "Filtrlar"
+
+#: gtk/ui/gtkfontchooserwidget.ui:92
+msgid "Filter by"
+msgstr "Filtrlash"
+
+#: gtk/ui/gtkfontchooserwidget.ui:102
+msgid "Monospace"
+msgstr "Bir xil kenglikdagi"
+
+#: gtk/ui/gtkfontchooserwidget.ui:107
+msgid "Language"
+msgstr "Til"
+
+#: gtk/ui/gtkfontchooserwidget.ui:201 gtk/ui/gtkfontchooserwidget.ui:203
+#: gtk/ui/gtkfontchooserwidget.ui:353 gtk/ui/gtkfontchooserwidget.ui:357
+msgid "Preview Font"
+msgstr "Shriftni oldindan koʻrish"
+
+#: gtk/ui/gtkfontchooserwidget.ui:299
+msgid "No Fonts Found"
+msgstr "Shriftlar topilmadi"
+
+#: gtk/ui/gtkfontchooserwidget.ui:337
+msgid "Font Name"
+msgstr "Shrift nomi"
+
+#: gtk/ui/gtkfontchooserwidget.ui:382
+msgid "Font Variation Axes"
+msgstr "Shrift oʻzgaruvchan oʻqlari"
+
+#: gtk/ui/gtkfontchooserwidget.ui:430
+msgid "Font Features"
+msgstr "Shrift xususiyatlari"
+
+#: gtk/ui/gtkmediacontrols.ui:45
+msgctxt "media controls"
+msgid "Position"
+msgstr "Holat"
+
+#: gtk/ui/gtkmediacontrols.ui:61
+msgctxt "media controls"
+msgid "Volume"
+msgstr "Ovoz balandligi"
+
+#: gtk/print/ui/gtkpagesetupunixdialog.ui:30
+msgid "_Format for:"
+msgstr "_Format:"
+
+#: gtk/print/ui/gtkpagesetupunixdialog.ui:89
+msgid "_Orientation:"
+msgstr "_Yoʻnalish:"
+
+#: gtk/print/ui/gtkpagesetupunixdialog.ui:101
+#: gtk/print/ui/gtkprintunixdialog.ui:744
+msgid "Portrait"
+msgstr "Tik"
+
+#: gtk/print/ui/gtkpagesetupunixdialog.ui:112
+#: gtk/print/ui/gtkprintunixdialog.ui:746
+msgid "Reverse portrait"
+msgstr "Teskari tik"
+
+#: gtk/print/ui/gtkpagesetupunixdialog.ui:124
+#: gtk/print/ui/gtkprintunixdialog.ui:745
+msgid "Landscape"
+msgstr "Yotiq"
+
+#: gtk/print/ui/gtkpagesetupunixdialog.ui:135
+#: gtk/print/ui/gtkprintunixdialog.ui:747
+msgid "Reverse landscape"
+msgstr "Teskari yotiq"
+
+#: gtk/ui/gtkplacesview.ui:16
+msgid "Server Addresses"
+msgstr "Server manzillari"
+
+#: gtk/ui/gtkplacesview.ui:26
+msgid ""
+"Server addresses are made up of a protocol prefix and an address. Examples:"
+msgstr "Server manzillari protokol prefiksi va manzildan iborat. Misollar:"
+
+#: gtk/ui/gtkplacesview.ui:52
+msgid "Available Protocols"
+msgstr "Mavjud protokollar"
+
+#: gtk/ui/gtkplacesview.ui:100
+msgid "No recent servers found"
+msgstr "Soʻnggi serverlar topilmadi"
+
+#: gtk/ui/gtkplacesview.ui:123
+msgid "Recent Servers"
+msgstr "Soʻnggi serverlar"
+
+#: gtk/ui/gtkplacesview.ui:201
+msgid "No results found"
+msgstr "Hech narsa topilmadi"
+
+#: gtk/ui/gtkplacesview.ui:265
+msgid "Show recent servers"
+msgstr "Soʻnggi serverlarni koʻrsatish"
+
+#: gtk/print/ui/gtkprintunixdialog.ui:241
+msgid "Se_lection"
+msgstr "_Tanlangan"
+
+#: gtk/print/ui/gtkprintunixdialog.ui:260
+#: gtk/print/ui/gtkprintunixdialog.ui:273
+msgid ""
+"Specify one or more page ranges,\n"
+" e.g. 1–3, 7, 11"
+msgstr ""
+"Bir yoki bir nechta sahifa oraligʻini kiriting,\n"
+" masalan, 1–3, 7, 11"
+
+#: gtk/print/ui/gtkprintunixdialog.ui:340
+msgid "C_ollate"
+msgstr "_Taxlash"
+
+#: gtk/print/ui/gtkprintunixdialog.ui:364
+msgid "Page ordering preview"
+msgstr "Sahifalar tartibini oldindan koʻrish"
+
+#: gtk/print/ui/gtkprintunixdialog.ui:365
+msgid ""
+"A visualization of the effect of the collate and reverse options on the page"
+" ordering"
+msgstr ""
+"Taxlash va teskari tartib sahifalar tartibiga qanday taʼsir qilishini "
+"koʻrsatadi"
+
+#: gtk/print/ui/gtkprintunixdialog.ui:492
+msgid "Pages per _side:"
+msgstr "Bir tomondagi _sahifalar:"
+
+#: gtk/print/ui/gtkprintunixdialog.ui:539
+msgid "_Only print:"
+msgstr "_Faqat bosib chiqarish:"
+
+#: gtk/print/ui/gtkprintunixdialog.ui:587
+msgid "Scale in percent"
+msgstr "Foizdagi masshtab"
+
+#: gtk/print/ui/gtkprintunixdialog.ui:682
+msgid "Output t_ray:"
+msgstr "Chiqish _lotogi:"
+
+#: gtk/print/ui/gtkprintunixdialog.ui:727
+msgid "Or_ientation:"
+msgstr "_Yoʻnalish:"
+
+#: gtk/print/ui/gtkprintunixdialog.ui:770
+msgid "Page layout preview"
+msgstr "Sahifa joylashuvini oldindan koʻrish"
+
+#: gtk/print/ui/gtkprintunixdialog.ui:842
+msgid "_Billing info:"
+msgstr "_Toʻlov maʼlumoti:"
+
+#: gtk/print/ui/gtkprintunixdialog.ui:902
+msgid "A_t:"
+msgstr "_Vaqt:"
+
+#: gtk/print/ui/gtkprintunixdialog.ui:904
+#: gtk/print/ui/gtkprintunixdialog.ui:906
+#: gtk/print/ui/gtkprintunixdialog.ui:922
+#: gtk/print/ui/gtkprintunixdialog.ui:924
+msgid ""
+"Specify the time of print,\n"
+" e.g. 15∶30, 2∶35 pm, 14∶15∶20, 11∶46∶30 am, 4 pm"
+msgstr ""
+"Bosib chiqarish vaqtini kiriting,\n"
+" masalan, 15∶30, 2∶35 pm, 14∶15∶20, 11∶46∶30 am, 4 pm"
+
+#: gtk/print/ui/gtkprintunixdialog.ui:936
+msgid "On _hold"
+msgstr "_Kutishda"
+
+#: gtk/print/ui/gtkprintunixdialog.ui:938
+#: gtk/print/ui/gtkprintunixdialog.ui:939
+msgid "Hold the job until it is explicitly released"
+msgstr "Vazifani aniq ruxsat berilmaguncha ushlab turish"
+
+#: gtk/print/ui/gtkprintunixdialog.ui:1164
+msgid "Some of the settings in the dialog conflict"
+msgstr "Dialogdagi baʼzi sozlamalar bir-biriga zid"
+
+#: gtk/ui/gtkvideo.ui:25
+msgid "Play"
+msgstr "Ijro etish"
+
+#: tools/encodesymbolic.c:42
+msgid "Output to this directory instead of cwd"
+msgstr "Joriy katalog oʻrniga shu katalogga chiqarish"
+
+#: tools/encodesymbolic.c:43
+msgid "Generate debug output"
+msgstr "Nosozlik chiqishini yaratish"
+
+#: tools/encodesymbolic.c:93
+#, c-format
+msgid "Invalid size %s\n"
+msgstr "Notoʻgʻri oʻlcham %s\n"
+
+#: tools/encodesymbolic.c:107
+#, c-format
+msgid "Can’t load file: %s\n"
+msgstr "Faylni yuklab boʻlmadi: %s\n"
+
+#: tools/encodesymbolic.c:144
+#, c-format
+msgid "Can’t save file %s: %s\n"
+msgstr "%s faylini saqlab boʻlmadi: %s\n"
+
+#: tools/gtk-builder-tool.c:36
+#, c-format
+msgid ""
+"Usage:\n"
+"  gtk4-builder-tool [COMMAND] [OPTION…] FILE\n"
+"\n"
+"Perform various tasks on GtkBuilder .ui files.\n"
+"\n"
+"Commands:\n"
+"  validate     Validate the file\n"
+"  simplify     Simplify the file\n"
+"  enumerate    List all named objects\n"
+"  preview      Preview the file\n"
+"  render       Take a screenshot of the file\n"
+"  screenshot   Take a screenshot of the file\n"
+"\n"
+msgstr ""
+"Foydalanish:\n"
+"  gtk4-builder-tool [COMMAND] [OPTION…] FILE\n"
+"\n"
+"GtkBuilder .ui fayllarida turli vazifalarni bajaradi.\n"
+"\n"
+"Buyruqlar:\n"
+"  validate     Faylni tekshirish\n"
+"  simplify     Faylni soddalashtirish\n"
+"  enumerate    Barcha nomlangan obyektlarni roʻyxatlash\n"
+"  preview      Faylni oldindan koʻrish\n"
+"  render       Faylning skrinshotini olish\n"
+"  screenshot   Faylning skrinshotini olish\n"
+"\n"
+
+#: tools/gtk-builder-tool-enumerate.c:56 tools/gtk-builder-tool-preview.c:179
+#: tools/gtk-builder-tool-preview.c:180
+#: tools/gtk-builder-tool-screenshot.c:360
+#: tools/gtk-builder-tool-simplify.c:2709
+#: tools/gtk-builder-tool-validate.c:267 tools/gtk-image-tool-compare.c:43
+#: tools/gtk-image-tool-info.c:79 tools/gtk-path-tool-render.c:63
+#: tools/gtk-rendernode-tool-compare.c:67
+#: tools/gtk-rendernode-tool-convert.c:98
+#: tools/gtk-rendernode-tool-extract.c:298
+#: tools/gtk-rendernode-tool-info.c:230 tools/gtk-rendernode-tool-show.c:122
+msgid "FILE"
+msgstr "FILE"
+
+#: tools/gtk-builder-tool-enumerate.c:64
+msgid "Print all named objects."
+msgstr "Barcha nomlangan obyektlarni chiqarish."
+
+#: tools/gtk-builder-tool-preview.c:128
+#: tools/gtk-builder-tool-screenshot.c:236
+#, c-format
+msgid "No object with ID '%s' found\n"
+msgstr "ID si '%s' boʻlgan obyekt topilmadi\n"
+
+#: tools/gtk-builder-tool-preview.c:130
+#, c-format
+msgid "No previewable object found\n"
+msgstr "Oldindan koʻrish mumkin boʻlgan obyekt topilmadi\n"
+
+#: tools/gtk-builder-tool-preview.c:136
+#, c-format
+msgid "Objects of type %s can't be previewed\n"
+msgstr "%s turidagi obyektlarni oldindan koʻrib boʻlmaydi\n"
+
+#: tools/gtk-builder-tool-preview.c:178
+msgid "Preview only the named object"
+msgstr "Faqat nomlangan obyektni oldindan koʻrish"
+
+#: tools/gtk-builder-tool-preview.c:179
+#: tools/gtk-builder-tool-screenshot.c:360
+msgid "Use style from CSS file"
+msgstr "CSS faylidagi uslubdan foydalanish"
+
+#: tools/gtk-builder-tool-preview.c:187
+#: tools/gtk-builder-tool-screenshot.c:370
+#: tools/gtk-builder-tool-validate.c:274
+#: tools/gtk-rendernode-tool-benchmark.c:108
+#: tools/gtk-rendernode-tool-render.c:279 tools/gtk-rendernode-tool-show.c:129
+#, c-format
+msgid "Could not initialize windowing system\n"
+msgstr "Oyna tizimini ishga tushirib boʻlmadi\n"
+
+#: tools/gtk-builder-tool-preview.c:195
+msgid "Preview the file."
+msgstr "Faylni oldindan koʻrish."
+
+#: tools/gtk-builder-tool-preview.c:208
+#: tools/gtk-builder-tool-screenshot.c:391
+#: tools/gtk-builder-tool-simplify.c:2733
+#: tools/gtk-builder-tool-validate.c:293
+#, c-format
+msgid "No .ui file specified\n"
+msgstr ".ui fayl koʻrsatilmagan\n"
+
+#: tools/gtk-builder-tool-preview.c:214
+#, c-format
+msgid "Can only preview a single .ui file\n"
+msgstr "Faqat bitta .ui faylni oldindan koʻrish mumkin\n"
+
+#: tools/gtk-builder-tool-screenshot.c:238
+#, c-format
+msgid "No object found\n"
+msgstr "Obyekt topilmadi\n"
+
+#: tools/gtk-builder-tool-screenshot.c:244
+#, c-format
+msgid "Objects of type %s can't be screenshot\n"
+msgstr "%s turidagi obyektlarning skrinshotini olib boʻlmaydi\n"
+
+#: tools/gtk-builder-tool-screenshot.c:298
+#, c-format
+msgid "Failed to take a screenshot\n"
+msgstr "Skrinshot olib boʻlmadi\n"
+
+#: tools/gtk-builder-tool-screenshot.c:309
+#, c-format
+msgid ""
+"File %s exists.\n"
+"Use --force to overwrite.\n"
+msgstr ""
+"%s fayli mavjud.\n"
+"Ustidan yozish uchun --force dan foydalaning.\n"
+
+#: tools/gtk-builder-tool-screenshot.c:332
+#: tools/gtk-rendernode-tool-render.c:245
+#, c-format
+msgid "Output written to %s.\n"
+msgstr "Natija %s ga yozildi.\n"
+
+#: tools/gtk-builder-tool-screenshot.c:336
+#: tools/gtk-rendernode-tool-render.c:249
+#, c-format
+msgid "Failed to save %s: %s\n"
+msgstr "%s ni saqlab boʻlmadi: %s\n"
+
+#: tools/gtk-builder-tool-screenshot.c:359
+msgid "Screenshot only the named object"
+msgstr "Faqat nomlangan obyektning skrinshotini olish"
+
+#: tools/gtk-builder-tool-screenshot.c:361
+msgid "Save as node file instead of png"
+msgstr "png oʻrniga node fayl sifatida saqlash"
+
+#: tools/gtk-builder-tool-screenshot.c:362
+msgid "Overwrite existing file"
+msgstr "Mavjud fayl ustidan yozish"
+
+#: tools/gtk-builder-tool-screenshot.c:363 tools/gtk-image-tool-compare.c:46
+#: tools/gtk-image-tool-convert.c:112 tools/gtk-image-tool-relabel.c:86
+#: tools/gtk-image-tool-show.c:119 tools/gtk-rendernode-tool-benchmark.c:99
+#: tools/gtk-rendernode-tool-render.c:272
+msgid "FILE…"
+msgstr "FILE…"
+
+#: tools/gtk-builder-tool-screenshot.c:378
+msgid "Render a .ui file to an image."
+msgstr ".ui faylni rasmga renderlash."
+
+#: tools/gtk-builder-tool-screenshot.c:397
+#, c-format
+msgid "Can only render a single .ui file to a single output file\n"
+msgstr "Faqat bitta .ui faylni bitta chiqish fayliga renderlash mumkin\n"
+
+#: tools/gtk-builder-tool-simplify.c:447
+#, c-format
+msgid "%s:%d: Couldn’t parse value for property '%s': %s\n"
+msgstr "%s:%d: '%s' xususiyati qiymatini tahlil qilib boʻlmadi: %s\n"
+
+#: tools/gtk-builder-tool-simplify.c:666
+#, c-format
+msgid "Property %s not found"
+msgstr "%s xususiyati topilmadi"
+
+#: tools/gtk-builder-tool-simplify.c:669
+#, c-format
+msgid "Packing property %s not found"
+msgstr "%s joylash xususiyati topilmadi"
+
+#: tools/gtk-builder-tool-simplify.c:672
+#, c-format
+msgid "Cell property %s not found"
+msgstr "%s katak xususiyati topilmadi"
+
+#: tools/gtk-builder-tool-simplify.c:675
+#, c-format
+msgid "Layout property %s not found"
+msgstr "%s joylashuv xususiyati topilmadi"
+
+#: tools/gtk-builder-tool-simplify.c:1408
+#, c-format
+msgid "%s only accepts three children"
+msgstr "%s faqat uchta bolani qabul qiladi"
+
+#: tools/gtk-builder-tool-simplify.c:1796
+#, c-format
+msgid "%s only accepts one center child"
+msgstr "%s faqat bitta markaziy bolani qabul qiladi"
+
+#: tools/gtk-builder-tool-simplify.c:2606
+#, c-format
+msgid "Unable to create temporary file: %s\n"
+msgstr "Vaqtinchalik fayl yaratib boʻlmadi: %s\n"
+
+#: tools/gtk-builder-tool-simplify.c:2620
+#, c-format
+msgid "Can’t load “%s”: %s\n"
+msgstr "“%s” ni yuklab boʻlmadi: %s\n"
+
+#: tools/gtk-builder-tool-simplify.c:2632
+#: tools/gtk-builder-tool-simplify.c:2642
+#: tools/gtk-builder-tool-simplify.c:2651
+#, c-format
+msgid "Can’t parse “%s”: %s\n"
+msgstr "“%s” ni tahlil qilib boʻlmadi: %s\n"
+
+#: tools/gtk-builder-tool-simplify.c:2677
+#, c-format
+msgid "Failed to read “%s”: %s\n"
+msgstr "“%s” ni oʻqib boʻlmadi: %s\n"
+
+#: tools/gtk-builder-tool-simplify.c:2684
+#, c-format
+msgid "Failed to write “%s”: “%s”\n"
+msgstr "“%s” ga yozib boʻlmadi: “%s”\n"
+
+#: tools/gtk-builder-tool-simplify.c:2707
+msgid "Replace the file"
+msgstr "Faylni almashtirish"
+
+#: tools/gtk-builder-tool-simplify.c:2708
+msgid "Convert from GTK 3 to GTK 4"
+msgstr "GTK 3 dan GTK 4 ga oʻtkazish"
+
+#: tools/gtk-builder-tool-simplify.c:2719
+msgid "Simplify the file."
+msgstr "Faylni soddalashtirish."
+
+#: tools/gtk-builder-tool-simplify.c:2739
+#, c-format
+msgid "Can only simplify a single .ui file without --replace\n"
+msgstr "--replace siz faqat bitta .ui faylni soddalashtirish mumkin\n"
+
+#: tools/gtk-builder-tool-validate.c:45
+#, c-format
+msgid "Failed to lookup template parent type %s\n"
+msgstr "%s shablon ota turini topib boʻlmadi\n"
+
+#: tools/gtk-builder-tool-validate.c:123
+msgid "Deprecated types:\n"
+msgstr "Eskirgan turlar:\n"
+
+#: tools/gtk-builder-tool-validate.c:170
+#, c-format
+msgid "Failed to create an instance of the template type %s\n"
+msgstr "%s shablon turining nusxasini yaratib boʻlmadi\n"
+
+#: tools/gtk-builder-tool-validate.c:282
+msgid "Validate the file."
+msgstr "Faylni tekshirish."
+
+#: tools/gtk-image-tool.c:36
+#, c-format
+msgid ""
+"Usage:\n"
+"  gtk4-image-tool [COMMAND] [OPTION…] FILE…\n"
+"\n"
+"Perform various tasks on images.\n"
+"\n"
+"Commands:\n"
+"  compare      Show differences between two images\n"
+"  convert      Convert the image to a different format or color state\n"
+"  info         Show general information about the image\n"
+"  relabel      Change the color state of the image without conversion\n"
+"  show         Show the image\n"
+"\n"
+msgstr ""
+"Foydalanish:\n"
+"  gtk4-image-tool [COMMAND] [OPTION…] FILE…\n"
+"\n"
+"Rasmlarda turli vazifalarni bajaradi.\n"
+"\n"
+"Buyruqlar:\n"
+"  compare      Ikki rasm orasidagi farqlarni koʻrsatish\n"
+"  convert      Rasmni boshqa formatga yoki rang holatiga oʻtkazish\n"
+"  info         Rasm haqida umumiy maʼlumotni koʻrsatish\n"
+"  relabel      Rasm rang holatini oʻtkazmasdan oʻzgartirish\n"
+"  show         Rasmni koʻrsatish\n"
+"\n"
+
+#: tools/gtk-image-tool-compare.c:43 tools/gtk-rendernode-tool-compare.c:67
+msgid "Output file"
+msgstr "Chiqish fayli"
+
+#: tools/gtk-image-tool-compare.c:57
+msgid "Compare two images"
+msgstr "Ikki rasmni solishtirish"
+
+#: tools/gtk-image-tool-compare.c:70 tools/gtk-image-tool-convert.c:136
+#: tools/gtk-image-tool-info.c:101 tools/gtk-image-tool-relabel.c:109
+#: tools/gtk-image-tool-show.c:141
+#, c-format
+msgid "No image file specified\n"
+msgstr "Rasm fayli koʻrsatilmagan\n"
+
+#: tools/gtk-image-tool-compare.c:76
+#, c-format
+msgid "Can only accept two image files\n"
+msgstr "Faqat ikkita rasm faylini qabul qilish mumkin\n"
+
+#: tools/gtk-image-tool-compare.c:89 tools/gtk-rendernode-tool-compare.c:122
+#, c-format
+msgid "Could not save diff image to %s\n"
+msgstr "Farq rasmini %s ga saqlab boʻlmadi\n"
+
+#: tools/gtk-image-tool-compare.c:99 tools/gtk-rendernode-tool-compare.c:132
+#, c-format
+msgid "Differences witten to %s.\n"
+msgstr "Farqlar %s ga yozildi.\n"
+
+#: tools/gtk-image-tool-compare.c:101 tools/gtk-rendernode-tool-compare.c:134
+#, c-format
+msgid "The images are different.\n"
+msgstr "Rasmlar har xil.\n"
+
+#: tools/gtk-image-tool-compare.c:104 tools/gtk-rendernode-tool-compare.c:137
+#, c-format
+msgid "No differences.\n"
+msgstr "Farq yoʻq.\n"
+
+#: tools/gtk-image-tool-convert.c:109
+msgid "Format to use"
+msgstr "Ishlatiladigan format"
+
+#: tools/gtk-image-tool-convert.c:109
+msgid "FORMAT"
+msgstr "FORMAT"
+
+#: tools/gtk-image-tool-convert.c:110 tools/gtk-image-tool-relabel.c:84
+msgid "Color state to use"
+msgstr "Ishlatiladigan rang holati"
+
+#: tools/gtk-image-tool-convert.c:110 tools/gtk-image-tool-relabel.c:84
+msgid "COLORSTATE"
+msgstr "COLORSTATE"
+
+#: tools/gtk-image-tool-convert.c:111 tools/gtk-image-tool-relabel.c:85
+msgid "Color state to use, as cicp tuple"
+msgstr "Ishlatiladigan rang holati, cicp toʻplami sifatida"
+
+#: tools/gtk-image-tool-convert.c:111 tools/gtk-image-tool-relabel.c:85
+msgid "CICP"
+msgstr "CICP"
+
+#: tools/gtk-image-tool-convert.c:123
+msgid "Convert the image to a different format or color state."
+msgstr "Rasmni boshqa formatga yoki rang holatiga oʻtkazish."
+
+#: tools/gtk-image-tool-convert.c:142 tools/gtk-image-tool-relabel.c:115
+#, c-format
+msgid "Can only accept a single image file and output file\n"
+msgstr "Faqat bitta rasm fayli va chiqish faylini qabul qilish mumkin\n"
+
+#: tools/gtk-image-tool-convert.c:156
+#, c-format
+msgid ""
+"Not a memory format: %s\n"
+"Possible values:\n"
+"  %s\n"
+msgstr ""
+"Xotira formati emas: %s\n"
+"Mumkin qiymatlar:\n"
+"  %s\n"
+
+#: tools/gtk-image-tool-convert.c:173
+#, c-format
+msgid ""
+"Not a color state: %s\n"
+"Possible values:\n"
+"  %s\n"
+msgstr ""
+"Rang holati emas: %s\n"
+"Mumkin qiymatlar:\n"
+"  %s\n"
+
+#: tools/gtk-image-tool-convert.c:183 tools/gtk-image-tool-relabel.c:140
+#, c-format
+msgid "Can't specify both --color-state and --cicp\n"
+msgstr "--color-state va --cicp ni birga koʻrsatib boʻlmaydi\n"
+
+#: tools/gtk-image-tool-convert.c:191 tools/gtk-image-tool-relabel.c:148
+#, c-format
+msgid "Not a supported cicp tuple: %s\n"
+msgstr "Qoʻllab-quvvatlanmaydigan cicp toʻplami: %s\n"
+
+#: tools/gtk-image-tool-info.c:57
+msgid "Format:"
+msgstr "Format:"
+
+#: tools/gtk-image-tool-info.c:63 tools/gtk-image-tool-info.c:65
+#: tools/gtk-image-tool-info.c:67
+msgid "Color state:"
+msgstr "Rang holati:"
+
+#: tools/gtk-image-tool-info.c:67
+msgid "unknown"
+msgstr "nomaʼlum"
+
+#: tools/gtk-image-tool-info.c:88
+msgid "Provide information about the image."
+msgstr "Rasm haqida maʼlumot berish."
+
+#: tools/gtk-image-tool-info.c:107
+#, c-format
+msgid "Can only accept a single image file\n"
+msgstr "Faqat bitta rasm faylini qabul qilish mumkin\n"
+
+#: tools/gtk-image-tool-relabel.c:96
+msgid "Change the color state of the image without conversion."
+msgstr "Rasm rang holatini oʻtkazmasdan oʻzgartirish."
+
+#: tools/gtk-image-tool-relabel.c:130
+#, c-format
+msgid ""
+"Not a color state: %s\n"
+"Possible values: %s\n"
+msgstr ""
+"Rang holati emas: %s\n"
+"Mumkin qiymatlar: %s\n"
+
+#: tools/gtk-image-tool-show.c:117 tools/gtk-rendernode-tool-show.c:121
+msgid "Don't add a titlebar"
+msgstr "Sarlavha panelini qoʻshmaslik"
+
+#: tools/gtk-image-tool-show.c:128
+msgid "Show one or more images."
+msgstr "Bir yoki bir nechta rasmni koʻrsatish."
+
+#: tools/gtk-image-tool-utils.c:50 tools/gtk-rendernode-tool-utils.c:54
+#, c-format
+msgid "Error at %s: %s\n"
+msgstr "%s da xato: %s\n"
+
+#: tools/gtk-image-tool-utils.c:68 tools/gtk-rendernode-tool-utils.c:72
+#, c-format
+msgid "Failed to load node file: %s\n"
+msgstr "Node faylini yuklab boʻlmadi: %s\n"
+
+#: tools/gtk-image-tool-utils.c:89
+#, c-format
+msgid "%s is not a texture node\n"
+msgstr "%s tekstura tuguni emas\n"
+
+#: tools/gtk-image-tool-utils.c:315
+#, c-format
+msgid "cicp must be 4 numbers, separated by /\n"
+msgstr "cicp / bilan ajratilgan 4 ta son boʻlishi kerak\n"
+
+#: tools/gtk-launch.c:40
+msgid "Show program version"
+msgstr "Dastur versiyasini koʻrsatish"
+
+#: tools/gtk-launch.c:74
+msgid "APPLICATION [URI…] — launch an APPLICATION"
+msgstr "APPLICATION [URI…] — APPLICATION ni ishga tushirish"
+
+#: tools/gtk-launch.c:78
+msgid ""
+"Launch an application (specified by its desktop file name),\n"
+"optionally passing one or more URIs as arguments."
+msgstr ""
+"Ilovani ishga tushirish (desktop fayl nomi bilan koʻrsatiladi),\n"
+"ixtiyoriy ravishda argument sifatida bir yoki bir nechta URI berib."
+
+#: tools/gtk-launch.c:88
+#, c-format
+msgid "Error parsing commandline options: %s\n"
+msgstr "Buyruq qatori parametrlarini tahlil qilishda xato: %s\n"
+
+#: tools/gtk-launch.c:90 tools/gtk-launch.c:111
+#, c-format
+msgid "Try “%s --help” for more information."
+msgstr "Batafsil maʼlumot uchun “%s --help” ni sinab koʻring."
+
+#: tools/gtk-launch.c:109
+#, c-format
+msgid "%s: missing application name"
+msgstr "%s: ilova nomi yetishmayapti"
+
+#: tools/gtk-launch.c:137
+#, c-format
+msgid "Creating AppInfo from id not supported on non unix operating systems"
+msgstr ""
+"Unix boʻlmagan operatsion tizimlarda id dan AppInfo yaratish qoʻllab-"
+"quvvatlanmaydi"
+
+#: tools/gtk-launch.c:145
+#, c-format
+msgid "%s: no such application %s"
+msgstr "%s: %s ilovasi yoʻq"
+
+#: tools/gtk-launch.c:163
+#, c-format
+msgid "%s: error launching application: %s\n"
+msgstr "%s: ilovani ishga tushirishda xato: %s\n"
+
+#: tools/gtk-path-tool.c:35
+#, c-format
+msgid ""
+"Usage:\n"
+"  gtk4-path-tool [COMMAND] [OPTION…] PATH\n"
+"\n"
+"Perform various tasks on paths.\n"
+"\n"
+"Commands:\n"
+"  decompose    Decompose the path\n"
+"  reverse      Reverse the path\n"
+"  restrict     Restrict the path to a segment\n"
+"  show         Display the path in a window\n"
+"  render       Render the path as an image\n"
+"  info         Print information about the path\n"
+"\n"
+msgstr ""
+"Foydalanish:\n"
+"  gtk4-path-tool [COMMAND] [OPTION…] PATH\n"
+"\n"
+"Yoʻllarda turli vazifalarni bajaradi.\n"
+"\n"
+"Buyruqlar:\n"
+"  decompose    Yoʻlni boʻlaklarga ajratish\n"
+"  reverse      Yoʻlni teskari aylantirish\n"
+"  restrict     Yoʻlni bir segment bilan cheklash\n"
+"  show         Yoʻlni oynada koʻrsatish\n"
+"  render       Yoʻlni rasm sifatida renderlash\n"
+"  info         Yoʻl haqida maʼlumot chiqarish\n"
+"\n"
+
+#: tools/gtk-path-tool-decompose.c:84
+msgid "Allow quadratic Bézier curves"
+msgstr "Kvadratik Bézier egri chiziqlariga ruxsat berish"
+
+#: tools/gtk-path-tool-decompose.c:85
+msgid "Allow cubic Bézier curves"
+msgstr "Kubik Bézier egri chiziqlariga ruxsat berish"
+
+#: tools/gtk-path-tool-decompose.c:86
+msgid "Allow conic Bézier curves"
+msgstr "Konik Bézier egri chiziqlariga ruxsat berish"
+
+#: tools/gtk-path-tool-decompose.c:87 tools/gtk-path-tool-info.c:88
+#: tools/gtk-path-tool-restrict.c:38 tools/gtk-path-tool-reverse.c:34
+msgid "PATH"
+msgstr "PATH"
+
+#: tools/gtk-path-tool-decompose.c:99
+msgid "Decompose a path."
+msgstr "Yoʻlni boʻlaklarga ajratish."
+
+#: tools/gtk-path-tool-decompose.c:112 tools/gtk-path-tool-info.c:113
+#: tools/gtk-path-tool-restrict.c:64 tools/gtk-path-tool-reverse.c:58
+msgid "No paths given."
+msgstr "Yoʻllar berilmagan."
+
+#: tools/gtk-path-tool-decompose.c:140 tools/gtk-path-tool-restrict.c:94
+#: tools/gtk-path-tool-reverse.c:78
+msgid "That didn't work out."
+msgstr "Bu ishlamadi."
+
+#: tools/gtk-path-tool-info.c:100
+msgid "Print information about a path."
+msgstr "Yoʻl haqida maʼlumot chiqarish."
+
+#: tools/gtk-path-tool-info.c:121
+msgid "Path is empty."
+msgstr "Yoʻl boʻsh."
+
+#: tools/gtk-path-tool-info.c:127
+msgid "Path is closed"
+msgstr "Yoʻl yopiq"
+
+#: tools/gtk-path-tool-info.c:129
+msgid "Path length"
+msgstr "Yoʻl uzunligi"
+
+#: tools/gtk-path-tool-info.c:138
+#, c-format
+msgid "%d contours"
+msgstr "%d ta kontur"
+
+#: tools/gtk-path-tool-info.c:140
+#, c-format
+msgid "%d operations"
+msgstr "%d ta amal"
+
+#: tools/gtk-path-tool-info.c:144
+#, c-format
+msgid "%d lines"
+msgstr "%d ta chiziq"
+
+#: tools/gtk-path-tool-info.c:149
+#, c-format
+msgid "%d quadratics"
+msgstr "%d ta kvadratik"
+
+#: tools/gtk-path-tool-info.c:154
+#, c-format
+msgid "%d cubics"
+msgstr "%d ta kubik"
+
+#: tools/gtk-path-tool-info.c:159
+#, c-format
+msgid "%d conics"
+msgstr "%d ta konik"
+
+#: tools/gtk-path-tool-render.c:58 tools/gtk-path-tool-show.c:112
+msgid "Fill the path (the default)"
+msgstr "Yoʻlni toʻldirish (standart)"
+
+#: tools/gtk-path-tool-render.c:59 tools/gtk-path-tool-show.c:113
+msgid "Stroke the path"
+msgstr "Yoʻl chizigʻini chizish"
+
+#: tools/gtk-path-tool-render.c:60 tools/gtk-path-tool-show.c:114
+msgid "Show path points"
+msgstr "Yoʻl nuqtalarini koʻrsatish"
+
+#: tools/gtk-path-tool-render.c:61 tools/gtk-path-tool-show.c:115
+msgid "Show control points"
+msgstr "Boshqaruv nuqtalarini koʻrsatish"
+
+#: tools/gtk-path-tool-render.c:62 tools/gtk-path-tool-show.c:116
+msgid "Show intersections"
+msgstr "Kesishmalarni koʻrsatish"
+
+#: tools/gtk-path-tool-render.c:63
+msgid "The output file"
+msgstr "Chiqish fayli"
+
+#: tools/gtk-path-tool-render.c:64 tools/gtk-path-tool-show.c:117
+#: tools/gtk-rendernode-tool-convert.c:93
+msgid "Foreground color"
+msgstr "Oldingi plan rangi"
+
+#: tools/gtk-path-tool-render.c:64 tools/gtk-path-tool-render.c:65
+#: tools/gtk-path-tool-render.c:66 tools/gtk-path-tool-render.c:67
+#: tools/gtk-path-tool-show.c:117 tools/gtk-path-tool-show.c:118
+#: tools/gtk-path-tool-show.c:119 tools/gtk-path-tool-show.c:120
+#: tools/gtk-rendernode-tool-convert.c:93
+#: tools/gtk-rendernode-tool-convert.c:94
+#: tools/gtk-rendernode-tool-convert.c:95
+#: tools/gtk-rendernode-tool-convert.c:96
+msgid "COLOR"
+msgstr "COLOR"
+
+#: tools/gtk-path-tool-render.c:65 tools/gtk-path-tool-show.c:118
+msgid "Background color"
+msgstr "Fon rangi"
+
+#: tools/gtk-path-tool-render.c:66 tools/gtk-path-tool-show.c:119
+msgid "Point color"
+msgstr "Nuqta rangi"
+
+#: tools/gtk-path-tool-render.c:67 tools/gtk-path-tool-show.c:120
+msgid "Intersection color"
+msgstr "Kesishma rangi"
+
+#: tools/gtk-path-tool-render.c:68 tools/gtk-path-tool-show.c:121
+msgid "Zoom level (number)"
+msgstr "Kattalashtirish darajasi (son)"
+
+#: tools/gtk-path-tool-render.c:68 tools/gtk-path-tool-render.c:73
+#: tools/gtk-path-tool-render.c:77 tools/gtk-path-tool-render.c:78
+#: tools/gtk-path-tool-render.c:79 tools/gtk-path-tool-render.c:80
+#: tools/gtk-path-tool-render.c:81 tools/gtk-path-tool-render.c:82
+#: tools/gtk-path-tool-show.c:121 tools/gtk-path-tool-show.c:126
+#: tools/gtk-path-tool-show.c:130 tools/gtk-path-tool-show.c:131
+#: tools/gtk-path-tool-show.c:132 tools/gtk-path-tool-show.c:133
+#: tools/gtk-path-tool-show.c:134 tools/gtk-path-tool-show.c:135
+msgid "VALUE"
+msgstr "VALUE"
+
+#: tools/gtk-path-tool-render.c:69 tools/gtk-path-tool-show.c:122
+msgid "PATH…"
+msgstr "PATH…"
+
+#: tools/gtk-path-tool-render.c:73 tools/gtk-path-tool-show.c:126
+msgid "Fill rule (winding, even-odd)"
+msgstr "Toʻldirish qoidasi (winding, even-odd)"
+
+#: tools/gtk-path-tool-render.c:77 tools/gtk-path-tool-show.c:130
+msgid "Line width (number)"
+msgstr "Chiziq qalinligi (son)"
+
+#: tools/gtk-path-tool-render.c:78 tools/gtk-path-tool-show.c:131
+msgid "Line cap (butt, round, square)"
+msgstr "Chiziq uchi (butt, round, square)"
+
+#: tools/gtk-path-tool-render.c:79
+msgid "Line join (miter, miter-clip, round, bevel, arcs)"
+msgstr "Chiziq birikmasi (miter, miter-clip, round, bevel, arcs)"
+
+#: tools/gtk-path-tool-render.c:80 tools/gtk-path-tool-show.c:133
+msgid "Miter limit (number)"
+msgstr "Miter chegarasi (son)"
+
+#: tools/gtk-path-tool-render.c:81 tools/gtk-path-tool-show.c:134
+msgid "Dash pattern (comma-separated numbers)"
+msgstr "Shtrix naqshi (vergul bilan ajratilgan sonlar)"
+
+#: tools/gtk-path-tool-render.c:82 tools/gtk-path-tool-show.c:135
+msgid "Dash offset (number)"
+msgstr "Shtrix siljishi (son)"
+
+#: tools/gtk-path-tool-render.c:110 tools/gtk-path-tool-show.c:148
+msgid "Could not initialize windowing system"
+msgstr "Oyna tizimini ishga tushirib boʻlmadi"
+
+#: tools/gtk-path-tool-render.c:117
+msgid "Render the path to a png image."
+msgstr "Yoʻlni png rasmga renderlash."
+
+#: tools/gtk-path-tool-render.c:122 tools/gtk-path-tool-show.c:159
+msgid "Options related to filling"
+msgstr "Toʻldirishga oid parametrlar"
+
+#: tools/gtk-path-tool-render.c:123 tools/gtk-path-tool-show.c:160
+msgid "Show help for fill options"
+msgstr "Toʻldirish parametrlari boʻyicha yordamni koʻrsatish"
+
+#: tools/gtk-path-tool-render.c:130 tools/gtk-path-tool-show.c:167
+msgid "Options related to stroking"
+msgstr "Chiziq chizishga oid parametrlar"
+
+#: tools/gtk-path-tool-render.c:131 tools/gtk-path-tool-show.c:168
+msgid "Show help for stroke options"
+msgstr "Chiziq parametrlari boʻyicha yordamni koʻrsatish"
+
+#: tools/gtk-path-tool-render.c:148 tools/gtk-path-tool-show.c:185
+msgid "No path specified"
+msgstr "Yoʻl koʻrsatilmagan"
+
+#: tools/gtk-path-tool-render.c:154
+msgid "Can only render a single path"
+msgstr "Faqat bitta yoʻlni renderlash mumkin"
+
+#: tools/gtk-path-tool-render.c:188 tools/gtk-path-tool-show.c:201
+msgid "fill rule"
+msgstr "toʻldirish qoidasi"
+
+#: tools/gtk-path-tool-render.c:194 tools/gtk-path-tool-show.c:207
+msgid "line cap"
+msgstr "chiziq uchi"
+
+#: tools/gtk-path-tool-render.c:195 tools/gtk-path-tool-show.c:208
+msgid "line join"
+msgstr "chiziq birikmasi"
+
+#: tools/gtk-path-tool-render.c:271
+#, c-format
+msgid "Saving png to '%s' failed"
+msgstr "png ni '%s' ga saqlab boʻlmadi"
+
+#: tools/gtk-path-tool-render.c:278
+#, c-format
+msgid "Output written to '%s'."
+msgstr "Natija '%s' ga yozildi."
+
+#: tools/gtk-path-tool-restrict.c:36
+msgid "Beginning of segment"
+msgstr "Segment boshi"
+
+#: tools/gtk-path-tool-restrict.c:36 tools/gtk-path-tool-restrict.c:37
+msgid "LENGTH"
+msgstr "LENGTH"
+
+#: tools/gtk-path-tool-restrict.c:37
+msgid "End of segment"
+msgstr "Segment oxiri"
+
+#: tools/gtk-path-tool-restrict.c:51
+msgid "Restrict a path to a segment."
+msgstr "Yoʻlni bir segment bilan cheklash."
+
+#: tools/gtk-path-tool-reverse.c:45
+msgid "Reverse a path."
+msgstr "Yoʻlni teskari aylantirish."
+
+#: tools/gtk-path-tool-show.c:53
+msgid "Path Preview"
+msgstr "Yoʻlni oldindan koʻrish"
+
+#: tools/gtk-path-tool-show.c:132
+msgid "Line join (miter, miter-clip, round, bevel)"
+msgstr "Chiziq birikmasi (miter, miter-clip, round, bevel)"
+
+#: tools/gtk-path-tool-show.c:156
+msgid "Display the path."
+msgstr "Yoʻlni koʻrsatish."
+
+#: tools/gtk-path-tool-show.c:191
+msgid "Can only show one or two paths"
+msgstr "Faqat bitta yoki ikkita yoʻlni koʻrsatish mumkin"
+
+#: tools/gtk-path-tool-utils.c:58
+#, c-format
+msgid "Failed to read from standard input: %s\n"
+msgstr "Standart kirishdan oʻqib boʻlmadi: %s\n"
+
+#: tools/gtk-path-tool-utils.c:64
+#, c-format
+msgid "Error reading from standard input: %s\n"
+msgstr "Standart kirishdan oʻqishda xato: %s\n"
+
+#: tools/gtk-path-tool-utils.c:83
+#, c-format
+msgid "Failed to parse '%s' as path.\n"
+msgstr "'%s' ni yoʻl sifatida tahlil qilib boʻlmadi.\n"
+
+#: tools/gtk-path-tool-utils.c:109
+#, c-format
+msgid "Failed to parse '%s' as %s."
+msgstr "'%s' ni %s sifatida tahlil qilib boʻlmadi."
+
+#: tools/gtk-path-tool-utils.c:111
+msgid "Possible values: "
+msgstr "Mumkin qiymatlar: "
+
+#: tools/gtk-path-tool-utils.c:135
+#, c-format
+msgid "Could not parse '%s' as color"
+msgstr "'%s' ni rang sifatida tahlil qilib boʻlmadi"
+
+#: tools/gtk-path-tool-utils.c:163
+#, c-format
+msgid "Failed to parse '%s' as number"
+msgstr "'%s' ni son sifatida tahlil qilib boʻlmadi"
+
+#: tools/gtk-rendernode-tool.c:35
+#, c-format
+msgid ""
+"Usage:\n"
+"  gtk4-rendernode-tool [COMMAND] [OPTION…] FILE\n"
+"\n"
+"Perform various tasks on GTK render nodes.\n"
+"\n"
+"Commands:\n"
+"  benchmark    Benchmark rendering of a node\n"
+"  compare      Compare nodes or images\n"
+"  convert      Convert into nodes\n"
+"  extract      Extract data urls\n"
+"  info         Provide information about the node\n"
+"  show         Show the node\n"
+"  render       Take a screenshot of the node\n"
+"\n"
+msgstr ""
+"Foydalanish:\n"
+"  gtk4-rendernode-tool [COMMAND] [OPTION…] FILE\n"
+"\n"
+"GTK render tugunlarida turli vazifalarni bajaradi.\n"
+"\n"
+"Buyruqlar:\n"
+"  benchmark    Tugun renderlashini oʻlchash\n"
+"  compare      Tugunlar yoki rasmlarni solishtirish\n"
+"  convert      Tugunlarga oʻtkazish\n"
+"  extract      data url larni ajratib olish\n"
+"  info         Tugun haqida maʼlumot berish\n"
+"  show         Tugunni koʻrsatish\n"
+"  render       Tugunning skrinshotini olish\n"
+"\n"
+
+#: tools/gtk-rendernode-tool-benchmark.c:96
+msgid "Add renderer to benchmark"
+msgstr "Oʻlchash uchun renderer qoʻshish"
+
+#: tools/gtk-rendernode-tool-benchmark.c:96
+#: tools/gtk-rendernode-tool-compare.c:65
+#: tools/gtk-rendernode-tool-render.c:270
+msgid "RENDERER"
+msgstr "RENDERER"
+
+#: tools/gtk-rendernode-tool-benchmark.c:97
+msgid "Number of runs with each renderer"
+msgstr "Har bir renderer bilan ishga tushirishlar soni"
+
+#: tools/gtk-rendernode-tool-benchmark.c:97
+msgid "RUNS"
+msgstr "RUNS"
+
+#: tools/gtk-rendernode-tool-benchmark.c:98
+msgid "Don’t download result/wait for GPU to finish"
+msgstr "Natijani yuklamaslik/GPU tugashini kutmaslik"
+
+#: tools/gtk-rendernode-tool-benchmark.c:116
+msgid "Benchmark rendering of a .node file."
+msgstr ".node fayli renderlashini oʻlchash."
+
+#: tools/gtk-rendernode-tool-benchmark.c:129
+#: tools/gtk-rendernode-tool-extract.c:320
+#: tools/gtk-rendernode-tool-info.c:252 tools/gtk-rendernode-tool-render.c:300
+#: tools/gtk-rendernode-tool-show.c:150
+#, c-format
+msgid "No .node file specified\n"
+msgstr ".node fayl koʻrsatilmagan\n"
+
+#: tools/gtk-rendernode-tool-benchmark.c:135
+#, c-format
+msgid "Can only benchmark a single .node file\n"
+msgstr "Faqat bitta .node faylni oʻlchash mumkin\n"
+
+#: tools/gtk-rendernode-tool-compare.c:65
+#: tools/gtk-rendernode-tool-render.c:270
+msgid "Renderer to use"
+msgstr "Ishlatiladigan renderer"
+
+#: tools/gtk-rendernode-tool-compare.c:70
+msgid "FILE1 FILE2"
+msgstr "FILE1 FILE2"
+
+#: tools/gtk-rendernode-tool-compare.c:82
+msgid "Compare .node or .png files."
+msgstr ".node yoki .png fayllarni solishtirish."
+
+#: tools/gtk-rendernode-tool-compare.c:95
+#, c-format
+msgid "Must specify two files\n"
+msgstr "Ikkita fayl koʻrsatilishi kerak\n"
+
+#: tools/gtk-rendernode-tool-compare.c:102
+#: tools/gtk-rendernode-tool-render.c:211
+#, c-format
+msgid "Failed to create renderer: %s\n"
+msgstr "Renderer yaratib boʻlmadi: %s\n"
+
+#: tools/gtk-rendernode-tool-compare.c:111
+#, c-format
+msgid "Failed to load %s: %s\n"
+msgstr "%s ni yuklab boʻlmadi: %s\n"
+
+#: tools/gtk-rendernode-tool-convert.c:92
+msgid "Recolor the node"
+msgstr "Tugunni qayta ranglash"
+
+#: tools/gtk-rendernode-tool-convert.c:94
+msgid "Success color"
+msgstr "Muvaffaqiyat rangi"
+
+#: tools/gtk-rendernode-tool-convert.c:95
+msgid "Warning color"
+msgstr "Ogohlantirish rangi"
+
+#: tools/gtk-rendernode-tool-convert.c:96
+msgid "Error color"
+msgstr "Xato rangi"
+
+#: tools/gtk-rendernode-tool-convert.c:97
+msgid "SIZE"
+msgstr "SIZE"
+
+#: tools/gtk-rendernode-tool-convert.c:107
+msgid "Convert from symbolic svg to node."
+msgstr "Simvolik svg dan tugunga oʻtkazish."
+
+#: tools/gtk-rendernode-tool-convert.c:177
+#, c-format
+msgid "No .svg file specified\n"
+msgstr ".svg fayl koʻrsatilmagan\n"
+
+#: tools/gtk-rendernode-tool-convert.c:183
+#, c-format
+msgid "Can only accept a single .svg file\n"
+msgstr "Faqat bitta .svg faylni qabul qilish mumkin\n"
+
+#: tools/gtk-rendernode-tool-extract.c:73
+#: tools/gtk-rendernode-tool-extract.c:149
+#, c-format
+msgid "Failed to write %s\n"
+msgstr "%s ga yozib boʻlmadi\n"
+
+#: tools/gtk-rendernode-tool-extract.c:296
+msgid "Directory to use"
+msgstr "Ishlatiladigan katalog"
+
+#: tools/gtk-rendernode-tool-extract.c:296
+msgid "DIRECTORY"
+msgstr "DIRECTORY"
+
+#: tools/gtk-rendernode-tool-extract.c:297
+msgid "Be verbose"
+msgstr "Batafsil chiqish"
+
+#: tools/gtk-rendernode-tool-extract.c:307
+msgid "Extract data urls from the render node."
+msgstr "Render tugunidan data url larni ajratib olish."
+
+#: tools/gtk-rendernode-tool-extract.c:326
+#: tools/gtk-rendernode-tool-info.c:258
+#, c-format
+msgid "Can only accept a single .node file\n"
+msgstr "Faqat bitta .node faylni qabul qilish mumkin\n"
+
+#: tools/gtk-rendernode-tool-info.c:197
+msgid "Number of nodes:"
+msgstr "Tugunlar soni:"
+
+#: tools/gtk-rendernode-tool-info.c:204
+msgid "Depth:"
+msgstr "Chuqurlik:"
+
+#: tools/gtk-rendernode-tool-info.c:207
+msgid "Bounds:"
+msgstr "Chegaralar:"
+
+#: tools/gtk-rendernode-tool-info.c:208
+msgid "Origin:"
+msgstr "Boshlanish nuqtasi:"
+
+#: tools/gtk-rendernode-tool-info.c:212 tools/gtk-rendernode-tool-info.c:218
+msgid "Opaque part:"
+msgstr "Shaffof boʻlmagan qism:"
+
+#: tools/gtk-rendernode-tool-info.c:239
+msgid "Provide information about the render node."
+msgstr "Render tuguni haqida maʼlumot berish."
+
+#: tools/gtk-rendernode-tool-render.c:171
+#, c-format
+msgid ""
+"File %s exists.\n"
+"If you want to overwrite, specify the filename.\n"
+msgstr ""
+"%s fayli mavjud.\n"
+"Ustidan yozmoqchi boʻlsangiz, fayl nomini koʻrsating.\n"
+
+#: tools/gtk-rendernode-tool-render.c:185
+#: tools/gtk-rendernode-tool-render.c:197
+#, c-format
+msgid "Failed to generate SVG: %s\n"
+msgstr "SVG yaratib boʻlmadi: %s\n"
+
+#: tools/gtk-rendernode-tool-render.c:271
+msgid "Keep node position unchanged"
+msgstr "Tugun joyini oʻzgartirmaslik"
+
+#: tools/gtk-rendernode-tool-render.c:287
+msgid "Render a .node file to an image."
+msgstr ".node faylni rasmga renderlash."
+
+#: tools/gtk-rendernode-tool-render.c:306
+#, c-format
+msgid "Can only render a single .node file to a single output file\n"
+msgstr "Faqat bitta .node faylni bitta chiqish fayliga renderlash mumkin\n"
+
+#: tools/gtk-rendernode-tool-show.c:120
+msgid "Put node into offload container"
+msgstr "Tugunni offload konteyneriga joylash"
+
+#: tools/gtk-rendernode-tool-show.c:137
+msgid "Show the render node."
+msgstr "Render tugunini koʻrsatish."
+
+#: tools/gtk-rendernode-tool-show.c:156
+#, c-format
+msgid "Can only preview a single .node file\n"
+msgstr "Faqat bitta .node faylni oldindan koʻrish mumkin\n"
+
+#: tools/updateiconcache.c:1578
+#, c-format
+msgid "Could not rename %s to %s: %s, removing %s then.\n"
+msgstr ""
+"%s ni %s ga qayta nomlab boʻlmadi: %s, shuning uchun %s olib tashlanmoqda.\n"
+
+#: tools/updateiconcache.c:1665
+msgid "Don’t check for the existence of index.theme"
+msgstr "index.theme mavjudligini tekshirmaslik"
+
+#: tools/updateiconcache.c:1666
+msgid "Don’t include image data in the cache"
+msgstr "Keshga rasm maʼlumotlarini kiritmaslik"
+
+#: tools/updateiconcache.c:1667
+msgid "Include image data in the cache"
+msgstr "Keshga rasm maʼlumotlarini kiritish"
+
+#: tools/updateiconcache.c:1668
+msgid "Output a C header file"
+msgstr "C sarlavha faylini chiqarish"
+
+#: tools/updateiconcache.c:1755
+#, c-format
+msgid "No theme index file.\n"
+msgstr "Mavzu indeks fayli yoʻq.\n"
+
+#: tools/updateiconcache.c:1759
+#, c-format
+msgid ""
+"No theme index file in “%s”.\n"
+"If you really want to create an icon cache here, use --ignore-theme-index.\n"
+msgstr ""
+"“%s” da mavzu indeks fayli yoʻq.\n"
+"Bu yerda haqiqatan ham belgilar keshini yaratmoqchi boʻlsangiz, --ignore-theme-index dan foydalaning.\n"
+
+#, fuzzy, c-format
+msgid "Error parsing option --gdk-debug"
+msgstr "Bosib chiqarish xatosi"
+
+msgid "CLASS"
+msgstr "SINF"
+
+msgid "NAME"
+msgstr "NOMI"
+
+msgid "X display to use"
+msgstr "Foydalaniladigan X-displeyi"
+
+msgid "DISPLAY"
+msgstr "DISPLEY"
+
+msgid "FLAGS"
+msgstr "BAYROQLAR"
+
+#, c-format
+msgid "Opening %s"
+msgstr "%s ochilmoqda"
+
+#, fuzzy
+msgctxt "Action name"
+msgid "Edit"
+msgstr "_Tahrirlash"
+
+#, fuzzy
+msgctxt "Action description"
+msgid "Presses the combobox"
+msgstr "Tovushni pasaytiradi"
+
+msgctxt "Stock label"
+msgid "_About"
+msgstr "Dastur _haqida"
+
+msgctxt "Stock label"
+msgid "_Add"
+msgstr "Qoʻ_shish"
+
+msgctxt "Stock label"
+msgid "_Bold"
+msgstr "_Qalin"
+
+#, fuzzy
+msgctxt "Stock label"
+msgid "_CD-ROM"
+msgstr "_Kompakt-disk"
+
+msgctxt "Stock label"
+msgid "_Close"
+msgstr "_Yopish"
+
+msgctxt "Stock label"
+msgid "_Copy"
+msgstr "_Nusxa olish"
+
+msgctxt "Stock label"
+msgid "Cu_t"
+msgstr "Ke_sish"
+
+msgctxt "Stock label"
+msgid "_Delete"
+msgstr "_Olib tashlash"
+
+msgctxt "Stock label"
+msgid "Error"
+msgstr "Xatolik"
+
+msgctxt "Stock label"
+msgid "Information"
+msgstr "Maʼlumot"
+
+msgctxt "Stock label"
+msgid "Question"
+msgstr "Savol"
+
+msgctxt "Stock label"
+msgid "Warning"
+msgstr "Ogohlantirish"
+
+msgctxt "Stock label"
+msgid "_Execute"
+msgstr "_Bajarish"
+
+#, fuzzy
+msgctxt "Stock label"
+msgid "_File"
+msgstr "_Fayllar"
+
+msgctxt "Stock label"
+msgid "_Find"
+msgstr "_Qidirish"
+
+msgctxt "Stock label"
+msgid "Find and _Replace"
+msgstr "Qidirish va _almashtirish"
+
+msgctxt "Stock label"
+msgid "_Floppy"
+msgstr "_Disket"
+
+msgctxt "Stock label"
+msgid "_Fullscreen"
+msgstr "_Butun ekranga"
+
+#, fuzzy
+msgctxt "Stock label, navigation"
+msgid "_Bottom"
+msgstr "_Oxiriga"
+
+#, fuzzy
+msgctxt "Stock label, navigation"
+msgid "_First"
+msgstr "_Boshiga"
+
+#, fuzzy
+msgctxt "Stock label, navigation"
+msgid "_Last"
+msgstr "O_xiriga"
+
+#, fuzzy
+msgctxt "Stock label, navigation"
+msgid "_Top"
+msgstr "_Yuqoriga"
+
+#, fuzzy
+msgctxt "Stock label, navigation"
+msgid "_Back"
+msgstr "O_rqaga"
+
+#, fuzzy
+msgctxt "Stock label, navigation"
+msgid "_Down"
+msgstr "_Pastga"
+
+#, fuzzy
+msgctxt "Stock label, navigation"
+msgid "_Forward"
+msgstr "_Oldinga"
+
+#, fuzzy
+msgctxt "Stock label, navigation"
+msgid "_Up"
+msgstr "_Yuqoriga"
+
+#, fuzzy
+msgctxt "Stock label"
+msgid "_Hard Disk"
+msgstr "_Qattiq disk"
+
+msgctxt "Stock label"
+msgid "_Help"
+msgstr "_Yordam"
+
+msgctxt "Stock label"
+msgid "_Home"
+msgstr "_Uy"
+
+msgctxt "Stock label"
+msgid "Increase Indent"
+msgstr "Chekinishni koʻpaytirish"
+
+msgctxt "Stock label"
+msgid "_Italic"
+msgstr "_Qiya"
+
+msgctxt "Stock label"
+msgid "_Center"
+msgstr "_Markazda"
+
+msgctxt "Stock label"
+msgid "_Fill"
+msgstr "_Kengligi boʻyicha"
+
+msgctxt "Stock label"
+msgid "_Left"
+msgstr "_Chap tomonga"
+
+msgctxt "Stock label"
+msgid "_Right"
+msgstr "_Oʻng tomonga"
+
+msgctxt "Stock label"
+msgid "_Leave Fullscreen"
+msgstr "Butun ekrandan _chiqish"
+
+#, fuzzy
+msgctxt "Stock label, media"
+msgid "_Forward"
+msgstr "_Oldinga"
+
+#, fuzzy
+msgctxt "Stock label, media"
+msgid "_Next"
+msgstr "_Keyingi"
+
+#, fuzzy
+msgctxt "Stock label, media"
+msgid "P_ause"
+msgstr "_Vaqtincha toʻxtatish"
+
+#, fuzzy
+msgctxt "Stock label, media"
+msgid "_Stop"
+msgstr "_Toʻxtatish"
+
+msgctxt "Stock label"
+msgid "_Network"
+msgstr "_Tarmoq"
+
+msgctxt "Stock label"
+msgid "_New"
+msgstr "_Yangi"
+
+msgctxt "Stock label"
+msgid "_Open"
+msgstr "_Ochish"
+
+msgctxt "Stock label"
+msgid "_Paste"
+msgstr "_Qoʻyish"
+
+msgctxt "Stock label"
+msgid "_Print"
+msgstr "_Bosib chiqarish"
+
+msgctxt "Stock label"
+msgid "_Properties"
+msgstr "_Xossalari"
+
+msgctxt "Stock label"
+msgid "_Quit"
+msgstr "_Chiqish"
+
+msgctxt "Stock label"
+msgid "_Refresh"
+msgstr "_Yangilash"
+
+msgctxt "Stock label"
+msgid "_Remove"
+msgstr "_Olib tashlash"
+
+msgctxt "Stock label"
+msgid "_Revert"
+msgstr "_Tiklash"
+
+msgctxt "Stock label"
+msgid "_Save"
+msgstr "_Saqlash"
+
+#, fuzzy
+msgctxt "Stock label"
+msgid "Save _As"
+msgstr "_Saqlash"
+
+msgctxt "Stock label"
+msgid "Select _All"
+msgstr "_Hammasini tanlash"
+
+msgctxt "Stock label"
+msgid "_Ascending"
+msgstr "K_oʻpayishi boʻyicha"
+
+msgctxt "Stock label"
+msgid "_Descending"
+msgstr "_Kamayishi boʻyicha"
+
+msgctxt "Stock label"
+msgid "_Spell Check"
+msgstr "_Imloni tekshirish"
+
+msgctxt "Stock label"
+msgid "_Stop"
+msgstr "_Toʻxtatish"
+
+msgctxt "Stock label"
+msgid "_Strikethrough"
+msgstr "_Ustidan chizish"
+
+msgctxt "Stock label"
+msgid "_Underline"
+msgstr "_Tagi chizilgan"
+
+msgctxt "Stock label"
+msgid "Decrease Indent"
+msgstr "Chekinishni qisqartirish"
+
+msgctxt "Stock label"
+msgid "_Normal Size"
+msgstr "_Tabiiy oʻlcham"
+
+msgctxt "Stock label"
+msgid "Zoom _In"
+msgstr "_Yaqinlashtirish"
+
+msgctxt "Stock label"
+msgid "Zoom _Out"
+msgstr "_Uzoqlashtirish"
+
+msgid "Position on the color wheel."
+msgstr "Rang doirasidagi oʻrni."
+
+#, fuzzy
+msgid "S_aturation:"
+msgstr "_Toʻyintirish:"
+
+msgid "_Value:"
+msgstr "_Qiymat:"
+
+msgid "Brightness of the color."
+msgstr "Rang yorqinligi."
+
+msgid "_Red:"
+msgstr "_Qizil:"
+
+msgid "_Green:"
+msgstr "_Yashil:"
+
+msgid "_Blue:"
+msgstr "_Moviy:"
+
+msgid "Op_acity:"
+msgstr "_Xiralik:"
+
+msgid "Transparency of the color."
+msgstr "Rang shaffofligi."
+
+msgid "_Palette:"
+msgstr "_Palitra:"
+
+msgid "Color Wheel"
+msgstr "Rang doirasi"
+
+msgid "The color you’ve chosen."
+msgstr "Siz tanlagan rang."
+
+#, fuzzy
+msgid "_Help"
+msgstr "_Yordam"
+
+msgid "Color Selection"
+msgstr "Rang tanlash"
+
+msgid "abcdefghijk ABCDEFGHIJK"
+msgstr "abvgde ABVGDE abce ABDE"
+
+msgid "_Family:"
+msgstr "_Oila:"
+
+msgid "_Style:"
+msgstr "_Uslub:"
+
+msgid "Si_ze:"
+msgstr "_Oʻlchami:"
+
+msgid "_Preview:"
+msgstr "_Oldindan koʻrish:"
+
+msgid "Font Selection"
+msgstr "Shrift tanlash"
+
+#, fuzzy, c-format
+msgctxt "Number format"
+msgid "%d"
+msgstr "%d"
+
+msgctxt "Stock label"
+msgid "_Apply"
+msgstr "_Qoʻllash"
+
+msgctxt "Stock label"
+msgid "_Cancel"
+msgstr "_Bekor qilish"
+
+msgctxt "Stock label"
+msgid "C_onnect"
+msgstr "Ula_nish"
+
+#, fuzzy
+msgctxt "Stock label"
+msgid "_Convert"
+msgstr "_Markazda"
+
+#, fuzzy
+msgctxt "Stock label"
+msgid "_Discard"
+msgstr "Oʻchirilgan"
+
+msgctxt "Stock label"
+msgid "_Disconnect"
+msgstr "_Uzish"
+
+msgctxt "Stock label"
+msgid "_Index"
+msgstr "_Indeks"
+
+msgctxt "Stock label"
+msgid "_Information"
+msgstr "_Maʼlumot"
+
+msgctxt "Stock label"
+msgid "_No"
+msgstr "_Yoʻq"
+
+msgctxt "Stock label"
+msgid "_OK"
+msgstr "_OK"
+
+msgctxt "Stock label"
+msgid "Landscape"
+msgstr "Eniga"
+
+msgctxt "Stock label"
+msgid "Portrait"
+msgstr "Uzunasiga"
+
+msgctxt "Stock label"
+msgid "Reverse landscape"
+msgstr "Teskari eniga"
+
+msgctxt "Stock label"
+msgid "Reverse portrait"
+msgstr "Teskari uzunasiga"
+
+msgctxt "Stock label"
+msgid "Page Set_up"
+msgstr "Sahifa _moslamalari"
+
+msgctxt "Stock label"
+msgid "_Preferences"
+msgstr "_Parametrlar"
+
+msgctxt "Stock label"
+msgid "_Color"
+msgstr "_Rang"
+
+msgctxt "Stock label"
+msgid "_Font"
+msgstr "_Shrift"
+
+#, fuzzy
+msgctxt "Stock label"
+msgid "_Undelete"
+msgstr "_Olib tashlash"
+
+msgctxt "Stock label"
+msgid "_Yes"
+msgstr "_Ha"
+
+msgid "_License"
+msgstr "_Litsenziya"
+
+#, fuzzy
+msgid "Other application…"
+msgstr "Dastur"
+
+#, fuzzy
+msgid "Forget association"
+msgstr "Maxfiy soʻzni _darhol unutish"
+
+#, fuzzy
+msgid "Default Application"
+msgstr "Dastur"
+
+msgctxt "year measurement template"
+msgid "2000"
+msgstr "2000"
+
+#, fuzzy
+msgid "Color Plane"
+msgstr "Rang _nomi:"
+
+msgctxt "Color channel"
+msgid "Alpha"
+msgstr "Shaffoflik"
+
+#, fuzzy
+msgid "C_ustomize"
+msgstr "Boshqa %sx%s"
+
+#, fuzzy
+msgid "Select all"
+msgstr "_Hammasini tanlash"
+
+msgid "Show _Size Column"
+msgstr "_Hajm ustunini koʻrsatish"
+
+#, fuzzy
+msgid "Show T_ype Column"
+msgstr "_Hajm ustunini koʻrsatish"
+
+#, fuzzy
+msgid "Enter location"
+msgstr "Shrift tanlash"
+
+msgid "Cannot change to folder because it is not local"
+msgstr "Jild lokal boʻlmaganligi sababli, unga oʻtib boʻlmadi"
+
+msgid "File System"
+msgstr "Fayl tizimi"
+
+#, fuzzy
+msgid "Application menu"
+msgstr "Dastur"
+
+#, fuzzy, c-format
+msgid "Icon '%s' not present in theme %s"
+msgstr "Mavzuda '%s' nishonchasi yoʻq"
+
+msgid "Failed to load icon"
+msgstr "Nishonchani yuklab boʻlmadi"
+
+#, fuzzy
+msgctxt "input method menu"
+msgid "Simple"
+msgstr "Oddiy"
+
+#, fuzzy
+msgctxt "input method menu"
+msgid "None"
+msgstr "Yoʻq"
+
+msgid "Load additional GTK+ modules"
+msgstr "Qoʻshimcha GTK+ modullarini yuklash"
+
+msgid "MODULES"
+msgstr "MODULLAR"
+
+#, c-format
+msgid "Cannot open display: %s"
+msgstr "Displeyni ochib boʻlmadi: %s"
+
+msgid "GTK+ Options"
+msgstr "GTK+ parametrlari"
+
+msgid "Show GTK+ Options"
+msgstr "GTK+ parametrlarini koʻrsatish"
+
+msgid "default:LTR"
+msgstr "default:LTR"
+
+msgid "Connect to Server"
+msgstr "Serverga ulanish"
+
+#, fuzzy
+msgid "Rename…"
+msgstr "_Nomini oʻzgartirish"
+
+msgid "Untitled filter"
+msgstr "Nomsiz filtr"
+
+msgid "_Remove From List"
+msgstr "Roʻyxatdan _olib tashlash"
+
+msgid "Show _Private Resources"
+msgstr "_Shaxsiy manbalarni koʻrsatish"
+
+msgid "No items found"
+msgstr "Hech qanday element topilmadi"
+
+#, c-format
+msgid "Open '%s'"
+msgstr "'%s' ni ochish"
+
+msgid "Unknown item"
+msgstr "Nomaʼlum element"
+
+#, c-format
+msgctxt "recent menu label"
+msgid "_%d. %s"
+msgstr "_%d. %s"
+
+#, c-format
+msgctxt "recent menu label"
+msgid "%d. %s"
+msgstr "%d. %s"
+
+msgid "Adjusts the volume"
+msgstr "Tovushni moslaydi"
+
+msgid "Move"
+msgstr "Siljish"
+
+msgid "Resize"
+msgstr "Hajmini oʻzgartirish"
+
+#, fuzzy
+msgctxt "GL version"
+msgid "None"
+msgstr "Yoʻq"
+
+#, fuzzy
+msgctxt "GL vendor"
+msgid "None"
+msgstr "Yoʻq"
+
+#, fuzzy
+msgid "Allocation"
+msgstr "Manzili"
+
+#, fuzzy
+msgctxt "type name"
+msgid "Unknown"
+msgstr "Nomaʼlum"
+
+#, fuzzy
+msgctxt "property name"
+msgid "None"
+msgstr "Yoʻq"
+
+#, fuzzy
+msgid "inverted"
+msgstr "_Markazda"
+
+#, fuzzy
+msgid "Setting:"
+msgstr "%s ishga tushirilmoqda"
+
+#, fuzzy
+msgid "Selector"
+msgstr "_Tanlash: "
+
+#, fuzzy
+msgid "Yes"
+msgstr "_Ha"
+
+#, fuzzy
+msgid "Connected"
+msgstr "Ula_nish"
+
+#, fuzzy
+msgid "Right-to-Left"
+msgstr "Oʻngdan chapga"
+
+#, fuzzy
+msgid "Window scaling"
+msgstr "Oyna"
+
+msgid "Similar"
+msgstr "Oʻxshash"
+
+#, fuzzy
+msgid "Show Widget Resizes"
+msgstr "_Yashirilgan fayllarni koʻrsatish"
+
+msgid "Disabled"
+msgstr "Oʻchirilgan"
+
+#, fuzzy
+msgid "Clear log"
+msgstr "_Tozalash"
+
+#, fuzzy
+msgid "CSS Selector"
+msgstr "Rang tanlash"
+
+#, fuzzy
+msgctxt "Script"
+msgid "Lao"
+msgstr "Past"
+
+#, fuzzy
+msgctxt "Script"
+msgid "Old Italic"
+msgstr "_Qiya"
+
+#, fuzzy
+msgctxt "Script"
+msgid "Tamil"
+msgstr "_Oila:"
+
+#, fuzzy
+msgctxt "Script"
+msgid "Unknown"
+msgstr "Nomaʼlum"
+
+#, fuzzy
+msgctxt "Script"
+msgid "Modi"
+msgstr "Oʻzgartirilgan"
+
+#, fuzzy
+msgctxt "Script"
+msgid "Multani"
+msgstr "Multi_key"
+
+#, fuzzy
+msgctxt "Script"
+msgid "Signwriting"
+msgstr "Bosib chiqarilmoqda"
+
+#, fuzzy
+msgctxt "Script"
+msgid "Marchen"
+msgstr "Qidirish"
+
+msgid "Places"
+msgstr "Joylar"
+
+#, fuzzy
+msgid "Location Layer"
+msgstr "Manzili"
+
+#, fuzzy
+msgid "Search Layer"
+msgstr "Qidirish"
+
+#, fuzzy
+msgid "Font Family"
+msgstr "_Oila:"
+
+msgid "Printer"
+msgstr "Printer"
+
+msgid "Select which type of documents are shown"
+msgstr "Koʻrsatiladigan hujjat turlarini tanlang"
+
+msgid "Increases the volume"
+msgstr "Tovushni baland qiladi"
+
+msgid "Decreases the volume"
+msgstr "Tovushni pasaytiradi"
+
+#, fuzzy
+msgctxt "input method menu"
+msgid "Amharic (EZ+)"
+msgstr "Amxarcha (EZ+)"
+
+#, fuzzy
+msgctxt "input method menu"
+msgid "Cedilla"
+msgstr "Sedilla"
+
+#, fuzzy
+msgctxt "input method menu"
+msgid "Inuktitut (Transliterated)"
+msgstr "Inuktitut (transliteratsiya)"
+
+#, fuzzy
+msgctxt "input method menu"
+msgid "IPA"
+msgstr "IPA"
+
+#, fuzzy
+msgctxt "input method menu"
+msgid "Multipress"
+msgstr "Multi_key"
+
+#, fuzzy
+msgctxt "input method menu"
+msgid "Thai-Lao"
+msgstr "Tay-Laos"
+
+#, fuzzy
+msgctxt "input method menu"
+msgid "Tigrigna-Eritrean (EZ+)"
+msgstr "Tigrinya-Eritreya (EZ+)"
+
+#, fuzzy
+msgctxt "input method menu"
+msgid "Tigrigna-Ethiopian (EZ+)"
+msgstr "Tigrinya-Efiopiya (EZ+)"
+
+#, fuzzy
+msgctxt "input method menu"
+msgid "X Input Method"
+msgstr "X kiritish usuli"
+
+msgid "Print to LPR"
+msgstr "LPRʼda bosib chiqarish"
+
+msgid "Pages Per Sheet"
+msgstr "Bitta varaqdagi sahifalar soni"
+
+msgid "Command Line"
+msgstr "Buyruqlar satri"
+
+#, fuzzy
+msgid "printer offline"
+msgstr "Printer topilmadi"
+
+#, fuzzy
+msgid "ready to print"
+msgstr "Bosib chiqarishga tayyorlanmoqda"
+
+#, fuzzy
+msgid "paused"
+msgstr "Vaq.toʻxtatildi"
+
+#, c-format
+msgid "test-output.%s"
+msgstr "test-bosib chiqarish.%s"
+
+msgid "Print to Test Printer"
+msgstr "Printerni sinash uchun bosib chiqarish"
+
+msgid "SCREEN"
+msgstr "EKRAN"
+
+msgid "Size of the palette in 8 bit mode"
+msgstr "Palitraning 8 bitli usuldagi hajmi"
+
+msgid "The license of the program"
+msgstr "Dastur litsenziyasi"
+
+#, c-format
+msgctxt "progress bar label"
+msgid "%d %%"
+msgstr "%d %%"
+
+msgid "Received invalid color data\n"
+msgstr "Rang haqidagi maʼlumot xato\n"
+
+#, fuzzy
+msgid "Num Lock is on"
+msgstr "Num_Lock"
+
+msgid "Could not remove bookmark"
+msgstr "Xatchoʻpni olib tashlab boʻlmadi"
+
+#, c-format
+msgid "Add the folder '%s' to the bookmarks"
+msgstr "'%s' jildini xatchoʻplarga qoʻshish"
+
+#, c-format
+msgid "Add the current folder to the bookmarks"
+msgstr "Joriy jildni xatchoʻplarga qoʻshish"
+
+#, c-format
+msgid "Add the selected folders to the bookmarks"
+msgstr "Tanlangan jildlarni xatchoʻplarga qoʻshish"
+
+#, c-format
+msgid "Remove the bookmark '%s'"
+msgstr "'%s' xatchoʻpini olib tashlash"
+
+msgid "Remove the selected bookmark"
+msgstr "Tanlangan xatchoʻpni olib tashlash"
+
+msgid "Rename..."
+msgstr "Nomini oʻzgartirish..."
+
+msgid "_Places"
+msgstr "_Joylar"
+
+msgid "Add the selected folder to the Bookmarks"
+msgstr "Tanlangan jildni xatchoʻplarga qoʻshish"
+
+msgid "Type a file name"
+msgstr "Fayl nomini kiriting"
+
+msgid "Save in _folder:"
+msgstr "J_ild ichida saqlash:"
+
+msgid "Create in _folder:"
+msgstr "J_ild ichida yaratish:"
+
+#, c-format
+msgid "Shortcut %s does not exist"
+msgstr "%s tugmalar birikmasi mavjud emas"
+
+msgid "Could not start the search process"
+msgstr "Qidirish jarayonini boshlab boʻlmadi"
+
+#, fuzzy
+msgid "Search:"
+msgstr "Qidirish"
+
+#, c-format
+msgid "Could not mount %s"
+msgstr "%s ulanmadi"
+
+msgid "Invalid path"
+msgstr "Notoʻgʻri yoʻl"
+
+#, fuzzy
+msgid "Path does not exist"
+msgstr "%s tugmalar birikmasi mavjud emas"
+
+msgid "_Save in folder:"
+msgstr "Quyidagi jildda _saqlash:"
+
+msgid "Error launching preview"
+msgstr "Oldindan koʻrishni ishga tushirish xatosi"
+
+#, c-format
+msgctxt "volume percentage"
+msgid "%d %%"
+msgstr "%d %%"
+
+msgctxt "paper size"
+msgid "A0x2"
+msgstr "A0x2"
+
+msgctxt "paper size"
+msgid "A0x3"
+msgstr "A0x3"
+
+msgctxt "paper size"
+msgid "A1x3"
+msgstr "A1x3"
+
+msgctxt "paper size"
+msgid "A1x4"
+msgstr "A1x4"
+
+msgctxt "paper size"
+msgid "A2x3"
+msgstr "A2x3"
+
+msgctxt "paper size"
+msgid "A2x4"
+msgstr "A2x4"
+
+msgctxt "paper size"
+msgid "A2x5"
+msgstr "A2x5"
+
+msgctxt "paper size"
+msgid "A3x3"
+msgstr "A3x3"
+
+msgctxt "paper size"
+msgid "A3x4"
+msgstr "A3x4"
+
+msgctxt "paper size"
+msgid "A3x5"
+msgstr "A3x5"
+
+msgctxt "paper size"
+msgid "A3x6"
+msgstr "A3x6"
+
+msgctxt "paper size"
+msgid "A3x7"
+msgstr "A3x7"
+
+msgctxt "paper size"
+msgid "A4x3"
+msgstr "A4x3"
+
+msgctxt "paper size"
+msgid "A4x4"
+msgstr "A4x4"
+
+msgctxt "paper size"
+msgid "A4x5"
+msgstr "A4x5"
+
+msgctxt "paper size"
+msgid "A4x6"
+msgstr "A4x6"
+
+msgctxt "paper size"
+msgid "A4x7"
+msgstr "A4x7"
+
+msgctxt "paper size"
+msgid "A4x8"
+msgstr "A4x8"
+
+msgctxt "paper size"
+msgid "A4x9"
+msgstr "A4x9"
+
+msgctxt "paper size"
+msgid "10x11"
+msgstr "10x11"
+
+msgctxt "paper size"
+msgid "10x13"
+msgstr "10x13"
+
+msgctxt "paper size"
+msgid "10x14"
+msgstr "10x14"
+
+msgctxt "paper size"
+msgid "10x15"
+msgstr "10x15"
+
+msgctxt "paper size"
+msgid "11x12"
+msgstr "11x12"
+
+msgctxt "paper size"
+msgid "11x15"
+msgstr "11x15"
+
+msgctxt "paper size"
+msgid "12x19"
+msgstr "12x19"
+
+msgctxt "paper size"
+msgid "5x7"
+msgstr "5x7"
+
+#, c-format
+msgid "Could not get information for file '%s': %s"
+msgstr "'%s' fayli uchun maʼlumot toʻplab boʻlmadi: %s"
+
+#, c-format
+msgid ""
+"Failed to load image '%s': reason not known, probably a corrupt image file"
+msgstr ""
+"'%s' rasmini yuklab boʻlmadi: sababi nomaʼlum, balki fayl buzuq boʻlishi "
+"mumkin"
+
+msgid "Image file '%s' contains no data"
+msgstr "'%s' rasm fayli hech qanday maʼlumotga ega emas"
+
+msgid ""
+"Failed to load animation '%s': reason not known, probably a corrupt "
+"animation file"
+msgstr ""
+"'%s' : animatsiyasini yuklab boʻlmadi: sababi nomaʼlum, balki fayl buzuq "
+"boʻlishi mumkin"
+
+msgid "Unable to load image-loading module: %s: %s"
+msgstr "Rasm yuklash modulini yuklab boʻlmadi: %s: %s"
+
+msgid "Couldn't recognize the image file format for file '%s'"
+msgstr "'%s' faylidagi rasm formatini aniqlab boʻlmadi"
+
+msgid "Failed to open temporary file"
+msgstr "Vaqtinchalik faylni ochib boʻlmadi"
+
+msgid "Failed to open '%s' for writing: %s"
+msgstr "'%s' faylini yozish uchun ochib boʻlmadi: %s"
+
+msgid "Insufficient memory to save image into a buffer"
+msgstr "Rasmni buferga saqlash uchun xotira yetishmaydi"
+
+msgid "Image header corrupt"
+msgstr "Rasm saravhasi buzuq"
+
+msgid "Image format unknown"
+msgstr "Rasm formati nomaʼlum"
+
+msgid "Image pixel data corrupt"
+msgstr "Rasmning piksel maʼlumotlari xato"
+
+msgid "The ANI image format"
+msgstr "ANI rasm formati"
+
+#, fuzzy
+msgid "Failed to read QTIF header"
+msgstr "Sarlavha yozishda xatolik yuz berdi\n"
+
+#, fuzzy
+msgid "Failed to find an image data atom."
+msgstr "'%s' rasmi yuklanmadi: %s"
+
+#, fuzzy
+msgid "The QTIF image format"
+msgstr "ANI rasm formati"
+
+msgid "The XPM image format"
+msgstr "XPM rasm formati"
+
+msgid "The EMF image format"
+msgstr "EMF rasm formati"
+
+msgid "Could not create stream: %s"
+msgstr "Quyidagi oqimni yaratib boʻlmadi: %s"
+
+msgid "Could not read from stream: %s"
+msgstr "Quyidagi oqimdan oʻqib boʻlmadi: %s"
+
+msgid "Couldn't save"
+msgstr "Saqlab boʻlmadi"
+
+msgid "The WMF image format"
+msgstr "WMF rasm formati"
+
+msgid "Error printing"
+msgstr "Bosib chiqarish xatosi"
+
+msgid "Printer '%s' may not be connected."
+msgstr "'%s' printer ulanmagan boʻlishi mumkin."
+
+msgid "Folders"
+msgstr "Jildlar"
+
+msgid "Fol_ders"
+msgstr "Ji_ldlar"
+
+msgid "Folder unreadable: %s"
+msgstr "Jildni oʻqib boʻlmaydi: %s"
+
+msgid "_New Folder"
+msgstr "_Yangi jild"
+
+msgid "De_lete File"
+msgstr "Faylni _olib tashlash"
+
+msgid "_Rename File"
+msgstr "Faylning no_mini oʻzgartirish"
+
+msgid "New Folder"
+msgstr "Yangi jild"
+
+msgid "Really delete file \"%s\"?"
+msgstr "\"%s\" fayli rostdan ham olib tashlansinmi?"
+
+msgid "Delete File"
+msgstr "Faylni olib tashlash"
+
+msgid "Rename File"
+msgstr "Faylning nomini oʻzgartirish"
+
+msgid "Rename file \"%s\" to:"
+msgstr "\"%s\" faylini nomini quyidagiga oʻzgartirish:"
+
+msgid "Invalid UTF-8"
+msgstr "Xato UTF-8"
+
+msgid "Name too long"
+msgstr "Nom juda uzun"
+
+msgid "Gamma"
+msgstr "Gamma"
+
+msgid "_Gamma value"
+msgstr "_Gamma qiymati"
+
+msgid "Axes"
+msgstr "Oʻqlar"
+
+msgid "Keys"
+msgstr "Tugmalar"
+
+msgid "_X:"
+msgstr "_X:"
+
+msgid "_Y:"
+msgstr "_Y:"
+
+msgid "_Wheel:"
+msgstr "_Gʻildirak:"
+
+msgid "(disabled)"
+msgstr "(oʻchirilgan)"
+
+msgid "(unknown)"
+msgstr "(nomaʼlum)"
+
+msgid "Cl_ear"
+msgstr "_Tozalash"
+
+msgid "--- No Tip ---"
+msgstr "--- Maslahat yoʻq ---"
+
+msgid "(Empty)"
+msgstr "(Boʻsh)"
+
+#, fuzzy
+msgid "<b>_Search:</b>"
+msgstr "_Qidirish:"
+
+#, fuzzy
+msgid "<b>Recently Used</b>"
+msgstr "Yaqinda ishlatilganlar"
+
+msgid "directfb arg"
+msgstr "`directfb arg"
+
+msgid "sdl|system"
+msgstr "tizim"
+
+msgid "You have the Caps Lock key on"
+msgstr "Caps Lock tugmasi bosilgan"

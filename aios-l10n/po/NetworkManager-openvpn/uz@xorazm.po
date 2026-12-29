@@ -1,0 +1,1642 @@
+# Khorezmian (Oghuz, AIOS draft standard) translation for NetworkManager-openvpn, made for AIOS.
+# This file is distributed under the same license as the NetworkManager-openvpn package.
+# Draft: machine-assisted by Claude, needs review by native speakers; follows the AIOS Khorezmian standard approved by Hidaayah for v1.
+msgid ""
+msgstr ""
+"Project-Id-Version: network-manager-openvpn master\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/NetworkManager-openvpn/issues\n"
+"POT-Creation-Date: 2025-12-15 17:47+0000\n"
+"PO-Revision-Date: 2026-12-29 07:42+0000\n"
+"Last-Translator: AIOS translation team\n"
+"Language-Team: AIOS Xorazm tili\n"
+"Language: uz@xorazm\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: AIOS build_po.py\n"
+"X-POOTLE-MTIME: 1434125932.000000\n"
+
+#: appdata/network-manager-openvpn.metainfo.xml.in:10
+msgid "OpenVPN client"
+msgstr "OpenVPN mijozı"
+
+#: appdata/network-manager-openvpn.metainfo.xml.in:11
+msgid "Client for OpenVPN virtual private networks"
+msgstr "OpenVPN virtual xususiy tarmaqları üçün mijoz"
+
+#: appdata/network-manager-openvpn.metainfo.xml.in:23
+msgid "Support for configuring OpenVPN virtual private network connections."
+msgstr "OpenVPN virtual xususiy tarmaq ulanışların sazlaş qollavı."
+
+#: appdata/network-manager-openvpn.metainfo.xml.in:24
+msgid "OpenVPN is a popular and flexible free-software VPN solution."
+msgstr "OpenVPN — maşhur va moslaşuvçan erkin VPN yeçimi."
+
+#: appdata/network-manager-openvpn.metainfo.xml.in:32
+msgid "The advanced options dialog"
+msgstr "Kengäytirilgän sazlamala aynası"
+
+#: appdata/network-manager-openvpn.metainfo.xml.in:41
+msgid "The NetworkManager Developers"
+msgstr "NetworkManager işlab çıqaruvçıları"
+
+#: auth-dialog/main.c:186
+msgid "Authentication required"
+msgstr "Autentifikatsiya gäräk"
+
+#: auth-dialog/main.c:193 properties/nm-openvpn-dialog.ui:336
+#: properties/nm-openvpn-dialog.ui:435 properties/nm-openvpn-editor.c:2768
+msgid "Password"
+msgstr "Parol"
+
+#: auth-dialog/main.c:200
+msgid "Certificate password"
+msgstr "Sertifikat paroli"
+
+#: auth-dialog/main.c:207
+msgid "HTTP proxy password"
+msgstr "HTTP proksi paroli"
+
+#: auth-dialog/main.c:215
+msgid "Challenge response"
+msgstr "Çaqırış javabı"
+
+#: auth-dialog/main.c:255
+msgid "Authenticate VPN"
+msgstr "VPN autentifikatsiyası"
+
+#: auth-dialog/main.c:264
+msgid "Certificate pass_word:"
+msgstr "Sertifikat _paroli:"
+
+#: auth-dialog/main.c:270
+msgid "_HTTP proxy password:"
+msgstr "_HTTP proksi paroli:"
+
+#: auth-dialog/main.c:559
+#, c-format
+msgid "You need to authenticate to access the Virtual Private Network “%s”."
+msgstr ""
+"“%s” virtual xususiy tarmağıgä kiriş üçün autentifikatsiyadan ötişingiz "
+"kerak."
+
+# params[0],
+# nargs_min,
+# nargs_max
+#: properties/import-export.c:183
+#, c-format
+msgid "option %s expects between %u and %u argument"
+msgid_plural "option %s expects between %u and %u arguments"
+msgstr[0] "%s variantı %u dan %u gäçä argument kutädir"
+
+#: properties/import-export.c:188
+#, c-format
+msgid "option %s expects no arguments"
+msgstr "%s variantı argument kutmäydir"
+
+#: properties/import-export.c:190
+#, c-format
+msgid "option %s expects exactly one argument"
+msgid_plural "option %s expects exactly %u arguments"
+msgstr[0] "%s variantı aniq %u argument kutädir"
+
+# argument_name,
+# params[0]
+#: properties/import-export.c:219
+#, c-format
+msgid "argument %s of “%s” can not be empty"
+msgstr "“%2$s” nıng %1$s argumenti boş bolışı mumkin emas"
+
+#: properties/import-export.c:221
+#, c-format
+msgid "argument of “%s” can not be empty"
+msgstr "“%s” argumenti boş bolışı mumkin emas"
+
+# argument_name,
+# params[0]
+#: properties/import-export.c:237
+#, c-format
+msgid "argument %s of “%s” must be UTF-8 encoded"
+msgstr "“%2$s” nıng %1$s argumenti UTF-8 da kodlanğan bolışı kerak"
+
+#: properties/import-export.c:239
+#, c-format
+msgid "argument of “%s” must be UTF-8 encoded"
+msgstr "“%s” argumenti UTF-8 da kodlanğan bolışı kerak"
+
+# n_param,
+# params[0]
+#: properties/import-export.c:263
+#, c-format
+msgid "invalid %uth argument to “%s” where number expected"
+msgstr "“%2$s” üçün %1$u-argument notoğrı, san kutilgän edi"
+
+# n_param,
+# params[n_param],
+# params[0]
+#. we don't support these special destinations, as they currently cannot be
+#. expressed
+#. * in a connection.
+#: properties/import-export.c:304
+#, c-format
+msgid "unsupported %uth argument %s to “%s”"
+msgstr "“%3$s” üçün %1$u-argument %2$s qollanmaydır"
+
+# n_param,
+# params[0]
+#. we also don't support specifing a FQDN.
+#: properties/import-export.c:322
+#, c-format
+msgid ""
+"unsupported %uth argument to “%s” which looks like a FQDN but only IPv4 "
+"address supported"
+msgstr ""
+"“%2$s” üçün %1$u-argument qollanmaydır: u FQDN gä oxşaydır, lekin tek IPv4 "
+"manzil qollanadır"
+
+# n_param,
+# params[0]
+#: properties/import-export.c:329
+#, c-format
+msgid "invalid %uth argument to “%s” where IPv4 address expected"
+msgstr "“%2$s” üçün %1$u-argument notoğrı, IPv4 manzil kutilgän edi"
+
+# n_param,
+# params[0]
+#: properties/import-export.c:354
+#, c-format
+msgid "invalid %uth key-direction argument to “%s”"
+msgstr "“%2$s” üçün %1$u-key-direction argumenti notoğrı"
+
+# n_param,
+# params[0]
+#: properties/import-export.c:368
+#, c-format
+msgid "invalid %uth argument to “%s”"
+msgstr "“%2$s” üçün %1$u-argument notoğrı"
+
+#: properties/import-export.c:483
+#, c-format
+msgid "unterminated %s at position %lld"
+msgstr "%2$lld-orında yapılmağan %1$s"
+
+#: properties/import-export.c:484
+msgid "double quote"
+msgstr "qoş qoştırnaq"
+
+#: properties/import-export.c:484
+msgid "single quote"
+msgstr "yaqqa qoştırnaq"
+
+#: properties/import-export.c:500
+#, c-format
+msgid "trailing escaping backslash at position %lld"
+msgstr "%lld-orında ahırgı ekranlavçı teskarı çiziq"
+
+#: properties/import-export.c:630
+msgid "unable to read HTTP proxy auth file"
+msgstr "HTTP proksi autentifikatsiya faylını oqıp bolmadı"
+
+#: properties/import-export.c:648
+msgid "cannot read user/password from HTTP proxy auth file"
+msgstr ""
+"HTTP proksi autentifikatsiya faylıdan faydalanuvçı/parolnı oqıp bolmadı"
+
+#: properties/import-export.c:656
+msgid "user/password from HTTP proxy auth file must be UTF-8 encoded"
+msgstr ""
+"HTTP proksi autentifikatsiya faylıdagı faydalanuvçı/parol UTF-8 da kodlanğan"
+" bolışı kerak"
+
+#: properties/import-export.c:720
+#, c-format
+msgid "“%s” is not a directory"
+msgstr "“%s” papka emas"
+
+#: properties/import-export.c:728
+#, c-format
+msgid "cannot create “%s” directory"
+msgstr "“%s” papkasını yaratıp bolmaydır"
+
+# data->token,
+# data->token_start_line,
+# err_msg
+#: properties/import-export.c:748
+#, c-format
+msgid "cannot write <%s> blob from line %ld to file (%s)"
+msgstr "%2$ld-qatordagı <%1$s> blobnı faylgä yazıp bolmaydır (%3$s)"
+
+# data->token,
+# data->token_start_line,
+# data->path
+#: properties/import-export.c:765
+#, c-format
+msgid "cannot write <%s> blob from line %ld to file “%s”"
+msgstr "%2$ld-qatordagı <%1$s> blobnı “%3$s” faylıgä yazıp bolmaydır"
+
+#: properties/import-export.c:909
+msgid "proto expects protocol type like “udp” or “tcp”"
+msgstr "proto “udp” yaki “tcp” kibi protokol turini kutädir"
+
+#: properties/import-export.c:934
+msgid "unsupported mtu-disc argument"
+msgstr "mtu-disc argumenti qollanmaydır"
+
+#: properties/import-export.c:950
+msgid "unsupported crl-verify argument"
+msgstr "crl-verify argumenti qollanmaydır"
+
+#: properties/import-export.c:968 properties/import-export.c:1457
+msgid "invalid option"
+msgstr "notoğrı variant"
+
+#: properties/import-export.c:1009
+msgid "allow-compression: invalid argument"
+msgstr "allow-compression: notoğrı argument"
+
+#: properties/import-export.c:1031
+msgid "unsupported comp-lzo argument"
+msgstr "comp-lzo argumenti qollanmaydır"
+
+#: properties/import-export.c:1043
+msgid "unsupported compress argument"
+msgstr "compress argumenti qollanmaydır"
+
+#: properties/import-export.c:1144
+msgid "remote cannot contain space"
+msgstr "remote boş jaynı öz içigä almasligi kerak"
+
+#: properties/import-export.c:1148
+msgid "remote cannot contain comma"
+msgstr "remote vergulnı öz içigä almasligi kerak"
+
+#: properties/import-export.c:1159
+msgid "remote expects protocol type like “udp” or “tcp”"
+msgstr "remote “udp” yaki “tcp” kibi protokol turini kutädir"
+
+#: properties/import-export.c:1271
+#, c-format
+msgid "invalid keyword “%s” in tls-version-min"
+msgstr "tls-version-min da notoğrı kalit söz “%s”"
+
+#: properties/import-export.c:1441
+msgid "invalid verify-x509-name type"
+msgstr "verify-x509-name turi notoğrı"
+
+#: properties/import-export.c:1577
+msgid "unsupported blob/xml element"
+msgstr "blob/xml elementi qollanmaydır"
+
+#: properties/import-export.c:1606
+#, c-format
+msgid "unterminated blob element <%s>"
+msgstr "yapılmağan blob elementi <%s>"
+
+# alt satırdaki cümle ilk %s yerine ekleniyor,
+# contents_cur_line %ld
+# açıkçası split sentence
+#: properties/import-export.c:1662
+#, c-format
+msgid "configuration error: %s (line %ld)"
+msgstr "sazlama xatası: %s (%ld-qator)"
+
+#: properties/import-export.c:1663
+msgid "unknown or unsupported option"
+msgstr "nomaʼlum yaki qollanmaydığan variant"
+
+#: properties/import-export.c:1678
+msgid "The file to import wasn’t a valid OpenVPN client configuration"
+msgstr "Import qılınatuğan fayl toğrı OpenVPN mijoz sazlaması emas edi"
+
+#: properties/import-export.c:1686
+msgid "The file to import wasn’t a valid OpenVPN configuration (no remote)"
+msgstr "Import qılınatuğan fayl toğrı OpenVPN sazlaması emas edi (remote yoq)"
+
+#: properties/import-export.c:1697
+msgid ""
+"The file to import wasn’t a valid OpenVPN configuration (--pkcs12 can not be"
+" used with --cert or --key)"
+msgstr ""
+"Import qılınatuğan fayl toğrı OpenVPN sazlaması emas edi (--pkcs12 nı --cert"
+" yaki --key bilän işlätip bolmaydır)"
+
+#: properties/import-export.c:1707
+msgid ""
+"The file to import wasn’t a valid OpenVPN configuration (--ca can not be "
+"PKCS#12 format)"
+msgstr ""
+"Import qılınatuğan fayl toğrı OpenVPN sazlaması emas edi (--ca PKCS#12 "
+"formatıda bolışı mumkin emas)"
+
+#: properties/import-export.c:1716
+msgid "The file to import wasn’t a valid OpenVPN configuration (missing --ca)"
+msgstr "Import qılınatuğan fayl toğrı OpenVPN sazlaması emas edi (--ca yoq)"
+
+#: properties/import-export.c:1726
+msgid ""
+"The file to import wasn’t a valid OpenVPN configuration (if you use one of "
+"--cert or --key, you must use them both)"
+msgstr ""
+"Import qılınatuğan fayl toğrı OpenVPN sazlaması emas edi (--cert yaki --key "
+"dan birini işlätsängiz, ikkäläsini ham işlätişingiz kerak)"
+
+#: properties/import-export.c:1737
+msgid ""
+"The file to import wasn’t a valid OpenVPN configuration (--cert can not be "
+"PKCS#12 format.)"
+msgstr ""
+"Import qılınatuğan fayl toğrı OpenVPN sazlaması emas edi (--cert PKCS#12 "
+"formatıda bolışı mumkin emas.)"
+
+#: properties/import-export.c:1745
+msgid ""
+"The file to import wasn’t a valid OpenVPN configuration (--key can not be "
+"PKCS#12 format.)"
+msgstr ""
+"Import qılınatuğan fayl toğrı OpenVPN sazlaması emas edi (--key PKCS#12 "
+"formatıda bolışı mumkin emas.)"
+
+#: properties/import-export.c:1999
+msgid "missing path argument"
+msgstr "yol argumenti yoq"
+
+#: properties/import-export.c:2009
+msgid "connection is not a valid OpenVPN connection"
+msgstr "ulanış toğrı OpenVPN ulanışı emas"
+
+#: properties/import-export.c:2018
+msgid "connection was incomplete (missing gateway)"
+msgstr "ulanış toliq emas (şlyuz yoq)"
+
+# local->message
+#: properties/import-export.c:2399
+#, c-format
+msgid "failed to write file: %s"
+msgstr "faylnı yazıp bolmadı: %s"
+
+#: properties/nm-openvpn-dialog.ui:73
+msgid "Asymmetric"
+msgstr "Asimmetrik"
+
+#: properties/nm-openvpn-dialog.ui:76
+msgid "Symmetric"
+msgstr "Simmetrik"
+
+#: properties/nm-openvpn-dialog.ui:87
+msgid "LZO"
+msgstr "LZO"
+
+#: properties/nm-openvpn-dialog.ui:90
+msgid "LZ4"
+msgstr "LZ4"
+
+#: properties/nm-openvpn-dialog.ui:93
+msgid "LZ4 v2"
+msgstr "LZ4 v2"
+
+#: properties/nm-openvpn-dialog.ui:96
+msgid "Automatic"
+msgstr "Avtomatik"
+
+#: properties/nm-openvpn-dialog.ui:99
+msgid "LZO disabled (legacy)"
+msgstr "LZO öçürilgän (eski)"
+
+#: properties/nm-openvpn-dialog.ui:102
+msgid "LZO adaptive (legacy)"
+msgstr "LZO moslaşuvçan (eski)"
+
+#: properties/nm-openvpn-dialog.ui:126 properties/nm-openvpn-editor.c:379
+#: properties/nm-openvpn-editor.c:1021 properties/nm-openvpn-editor.c:1835
+msgid "None"
+msgstr "Yoq"
+
+#: properties/nm-openvpn-dialog.ui:129
+msgid "TLS-Auth"
+msgstr "TLS-Auth"
+
+#: properties/nm-openvpn-dialog.ui:132
+msgid "TLS-Crypt"
+msgstr "TLS-Crypt"
+
+#: properties/nm-openvpn-dialog.ui:135
+msgid "TLS-Crypt v2"
+msgstr "TLS-Crypt v2"
+
+#: properties/nm-openvpn-dialog.ui:146
+msgid "No"
+msgstr "Yoq"
+
+#: properties/nm-openvpn-dialog.ui:149
+msgid "Maybe"
+msgstr "Ehtimol"
+
+#: properties/nm-openvpn-dialog.ui:152
+msgid "Yes"
+msgstr "Hä"
+
+#: properties/nm-openvpn-dialog.ui:182 properties/nm-openvpn-dialog.ui:1595
+msgid "General"
+msgstr "Umumiy"
+
+#: properties/nm-openvpn-dialog.ui:204
+msgid "_Gateway"
+msgstr "_Şlyuz"
+
+# Host kelimesi istemci olarak çevrilmiş. birden fazla istence cümlesine
+# dikkat!
+#: properties/nm-openvpn-dialog.ui:217
+msgid ""
+"Remote gateway(s), with optional port and protocol (e.g. ovpn.corp.com:1234:tcp). You can specify multiple hosts for redundancy (use commas or spaces as delimiters).\n"
+"config: remote"
+msgstr ""
+"Masafaviy şlyuz(la), ixtiyoriy port va protokol bilän (masalan, ovpn.corp.com:1234:tcp). Zaxira üçün bir neçä xost körsätä alasız (ajratqıç sifatıda vergul yaki boş jay işläting).\n"
+"config: remote"
+
+#: properties/nm-openvpn-dialog.ui:250
+msgid "Authentication"
+msgstr "Autentifikatsiya"
+
+#: properties/nm-openvpn-dialog.ui:285 properties/nm-openvpn-dialog.ui:396
+#: properties/nm-openvpn-dialog.ui:495
+msgid "CA"
+msgstr "CA"
+
+#: properties/nm-openvpn-dialog.ui:298 properties/nm-openvpn-dialog.ui:508
+msgid "User"
+msgstr "Faydalanuvçı"
+
+#: properties/nm-openvpn-dialog.ui:348 properties/nm-openvpn-dialog.ui:447
+msgid "User name"
+msgstr "Faydalanuvçı atı"
+
+#: properties/nm-openvpn-dialog.ui:360 properties/nm-openvpn-dialog.ui:459
+msgid ""
+"Password passed to OpenVPN when prompted for it.\n"
+"config: auth-user-pass"
+msgstr ""
+"Soralğanda OpenVPN gä beriladigän parol.\n"
+"config: auth-user-pass"
+
+#: properties/nm-openvpn-dialog.ui:375 properties/nm-openvpn-dialog.ui:474
+msgid ""
+"Username passed to OpenVPN when prompted for it. If omitted, use the name of the system user that activates the connection.\n"
+"config: auth-user-pass"
+msgstr ""
+"Soralğanda OpenVPN gä beriladigän faydalanuvçı atı. Körsätilmäsä, ulanışnı yaqqan tizim faydalanuvçısınıng atı işlätiladir.\n"
+"config: auth-user-pass"
+
+#: properties/nm-openvpn-dialog.ui:544
+msgid "Remote IP Address"
+msgstr "Masafaviy IP manzil"
+
+#: properties/nm-openvpn-dialog.ui:557
+msgid "Local IP Address"
+msgstr "Mahalliy IP manzil"
+
+#: properties/nm-openvpn-dialog.ui:570
+msgid "Key Direction"
+msgstr "Kalit yönälişi"
+
+#: properties/nm-openvpn-dialog.ui:582 properties/nm-openvpn-editor.c:2795
+msgid "Static Key"
+msgstr "Statik kalit"
+
+#: properties/nm-openvpn-dialog.ui:594
+msgid ""
+"Pre-shared file for Static Key encryption mode (non-TLS).\n"
+"config: static <file>"
+msgstr ""
+"Statik kalit şifrläş rejimi (TLS emas) üçün aldındän ulaşılğan fayl.\n"
+"config: static <file>"
+
+#: properties/nm-openvpn-dialog.ui:637
+msgid ""
+"IP address of the remote VPN endpoint.\n"
+"config: ifconfig <l> <rn>"
+msgstr ""
+"Masafaviy VPN nuqtasınıng IP manzili.\n"
+"config: ifconfig <l> <rn>"
+
+#: properties/nm-openvpn-dialog.ui:650
+msgid ""
+"IP address of the local VPN endpoint.\n"
+"config: ifconfig <l> <rn>"
+msgstr ""
+"Mahalliy VPN nuqtasınıng IP manzili.\n"
+"config: ifconfig <l> <rn>"
+
+#: properties/nm-openvpn-dialog.ui:663
+msgid ""
+"Direction for Static Key encryption mode (non-TLS).\n"
+"If key direction is used, it must be the opposite of that used on the VPN peer. For example, if the peer uses “1”, this connection must use “0”. If you are unsure what value to use, contact your system administrator.\n"
+"config: static <file> [direction]"
+msgstr ""
+"Statik kalit şifrläş rejimi (TLS emas) üçün yönäliş.\n"
+"Kalit yönälişi işlätilsä, u VPN hamkorıda işlätilgänigä teskarı bolışı kerak. Masalan, hamkor “1” nı işlätsä, bu ulanış “0” nı işlätişi kerak. Qaysı qiymatnı işlätişni bilmäsängiz, tizim maʼmuringizgä murojaat qılıng.\n"
+"config: static <file> [direction]"
+
+#: properties/nm-openvpn-dialog.ui:709
+msgid "Type"
+msgstr "Turi"
+
+#: properties/nm-openvpn-dialog.ui:721
+msgid "Select an authentication mode."
+msgstr "Autentifikatsiya rejimini saylang."
+
+#: properties/nm-openvpn-dialog.ui:778
+msgid "Ad_vanced…"
+msgstr "_Kengäytirilgän…"
+
+#: properties/nm-openvpn-dialog.ui:852 properties/nm-openvpn-editor.c:1626
+msgid "Not required"
+msgstr "Gäräk emas"
+
+#: properties/nm-openvpn-dialog.ui:892
+msgid "OpenVPN Advanced Options"
+msgstr "OpenVPN kengäytirilgän sazlamaları"
+
+#: properties/nm-openvpn-dialog.ui:911
+msgid "Advanced Properties"
+msgstr "Kengäytirilgän xususiyatla"
+
+#: properties/nm-openvpn-dialog.ui:919 properties/nm-openvpn-dialog.ui:2910
+#: properties/nm-openvpn-dialog.ui:2963 properties/nm-openvpn-dialog.ui:3017
+#: properties/nm-openvpn-dialog.ui:3070 properties/nm-openvpn-dialog.ui:3123
+msgid "_Cancel"
+msgstr "_Bekar qılış"
+
+#: properties/nm-openvpn-dialog.ui:927
+msgid "_Apply"
+msgstr "_Qollaş"
+
+#: properties/nm-openvpn-dialog.ui:989
+msgid "Use custom gateway p_ort"
+msgstr "Şlyuznıng xos p_ortını işlätiş"
+
+#: properties/nm-openvpn-dialog.ui:993 properties/nm-openvpn-dialog.ui:1008
+msgid ""
+"TCP/UDP port number for peer. (Default value when there is no port for gateway).\n"
+"config: port"
+msgstr ""
+"Hamkor üçün TCP/UDP port raqamı. (Şlyuz üçün port körsätilmägändä dastlabki qiymat).\n"
+"config: port"
+
+#: properties/nm-openvpn-dialog.ui:1034
+msgid "Use custom _renegotiation interval"
+msgstr "Xos _qayta kelişuv oralığını işlätiş"
+
+#: properties/nm-openvpn-dialog.ui:1038 properties/nm-openvpn-dialog.ui:1053
+msgid ""
+"Renegotiate data channel key after the specified number of seconds.\n"
+"config: reneg-sec"
+msgstr ""
+"Körsätilgän soniyadan song maʼlumat kanalı kalitını qayta kelişiş.\n"
+"config: reneg-sec"
+
+#: properties/nm-openvpn-dialog.ui:1079
+msgid "_Data compression"
+msgstr "Maʼlumatnı _sıqış"
+
+#: properties/nm-openvpn-dialog.ui:1083
+msgid ""
+"Use fast LZO compression.\n"
+"config: comp-lzo"
+msgstr ""
+"Tez LZO sıqışını işlätiş.\n"
+"config: comp-lzo"
+
+#: properties/nm-openvpn-dialog.ui:1098
+msgid ""
+"Enable or disable outgoing traffic compression\n"
+"config: allow-compression asym|yes"
+msgstr ""
+"Çıquvçı trafikni sıqışnı yaqış yaki öçüriş\n"
+"config: allow-compression asym|yes"
+
+#: properties/nm-openvpn-dialog.ui:1146
+msgid "Use a _TCP connection"
+msgstr "_TCP ulanışını işlätiş"
+
+#: properties/nm-openvpn-dialog.ui:1150
+msgid ""
+"Use TCP for communicating with remote host.\n"
+"(This is a default setting only used when no protocol is specified for the gateway.)\n"
+"config: proto tcp-client | udp"
+msgstr ""
+"Masafaviy xost bilän aloqa üçün TCP nı işlätiş.\n"
+"(Bu tek şlyuz üçün protokol körsätilmägändä işlätiladigän dastlabki sazlama.)\n"
+"config: proto tcp-client | udp"
+
+#: properties/nm-openvpn-dialog.ui:1169
+msgid "Set _virtual device type"
+msgstr "_Virtual qurılma turini belgiläş"
+
+#: properties/nm-openvpn-dialog.ui:1173
+msgid "Explicitly set virtual device type and name (TUN/TAP)."
+msgstr "Virtual qurılma turi va atını aniq belgiläş (TUN/TAP)."
+
+#: properties/nm-openvpn-dialog.ui:1187
+msgid ""
+"Explicitly set virtual device type (TUN/TAP).\n"
+"config: dev-type tun | tap"
+msgstr ""
+"Virtual qurılma turini aniq belgiläş (TUN/TAP).\n"
+"config: dev-type tun | tap"
+
+#: properties/nm-openvpn-dialog.ui:1207
+msgid " and _name"
+msgstr " va _atı"
+
+#: properties/nm-openvpn-dialog.ui:1222
+msgid ""
+"Use custom name for TUN/TAP virtual device (instead of default “tun” or “tap”).\n"
+"config: dev <name>"
+msgstr ""
+"TUN/TAP virtual qurılması üçün xos at işlätiş (dastlabki “tun” yaki “tap” orniga).\n"
+"config: dev <name>"
+
+#: properties/nm-openvpn-dialog.ui:1246
+msgid "Use custom tunnel Maximum Transmission _Unit (MTU)"
+msgstr "Tunnelnıng xos maksimal uzatış _birligini (MTU) işlätiş"
+
+#: properties/nm-openvpn-dialog.ui:1250 properties/nm-openvpn-dialog.ui:1265
+msgid ""
+"Take the TUN device MTU to be the specified value and derive the link MTU from it.\n"
+"config: tun-mtu"
+msgstr ""
+"TUN qurılması MTU sini körsätilgän qiymat dep alıp, undan bağlanış MTU sini hisoblaş.\n"
+"config: tun-mtu"
+
+#: properties/nm-openvpn-dialog.ui:1291
+msgid "Use custom UDP _fragment size"
+msgstr "Xos UDP _bölak ölçämini işlätiş"
+
+#: properties/nm-openvpn-dialog.ui:1295 properties/nm-openvpn-dialog.ui:1310
+msgid ""
+"Enable internal datagram fragmentation with this maximum size.\n"
+"config: fragment"
+msgstr ""
+"Şu maksimal ölçäm bilän içki datagramma bölakläşni yaqış.\n"
+"config: fragment"
+
+#: properties/nm-openvpn-dialog.ui:1331
+msgid "Restrict tunnel TCP Maximum _Segment Size (MSS)"
+msgstr "Tunnel TCP maksimal _segment ölçämini (MSS) çäkläş"
+
+#: properties/nm-openvpn-dialog.ui:1335
+msgid ""
+"Restrict tunnel TCP MSS.\n"
+"config: mssfix"
+msgstr ""
+"Tunnel TCP MSS ni çäkläş.\n"
+"config: mssfix"
+
+#: properties/nm-openvpn-dialog.ui:1348
+msgid "Rando_mize remote hosts"
+msgstr "Masafaviy xostlanı _tasodifiy tartiblaş"
+
+#: properties/nm-openvpn-dialog.ui:1352
+msgid ""
+"Randomize the order of gateways list (remote) as a kind of basic load-balancing measure.\n"
+"config: remote-random"
+msgstr ""
+"Oddiy yük taqsimlaş usulı sifatıda şlyuzla ruyxatı (remote) tartibini tasodifiy qılış.\n"
+"config: remote-random"
+
+#: properties/nm-openvpn-dialog.ui:1365
+msgid "Allo_w Pull FQDN"
+msgstr "FQDN alışqa r_uxsat beriş"
+
+#: properties/nm-openvpn-dialog.ui:1369
+msgid ""
+"Allow client to pull DNS names from server\n"
+"config: allow-pull-fqdn"
+msgstr ""
+"Mijozğa serverdän DNS atların alışqa ruxsat beriş\n"
+"config: allow-pull-fqdn"
+
+#: properties/nm-openvpn-dialog.ui:1382
+msgid "_Prefix remote DNS name with random string"
+msgstr "Masafaviy DNS atı _aldıgä tasodifiy qator qoşış"
+
+#: properties/nm-openvpn-dialog.ui:1386
+msgid ""
+"Adds a random string to remote DNS name to avoid DNS caching.\n"
+"config: remote-random-hostname"
+msgstr ""
+"DNS keşläşning aldını alış üçün masafaviy DNS atıgä tasodifiy qator qoşadır.\n"
+"config: remote-random-hostname"
+
+#: properties/nm-openvpn-dialog.ui:1399
+msgid "_IPv6 tun link"
+msgstr "_IPv6 tun bağlanışı"
+
+#: properties/nm-openvpn-dialog.ui:1403
+msgid ""
+"Build a tun link capable of forwarding IPv6 traffic\n"
+"config: tun-ipv6"
+msgstr ""
+"IPv6 trafikini uzatä aladığan tun bağlanışını yaratış\n"
+"config: tun-ipv6"
+
+#: properties/nm-openvpn-dialog.ui:1421
+msgid "Specify pin_g interval"
+msgstr "Pin_g oralığını belgiläş"
+
+#: properties/nm-openvpn-dialog.ui:1425 properties/nm-openvpn-dialog.ui:1440
+msgid ""
+"Ping remote over the TCP/UDP control channel if no packets have been sent for at least n seconds.\n"
+"config: ping <n>"
+msgstr ""
+"Kamida n soniya paket yuborılmağan bolsa, TCP/UDP başqaruv kanalı orqalı masafaviy tomonnı ping qılış.\n"
+"config: ping <n>"
+
+#: properties/nm-openvpn-dialog.ui:1466
+msgid "Specify _exit or restart ping"
+msgstr "Ping boyıça _çıqış yaki qayta işgä tüşirişni belgiläş"
+
+#: properties/nm-openvpn-dialog.ui:1470 properties/nm-openvpn-dialog.ui:1485
+#: properties/nm-openvpn-dialog.ui:1505
+msgid ""
+"Exit or restart after n seconds pass without reception of a ping or other packet from remote.\n"
+"config: ping-exit | ping-restart <n>"
+msgstr ""
+"Masafaviy tomondan ping yaki başqa paket alınmay n soniya ötgändän song çıqış yaki qayta işgä tüşiriş.\n"
+"config: ping-exit | ping-restart <n>"
+
+#: properties/nm-openvpn-dialog.ui:1526
+msgid "Accept authenticated packets from any address (F_loat)"
+msgstr ""
+"Istälgän manzildan autentifikatsiyalanğan paketlanı qabul qılış (F_loat)"
+
+#: properties/nm-openvpn-dialog.ui:1530
+msgid ""
+"Allow remote peer to change its IP address and/or port number, such as due to DHCP (this is the default if --remote is not used). --float when specified with --remote allows an OpenVPN session to initially connect to a peer at a known address, however if packets arrive from a new address and pass all authentication tests, the new address will take control of the session. This is useful when you are connecting to a peer which holds a dynamic address such as a dial-in user or DHCP client.\n"
+"\n"
+"Essentially, --float tells OpenVPN to accept authenticated packets from any address, not only the address which was specified in the --remote option.\n"
+"\n"
+"config: float"
+msgstr ""
+"Masafaviy hamkorğa, masalan DHCP sababdän, IP manzili va/yaki port raqamını özgärtişgä ruxsat beriş (--remote işlätilmäsä, bu dastlabki). --float --remote bilän körsätilgändä OpenVPN seansı dastlab maʼlum manzildagı hamkorğa ulanadır, lekin paketla yangı manzildan kelip, bütün autentifikatsiya tekşirişläridän ötsä, yangı manzil seansnı başqaradır. Bu dinamik manzilli hamkorğa, masalan dial-in faydalanuvçığa yaki DHCP mijozğa ulanğanda foydalı.\n"
+"\n"
+"Aslıda --float OpenVPN gä tek --remote variantıda körsätilgän manzildan emas, istälgän manzildan kelgän autentifikatsiyalanğan paketlanı qabul qılışnı aytadır.\n"
+"\n"
+"config: float"
+
+#: properties/nm-openvpn-dialog.ui:1551
+msgid "Specify ma_x routes"
+msgstr "Ma_ksimal marşrutlanı belgiläş"
+
+#: properties/nm-openvpn-dialog.ui:1555 properties/nm-openvpn-dialog.ui:1570
+msgid ""
+"Specify the maximum number of routes the server is allowed to specify.\n"
+"config: max-routes <n>"
+msgstr ""
+"Server körsätä aladığan maksimal marşrutla sanını belgiläş.\n"
+"config: max-routes <n>"
+
+#: properties/nm-openvpn-dialog.ui:1615
+msgid ""
+"Encrypt packets with cipher algorithm. The default is BF-CBC (Blowfish in Cipher Block Chaining mode).\n"
+"config: cipher"
+msgstr ""
+"Paketlanı şifr algoritmi bilän şifrläş. Dastlabki: BF-CBC (Cipher Block Chaining rejimidägi Blowfish).\n"
+"config: cipher"
+
+#: properties/nm-openvpn-dialog.ui:1632
+msgid "Use custom _size of cipher key"
+msgstr "Şifr kalitınıng xos _ölçämini işlätiş"
+
+#: properties/nm-openvpn-dialog.ui:1636 properties/nm-openvpn-dialog.ui:1650
+msgid ""
+"Set cipher key size to a custom value. If unspecified, it defaults to cipher-specific size.\n"
+"config: keysize <n>"
+msgstr ""
+"Şifr kalitı ölçämini xos qiymatqa qoyış. Körsätilmäsä, şifrgä xos ölçäm işlätiladir.\n"
+"config: keysize <n>"
+
+#: properties/nm-openvpn-dialog.ui:1665
+msgid ""
+"Authenticate packets with HMAC using message digest algorithm. The default is SHA1.\n"
+"config: auth"
+msgstr ""
+"Paketlanı xabar dayjesti algoritmi bilän HMAC orqalı autentifikatsiya qılış. Dastlabki: SHA1.\n"
+"config: auth"
+
+#: properties/nm-openvpn-dialog.ui:1684
+msgid "Ci_pher"
+msgstr "Şi_fr"
+
+#: properties/nm-openvpn-dialog.ui:1699
+msgid "D_ata ciphers"
+msgstr "M_aʼlumat şifrläri"
+
+#: properties/nm-openvpn-dialog.ui:1714
+msgid "Da_ta ciphers fallback"
+msgstr "Maʼ_lumat şifri zaxirası"
+
+#: properties/nm-openvpn-dialog.ui:1729
+msgid ""
+"Configure a cipher that is used to fall back to if we could not determine which cipher the peer is willing to use.\n"
+"config: data-ciphers-fallback"
+msgstr ""
+"Hamkor qaysı şifrnı işlätişini aniqlay almasaq, zaxira sifatıda işlätiladigän şifrnı sazlaş.\n"
+"config: data-ciphers-fallback"
+
+#: properties/nm-openvpn-dialog.ui:1748
+msgid ""
+"Restrict the allowed ciphers to be negotiated to the ciphers in cipher-list. cipher-list is a colon-separated list of ciphers like AES-256-GCM:AES-128-GCM.\n"
+"config: data-ciphers"
+msgstr ""
+"Kelişiladigän şifrlanı cipher-list dagı şifrla bilän çäkläş. cipher-list — AES-256-GCM:AES-128-GCM kibi ikki nuqta bilän ajratılğan şifrla ruyxatı.\n"
+"config: data-ciphers"
+
+#: properties/nm-openvpn-dialog.ui:1760
+msgid "_HMAC Authentication"
+msgstr "_HMAC autentifikatsiyası"
+
+#: properties/nm-openvpn-dialog.ui:1773
+msgid "Disable cipher _negotiation"
+msgstr "Şifr _kelişuvini öçüriş"
+
+#: properties/nm-openvpn-dialog.ui:1777
+msgid ""
+"Disable cipher negotiation between client and server.\n"
+"config: ncp-disable"
+msgstr ""
+"Mijoz va server arasıda şifr kelişuvini öçüriş.\n"
+"config: ncp-disable"
+
+#: properties/nm-openvpn-dialog.ui:1789
+msgid "Verify CRL from _file"
+msgstr "CRL nı _fayldan tekşiriş"
+
+#: properties/nm-openvpn-dialog.ui:1794 properties/nm-openvpn-dialog.ui:1821
+msgid ""
+"Check peer certificate against the specified file in PEM format. A CRL "
+"(certificate revocation list) is used when a particular key is compromised "
+"but when the overall PKI is still intact."
+msgstr ""
+"Hamkor sertifikatını PEM formatıdagı körsätilgän fayl bilän tekşiriş. CRL "
+"(bekar qılınğan sertifikatla ruyxatı) maʼlum bir kalit oşkor bolğanda, lekin"
+" umumiy PKI häli butun bolğanda işlätiladir."
+
+#: properties/nm-openvpn-dialog.ui:1804
+msgid "Verify CRL from _directory"
+msgstr "CRL nı _papkadan tekşiriş"
+
+#: properties/nm-openvpn-dialog.ui:1809 properties/nm-openvpn-dialog.ui:1864
+msgid ""
+"Check peer certificate by looking at files in the specified directory. The "
+"directory must contain files named as revoked serial numbers (the files may "
+"be empty, the contents are never read)."
+msgstr ""
+"Hamkor sertifikatını körsätilgän papkadagı fayllarğa qarap tekşiriş. Papkada"
+" bekar qılınğan seriya raqamları atlı faylla bolışı kerak (faylla boş bolışı"
+" mumkin, içidägisi heç qaçan oqılmaydır)."
+
+#: properties/nm-openvpn-dialog.ui:1830 properties/nm-openvpn-editor.c:103
+msgid "(None)"
+msgstr "(Yoq)"
+
+#: properties/nm-openvpn-dialog.ui:1923
+msgid "Security"
+msgstr "Xavfsizlik"
+
+#: properties/nm-openvpn-dialog.ui:1952
+msgid "_Subject Match"
+msgstr "_Subyekt mosligi"
+
+#: properties/nm-openvpn-dialog.ui:1966
+msgid ""
+"Subject or Common Name to verify server certificate information against.\n"
+"\n"
+"config: verify-x509-name subject-or-name [mode]\n"
+"config (legacy mode): tls-remote subject-or-name"
+msgstr ""
+"Server sertifikatı maʼlumatların tekşiriş üçün subyekt yaki umumiy at.\n"
+"\n"
+"config: verify-x509-name subject-or-name [mode]\n"
+"config (legacy mode): tls-remote subject-or-name"
+
+#: properties/nm-openvpn-dialog.ui:1981
+msgid "Server Cert_ificate Check"
+msgstr "Server sertif_ikatını tekşiriş"
+
+#: properties/nm-openvpn-dialog.ui:1995
+msgid ""
+"Verify server certificate identification.\n"
+"\n"
+"When enabled, connection will only succeed if the server certificate matches some expected properties.\n"
+"Matching can either apply to the whole certificate subject (all the fields),\n"
+"or just the Common Name (CN field).\n"
+"\n"
+"The legacy option tls-remote is deprecated and removed from OpenVPN 2.4 and newer. Do not use it anymore.\n"
+"\n"
+"config: verify-x509-name subject-or-name [mode]\n"
+"config (legacy mode): tls-remote subject-or-name"
+msgstr ""
+"Server sertifikatı identifikatsiyasını tekşiriş.\n"
+"\n"
+"Yaqıq bolsa, ulanış tek server sertifikatı kutilgän xususiyatlarğa mos kelsä muvaffaqiyatlı boladır.\n"
+"Moslik butun sertifikat subyektigä (bütün maydanla)\n"
+"yaki tek umumiy atqa (CN maydanı) tegişli bolışı mumkin.\n"
+"\n"
+"Eski tls-remote variantı eskirgän va OpenVPN 2.4 va yangıläridän alıp taşlanğan. Unı endi işlätmäng.\n"
+"\n"
+"config: verify-x509-name subject-or-name [mode]\n"
+"config (legacy mode): tls-remote subject-or-name"
+
+#: properties/nm-openvpn-dialog.ui:2035
+msgid "Verify peer (server) certificate _usage signature"
+msgstr "Hamkor (server) sertifikatı _işlätiliş imzosını tekşiriş"
+
+#: properties/nm-openvpn-dialog.ui:2039
+msgid ""
+"Require that peer certificate was signed with an explicit key usage and "
+"extended key usage based on RFC3280 TLS rules."
+msgstr ""
+"RFC3280 TLS qaydaları asosıda hamkor sertifikatı aniq kalit işlätilişi va "
+"kengäytirilgän kalit işlätilişi bilän imzolanğan bolışını talab qılış."
+
+#: properties/nm-openvpn-dialog.ui:2053
+msgid "Remote peer certificate _TLS type"
+msgstr "Masafaviy hamkor sertifikatınıng _TLS turi"
+
+#: properties/nm-openvpn-dialog.ui:2067
+msgid ""
+"Require that peer certificate was signed with an explicit key usage and extended key usage based on RFC3280 TLS rules.\n"
+"config: remote-cert-tls client|server"
+msgstr ""
+"RFC3280 TLS qaydaları asosıda hamkor sertifikatı aniq kalit işlätilişi va kengäytirilgän kalit işlätilişi bilän imzolanğan bolışını talab qılış.\n"
+"config: remote-cert-tls client|server"
+
+#: properties/nm-openvpn-dialog.ui:2099
+msgid "_Verify peer (server) certificate nsCertType designation"
+msgstr "Hamkor (server) sertifikatı nsCertType belgisini _tekşiriş"
+
+#: properties/nm-openvpn-dialog.ui:2103
+msgid ""
+"Require that peer certificate was signed with an explicit nsCertType "
+"designation."
+msgstr ""
+"Hamkor sertifikatı aniq nsCertType belgisi bilän imzolanğan bolışını talab "
+"qılış."
+
+#: properties/nm-openvpn-dialog.ui:2119
+msgid "_Remote peer certificate nsCert designation"
+msgstr "_Masafaviy hamkor sertifikatınıng nsCert belgisi"
+
+#: properties/nm-openvpn-dialog.ui:2133
+msgid ""
+"Require that peer certificate was signed with an explicit nsCertType designation.\n"
+"config: ns-cert-type client|server"
+msgstr ""
+"Hamkor sertifikatı aniq nsCertType belgisi bilän imzolanğan bolışını talab qılış.\n"
+"config: ns-cert-type client|server"
+
+#: properties/nm-openvpn-dialog.ui:2175
+msgid "Key _Direction"
+msgstr "Kalit _yönälişi"
+
+#: properties/nm-openvpn-dialog.ui:2189
+msgid ""
+"Add an additional layer of HMAC authentication on top of the TLS control channel to protect against DoS attacks. In case of TLS-Crypt mode, the control channel is also encrypted.\n"
+"config: tls-auth <file> [direction] | tls-crypt <file>"
+msgstr ""
+"DoS hujumlarıdan himoyalaş üçün TLS başqaruv kanalı üstigä qoşımça HMAC autentifikatsiya qatlamını qoşış. TLS-Crypt rejimidä başqaruv kanalı ham şifrlänädir.\n"
+"config: tls-auth <file> [direction] | tls-crypt <file>"
+
+#: properties/nm-openvpn-dialog.ui:2233
+msgid ""
+"Direction parameter for static key mode.\n"
+"If key direction is used, it must be the opposite of that used on the VPN peer. For example, if the peer uses “1”, this connection must use “0”. If you are unsure what value to use, contact your system administrator.\n"
+"config: tls-auth <file> [direction]"
+msgstr ""
+"Statik kalit rejimi üçün yönäliş parametri.\n"
+"Kalit yönälişi işlätilsä, u VPN hamkorıda işlätilgänigä teskarı bolışı kerak. Masalan, hamkor “1” nı işlätsä, bu ulanış “0” nı işlätişi kerak. Qaysı qiymatnı işlätişni bilmäsängiz, tizim maʼmuringizgä murojaat qılıng.\n"
+"config: tls-auth <file> [direction]"
+
+#: properties/nm-openvpn-dialog.ui:2253
+msgid "Key _File"
+msgstr "Kalit _faylı"
+
+#: properties/nm-openvpn-dialog.ui:2267
+msgid "_Mode"
+msgstr "_Rejim"
+
+#: properties/nm-openvpn-dialog.ui:2280 properties/nm-openvpn-dialog.ui:2387
+msgid "Add an additional layer of encryption or HMAC authentication."
+msgstr "Qoşımça şifrläş yaki HMAC autentifikatsiya qatlamını qoşış."
+
+#: properties/nm-openvpn-dialog.ui:2300
+msgid "_Extra Certificates"
+msgstr "_Qoşımça sertifikatla"
+
+#: properties/nm-openvpn-dialog.ui:2313
+msgid ""
+"Specify a file containing one or more PEM certs (concatenated together) that complete the local certificate chain.\n"
+"config: extra-certs <file>"
+msgstr ""
+"Mahalliy sertifikat zanjirini toldıradığan bir yaki bir neçä PEM sertifikatlı (ketmä-ket birläştirilgän) faylnı körsätıng.\n"
+"config: extra-certs <file>"
+
+#: properties/nm-openvpn-dialog.ui:2356
+msgid "TLS ci_pher string"
+msgstr "TLS şi_fr qatorı"
+
+#: properties/nm-openvpn-dialog.ui:2369
+msgid ""
+"Set a value for the --tls-cipher parameter. This can be useful for working "
+"with VPNs using deprecated hashing schemes."
+msgstr ""
+"--tls-cipher parametri üçün qiymat belgiläş. Bu eskirgän haş sxemaların "
+"işlätädigän VPN la bilän işläşdä foydalı bolışı mumkin."
+
+#: properties/nm-openvpn-dialog.ui:2390
+msgid "Additional TLS authentication or encryption"
+msgstr "Qoşımça TLS autentifikatsiyası yaki şifrläş"
+
+#: properties/nm-openvpn-dialog.ui:2417
+msgid "Controls min and max version allowed for TLS."
+msgstr "TLS üçün ruxsat berilgän minimal va maksimal versiyanı başqaradır."
+
+#: properties/nm-openvpn-dialog.ui:2420
+msgid "TLS version control"
+msgstr "TLS versiyası başqaruvı"
+
+#: properties/nm-openvpn-dialog.ui:2445
+msgid "TLS mi_n version"
+msgstr "TLS mi_nimal versiyası"
+
+#: properties/nm-openvpn-dialog.ui:2458
+msgid ""
+" Sets the minimum TLS version we will accept from the peer (default is "
+"\"1.0\").  Examples for version include \"1.0\", \"1.1\", or \"1.2\"."
+msgstr ""
+" Hamkordan qabul qılınatuğan minimal TLS versiyasını belgiläydir (dastlabki "
+"\"1.0\").  Versiyağa misalla: \"1.0\", \"1.1\" yaki \"1.2\"."
+
+#: properties/nm-openvpn-dialog.ui:2470
+msgid "TLS ma_x version"
+msgstr "TLS ma_ksimal versiyası"
+
+#: properties/nm-openvpn-dialog.ui:2483
+msgid ""
+"Set the maximum TLS version we will use (default is the highest version "
+"supported).  Examples for version include \"1.0\", \"1.1\", or \"1.2\"."
+msgstr ""
+"Biz işlätädigän maksimal TLS versiyanı belgiläş (dastlabki — qollanadığan "
+"eng yuqarı versiya).  Versiyağa misalla: \"1.0\", \"1.1\" yaki \"1.2\"."
+
+#: properties/nm-openvpn-dialog.ui:2493
+msgid "_or highest"
+msgstr "_yaki eng yuqarısı"
+
+#: properties/nm-openvpn-dialog.ui:2496
+msgid ""
+"If set and version is not recognized, we will only accept the highest TLS "
+"version supported by the local SSL implementation."
+msgstr ""
+"Belgilänsä va versiya tanılmasa, tek mahalliy SSL amalgä oşırılışı "
+"qollaydığan eng yuqarı TLS versiyasını qabul qılamız."
+
+#: properties/nm-openvpn-dialog.ui:2525
+msgid "TLS Authentication"
+msgstr "TLS autentifikatsiyası"
+
+#: properties/nm-openvpn-dialog.ui:2546
+msgid ""
+"Proxy type: HTTP or Socks.\n"
+"config: http-proxy or socks-proxy"
+msgstr ""
+"Proksi turi: HTTP yaki Socks.\n"
+"config: http-proxy or socks-proxy"
+
+#: properties/nm-openvpn-dialog.ui:2566
+msgid "Proxy _Type"
+msgstr "Proksi _turi"
+
+#: properties/nm-openvpn-dialog.ui:2582
+msgid ""
+"<i>Select this option if your organization requires the use of a proxy "
+"server to access the Internet.</i>"
+msgstr ""
+"<i>Taşkilotıngız internetgä kiriş üçün proksi server işlätişni talab qılsa, "
+"bu variantnı saylang.</i>"
+
+#: properties/nm-openvpn-dialog.ui:2597
+msgid "S_erver Address"
+msgstr "S_erver manzili"
+
+#: properties/nm-openvpn-dialog.ui:2615
+msgid ""
+"Connect to remote host through a proxy with this address.\n"
+"config: http-proxy or socks-proxy"
+msgstr ""
+"Masafaviy xostqa şu manzildagı proksi orqalı ulanış.\n"
+"config: http-proxy or socks-proxy"
+
+#: properties/nm-openvpn-dialog.ui:2628
+msgid "_Port"
+msgstr "_Port"
+
+#: properties/nm-openvpn-dialog.ui:2645
+msgid ""
+"Connect to remote host through a proxy with this port.\n"
+"config: http-proxy or socks-proxy"
+msgstr ""
+"Masafaviy xostqa şu portdagı proksi orqalı ulanış.\n"
+"config: http-proxy or socks-proxy"
+
+#: properties/nm-openvpn-dialog.ui:2666
+msgid "_Retry indefinitely when errors occur"
+msgstr "Xata yüz bergändä _çeksiz qayta uruşış"
+
+#: properties/nm-openvpn-dialog.ui:2670
+msgid ""
+"Retry indefinitely on proxy errors. It simulates a SIGUSR1 reset.\n"
+"config: http-proxy-retry or socks-proxy-retry"
+msgstr ""
+"Proksi xatalarıda çeksiz qayta uruşış. U SIGUSR1 qayta tiklaşnı taqlid qıladır.\n"
+"config: http-proxy-retry or socks-proxy-retry"
+
+#: properties/nm-openvpn-dialog.ui:2684
+msgid "Proxy _Username"
+msgstr "Proksi _faydalanuvçı atı"
+
+#: properties/nm-openvpn-dialog.ui:2699
+msgid "Proxy Passwor_d"
+msgstr "Proksi paro_li"
+
+#: properties/nm-openvpn-dialog.ui:2714
+msgid "HTTP/Socks proxy username passed to OpenVPN when prompted for it."
+msgstr "Soralğanda OpenVPN gä beriladigän HTTP/Socks proksi faydalanuvçı atı."
+
+#: properties/nm-openvpn-dialog.ui:2725
+msgid "HTTP/Socks proxy password passed to OpenVPN when prompted for it."
+msgstr "Soralğanda OpenVPN gä beriladigän HTTP/Socks proksi paroli."
+
+#: properties/nm-openvpn-dialog.ui:2735
+msgid "_Show password"
+msgstr "Parolnı _görsätiş"
+
+#: properties/nm-openvpn-dialog.ui:2762
+msgid "Proxies"
+msgstr "Proksila"
+
+#: properties/nm-openvpn-dialog.ui:2783
+msgid "Path mtu _discovery"
+msgstr "Yol MTU sini _aniqlaş"
+
+#: properties/nm-openvpn-dialog.ui:2817
+msgid "Connect _timeout"
+msgstr "Ulanış _vaqt çegarası"
+
+#: properties/nm-openvpn-dialog.ui:2822 properties/nm-openvpn-dialog.ui:2835
+msgid ""
+"The timeout in seconds before trying the next server. This timeout includes proxy and TCP connect timeouts.\n"
+"config: connect-timeout <n> | server-poll-timeout <n>"
+msgstr ""
+"Keyingi servergä ötişdän aldıngı vaqt çegarası (soniyadä). Ungä proksi va TCP ulanış vaqt çegaraları ham kirädir.\n"
+"config: connect-timeout <n> | server-poll-timeout <n>"
+
+#: properties/nm-openvpn-dialog.ui:2838
+msgid "0"
+msgstr "0"
+
+#: properties/nm-openvpn-dialog.ui:2848
+msgid "_Push peer info"
+msgstr "Hamkor maʼlumatını _yuboriş"
+
+#: properties/nm-openvpn-dialog.ui:2852
+msgid ""
+"Push additional information about the client to server.\n"
+"config: push-peer-info"
+msgstr ""
+"Mijoz haqıdagı qoşımça maʼlumatnı servergä yuboriş.\n"
+"config: push-peer-info"
+
+#: properties/nm-openvpn-dialog.ui:2869
+msgid "Misc"
+msgstr "Har xil"
+
+#: properties/nm-openvpn-dialog.ui:2902
+msgid "Choose an OpenVPN static key…"
+msgstr "OpenVPN statik kalitını saylang…"
+
+#: properties/nm-openvpn-dialog.ui:2919 properties/nm-openvpn-dialog.ui:2972
+#: properties/nm-openvpn-dialog.ui:3026 properties/nm-openvpn-dialog.ui:3079
+#: properties/nm-openvpn-dialog.ui:3132
+msgid "_Select"
+msgstr "_Saylaş"
+
+#: properties/nm-openvpn-dialog.ui:2955
+msgid "Choose CRL file"
+msgstr "CRL faylını saylang"
+
+#: properties/nm-openvpn-dialog.ui:3009
+msgid "Choose CRL directory"
+msgstr "CRL papkasını saylang"
+
+#: properties/nm-openvpn-dialog.ui:3062
+msgid "Choose a key file"
+msgstr "Kalit faylını saylang"
+
+#: properties/nm-openvpn-dialog.ui:3115
+msgid "Choose extra certificate file"
+msgstr "Qoşımça sertifikat faylını saylang"
+
+#: properties/nm-openvpn-editor.c:785
+msgid "OpenVPN Static Keys (*.key)"
+msgstr "OpenVPN statik kalitları (*.key)"
+
+#: properties/nm-openvpn-editor.c:944 properties/nm-openvpn-editor.c:1038
+msgid "Default"
+msgstr "Dastlabki"
+
+#: properties/nm-openvpn-editor.c:1022
+msgid "RSA MD-4"
+msgstr "RSA MD-4"
+
+#: properties/nm-openvpn-editor.c:1023
+msgid "MD-5"
+msgstr "MD-5"
+
+#: properties/nm-openvpn-editor.c:1024
+msgid "SHA-1"
+msgstr "SHA-1"
+
+#: properties/nm-openvpn-editor.c:1025
+msgid "SHA-224"
+msgstr "SHA-224"
+
+#: properties/nm-openvpn-editor.c:1026
+msgid "SHA-256"
+msgstr "SHA-256"
+
+#: properties/nm-openvpn-editor.c:1027
+msgid "SHA-384"
+msgstr "SHA-384"
+
+#: properties/nm-openvpn-editor.c:1028
+msgid "SHA-512"
+msgstr "SHA-512"
+
+#: properties/nm-openvpn-editor.c:1029
+msgid "RIPEMD-160"
+msgstr "RIPEMD-160"
+
+#: properties/nm-openvpn-editor.c:1087
+msgid "Don’t verify certificate identification"
+msgstr "Sertifikat identifikatsiyasını tekşirmäş"
+
+#: properties/nm-openvpn-editor.c:1093
+msgid "Verify whole subject exactly"
+msgstr "Butun subyektni aynan tekşiriş"
+
+#: properties/nm-openvpn-editor.c:1099
+msgid "Verify name exactly"
+msgstr "Atnı aynan tekşiriş"
+
+#: properties/nm-openvpn-editor.c:1105
+msgid "Verify name by prefix"
+msgstr "Atnı prefiks boyıça tekşiriş"
+
+#: properties/nm-openvpn-editor.c:1111
+msgid "Verify subject partially (legacy mode, strongly discouraged)"
+msgstr "Subyektni qisman tekşiriş (eski rejim, tavsiya qılınmaydır)"
+
+#: properties/nm-openvpn-editor.c:1224 properties/nm-openvpn-editor.c:1296
+msgid "Server"
+msgstr "Server"
+
+#: properties/nm-openvpn-editor.c:1229 properties/nm-openvpn-editor.c:1301
+msgid "Client"
+msgstr "Mijoz"
+
+#: properties/nm-openvpn-editor.c:1628
+msgid "HTTP"
+msgstr "HTTP"
+
+#: properties/nm-openvpn-editor.c:1630
+msgid "SOCKS"
+msgstr "SOCKS"
+
+#: properties/nm-openvpn-editor.c:1745
+msgid "TUN"
+msgstr "TUN"
+
+#: properties/nm-openvpn-editor.c:1747
+msgid "TAP"
+msgstr "TAP"
+
+#. interface name is max 15 chars
+#: properties/nm-openvpn-editor.c:1754
+msgid "(automatic)"
+msgstr "(avtomatik)"
+
+#: properties/nm-openvpn-editor.c:1926
+msgid "ping-exit"
+msgstr "ping-exit"
+
+#: properties/nm-openvpn-editor.c:1928
+msgid "ping-restart"
+msgstr "ping-restart"
+
+#: properties/nm-openvpn-editor.c:2757
+msgid "Certificates (TLS)"
+msgstr "Sertifikatla (TLS)"
+
+#: properties/nm-openvpn-editor.c:2782
+msgid "Password with Certificates (TLS)"
+msgstr "Sertifikatla bilän parol (TLS)"
+
+#: properties/nm-openvpn-editor.c:2938
+msgid "could not load UI widget"
+msgstr "UI vidjetini yüklap bolmadı"
+
+#: properties/nm-openvpn-editor-plugin.c:38
+msgid "OpenVPN"
+msgstr "OpenVPN"
+
+#: properties/nm-openvpn-editor-plugin.c:39
+msgid "Compatible with the OpenVPN server."
+msgstr "OpenVPN serveri bilän mos."
+
+#: shared/nm-utils/nm-shared-utils.c:946
+#, c-format
+msgid "object class '%s' has no property named '%s'"
+msgstr "'%s' obyekt sinfidä '%s' atlı xususiyat yoq"
+
+#: shared/nm-utils/nm-shared-utils.c:953
+#, c-format
+msgid "property '%s' of object class '%s' is not writable"
+msgstr "'%2$s' obyekt sinfinıng '%1$s' xususiyatıgä yazıp bolmaydır"
+
+#: shared/nm-utils/nm-shared-utils.c:960
+#, c-format
+msgid "construct property \"%s\" for object '%s' can't be set after construction"
+msgstr ""
+"'%2$s' obyekti üçün \"%1$s\" qurılış xususiyatını yaratılğandan song qoyıp "
+"bolmaydır"
+
+#: shared/nm-utils/nm-shared-utils.c:968
+#, c-format
+msgid "'%s::%s' is not a valid property name; '%s' is not a GObject subtype"
+msgstr "'%s::%s' toğrı xususiyat atı emas; '%s' GObject kiçik turi emas"
+
+#: shared/nm-utils/nm-shared-utils.c:977
+#, c-format
+msgid "unable to set property '%s' of type '%s' from value of type '%s'"
+msgstr "'%s' xususiyatını ('%s' turi) '%s' turidagi qiymatdan qoyıp bolmaydır"
+
+# contents,
+# G_VALUE_TYPE_NAME (value),
+# pspec->name,
+# g_type_name (pspec->value_type)
+#: shared/nm-utils/nm-shared-utils.c:988
+#, c-format
+msgid ""
+"value \"%s\" of type '%s' is invalid or out of range for property '%s' of "
+"type '%s'"
+msgstr ""
+"\"%s\" qiymatı ('%s' turi) '%s' xususiyatı ('%s' turi) üçün notoğrı yaki "
+"çegaradan taşqarıda"
+
+#: shared/nm-utils/nm-vpn-plugin-utils.c:69
+#, c-format
+msgid "unable to get editor plugin name: %s"
+msgstr "tahrirçi qoşımçası atını alıp bolmadı: %s"
+
+#: shared/nm-utils/nm-vpn-plugin-utils.c:103
+#, c-format
+msgid "missing plugin file \"%s\""
+msgstr "\"%s\" qoşımça faylı yoq"
+
+#: shared/nm-utils/nm-vpn-plugin-utils.c:109
+#, c-format
+msgid "cannot load editor plugin: %s"
+msgstr "tahrirçi qoşımçasını yüklap bolmaydır: %s"
+
+#: shared/nm-utils/nm-vpn-plugin-utils.c:118
+#, c-format
+msgid "cannot load factory %s from plugin: %s"
+msgstr "%s fabrikasını qoşımçadan yüklap bolmaydır: %s"
+
+#: shared/nm-utils/nm-vpn-plugin-utils.c:144
+msgid "unknown error creating editor instance"
+msgstr "tahrirçi nusxasını yaratışda nomaʼlum xata"
+
+#: shared/utils.c:246
+#, c-format
+msgid "invalid delimiter character '%c'"
+msgstr "notoğrı ajratqıç belgi '%c'"
+
+#: shared/utils.c:253
+msgid "invalid non-utf-8 character"
+msgstr "notoğrı UTF-8 emas belgi"
+
+#: shared/utils.c:281
+msgid "empty host"
+msgstr "boş xost"
+
+#: shared/utils.c:291
+msgid "invalid port"
+msgstr "notoğrı port"
+
+#: shared/utils.c:302
+msgid "invalid protocol"
+msgstr "notoğrı protokol"
+
+#: src/nm-openvpn-service.c:522
+#, c-format
+msgid "invalid address “%s”"
+msgstr "notoğrı manzil “%s”"
+
+# key,
+# int_min,
+# int_max
+#: src/nm-openvpn-service.c:534
+#, c-format
+msgid "invalid integer property “%s” or out of range [%d -> %d]"
+msgstr ""
+"notoğrı butun san xususiyatı “%s” yaki [%d -> %d] oralığıdan taşqarıda"
+
+#. Translators: keep "yes" and "no" untranslated!
+#: src/nm-openvpn-service.c:545
+#, c-format
+msgid "invalid boolean property “%s” (not yes or no)"
+msgstr "notoğrı mantiqiy xususiyat “%s” (yes yaki no emas)"
+
+#: src/nm-openvpn-service.c:552
+#, c-format
+msgid "unhandled property “%s” type %s"
+msgstr "işlänmägän xususiyat “%s”, turi %s"
+
+#: src/nm-openvpn-service.c:563
+#, c-format
+msgid "property “%s” invalid or not supported"
+msgstr "“%s” xususiyatı notoğrı yaki qollanmaydır"
+
+#: src/nm-openvpn-service.c:579
+msgid "No VPN configuration options."
+msgstr "VPN sazlama variantları yoq."
+
+#: src/nm-openvpn-service.c:1023
+msgid "A username is required."
+msgstr "Faydalanuvçı atı gäräk."
+
+#: src/nm-openvpn-service.c:1036
+msgid "A password is required."
+msgstr "Parol gäräk."
+
+#: src/nm-openvpn-service.c:1038
+msgid "A username and password are required."
+msgstr "Faydalanuvçı atı va parol gäräk."
+
+#: src/nm-openvpn-service.c:1059
+msgid "A private key password is required."
+msgstr "Xususiy kalit paroli gäräk."
+
+#: src/nm-openvpn-service.c:1072
+msgid "An HTTP Proxy username is required."
+msgstr "HTTP proksi faydalanuvçı atı gäräk."
+
+#: src/nm-openvpn-service.c:1076
+msgid "An HTTP Proxy password is required."
+msgstr "HTTP proksi paroli gäräk."
+
+#: src/nm-openvpn-service.c:1079
+msgid "An HTTP Proxy username and password are required."
+msgstr "HTTP proksi faydalanuvçı atı va paroli gäräk."
+
+#: src/nm-openvpn-service.c:1486 src/nm-openvpn-service.c:2338
+#: src/nm-openvpn-service.c:2373
+msgid ""
+"Could not process the request because the VPN connection settings were "
+"invalid."
+msgstr "VPN ulanış sazlamaları notoğrı bolğanı üçün sorawnı bajarıp bolmadı."
+
+#: src/nm-openvpn-service.c:1497 src/nm-openvpn-service.c:2347
+msgid "Invalid connection type."
+msgstr "Ulanış turi notoğrı."
+
+#: src/nm-openvpn-service.c:1515
+msgid "Could not find the openvpn binary."
+msgstr "openvpn dasturı tapılmadı."
+
+#: src/nm-openvpn-service.c:1563
+#, c-format
+msgid "Invalid port number “%s”."
+msgstr "Notoğrı port raqamı “%s”."
+
+#: src/nm-openvpn-service.c:1583
+#, c-format
+msgid "Invalid proto “%s”."
+msgstr "Notoğrı proto “%s”."
+
+#: src/nm-openvpn-service.c:1632
+#, c-format
+msgid "Invalid proxy type “%s”."
+msgstr "Notoğrı proksi turi “%s”."
+
+#: src/nm-openvpn-service.c:1730
+#, c-format
+msgid "Invalid ping duration “%s”."
+msgstr "Notoğrı ping davomiyligi “%s”."
+
+#: src/nm-openvpn-service.c:1743
+#, c-format
+msgid "Invalid ping-exit duration “%s”."
+msgstr "Notoğrı ping-exit davomiyligi “%s”."
+
+#: src/nm-openvpn-service.c:1756
+#, c-format
+msgid "Invalid ping-restart duration “%s”."
+msgstr "Notoğrı ping-restart davomiyligi “%s”."
+
+#: src/nm-openvpn-service.c:1769
+#, c-format
+msgid "Invalid connect timeout “%s”."
+msgstr "Notoğrı ulanış vaqt çegarası “%s”."
+
+#: src/nm-openvpn-service.c:1794
+#, c-format
+msgid "Invalid max-routes argument “%s”."
+msgstr "Notoğrı max-routes argumenti “%s”."
+
+#: src/nm-openvpn-service.c:1842
+#, c-format
+msgid "Invalid keysize “%s”."
+msgstr "Notoğrı keysize “%s”."
+
+#: src/nm-openvpn-service.c:1915
+msgid "Invalid configuration with tls-remote and verify-x509-name."
+msgstr "tls-remote va verify-x509-name bilän notoğrı sazlama."
+
+#: src/nm-openvpn-service.c:1928
+msgid "Invalid verify-x509-name."
+msgstr "verify-x509-name notoğrı."
+
+#: src/nm-openvpn-service.c:1951
+#, c-format
+msgid "Invalid reneg seconds “%s”."
+msgstr "Notoğrı reneg soniyaları “%s”."
+
+#: src/nm-openvpn-service.c:1981
+#, c-format
+msgid "Invalid TUN MTU size “%s”."
+msgstr "Notoğrı TUN MTU ölçämi “%s”."
+
+#: src/nm-openvpn-service.c:1994
+#, c-format
+msgid "Invalid fragment size “%s”."
+msgstr "Notoğrı bölak ölçämi “%s”."
+
+#: src/nm-openvpn-service.c:2025
+msgid ""
+"A CRL directory can only be specified for connections available to all users"
+msgstr ""
+"CRL papkasını tek bütün faydalanuvçılarğa oçıq ulanışla üçün körsätip "
+"boladır"
+
+#: src/nm-openvpn-service.c:2117
+#, c-format
+msgid "Unknown connection type “%s”."
+msgstr "Nomaʼlum ulanış turi “%s”."
+
+#: src/nm-openvpn-service.c:2135
+#, c-format
+msgid "User “%s” not found, check NM_OPENVPN_USER."
+msgstr "“%s” faydalanuvçısı tapılmadı, NM_OPENVPN_USER nı tekşiring."
+
+#: src/nm-openvpn-service.c:2147
+#, c-format
+msgid "Group “%s” not found, check NM_OPENVPN_GROUP."
+msgstr "“%s” guruhı tapılmadı, NM_OPENVPN_GROUP nı tekşiring."
+
+#: src/nm-openvpn-service.c:2386
+msgid "Unhandled pending authentication."
+msgstr "Kutilädigän autentifikatsiya işlänmädi."
+
+#: src/nm-openvpn-service.c:2505
+msgid "Don’t quit when VPN connection terminates"
+msgstr "VPN ulanışı tugağanda çıqmaş"
+
+#: src/nm-openvpn-service.c:2506
+msgid "Enable verbose debug logging (may expose passwords)"
+msgstr "Batafsil sozlaş jurnalını yaqış (parolla körinişi mumkin)"
+
+#: src/nm-openvpn-service.c:2507
+msgid "D-Bus name to use for this instance"
+msgstr "Bu nusxa üçün işlätiladigän D-Bus atı"
+
+#: src/nm-openvpn-service.c:2535
+msgid ""
+"nm-openvpn-service provides integrated OpenVPN capability to NetworkManager."
+msgstr ""
+"nm-openvpn-service NetworkManager gä içigä qurılğan OpenVPN imkaniyatını "
+"beredir."

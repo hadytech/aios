@@ -1,0 +1,21 @@
+# Packages whose exact name in trixie / trixie-backports must be confirmed.
+# scripts/check-packages.sh keeps the ones that exist and writes them to
+# config/package-lists/65-confirmed.list.chroot; missing ones are listed in the build log.
+firmware-mediatek
+firmware-libertas
+firmware-intel-sound
+firmware-intel-graphics
+firmware-nvidia-gsp
+fwupd-amd64-signed
+gnome-bluetooth-sendto
+papers
+snapshot
+decibels
+showtime
+libreoffice-help-uz
+thunderbird-l10n-uz
+grub-btrfs
+timeshift-autosnap-apt
+# TPM2 support library (name changed in the t64 transition)
+libtss2-tcti-device0t64
+libtss2-tcti-device0

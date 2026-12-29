@@ -1,0 +1,11 @@
+#!/bin/sh
+# Called by apt before dpkg runs. Quiet, never blocks the update.
+command -v timeshift >/dev/null || exit 0
+[ -f /etc/timeshift/timeshift.json ] || exit 0
+[ "$(findmnt -no FSTYPE /)" = btrfs ] || exit 0
+stamp=/var/lib/aios/last-snapshot
+now=$(date +%s); last=$(cat "$stamp" 2>/dev/null || echo 0)
+[ $((now - last)) -lt 3600 ] && exit 0
+mkdir -p /var/lib/aios; echo "$now" > "$stamp"
+timeout 300 timeshift --create --scripted --tags O --comments "AIOS: before update" >/dev/null 2>&1 || true
+exit 0

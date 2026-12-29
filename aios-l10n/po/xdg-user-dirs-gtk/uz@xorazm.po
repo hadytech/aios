@@ -1,0 +1,59 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: xdg-user-dirs-gtk\n"
+"Language: uz@xorazm\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: ../update.c:186
+msgid "Update standard folders to current language?"
+msgstr "Standart papkala hazirgi tilgä yangılansınmı?"
+
+#: ../update.c:188
+msgid ""
+"You have logged in in a new language. You can automatically update the names"
+" of some standard folders in your home folder to match this language. The "
+"update would change the following folders:"
+msgstr ""
+"Siz yangı tildä tizimgä kirdingiz. Uy papkanggızdağı baʼzi standart papkala "
+"atın şu tilgä moslap avtomatik yangılay alasız. Yangılaş tövändägi papkalanı"
+" özgärtädir:"
+
+#: ../update.c:191
+msgid "_Keep Old Names"
+msgstr "Eski atlanı _saqlaş"
+
+#: ../update.c:192
+msgid "_Update Names"
+msgstr "Atlanı _yangılaş"
+
+#: ../update.c:218
+msgid "Current folder name"
+msgstr "Hazirgi papka atı"
+
+#: ../update.c:223
+msgid "New folder name"
+msgstr "Yangı papka atı"
+
+#: ../update.c:233
+msgid "Note that existing content will not be moved."
+msgstr "Bar tarkib köçirilmäsligini unutmang."
+
+#: ../update.c:240
+msgid "_Don't ask me this again"
+msgstr "Bunı _başqa soramaslıq"
+
+#: ../update.c:257
+msgid "There was an error updating the folders"
+msgstr "Papkalanı yangılaşda xata yüz berdi"
+
+#: ../user-dirs-update-gtk.desktop.in.h:1
+msgid "User folders update"
+msgstr "Faydalanuvçı papkaların yangılaş"
+
+#: ../user-dirs-update-gtk.desktop.in.h:2
+msgid "Update common folders names to match current locale"
+msgstr "Umumiy papkala atın hazirgi tilgä moslaş"

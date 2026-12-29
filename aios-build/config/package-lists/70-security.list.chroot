@@ -1,0 +1,16 @@
+# Security and privacy
+apparmor
+apparmor-profiles
+apparmor-profiles-extra
+apparmor-utils
+ufw
+gufw
+unattended-upgrades
+apt-listchanges
+needrestart
+bubblewrap
+# Disk unlock with the security chip (TPM) and a PIN; USB blocking while the screen is locked
+systemd-cryptsetup
+tpm2-tools
+mokutil
+usbguard

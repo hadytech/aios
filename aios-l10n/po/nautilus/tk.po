@@ -1,0 +1,5620 @@
+# Turkmen translation for nautilus, made for AIOS.
+# This file is distributed under the same license as the nautilus package.
+# Draft: machine-assisted by Claude, needs review by native speakers.
+msgid ""
+msgstr ""
+"Project-Id-Version: uz\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/nautilus/issues\n"
+"POT-Creation-Date: 2025-04-13 07:17+0000\n"
+"PO-Revision-Date: 2026-12-29 06:21+0000\n"
+"Last-Translator: AIOS translation team\n"
+"Language-Team: AIOS Türkmen dili\n"
+"Language: tk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: AIOS build_po.py\n"
+
+#: data/nautilus-autorun-software.desktop.in:3
+msgid "Run Software"
+msgstr "Programmany işlet"
+
+#: data/org.gnome.Nautilus.metainfo.xml.in.in:5
+#: data/org.gnome.Nautilus.desktop.in.in:3 src/nautilus-mime-actions.c:102
+#: src/nautilus-portal.c:521 src/resources/ui/nautilus-window.ui:123
+msgid "Files"
+msgstr "Faýllar"
+
+#: data/org.gnome.Nautilus.metainfo.xml.in.in:6
+#: data/org.gnome.Nautilus.desktop.in.in:4
+msgid "Access and organize files"
+msgstr "Faýllara gir we olary tertiple"
+
+#: data/org.gnome.Nautilus.metainfo.xml.in.in:8
+msgid ""
+"Files, also known as Nautilus, is the default file manager of the GNOME "
+"desktop. It provides a simple and integrated way of managing your files and "
+"browsing your file system."
+msgstr ""
+"Nautilus ady bilen hem tanalýan Faýllar GNOME iş stolunyň esasy faýl "
+"dolandyryjysydyr. Ol faýllaryňyzy dolandyrmagyň we faýl ulgamyňyzy gözden "
+"geçirmegiň ýönekeý we bitewi usulyny hödürleýär."
+
+#: data/org.gnome.Nautilus.metainfo.xml.in.in:12
+msgid ""
+"Nautilus supports all the basic functions of a file manager and more. It can"
+" search and manage your files and folders, both locally and on a network, "
+"read and write data to and from removable media, run scripts, and launch "
+"apps. It has three views: Icon Grid, Icon List, and Tree List. Its functions"
+" can be extended with plugins and scripts."
+msgstr ""
+"Nautilus faýl dolandyryjynyň ähli esasy funksiýalaryny we has köpüsini "
+"goldaýar. Ol faýllaryňyzy we bukjalaryňyzy ýerli we torda gözläp hem "
+"dolandyryp, aýrylýan göterijilere maglumat ýazyp we okap, skriptleri we "
+"programmalary işledip bilýär. Onuň üç görnüşi bar: nyşan tory, nyşan sanawy "
+"we agaç sanawy. Funksiýalaryny goşmaçalar we skriptler bilen giňeldip "
+"bolýar."
+
+#: data/org.gnome.Nautilus.metainfo.xml.in.in:53 src/nautilus-view.c:150
+msgid "Grid View"
+msgstr "Tor görnüşi"
+
+#: data/org.gnome.Nautilus.metainfo.xml.in.in:57 src/nautilus-view.c:154
+msgid "List View"
+msgstr "Sanaw görnüşi"
+
+#: data/org.gnome.Nautilus.metainfo.xml.in.in:61 src/nautilus-query.c:538
+#: src/nautilus-search-directory-file.c:225
+#: src/nautilus-search-directory-file.c:265
+#: src/resources/ui/nautilus-search-popover.ui:278
+msgid "Search"
+msgstr "Gözleg"
+
+#. Translators: Search terms to find this application. Do NOT translate or
+#. localize the semicolons! The list MUST also end with a semicolon!
+#: data/org.gnome.Nautilus.desktop.in.in:6
+msgid "folder;manager;explore;disk;filesystem;nautilus;"
+msgstr "bukja;dolandyryjy;gözden geçir;disk;faýl ulgamy;nautilus;"
+
+#: data/org.gnome.Nautilus.desktop.in.in:21
+msgid "New Window"
+msgstr "Täze penjire"
+
+#: data/org.gnome.nautilus.gschema.xml:82
+msgid "Always use the location entry, instead of the pathbar"
+msgstr "Ýol zolagynyň ýerine hemişe ýer giriziş meýdançasyny ulan"
+
+#: data/org.gnome.nautilus.gschema.xml:83
+msgid ""
+"If set to true, Files will always use a textual input entry for the location"
+" toolbar, instead of the pathbar."
+msgstr ""
+"Dogry bolsa, Faýllar ýer gural panelinde ýol zolagynyň ýerine hemişe tekst "
+"giriş meýdançasyny ulanar."
+
+#: data/org.gnome.nautilus.gschema.xml:87
+msgid "Where to perform recursive search"
+msgstr "Gaýtalanýan gözlegi nirede ýerine ýetirmeli"
+
+#: data/org.gnome.nautilus.gschema.xml:88
+msgid ""
+"Locations in which Files should search subfolders. Available values are "
+"“local-only”, “always”, “never”."
+msgstr ""
+"Faýllaryň içki bukjalarda gözlemeli ýerleri. Mümkin bahalar: “local-only”, "
+"“always”, “never”."
+
+#: data/org.gnome.nautilus.gschema.xml:92
+msgid "Filter the search dates using either last used or last modified"
+msgstr "Gözleg senelerini soňky ulanylan ýa-da soňky üýtgedilen boýunça süz"
+
+#: data/org.gnome.nautilus.gschema.xml:93
+msgid "Filter the search dates using either last used or last modified."
+msgstr "Gözleg senelerini soňky ulanylan ýa-da soňky üýtgedilen boýunça süz."
+
+#: data/org.gnome.nautilus.gschema.xml:97
+msgid "Whether to show a context menu item to delete permanently"
+msgstr "Hemişelik pozmak üçin kontekst menýu elementini görkezmelimi"
+
+#: data/org.gnome.nautilus.gschema.xml:98
+msgid ""
+"If set to true, Files will show a delete permanently context menu item to "
+"bypass the Trash."
+msgstr ""
+"Dogry bolsa, Faýllar zibil sebedini geçip hemişelik pozmak üçin kontekst "
+"menýu elementini görkezer."
+
+#: data/org.gnome.nautilus.gschema.xml:102
+msgid ""
+"Whether to show context menu items to create links from copied or selected "
+"files"
+msgstr ""
+"Göçürilen ýa-da saýlanan faýllardan salgylanma döretmek üçin kontekst menýu "
+"elementlerini görkezmelimi"
+
+#: data/org.gnome.nautilus.gschema.xml:103
+msgid ""
+"If set to true, Files will show context menu items to create links from the "
+"copied or selected files."
+msgstr ""
+"Dogry bolsa, Faýllar göçürilen ýa-da saýlanan faýllardan salgylanma döretmek"
+" üçin kontekst menýu elementlerini görkezer."
+
+#: data/org.gnome.nautilus.gschema.xml:108
+msgid "When to show number of items in a folder"
+msgstr "Bukjadaky elementleriň sanyny haçan görkezmeli"
+
+#: data/org.gnome.nautilus.gschema.xml:109
+msgid ""
+"Speed tradeoff for when to show the number of items in a folder. If set to "
+"“always” then always show item counts, even if the folder is on a remote "
+"server. If set to “local-only” then only show counts for local file systems."
+" If set to “never” then never bother to compute item counts."
+msgstr ""
+"Bukjadaky elementleriň sanyny görkezmek üçin tizlik ylalaşygy. “always” "
+"bolsa, bukja uzakdaky serwerde bolsa-da, hemişe san görkeziler. “local-only”"
+" bolsa, diňe ýerli faýl ulgamlary üçin görkeziler. “never” bolsa, san hiç "
+"haçan hasaplanmaz."
+
+#: data/org.gnome.nautilus.gschema.xml:113
+msgid "Type of click used to launch/open files"
+msgstr "Faýllary açmak üçin ulanylýan basyş görnüşi"
+
+#: data/org.gnome.nautilus.gschema.xml:114
+msgid ""
+"Possible values are “single” to launch files on a single click, or “double” "
+"to launch them on a double click."
+msgstr ""
+"Mümkin bahalar: faýllary bir basyşda açmak üçin “single” ýa-da iki basyşda "
+"açmak üçin “double”."
+
+#: data/org.gnome.nautilus.gschema.xml:118
+msgid "Show the package installer for unknown MIME types"
+msgstr "Näbelli MIME görnüşleri üçin bukja gurnaýjyny görkez"
+
+#: data/org.gnome.nautilus.gschema.xml:119
+msgid ""
+"Whether to show the user a package installer dialog in case an unknown MIME "
+"type is opened, in order to search for an app to handle it."
+msgstr ""
+"Näbelli MIME görnüşi açylanda, ony işläp biljek programmany gözlemek üçin "
+"ulanyja bukja gurnaýjy penjiresini görkezmelimi."
+
+#: data/org.gnome.nautilus.gschema.xml:123
+msgid "Use extra mouse button events in Files"
+msgstr "Faýllarda syçanyň goşmaça düwme wakalaryny ulan"
+
+#: data/org.gnome.nautilus.gschema.xml:124
+msgid ""
+"For users with mice that have “Forward” and “Back” buttons, this key will "
+"determine if any action is taken inside of Files when either is pressed."
+msgstr ""
+"“Öňe” we “Yza” düwmeleri bolan syçanly ulanyjylar üçin bu açar olaryň biri "
+"basylanda Faýllarda haýsydyr bir hereketiň edilýändigini kesgitleýär."
+
+#: data/org.gnome.nautilus.gschema.xml:128
+msgid "Mouse button to activate the “Forward” command in browser window"
+msgstr "Brauzer penjiresinde “Öňe” buýrugyny işjeňleşdirýän syçan düwmesi"
+
+#: data/org.gnome.nautilus.gschema.xml:129
+msgid ""
+"For users with mice that have buttons for “Forward” and “Back”, this key "
+"will set which button activates the “Forward” command in a browser window. "
+"Possible values range between 6 and 14."
+msgstr ""
+"“Öňe” we “Yza” düwmeleri bolan syçanly ulanyjylar üçin bu açar brauzer "
+"penjiresinde “Öňe” buýrugyny haýsy düwmäniň işjeňleşdirýändigini belleýär. "
+"Mümkin bahalar 6-dan 14-e çenli."
+
+#: data/org.gnome.nautilus.gschema.xml:133
+msgid "Mouse button to activate the “Back” command in browser window"
+msgstr "Brauzer penjiresinde “Yza” buýrugyny işjeňleşdirýän syçan düwmesi"
+
+#: data/org.gnome.nautilus.gschema.xml:134
+msgid ""
+"For users with mice that have buttons for “Forward” and “Back”, this key "
+"will set which button activates the “Back” command in a browser window. "
+"Possible values range between 6 and 14."
+msgstr ""
+"“Öňe” we “Yza” düwmeleri bolan syçanly ulanyjylar üçin bu açar brauzer "
+"penjiresinde “Yza” buýrugyny haýsy düwmäniň işjeňleşdirýändigini belleýär. "
+"Mümkin bahalar 6-dan 14-e çenli."
+
+#: data/org.gnome.nautilus.gschema.xml:139
+msgid "When to show thumbnails of files"
+msgstr "Faýllaryň kiçi suratlaryny haçan görkezmeli"
+
+#: data/org.gnome.nautilus.gschema.xml:140
+msgid ""
+"Speed trade-off for when to show a file as a thumbnail. If set to “always” "
+"then always thumbnail, even if the folder is on a remote server. If set to "
+"“local-only” then only show thumbnails for local file systems. If set to "
+"“never” then never bother to thumbnail files, just use a generic icon. "
+"Despite what the name may suggest, this applies to any previewable file "
+"type."
+msgstr ""
+"Faýly kiçi surat hökmünde görkezmek üçin tizlik ylalaşygy. “always” bolsa, "
+"bukja uzakdaky serwerde bolsa-da, hemişe kiçi surat görkeziler. “local-only”"
+" bolsa, diňe ýerli faýl ulgamlary üçin. “never” bolsa, kiçi surat "
+"döredilmez, umumy nyşan ulanylar. Adyna garamazdan, bu öňünden görüp bolýan "
+"ähli faýl görnüşlerine degişlidir."
+
+#: data/org.gnome.nautilus.gschema.xml:144
+msgid "Maximum image size for thumbnailing"
+msgstr "Kiçi surat üçin iň uly surat ölçegi"
+
+#: data/org.gnome.nautilus.gschema.xml:145
+msgid ""
+"Images over this size (in megabytes) won’t be thumbnailed. The purpose of "
+"this setting is to avoid thumbnailing large images that may take a long time"
+" to load or use lots of memory."
+msgstr ""
+"Bu ölçegden (megabaýtda) uly suratlaryň kiçi suraty döredilmez. Bu "
+"sazlamanyň maksady uzak ýüklenýän ýa-da köp ýat ulanýan uly suratlaryň kiçi "
+"suratyny döretmezlikdir."
+
+#: data/org.gnome.nautilus.gschema.xml:152
+msgid "Default sort order"
+msgstr "Deslapky tertipleşdiriş"
+
+#: data/org.gnome.nautilus.gschema.xml:153
+msgid ""
+"The default sort-order for items in the icon view. Possible values are "
+"“name”, “size”, “type”, “mtime”, “atime” and “starred”."
+msgstr ""
+"Nyşan görnüşindäki elementler üçin deslapky tertipleşdiriş. Mümkin bahalar: "
+"“name”, “size”, “type”, “mtime”, “atime” we “starred”."
+
+#: data/org.gnome.nautilus.gschema.xml:157
+msgid "Reverse sort order in new windows"
+msgstr "Täze penjirelerde ters tertipleşdiriş"
+
+#: data/org.gnome.nautilus.gschema.xml:158
+msgid ""
+"If true, files in new windows will be sorted in reverse order. I.e., if "
+"sorted by name, then instead of sorting the files from “a” to “z”, they will"
+" be sorted from “z” to “a”; if sorted by size, instead of being "
+"incrementally they will be sorted decrementally."
+msgstr ""
+"Dogry bolsa, täze penjirelerdäki faýllar ters tertipde tertipleşdiriler. "
+"Meselem, ady boýunça bolsa, “a”-dan “z”-e däl-de, “z”-den “a”-a; ölçegi "
+"boýunça bolsa, artýan tertipde däl-de, kemelýän tertipde tertipleşdiriler."
+
+#: data/org.gnome.nautilus.gschema.xml:168
+msgid "Default folder viewer"
+msgstr "Deslapky bukja görüji"
+
+#: data/org.gnome.nautilus.gschema.xml:169
+msgid ""
+"When a folder is visited this viewer is used. Possible values are “list-"
+"view”, and “icon-view”."
+msgstr ""
+"Bukja açylanda bu görüji ulanylýar. Mümkin bahalar: “list-view” we “icon-"
+"view”."
+
+#: data/org.gnome.nautilus.gschema.xml:173
+msgid "Whether to show hidden files"
+msgstr "Gizlin faýllary görkezmelimi"
+
+#: data/org.gnome.nautilus.gschema.xml:174
+msgid ""
+"This key is deprecated and ignored. The “show-hidden” key from "
+"“org.gtk.Settings.FileChooser” is now used instead."
+msgstr ""
+"Bu açar könelen we hasaba alynmaýar. Onuň ýerine "
+"“org.gtk.Settings.FileChooser”-däki “show-hidden” açary ulanylýar."
+
+#: data/org.gnome.nautilus.gschema.xml:178
+msgid "Whether GTK 4 settings migration happened"
+msgstr "GTK 4 sazlamalaryny göçürmek ýerine ýetirildimi"
+
+#: data/org.gnome.nautilus.gschema.xml:179
+msgid ""
+"Whether settings shared with GtkFileChooser have been migrated from their "
+"GTK 3 keys to the GTK 4 ones."
+msgstr ""
+"GtkFileChooser bilen paýlaşylýan sazlamalar GTK 3 açarlaryndan GTK 4 "
+"açarlaryna geçirildimi."
+
+#: data/org.gnome.nautilus.gschema.xml:183
+msgid ""
+"Whether to open the hovered folder after a timeout when drag and drop "
+"operation"
+msgstr "Süýräp goýmakda üstündäki bukjany belli wagtdan soň açmalymy"
+
+#: data/org.gnome.nautilus.gschema.xml:184
+msgid ""
+"If this is set to true, when performing a drag and drop operation the "
+"hovered folder will open automatically after a timeout."
+msgstr ""
+"Dogry bolsa, süýräp goýmak amalynda üstündäki bukja belli wagtdan soň "
+"awtomatik açylar."
+
+#: data/org.gnome.nautilus.gschema.xml:188
+msgid ""
+"Whether to have full text search enabled by default when opening a new "
+"window/tab"
+msgstr ""
+"Täze penjire/goýma açylanda doly tekst gözlegi deslapky açyk bolmalymy"
+
+#: data/org.gnome.nautilus.gschema.xml:189
+msgid ""
+"If set to true, Files will also match the file contents besides the name. "
+"This toggles the default active state, which can still be overridden in the "
+"search popover"
+msgstr ""
+"Dogry bolsa, Faýllar adyndan başga faýlyň mazmunyny hem gözlär. Bu deslapky "
+"ýagdaýy üýtgedýär, ony gözleg penjirejiginde henizem üýtgedip bolýar"
+
+#: data/org.gnome.nautilus.gschema.xml:193
+msgid "How to display file timestamps in the views"
+msgstr "Faýl wagt bellikleri görnüşlerde nähili görkezilmeli"
+
+#: data/org.gnome.nautilus.gschema.xml:194
+msgid ""
+"If set to 'simple', Files will show Today and Yesterday with time, otherwise"
+" the exact date without time. If set to 'detailed', it will always show the "
+"exact date and time."
+msgstr ""
+"'simple' bolsa, Faýllar Şu gün we Düýn sözlerini wagt bilen, beýleki "
+"ýagdaýda wagtsyz takyk senäni görkezer. 'detailed' bolsa, hemişe takyk "
+"senäni we wagty görkezer."
+
+#: data/org.gnome.nautilus.gschema.xml:201
+msgid "Default format for compressing files"
+msgstr "Faýllary gysmak üçin deslapky format"
+
+#: data/org.gnome.nautilus.gschema.xml:202
+msgid "The format that will be selected when compressing files."
+msgstr "Faýllar gysylanda saýlanjak format."
+
+#: data/org.gnome.nautilus.gschema.xml:209
+msgid "List of possible captions on icons"
+msgstr "Nyşanlaryň aşagyndaky mümkin ýazgylaryň sanawy"
+
+#: data/org.gnome.nautilus.gschema.xml:210
+msgid ""
+"A list of captions below an icon in the icon view. The actual number of "
+"captions shown depends on the zoom level. Some possible values are: “size”, "
+"“type”, “date_modified”, “owner”, “group”, “permissions”, and “mime_type”."
+msgstr ""
+"Nyşan görnüşinde nyşanyň aşagyndaky ýazgylaryň sanawy. Görkezilýän "
+"ýazgylaryň sany ulaltma derejesine bagly. Käbir mümkin bahalar: “size”, "
+"“type”, “date_modified”, “owner”, “group”, “permissions” we “mime_type”."
+
+#: data/org.gnome.nautilus.gschema.xml:219
+msgid "Default icon view zoom level"
+msgstr "Nyşan görnüşiniň deslapky ulaltma derejesi"
+
+#: data/org.gnome.nautilus.gschema.xml:230
+msgid "Default list view zoom level"
+msgstr "Sanaw görnüşiniň deslapky ulaltma derejesi"
+
+#: data/org.gnome.nautilus.gschema.xml:234
+msgid "Columns visible in list view"
+msgstr "Sanaw görnüşinde görünýän sütünler"
+
+#: data/org.gnome.nautilus.gschema.xml:238
+msgid "Column order in list view"
+msgstr "Sanaw görnüşinde sütünleriň tertibi"
+
+#: data/org.gnome.nautilus.gschema.xml:242
+msgid "Use tree view"
+msgstr "Agaç görnüşini ulan"
+
+#: data/org.gnome.nautilus.gschema.xml:243
+msgid ""
+"Whether a tree should be used for list view navigation instead of a flat "
+"list."
+msgstr "Sanaw görnüşinde tekiz sanawyň ýerine agaç ulanylmalymy."
+
+#: data/org.gnome.nautilus.gschema.xml:250
+#: data/org.gnome.nautilus.gschema.xml:260
+msgid "Initial size of the window"
+msgstr "Penjiräniň başlangyç ölçegi"
+
+#: data/org.gnome.nautilus.gschema.xml:251
+#: data/org.gnome.nautilus.gschema.xml:261
+msgid "A tuple containing the initial width and height of the app window."
+msgstr "Programma penjiresiniň başlangyç inini we beýikligini saklaýan jübüt."
+
+#: data/org.gnome.nautilus.gschema.xml:255
+msgid "Whether the navigation window should be maximized"
+msgstr "Nawigasiýa penjiresi giňeldilmelimi"
+
+#: data/org.gnome.nautilus.gschema.xml:256
+msgid "Whether the navigation window should be maximized by default."
+msgstr "Nawigasiýa penjiresi deslapky giňeldilen bolmalymy."
+
+#: eel/eel-stock-dialogs.c:194
+msgid "You can stop this operation by clicking cancel."
+msgstr "Bu amaly ýatyr düwmesine basyp togtadyp bilersiňiz."
+
+#: eel/eel-stock-dialogs.c:196 src/nautilus-autorun-software.c:223
+#: src/nautilus-file-chooser.c:240 src/nautilus-file-operations.c:274
+#: src/nautilus-mime-actions.c:610 src/nautilus-mime-actions.c:1024
+#: src/nautilus-mime-actions.c:1336
+#: src/resources/ui/nautilus-app-chooser.ui:90
+#: src/resources/ui/nautilus-batch-rename-dialog.ui:106
+#: src/resources/ui/nautilus-compress-dialog.ui:17
+#: src/resources/ui/nautilus-file-conflict-dialog.ui:15
+#: src/resources/ui/nautilus-file-properties-change-permissions.ui:14
+#: src/resources/ui/nautilus-files-view-select-items.ui:15
+#: src/resources/ui/nautilus-operations-ui-manager-request-passphrase.ui:16
+#: src/resources/ui/nautilus-search-types-dialog.ui:18
+msgid "_Cancel"
+msgstr "_Ýatyr"
+
+#: extensions/audio-video-properties/totem-properties-view.c:85
+#, c-format
+msgid "%d hour"
+msgid_plural "%d hours"
+msgstr[0] "%d sagat"
+
+#: extensions/audio-video-properties/totem-properties-view.c:87
+#, c-format
+msgid "%d minute"
+msgid_plural "%d minutes"
+msgstr[0] "%d minut"
+
+#: extensions/audio-video-properties/totem-properties-view.c:90
+#, c-format
+msgid "%d second"
+msgid_plural "%d seconds"
+msgstr[0] "%d sekunt"
+
+#. 5 hours 2 minutes 12 seconds
+#: extensions/audio-video-properties/totem-properties-view.c:96
+#, c-format
+msgctxt "time"
+msgid "%s %s %s"
+msgstr "%s %s %s"
+
+#. 2 minutes 12 seconds
+#: extensions/audio-video-properties/totem-properties-view.c:101
+#, c-format
+msgctxt "time"
+msgid "%s %s"
+msgstr "%s %s"
+
+#. 0 seconds
+#: extensions/audio-video-properties/totem-properties-view.c:111
+msgid "0 seconds"
+msgstr "0 sekunt"
+
+#: extensions/audio-video-properties/totem-properties-view.c:131
+#: extensions/image-properties/nautilus-image-properties-model.c:238
+#: src/nautilus-batch-rename-dialog.h:163
+#: src/resources/ui/nautilus-batch-rename-dialog.ui:53
+msgid "Title"
+msgstr "Ady"
+
+#: extensions/audio-video-properties/totem-properties-view.c:132
+msgid "Artist"
+msgstr "Ýerine ýetiriji"
+
+#: extensions/audio-video-properties/totem-properties-view.c:133
+msgid "Album"
+msgstr "Albom"
+
+#: extensions/audio-video-properties/totem-properties-view.c:156
+msgid "Comment"
+msgstr "Teswir"
+
+#: extensions/audio-video-properties/totem-properties-view.c:167
+#: extensions/audio-video-properties/totem-properties-view.c:176
+msgid "Year"
+msgstr "Ýyl"
+
+#: extensions/audio-video-properties/totem-properties-view.c:223
+#, c-format
+msgid "%d kbps"
+msgstr "%d kbit/s"
+
+#: extensions/audio-video-properties/totem-properties-view.c:239
+#, c-format
+msgid "%d × %d"
+msgstr "%d × %d"
+
+#: extensions/audio-video-properties/totem-properties-view.c:240
+msgid "Dimensions"
+msgstr "Ölçegleri"
+
+#: extensions/audio-video-properties/totem-properties-view.c:243
+msgid "Video Codec"
+msgstr "Wideo kodek"
+
+#: extensions/audio-video-properties/totem-properties-view.c:244
+msgid "Video Bit Rate"
+msgstr "Wideo bit tizligi"
+
+#: extensions/audio-video-properties/totem-properties-view.c:257
+#, c-format
+msgid "%0.2f frame per second"
+msgid_plural "%0.2f frames per second"
+msgstr[0] "Sekuntda %0.2f kadr"
+
+#: extensions/audio-video-properties/totem-properties-view.c:261
+msgid "Frame Rate"
+msgstr "Kadr tizligi"
+
+#: extensions/audio-video-properties/totem-properties-view.c:272
+msgid "Audio Codec"
+msgstr "Ses kodek"
+
+#: extensions/audio-video-properties/totem-properties-view.c:274
+msgid "Audio Bit Rate"
+msgstr "Ses bit tizligi"
+
+#: extensions/audio-video-properties/totem-properties-view.c:289
+msgid "Sample Rate"
+msgstr "Diskretizasiýa ýygylygy"
+
+#: extensions/audio-video-properties/totem-properties-view.c:300
+msgid "Surround"
+msgstr "Gurşap alýan ses"
+
+#: extensions/audio-video-properties/totem-properties-view.c:304
+msgid "Mono"
+msgstr "Mono"
+
+#: extensions/audio-video-properties/totem-properties-view.c:308
+msgid "Stereo"
+msgstr "Stereo"
+
+#: extensions/audio-video-properties/totem-properties-view.c:314
+msgid "Channels"
+msgstr "Kanallar"
+
+#. Some sort of failure occurred. How 'bout we tell the user?
+#: extensions/audio-video-properties/totem-properties-view.c:338
+#: extensions/image-properties/nautilus-image-properties-model.c:280
+#: src/nautilus-application.c:185 src/nautilus-window-slot.c:1846
+msgid "Oops! Something went wrong."
+msgstr "Wah! Bir zat nädogry boldy."
+
+#: extensions/audio-video-properties/totem-properties-view.c:349
+msgid "Audio and Video Properties"
+msgstr "Ses we wideo häsiýetleri"
+
+#: extensions/audio-video-properties/totem-properties-view.c:353
+msgid "Audio Properties"
+msgstr "Ses häsiýetleri"
+
+#: extensions/audio-video-properties/totem-properties-view.c:357
+msgid "Video Properties"
+msgstr "Wideo häsiýetleri"
+
+#: extensions/audio-video-properties/totem-properties-view.c:365
+msgid "Duration"
+msgstr "Dowamlylygy"
+
+#: extensions/audio-video-properties/totem-properties-view.c:370
+msgid "Container"
+msgstr "Konteýner"
+
+#: extensions/audio-video-properties/totem-properties-view.c:400
+msgid "Audio/Video Properties"
+msgstr "Ses/wideo häsiýetleri"
+
+#: extensions/image-properties/nautilus-image-properties-model.c:121
+msgid "Image Type"
+msgstr "Suratyň görnüşi"
+
+#: extensions/image-properties/nautilus-image-properties-model.c:143
+#: extensions/image-properties/nautilus-image-properties-model.c:151
+#, c-format
+msgid "%d pixel"
+msgid_plural "%d pixels"
+msgstr[0] "%d piksel"
+
+#: extensions/image-properties/nautilus-image-properties-model.c:148
+msgid "Width"
+msgstr "Ini"
+
+#: extensions/image-properties/nautilus-image-properties-model.c:156
+msgid "Height"
+msgstr "Beýikligi"
+
+#: extensions/image-properties/nautilus-image-properties-model.c:228
+msgid "Camera Brand"
+msgstr "Kameranyň markasy"
+
+#: extensions/image-properties/nautilus-image-properties-model.c:229
+#: src/resources/ui/nautilus-batch-rename-dialog.ui:28
+msgid "Camera Model"
+msgstr "Kameranyň modeli"
+
+#: extensions/image-properties/nautilus-image-properties-model.c:230
+msgid "Exposure Time"
+msgstr "Ekspozisiýa wagty"
+
+#: extensions/image-properties/nautilus-image-properties-model.c:231
+msgid "Exposure Program"
+msgstr "Ekspozisiýa programmasy"
+
+#: extensions/image-properties/nautilus-image-properties-model.c:232
+msgid "Aperture Value"
+msgstr "Diafragma bahasy"
+
+#: extensions/image-properties/nautilus-image-properties-model.c:233
+msgid "ISO Speed Rating"
+msgstr "ISO duýgurlygy"
+
+#: extensions/image-properties/nautilus-image-properties-model.c:234
+msgid "Flash Fired"
+msgstr "Fleş işledi"
+
+#: extensions/image-properties/nautilus-image-properties-model.c:235
+msgid "Metering Mode"
+msgstr "Ölçeg tertibi"
+
+#: extensions/image-properties/nautilus-image-properties-model.c:236
+msgid "Focal Length"
+msgstr "Fokus aralygy"
+
+#: extensions/image-properties/nautilus-image-properties-model.c:237
+msgid "Software"
+msgstr "Programma üpjünçiligi"
+
+#: extensions/image-properties/nautilus-image-properties-model.c:239
+msgid "Description"
+msgstr "Düşündiriş"
+
+#: extensions/image-properties/nautilus-image-properties-model.c:240
+msgid "Keywords"
+msgstr "Açar sözler"
+
+#: extensions/image-properties/nautilus-image-properties-model.c:241
+msgid "Creator"
+msgstr "Döreden"
+
+#: extensions/image-properties/nautilus-image-properties-model.c:242
+msgid "Created On"
+msgstr "Döredilen senesi"
+
+#: extensions/image-properties/nautilus-image-properties-model.c:243
+msgid "Copyright"
+msgstr "Awtorlyk hukugy"
+
+#: extensions/image-properties/nautilus-image-properties-model.c:244
+msgid "Rating"
+msgstr "Baha"
+
+#. Translators: "N" and "S" stand for
+#. * north and south in GPS coordinates.
+#: extensions/image-properties/nautilus-image-properties-model.c:254
+msgid "N"
+msgstr "D"
+
+#: extensions/image-properties/nautilus-image-properties-model.c:254
+msgid "S"
+msgstr "G"
+
+#. Translators: "E" and "W" stand for
+#. * east and west in GPS coordinates.
+#: extensions/image-properties/nautilus-image-properties-model.c:258
+msgid "E"
+msgstr "G"
+
+#: extensions/image-properties/nautilus-image-properties-model.c:258
+msgid "W"
+msgstr "B"
+
+#: extensions/image-properties/nautilus-image-properties-model.c:261
+msgid "Coordinates"
+msgstr "Koordinatlar"
+
+#: extensions/image-properties/nautilus-image-properties-model.c:280
+msgid "Failed to load image information"
+msgstr "Surat maglumatyny ýükläp bolmady"
+
+#: extensions/image-properties/nautilus-image-properties-model.c:510
+msgid "Image Properties"
+msgstr "Surat häsiýetleri"
+
+#: src/nautilus-application.c:188
+#, c-format
+msgid ""
+"Unable to create a required folder. Please create the following folder, or set permissions such that it can be created:\n"
+"%s"
+msgstr ""
+"Gerekli bukjany döredip bolmaýar. Şu bukjany dörediň ýa-da ony döretmäge mümkinçilik berjek rugsatlary belläň:\n"
+"%s"
+
+#: src/nautilus-application.c:195
+#, c-format
+msgid ""
+"Unable to create required folders. Please create the following folders, or set permissions such that they can be created:\n"
+"%s"
+msgstr ""
+"Gerekli bukjalary döredip bolmaýar. Şu bukjalary dörediň ýa-da olary döretmäge mümkinçilik berjek rugsatlary belläň:\n"
+"%s"
+
+#: src/nautilus-application.c:592
+msgid "--quit cannot be used with URIs."
+msgstr "--quit URI-ler bilen ulanylyp bilinmez."
+
+#: src/nautilus-application.c:601
+msgid "--select must be used with at least an URI."
+msgstr "--select iň azyndan bir URI bilen ulanylmaly."
+
+#: src/nautilus-application.c:744
+msgid "There was an error displaying help"
+msgstr "Kömegi görkezmekde ýalňyşlyk ýüze çykdy"
+
+#: src/nautilus-application.c:745 src/nautilus-autorun-software.c:161
+#: src/nautilus-mime-actions.c:1195 src/nautilus-ui-utilities.c:437
+msgid "_OK"
+msgstr "_Bolýar"
+
+#: src/nautilus-application.c:864
+#, c-format
+msgid ""
+"“%s” is an internal protocol. Opening this location directly is not "
+"supported."
+msgstr "“%s” içki protokol. Bu ýeri gönüden-göni açmak goldanmaýar."
+
+#: src/nautilus-application.c:954
+msgid "Show the version of the program."
+msgstr "Programmanyň wersiýasyny görkez."
+
+#: src/nautilus-application.c:958
+msgid "Always open a new window for browsing specified URIs"
+msgstr "Görkezilen URI-leri gözden geçirmek üçin hemişe täze penjire aç"
+
+#: src/nautilus-application.c:962
+msgid "Quit Nautilus."
+msgstr "Nautilus-dan çyk."
+
+#: src/nautilus-application.c:966
+msgid "Select specified URI in parent folder."
+msgstr "Görkezilen URI-ni ene bukjada saýla."
+
+#: src/nautilus-application.c:968
+msgid "[URI…]"
+msgstr "[URI…]"
+
+#: src/nautilus-app-chooser.c:74
+#, c-format
+msgid "Error while setting “%s” as default app: %s"
+msgstr "“%s” deslapky programma edilip bellenende ýalňyşlyk: %s"
+
+#: src/nautilus-app-chooser.c:77
+msgid "Could not set as default"
+msgstr "Deslapky edip bellenip bilinmedi"
+
+#: src/nautilus-app-chooser.c:79
+msgid "OK"
+msgstr "Bolýar"
+
+#. Translators: %s is the filename.  i.e. "Choose an app to open test.jpg"
+#: src/nautilus-app-chooser.c:194
+#, c-format
+msgid "Choose an app to open <b>%s</b>"
+msgstr "<b>%s</b> açmak üçin programma saýlaň"
+
+#: src/nautilus-app-chooser.c:200
+msgid "Open Items"
+msgstr "Elementleri aç"
+
+#: src/nautilus-app-chooser.c:204
+msgid "Open Folder"
+msgstr "Bukjany aç"
+
+#: src/nautilus-app-chooser.c:208 src/resources/ui/nautilus-app-chooser.ui:5
+msgid "Open File"
+msgstr "Faýly aç"
+
+#: src/nautilus-autorun-software.c:142 src/nautilus-autorun-software.c:145
+#, c-format
+msgid ""
+"Unable to start the program:\n"
+"%s"
+msgstr ""
+"Programmany başladyp bolmady:\n"
+"%s"
+
+#: src/nautilus-autorun-software.c:150
+msgid "The program is not marked as executable."
+msgstr "Programma ýerine ýetirilýän diýlip bellenmedik."
+
+#: src/nautilus-autorun-software.c:153
+#, c-format
+msgid "Unable to locate the program"
+msgstr "Programmany tapyp bolmady"
+
+#: src/nautilus-autorun-software.c:159
+msgid "Oops! There was a problem running this software."
+msgstr "Wah! Bu programmany işletmekde mesele ýüze çykdy."
+
+#: src/nautilus-autorun-software.c:189
+msgid "If you don’t trust this location or aren’t sure, press Cancel."
+msgstr ""
+"Bu ýere ynanmaýan bolsaňyz ýa-da ikirjiňlenýän bolsaňyz, Ýatyr düwmesine "
+"basyň."
+
+#: src/nautilus-autorun-software.c:191
+#, c-format
+msgid ""
+"“%s” contains software intended to be automatically started. Would you like "
+"to run it?"
+msgstr ""
+"“%s” awtomatik başlamaly programma üpjünçiligini saklaýar. Ony işletmek "
+"isleýärsiňizmi?"
+
+#: src/nautilus-autorun-software.c:224
+msgid "_Run"
+msgstr "_Işlet"
+
+#: src/nautilus-batch-rename-dialog.c:708
+#, c-format
+msgid "“%s” would not be a unique new name."
+msgstr "“%s” gaýtalanmaýan täze at bolmaz."
+
+#: src/nautilus-batch-rename-dialog.c:714
+#, c-format
+msgid "“%s” would conflict with an existing file."
+msgstr "“%s” bar bolan faýl bilen gabat geler."
+
+#: src/nautilus-batch-rename-dialog.c:1181
+msgid "Name cannot be empty."
+msgstr "Ady boş bolup bilmez."
+
+#: src/nautilus-batch-rename-dialog.c:1187
+msgid "Name cannot contain “/”."
+msgstr "Adyň içinde “/” bolup bilmez."
+
+#: src/nautilus-batch-rename-dialog.c:1193
+msgid "“.” is not a valid name."
+msgstr "“.” dogry at däl."
+
+#: src/nautilus-batch-rename-dialog.c:1199
+msgid "“..” is not a valid name."
+msgstr "“..” dogry at däl."
+
+#: src/nautilus-batch-rename-dialog.c:1869
+#, c-format
+msgid "Rename %d Folder"
+msgid_plural "Rename %d Folders"
+msgstr[0] "%d bukjanyň adyny üýtget"
+
+#: src/nautilus-batch-rename-dialog.c:1877
+#, c-format
+msgid "Rename %d File"
+msgid_plural "Rename %d Files"
+msgstr[0] "%d faýlyň adyny üýtget"
+
+#. To translators: %d is the total number of files and folders.
+#. * Singular case of the string is never used
+#: src/nautilus-batch-rename-dialog.c:1887
+#, c-format
+msgid "Rename %d File and Folder"
+msgid_plural "Rename %d Files and Folders"
+msgstr[0] "%d faýlyň we bukjanyň adyny üýtget"
+
+#: src/nautilus-batch-rename-dialog.h:87
+#: src/resources/ui/nautilus-batch-rename-dialog.ui:73
+msgid "Original Name (Ascending)"
+msgstr "Asyl ady (artýan)"
+
+#: src/nautilus-batch-rename-dialog.h:92
+#: src/resources/ui/nautilus-batch-rename-dialog.ui:78
+msgid "Original Name (Descending)"
+msgstr "Asyl ady (kemelýän)"
+
+#: src/nautilus-batch-rename-dialog.h:97
+#: src/resources/ui/nautilus-batch-rename-dialog.ui:83
+msgid "First Modified"
+msgstr "Ilkinji üýtgedilen"
+
+#: src/nautilus-batch-rename-dialog.h:102
+#: src/resources/ui/nautilus-batch-rename-dialog.ui:88
+msgid "Last Modified"
+msgstr "Soňky üýtgedilen"
+
+#: src/nautilus-batch-rename-dialog.h:107
+msgid "First Created"
+msgstr "Ilkinji döredilen"
+
+#: src/nautilus-batch-rename-dialog.h:112
+msgid "Last Created"
+msgstr "Soňky döredilen"
+
+#: src/nautilus-batch-rename-dialog.h:121
+msgid "Camera model"
+msgstr "Kameranyň modeli"
+
+#: src/nautilus-batch-rename-dialog.h:128
+msgid "Creation date"
+msgstr "Döredilen senesi"
+
+#: src/nautilus-batch-rename-dialog.h:135
+msgid "Season number"
+msgstr "Möwsümiň belgisi"
+
+#: src/nautilus-batch-rename-dialog.h:142
+msgid "Episode number"
+msgstr "Bölümiň belgisi"
+
+#: src/nautilus-batch-rename-dialog.h:149
+msgid "Track number"
+msgstr "Aýdymyň belgisi"
+
+#: src/nautilus-batch-rename-dialog.h:156
+msgid "Artist name"
+msgstr "Ýerine ýetirijiniň ady"
+
+#: src/nautilus-batch-rename-dialog.h:170
+msgid "Album name"
+msgstr "Albomyň ady"
+
+#: src/nautilus-batch-rename-dialog.h:177
+msgid "Original file name"
+msgstr "Asyl faýl ady"
+
+#: src/nautilus-batch-rename-dialog.h:188
+msgid "1, 2, 3"
+msgstr "1, 2, 3"
+
+#: src/nautilus-batch-rename-dialog.h:195
+msgid "01, 02, 03"
+msgstr "01, 02, 03"
+
+#: src/nautilus-batch-rename-dialog.h:202
+msgid "001, 002, 003"
+msgstr "001, 002, 003"
+
+#: src/nautilus-bookmark.c:110 src/nautilus-file-utilities.c:59
+#: src/nautilus-pathbar.c:416 src/nautilus-shell-search-provider.c:342
+#: src/nautilus-window.c:141 src/gtk/nautilusgtkplacessidebar.c:670
+msgid "Home"
+msgstr "Öý"
+
+#: src/nautilus-clipboard.c:80
+#, c-format
+msgid "Clipboard string cannot be NULL."
+msgstr "Alyş-çalyş buferiniň setiri NULL bolup bilmez."
+
+#. Translators: Do not translate 'cut' and 'copy'. These are literal keywords.
+#: src/nautilus-clipboard.c:89
+#, c-format
+msgid "Nautilus Clipboard must begin with “cut” or “copy”."
+msgstr "Nautilus alyş-çalyş buferi “cut” ýa-da “copy” bilen başlamaly."
+
+#: src/nautilus-clipboard.c:98
+#, c-format
+msgid "Nautilus Clipboard must not have empty lines."
+msgstr "Nautilus alyş-çalyş buferinde boş setirler bolmaly däl."
+
+#: src/nautilus-column-chooser.c:358
+msgid "View More"
+msgstr "Has köp gör"
+
+#: src/nautilus-column-utilities.c:69 src/gtk/nautilusgtkplacessidebar.c:1980
+msgid "Name"
+msgstr "Ady"
+
+#: src/nautilus-column-utilities.c:70
+msgid "The name and icon of the file."
+msgstr "Faýlyň ady we nyşany."
+
+#: src/nautilus-column-utilities.c:76
+msgid "Size"
+msgstr "Ölçegi"
+
+#: src/nautilus-column-utilities.c:77
+msgid "The size of the file."
+msgstr "Faýlyň ölçegi."
+
+#: src/nautilus-column-utilities.c:83
+msgid "Type"
+msgstr "Görnüşi"
+
+#: src/nautilus-column-utilities.c:84
+msgid "The type of the file."
+msgstr "Faýlyň görnüşi."
+
+#: src/nautilus-column-utilities.c:90
+#: src/resources/ui/nautilus-properties-window.ui:444
+msgid "Modified"
+msgstr "Üýtgedilen"
+
+#: src/nautilus-column-utilities.c:91
+msgid "The date the file was modified."
+msgstr "Faýlyň üýtgedilen senesi."
+
+#: src/nautilus-column-utilities.c:99
+msgid "Detailed Type"
+msgstr "Jikme-jik görnüşi"
+
+#: src/nautilus-column-utilities.c:100
+msgid "The detailed type of the file."
+msgstr "Faýlyň jikme-jik görnüşi."
+
+#: src/nautilus-column-utilities.c:106
+#: src/resources/ui/nautilus-properties-window.ui:430
+msgid "Accessed"
+msgstr "Açylan"
+
+#: src/nautilus-column-utilities.c:107
+msgid "The date the file was accessed."
+msgstr "Faýlyň soňky açylan senesi."
+
+#: src/nautilus-column-utilities.c:115
+#: src/resources/ui/nautilus-properties-window.ui:458
+msgid "Created"
+msgstr "Döredilen"
+
+#: src/nautilus-column-utilities.c:116
+msgid "The date the file was created."
+msgstr "Faýlyň döredilen senesi."
+
+#: src/nautilus-column-utilities.c:125
+#: src/resources/ui/nautilus-file-properties-change-permissions.ui:35
+msgid "Owner"
+msgstr "Eýesi"
+
+#: src/nautilus-column-utilities.c:126
+msgid "The owner of the file."
+msgstr "Faýlyň eýesi."
+
+#: src/nautilus-column-utilities.c:133
+#: src/resources/ui/nautilus-file-properties-change-permissions.ui:52
+msgid "Group"
+msgstr "Topar"
+
+#: src/nautilus-column-utilities.c:134
+msgid "The group of the file."
+msgstr "Faýlyň topary."
+
+#: src/nautilus-column-utilities.c:141
+msgid "Permissions"
+msgstr "Rugsatlar"
+
+#: src/nautilus-column-utilities.c:142
+msgid "The permissions of the file."
+msgstr "Faýlyň rugsatlary."
+
+#: src/nautilus-column-utilities.c:149
+#: src/resources/ui/nautilus-toolbar-view-menu.ui:51
+msgid "Recency"
+msgstr "Täzeligi"
+
+#: src/nautilus-column-utilities.c:150
+msgid "The date the file was accessed by the user."
+msgstr "Ulanyjynyň faýly soňky açan senesi."
+
+#: src/nautilus-column-utilities.c:159 src/nautilus-properties-window.c:741
+#: src/nautilus-star-cell.c:66
+msgid "Star"
+msgstr "Ýyldyz"
+
+#: src/nautilus-column-utilities.c:160
+msgid "Shows if file is starred."
+msgstr "Faýlyň ýyldyzlydygyny görkezýär."
+
+#: src/nautilus-column-utilities.c:205
+#: src/resources/ui/nautilus-properties-window.ui:412
+msgid "Trashed On"
+msgstr "Zibile atylan senesi"
+
+#: src/nautilus-column-utilities.c:206
+msgid "Date when file was moved to the Trash"
+msgstr "Faýlyň zibil sebedine geçirilen senesi"
+
+#: src/nautilus-column-utilities.c:213
+msgid "Original Location"
+msgstr "Asyl ýeri"
+
+#: src/nautilus-column-utilities.c:214
+msgid "Original location of file before moved to the Trash"
+msgstr "Faýlyň zibil sebedine geçirilmezden öňki asyl ýeri"
+
+#: src/nautilus-column-utilities.c:232
+#: src/resources/ui/nautilus-toolbar-view-menu.ui:58
+msgid "Relevance"
+msgstr "Laýyklygy"
+
+#: src/nautilus-column-utilities.c:233
+msgid "Relevance rank for search"
+msgstr "Gözleg üçin laýyklyk derejesi"
+
+#: src/nautilus-compress-dialog.c:253
+msgid "ZIP (.zip)"
+msgstr "ZIP (.zip)"
+
+#: src/nautilus-compress-dialog.c:254
+msgid "Compatible with all operating systems."
+msgstr "Ähli operasion ulgamlar bilen gabat gelýär."
+
+#: src/nautilus-compress-dialog.c:259
+msgid "Encrypted ZIP (.zip)"
+msgstr "Şifrlenen ZIP (.zip)"
+
+#: src/nautilus-compress-dialog.c:260
+msgid "Password-protected ZIP, must be installed on Windows and Mac."
+msgstr "Açar söz bilen goralýan ZIP, Windows we Mac-da gurnalan bolmaly."
+
+#: src/nautilus-compress-dialog.c:265
+msgid "TAR (.tar.xz)"
+msgstr "TAR (.tar.xz)"
+
+#: src/nautilus-compress-dialog.c:266
+msgid "Smaller archives but Linux and Mac only."
+msgstr "Kiçi arhiwler, emma diňe Linux we Mac."
+
+#: src/nautilus-compress-dialog.c:271
+msgid "7Z (.7z)"
+msgstr "7Z (.7z)"
+
+#: src/nautilus-compress-dialog.c:272
+msgid "Smaller archives but must be installed on Windows and Mac."
+msgstr "Kiçi arhiwler, emma Windows we Mac-da gurnalan bolmaly."
+
+#. Translators: date and time in 24h format,
+#. * i.e. "12/31/2023 23:59"
+#: src/nautilus-date-utilities.c:87
+#, no-c-format
+msgid "%m/%d/%Y %H:%M"
+msgstr "%d.%m.%Y %H:%M"
+
+#. Translators: date and time in 12h format,
+#. * i.e. "12/31/2023 11:59 PM"
+#: src/nautilus-date-utilities.c:94
+#, no-c-format
+msgid "%m/%d/%Y %I:%M %p"
+msgstr "%d.%m.%Y %I:%M %p"
+
+#. Translators: this is the word "Today" followed by
+#. * a time in 24h format. i.e. "Today 23:04"
+#: src/nautilus-date-utilities.c:123
+#, no-c-format
+msgid "Today %-H:%M"
+msgstr "Şu gün %-H:%M"
+
+#. Translators: this is the word Today followed by
+#. * a time in 12h format. i.e. "Today 9:04 PM"
+#: src/nautilus-date-utilities.c:130
+#, no-c-format
+msgid "Today %-I:%M %p"
+msgstr "Şu gün %-I:%M %p"
+
+#. Translators: this is the word Yesterday followed by
+#. * a time in 24h format. i.e. "Yesterday 23:04"
+#: src/nautilus-date-utilities.c:141
+#, no-c-format
+msgid "Yesterday %-H:%M"
+msgstr "Düýn %-H:%M"
+
+#. Translators: this is the word Yesterday followed by
+#. * a time in 12h format. i.e. "Yesterday 9:04 PM"
+#: src/nautilus-date-utilities.c:148
+#, no-c-format
+msgid "Yesterday %-I:%M %p"
+msgstr "Düýn %-I:%M %p"
+
+#. Translators: this is the day of the month followed by the abbreviated
+#. * month name followed by the year i.e. "3 Feb 2015"
+#: src/nautilus-date-utilities.c:156
+#, no-c-format
+msgid "%-e %b %Y"
+msgstr "%-e %b %Y"
+
+#. Translators: this is the day number followed by the full month
+#. * name followed by the year followed by a time in 24h format
+#. * with seconds i.e. "3 February 2015 23:04:00"
+#: src/nautilus-date-utilities.c:167
+#, no-c-format
+msgid "%-e %B %Y %H:%M:%S"
+msgstr "%-e %B %Y %H:%M:%S"
+
+#. Translators: this is the day number followed by the full month
+#. * name followed by the year followed by a time in 12h format
+#. * with seconds i.e. "3 February 2015 09:04:00 PM"
+#: src/nautilus-date-utilities.c:175
+#, no-c-format
+msgid "%-e %B %Y %I:%M:%S %p"
+msgstr "%-e %B %Y %I:%M:%S %p"
+
+#: src/nautilus-dbus-launcher.c:50
+#, c-format
+msgid "Details: %s"
+msgstr "Jikme-jiklikler: %s"
+
+#: src/nautilus-dbus-launcher.c:51 src/nautilus-dbus-launcher.c:80
+#: src/nautilus-program-choosing.c:376 src/nautilus-program-choosing.c:451
+msgid "There was an error launching the app."
+msgstr "Programmany işe girizmekde ýalňyşlyk ýüze çykdy."
+
+#: src/nautilus-dbus-launcher.c:81
+msgid "Details: The proxy has not been created."
+msgstr "Jikme-jiklikler: proksi döredilmedi."
+
+#. Translators: this is of the format "hostname (uri-scheme)"
+#: src/nautilus-directory.c:641
+#, c-format
+msgid "%s (%s)"
+msgstr "%s (%s)"
+
+#: src/nautilus-dnd.c:107
+msgid "_Move Here"
+msgstr "Şu ýere _geçir"
+
+#: src/nautilus-dnd.c:112
+msgid "_Copy Here"
+msgstr "Şu ýere _göçür"
+
+#: src/nautilus-dnd.c:117
+msgid "_Link Here"
+msgstr "Şu ýere _salgylanma döret"
+
+#: src/nautilus-dnd.c:126 src/nautilus-file-operations.c:2514
+#: src/nautilus-mime-actions.c:621
+#: src/resources/ui/nautilus-progress-info-widget.ui:39
+#: src/resources/ui/nautilus-toolbar.ui:41
+msgid "Cancel"
+msgstr "Ýatyr"
+
+#: src/nautilus-dnd.c:257
+msgid "Dropped Image"
+msgstr "Taşlanan surat"
+
+#: src/nautilus-error-reporting.c:82
+#, c-format
+msgid ""
+"You do not have the permissions necessary to view the contents of “%s”."
+msgstr "“%s” mazmunyny görmek üçin gerekli rugsatlaryňyz ýok."
+
+#: src/nautilus-error-reporting.c:89
+#, c-format
+msgid "“%s” could not be found. Perhaps it has recently been deleted."
+msgstr "“%s” tapylmady. Belki ol ýakynda pozulandyr."
+
+#: src/nautilus-error-reporting.c:101
+#, c-format
+msgid "Sorry, could not display all the contents of “%s”: %s"
+msgstr "Bagyşlaň, “%s” mazmunynyň hemmesini görkezip bolmady: %s"
+
+#: src/nautilus-error-reporting.c:112
+msgid "This location could not be displayed."
+msgstr "Bu ýeri görkezip bolmady."
+
+#: src/nautilus-error-reporting.c:139
+#, c-format
+msgid "You do not have the permissions necessary to change the group of “%s”."
+msgstr "“%s” toparyny üýtgetmek üçin gerekli rugsatlaryňyz ýok."
+
+#. fall through
+#: src/nautilus-error-reporting.c:162
+#, c-format
+msgid "Sorry, could not change the group of “%s”: %s"
+msgstr "Bagyşlaň, “%s” toparyny üýtgedip bolmady: %s"
+
+#: src/nautilus-error-reporting.c:167
+msgid "The group could not be changed."
+msgstr "Topary üýtgedip bolmady."
+
+#: src/nautilus-error-reporting.c:188
+#, c-format
+msgid "Sorry, could not change the owner of “%s”: %s"
+msgstr "Bagyşlaň, “%s” eýesini üýtgedip bolmady: %s"
+
+#: src/nautilus-error-reporting.c:191
+msgid "The owner could not be changed."
+msgstr "Eýesini üýtgedip bolmady."
+
+#: src/nautilus-error-reporting.c:212
+#, c-format
+msgid "Sorry, could not change the permissions of “%s”: %s"
+msgstr "Bagyşlaň, “%s” rugsatlaryny üýtgedip bolmady: %s"
+
+#: src/nautilus-error-reporting.c:215
+msgid "The permissions could not be changed."
+msgstr "Rugsatlary üýtgedip bolmady."
+
+#: src/nautilus-error-reporting.c:250
+#, c-format
+msgid ""
+"The name “%s” is already used in this location. Please use a different name."
+msgstr "“%s” ady bu ýerde eýýäm ulanylýar. Başga at ulanyň."
+
+#: src/nautilus-error-reporting.c:258
+#, c-format
+msgid ""
+"There is no “%s” in this location. Perhaps it was just moved or deleted?"
+msgstr "Bu ýerde “%s” ýok. Belki ol ýaňy geçirilendir ýa-da pozulandyr?"
+
+#: src/nautilus-error-reporting.c:266
+#, c-format
+msgid "You do not have the permissions necessary to rename “%s”."
+msgstr "“%s” adyny üýtgetmek üçin gerekli rugsatlaryňyz ýok."
+
+#: src/nautilus-error-reporting.c:280
+#, c-format
+msgid ""
+"The name “%s” is not valid because it contains the character “%c”. Please "
+"use a different name."
+msgstr "“%s” ady nädogry, sebäbi onda “%c” nyşany bar. Başga at ulanyň."
+
+#: src/nautilus-error-reporting.c:288
+#, c-format
+msgid "The name “%s” is not valid. Please use a different name."
+msgstr "“%s” ady nädogry. Başga at ulanyň."
+
+#: src/nautilus-error-reporting.c:297
+#, c-format
+msgid "The name “%s” is too long. Please use a different name."
+msgstr "“%s” ady örän uzyn. Başga at ulanyň."
+
+#: src/nautilus-error-reporting.c:305
+#, c-format
+msgid ""
+"Could not rename “%s” because a process is using it. If it's open in another"
+" application, close it before renaming it."
+msgstr ""
+"“%s” adyny üýtgedip bolmady, sebäbi ony bir proses ulanýar. Başga "
+"programmada açyk bolsa, adyny üýtgetmezden öň ony ýapyň."
+
+#. fall through
+#: src/nautilus-error-reporting.c:330
+#, c-format
+msgid "Sorry, could not rename “%s” to “%s”: %s"
+msgstr "Bagyşlaň, “%s” adyny “%s” edip üýtgedip bolmady: %s"
+
+#: src/nautilus-error-reporting.c:335
+msgid "The item could not be renamed."
+msgstr "Elementiň adyny üýtgedip bolmady."
+
+#: src/nautilus-error-reporting.c:447
+#, c-format
+msgid "Renaming “%s” to “%s”."
+msgstr "“%s” ady “%s” edilip üýtgedilýär."
+
+#: src/nautilus-file.c:1298 src/nautilus-vfs-file.c:271
+msgid "This file cannot be mounted"
+msgstr "Bu faýly birikdirip bolmaýar"
+
+#: src/nautilus-file.c:1352
+msgid "This file cannot be unmounted"
+msgstr "Bu faýly aýryp bolmaýar"
+
+#: src/nautilus-file.c:1399
+msgid "This file cannot be ejected"
+msgstr "Bu faýly çykaryp bolmaýar"
+
+#: src/nautilus-file.c:1444 src/nautilus-vfs-file.c:462
+msgid "This file cannot be started"
+msgstr "Bu faýly başladyp bolmaýar"
+
+#: src/nautilus-file.c:1503 src/nautilus-file.c:1543
+msgid "This file cannot be stopped"
+msgstr "Bu faýly togtadyp bolmaýar"
+
+#: src/nautilus-file.c:1899
+#, c-format
+msgid "Slashes are not allowed in filenames"
+msgstr "Faýl atlarynda egri çyzyklara rugsat berilmeýär"
+
+#: src/nautilus-file.c:1942
+#, c-format
+msgid "Toplevel files cannot be renamed"
+msgstr "Ýokary derejeli faýllaryň adyny üýtgedip bolmaýar"
+
+#: src/nautilus-file.c:2022
+#, c-format
+msgid "File not found"
+msgstr "Faýl tapylmady"
+
+#: src/nautilus-file.c:5436
+#, c-format
+msgid "Not allowed to set permissions"
+msgstr "Rugsatlary bellemäge rugsat ýok"
+
+#: src/nautilus-file.c:5780
+#, c-format
+msgid "Not allowed to set owner"
+msgstr "Eýesini bellemäge rugsat ýok"
+
+#: src/nautilus-file.c:5799
+#, c-format
+msgid "Specified owner “%s” doesn’t exist"
+msgstr "Görkezilen “%s” eýesi ýok"
+
+#: src/nautilus-file.c:6089
+#, c-format
+msgid "Not allowed to set group"
+msgstr "Topary bellemäge rugsat ýok"
+
+#: src/nautilus-file.c:6108
+#, c-format
+msgid "Specified group “%s” doesn’t exist"
+msgstr "Görkezilen “%s” topary ýok"
+
+#. Translators: This is a username followed by "(You)" to indicate the file is
+#. owned by the current user
+#: src/nautilus-file.c:6248
+#, c-format
+msgid "%s (You)"
+msgstr "%s (Siz)"
+
+#: src/nautilus-file.c:6280
+#, c-format
+msgid "%'u item"
+msgid_plural "%'u items"
+msgstr[0] "%'u element"
+
+#: src/nautilus-file.c:6281
+#, c-format
+msgid "%'u folder"
+msgid_plural "%'u folders"
+msgstr[0] "%'u bukja"
+
+#: src/nautilus-file.c:6282
+#, c-format
+msgid "%'u file"
+msgid_plural "%'u files"
+msgstr[0] "%'u faýl"
+
+#: src/nautilus-file.c:6366 src/nautilus-properties-window.c:2098
+#, c-format
+msgid "%s byte"
+msgid_plural "%s bytes"
+msgstr[0] "%s baýt"
+
+#. This means no contents at all were readable
+#: src/nautilus-file.c:6770
+msgid "? bytes"
+msgstr "? baýt"
+
+#. This means no contents at all were readable
+#: src/nautilus-file.c:6782
+msgid "? items"
+msgstr "? element"
+
+#. Translators: This about a file type.
+#: src/nautilus-file.c:6791
+msgid "Unknown type"
+msgstr "Näbelli görnüş"
+
+#. Fallback, use for both unknown attributes and attributes
+#. * for which we have no more appropriate default.
+#: src/nautilus-file.c:6822
+msgid "Unknown"
+msgstr "Näbelli"
+
+#: src/nautilus-file.c:6859 src/nautilus-file.c:6867 src/nautilus-file.c:6926
+msgid "Program"
+msgstr "Programma"
+
+#: src/nautilus-file.c:6860
+msgid "Audio"
+msgstr "Ses"
+
+#: src/nautilus-file.c:6861
+msgid "Font"
+msgstr "Şrift"
+
+#: src/nautilus-file.c:6862
+msgid "Image"
+msgstr "Surat"
+
+#: src/nautilus-file.c:6863
+msgid "Archive"
+msgstr "Arhiw"
+
+#: src/nautilus-file.c:6864
+msgid "Markup"
+msgstr "Belgileme"
+
+#: src/nautilus-file.c:6865 src/nautilus-file.c:6866
+msgid "Text"
+msgstr "Tekst"
+
+#: src/nautilus-file.c:6868 src/nautilus-mime-actions.c:245
+msgid "Video"
+msgstr "Wideo"
+
+#: src/nautilus-file.c:6869
+msgid "Contacts"
+msgstr "Habarlaşmalar"
+
+#: src/nautilus-file.c:6870
+msgid "Calendar"
+msgstr "Senenama"
+
+#: src/nautilus-file.c:6871
+msgid "Document"
+msgstr "Resminama"
+
+#: src/nautilus-file.c:6872 src/nautilus-mime-actions.c:206
+msgid "Presentation"
+msgstr "Prezentasiýa"
+
+#: src/nautilus-file.c:6873 src/nautilus-mime-actions.c:218
+msgid "Spreadsheet"
+msgstr "Elektron tablisa"
+
+#. Refers to a file type which is known but not one of the basic types
+#: src/nautilus-file.c:6906
+msgid "Other"
+msgstr "Beýleki"
+
+#: src/nautilus-file.c:6928
+msgid "Binary"
+msgstr "Ikilik"
+
+#: src/nautilus-file.c:6933
+msgid "Folder"
+msgstr "Bukja"
+
+#: src/nautilus-file.c:6991
+msgid "Link"
+msgstr "Salgylanma"
+
+#. Note to localizers: convert file type string for file
+#. * (e.g. "folder", "plain text") to file type for symbolic link
+#. * to that kind of file (e.g. "link to folder").
+#. Translators: File name for new symlink. %s is target's name
+#: src/nautilus-file.c:6997 src/nautilus-filename-utilities.c:254
+#, c-format
+msgid "Link to %s"
+msgstr "%s salgylanmasy"
+
+#: src/nautilus-file.c:7013 src/nautilus-file.c:7029 src/nautilus-file.c:7045
+msgid "Link (broken)"
+msgstr "Salgylanma (döwük)"
+
+#. Translators: This refers to available space in a folder; e.g.: 100 MB Free
+#: src/nautilus-file.c:7206
+#, c-format
+msgid "%s Free"
+msgstr "%s boş"
+
+#: src/nautilus-file-chooser.c:230
+msgid "Replace When Saving?"
+msgstr "Saklanda çalşylsynmy?"
+
+#: src/nautilus-file-chooser.c:236
+#, c-format
+msgid ""
+"“%s” already exists in “%s”. Saving will replace or overwrite its contents."
+msgstr ""
+"“%s” eýýäm “%s” içinde bar. Saklamak onuň mazmunyny çalşar ýa-da üstünden "
+"ýazar."
+
+#: src/nautilus-file-chooser.c:241 src/nautilus-file-chooser.c:333
+#: src/nautilus-file-operations.c:280
+#: src/resources/ui/nautilus-file-conflict-dialog.ui:40
+msgid "_Replace"
+msgstr "_Çalyş"
+
+#: src/nautilus-filename-validator.c:132
+msgid "Folder names cannot contain “/”"
+msgstr "Bukja atlarynda “/” bolup bilmez"
+
+#: src/nautilus-filename-validator.c:133
+msgid "File names cannot contain “/”"
+msgstr "Faýl atlarynda “/” bolup bilmez"
+
+#: src/nautilus-filename-validator.c:138
+msgid "A folder cannot be called “.”"
+msgstr "Bukja “.” diýlip atlandyrylyp bilinmez"
+
+#: src/nautilus-filename-validator.c:139
+msgid "A file cannot be called “.”"
+msgstr "Faýl “.” diýlip atlandyrylyp bilinmez"
+
+#: src/nautilus-filename-validator.c:144
+msgid "A folder cannot be called “..”"
+msgstr "Bukja “..” diýlip atlandyrylyp bilinmez"
+
+#: src/nautilus-filename-validator.c:145
+msgid "A file cannot be called “..”"
+msgstr "Faýl “..” diýlip atlandyrylyp bilinmez"
+
+#: src/nautilus-filename-validator.c:150
+msgid "Folder name is too long"
+msgstr "Bukjanyň ady örän uzyn"
+
+#: src/nautilus-filename-validator.c:151
+msgid "File name is too long"
+msgstr "Faýlyň ady örän uzyn"
+
+#. We must warn about the side effect
+#: src/nautilus-filename-validator.c:157
+msgid "Folders with “.” at the beginning of their name are hidden"
+msgstr "Ady “.” bilen başlaýan bukjalar gizlin bolýar"
+
+#: src/nautilus-filename-validator.c:158
+msgid "Files with “.” at the beginning of their name are hidden"
+msgstr "Ady “.” bilen başlaýan faýllar gizlin bolýar"
+
+#: src/nautilus-filename-validator.c:167
+msgid "A folder with that name already exists"
+msgstr "Şeýle atly bukja eýýäm bar"
+
+#: src/nautilus-filename-validator.c:168
+msgid "A file with that name already exists"
+msgstr "Şeýle atly faýl eýýäm bar"
+
+#: src/nautilus-file-operations.c:275
+#: src/resources/ui/nautilus-file-conflict-dialog.ui:22
+msgid "_Skip"
+msgstr "_Geç"
+
+#: src/nautilus-file-operations.c:276
+msgid "S_kip All"
+msgstr "Hemmesini _geç"
+
+#: src/nautilus-file-operations.c:277
+msgid "_Retry"
+msgstr "_Gaýtadan synanyş"
+
+#: src/nautilus-file-operations.c:278
+msgid "_Delete"
+msgstr "_Poz"
+
+#: src/nautilus-file-operations.c:279
+msgid "Delete _All"
+msgstr "_Hemmesini poz"
+
+#: src/nautilus-file-operations.c:281
+msgid "Replace _All"
+msgstr "Hemmesini _çalyş"
+
+#: src/nautilus-file-operations.c:282 src/nautilus-operations-ui-manager.c:369
+msgid "_Merge"
+msgstr "_Birleşdir"
+
+#: src/nautilus-file-operations.c:283
+msgid "Merge _All"
+msgstr "_Hemmesini birleşdir"
+
+#: src/nautilus-file-operations.c:284
+msgid "Copy _Anyway"
+msgstr "Her niçik-de _göçür"
+
+#: src/nautilus-file-operations.c:285
+msgid "Proceed _Anyway"
+msgstr "Her niçik-de _dowam et"
+
+#: src/nautilus-file-operations.c:286
+msgid "Empty _Trash"
+msgstr "Zibil sebedini _boşat"
+
+#: src/nautilus-file-operations.c:399
+#, c-format
+msgid "%'d second"
+msgid_plural "%'d seconds"
+msgstr[0] "%'d sekunt"
+
+#: src/nautilus-file-operations.c:405 src/nautilus-file-operations.c:417
+#, c-format
+msgid "%'d minute"
+msgid_plural "%'d minutes"
+msgstr[0] "%'d minut"
+
+#: src/nautilus-file-operations.c:416 src/nautilus-file-operations.c:424
+#, c-format
+msgid "%'d hour"
+msgid_plural "%'d hours"
+msgstr[0] "%'d sagat"
+
+#: src/nautilus-file-operations.c:484 src/nautilus-properties-window.c:902
+msgid "unknown"
+msgstr "näbelli"
+
+#: src/nautilus-file-operations.c:1133 src/nautilus-file-operations.c:1194
+#, c-format
+msgid "Permanently Delete “%s”?"
+msgstr "“%s” hemişelik pozulsynmy?"
+
+#: src/nautilus-file-operations.c:1137 src/nautilus-file-operations.c:1199
+#, c-format
+msgid "Permanently Delete %'d Selected Item?"
+msgid_plural "Permanently Delete %'d Selected Items?"
+msgstr[0] "Saýlanan %'d element hemişelik pozulsynmy?"
+
+#: src/nautilus-file-operations.c:1145 src/nautilus-file-operations.c:1207
+msgid "Permanently deleted items can not be restored"
+msgstr "Hemişelik pozulan elementleri dikeldip bolmaýar"
+
+#: src/nautilus-file-operations.c:1160
+msgid "Empty Trash?"
+msgstr "Zibil sebedi boşadylsynmy?"
+
+#: src/nautilus-file-operations.c:1164
+msgid "All items in the Trash will be permanently deleted"
+msgstr "Zibil sebedindäki ähli elementler hemişelik pozular"
+
+#. Translators: This action removes a file from Recent
+#: src/nautilus-file-operations.c:1267
+#, c-format
+msgid "Cleared “%s”"
+msgstr "“%s” arassalandy"
+
+#: src/nautilus-file-operations.c:1271
+#, c-format
+msgid "Deleted “%s”"
+msgstr "“%s” pozuldy"
+
+#. Translators: This action removes a file from Recent
+#: src/nautilus-file-operations.c:1279
+#, c-format
+msgid "Clearing “%s”"
+msgstr "“%s” arassalanýar"
+
+#: src/nautilus-file-operations.c:1283
+#, c-format
+msgid "Deleting “%s”"
+msgstr "“%s” pozulýar"
+
+#. Translators: This action removes file(s) from Recent
+#: src/nautilus-file-operations.c:1298
+#, c-format
+msgid "Cleared %'d file"
+msgid_plural "Cleared %'d files"
+msgstr[0] "%'d faýl arassalandy"
+
+#: src/nautilus-file-operations.c:1304
+#, c-format
+msgid "Deleted %'d file"
+msgid_plural "Deleted %'d files"
+msgstr[0] "%'d faýl pozuldy"
+
+#. Translators: This action removes file(s) from Recent
+#: src/nautilus-file-operations.c:1314
+#, c-format
+msgid "Clearing %'d file"
+msgid_plural "Clearing %'d files"
+msgstr[0] "%'d faýl arassalanýar"
+
+#: src/nautilus-file-operations.c:1320
+#, c-format
+msgid "Deleting %'d file"
+msgid_plural "Deleting %'d files"
+msgstr[0] "%'d faýl pozulýar"
+
+#. To translators: %'d is the number of files completed for the operation,
+#. * so it will be something like 2/14.
+#: src/nautilus-file-operations.c:1349 src/nautilus-file-operations.c:1357
+#: src/nautilus-file-operations.c:1397 src/nautilus-file-operations.c:1743
+#: src/nautilus-file-operations.c:1751 src/nautilus-file-operations.c:1791
+#: src/nautilus-file-operations.c:3693 src/nautilus-file-operations.c:3701
+#: src/nautilus-file-operations.c:3772 src/nautilus-file-operations.c:8496
+#: src/nautilus-file-operations.c:8564
+#, c-format
+msgid "%'d / %'d"
+msgstr "%'d / %'d"
+
+#. To translators: %s will expand to a time duration like "2 minutes".
+#. * So the whole thing will be something like "1 / 5 -- 2 hours left (4
+#. files/s)"
+#. *
+#. * The singular/plural form will be used depending on the remaining time
+#. (i.e. the %s argument).
+#: src/nautilus-file-operations.c:1376 src/nautilus-file-operations.c:1770
+#, c-format
+msgid "%'d / %'d — %s left"
+msgid_plural "%'d / %'d — %s left"
+msgstr[0] "%'d / %'d — %s galdy"
+
+#: src/nautilus-file-operations.c:1380 src/nautilus-file-operations.c:1773
+#, c-format
+msgid "(%d file/s)"
+msgid_plural "(%d files/s)"
+msgstr[0] "(%d faýl/s)"
+
+#: src/nautilus-file-operations.c:1493
+#, c-format
+msgid "Failed to delete all child files"
+msgstr "Ähli içki faýllary pozup bolmady"
+
+#: src/nautilus-file-operations.c:1546 src/nautilus-file-operations.c:2843
+msgid "Error while deleting."
+msgstr "Pozulanda ýalňyşlyk."
+
+#: src/nautilus-file-operations.c:1553
+#, c-format
+msgid "You do not have sufficient permissions to delete the folder “%s”."
+msgstr "“%s” bukjasyny pozmak üçin ýeterlik rugsatyňyz ýok."
+
+#: src/nautilus-file-operations.c:1556
+#, c-format
+msgid "There was an error deleting the folder “%s”."
+msgstr "“%s” bukjasyny pozmakda ýalňyşlyk ýüze çykdy."
+
+#: src/nautilus-file-operations.c:1563
+#, c-format
+msgid "You do not have sufficient permissions to delete the file “%s”."
+msgstr "“%s” faýlyny pozmak üçin ýeterlik rugsatyňyz ýok."
+
+#: src/nautilus-file-operations.c:1566
+#, c-format
+msgid "There was an error deleting the file “%s”."
+msgstr "“%s” faýlyny pozmakda ýalňyşlyk ýüze çykdy."
+
+#: src/nautilus-file-operations.c:1693
+#, c-format
+msgid "Trashing “%s”"
+msgstr "“%s” zibil sebedine geçirilýär"
+
+#: src/nautilus-file-operations.c:1697
+#, c-format
+msgid "Trashed “%s”"
+msgstr "“%s” zibil sebedine geçirildi"
+
+#: src/nautilus-file-operations.c:1708
+#, c-format
+msgid "Trashing %'d file"
+msgid_plural "Trashing %'d files"
+msgstr[0] "%'d faýl zibil sebedine geçirilýär"
+
+#: src/nautilus-file-operations.c:1714
+#, c-format
+msgid "Trashed %'d file"
+msgid_plural "Trashed %'d files"
+msgstr[0] "%'d faýl zibil sebedine geçirildi"
+
+#. Translators: %s is a file name
+#: src/nautilus-file-operations.c:1863
+#, c-format
+msgid "“%s” can’t be put in the trash. Do you want to delete it immediately?"
+msgstr ""
+"“%s” zibil sebedine geçirilip bilinmeýär. Ony derrew pozmak isleýärsiňizmi?"
+
+#: src/nautilus-file-operations.c:1875
+msgid "This remote location does not support sending items to the trash."
+msgstr "Bu uzakdaky ýer elementleri zibil sebedine ibermegi goldamaýar."
+
+#: src/nautilus-file-operations.c:2170
+msgid "Trashing Files"
+msgstr "Faýllar zibil sebedine geçirilýär"
+
+#: src/nautilus-file-operations.c:2174
+msgid "Deleting Files"
+msgstr "Faýllar pozulýar"
+
+#. Translators: %s is a file name formatted for display
+#: src/nautilus-file-operations.c:2331 src/nautilus-files-view.c:6911
+#: src/gtk/nautilusgtkplacessidebar.c:2312
+#: src/gtk/nautilusgtkplacessidebar.c:2341
+#, c-format
+msgid "Unable to eject “%s”"
+msgstr "“%s” çykaryp bolmady"
+
+#: src/nautilus-file-operations.c:2336
+#, c-format
+msgid "Unable to unmount “%s”"
+msgstr "“%s” aýryp bolmady"
+
+#: src/nautilus-file-operations.c:2507
+msgid "Empty Trash Before Ejecting?"
+msgstr "Çykarmazdan öň zibil sebedi boşadylsynmy?"
+
+#: src/nautilus-file-operations.c:2510
+#, c-format
+msgid ""
+"Empty the trash to free up space on “%s”. All trashed items will be "
+"permanently deleted."
+msgstr ""
+"“%s” içinde ýer boşatmak üçin zibil sebedini boşadyň. Zibil sebedindäki ähli"
+" elementler hemişelik pozular."
+
+#: src/nautilus-file-operations.c:2515
+msgid "Do _Not Empty"
+msgstr "Boşat_ma"
+
+#. Translators: This is an action in a dialog to
+#. * clear trashed items.
+#: src/nautilus-file-operations.c:2518
+msgid "_Empty"
+msgstr "_Boşat"
+
+#. Translators: %s is a file name formatted for display
+#: src/nautilus-file-operations.c:2659 src/nautilus-files-view.c:6861
+#: src/gtk/nautilusgtkplacessidebar.c:1704
+#, c-format
+msgid "Unable to access “%s”"
+msgstr "“%s” girip bolmady"
+
+#: src/nautilus-file-operations.c:2744
+#, c-format
+msgid "Preparing to copy %'d file (%s)"
+msgid_plural "Preparing to copy %'d files (%s)"
+msgstr[0] "%'d faýly (%s) göçürmäge taýýarlanylýar"
+
+#: src/nautilus-file-operations.c:2757
+#, c-format
+msgid "Preparing to move %'d file (%s)"
+msgid_plural "Preparing to move %'d files (%s)"
+msgstr[0] "%'d faýly (%s) geçirmäge taýýarlanylýar"
+
+#: src/nautilus-file-operations.c:2770
+#, c-format
+msgid "Preparing to delete %'d file (%s)"
+msgid_plural "Preparing to delete %'d files (%s)"
+msgstr[0] "%'d faýly (%s) pozmaga taýýarlanylýar"
+
+#: src/nautilus-file-operations.c:2780
+#, c-format
+msgid "Preparing to trash %'d file"
+msgid_plural "Preparing to trash %'d files"
+msgstr[0] "%'d faýly zibil sebedine geçirmäge taýýarlanylýar"
+
+#: src/nautilus-file-operations.c:2789
+#, c-format
+msgid "Preparing to compress %'d file"
+msgid_plural "Preparing to compress %'d files"
+msgstr[0] "%'d faýly gysmaga taýýarlanylýar"
+
+#: src/nautilus-file-operations.c:2833 src/nautilus-file-operations.c:4280
+#: src/nautilus-file-operations.c:4472 src/nautilus-file-operations.c:4554
+#: src/nautilus-file-operations.c:4842
+msgid "Error while copying."
+msgstr "Göçürilende ýalňyşlyk."
+
+#: src/nautilus-file-operations.c:2838 src/nautilus-file-operations.c:4468
+#: src/nautilus-file-operations.c:4550 src/nautilus-file-operations.c:4838
+msgid "Error while moving."
+msgstr "Geçirilende ýalňyşlyk."
+
+#: src/nautilus-file-operations.c:2848
+msgid "Error while moving files to trash."
+msgstr "Faýllar zibil sebedine geçirilende ýalňyşlyk."
+
+#: src/nautilus-file-operations.c:2853
+msgid "Error while compressing files."
+msgstr "Faýllar gysylanda ýalňyşlyk."
+
+#: src/nautilus-file-operations.c:2945
+#, c-format
+msgid ""
+"Files in the folder “%s” cannot be handled because you do not have "
+"permissions to see them."
+msgstr ""
+"“%s” bukjasyndaky faýllary görmäge rugsatyňyz ýoklugy sebäpli olary işläp "
+"bolmaýar."
+
+#: src/nautilus-file-operations.c:2951 src/nautilus-file-operations.c:4484
+#, c-format
+msgid ""
+"There was an error getting information about the files in the folder “%s”."
+msgstr ""
+"“%s” bukjasyndaky faýllar barada maglumat almakda ýalňyşlyk ýüze çykdy."
+
+#: src/nautilus-file-operations.c:3006
+#, c-format
+msgid ""
+"The folder “%s” cannot be handled because you do not have permissions to "
+"read it."
+msgstr "“%s” bukjasyny okamaga rugsatyňyz ýoklugy sebäpli ony işläp bolmaýar."
+
+#: src/nautilus-file-operations.c:3012 src/nautilus-file-operations.c:4566
+#, c-format
+msgid "There was an error reading the folder “%s”."
+msgstr "“%s” bukjasyny okamakda ýalňyşlyk ýüze çykdy."
+
+#: src/nautilus-file-operations.c:3122
+#, c-format
+msgid ""
+"The file “%s” cannot be handled because you do not have permissions to read "
+"it."
+msgstr "“%s” faýlyny okamaga rugsatyňyz ýoklugy sebäpli ony işläp bolmaýar."
+
+#: src/nautilus-file-operations.c:3127
+#, c-format
+msgid "There was an error getting information about “%s”."
+msgstr "“%s” barada maglumat almakda ýalňyşlyk ýüze çykdy."
+
+#: src/nautilus-file-operations.c:3251 src/nautilus-file-operations.c:3313
+#: src/nautilus-file-operations.c:3368 src/nautilus-file-operations.c:3430
+#, c-format
+msgid "Error while copying to “%s”."
+msgstr "“%s” içine göçürilende ýalňyşlyk."
+
+#: src/nautilus-file-operations.c:3256
+msgid "You do not have permissions to access the destination folder."
+msgstr "Barmaly bukja girmäge rugsatyňyz ýok."
+
+#: src/nautilus-file-operations.c:3260
+msgid "There was an error getting information about the destination."
+msgstr "Barmaly ýer barada maglumat almakda ýalňyşlyk ýüze çykdy."
+
+#: src/nautilus-file-operations.c:3314
+msgid "The destination is not a folder."
+msgstr "Barmaly ýer bukja däl."
+
+#: src/nautilus-file-operations.c:3369
+msgid ""
+"There is not enough space on the destination. Try to remove files to make "
+"space."
+msgstr ""
+"Barmaly ýerde ýer ýeterlik däl. Ýer boşatmak üçin faýllary aýyryp görüň."
+
+#: src/nautilus-file-operations.c:3373
+#, c-format
+msgid "%s more space is required to copy to the destination."
+msgstr "Barmaly ýere göçürmek üçin ýene %s ýer gerek."
+
+#: src/nautilus-file-operations.c:3409
+msgid "File too Large for Destination"
+msgstr "Faýl barmaly ýer üçin örän uly"
+
+#: src/nautilus-file-operations.c:3410
+msgid "Files bigger than 4.3 GB cannot be copied onto a FAT filesystem."
+msgstr "4,3 GB-dan uly faýllary FAT faýl ulgamyna göçürip bolmaýar."
+
+#: src/nautilus-file-operations.c:3431
+msgid "The destination is read-only."
+msgstr "Barmaly ýer diňe okamak üçin."
+
+#: src/nautilus-file-operations.c:3508
+#, c-format
+msgid "Moving “%s” to “%s”"
+msgstr "“%s” “%s” içine geçirilýär"
+
+#: src/nautilus-file-operations.c:3512
+#, c-format
+msgid "Moved “%s” to “%s”"
+msgstr "“%s” “%s” içine geçirildi"
+
+#: src/nautilus-file-operations.c:3519
+#, c-format
+msgid "Copying “%s” to “%s”"
+msgstr "“%s” “%s” içine göçürilýär"
+
+#: src/nautilus-file-operations.c:3523
+#, c-format
+msgid "Copied “%s” to “%s”"
+msgstr "“%s” “%s” içine göçürildi"
+
+#: src/nautilus-file-operations.c:3557
+#, c-format
+msgid "Duplicating “%s”"
+msgstr "“%s” köpeldilýär"
+
+#: src/nautilus-file-operations.c:3561
+#, c-format
+msgid "Duplicated “%s”"
+msgstr "“%s” köpeldildi"
+
+#: src/nautilus-file-operations.c:3580
+#, c-format
+msgid "Moving %'d file to “%s”"
+msgid_plural "Moving %'d files to “%s”"
+msgstr[0] "%'d faýl “%s” içine geçirilýär"
+
+#: src/nautilus-file-operations.c:3586
+#, c-format
+msgid "Copying %'d file to “%s”"
+msgid_plural "Copying %'d files to “%s”"
+msgstr[0] "%'d faýl “%s” içine göçürilýär"
+
+#: src/nautilus-file-operations.c:3605
+#, c-format
+msgid "Moved %'d file to “%s”"
+msgid_plural "Moved %'d files to “%s”"
+msgstr[0] "%'d faýl “%s” içine geçirildi"
+
+#: src/nautilus-file-operations.c:3611
+#, c-format
+msgid "Copied %'d file to “%s”"
+msgid_plural "Copied %'d files to “%s”"
+msgstr[0] "%'d faýl “%s” içine göçürildi"
+
+#: src/nautilus-file-operations.c:3634
+#, c-format
+msgid "Duplicating %'d file in “%s”"
+msgid_plural "Duplicating %'d files in “%s”"
+msgstr[0] "“%s” içinde %'d faýl köpeldilýär"
+
+#: src/nautilus-file-operations.c:3644
+#, c-format
+msgid "Duplicated %'d file in “%s”"
+msgid_plural "Duplicated %'d files in “%s”"
+msgstr[0] "“%s” içinde %'d faýl köpeldildi"
+
+#. To translators: %s will expand to a size like "2 bytes" or "3 MB", so
+#. something like "4 kB / 4 MB"
+#. To translators: %s will expand to a size like "2 bytes" or "3 MB".
+#. To translators: %s will expand to a size like "2 bytes" or
+#. * "3 MB", so something like "4 kB / 4 MB"
+#. To translators: %s will expand to a size like "2 bytes" or "3 MB", so
+#. something like "4 kB / 4 MB"
+#. To translators: %s will expand to a size like "2 bytes" or "3 MB".
+#: src/nautilus-file-operations.c:3683 src/nautilus-file-operations.c:3743
+#: src/nautilus-file-operations.c:8009 src/nautilus-file-operations.c:8236
+#: src/nautilus-file-operations.c:8491 src/nautilus-file-operations.c:8534
+#, c-format
+msgid "%s / %s"
+msgstr "%s / %s"
+
+#. To translators: %s will expand to a size like "2 bytes" or "3 MB", %s to a
+#. time duration like
+#. * "2 minutes". So the whole thing will be something like "2 kB / 4 MB -- 2
+#. hours left (4 kB/s)"
+#. *
+#. * The singular/plural form will be used depending on the remaining time
+#. (i.e. the %s argument).
+#. To translators: %s will expand to a size like "2 bytes" or
+#. * "3 MB", %s to a time duration like "2 minutes". So the whole
+#. * thing will be something like
+#. * "2 kB / 4 MB -- 2 hours left (4 kB/s)"
+#. *
+#. * The singular/plural form will be used depending on the
+#. * remaining time (i.e. the %s argument).
+#. To translators: %s will expand to a size like "2 bytes" or "3 MB", %s to a
+#. time duration like
+#. * "2 minutes". So the whole thing will be something like "2 kB / 4 MB -- 2
+#. hours left (4 kB/s)"
+#. *
+#. * The singular/plural form will be used depending on the remaining time
+#. (i.e. the %s argument).
+#: src/nautilus-file-operations.c:3727 src/nautilus-file-operations.c:8027
+#: src/nautilus-file-operations.c:8523
+#, c-format
+msgid "%s / %s — %s left (%s/s)"
+msgid_plural "%s / %s — %s left (%s/s)"
+msgstr[0] "%s / %s — %s galdy (%s/s)"
+
+#. To translators: %s will expand to a time duration like "2 minutes".
+#. * So the whole thing will be something like "1 / 5 -- 2 hours left (4
+#. kB/s)"
+#. *
+#. * The singular/plural form will be used depending on the remaining time
+#. (i.e. the %s argument).
+#: src/nautilus-file-operations.c:3761 src/nautilus-file-operations.c:8553
+#, c-format
+msgid "%'d / %'d — %s left (%s/s)"
+msgid_plural "%'d / %'d — %s left (%s/s)"
+msgstr[0] "%'d / %'d — %s galdy (%s/s)"
+
+#: src/nautilus-file-operations.c:4286
+#, c-format
+msgid ""
+"The folder “%s” cannot be copied because you do not have permissions to "
+"create it in the destination."
+msgstr ""
+"Barmaly ýerde “%s” bukjasyny döretmäge rugsatyňyz ýoklugy sebäpli ony "
+"göçürip bolmaýar."
+
+#: src/nautilus-file-operations.c:4292
+#, c-format
+msgid "There was an error creating the folder “%s”."
+msgstr "“%s” bukjasyny döretmekde ýalňyşlyk ýüze çykdy."
+
+#: src/nautilus-file-operations.c:4479
+#, c-format
+msgid ""
+"Files in the folder “%s” cannot be copied because you do not have "
+"permissions to see them."
+msgstr ""
+"“%s” bukjasyndaky faýllary görmäge rugsatyňyz ýoklugy sebäpli olary göçürip "
+"bolmaýar."
+
+#: src/nautilus-file-operations.c:4495
+msgid "_Skip files"
+msgstr "Faýllary _geç"
+
+#: src/nautilus-file-operations.c:4561
+#, c-format
+msgid ""
+"The folder “%s” cannot be copied because you do not have permissions to read"
+" it."
+msgstr ""
+"“%s” bukjasyny okamaga rugsatyňyz ýoklugy sebäpli ony göçürip bolmaýar."
+
+#: src/nautilus-file-operations.c:4626 src/nautilus-file-operations.c:5260
+#: src/nautilus-file-operations.c:6012
+#, c-format
+msgid "Error while moving “%s”."
+msgstr "“%s” geçirilende ýalňyşlyk."
+
+#: src/nautilus-file-operations.c:4627
+msgid "Could not remove the source folder."
+msgstr "Çeşme bukjasyny aýryp bolmady."
+
+#: src/nautilus-file-operations.c:4844
+msgid "There was an error getting information about the source."
+msgstr "Çeşme barada maglumat almakda ýalňyşlyk ýüze çykdy."
+
+#. the run_warning() frees all strings passed in automatically
+#: src/nautilus-file-operations.c:4946 src/nautilus-file-operations.c:5770
+msgid "You cannot move a folder into itself."
+msgstr "Bukjany öz içine geçirip bilmersiňiz."
+
+#: src/nautilus-file-operations.c:4947 src/nautilus-file-operations.c:5771
+msgid "You cannot copy a folder into itself."
+msgstr "Bukjany öz içine göçürip bilmersiňiz."
+
+#: src/nautilus-file-operations.c:4948 src/nautilus-file-operations.c:5772
+msgid "The destination folder is inside the source folder."
+msgstr "Barmaly bukja çeşme bukjasynyň içinde."
+
+#. the run_warning() frees all strings passed in automatically
+#: src/nautilus-file-operations.c:4988 src/nautilus-file-operations.c:5813
+msgid "You cannot move a file over itself."
+msgstr "Faýly öz üstüne geçirip bilmersiňiz."
+
+#: src/nautilus-file-operations.c:4989 src/nautilus-file-operations.c:5814
+msgid "You cannot copy a file over itself."
+msgstr "Faýly öz üstüne göçürip bilmersiňiz."
+
+#: src/nautilus-file-operations.c:4990 src/nautilus-file-operations.c:5815
+msgid "The source file would be overwritten by the destination."
+msgstr "Çeşme faýlynyň üstünden barmaly faýl ýazylar."
+
+#: src/nautilus-file-operations.c:5264 src/nautilus-file-operations.c:5352
+#, c-format
+msgid "Error while copying “%s”."
+msgstr "“%s” göçürilende ýalňyşlyk."
+
+#: src/nautilus-file-operations.c:5267
+#, c-format
+msgid "Could not remove the already existing file with the same name in %s."
+msgstr "%s içindäki şol bir atly bar bolan faýly aýryp bolmady."
+
+#: src/nautilus-file-operations.c:5354
+#, c-format
+msgid "There was an error copying the file into %s."
+msgstr "Faýly %s içine göçürmekde ýalňyşlyk ýüze çykdy."
+
+#: src/nautilus-file-operations.c:5551
+msgid "Copying Files"
+msgstr "Faýllar göçürilýär"
+
+#: src/nautilus-file-operations.c:5671
+#, c-format
+msgid "Preparing to move to “%s”"
+msgstr "“%s” içine geçirmäge taýýarlanylýar"
+
+#: src/nautilus-file-operations.c:5675
+#, c-format
+msgid "Preparing to move %'d file"
+msgid_plural "Preparing to move %'d files"
+msgstr[0] "%'d faýly geçirmäge taýýarlanylýar"
+
+#: src/nautilus-file-operations.c:6014
+#, c-format
+msgid "There was an error moving the file into %s."
+msgstr "Faýly %s içine geçirmekde ýalňyşlyk ýüze çykdy."
+
+#: src/nautilus-file-operations.c:6262
+msgid "Moving Files"
+msgstr "Faýllar geçirilýär"
+
+#: src/nautilus-file-operations.c:6368
+#, c-format
+msgid "Creating links in “%s”"
+msgstr "“%s” içinde salgylanmalar döredilýär"
+
+#: src/nautilus-file-operations.c:6372
+#, c-format
+msgid "Making link to %'d file"
+msgid_plural "Making links to %'d files"
+msgstr[0] "%'d faýla salgylanma döredilýär"
+
+#: src/nautilus-file-operations.c:6522
+#, c-format
+msgid "Error while creating link to “%s”."
+msgstr "“%s” salgylanmasy döredilende ýalňyşlyk."
+
+#: src/nautilus-file-operations.c:6526
+msgid "Symbolic links only supported for local files"
+msgstr "Simwoliki salgylanmalar diňe ýerli faýllar üçin goldanýar"
+
+#: src/nautilus-file-operations.c:6531
+msgid "The target doesn’t support symbolic links."
+msgstr "Maksat simwoliki salgylanmalary goldamaýar."
+
+#: src/nautilus-file-operations.c:6539
+#, c-format
+msgid "There was an error creating the symlink in %s."
+msgstr "%s içinde simwoliki salgylanma döretmekde ýalňyşlyk ýüze çykdy."
+
+#: src/nautilus-file-operations.c:6869
+msgid "Setting permissions"
+msgstr "Rugsatlar bellenýär"
+
+#. localizers: the initial name of a new folder
+#: src/nautilus-file-operations.c:7161
+msgid "Untitled Folder"
+msgstr "Atsyz bukja"
+
+#. localizers: the initial name of a new empty document
+#: src/nautilus-file-operations.c:7176
+msgid "Untitled Document"
+msgstr "Atsyz resminama"
+
+#: src/nautilus-file-operations.c:7402
+#, c-format
+msgid "Error while creating directory “%s”."
+msgstr "“%s” bukjasy döredilende ýalňyşlyk."
+
+#: src/nautilus-file-operations.c:7407
+#, c-format
+msgid "Error while creating file “%s”."
+msgstr "“%s” faýly döredilende ýalňyşlyk."
+
+#: src/nautilus-file-operations.c:7411
+#, c-format
+msgid "There was an error creating the directory in %s."
+msgstr "%s içinde bukja döretmekde ýalňyşlyk ýüze çykdy."
+
+#: src/nautilus-file-operations.c:7512
+msgid "Saving image to file"
+msgstr "Surat faýla ýazylýar"
+
+#: src/nautilus-file-operations.c:7521
+msgid "Successfully saved image to file"
+msgstr "Surat faýla üstünlikli ýazyldy"
+
+#: src/nautilus-file-operations.c:7551
+msgid "Failed to save image"
+msgstr "Suraty saklap bolmady"
+
+#. Translators: This is used to auto-generate a file name for pasted images
+#. from
+#. * the clipboard i.e. "Pasted image.png", "Pasted image 1.png", ...
+#: src/nautilus-file-operations.c:7613
+msgid "Pasted image"
+msgstr "Goýlan surat"
+
+#: src/nautilus-file-operations.c:7620
+msgid "Retrieving clipboard data"
+msgstr "Alyş-çalyş buferiniň maglumatlary alynýar"
+
+#: src/nautilus-file-operations.c:7652
+msgid "Retrieving image data"
+msgstr "Surat maglumatlary alynýar"
+
+#: src/nautilus-file-operations.c:7870
+msgid "Emptying Trash"
+msgstr "Zibil sebedi boşadylýar"
+
+#: src/nautilus-file-operations.c:7913
+msgid "Verifying destination"
+msgstr "Barmaly ýer barlanýar"
+
+#: src/nautilus-file-operations.c:7967
+#, c-format
+msgid "Extracting “%s”"
+msgstr "“%s” arhiwden çykarylýar"
+
+#: src/nautilus-file-operations.c:8093 src/nautilus-file-operations.c:8183
+#, c-format
+msgid "Error extracting “%s”"
+msgstr "“%s” arhiwden çykarmakda ýalňyşlyk"
+
+#: src/nautilus-file-operations.c:8100
+#, c-format
+msgid "There was an error while extracting “%s”."
+msgstr "“%s” arhiwden çykarylanda ýalňyşlyk ýüze çykdy."
+
+#: src/nautilus-file-operations.c:8186
+#, c-format
+msgid "Not enough free space to extract “%s”"
+msgstr "“%s” arhiwden çykarmak üçin boş ýer ýeterlik däl"
+
+#: src/nautilus-file-operations.c:8219
+#, c-format
+msgid "Extracted “%s” to “%s”"
+msgstr "“%s” “%s” içine arhiwden çykaryldy"
+
+#: src/nautilus-file-operations.c:8225
+#, c-format
+msgid "Extracted %'d file to “%s”"
+msgid_plural "Extracted %'d files to “%s”"
+msgstr[0] "%'d faýl “%s” içine arhiwden çykaryldy"
+
+#: src/nautilus-file-operations.c:8259
+msgid "Preparing to extract"
+msgstr "Arhiwden çykarmaga taýýarlanylýar"
+
+#: src/nautilus-file-operations.c:8387
+msgid "Extracting Files"
+msgstr "Faýllar arhiwden çykarylýar"
+
+#: src/nautilus-file-operations.c:8447
+#, c-format
+msgid "Compressing “%s” into “%s”"
+msgstr "“%s” “%s” içine gysylýar"
+
+#: src/nautilus-file-operations.c:8453
+#, c-format
+msgid "Compressing %'d file into “%s”"
+msgid_plural "Compressing %'d files into “%s”"
+msgstr[0] "%'d faýl “%s” içine gysylýar"
+
+#: src/nautilus-file-operations.c:8601
+#, c-format
+msgid "Error compressing “%s” into “%s”"
+msgstr "“%s” “%s” içine gysylanda ýalňyşlyk"
+
+#: src/nautilus-file-operations.c:8607
+#, c-format
+msgid "Error compressing %'d file into “%s”"
+msgid_plural "Error compressing %'d files into “%s”"
+msgstr[0] "%'d faýl “%s” içine gysylanda ýalňyşlyk"
+
+#: src/nautilus-file-operations.c:8617
+msgid "There was an error while compressing files."
+msgstr "Faýllar gysylanda ýalňyşlyk ýüze çykdy."
+
+#: src/nautilus-file-operations.c:8642
+#, c-format
+msgid "Compressed “%s” into “%s”"
+msgstr "“%s” “%s” içine gysyldy"
+
+#: src/nautilus-file-operations.c:8648
+#, c-format
+msgid "Compressed %'d file into “%s”"
+msgid_plural "Compressed %'d files into “%s”"
+msgstr[0] "%'d faýl “%s” içine gysyldy"
+
+#: src/nautilus-file-operations.c:8767
+msgid "Compressing Files"
+msgstr "Faýllar gysylýar"
+
+#: src/nautilus-files-view.c:399
+msgid "Searching…"
+msgstr "Gözlenýär…"
+
+#: src/nautilus-files-view.c:399 src/nautilus-window-slot.c:926
+msgid "Loading…"
+msgstr "Ýüklenýär…"
+
+#: src/nautilus-files-view.c:1908
+msgid "Examples: "
+msgstr "Mysallar: "
+
+#: src/nautilus-files-view.c:2964 src/nautilus-files-view.c:2971
+#: src/nautilus-files-view.c:2978 src/nautilus-files-view.c:2985
+msgid "Could not paste files"
+msgstr "Faýllary goýup bolmady"
+
+#: src/nautilus-files-view.c:2965
+msgid "Cannot paste files into Starred"
+msgstr "Ýyldyzlylara faýl goýup bolmaýar"
+
+#: src/nautilus-files-view.c:2972
+msgid "Cannot paste files into Recent"
+msgstr "Soňkulara faýl goýup bolmaýar"
+
+#: src/nautilus-files-view.c:2979
+msgid "Cannot paste files into Trash"
+msgstr "Zibil sebedine faýl goýup bolmaýar"
+
+#: src/nautilus-files-view.c:2986
+msgid "Permissions do not allow pasting files in this directory"
+msgstr "Rugsatlar bu bukja faýl goýmaga ýol bermeýär"
+
+#: src/nautilus-files-view.c:3619 src/nautilus-files-view.c:3666
+#, c-format
+msgid "“%s” selected"
+msgstr "“%s” saýlandy"
+
+#: src/nautilus-files-view.c:3623
+#, c-format
+msgid "%'d folder selected"
+msgid_plural "%'d folders selected"
+msgstr[0] "%'d bukja saýlandy"
+
+#: src/nautilus-files-view.c:3637
+#, c-format
+msgid "(containing %'d item)"
+msgid_plural "(containing %'d items)"
+msgstr[0] "(%'d element bar)"
+
+#. translators: this is preceded with a string of form 'N folders' (N more
+#. than 1)
+#: src/nautilus-files-view.c:3652
+#, c-format
+msgid "(containing a total of %'d item)"
+msgid_plural "(containing a total of %'d items)"
+msgstr[0] "(jemi %'d element bar)"
+
+#: src/nautilus-files-view.c:3671
+#, c-format
+msgid "%'d item selected"
+msgid_plural "%'d items selected"
+msgstr[0] "%'d element saýlandy"
+
+#. Folders selected also, use "other" terminology
+#: src/nautilus-files-view.c:3680
+#, c-format
+msgid "%'d other item selected"
+msgid_plural "%'d other items selected"
+msgstr[0] "Başga %'d element saýlandy"
+
+#. This is marked for translation in case a localiser
+#. * needs to use something other than parentheses. The
+#. * the message in parentheses is the size of the selected items.
+#: src/nautilus-files-view.c:3695
+#, c-format
+msgid "(%s)"
+msgstr "(%s)"
+
+#. This is marked for translation in case a localizer
+#. * needs to change ", " to something else. The comma
+#. * is between the message about the number of folders
+#. * and the number of items in those folders and the
+#. * message about the number of other items and the
+#. * total size of those items.
+#: src/nautilus-files-view.c:3745
+#, c-format
+msgid "%s, %s"
+msgstr "%s, %s"
+
+#: src/nautilus-files-view.c:3808
+msgid "Search _Settings"
+msgstr "Gözleg _sazlamalary"
+
+#: src/nautilus-files-view.c:3820
+msgid "Search _Everywhere"
+msgstr "Her _ýerde gözle"
+
+#: src/nautilus-files-view.c:3857
+msgid "More locations can be added to search in the settings"
+msgstr "Gözleg üçin has köp ýer sazlamalarda goşup bolýar"
+
+#. Translators: %s is the name of the search location formatted for display
+#: src/nautilus-files-view.c:3865
+#, c-format
+msgid "No matches in “%s”"
+msgstr "“%s” içinde gabat gelýän ýok"
+
+#: src/nautilus-files-view.c:3873
+#: src/resources/ui/nautilus-search-types-dialog.ui:70
+msgid "No Results Found"
+msgstr "Netije tapylmady"
+
+#: src/nautilus-files-view.c:3878
+msgid "Trash is Empty"
+msgstr "Zibil sebedi boş"
+
+#: src/nautilus-files-view.c:3884
+msgid "No Starred Files"
+msgstr "Ýyldyzly faýl ýok"
+
+#: src/nautilus-files-view.c:3890
+msgid "No Recent Files"
+msgstr "Soňky faýl ýok"
+
+#: src/nautilus-files-view.c:3896
+msgid "No Known Connections"
+msgstr "Belli birikme ýok"
+
+#: src/nautilus-files-view.c:3897
+msgid "Enter an address to connect to a network location."
+msgstr "Tor ýerine birikmek üçin salgy giriziň."
+
+#: src/nautilus-files-view.c:3902
+msgid "Folder is Empty"
+msgstr "Bukja boş"
+
+#: src/nautilus-files-view.c:6091
+msgid "Select Move Destination"
+msgstr "Geçirmeli ýeri saýla"
+
+#: src/nautilus-files-view.c:6095
+msgid "Select Copy Destination"
+msgstr "Göçürmeli ýeri saýla"
+
+#: src/nautilus-files-view.c:6106 src/nautilus-files-view.c:6494
+#: src/nautilus-portal.c:420 src/nautilus-properties-window.c:4020
+#: src/resources/ui/nautilus-files-view-select-items.ui:23
+msgid "_Select"
+msgstr "_Saýla"
+
+#: src/nautilus-files-view.c:6493
+msgid "Select Extract Destination"
+msgstr "Arhiwden çykarmaly ýeri saýla"
+
+#: src/nautilus-files-view.c:6569
+msgid "Error sending email."
+msgstr "E-poçta ibermekde ýalňyşlyk."
+
+#. Translators: %s is a file name formatted for display
+#: src/nautilus-files-view.c:6888
+#, c-format
+msgid "Unable to remove “%s”"
+msgstr "“%s” aýryp bolmady"
+
+#: src/nautilus-files-view.c:6933
+msgid "Unable to stop drive"
+msgstr "Diski togtadyp bolmady"
+
+#. Translators: %s is a file name formatted for display
+#: src/nautilus-files-view.c:7048 src/gtk/nautilusgtkplacessidebar.c:1659
+#: src/gtk/nautilusgtkplacessidebar.c:2538
+#, c-format
+msgid "Unable to start “%s”"
+msgstr "“%s” başladyp bolmady"
+
+#: src/nautilus-files-view.c:8169
+#, c-format
+msgid "New Folder with Selection (%'d Item)"
+msgid_plural "New Folder with Selection (%'d Items)"
+msgstr[0] "Saýlanan bilen täze bukja (%'d element)"
+
+#: src/nautilus-files-view.c:8224
+#, c-format
+msgid "Open With %s"
+msgstr "%s bilen aç"
+
+#: src/nautilus-files-view.c:8235
+msgid "Run"
+msgstr "Işlet"
+
+#: src/nautilus-files-view.c:8240
+#: src/resources/ui/nautilus-operations-ui-manager-request-passphrase.ui:17
+msgid "Extract"
+msgstr "Arhiwden çykar"
+
+#: src/nautilus-files-view.c:8241
+msgid "Extract to…"
+msgstr "Şu ýere çykar…"
+
+#: src/nautilus-files-view.c:8245
+#: src/resources/ui/nautilus-files-view-context-menus.ui:93
+msgid "Open"
+msgstr "Aç"
+
+#: src/nautilus-files-view.c:8324
+#: src/resources/ui/nautilus-files-view-context-menus.ui:159
+#: src/gtk/nautilusgtkplacessidebar.c:2960
+msgid "_Start"
+msgstr "_Başlat"
+
+#: src/nautilus-files-view.c:8330
+msgid "_Connect"
+msgstr "_Birikdir"
+
+#: src/nautilus-files-view.c:8336
+msgid "_Start Multi-disk Drive"
+msgstr "Köp diskli enjamy _başlat"
+
+#: src/nautilus-files-view.c:8342
+msgid "U_nlock Drive"
+msgstr "Diskiň gulpuny _aç"
+
+#: src/nautilus-files-view.c:8360
+msgid "Stop Drive"
+msgstr "Diski togtat"
+
+#: src/nautilus-files-view.c:8366 src/gtk/nautilusgtkplacessidebar.c:2977
+msgid "_Safely Remove Drive"
+msgstr "Diski _howpsuz aýyr"
+
+#: src/nautilus-files-view.c:8372
+msgid "_Disconnect"
+msgstr "_Aýyr"
+
+#: src/nautilus-files-view.c:8378
+msgid "_Stop Multi-disk Drive"
+msgstr "Köp diskli enjamy _togtat"
+
+#: src/nautilus-files-view.c:8384
+msgid "_Lock Drive"
+msgstr "Diski _gulpla"
+
+#. Translator: This is the filename used for when you dnd text to a directory
+#: src/nautilus-files-view-dnd.c:103
+msgid "Dropped Text.txt"
+msgstr "Taşlanan tekst.txt"
+
+#: src/nautilus-files-view-dnd.c:186
+msgid "Drag and drop is not supported."
+msgstr "Süýräp goýmak goldanmaýar."
+
+#: src/nautilus-files-view-dnd.c:187
+msgid "An invalid drag type was used."
+msgstr "Nädogry süýräp goýmak görnüşi ulanyldy."
+
+#: src/nautilus-file-undo-operations.c:177 src/nautilus-window.c:895
+msgid "Undo"
+msgstr "Yzyna al"
+
+#: src/nautilus-file-undo-operations.c:181
+msgid "Undo last action"
+msgstr "Soňky hereketi yzyna al"
+
+#: src/nautilus-file-undo-operations.c:186
+msgid "Redo"
+msgstr "Gaýtala"
+
+#: src/nautilus-file-undo-operations.c:190
+msgid "Redo last undone action"
+msgstr "Soňky yzyna alnan hereketi gaýtala"
+
+#: src/nautilus-file-undo-operations.c:453
+#, c-format
+msgid "Move %d item back to “%s”"
+msgid_plural "Move %d items back to “%s”"
+msgstr[0] "%d elementi “%s” içine yzyna geçir"
+
+#: src/nautilus-file-undo-operations.c:456
+#, c-format
+msgid "Move %d item to “%s”"
+msgid_plural "Move %d items to “%s”"
+msgstr[0] "%d elementi “%s” içine geçir"
+
+#: src/nautilus-file-undo-operations.c:460
+#, c-format
+msgid "_Undo Move %d item"
+msgid_plural "_Undo Move %d items"
+msgstr[0] "%d elementiň geçirilmegini _yzyna al"
+
+#: src/nautilus-file-undo-operations.c:463
+#, c-format
+msgid "_Redo Move %d item"
+msgid_plural "_Redo Move %d items"
+msgstr[0] "%d elementiň geçirilmegini _gaýtala"
+
+#: src/nautilus-file-undo-operations.c:469
+#, c-format
+msgid "Move “%s” back to “%s”"
+msgstr "“%s” “%s” içine yzyna geçir"
+
+#: src/nautilus-file-undo-operations.c:470
+#, c-format
+msgid "Move “%s” to “%s”"
+msgstr "“%s” “%s” içine geçir"
+
+#: src/nautilus-file-undo-operations.c:472
+msgid "_Undo Move"
+msgstr "Geçirmegi _yzyna al"
+
+#: src/nautilus-file-undo-operations.c:473
+msgid "_Redo Move"
+msgstr "Geçirmegi _gaýtala"
+
+#: src/nautilus-file-undo-operations.c:478
+msgid "_Undo Restore From Trash"
+msgstr "Zibil sebedinden dikeltmegi _yzyna al"
+
+#: src/nautilus-file-undo-operations.c:479
+msgid "_Redo Restore From Trash"
+msgstr "Zibil sebedinden dikeltmegi _gaýtala"
+
+#: src/nautilus-file-undo-operations.c:483
+#, c-format
+msgid "Move %d item back to trash"
+msgid_plural "Move %d items back to trash"
+msgstr[0] "%d elementi zibil sebedine yzyna geçir"
+
+#: src/nautilus-file-undo-operations.c:486
+#: src/nautilus-file-undo-operations.c:1627
+#, c-format
+msgid "Restore %d item from trash"
+msgid_plural "Restore %d items from trash"
+msgstr[0] "%d elementi zibil sebedinden dikelt"
+
+#: src/nautilus-file-undo-operations.c:492
+#, c-format
+msgid "Move “%s” back to trash"
+msgstr "“%s” zibil sebedine yzyna geçir"
+
+#: src/nautilus-file-undo-operations.c:493
+#, c-format
+msgid "Restore “%s” from trash"
+msgstr "“%s” zibil sebedinden dikelt"
+
+#: src/nautilus-file-undo-operations.c:500
+#, c-format
+msgid "Delete %d copied item"
+msgid_plural "Delete %d copied items"
+msgstr[0] "Göçürilen %d elementi poz"
+
+#: src/nautilus-file-undo-operations.c:503
+#, c-format
+msgid "Copy %d item to “%s”"
+msgid_plural "Copy %d items to “%s”"
+msgstr[0] "%d elementi “%s” içine göçür"
+
+#: src/nautilus-file-undo-operations.c:507
+#, c-format
+msgid "_Undo Copy %d item"
+msgid_plural "_Undo Copy %d items"
+msgstr[0] "%d elementiň göçürilmegini _yzyna al"
+
+#: src/nautilus-file-undo-operations.c:510
+#, c-format
+msgid "_Redo Copy %d item"
+msgid_plural "_Redo Copy %d items"
+msgstr[0] "%d elementiň göçürilmegini _gaýtala"
+
+#: src/nautilus-file-undo-operations.c:516
+#: src/nautilus-file-undo-operations.c:543
+#: src/nautilus-file-undo-operations.c:831
+#: src/nautilus-file-undo-operations.c:2383
+#: src/nautilus-file-undo-operations.c:2546
+#, c-format
+msgid "Delete “%s”"
+msgstr "“%s” poz"
+
+#: src/nautilus-file-undo-operations.c:517
+#, c-format
+msgid "Copy “%s” to “%s”"
+msgstr "“%s” “%s” içine göçür"
+
+#: src/nautilus-file-undo-operations.c:519
+msgid "_Undo Copy"
+msgstr "Göçürmegi _yzyna al"
+
+#: src/nautilus-file-undo-operations.c:520
+msgid "_Redo Copy"
+msgstr "Göçürmegi _gaýtala"
+
+#: src/nautilus-file-undo-operations.c:527
+#, c-format
+msgid "Delete %d duplicated item"
+msgid_plural "Delete %d duplicated items"
+msgstr[0] "Köpeldilen %d elementi poz"
+
+#: src/nautilus-file-undo-operations.c:530
+#, c-format
+msgid "Duplicate %d item in “%s”"
+msgid_plural "Duplicate %d items in “%s”"
+msgstr[0] "“%s” içinde %d elementi köpelt"
+
+#: src/nautilus-file-undo-operations.c:534
+#, c-format
+msgid "_Undo Duplicate %d item"
+msgid_plural "_Undo Duplicate %d items"
+msgstr[0] "%d elementiň köpeldilmegini _yzyna al"
+
+#: src/nautilus-file-undo-operations.c:537
+#, c-format
+msgid "_Redo Duplicate %d item"
+msgid_plural "_Redo Duplicate %d items"
+msgstr[0] "%d elementiň köpeldilmegini _gaýtala"
+
+#: src/nautilus-file-undo-operations.c:544
+#, c-format
+msgid "Duplicate “%s” in “%s”"
+msgstr "“%s” içinde “%s” köpelt"
+
+#: src/nautilus-file-undo-operations.c:547
+msgid "_Undo Duplicate"
+msgstr "Köpeltmegi _yzyna al"
+
+#: src/nautilus-file-undo-operations.c:548
+msgid "_Redo Duplicate"
+msgstr "Köpeltmegi _gaýtala"
+
+#: src/nautilus-file-undo-operations.c:555
+#, c-format
+msgid "Delete links to %d item"
+msgid_plural "Delete links to %d items"
+msgstr[0] "%d elemente salgylanmalary poz"
+
+#: src/nautilus-file-undo-operations.c:558
+#, c-format
+msgid "Create links to %d item"
+msgid_plural "Create links to %d items"
+msgstr[0] "%d elemente salgylanma döret"
+
+#: src/nautilus-file-undo-operations.c:564
+#, c-format
+msgid "Delete link to “%s”"
+msgstr "“%s” salgylanmasyny poz"
+
+#: src/nautilus-file-undo-operations.c:565
+#, c-format
+msgid "Create link to “%s”"
+msgstr "“%s” salgylanmasyny döret"
+
+#: src/nautilus-file-undo-operations.c:567
+msgid "_Undo Create Link"
+msgstr "Salgylanma döretmegi _yzyna al"
+
+#: src/nautilus-file-undo-operations.c:568
+msgid "_Redo Create Link"
+msgstr "Salgylanma döretmegi _gaýtala"
+
+#: src/nautilus-file-undo-operations.c:835
+#, c-format
+msgid "Create an empty file “%s”"
+msgstr "Boş “%s” faýlyny döret"
+
+#: src/nautilus-file-undo-operations.c:837
+msgid "_Undo Create Empty File"
+msgstr "Boş faýl döretmegi _yzyna al"
+
+#: src/nautilus-file-undo-operations.c:838
+msgid "_Redo Create Empty File"
+msgstr "Boş faýl döretmegi _gaýtala"
+
+#: src/nautilus-file-undo-operations.c:842
+#, c-format
+msgid "Create a new folder “%s”"
+msgstr "Täze “%s” bukjasyny döret"
+
+#: src/nautilus-file-undo-operations.c:844
+msgid "_Undo Create Folder"
+msgstr "Bukja döretmegi _yzyna al"
+
+#: src/nautilus-file-undo-operations.c:845
+msgid "_Redo Create Folder"
+msgstr "Bukja döretmegi _gaýtala"
+
+#: src/nautilus-file-undo-operations.c:849
+#, c-format
+msgid "Create new file “%s” from template "
+msgstr "Şablondan täze “%s” faýlyny döret "
+
+#: src/nautilus-file-undo-operations.c:851
+msgid "_Undo Create From Template"
+msgstr "Şablondan döretmegi _yzyna al"
+
+#: src/nautilus-file-undo-operations.c:852
+msgid "_Redo Create From Template"
+msgstr "Şablondan döretmegi _gaýtala"
+
+#: src/nautilus-file-undo-operations.c:1063
+#: src/nautilus-file-undo-operations.c:1064
+#, c-format
+msgid "Rename “%s” as “%s”"
+msgstr "“%s” adyny “%s” et"
+
+#: src/nautilus-file-undo-operations.c:1066
+msgid "_Undo Rename"
+msgstr "Adyny üýtgetmegi _yzyna al"
+
+#: src/nautilus-file-undo-operations.c:1067
+msgid "_Redo Rename"
+msgstr "Adyny üýtgetmegi _gaýtala"
+
+#: src/nautilus-file-undo-operations.c:1184
+#: src/nautilus-file-undo-operations.c:1188
+#, c-format
+msgid "Batch rename %d file"
+msgid_plural "Batch rename %d files"
+msgstr[0] "%d faýlyň adyny toplumlaýyn üýtget"
+
+#: src/nautilus-file-undo-operations.c:1193
+msgid "_Undo Batch Rename"
+msgstr "Toplumlaýyn at üýtgetmegi _yzyna al"
+
+#: src/nautilus-file-undo-operations.c:1194
+msgid "_Redo Batch Rename"
+msgstr "Toplumlaýyn at üýtgetmegi _gaýtala"
+
+#: src/nautilus-file-undo-operations.c:1411
+#: src/nautilus-file-undo-operations.c:1428
+#, c-format
+msgid "Unstar %d file"
+msgid_plural "Unstar %d files"
+msgstr[0] "%d faýldan ýyldyzy aýyr"
+
+#: src/nautilus-file-undo-operations.c:1415
+#: src/nautilus-file-undo-operations.c:1424
+#, c-format
+msgid "Star %d file"
+msgid_plural "Star %d files"
+msgstr[0] "%d faýla ýyldyz goý"
+
+#: src/nautilus-file-undo-operations.c:1419
+msgid "_Undo Starring"
+msgstr "Ýyldyz goýmagy _yzyna al"
+
+#: src/nautilus-file-undo-operations.c:1420
+msgid "_Redo Starring"
+msgstr "Ýyldyz goýmagy _gaýtala"
+
+#: src/nautilus-file-undo-operations.c:1432
+msgid "_Undo Unstarring"
+msgstr "Ýyldyz aýyrmagy _yzyna al"
+
+#: src/nautilus-file-undo-operations.c:1433
+msgid "_Redo Unstarring"
+msgstr "Ýyldyz aýyrmagy _gaýtala"
+
+#: src/nautilus-file-undo-operations.c:1630
+#, c-format
+msgid "Move %d item to trash"
+msgid_plural "Move %d items to trash"
+msgstr[0] "%d elementi zibil sebedine geçir"
+
+#: src/nautilus-file-undo-operations.c:1644
+#, c-format
+msgid "Restore “%s” to “%s”"
+msgstr "“%s” “%s” içine dikelt"
+
+#: src/nautilus-file-undo-operations.c:1651
+#, c-format
+msgid "Move “%s” to trash"
+msgstr "“%s” zibil sebedine geçir"
+
+#: src/nautilus-file-undo-operations.c:1656
+msgid "_Undo Trash"
+msgstr "Zibile geçirmegi _yzyna al"
+
+#: src/nautilus-file-undo-operations.c:1657
+msgid "_Redo Trash"
+msgstr "Zibile geçirmegi _gaýtala"
+
+#: src/nautilus-file-undo-operations.c:1951
+#, c-format
+msgid "Restore original permissions of items enclosed in “%s”"
+msgstr "“%s” içindäki elementleriň asyl rugsatlaryny dikelt"
+
+#: src/nautilus-file-undo-operations.c:1952
+#, c-format
+msgid "Set permissions of items enclosed in “%s”"
+msgstr "“%s” içindäki elementleriň rugsatlaryny belle"
+
+#: src/nautilus-file-undo-operations.c:1954
+#: src/nautilus-file-undo-operations.c:2107
+msgid "_Undo Change Permissions"
+msgstr "Rugsat üýtgetmegi _yzyna al"
+
+#: src/nautilus-file-undo-operations.c:1955
+#: src/nautilus-file-undo-operations.c:2108
+msgid "_Redo Change Permissions"
+msgstr "Rugsat üýtgetmegi _gaýtala"
+
+#: src/nautilus-file-undo-operations.c:2104
+#, c-format
+msgid "Restore original permissions of “%s”"
+msgstr "“%s” asyl rugsatlaryny dikelt"
+
+#: src/nautilus-file-undo-operations.c:2105
+#, c-format
+msgid "Set permissions of “%s”"
+msgstr "“%s” rugsatlaryny belle"
+
+#: src/nautilus-file-undo-operations.c:2217
+#, c-format
+msgid "Restore group of “%s” to “%s”"
+msgstr "“%s” toparyny “%s” edip dikelt"
+
+#: src/nautilus-file-undo-operations.c:2219
+#, c-format
+msgid "Set group of “%s” to “%s”"
+msgstr "“%s” toparyny “%s” edip belle"
+
+#: src/nautilus-file-undo-operations.c:2222
+msgid "_Undo Change Group"
+msgstr "Topar üýtgetmegi _yzyna al"
+
+#: src/nautilus-file-undo-operations.c:2223
+msgid "_Redo Change Group"
+msgstr "Topar üýtgetmegi _gaýtala"
+
+#: src/nautilus-file-undo-operations.c:2227
+#, c-format
+msgid "Restore owner of “%s” to “%s”"
+msgstr "“%s” eýesini “%s” edip dikelt"
+
+#: src/nautilus-file-undo-operations.c:2229
+#, c-format
+msgid "Set owner of “%s” to “%s”"
+msgstr "“%s” eýesini “%s” edip belle"
+
+#: src/nautilus-file-undo-operations.c:2232
+msgid "_Undo Change Owner"
+msgstr "Eýe üýtgetmegi _yzyna al"
+
+#: src/nautilus-file-undo-operations.c:2233
+msgid "_Redo Change Owner"
+msgstr "Eýe üýtgetmegi _gaýtala"
+
+#: src/nautilus-file-undo-operations.c:2369
+msgid "_Undo Extract"
+msgstr "Arhiwden çykarmagy _yzyna al"
+
+#: src/nautilus-file-undo-operations.c:2370
+msgid "_Redo Extract"
+msgstr "Arhiwden çykarmagy _gaýtala"
+
+#: src/nautilus-file-undo-operations.c:2387
+#, c-format
+msgid "Delete %d extracted file"
+msgid_plural "Delete %d extracted files"
+msgstr[0] "Arhiwden çykarylan %d faýly poz"
+
+#: src/nautilus-file-undo-operations.c:2401
+#, c-format
+msgid "Extract “%s”"
+msgstr "“%s” arhiwden çykar"
+
+#: src/nautilus-file-undo-operations.c:2405
+#, c-format
+msgid "Extract %d file"
+msgid_plural "Extract %d files"
+msgstr[0] "%d faýly arhiwden çykar"
+
+#: src/nautilus-file-undo-operations.c:2557
+#, c-format
+msgid "Compress “%s”"
+msgstr "“%s” gys"
+
+#: src/nautilus-file-undo-operations.c:2561
+#, c-format
+msgid "Compress %d file"
+msgid_plural "Compress %d files"
+msgstr[0] "%d faýly gys"
+
+#: src/nautilus-file-undo-operations.c:2567
+msgid "_Undo Compress"
+msgstr "Gysmagy _yzyna al"
+
+#: src/nautilus-file-undo-operations.c:2568
+msgid "_Redo Compress"
+msgstr "Gysmagy _gaýtala"
+
+#: src/nautilus-file-utilities.c:570
+#, c-format
+msgid "Could not determine original location of “%s” "
+msgstr "“%s” asyl ýerini kesgitläp bolmady "
+
+#: src/nautilus-file-utilities.c:574
+msgid "The item cannot be restored from trash"
+msgstr "Elementi zibil sebedinden dikeldip bolmaýar"
+
+#. translators: these describe the contents of removable media
+#: src/nautilus-file-utilities.c:697
+msgid "Photo CD"
+msgstr "Foto CD"
+
+#: src/nautilus-file-utilities.c:701 src/nautilus-file-utilities.c:748
+msgid "Contains digital photos"
+msgstr "Sanly suratlar bar"
+
+#: src/nautilus-file-utilities.c:705
+msgid "Contains music"
+msgstr "Saz bar"
+
+#: src/nautilus-file-utilities.c:709
+msgid "Contains software to run"
+msgstr "Işletmeli programma bar"
+
+#: src/nautilus-file-utilities.c:713
+msgid "Contains software to install"
+msgstr "Gurnamaly programma bar"
+
+#: src/nautilus-file-utilities.c:719
+#, c-format
+msgid "Detected as “%s”"
+msgstr "“%s” hökmünde tanaldy"
+
+#. translators: these describe the contents of removable media
+#: src/nautilus-file-utilities.c:740
+msgid "Contains music and photos"
+msgstr "Saz we suratlar bar"
+
+#: src/nautilus-file-utilities.c:744
+msgid "Contains photos and music"
+msgstr "Suratlar we saz bar"
+
+#. Translators: This is appended to a file name when a copy of a file is
+#. created.
+#: src/nautilus-filename-utilities.c:165
+msgctxt "Noun"
+msgid "Copy"
+msgstr "Nusga"
+
+#. Translators: This is appended to a file name when a copy of an already
+#. copied file is created.
+#. * `%zu` will be replaced with a number one higher than that of the previous
+#. copy.
+#: src/nautilus-filename-utilities.c:168
+#, c-format
+msgctxt "Noun"
+msgid "Copy %zu"
+msgstr "Nusga %zu"
+
+#. Translators: File name for new symlink. %s is target's name, %zu is number
+#. of symlink.
+#: src/nautilus-filename-utilities.c:259
+#, c-format
+msgid "Link to %s (%zu)"
+msgstr "%s salgylanmasy (%zu)"
+
+#: src/nautilus-grid-view.c:516 src/nautilus-list-view.c:403
+#: src/nautilus-network-view.c:349
+msgid "Content View"
+msgstr "Mazmun görnüşi"
+
+#: src/nautilus-grid-view.c:518 src/nautilus-list-view.c:405
+#: src/nautilus-network-view.c:351
+msgid "View of the current location"
+msgstr "Häzirki ýeriň görnüşi"
+
+#: src/nautilus-internal-place-file.c:165
+#: src/gtk/nautilusgtkplacessidebar.c:716
+msgid "Network"
+msgstr "Tor"
+
+#: src/nautilus-internal-place-file.c:169
+#: src/gtk/nautilusgtkplacessidebar.c:690
+msgid "Starred"
+msgstr "Ýyldyzly"
+
+#: src/nautilus-location-banner.c:101
+msgid "Files in the trash are permanently deleted after 1 hour"
+msgstr "Zibil sebedindäki faýllar 1 sagatdan soň hemişelik pozulýar"
+
+#: src/nautilus-location-banner.c:106
+#, c-format
+msgid "Files in the trash are permanently deleted after %d day"
+msgid_plural "Files in the trash are permanently deleted after %d days"
+msgstr[0] "Zibil sebedindäki faýllar %d günden soň hemişelik pozulýar"
+
+#: src/nautilus-location-banner.c:211
+msgid "Executable files in this folder will appear in the Scripts menu"
+msgstr "Bu bukjadaky ýerine ýetirilýän faýllar Skriptler menýusynda görner"
+
+#: src/nautilus-location-banner.c:217
+msgid ""
+"Turn on File Sharing to share the contents of this folder over the network"
+msgstr "Bu bukjanyň mazmunyny torda paýlaşmak üçin Faýl paýlaşmagy açyň"
+
+#: src/nautilus-location-banner.c:218
+msgid "Sharing Settings"
+msgstr "Paýlaşma sazlamalary"
+
+#: src/nautilus-location-banner.c:225
+msgid "Put files in this folder to use them as templates for new documents"
+msgstr ""
+"Täze resminamalar üçin şablon hökmünde ulanmak üçin faýllary bu bukja goýuň"
+
+#: src/nautilus-location-banner.c:226
+msgid "_Learn More"
+msgstr "_Has köp öwren"
+
+#: src/nautilus-location-banner.c:239 src/gtk/nautilusgtkplacessidebar.c:2912
+msgid "_Empty Trash…"
+msgstr "Zibil sebedini _boşat…"
+
+#: src/nautilus-location-banner.c:256
+msgid "_Trash Settings"
+msgstr "Zibil sebedi _sazlamalary"
+
+#: src/nautilus-location-entry.c:706 src/nautilus-query-editor.c:740
+msgid "Clear Entry"
+msgstr "Meýdançany arassala"
+
+#: src/nautilus-location-entry.c:715
+msgid "Go to Location"
+msgstr "Ýere geç"
+
+#: src/nautilus-main.c:61
+msgid ""
+"\n"
+"========================================================\n"
+"This app cannot work correctly if run as root (not even\n"
+"with sudo). Consider running `nautilus admin:/` instead.\n"
+"========================================================"
+msgstr ""
+"\n"
+"========================================================\n"
+"Bu programma root hökmünde (hatda sudo bilen hem) işledilse\n"
+"dogry işläp bilmez. Onuň ýerine `nautilus admin:/` işlediň.\n"
+"========================================================"
+
+#: src/nautilus-mime-actions.c:98
+msgid "Anything"
+msgstr "Islendik"
+
+#: src/nautilus-mime-actions.c:111
+msgid "Folders"
+msgstr "Bukjalar"
+
+#: src/nautilus-mime-actions.c:118
+msgid "Documents"
+msgstr "Resminamalar"
+
+#: src/nautilus-mime-actions.c:140
+msgid "Illustration"
+msgstr "Illýustrasiýa"
+
+#: src/nautilus-mime-actions.c:156
+msgid "Music"
+msgstr "Saz"
+
+#: src/nautilus-mime-actions.c:173
+msgid "PDF / PostScript"
+msgstr "PDF / PostScript"
+
+#: src/nautilus-mime-actions.c:184
+msgid "Picture"
+msgstr "Surat"
+
+#: src/nautilus-mime-actions.c:237
+msgid "Text File"
+msgstr "Tekst faýly"
+
+#: src/nautilus-mime-actions.c:595
+msgid "This link cannot be used because it has no target."
+msgstr "Bu salgylanmany ulanyp bolmaýar, sebäbi onuň maksady ýok."
+
+#: src/nautilus-mime-actions.c:599
+#, c-format
+msgid "This link cannot be used because its target “%s” doesn’t exist."
+msgstr "Bu salgylanmany ulanyp bolmaýar, sebäbi onuň “%s” maksady ýok."
+
+#: src/nautilus-mime-actions.c:607
+#, c-format
+msgid "The link “%s” is broken. Move it to Trash?"
+msgstr "“%s” salgylanmasy döwük. Ony zibil sebedine geçirmelimi?"
+
+#: src/nautilus-mime-actions.c:611
+#: src/resources/ui/nautilus-files-view-context-menus.ui:226
+msgid "Mo_ve to Trash"
+msgstr "Zibil sebedine _geçir"
+
+#: src/nautilus-mime-actions.c:618
+#, c-format
+msgid "The link “%s” is broken."
+msgstr "“%s” salgylanmasy döwük."
+
+#: src/nautilus-mime-actions.c:1004
+msgid "Are you sure you want to open all files?"
+msgstr "Ähli faýllary açmak isleýändigiňize ynanýarsyňyzmy?"
+
+#: src/nautilus-mime-actions.c:1008
+#, c-format
+msgid "This will open %d separate tab and window."
+msgid_plural "This will open %d separate tabs and windows."
+msgstr[0] "Bu %d aýratyn goýmany we penjiräni açar."
+
+#: src/nautilus-mime-actions.c:1013
+#, c-format
+msgid "This will open %d separate tab."
+msgid_plural "This will open %d separate tabs."
+msgstr[0] "Bu %d aýratyn goýmany açar."
+
+#: src/nautilus-mime-actions.c:1018
+#, c-format
+msgid "This will open %d separate window."
+msgid_plural "This will open %d separate windows."
+msgstr[0] "Bu %d aýratyn penjiräni açar."
+
+#: src/nautilus-mime-actions.c:1025
+msgid "_Open All"
+msgstr "Hemmesini _aç"
+
+#: src/nautilus-mime-actions.c:1086
+#, c-format
+msgid "Could Not Display “%s”"
+msgstr "“%s” görkezip bolmady"
+
+#: src/nautilus-mime-actions.c:1184
+msgid "The file is of an unknown type"
+msgstr "Faýlyň görnüşi näbelli"
+
+#: src/nautilus-mime-actions.c:1189
+#, c-format
+msgid "There is no app installed for “%s” files"
+msgstr "“%s” faýllary üçin gurnalan programma ýok"
+
+#: src/nautilus-mime-actions.c:1194
+msgid "_Select App"
+msgstr "Programma _saýla"
+
+#: src/nautilus-mime-actions.c:1230
+msgid "There was an internal error trying to search for apps:"
+msgstr "Programma gözlemäge synanyşylanda içki ýalňyşlyk ýüze çykdy:"
+
+#: src/nautilus-mime-actions.c:1232
+msgid "Unable to search for app"
+msgstr "Programma gözläp bolmady"
+
+#: src/nautilus-mime-actions.c:1337
+msgid "_Search in Software"
+msgstr "Programmalar dükanynda _gözle"
+
+#: src/nautilus-mime-actions.c:1340
+#, c-format
+msgid ""
+"There is no app installed for “%s” files. Do you want to search for an app "
+"to open this file?"
+msgstr ""
+"“%s” faýllary üçin gurnalan programma ýok. Bu faýly açmak üçin programma "
+"gözlemek isleýärsiňizmi?"
+
+#. if it wasn't cancelled show a dialog
+#: src/nautilus-mime-actions.c:1737 src/nautilus-mime-actions.c:2036
+#: src/nautilus-network-address-bar.c:80
+msgid "Unable to access location"
+msgstr "Ýere girip bolmady"
+
+#: src/nautilus-mime-actions.c:2127
+msgid "Unable to start location"
+msgstr "Ýeri başladyp bolmady"
+
+#: src/nautilus-mime-actions.c:2220
+#, c-format
+msgid "Opening “%s”."
+msgstr "“%s” açylýar."
+
+#: src/nautilus-mime-actions.c:2224
+#, c-format
+msgid "Opening %d item."
+msgid_plural "Opening %d items."
+msgstr[0] "%d element açylýar."
+
+#: src/nautilus-network-address-bar.c:47
+msgid "_Close"
+msgstr "_Ýap"
+
+#. Restore from Cancel to Connect
+#: src/nautilus-network-address-bar.c:91
+#: src/resources/ui/nautilus-network-address-bar.ui:101
+msgid "Con_nect"
+msgstr "Bir_ikdir"
+
+#. Allow to cancel the operation
+#: src/nautilus-network-address-bar.c:175
+msgid "Cance_l"
+msgstr "Ýaty_r"
+
+#: src/nautilus-network-address-bar.c:219
+msgid "Unable to get remote server location"
+msgstr "Uzakdaky serweriň ýerini alyp bolmady"
+
+#: src/nautilus-network-address-bar.c:296
+msgid "AppleTalk"
+msgstr "AppleTalk"
+
+#: src/nautilus-network-address-bar.c:302
+msgid "File Transfer Protocol"
+msgstr "Faýl geçiriş protokoly"
+
+#. Translators: do not translate ftp:// and ftps://
+#: src/nautilus-network-address-bar.c:304
+msgid "ftp:// or ftps://"
+msgstr "ftp:// ýa-da ftps://"
+
+#: src/nautilus-network-address-bar.c:310
+msgid "Network File System"
+msgstr "Tor faýl ulgamy"
+
+#: src/nautilus-network-address-bar.c:316
+msgid "Samba"
+msgstr "Samba"
+
+#: src/nautilus-network-address-bar.c:322
+msgid "SSH File Transfer Protocol"
+msgstr "SSH faýl geçiriş protokoly"
+
+#. Translators: do not translate sftp:// and ssh://
+#: src/nautilus-network-address-bar.c:324
+msgid "sftp:// or ssh://"
+msgstr "sftp:// ýa-da ssh://"
+
+#: src/nautilus-network-address-bar.c:330
+msgid "WebDAV"
+msgstr "WebDAV"
+
+#. Translators: do not translate dav:// and davs://
+#: src/nautilus-network-address-bar.c:332
+msgid "dav:// or davs://"
+msgstr "dav:// ýa-da davs://"
+
+#. Online accounts do not currently have a target URI.
+#: src/nautilus-network-cell.c:41
+msgid "Online Account"
+msgstr "Onlaýn hasap"
+
+#. Translators: This refers to network places which are currently mounted
+#: src/nautilus-network-view.c:263
+msgid "Connected"
+msgstr "Birikdirilen"
+
+#. Translators: This refers to network servers the user has previously
+#. connected to
+#: src/nautilus-network-view.c:270
+msgid "Previous"
+msgstr "Öňki"
+
+#: src/nautilus-network-view.c:276
+msgid "Available on Current Network"
+msgstr "Häzirki torda elýeterli"
+
+#: src/nautilus-operations-ui-manager.c:154
+#, c-format
+msgid ""
+"You are trying to replace the destination folder “%s” with a symbolic link."
+msgstr "“%s” barmaly bukjany simwoliki salgylanma bilen çalyşjak bolýarsyňyz."
+
+#: src/nautilus-operations-ui-manager.c:156
+#, c-format
+msgid ""
+"This is not allowed in order to avoid the deletion of the destination "
+"folder’s contents."
+msgstr "Barmaly bukjanyň mazmuny pozulmazlygy üçin buňa rugsat berilmeýär."
+
+#: src/nautilus-operations-ui-manager.c:157
+msgid "Please rename the symbolic link or press the skip button."
+msgstr "Simwoliki salgylanmanyň adyny üýtgediň ýa-da geç düwmesine basyň."
+
+#: src/nautilus-operations-ui-manager.c:161
+#, c-format
+msgid "Merge folder “%s”?"
+msgstr "“%s” bukjasy birleşdirilsinmi?"
+
+#: src/nautilus-operations-ui-manager.c:164
+msgid ""
+"Merging will ask for confirmation before replacing any files in the folder "
+"that conflict with the files being copied."
+msgstr ""
+"Birleşdirmek göçürilýän faýllar bilen gabat gelýän islendik faýly "
+"çalyşmazdan öň tassyklama sorar."
+
+#: src/nautilus-operations-ui-manager.c:169
+#, c-format
+msgid "An older folder with the same name already exists in “%s”."
+msgstr "“%s” içinde şol bir atly köne bukja eýýäm bar."
+
+#: src/nautilus-operations-ui-manager.c:174
+#, c-format
+msgid "A newer folder with the same name already exists in “%s”."
+msgstr "“%s” içinde şol bir atly täze bukja eýýäm bar."
+
+#: src/nautilus-operations-ui-manager.c:179
+#, c-format
+msgid "Another folder with the same name already exists in “%s”."
+msgstr "“%s” içinde şol bir atly başga bukja eýýäm bar."
+
+#: src/nautilus-operations-ui-manager.c:185
+#, c-format
+msgid "Replace folder “%s”?"
+msgstr "“%s” bukjasy çalşylsynmy?"
+
+#: src/nautilus-operations-ui-manager.c:187
+msgid "Replacing it will remove all files in the folder."
+msgstr "Çalyşmak bukjadaky ähli faýllary aýyrar."
+
+#: src/nautilus-operations-ui-manager.c:188
+#, c-format
+msgid "A folder with the same name already exists in “%s”."
+msgstr "“%s” içinde şol bir atly bukja eýýäm bar."
+
+#: src/nautilus-operations-ui-manager.c:194
+#, c-format
+msgid "Replace file “%s”?"
+msgstr "“%s” faýly çalşylsynmy?"
+
+#: src/nautilus-operations-ui-manager.c:197
+msgid "Replacing it will overwrite its content."
+msgstr "Çalyşmak onuň mazmunynyň üstünden ýazar."
+
+#: src/nautilus-operations-ui-manager.c:201
+#, c-format
+msgid "An older file with the same name already exists in “%s”."
+msgstr "“%s” içinde şol bir atly köne faýl eýýäm bar."
+
+#: src/nautilus-operations-ui-manager.c:206
+#, c-format
+msgid "A newer file with the same name already exists in “%s”."
+msgstr "“%s” içinde şol bir atly täze faýl eýýäm bar."
+
+#: src/nautilus-operations-ui-manager.c:211
+#, c-format
+msgid "Another file with the same name already exists in “%s”."
+msgstr "“%s” içinde şol bir atly başga faýl eýýäm bar."
+
+#: src/nautilus-operations-ui-manager.c:282
+#: src/resources/ui/nautilus-properties-window.ui:401
+msgid "Original Folder"
+msgstr "Asyl bukja"
+
+#: src/nautilus-operations-ui-manager.c:283
+#: src/nautilus-operations-ui-manager.c:315
+msgid "Contents:"
+msgstr "Mazmuny:"
+
+#: src/nautilus-operations-ui-manager.c:287
+msgid "Original File"
+msgstr "Asyl faýl"
+
+#: src/nautilus-operations-ui-manager.c:288
+#: src/nautilus-operations-ui-manager.c:320
+msgid "Size:"
+msgstr "Ölçegi:"
+
+#: src/nautilus-operations-ui-manager.c:293
+#: src/nautilus-operations-ui-manager.c:325
+msgid "Type:"
+msgstr "Görnüşi:"
+
+#: src/nautilus-operations-ui-manager.c:296
+#: src/nautilus-operations-ui-manager.c:328
+msgid "Last modified:"
+msgstr "Soňky üýtgedilen:"
+
+#: src/nautilus-operations-ui-manager.c:314
+msgid "Merge With"
+msgstr "Şunuň bilen birleşdir"
+
+#: src/nautilus-operations-ui-manager.c:314
+#: src/nautilus-operations-ui-manager.c:319
+#: src/resources/ui/nautilus-batch-rename-dialog.ui:281
+msgid "Replace With"
+msgstr "Şunuň bilen çalyş"
+
+#: src/nautilus-operations-ui-manager.c:393
+msgid "Merge Folder"
+msgstr "Bukjany birleşdir"
+
+#: src/nautilus-operations-ui-manager.c:394
+#: src/nautilus-operations-ui-manager.c:399
+msgid "File and Folder Conflict"
+msgstr "Faýl we bukja gabat gelmezligi"
+
+#: src/nautilus-operations-ui-manager.c:400
+msgid "File Conflict"
+msgstr "Faýl gabat gelmezligi"
+
+#: src/nautilus-operations-ui-manager.c:585
+msgid ""
+"Password-protected archives are not yet supported. This list contains apps "
+"that can open the archive."
+msgstr ""
+"Açar söz bilen goralýan arhiwler entek goldanmaýar. Bu sanawda arhiwi açyp "
+"bilýän programmalar bar."
+
+#: src/nautilus-operations-ui-manager.c:654
+#, c-format
+msgid "“%s” is password-protected."
+msgstr "“%s” açar söz bilen goralýar."
+
+#: src/nautilus-pathbar.c:313
+msgid "Current Folder Menu"
+msgstr "Häzirki bukjanyň menýusy"
+
+#. Translators: This is the label used in the pathbar when seeing
+#. * the root directory (also known as /)
+#: src/nautilus-pathbar.c:404 src/nautilus-properties-window.c:851
+msgid "Operating System"
+msgstr "Operasion ulgam"
+
+#. Translators: This is the filesystem root directory (also known
+#. * as /) when seen as administrator
+#: src/nautilus-pathbar.c:411
+msgid "Administrator Root"
+msgstr "Administrator kök bukjasy"
+
+#: src/nautilus-portal.c:420 src/resources/ui/nautilus-app-chooser.ui:96
+#: src/resources/ui/nautilus-files-view-context-menus.ui:87
+#: src/gtk/nautilusgtkplacessidebar.c:2753
+#: src/gtk/nautilusgtkplacessidebar.c:2869
+msgid "_Open"
+msgstr "_Aç"
+
+#: src/nautilus-portal.c:424
+msgid "_Save"
+msgstr "_Sakla"
+
+#: src/nautilus-portal.c:505
+msgid "Open Read-Only"
+msgstr "Diňe okamak üçin aç"
+
+#. Translators: this is referred to captions under icons.
+#. Translators: this is referred to the permissions the user has in a
+#. directory.
+#: src/nautilus-preferences-dialog.c:84 src/nautilus-properties-window.c:402
+msgid "None"
+msgstr "Hiç biri"
+
+#. Translators: Both %s will be replaced with formatted timestamps.
+#: src/nautilus-preferences-dialog.c:252
+#, c-format
+msgid "Examples: “%s”, “%s”"
+msgstr "Mysallar: “%s”, “%s”"
+
+#: src/nautilus-preferences-dialog.c:343
+msgid "Single-Click"
+msgstr "Bir basyş"
+
+#: src/nautilus-preferences-dialog.c:343
+msgid "Double-Click"
+msgstr "Iki basyş"
+
+#: src/nautilus-preferences-dialog.c:345 src/nautilus-preferences-dialog.c:347
+#: src/nautilus-preferences-dialog.c:349
+msgid "On This Device Only"
+msgstr "Diňe bu enjamda"
+
+#: src/nautilus-preferences-dialog.c:345
+msgid "All Locations"
+msgstr "Ähli ýerler"
+
+#: src/nautilus-preferences-dialog.c:345 src/nautilus-preferences-dialog.c:347
+#: src/nautilus-preferences-dialog.c:349
+msgid "Never"
+msgstr "Hiç haçan"
+
+#: src/nautilus-preferences-dialog.c:347
+msgid "All Files"
+msgstr "Ähli faýllar"
+
+#: src/nautilus-preferences-dialog.c:349
+msgid "All Folders"
+msgstr "Ähli bukjalar"
+
+#: src/nautilus-program-choosing.c:363
+msgid "Sorry, but you cannot execute commands from a remote site."
+msgstr "Bagyşlaň, uzakdaky ýerden buýruk ýerine ýetirip bilmersiňiz."
+
+#: src/nautilus-program-choosing.c:364
+msgid "This is disabled due to security considerations."
+msgstr "Bu howpsuzlyk sebäpli öçürildi."
+
+#. all files are non-local
+#. some files are non-local
+#: src/nautilus-program-choosing.c:405 src/nautilus-program-choosing.c:417
+msgid "This drop target only supports local files."
+msgstr "Bu goýmak ýeri diňe ýerli faýllary goldaýar."
+
+#: src/nautilus-program-choosing.c:406
+msgid ""
+"To open non-local files copy them to a local folder and then drop them "
+"again."
+msgstr ""
+"Ýerli däl faýllary açmak üçin olary ýerli bukja göçüriň we täzeden taşlaň."
+
+#: src/nautilus-program-choosing.c:418
+msgid ""
+"To open non-local files copy them to a local folder and then drop them "
+"again. The local files you dropped have already been opened."
+msgstr ""
+"Ýerli däl faýllary açmak üçin olary ýerli bukja göçüriň we täzeden taşlaň. "
+"Siziň taşlan ýerli faýllaryňyz eýýäm açyldy."
+
+#: src/nautilus-program-choosing.c:450
+msgid "Details: "
+msgstr "Jikme-jiklikler: "
+
+#: src/nautilus-progress-info.c:375
+msgid "Cancelled"
+msgstr "Ýatyryldy"
+
+#: src/nautilus-progress-info.c:422 src/nautilus-progress-info.c:443
+msgid "Preparing"
+msgstr "Taýýarlanýar"
+
+#. Translators: This describes an operation, such as copying or compressing
+#. files, as being completed.
+#: src/nautilus-progress-info-widget.c:57
+msgid "Operation Completed"
+msgstr "Amal tamamlandy"
+
+#: src/nautilus-progress-persistence-handler.c:106
+#: src/nautilus-progress-persistence-handler.c:146
+msgid "File Operations"
+msgstr "Faýl amallary"
+
+#: src/nautilus-progress-persistence-handler.c:108
+msgid "Show Details"
+msgstr "Jikme-jiklikleri görkez"
+
+#: src/nautilus-progress-persistence-handler.c:111
+#, c-format
+msgid "%'d file operation active"
+msgid_plural "%'d file operations active"
+msgstr[0] "%'d faýl amaly işjeň"
+
+#: src/nautilus-progress-persistence-handler.c:148
+msgid "All file operations have been completed"
+msgstr "Ähli faýl amallary tamamlandy"
+
+#: src/nautilus-properties-window.c:353
+msgid "Read and Write"
+msgstr "Okamak we ýazmak"
+
+#: src/nautilus-properties-window.c:357
+msgid "Create and Delete Files"
+msgstr "Faýllary döretmek we pozmak"
+
+#: src/nautilus-properties-window.c:361
+msgid "Read and Write, No Access"
+msgstr "Okamak we ýazmak, girmek ýok"
+
+#: src/nautilus-properties-window.c:368
+msgid "Read-Only"
+msgstr "Diňe okamak"
+
+#: src/nautilus-properties-window.c:372
+msgid "Access Files"
+msgstr "Faýllara girmek"
+
+#: src/nautilus-properties-window.c:376
+msgid "List Files Only"
+msgstr "Diňe faýllaryň sanawy"
+
+#: src/nautilus-properties-window.c:386
+msgid "Write-Only"
+msgstr "Diňe ýazmak"
+
+#: src/nautilus-properties-window.c:390
+msgid "Write-Only, No Access"
+msgstr "Diňe ýazmak, girmek ýok"
+
+#: src/nautilus-properties-window.c:397
+msgid "Access-Only"
+msgstr "Diňe girmek"
+
+#: src/nautilus-properties-window.c:642
+msgid "Custom icon removed"
+msgstr "Aýratyn nyşan aýryldy"
+
+#: src/nautilus-properties-window.c:643 src/nautilus-window.c:807
+#: src/resources/ui/nautilus-window.ui:22
+msgid "_Undo"
+msgstr "_Yzyna al"
+
+#: src/nautilus-properties-window.c:673
+msgid "You cannot assign more than one custom icon at a time!"
+msgstr "Birden köp aýratyn nyşany birden bellemek bolmaýar!"
+
+#: src/nautilus-properties-window.c:674
+msgid "Please drop just one image to set a custom icon."
+msgstr "Aýratyn nyşan bellemek üçin diňe bir surat taşlaň."
+
+#: src/nautilus-properties-window.c:690
+msgid "The file that you dropped is not local."
+msgstr "Taşlan faýlyňyz ýerli däl."
+
+#: src/nautilus-properties-window.c:691 src/nautilus-properties-window.c:698
+msgid "You can only use local images as custom icons."
+msgstr "Aýratyn nyşan hökmünde diňe ýerli suratlary ulanyp bilersiňiz."
+
+#: src/nautilus-properties-window.c:697
+msgid "The file that you dropped is not an image."
+msgstr "Taşlan faýlyňyz surat däl."
+
+#. Translators: This is a verb for tagging or untagging a file with a star.
+#. Unmarks a file as starred (starred)
+#: src/nautilus-properties-window.c:741 src/nautilus-star-cell.c:66
+#: src/resources/ui/nautilus-files-view-context-menus.ui:256
+msgid "Unstar"
+msgstr "Ýyldyzy aýyr"
+
+#: src/nautilus-properties-window.c:1585
+msgid "Cancel Group Change?"
+msgstr "Topar üýtgetmek ýatyrylsynmy?"
+
+#: src/nautilus-properties-window.c:1734
+msgid "Cancel Owner Change?"
+msgstr "Eýe üýtgetmek ýatyrylsynmy?"
+
+#: src/nautilus-properties-window.c:1884 src/nautilus-properties-window.c:1931
+msgid "Multiple"
+msgstr "Birnäçe"
+
+#: src/nautilus-properties-window.c:2065
+msgid "Empty folder"
+msgstr "Boş bukja"
+
+#: src/nautilus-properties-window.c:2069
+msgid "Contents unreadable"
+msgstr "Mazmunyny okap bolmaýar"
+
+#: src/nautilus-properties-window.c:2081
+#, c-format
+msgid "%'d item, with size %s"
+msgid_plural "%'d items, totalling %s"
+msgstr[0] "%'d element, jemi %s"
+
+#: src/nautilus-properties-window.c:2091
+msgid "(some contents unreadable)"
+msgstr "(käbir mazmuny okap bolmaýar)"
+
+#. Translators: %s will be filled with a filesystem type, such as 'ext4' or
+#. 'msdos'.
+#: src/nautilus-properties-window.c:2423
+#, c-format
+msgid "%s Filesystem"
+msgstr "%s faýl ulgamy"
+
+#: src/nautilus-properties-window.c:3528
+#, c-format
+msgid "The permissions of “%s” could not be determined."
+msgstr "“%s” rugsatlaryny kesgitläp bolmady."
+
+#: src/nautilus-properties-window.c:3890
+msgid "Creating Properties window."
+msgstr "Häsiýetler penjiresi döredilýär."
+
+#: src/nautilus-properties-window.c:4019
+msgid "Select Custom Icon"
+msgstr "Aýratyn nyşan saýlaň"
+
+#: src/nautilus-query.c:541
+#, c-format
+msgid "Search for “%s”"
+msgstr "“%s” gözle"
+
+#: src/nautilus-query-editor.c:146
+msgid "Search may be slow and will not include subfolders or file contents"
+msgstr ""
+"Gözleg haýal bolup biler we içki bukjalary ýa-da faýllaryň mazmunyny öz "
+"içine almaz"
+
+#: src/nautilus-query-editor.c:153
+msgid "Search may be slow and will not include file contents"
+msgstr "Gözleg haýal bolup biler we faýllaryň mazmunyny öz içine almaz"
+
+#: src/nautilus-query-editor.c:161
+msgid "Remote Location"
+msgstr "Uzakdaky ýer"
+
+#: src/nautilus-query-editor.c:167
+msgid "External Drive"
+msgstr "Daşky disk"
+
+#: src/nautilus-query-editor.c:173
+msgid "Folder Not in Search Locations"
+msgstr "Bukja gözleg ýerlerinde ýok"
+
+#: src/nautilus-query-editor.c:180
+msgid "Subfolders Not in Search Locations"
+msgstr "Içki bukjalar gözleg ýerlerinde ýok"
+
+#: src/nautilus-query-editor.c:190
+msgid "Some subfolders will not be included in search results"
+msgstr "Käbir içki bukjalar gözleg netijelerine goşulmaz"
+
+#: src/nautilus-query-editor.c:197
+msgid ""
+"Search will be slower and will not include file contents for some folders"
+msgstr ""
+"Gözleg haýal bolar we käbir bukjalar üçin faýllaryň mazmunyny öz içine almaz"
+
+#: src/nautilus-query-editor.c:546
+msgid "Remove Filter"
+msgstr "Süzgüçi aýyr"
+
+#. translators: This opens the search panel in the Settings app.
+#: src/nautilus-query-editor.c:764
+msgid "_Search Settings"
+msgstr "_Gözleg sazlamalary"
+
+#: src/nautilus-query-editor.c:777
+msgid "Filter Search Results"
+msgstr "Gözleg netijelerini süz"
+
+#: src/nautilus-query-editor.c:784
+msgid "Search Information"
+msgstr "Gözleg maglumaty"
+
+#: src/nautilus-query-editor.c:864
+msgid "Search current folder"
+msgstr "Häzirki bukjada gözle"
+
+#: src/nautilus-query-editor.c:865
+msgid "Search everywhere"
+msgstr "Her ýerde gözle"
+
+#: src/nautilus-rename-file-popover.c:226
+msgid "Rename Folder"
+msgstr "Bukjanyň adyny üýtget"
+
+#: src/nautilus-rename-file-popover.c:227
+msgid "Rename File"
+msgstr "Faýlyň adyny üýtget"
+
+#: src/nautilus-search-engine.c:356
+msgid "Unable to complete the requested search"
+msgstr "Soralan gözlegi tamamlap bolmady"
+
+#: src/nautilus-search-popover.c:301
+msgid "Show Time Ranges"
+msgstr "Wagt aralyklaryny görkez"
+
+#: src/nautilus-search-popover.c:307
+#: src/resources/ui/nautilus-search-popover.ui:73
+msgid "Use Calendar"
+msgstr "Senenamany ulan"
+
+#. Add the no date filter element first
+#: src/nautilus-search-popover.c:427
+msgid "Any time"
+msgstr "Islendik wagt"
+
+#. Other types
+#: src/nautilus-search-popover.c:522
+msgid "Other Type…"
+msgstr "Başga görnüş…"
+
+#: src/nautilus-search-popover.c:714
+msgid "Select Dates…"
+msgstr "Seneleri saýla…"
+
+#. trash
+#: src/nautilus-shell-search-provider.c:347
+#: src/gtk/nautilusgtkplacessidebar.c:727
+msgid "Trash"
+msgstr "Zibil sebedi"
+
+#: src/nautilus-ui-utilities.c:341
+#, c-format
+msgid "Since %d day ago"
+msgid_plural "Since %d days ago"
+msgstr[0] "%d gün öňden bäri"
+
+#: src/nautilus-ui-utilities.c:342
+#, c-format
+msgid "%d day ago"
+msgid_plural "%d days ago"
+msgstr[0] "%d gün öň"
+
+#: src/nautilus-ui-utilities.c:348
+#, c-format
+msgid "Since last week"
+msgid_plural "Since %d weeks ago"
+msgstr[0] "%d hepde öňden bäri"
+
+#: src/nautilus-ui-utilities.c:349
+#, c-format
+msgid "Last week"
+msgid_plural "%d weeks ago"
+msgstr[0] "%d hepde öň"
+
+#: src/nautilus-ui-utilities.c:355
+#, c-format
+msgid "Since last month"
+msgid_plural "Since %d months ago"
+msgstr[0] "%d aý öňden bäri"
+
+#: src/nautilus-ui-utilities.c:356
+#, c-format
+msgid "Last month"
+msgid_plural "%d months ago"
+msgstr[0] "%d aý öň"
+
+#: src/nautilus-ui-utilities.c:361
+#, c-format
+msgid "Since last year"
+msgid_plural "Since %d years ago"
+msgstr[0] "%d ýyl öňden bäri"
+
+#: src/nautilus-ui-utilities.c:362
+#, c-format
+msgid "Last year"
+msgid_plural "%d years ago"
+msgstr[0] "%d ýyl öň"
+
+#: src/nautilus-window.c:142
+msgid "New tab"
+msgstr "Täze goýma"
+
+#: src/nautilus-window.c:143
+msgid "Close current view"
+msgstr "Häzirki görnüşi ýap"
+
+#. Translators: only one item has been moved to trash and %s is its name.
+#: src/nautilus-window.c:730
+#, c-format
+msgid "“%s” moved to trash"
+msgstr "“%s” zibil sebedine geçirildi"
+
+#. Translators: one or more items might have been moved to trash, and %d
+#. * is the count.
+#: src/nautilus-window.c:737
+#, c-format
+msgid "%d file moved to trash"
+msgid_plural "%d files moved to trash"
+msgstr[0] "%d faýl zibil sebedine geçirildi"
+
+#. Translators: one item has been unstarred and %s is its name.
+#: src/nautilus-window.c:756
+#, c-format
+msgid "“%s” unstarred"
+msgstr "“%s” ýyldyzy aýryldy"
+
+#. Translators: one or more items have been unstarred, and %d
+#. * is the count.
+#: src/nautilus-window.c:762
+#, c-format
+msgid "%d file unstarred"
+msgid_plural "%d files unstarred"
+msgstr[0] "%d faýldan ýyldyz aýryldy"
+
+#: src/nautilus-window.c:817 src/resources/ui/nautilus-window.ui:26
+msgid "_Redo"
+msgstr "_Gaýtala"
+
+#. translators: %s is the name of a cloud provider for files
+#: src/nautilus-window.c:938 src/gtk/nautilusgtkplacessidebar.c:584
+#, c-format
+msgid "Open %s"
+msgstr "%s aç"
+
+#: src/nautilus-window.c:1724 src/nautilus-window.c:1729
+#: src/nautilus-window.c:1734
+msgid "The GNOME Project"
+msgstr "GNOME taslamasy"
+
+#: src/nautilus-window.c:1741
+msgid "No plugins currently installed."
+msgstr "Häzirki wagtda gurnalan goşmaça ýok."
+
+#: src/nautilus-window.c:1745
+msgid "Currently installed plugins:"
+msgstr "Häzir gurnalan goşmaçalar:"
+
+#: src/nautilus-window.c:1747
+msgid "For bug testing only, the following command can be used:"
+msgstr "Diňe ýalňyşlyk synagy üçin şu buýrugy ulanyp bolýar:"
+
+#. Translators should localize the following string which will be displayed at
+#. the bottom of
+#. * the about box to give credit to the translator(s).
+#: src/nautilus-window.c:1762
+msgid "translator-credits"
+msgstr "AIOS terjime topary"
+
+#: src/nautilus-window-slot.c:165
+msgid "Parent folder"
+msgstr "Ene bukja"
+
+#: src/nautilus-window-slot.c:166
+#: src/resources/ui/nautilus-history-controls.ui:11
+msgid "Back"
+msgstr "Yza"
+
+#: src/nautilus-window-slot.c:167
+#: src/resources/ui/nautilus-history-controls.ui:19
+msgid "Forward"
+msgstr "Öňe"
+
+#: src/nautilus-window-slot.c:912 src/resources/ui/nautilus-file-chooser.ui:27
+#: src/resources/ui/nautilus-window.ui:116
+msgid "Search Everywhere"
+msgstr "Her ýerde gözle"
+
+#: src/nautilus-window-slot.c:913
+msgid "Find files and folders in all search locations"
+msgstr "Ähli gözleg ýerlerinde faýllary we bukjalary tap"
+
+#: src/nautilus-window-slot.c:916
+msgid "Search Settings"
+msgstr "Gözleg sazlamalary"
+
+#: src/nautilus-window-slot.c:1852
+msgid "Unable to display the contents of this folder."
+msgstr "Bu bukjanyň mazmunyny görkezip bolmaýar."
+
+#: src/nautilus-window-slot.c:1856
+msgid "This location doesn’t appear to be a folder."
+msgstr "Bu ýer bukja däl ýaly."
+
+#: src/nautilus-window-slot.c:1868
+#, c-format
+msgid "Unable to find “%s”. Please check the spelling and try again."
+msgstr "“%s” tapylmady. Ýazylyşyny barlaň we gaýtadan synanyşyň."
+
+#: src/nautilus-window-slot.c:1873
+msgid ""
+"Unable to find the requested file. Please check the spelling and try again."
+msgstr "Soralan faýl tapylmady. Ýazylyşyny barlaň we gaýtadan synanyşyň."
+
+#: src/nautilus-window-slot.c:1884
+#, c-format
+msgid "“%s” locations are not supported."
+msgstr "“%s” ýerleri goldanmaýar."
+
+#: src/nautilus-window-slot.c:1889
+msgid "Unable to handle this kind of location."
+msgstr "Bu görnüşli ýeri işläp bolmaýar."
+
+#: src/nautilus-window-slot.c:1897
+msgid "Unable to access the requested location."
+msgstr "Soralan ýere girip bolmaýar."
+
+#: src/nautilus-window-slot.c:1903
+msgid "Don’t have permission to access the requested location."
+msgstr "Soralan ýere girmäge rugsat ýok."
+
+#. This case can be hit for user-typed strings like "foo" due to
+#. * the code that guesses web addresses when there's no initial "/".
+#. * But this case is also hit for legitimate web addresses when
+#. * the proxy is set up wrong.
+#: src/nautilus-window-slot.c:1914
+msgid ""
+"Unable to find the requested location. Please check the spelling or the "
+"network settings."
+msgstr "Soralan ýer tapylmady. Ýazylyşyny ýa-da tor sazlamalaryny barlaň."
+
+#. This case can be hit when server application is not installed
+#. * or is inactive in the system user is trying to connect to.
+#: src/nautilus-window-slot.c:1923
+msgid ""
+"The server has refused the connection. Typically this means that the "
+"firewall is blocking access or that the remote service is not running."
+msgstr ""
+"Serwer birikmäni ret etdi. Adatça bu tor diwarynyň girişi böwetleýändigini "
+"ýa-da uzakdaky hyzmatyň işlemeýändigini aňladýar."
+
+#: src/nautilus-window-slot.c:1942
+#, c-format
+msgid "Unhandled error message: %s"
+msgstr "Işlenmedik ýalňyşlyk habary: %s"
+
+#: src/nautilus-x-content-bar.c:141
+msgid "Open with:"
+msgstr "Şunuň bilen aç:"
+
+#: src/resources/gtk/help-overlay.ui:11
+msgctxt "shortcut window"
+msgid "General"
+msgstr "Umumy"
+
+#: src/resources/gtk/help-overlay.ui:14
+msgctxt "shortcut window"
+msgid "New Window"
+msgstr "Täze penjire"
+
+#: src/resources/gtk/help-overlay.ui:20
+msgctxt "shortcut window"
+msgid "Close Window or Tab"
+msgstr "Penjiräni ýa-da goýmany ýap"
+
+#: src/resources/gtk/help-overlay.ui:26
+msgctxt "shortcut window"
+msgid "Quit"
+msgstr "Çyk"
+
+#: src/resources/gtk/help-overlay.ui:32
+msgctxt "shortcut window"
+msgid "Search Everywhere"
+msgstr "Her ýerde gözle"
+
+#: src/resources/gtk/help-overlay.ui:38
+msgctxt "shortcut window"
+msgid "Search Current Folder"
+msgstr "Häzirki bukjada gözle"
+
+#: src/resources/gtk/help-overlay.ui:44
+msgctxt "shortcut window"
+msgid "Bookmark Current Location"
+msgstr "Häzirki ýeri bellige goş"
+
+#: src/resources/gtk/help-overlay.ui:50
+msgctxt "shortcut window"
+msgid "Show Help"
+msgstr "Kömegi görkez"
+
+#: src/resources/gtk/help-overlay.ui:56
+msgctxt "shortcut window"
+msgid "Show Preferences"
+msgstr "Sazlamalary görkez"
+
+#: src/resources/gtk/help-overlay.ui:62
+msgctxt "shortcut window"
+msgid "Shortcuts"
+msgstr "Gysga ýollar"
+
+#: src/resources/gtk/help-overlay.ui:68
+msgctxt "shortcut window"
+msgid "Undo"
+msgstr "Yzyna al"
+
+#: src/resources/gtk/help-overlay.ui:74
+msgctxt "shortcut window"
+msgid "Redo"
+msgstr "Gaýtala"
+
+#: src/resources/gtk/help-overlay.ui:82
+msgctxt "shortcut window"
+msgid "Opening"
+msgstr "Açmak"
+
+#: src/resources/gtk/help-overlay.ui:85
+msgctxt "shortcut window"
+msgid "Open"
+msgstr "Aç"
+
+#: src/resources/gtk/help-overlay.ui:91
+msgctxt "shortcut window"
+msgid "Open in New Tab"
+msgstr "Täze goýmada aç"
+
+#: src/resources/gtk/help-overlay.ui:97
+msgctxt "shortcut window"
+msgid "Open in New Window"
+msgstr "Täze penjirede aç"
+
+#: src/resources/gtk/help-overlay.ui:103
+msgctxt "shortcut window"
+msgid "Open Item Location (Search and Recent Only)"
+msgstr "Elementiň ýerini aç (diňe gözleg we soňkular)"
+
+#: src/resources/gtk/help-overlay.ui:109
+msgctxt "shortcut window"
+msgid "Open With Default App"
+msgstr "Deslapky programma bilen aç"
+
+#: src/resources/gtk/help-overlay.ui:117
+msgctxt "shortcut window"
+msgid "Tabs"
+msgstr "Goýmalar"
+
+#: src/resources/gtk/help-overlay.ui:120
+msgctxt "shortcut window"
+msgid "New Tab"
+msgstr "Täze goýma"
+
+#: src/resources/gtk/help-overlay.ui:126
+msgctxt "shortcut window"
+msgid "Go to Previous Tab"
+msgstr "Öňki goýma geç"
+
+#: src/resources/gtk/help-overlay.ui:132
+msgctxt "shortcut window"
+msgid "Go to Next Tab"
+msgstr "Indiki goýma geç"
+
+#: src/resources/gtk/help-overlay.ui:138
+msgctxt "shortcut window"
+msgid "Open Tab"
+msgstr "Goýmany aç"
+
+#: src/resources/gtk/help-overlay.ui:144
+msgctxt "shortcut window"
+msgid "Move Tab Left"
+msgstr "Goýmany çepe süýşür"
+
+#: src/resources/gtk/help-overlay.ui:150
+msgctxt "shortcut window"
+msgid "Move Tab Right"
+msgstr "Goýmany saga süýşür"
+
+#: src/resources/gtk/help-overlay.ui:156
+msgctxt "shortcut window"
+msgid "Restore Closed Tab"
+msgstr "Ýapylan goýmany dikelt"
+
+#: src/resources/gtk/help-overlay.ui:164
+msgctxt "shortcut window"
+msgid "Navigation"
+msgstr "Nawigasiýa"
+
+#: src/resources/gtk/help-overlay.ui:167 src/resources/gtk/help-overlay.ui:174
+msgctxt "shortcut window"
+msgid "Go Back"
+msgstr "Yza git"
+
+#: src/resources/gtk/help-overlay.ui:181 src/resources/gtk/help-overlay.ui:188
+msgctxt "shortcut window"
+msgid "Go Forward"
+msgstr "Öňe git"
+
+#: src/resources/gtk/help-overlay.ui:195
+msgctxt "shortcut window"
+msgid "Go Up"
+msgstr "Ýokary git"
+
+#: src/resources/gtk/help-overlay.ui:201
+msgctxt "shortcut window"
+msgid "Go Down"
+msgstr "Aşak git"
+
+#: src/resources/gtk/help-overlay.ui:207
+msgctxt "shortcut window"
+msgid "Go to Home Folder"
+msgstr "Öý bukjasyna git"
+
+#: src/resources/gtk/help-overlay.ui:213
+msgctxt "shortcut window"
+msgid "Enter Location"
+msgstr "Ýeri giriz"
+
+#: src/resources/gtk/help-overlay.ui:219
+msgctxt "shortcut window"
+msgid "Location Bar With Root Location"
+msgstr "Kök ýeri bilen ýer zolagy"
+
+#: src/resources/gtk/help-overlay.ui:225
+msgctxt "shortcut window"
+msgid "Location Bar With Home Location"
+msgstr "Öý ýeri bilen ýer zolagy"
+
+#: src/resources/gtk/help-overlay.ui:233
+msgctxt "shortcut window"
+msgid "View"
+msgstr "Görnüş"
+
+#: src/resources/gtk/help-overlay.ui:236
+msgctxt "shortcut window"
+msgid "Zoom In"
+msgstr "Ulalt"
+
+#: src/resources/gtk/help-overlay.ui:242
+msgctxt "shortcut window"
+msgid "Zoom Out"
+msgstr "Kiçelt"
+
+#: src/resources/gtk/help-overlay.ui:248
+msgctxt "shortcut window"
+msgid "Reset Zoom"
+msgstr "Ulaltmany başlangyç ýagdaýa getir"
+
+#: src/resources/gtk/help-overlay.ui:254
+msgctxt "shortcut window"
+msgid "Refresh View"
+msgstr "Görnüşi täzele"
+
+#: src/resources/gtk/help-overlay.ui:260
+msgctxt "shortcut window"
+msgid "Show/Hide Hidden Files"
+msgstr "Gizlin faýllary görkez/gizle"
+
+#: src/resources/gtk/help-overlay.ui:266
+msgctxt "shortcut window"
+msgid "Show/Hide Sidebar"
+msgstr "Gapdal paneli görkez/gizle"
+
+#: src/resources/gtk/help-overlay.ui:272
+msgctxt "shortcut window"
+msgid "Open Current Folder Menu"
+msgstr "Häzirki bukjanyň menýusyny aç"
+
+#: src/resources/gtk/help-overlay.ui:278
+msgctxt "shortcut window"
+msgid "List View"
+msgstr "Sanaw görnüşi"
+
+#: src/resources/gtk/help-overlay.ui:284
+msgctxt "shortcut window"
+msgid "Grid View"
+msgstr "Tor görnüşi"
+
+#: src/resources/gtk/help-overlay.ui:290 src/resources/gtk/help-overlay.ui:297
+msgctxt "shortcut window"
+msgid "Expand Folder"
+msgstr "Bukjany aç"
+
+#: src/resources/gtk/help-overlay.ui:304 src/resources/gtk/help-overlay.ui:311
+msgctxt "shortcut window"
+msgid "Collapse Folder"
+msgstr "Bukjany ýygna"
+
+#: src/resources/gtk/help-overlay.ui:320
+msgctxt "shortcut window"
+msgid "Editing"
+msgstr "Redaktirlemek"
+
+#: src/resources/gtk/help-overlay.ui:323
+msgctxt "shortcut window"
+msgid "Create Folder"
+msgstr "Bukja döret"
+
+#: src/resources/gtk/help-overlay.ui:329
+msgctxt "shortcut window"
+msgid "Rename"
+msgstr "Adyny üýtget"
+
+#: src/resources/gtk/help-overlay.ui:335
+msgctxt "shortcut window"
+msgid "Move to Trash"
+msgstr "Zibil sebedine geçir"
+
+#: src/resources/gtk/help-overlay.ui:341
+msgctxt "shortcut window"
+msgid "Delete Permanently"
+msgstr "Hemişelik poz"
+
+#: src/resources/gtk/help-overlay.ui:347
+msgctxt "shortcut window"
+msgid "Create Link to Copied Item"
+msgstr "Göçürilen elemente salgylanma döret"
+
+#: src/resources/gtk/help-overlay.ui:353
+msgctxt "shortcut window"
+msgid "Create Link to Selected Item"
+msgstr "Saýlanan elemente salgylanma döret"
+
+#: src/resources/gtk/help-overlay.ui:359
+msgctxt "shortcut window"
+msgid "Cut"
+msgstr "Kes"
+
+#: src/resources/gtk/help-overlay.ui:365
+msgctxt "shortcut window"
+msgid "Copy"
+msgstr "Göçür"
+
+#: src/resources/gtk/help-overlay.ui:371
+msgctxt "shortcut window"
+msgid "Paste"
+msgstr "Goý"
+
+#: src/resources/gtk/help-overlay.ui:377
+msgctxt "shortcut window"
+msgid "Select All"
+msgstr "Hemmesini saýla"
+
+#: src/resources/gtk/help-overlay.ui:383
+msgctxt "shortcut window"
+msgid "Invert Selection"
+msgstr "Saýlawy öwür"
+
+#: src/resources/gtk/help-overlay.ui:389
+msgctxt "shortcut window"
+msgid "Select Items Matching"
+msgstr "Gabat gelýän elementleri saýla"
+
+#: src/resources/gtk/help-overlay.ui:395
+msgctxt "shortcut window"
+msgid "Show Item Properties"
+msgstr "Element häsiýetlerini görkez"
+
+#: src/resources/ui/nautilus-app-chooser.ui:46
+msgid "Choose an app to open the selected files."
+msgstr "Saýlanan faýllary açmak üçin programma saýlaň."
+
+#: src/resources/ui/nautilus-app-chooser.ui:73
+msgid "Always use for this file type"
+msgstr "Bu faýl görnüşi üçin hemişe ulan"
+
+#: src/resources/ui/nautilus-batch-rename-dialog.ui:6
+msgid "Automatic Numbers"
+msgstr "Awtomatik sanlar"
+
+#: src/resources/ui/nautilus-batch-rename-dialog.ui:8
+msgid "1, 2, 3, 4"
+msgstr "1, 2, 3, 4"
+
+#: src/resources/ui/nautilus-batch-rename-dialog.ui:12
+msgid "01, 02, 03, 04"
+msgstr "01, 02, 03, 04"
+
+#: src/resources/ui/nautilus-batch-rename-dialog.ui:16
+msgid "001, 002, 003, 004"
+msgstr "001, 002, 003, 004"
+
+#: src/resources/ui/nautilus-batch-rename-dialog.ui:21
+msgid "Metadata"
+msgstr "Metamaglumatlar"
+
+#: src/resources/ui/nautilus-batch-rename-dialog.ui:23
+msgid "Creation Date"
+msgstr "Döredilen senesi"
+
+#: src/resources/ui/nautilus-batch-rename-dialog.ui:33
+msgid "Season Number"
+msgstr "Möwsümiň belgisi"
+
+#: src/resources/ui/nautilus-batch-rename-dialog.ui:38
+msgid "Episode Number"
+msgstr "Bölümiň belgisi"
+
+#: src/resources/ui/nautilus-batch-rename-dialog.ui:43
+msgid "Track Number"
+msgstr "Aýdymyň belgisi"
+
+#: src/resources/ui/nautilus-batch-rename-dialog.ui:48
+msgid "Artist Name"
+msgstr "Ýerine ýetirijiniň ady"
+
+#: src/resources/ui/nautilus-batch-rename-dialog.ui:58
+msgid "Album Name"
+msgstr "Albomyň ady"
+
+#: src/resources/ui/nautilus-batch-rename-dialog.ui:65
+msgid "Original File Name"
+msgstr "Asyl faýl ady"
+
+#: src/resources/ui/nautilus-batch-rename-dialog.ui:113
+#: src/resources/ui/nautilus-file-conflict-dialog.ui:30
+#: src/resources/ui/nautilus-rename-file-popover.ui:47
+#: src/gtk/nautilusgtkplacessidebar.c:1986
+#: src/gtk/nautilusgtkplacessidebar.c:2903
+msgid "_Rename"
+msgstr "_Adyny üýtget"
+
+#: src/resources/ui/nautilus-batch-rename-dialog.ui:141
+msgid "Rename _using a template"
+msgstr "Şablon _ulanyp adyny üýtget"
+
+#: src/resources/ui/nautilus-batch-rename-dialog.ui:149
+msgid "Find and replace _text"
+msgstr "_Teksti tap we çalyş"
+
+#. Translators: This is a noun, not a verb
+#: src/resources/ui/nautilus-batch-rename-dialog.ui:170
+msgid "Format"
+msgstr "Format"
+
+#: src/resources/ui/nautilus-batch-rename-dialog.ui:195
+msgid "Add"
+msgstr "Goş"
+
+#: src/resources/ui/nautilus-batch-rename-dialog.ui:218
+msgid "Automatic Numbering Order"
+msgstr "Awtomatik sanlaryň tertibi"
+
+#: src/resources/ui/nautilus-batch-rename-dialog.ui:243
+msgctxt "title"
+msgid "Replace"
+msgstr "Çalyş"
+
+#: src/resources/ui/nautilus-batch-rename-dialog.ui:255
+msgid "Existing Text"
+msgstr "Bar bolan tekst"
+
+#: src/resources/ui/nautilus-column-chooser.ui:14
+msgid "Visible Columns"
+msgstr "Görünýän sütünler"
+
+#: src/resources/ui/nautilus-column-chooser.ui:24
+msgid "This folder uses custom settings"
+msgstr "Bu bukja aýratyn sazlamalary ulanýar"
+
+#: src/resources/ui/nautilus-column-chooser.ui:25
+msgid "_Revert"
+msgstr "_Yzyna gaýtar"
+
+#: src/resources/ui/nautilus-column-chooser.ui:54
+msgid "_Only Apply to Current Folder"
+msgstr "_Diňe häzirki bukja ulan"
+
+#: src/resources/ui/nautilus-column-chooser.ui:69
+msgid "Move _Up"
+msgstr "_Ýokary süýşür"
+
+#: src/resources/ui/nautilus-column-chooser.ui:73
+msgid "Move _Down"
+msgstr "_Aşak süýşür"
+
+#: src/resources/ui/nautilus-compress-dialog.ui:5
+msgid "Compress Files and Folders"
+msgstr "Faýllary we bukjalary gys"
+
+#: src/resources/ui/nautilus-compress-dialog.ui:24
+msgid "C_ompress"
+msgstr "_Gys"
+
+#: src/resources/ui/nautilus-compress-dialog.ui:48
+msgid "Archive _Name"
+msgstr "Arhiwiň _ady"
+
+#: src/resources/ui/nautilus-compress-dialog.ui:76
+msgid "Co_mpression Method"
+msgstr "_Gysyş usuly"
+
+#: src/resources/ui/nautilus-compress-dialog.ui:85
+msgid "Encryption"
+msgstr "Şifrleme"
+
+#: src/resources/ui/nautilus-compress-dialog.ui:86
+msgid ""
+"Encrypt contents of the archive with a password when the compression method "
+"supports password-protection."
+msgstr ""
+"Gysyş usuly açar söz goragyny goldasa, arhiwiň mazmunyny açar söz bilen "
+"şifrle."
+
+#: src/resources/ui/nautilus-compress-dialog.ui:89
+msgid "_Password"
+msgstr "_Açar söz"
+
+#: src/resources/ui/nautilus-compress-dialog.ui:96
+msgid "_Confirm Password"
+msgstr "Açar sözi _tassykla"
+
+#: src/resources/ui/nautilus-new-folder-dialog.ui:5
+#: src/resources/ui/nautilus-file-chooser.ui:187
+#: src/resources/ui/nautilus-toolbar.ui:119
+msgid "New Folder"
+msgstr "Täze bukja"
+
+#: src/resources/ui/nautilus-new-folder-dialog.ui:18
+msgid "_Folder Name"
+msgstr "_Bukjanyň ady"
+
+#: src/resources/ui/nautilus-new-folder-dialog.ui:43
+msgid "_Create"
+msgstr "_Döret"
+
+#: src/resources/ui/nautilus-file-chooser.ui:148
+#: src/resources/ui/nautilus-toolbar.ui:90
+msgid "Show Sidebar"
+msgstr "Gapdal paneli görkez"
+
+#: src/resources/ui/nautilus-file-chooser.ui:220
+msgid "Edit File Name"
+msgstr "Faýl adyny üýtget"
+
+#: src/resources/ui/nautilus-file-chooser.ui:251
+msgid "Reset File Name"
+msgstr "Faýl adyny yzyna gaýtar"
+
+#: src/resources/ui/nautilus-file-chooser.ui:266
+msgid "File Name"
+msgstr "Faýl ady"
+
+#. Translators: 'Show' is a verb
+#: src/resources/ui/nautilus-file-chooser.ui:312
+msgctxt "File Chooser tooltips"
+msgid "Show Options"
+msgstr "Opsiýalary görkez"
+
+#: src/resources/ui/nautilus-file-chooser.ui:318
+msgid "Visible Files Filter"
+msgstr "Görünýän faýllar süzgüji"
+
+#: src/resources/ui/nautilus-file-conflict-dialog.ui:108
+msgid "Select a _new name for the destination"
+msgstr "Barmaly ýer üçin _täze at saýlaň"
+
+#: src/resources/ui/nautilus-file-conflict-dialog.ui:126
+msgid "R_eset"
+msgstr "_Yzyna gaýtar"
+
+#: src/resources/ui/nautilus-file-conflict-dialog.ui:139
+msgid "_Apply this action to all files and folders"
+msgstr "Bu hereketi ähli faýllara we bukjalara _ulan"
+
+#: src/resources/ui/nautilus-file-properties-change-permissions.ui:5
+msgid "Change Permissions for Enclosed Files"
+msgstr "Içindäki faýllaryň rugsatlaryny üýtget"
+
+#: src/resources/ui/nautilus-file-properties-change-permissions.ui:21
+msgid "C_hange"
+msgstr "_Üýtget"
+
+#: src/resources/ui/nautilus-file-properties-change-permissions.ui:38
+msgid "_Files"
+msgstr "_Faýllar"
+
+#: src/resources/ui/nautilus-file-properties-change-permissions.ui:44
+msgid "F_olders"
+msgstr "_Bukjalar"
+
+#: src/resources/ui/nautilus-file-properties-change-permissions.ui:55
+msgid "Fi_les"
+msgstr "Faý_llar"
+
+#: src/resources/ui/nautilus-file-properties-change-permissions.ui:61
+msgid "Fol_ders"
+msgstr "Buk_jalar"
+
+#: src/resources/ui/nautilus-file-properties-change-permissions.ui:69
+msgid "Others"
+msgstr "Beýlekiler"
+
+#: src/resources/ui/nautilus-file-properties-change-permissions.ui:72
+msgid "Fil_es"
+msgstr "Faýl_lar"
+
+#: src/resources/ui/nautilus-file-properties-change-permissions.ui:78
+msgid "Folde_rs"
+msgstr "Bukja_lar"
+
+#: src/resources/ui/nautilus-files-view-context-menus.ui:6
+#: src/resources/ui/nautilus-pathbar-context-menu.ui:20
+msgid "New _Folder…"
+msgstr "Täze _bukja…"
+
+#: src/resources/ui/nautilus-files-view-context-menus.ui:10
+#: src/resources/ui/nautilus-pathbar-context-menu.ui:25
+msgid "New _Document"
+msgstr "Täze _resminama"
+
+#: src/resources/ui/nautilus-files-view-context-menus.ui:16
+#: src/resources/ui/nautilus-files-view-context-menus.ui:76
+#: src/resources/ui/nautilus-files-view-context-menus.ui:110
+#: src/resources/ui/nautilus-pathbar-context-menu.ui:30
+msgid "Open _With…"
+msgstr "Şunuň bilen _aç…"
+
+#: src/resources/ui/nautilus-files-view-context-menus.ui:21
+#: src/resources/ui/nautilus-files-view-context-menus.ui:115
+#: src/resources/ui/nautilus-pathbar-context-menu.ui:34
+msgid "Open in Consol_e"
+msgstr "_Konsolda aç"
+
+#: src/resources/ui/nautilus-files-view-context-menus.ui:27
+msgid "_Paste"
+msgstr "_Goý"
+
+#: src/resources/ui/nautilus-files-view-context-menus.ui:32
+msgid "Paste as _Link"
+msgstr "_Salgylanma hökmünde goý"
+
+#: src/resources/ui/nautilus-files-view-context-menus.ui:37
+msgid "Select _All"
+msgstr "_Hemmesini saýla"
+
+#: src/resources/ui/nautilus-files-view-context-menus.ui:41
+msgid "_Visible Columns"
+msgstr "_Görünýän sütünler"
+
+#: src/resources/ui/nautilus-files-view-context-menus.ui:48
+#: src/resources/ui/nautilus-pathbar-context-menu.ui:89
+msgid "Empty _Trash…"
+msgstr "Zibil sebedini _boşat…"
+
+#: src/resources/ui/nautilus-files-view-context-menus.ui:56
+#: src/resources/ui/nautilus-files-view-context-menus.ui:276
+#: src/resources/ui/nautilus-pathbar-context-menu.ui:96
+msgid "P_roperties"
+msgstr "_Häsiýetler"
+
+#: src/resources/ui/nautilus-files-view-context-menus.ui:66
+msgid "_Extract"
+msgstr "_Arhiwden çykar"
+
+#: src/resources/ui/nautilus-files-view-context-menus.ui:71
+msgid "E_xtract to…"
+msgstr "Şu ýere _çykar…"
+
+#: src/resources/ui/nautilus-files-view-context-menus.ui:82
+msgid "_Run as a Program"
+msgstr "Programma hökmünde _işlet"
+
+#: src/resources/ui/nautilus-files-view-context-menus.ui:98
+#: src/resources/ui/nautilus-pathbar-context-menu.ui:10
+#: src/gtk/nautilusgtkplacessidebar.c:2761
+#: src/gtk/nautilusgtkplacessidebar.c:2877
+msgid "Open in New _Tab"
+msgstr "Täze _goýmada aç"
+
+#: src/resources/ui/nautilus-files-view-context-menus.ui:103
+#: src/resources/ui/nautilus-pathbar-context-menu.ui:6
+#: src/gtk/nautilusgtkplacessidebar.c:2768
+#: src/gtk/nautilusgtkplacessidebar.c:2886
+msgid "Open in New _Window"
+msgstr "Täze _penjirede aç"
+
+#: src/resources/ui/nautilus-files-view-context-menus.ui:123
+msgid "_Open Item Location"
+msgstr "Elementiň _ýerini aç"
+
+#: src/resources/ui/nautilus-files-view-context-menus.ui:130
+msgid "_Scripts"
+msgstr "_Skriptler"
+
+#: src/resources/ui/nautilus-files-view-context-menus.ui:135
+msgid "_Open Scripts Folder"
+msgstr "Skriptler bukjasyny _aç"
+
+#: src/resources/ui/nautilus-files-view-context-menus.ui:144
+#: src/gtk/nautilusgtkplacessidebar.c:2925
+msgid "_Mount"
+msgstr "_Birikdir"
+
+#: src/resources/ui/nautilus-files-view-context-menus.ui:149
+#: src/gtk/nautilusgtkplacessidebar.c:2934
+msgid "_Unmount"
+msgstr "_Aýyr"
+
+#: src/resources/ui/nautilus-files-view-context-menus.ui:154
+#: src/gtk/nautilusgtkplacessidebar.c:2941
+msgid "_Eject"
+msgstr "_Çykar"
+
+#: src/resources/ui/nautilus-files-view-context-menus.ui:164
+#: src/gtk/nautilusgtkplacessidebar.c:2975
+msgid "_Stop"
+msgstr "_Togtat"
+
+#: src/resources/ui/nautilus-files-view-context-menus.ui:169
+#: src/gtk/nautilusgtkplacessidebar.c:2951
+msgid "_Detect Media"
+msgstr "Göterijini _tap"
+
+#: src/resources/ui/nautilus-files-view-context-menus.ui:178
+msgid "Cu_t"
+msgstr "_Kes"
+
+#: src/resources/ui/nautilus-files-view-context-menus.ui:182
+msgid "_Copy"
+msgstr "_Göçür"
+
+#: src/resources/ui/nautilus-files-view-context-menus.ui:186
+msgid "Move to…"
+msgstr "Şu ýere geçir…"
+
+#: src/resources/ui/nautilus-files-view-context-menus.ui:190
+msgid "Copy to…"
+msgstr "Şu ýere göçür…"
+
+#: src/resources/ui/nautilus-files-view-context-menus.ui:197
+msgid "Rena_me…"
+msgstr "Adyny _üýtget…"
+
+#: src/resources/ui/nautilus-files-view-context-menus.ui:201
+msgid "_Paste Into Folder"
+msgstr "Bukjanyň içine _goý"
+
+#: src/resources/ui/nautilus-files-view-context-menus.ui:206
+#: src/resources/ui/nautilus-preferences-dialog.ui:38
+msgid "Create _Link"
+msgstr "_Salgylanma döret"
+
+#: src/resources/ui/nautilus-files-view-context-menus.ui:211
+msgid "C_ompress…"
+msgstr "_Gys…"
+
+#: src/resources/ui/nautilus-files-view-context-menus.ui:216
+msgid "Set as Background…"
+msgstr "Fon edip belle…"
+
+#. Translators: This is the transitive verb meaning 'to send via email' (e.g.
+#. 'email this document to Angela).
+#: src/resources/ui/nautilus-files-view-context-menus.ui:221
+msgid "Email…"
+msgstr "E-poçta…"
+
+#: src/resources/ui/nautilus-files-view-context-menus.ui:231
+msgid "_Delete From Trash…"
+msgstr "Zibil sebedinden _poz…"
+
+#: src/resources/ui/nautilus-files-view-context-menus.ui:236
+#: src/resources/ui/nautilus-files-view-context-menus.ui:241
+msgid "_Delete Permanently…"
+msgstr "Hemişelik _poz…"
+
+#: src/resources/ui/nautilus-files-view-context-menus.ui:246
+msgid "_Restore From Trash"
+msgstr "Zibil sebedinden _dikelt"
+
+#: src/resources/ui/nautilus-files-view-context-menus.ui:251
+msgid "_Remove From Recent"
+msgstr "Soňkulardan _aýyr"
+
+#: src/resources/ui/nautilus-files-view-context-menus.ui:264
+msgid "_Copy Address"
+msgstr "Salgyny _göçür"
+
+#: src/resources/ui/nautilus-files-view-context-menus.ui:268
+msgid "_Remove"
+msgstr "_Aýyr"
+
+#: src/resources/ui/nautilus-files-view-select-items.ui:5
+msgid "Select Items Matching"
+msgstr "Gabat gelýän elementleri saýla"
+
+#: src/resources/ui/nautilus-files-view-select-items.ui:44
+msgid "Pattern"
+msgstr "Nusga"
+
+#: src/resources/ui/nautilus-name-cell.ui:112
+msgid "Full Text Match"
+msgstr "Doly tekst gabat gelşi"
+
+#: src/resources/ui/nautilus-network-address-bar.ui:16
+msgid "Server Addresses"
+msgstr "Serwer salgylary"
+
+#: src/resources/ui/nautilus-network-address-bar.ui:28
+msgid ""
+"Server addresses are made up of a protocol prefix and an address. Examples:"
+msgstr "Serwer salgylary protokol prefiksinden we salgydan ybarat. Mysallar:"
+
+#: src/resources/ui/nautilus-network-address-bar.ui:54
+msgid "Available Protocols"
+msgstr "Elýeterli protokollar"
+
+#: src/resources/ui/nautilus-network-address-bar.ui:67
+msgid "Prefix"
+msgstr "Prefiks"
+
+#: src/resources/ui/nautilus-network-address-bar.ui:94
+msgid "Server address"
+msgstr "Serwer salgysy"
+
+#: src/resources/ui/nautilus-network-address-bar.ui:111
+msgid "Server Address Information"
+msgstr "Serwer salgysy barada maglumat"
+
+#: src/resources/ui/nautilus-network-cell.ui:70
+#: src/gtk/nautilusgtkplacessidebar.c:392
+msgid "Disconnect"
+msgstr "Aýyr"
+
+#: src/resources/ui/nautilus-operations-ui-manager-request-passphrase.ui:5
+msgid "Password Required"
+msgstr "Açar söz gerek"
+
+#: src/resources/ui/nautilus-operations-ui-manager-request-passphrase.ui:11
+msgid "Enter password…"
+msgstr "Açar sözi giriziň…"
+
+#: src/resources/ui/nautilus-pathbar-context-menu.ui:14
+msgid "_Properties"
+msgstr "_Häsiýetler"
+
+#: src/resources/ui/nautilus-pathbar-context-menu.ui:40
+msgid "R_eload"
+msgstr "_Täzeden ýükle"
+
+#: src/resources/ui/nautilus-pathbar-context-menu.ui:46
+msgid "St_op"
+msgstr "_Togtat"
+
+#: src/resources/ui/nautilus-pathbar-context-menu.ui:51
+msgid "Add to _Bookmarks"
+msgstr "_Belliklere goş"
+
+#: src/resources/ui/nautilus-pathbar-context-menu.ui:57
+msgid "Remove from _Bookmarks"
+msgstr "_Belliklerden aýyr"
+
+#: src/resources/ui/nautilus-pathbar-context-menu.ui:62
+msgid "_Star Folder"
+msgstr "Bukja _ýyldyz goý"
+
+#: src/resources/ui/nautilus-pathbar-context-menu.ui:67
+msgid "_Unstar Folder"
+msgstr "Bukjadan ýyldyzy _aýyr"
+
+#: src/resources/ui/nautilus-pathbar-context-menu.ui:72
+msgid "Edit _Location"
+msgstr "_Ýeri üýtget"
+
+#: src/resources/ui/nautilus-pathbar-context-menu.ui:77
+msgid "_Copy Location"
+msgstr "Ýeri _göçür"
+
+#: src/resources/ui/nautilus-pathbar-context-menu.ui:81
+msgid "_Open in File Manager"
+msgstr "Faýl dolandyryjyda _aç"
+
+#: src/resources/ui/nautilus-preferences-dialog.ui:8
+#: src/resources/ui/nautilus-preferences-dialog.ui:11
+msgid "General"
+msgstr "Umumy"
+
+#: src/resources/ui/nautilus-preferences-dialog.ui:14
+msgid "Sort _Folders Before Files"
+msgstr "_Bukjalary faýllardan öň tertiple"
+
+#: src/resources/ui/nautilus-preferences-dialog.ui:20
+msgid "_Expandable Folders in List View"
+msgstr "Sanaw görnüşinde _açylýan bukjalar"
+
+#: src/resources/ui/nautilus-preferences-dialog.ui:26
+msgid "_Action to Open Items"
+msgstr "Elementleri _açmak hereketi"
+
+#: src/resources/ui/nautilus-preferences-dialog.ui:34
+msgid "Optional Context Menu Actions"
+msgstr "Kontekst menýusynyň goşmaça hereketleri"
+
+#: src/resources/ui/nautilus-preferences-dialog.ui:35
+msgid ""
+"Show more actions in the menus. Keyboard shortcuts can be used even if the "
+"actions are not shown."
+msgstr ""
+"Menýularda has köp hereket görkez. Hereketler görkezilmese-de, klawiatura "
+"gysga ýollaryny ulanyp bolýar."
+
+#: src/resources/ui/nautilus-preferences-dialog.ui:44
+msgid "_Delete Permanently"
+msgstr "Hemişelik _poz"
+
+#: src/resources/ui/nautilus-preferences-dialog.ui:52
+msgid "Performance"
+msgstr "Öndürijilik"
+
+#: src/resources/ui/nautilus-preferences-dialog.ui:53
+msgid ""
+"These features may cause slowdowns and excess network usage, especially when"
+" browsing files outside this device, such as on a remote server."
+msgstr ""
+"Bu aýratynlyklar, esasan hem bu enjamdan daşardaky, meselem uzakdaky "
+"serwerdäki faýllary gözden geçirende haýallyga we artykmaç tor ulanylyşyna "
+"sebäp bolup biler."
+
+#: src/resources/ui/nautilus-preferences-dialog.ui:56
+msgid "Search in Su_bfolders"
+msgstr "_Içki bukjalarda gözle"
+
+#: src/resources/ui/nautilus-preferences-dialog.ui:62
+msgid "Show _Thumbnails"
+msgstr "_Kiçi suratlary görkez"
+
+#: src/resources/ui/nautilus-preferences-dialog.ui:68
+msgid "_Count Number of Files in Folders"
+msgstr "Bukjalardaky faýllaryň _sanyny hasapla"
+
+#: src/resources/ui/nautilus-preferences-dialog.ui:76
+msgid "Date and Time Format"
+msgstr "Sene we wagt formaty"
+
+#: src/resources/ui/nautilus-preferences-dialog.ui:77
+msgid "Choose how dates and times are displayed in list and grid views."
+msgstr ""
+"Sanaw we tor görnüşlerinde seneleriň we wagtlaryň nähili görkeziljekdigini "
+"saýlaň."
+
+#: src/resources/ui/nautilus-preferences-dialog.ui:80
+msgid "_Simple"
+msgstr "_Ýönekeý"
+
+#: src/resources/ui/nautilus-preferences-dialog.ui:94
+msgid "Deta_iled"
+msgstr "_Jikme-jik"
+
+#: src/resources/ui/nautilus-preferences-dialog.ui:111
+msgid ""
+"Add information to be displayed beneath file and folder names. More "
+"information will appear when zooming closer."
+msgstr ""
+"Faýl we bukja atlarynyň aşagynda görkeziljek maglumaty goşuň. "
+"Ýakynlaşdyrylanda has köp maglumat görner."
+
+#: src/resources/ui/nautilus-preferences-dialog.ui:112
+msgid "Grid View Captions"
+msgstr "Tor görnüşiniň ýazgylary"
+
+#. Translators: This is an ordinal number
+#: src/resources/ui/nautilus-preferences-dialog.ui:115
+msgctxt "the n-th position of an icon caption"
+msgid "Fi_rst"
+msgstr "_Birinji"
+
+#. Translators: This is an ordinal number
+#: src/resources/ui/nautilus-preferences-dialog.ui:121
+msgctxt "the n-th position of an icon caption"
+msgid "Seco_nd"
+msgstr "_Ikinji"
+
+#. Translators: This is an ordinal number
+#: src/resources/ui/nautilus-preferences-dialog.ui:127
+msgctxt "the n-th position of an icon caption"
+msgid "T_hird"
+msgstr "_Üçünji"
+
+#: src/resources/ui/nautilus-progress-indicator.ui:35
+msgid "Show File Operations"
+msgstr "Faýl amallaryny görkez"
+
+#: src/resources/ui/nautilus-properties-window.ui:5
+#: src/resources/ui/nautilus-properties-window.ui:16
+#: src/gtk/nautilusgtkplacessidebar.c:2999
+msgid "Properties"
+msgstr "Häsiýetler"
+
+#: src/resources/ui/nautilus-properties-window.ui:100
+msgid "Set Custom Icon"
+msgstr "Aýratyn nyşan belle"
+
+#: src/resources/ui/nautilus-properties-window.ui:121
+msgid "Remove Custom Icon"
+msgstr "Aýratyn nyşany aýyr"
+
+#: src/resources/ui/nautilus-properties-window.ui:168
+msgid "Unknown Filesystem"
+msgstr "Näbelli faýl ulgamy"
+
+#: src/resources/ui/nautilus-properties-window.ui:255
+msgid "total"
+msgstr "jemi"
+
+#. Refers to the capacity of the filesystem
+#: src/resources/ui/nautilus-properties-window.ui:285
+msgid "used"
+msgstr "ulanylan"
+
+#. Refers to the capacity of the filesystem
+#: src/resources/ui/nautilus-properties-window.ui:316
+msgid "free"
+msgstr "boş"
+
+#. Disks refers to GNOME Disks.
+#: src/resources/ui/nautilus-properties-window.ui:333
+msgid "_Open in Disks"
+msgstr "Disklerde _aç"
+
+#: src/resources/ui/nautilus-properties-window.ui:346
+msgid "_Link Target"
+msgstr "_Salgylanmanyň maksady"
+
+#: src/resources/ui/nautilus-properties-window.ui:358
+msgid "Open Link Target"
+msgstr "Salgylanmanyň maksadyny aç"
+
+#: src/resources/ui/nautilus-properties-window.ui:371
+msgid "Parent _Folder"
+msgstr "Ene _bukja"
+
+#: src/resources/ui/nautilus-properties-window.ui:383
+msgid "Open Parent Folder"
+msgstr "Ene bukjany aç"
+
+#: src/resources/ui/nautilus-properties-window.ui:478
+msgid "_Permissions"
+msgstr "_Rugsatlar"
+
+#: src/resources/ui/nautilus-properties-window.ui:500
+msgid "_Executable as Program"
+msgstr "Programma hökmünde _ýerine ýetirilýän"
+
+#: src/resources/ui/nautilus-properties-window.ui:528
+msgid "Set Custom Permissions"
+msgstr "Aýratyn rugsatlary belle"
+
+#: src/resources/ui/nautilus-properties-window.ui:542
+msgid "Unknown Permissions"
+msgstr "Näbelli rugsatlar"
+
+#: src/resources/ui/nautilus-properties-window.ui:543
+msgid "The permissions of the selected files could not be determined"
+msgstr "Saýlanan faýllaryň rugsatlaryny kesgitläp bolmady"
+
+#: src/resources/ui/nautilus-properties-window.ui:556
+msgid "Only the owner can edit these permissions"
+msgstr "Bu rugsatlary diňe eýesi üýtgedip biler"
+
+#: src/resources/ui/nautilus-properties-window.ui:566
+msgid "_Owner"
+msgstr "_Eýesi"
+
+#: src/resources/ui/nautilus-properties-window.ui:578
+#: src/resources/ui/nautilus-properties-window.ui:618
+#: src/resources/ui/nautilus-properties-window.ui:647
+msgid "Access"
+msgstr "Giriş"
+
+#: src/resources/ui/nautilus-properties-window.ui:586
+#: src/resources/ui/nautilus-properties-window.ui:626
+#: src/resources/ui/nautilus-properties-window.ui:655
+msgid "Folder Access"
+msgstr "Bukja girmek"
+
+#: src/resources/ui/nautilus-properties-window.ui:594
+#: src/resources/ui/nautilus-properties-window.ui:634
+#: src/resources/ui/nautilus-properties-window.ui:663
+msgid "File Access"
+msgstr "Faýla girmek"
+
+#: src/resources/ui/nautilus-properties-window.ui:606
+msgid "_Group"
+msgstr "_Topar"
+
+#: src/resources/ui/nautilus-properties-window.ui:642
+msgid "Other Users"
+msgstr "Beýleki ulanyjylar"
+
+#: src/resources/ui/nautilus-properties-window.ui:674
+msgid "Security Context"
+msgstr "Howpsuzlyk konteksti"
+
+#: src/resources/ui/nautilus-properties-window.ui:691
+msgid "Change Permissions for _Enclosed Files…"
+msgstr "Içindäki _faýllaryň rugsatlaryny üýtget…"
+
+#: src/resources/ui/nautilus-rename-file-popover.ui:24
+msgid "New Filename"
+msgstr "Täze faýl ady"
+
+#: src/resources/ui/nautilus-search-popover.ui:15
+msgid "When"
+msgstr "Haçan"
+
+#: src/resources/ui/nautilus-search-popover.ui:44
+msgid "Select _Dates…"
+msgstr "_Seneleri saýla…"
+
+#: src/resources/ui/nautilus-search-popover.ui:55
+msgid "Clear Date Filter"
+msgstr "Sene süzgüjini arassala"
+
+#: src/resources/ui/nautilus-search-popover.ui:96
+msgid "Since…"
+msgstr "Şundan bäri…"
+
+#: src/resources/ui/nautilus-search-popover.ui:155
+msgid "Last _modified"
+msgstr "Soňky _üýtgedilen"
+
+#: src/resources/ui/nautilus-search-popover.ui:167
+msgid "Last _used"
+msgstr "Soňky _ulanylan"
+
+#: src/resources/ui/nautilus-search-popover.ui:179
+msgid "_Created"
+msgstr "_Döredilen"
+
+#: src/resources/ui/nautilus-search-popover.ui:201
+msgid "What"
+msgstr "Näme"
+
+#: src/resources/ui/nautilus-search-popover.ui:232
+msgid "_Anything"
+msgstr "_Islendik"
+
+#: src/resources/ui/nautilus-search-popover.ui:295
+msgid "Full _Text"
+msgstr "Doly _tekst"
+
+#: src/resources/ui/nautilus-search-popover.ui:297
+msgid "Search Inside Files"
+msgstr "Faýllaryň içinde gözle"
+
+#: src/resources/ui/nautilus-search-popover.ui:305
+msgid "File _Name"
+msgstr "Faýl _ady"
+
+#: src/resources/ui/nautilus-search-popover.ui:307
+msgid "Don't Search Inside Files"
+msgstr "Faýllaryň içinde gözleme"
+
+#: src/resources/ui/nautilus-search-types-dialog.ui:5
+msgid "Add File Type Filter"
+msgstr "Faýl görnüşi süzgüjini goş"
+
+#: src/resources/ui/nautilus-search-types-dialog.ui:26
+msgid "_Add"
+msgstr "_Goş"
+
+#: src/resources/ui/nautilus-search-types-dialog.ui:44
+msgid "Search for file types"
+msgstr "Faýl görnüşlerini gözle"
+
+#: src/resources/ui/nautilus-search-types-dialog.ui:58
+msgid "Search File Types"
+msgstr "Faýl görnüşlerini gözle"
+
+#: src/resources/ui/nautilus-search-types-dialog.ui:59
+msgid "Search by type, name, or description"
+msgstr "Görnüşi, ady ýa-da düşündirişi boýunça gözle"
+
+#: src/resources/ui/nautilus-search-types-dialog.ui:71
+msgid "Try a different search"
+msgstr "Başga gözleg synanyşyň"
+
+#: src/resources/ui/nautilus-toolbar.ui:67
+msgid "Search Current Folder"
+msgstr "Häzirki bukjada gözle"
+
+#. This is used to sort by name in the toolbar view menu
+#: src/resources/ui/nautilus-toolbar-view-menu.ui:8
+msgctxt "Sort Criterion"
+msgid "_A-Z"
+msgstr "_A-Z"
+
+#. This is used to sort by name, in descending order in the toolbar view menu
+#: src/resources/ui/nautilus-toolbar-view-menu.ui:14
+msgctxt "Sort Criterion"
+msgid "_Z-A"
+msgstr "_Z-A"
+
+#: src/resources/ui/nautilus-toolbar-view-menu.ui:20
+msgid "Last _Modified"
+msgstr "Soňky _üýtgedilen"
+
+#: src/resources/ui/nautilus-toolbar-view-menu.ui:26
+msgid "_First Modified"
+msgstr "_Ilkinji üýtgedilen"
+
+#: src/resources/ui/nautilus-toolbar-view-menu.ui:32
+msgid "_Size"
+msgstr "_Ölçegi"
+
+#: src/resources/ui/nautilus-toolbar-view-menu.ui:38
+msgid "_Type"
+msgstr "_Görnüşi"
+
+#: src/resources/ui/nautilus-toolbar-view-menu.ui:44
+msgid "Last _Trashed"
+msgstr "Soňky _zibile atylan"
+
+#: src/resources/ui/nautilus-view-controls.ui:5
+msgid "Icon Size"
+msgstr "Nyşan ölçegi"
+
+#. Translators: a menu item in a group of sorting options in a toolbar menu,
+#. with criterions such as "A-Z" or "Last Modified".
+#: src/resources/ui/nautilus-view-controls.ui:15
+msgctxt "menu item"
+msgid "Sort"
+msgstr "Tertiple"
+
+#: src/resources/ui/nautilus-view-controls.ui:25
+msgid "Show _Hidden Files"
+msgstr "_Gizlin faýllary görkez"
+
+#: src/resources/ui/nautilus-view-controls.ui:32
+msgid "_Visible Columns…"
+msgstr "_Görünýän sütünler…"
+
+#. Translators: This is a noun, meaning the options pertaining to the view.
+#: src/resources/ui/nautilus-view-controls.ui:43
+msgid "View Options"
+msgstr "Görnüş opsiýalary"
+
+#: src/resources/ui/nautilus-view-controls.ui:52
+msgid "Zoom Out"
+msgstr "Kiçelt"
+
+#: src/resources/ui/nautilus-view-controls.ui:63
+msgid "Zoom In"
+msgstr "Ulalt"
+
+#: src/resources/ui/nautilus-window.ui:7
+msgid "New _Window"
+msgstr "Täze _penjire"
+
+#: src/resources/ui/nautilus-window.ui:12
+msgid "New _Tab"
+msgstr "Täze _goýma"
+
+#: src/resources/ui/nautilus-window.ui:32
+msgid "_Preferences"
+msgstr "_Sazlamalar"
+
+#: src/resources/ui/nautilus-window.ui:36
+msgid "_Keyboard Shortcuts"
+msgstr "_Klawiatura gysga ýollary"
+
+#: src/resources/ui/nautilus-window.ui:40
+msgid "_Help"
+msgstr "_Kömek"
+
+#: src/resources/ui/nautilus-window.ui:44
+msgid "_About Files"
+msgstr "Faýllar _hakynda"
+
+#: src/resources/ui/nautilus-window.ui:52
+msgid "_New Tab"
+msgstr "Täze _goýma"
+
+#: src/resources/ui/nautilus-window.ui:56
+msgid "Re_store Closed Tab"
+msgstr "Ýapylan goýmany _dikelt"
+
+#: src/resources/ui/nautilus-window.ui:62
+msgid "Move Tab to New _Window"
+msgstr "Goýmany täze _penjirä geçir"
+
+#. Translators: use “Move Tab _Right” for RTL languages
+#: src/resources/ui/nautilus-window.ui:66
+msgid "Move Tab _Left"
+msgstr "Goýmany _çepe süýşür"
+
+#. Translators: use “Move Tab _Left” for RTL languages
+#: src/resources/ui/nautilus-window.ui:70
+msgid "Move Tab _Right"
+msgstr "Goýmany _saga süýşür"
+
+#: src/resources/ui/nautilus-window.ui:76
+msgid "_Close Tab"
+msgstr "Goýmany _ýap"
+
+#: src/resources/ui/nautilus-window.ui:80
+msgid "Close _Other Tabs"
+msgstr "_Beýleki goýmalary ýap"
+
+#: src/resources/ui/nautilus-window.ui:128
+msgid "Main Menu"
+msgstr "Esasy menýu"
+
+#: src/gtk/nautilusgtkplacessidebar.c:394
+msgid "Eject"
+msgstr "Çykar"
+
+#: src/gtk/nautilusgtkplacessidebar.c:396
+msgid "Unmount"
+msgstr "Aýyr"
+
+#: src/gtk/nautilusgtkplacessidebar.c:672
+msgid "Open Personal Folder"
+msgstr "Şahsy bukjany aç"
+
+#: src/gtk/nautilusgtkplacessidebar.c:681
+msgid "Recent"
+msgstr "Soňkular"
+
+#: src/gtk/nautilusgtkplacessidebar.c:683
+msgid "Recent Files"
+msgstr "Soňky faýllar"
+
+#: src/gtk/nautilusgtkplacessidebar.c:692
+msgid "Starred Files"
+msgstr "Ýyldyzly faýllar"
+
+#: src/gtk/nautilusgtkplacessidebar.c:704
+msgid "Desktop"
+msgstr "Iş stoly"
+
+#: src/gtk/nautilusgtkplacessidebar.c:706
+msgid "Open the contents of your desktop in a folder"
+msgstr "Iş stolunyň mazmunyny bukjada aç"
+
+#: src/gtk/nautilusgtkplacessidebar.c:718
+msgid "Open Network Locations"
+msgstr "Tor ýerlerini aç"
+
+#: src/gtk/nautilusgtkplacessidebar.c:729
+msgid "Open Trash"
+msgstr "Zibil sebedini aç"
+
+#: src/gtk/nautilusgtkplacessidebar.c:833
+#: src/gtk/nautilusgtkplacessidebar.c:863
+#: src/gtk/nautilusgtkplacessidebar.c:1040
+#, c-format
+msgid "Mount and Open “%s”"
+msgstr "“%s” birikdir we aç"
+
+#: src/gtk/nautilusgtkplacessidebar.c:1018
+msgid "New bookmark"
+msgstr "Täze bellik"
+
+#: src/gtk/nautilusgtkplacessidebar.c:1020
+msgid "Add a new bookmark"
+msgstr "Täze bellik goş"
+
+#. Translators: This means that unlocking an encrypted storage
+#. * device failed. %s is the name of the device.
+#: src/gtk/nautilusgtkplacessidebar.c:1702
+#, c-format
+msgid "Error unlocking “%s”"
+msgstr "“%s” gulpuny açmakda ýalňyşlyk"
+
+#: src/gtk/nautilusgtkplacessidebar.c:1899
+msgid "This name is already taken"
+msgstr "Bu at eýýäm alnan"
+
+#: src/gtk/nautilusgtkplacessidebar.c:2283
+#, c-format
+msgid "Unable to stop “%s”"
+msgstr "“%s” togtadyp bolmady"
+
+#: src/gtk/nautilusgtkplacessidebar.c:2490
+#, c-format
+msgid "Unable to poll “%s” for media changes"
+msgstr "“%s” media üýtgeşmeleri üçin barlap bolmady"
+
+#: src/gtk/nautilusgtkplacessidebar.c:2898
+msgid "_Remove from Bookmarks"
+msgstr "_Belliklerden aýyr"
+
+#: src/gtk/nautilusgtkplacessidebar.c:2962
+msgid "_Power On"
+msgstr "_Ýak"
+
+#: src/gtk/nautilusgtkplacessidebar.c:2963
+msgid "_Connect Drive"
+msgstr "Diski _birikdir"
+
+#: src/gtk/nautilusgtkplacessidebar.c:2964
+msgid "_Start Multi-disk Device"
+msgstr "Köp diskli enjamy _başlat"
+
+#: src/gtk/nautilusgtkplacessidebar.c:2965
+msgid "_Unlock Device"
+msgstr "Enjamyň gulpuny _aç"
+
+#: src/gtk/nautilusgtkplacessidebar.c:2978
+msgid "_Disconnect Drive"
+msgstr "Diski _aýyr"
+
+#: src/gtk/nautilusgtkplacessidebar.c:2979
+msgid "_Stop Multi-disk Device"
+msgstr "Köp diskli enjamy _togtat"
+
+#: src/gtk/nautilusgtkplacessidebar.c:2980
+msgid "_Lock Device"
+msgstr "Enjamy _gulpla"
+
+#: src/gtk/nautilusgtkplacessidebar.c:2989
+msgid "Format…"
+msgstr "Formatla…"
+
+#: src/gtk/nautilusgtkplacessidebar.c:3508
+msgid "Device"
+msgstr "Enjam"
+
+#: src/gtk/nautilusgtkplacessidebar.c:3550
+msgid "Sidebar"
+msgstr "Gapdal panel"
+
+#: src/gtk/nautilusgtkplacessidebar.c:3552
+msgid "List of common shortcuts, mountpoints, and bookmarks."
+msgstr "Umumy gysga ýollaryň, birikdiriş nokatlarynyň we bellikleriň sanawy."

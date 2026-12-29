@@ -1,0 +1,4 @@
+[D-BUS Service]
+Name=org.aios.Voice
+Exec=/usr/bin/aios-voice
+SystemdService=aios-voice.service

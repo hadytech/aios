@@ -1,0 +1,784 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-online-accounts master\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-online-accounts/issues\n"
+"POT-Creation-Date: 2025-01-11 12:03+0000\n"
+"PO-Revision-Date: 2026-12-29 09:59+0000\n"
+"Last-Translator: AIOS translation team\n"
+"Language-Team: AIOS Türkmen dili\n"
+"Language: tk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: AIOS translation (AI-made, review by a native speaker before submitting)\n"
+
+#: data/org.gnome.online-accounts.gschema.xml:6
+msgid "List of providers that are allowed to be loaded"
+msgstr "Ýüklenmegine rugsat berlen üpjün edijileriň sanawy"
+
+#: data/org.gnome.online-accounts.gschema.xml:7
+msgid ""
+"A list of strings representing the providers that are allowed to be loaded "
+"(default: 'all'). This is only evaluated on startup. Deprecated: use "
+"goa.conf in the system config directory instead, with a key [providers] "
+"enable=all instead. The key is comma-separated list of the provider names."
+msgstr ""
+"Ýüklenmegine rugsat berlen üpjün edijileri görkezýän setirleriň sanawy "
+"(deslapky: 'all'). Diňe açylanda barlanýar. Könelişen: muňa derek ulgam "
+"sazlama bukjasyndaky goa.conf faýlyny [providers] enable=all açary bilen "
+"ulanyň. Açar üpjün ediji atlarynyň otur bilen bölünen sanawydyr."
+
+#: src/daemon/goadaemon.c:1162 src/daemon/goadaemon.c:1482
+#, c-format
+msgid "Failed to find a provider for: %s"
+msgstr "Şu üçin üpjün ediji tapylmady: %s"
+
+#: src/daemon/goadaemon.c:1425
+msgid "IsLocked property is set for account"
+msgstr "Hasap üçin IsLocked aýratynlygy bellenen"
+
+#: src/daemon/goadaemon.c:1470
+msgid "ProviderType property is not set for account"
+msgstr "Hasap üçin ProviderType aýratynlygy bellenmedik"
+
+#: src/daemon/goadaemon.c:1632
+#, c-format
+msgid "Failed to sign in to “%s”"
+msgstr "“%s” hasabyna girip bolmady"
+
+#: src/daemon/goadaemon.c:1637
+msgid "Failed to sign in to multiple accounts"
+msgstr "Birnäçe hasaba girip bolmady"
+
+#: src/daemon/goadaemon.c:1646
+msgid "Online Accounts"
+msgstr "Onlaýn hasaplar"
+
+#: src/daemon/goadaemon.c:1649
+msgid "Account Action Required"
+msgstr "Hasap boýunça çäre gerek"
+
+#: src/goabackend/goadavclient.c:1190 src/goabackend/goaimapauthlogin.c:104
+#: src/goabackend/goasmtpauth.c:102 src/goabackend/goautils.c:802
+msgid "Authentication failed"
+msgstr "Tanamak şowsuz boldy"
+
+#: src/goabackend/goadavclient.c:1197
+msgid "Cannot find WebDAV endpoint"
+msgstr "WebDAV soňky nokady tapylmady"
+
+#: src/goabackend/goadavclient.c:1298 src/goabackend/goawebdavprovider.c:648
+#, c-format
+msgid "Invalid URI: %s"
+msgstr "Nädogry URI: %s"
+
+#: src/goabackend/goaewsclient.c:278
+msgid "Failed to parse autodiscover response XML"
+msgstr "Awtomatik tapyş jogabynyň XML-ini derňäp bolmady"
+
+#: src/goabackend/goaewsclient.c:289 src/goabackend/goaewsclient.c:304
+#: src/goabackend/goaewsclient.c:319
+#, c-format
+msgid "Failed to find “%s” element"
+msgstr "“%s” elementi tapylmady"
+
+#: src/goabackend/goaewsclient.c:340
+msgid "Failed to find ASUrl in autodiscover response"
+msgstr "Awtomatik tapyş jogabynda ASUrl tapylmady"
+
+#: src/goabackend/goaexchangeprovider.c:52
+msgid "Microsoft Exchange"
+msgstr "Microsoft Exchange"
+
+#: src/goabackend/goaexchangeprovider.c:258
+#: src/goabackend/goawebdavprovider.c:304
+#, c-format
+msgid "Invalid password with username “%s” (%s, %d): "
+msgstr "“%s” ulanyjy ady bilen nädogry açarsöz (%s, %d): "
+
+#: src/goabackend/goaexchangeprovider.c:389
+msgid ""
+"Connect to a Microsoft Exchange provider to access calendars, contacts and "
+"files"
+msgstr ""
+"Senenamalara, habarlaşmalara we faýllara girmek üçin Microsoft Exchange "
+"üpjün edijisine birigiň"
+
+#: src/goabackend/goaexchangeprovider.c:392
+#: src/goabackend/goaimapsmtpprovider.c:701
+msgid "_Email"
+msgstr "_E-poçta"
+
+#: src/goabackend/goaexchangeprovider.c:393
+#: src/goabackend/goafedoraprovider.c:171
+#: src/goabackend/goaimapsmtpprovider.c:702
+#: src/goabackend/goaimapsmtpprovider.c:745
+#: src/goabackend/goaimapsmtpprovider.c:789
+#: src/goabackend/goawebdavprovider.c:408
+msgid "_Password"
+msgstr "_Açarsöz"
+
+#: src/goabackend/goaexchangeprovider.c:394
+msgid ""
+"Exchange account details will be auto-detected from your email address when "
+"possible"
+msgstr ""
+"Mümkin bolsa, Exchange hasabynyň maglumatlary e-poçta salgyňyzdan awtomatik "
+"kesgitlener"
+
+#: src/goabackend/goaexchangeprovider.c:405
+msgid "Account Details"
+msgstr "Hasap maglumatlary"
+
+#: src/goabackend/goaexchangeprovider.c:406
+#: src/goabackend/goafedoraprovider.c:170
+#: src/goabackend/goaimapsmtpprovider.c:744
+#: src/goabackend/goaimapsmtpprovider.c:788
+#: src/goabackend/goawebdavprovider.c:407
+msgid "User_name"
+msgstr "Ulanyjy _ady"
+
+#: src/goabackend/goaexchangeprovider.c:407
+msgid "_Domain"
+msgstr "_Domen"
+
+#: src/goabackend/goaexchangeprovider.c:408
+msgid "Example domain: example.com"
+msgstr "Mysal domen: example.com"
+
+#: src/goabackend/goafedoraprovider.c:51
+msgid "Fedora"
+msgstr "Fedora"
+
+#: src/goabackend/goafedoraprovider.c:167
+#: src/goabackend/goakerberosprovider.c:598
+msgid "Access restricted web and network resources for your organization"
+msgstr "Guramaňyzyň çäklendirilen web we tor çeşmelerine giriň"
+
+#: src/goabackend/goafedoraprovider.c:339
+#, c-format
+msgid "Failed to get principal from user name “%s”"
+msgstr "“%s” ulanyjy adyndan principal alyp bolmady"
+
+#: src/goabackend/goagoogleprovider.c:57
+msgid "Google"
+msgstr "Google"
+
+#: src/goabackend/goagoogleprovider.c:211
+#: src/goabackend/goamsgraphprovider.c:184
+#: src/goabackend/goawindowsliveprovider.c:163
+#, c-format
+msgid ""
+"Expected status 200 when requesting your identity, instead got status %d "
+"(%s)"
+msgstr ""
+"Şahsyýetiňizi soranyňyzda 200 ýagdaýy garaşylýardy, ýöne %d (%s) ýagdaýy "
+"geldi"
+
+#: src/goabackend/goagoogleprovider.c:230
+#: src/goabackend/goagoogleprovider.c:241
+#: src/goabackend/goamsgraphprovider.c:203
+#: src/goabackend/goamsgraphprovider.c:214
+#: src/goabackend/goamsgraphprovider.c:227
+#: src/goabackend/goamsgraphprovider.c:252
+#: src/goabackend/goaoauth2provider.c:677
+#: src/goabackend/goaoauth2provider.c:707
+#: src/goabackend/goaoauth2provider.c:718 src/goabackend/goautils.c:136
+#: src/goabackend/goawindowsliveprovider.c:182
+#: src/goabackend/goawindowsliveprovider.c:193
+#: src/goabackend/goawindowsliveprovider.c:202
+#: src/goabackend/goawindowsliveprovider.c:215
+msgid "Could not parse response"
+msgstr "Jogaby derňäp bolmady"
+
+#: src/goabackend/goaimapauthlogin.c:84 src/goabackend/goasmtpauth.c:149
+msgid "Service not available"
+msgstr "Hyzmat elýeterli däl"
+
+#: src/goabackend/goaimapauthlogin.c:166 src/goabackend/goasmtpauth.c:600
+msgid "Server does not support STARTTLS"
+msgstr "Serwer STARTTLS-y goldamaýar"
+
+#: src/goabackend/goaimapsmtpprovider.c:55
+msgid "IMAP and SMTP"
+msgstr "IMAP we SMTP"
+
+#: src/goabackend/goaimapsmtpprovider.c:320
+#: src/goabackend/goaimapsmtpprovider.c:369
+#, c-format
+msgid "Invalid %s with username “%s” (%s, %d): "
+msgstr "“%2$s” ulanyjy ady bilen nädogry %1$s (%3$s, %4$d): "
+
+#: src/goabackend/goaimapsmtpprovider.c:566
+#: src/goabackend/goaimapsmtpprovider.c:589
+#: src/goabackend/goaimapsmtpprovider.c:724
+#: src/goabackend/goaimapsmtpprovider.c:765
+#: src/goabackend/goaimapsmtpprovider.c:809
+msgid "Auto-detected"
+msgstr "Awtomatik kesgitlendi"
+
+#: src/goabackend/goaimapsmtpprovider.c:618
+msgid "Unable to auto-detect IMAP and SMTP settings"
+msgstr "IMAP we SMTP sazlamalaryny awtomatik kesgitläp bolmady"
+
+#: src/goabackend/goaimapsmtpprovider.c:689
+msgid "STARTTLS after connecting"
+msgstr "Birikenden soň STARTTLS"
+
+#: src/goabackend/goaimapsmtpprovider.c:690
+msgid "SSL on a dedicated port"
+msgstr "Aýratyn portda SSL"
+
+#: src/goabackend/goaimapsmtpprovider.c:695
+#: src/goabackend/goaimapsmtpprovider.c:1435
+msgid "Email"
+msgstr "E-poçta"
+
+#: src/goabackend/goaimapsmtpprovider.c:696
+msgid "Connect to an email account"
+msgstr "E-poçta hasabyna birik"
+
+#: src/goabackend/goaimapsmtpprovider.c:700
+msgid "_Name"
+msgstr "_At"
+
+#: src/goabackend/goaimapsmtpprovider.c:703
+msgid ""
+"IMAP and SMTP details will be auto-detected from your service provider when "
+"possible"
+msgstr ""
+"Mümkin bolsa, IMAP we SMTP maglumatlary hyzmat üpjün edijiňizden awtomatik "
+"kesgitlener"
+
+#: src/goabackend/goaimapsmtpprovider.c:742
+msgid "IMAP Settings"
+msgstr "IMAP sazlamalary"
+
+#: src/goabackend/goaimapsmtpprovider.c:743
+msgid "IMAP _Server"
+msgstr "IMAP _serweri"
+
+#: src/goabackend/goaimapsmtpprovider.c:754
+#: src/goabackend/goaimapsmtpprovider.c:798
+msgid "Encryption"
+msgstr "Şifrlemek"
+
+#: src/goabackend/goaimapsmtpprovider.c:779
+msgid "Example server: imap.example.com"
+msgstr "Mysal serwer: imap.example.com"
+
+#: src/goabackend/goaimapsmtpprovider.c:786
+msgid "SMTP Settings"
+msgstr "SMTP sazlamalary"
+
+#: src/goabackend/goaimapsmtpprovider.c:787
+msgid "SMTP _Server"
+msgstr "SMTP _serweri"
+
+#: src/goabackend/goaimapsmtpprovider.c:823
+msgid "Example server: smtp.example.com"
+msgstr "Mysal serwer: smtp.example.com"
+
+#: src/goabackend/goaimapsmtpprovider.c:1426
+msgid "Name"
+msgstr "At"
+
+#: src/goabackend/goaimapsmtpprovider.c:1452
+msgid "IMAP"
+msgstr "IMAP"
+
+#: src/goabackend/goaimapsmtpprovider.c:1470
+msgid "SMTP"
+msgstr "SMTP"
+
+#: src/goabackend/goakerberosprovider.c:80
+msgid "Kerberos"
+msgstr "Kerberos"
+
+#: src/goabackend/goakerberosprovider.c:425
+msgid "Operation was cancelled"
+msgstr "Amal ýatyryldy"
+
+#: src/goabackend/goakerberosprovider.c:469
+#: src/goaidentity/goaidentityservice.c:1114
+msgid "Log In to Realm"
+msgstr "Realma gir"
+
+#: src/goabackend/goakerberosprovider.c:470
+msgid "Please enter your password below."
+msgstr "Açarsözüňizi aşakda giriziň."
+
+#: src/goabackend/goakerberosprovider.c:471
+msgid "Remember this password"
+msgstr "Bu açarsözi ýatda sakla"
+
+#: src/goabackend/goakerberosprovider.c:601
+msgid "_Principal"
+msgstr "_Principal"
+
+#: src/goabackend/goakerberosprovider.c:602
+msgid "Example principal: user@EXAMPLE.COM"
+msgstr "Mysal principal: user@EXAMPLE.COM"
+
+#: src/goabackend/goakerberosprovider.c:1308
+msgid "Ticketing is disabled for account"
+msgstr "Hasap üçin bilet almak öçürilen"
+
+#: src/goabackend/goakerberosprovider.c:1331
+#, c-format
+msgid "Could not find saved credentials for principal “%s” in keyring"
+msgstr ""
+"“%s” principal üçin ýatda saklanan maglumatlar açar halkasynda tapylmady"
+
+#: src/goabackend/goakerberosprovider.c:1345
+#, c-format
+msgid "Did not find password for principal “%s” in credentials"
+msgstr "“%s” principal üçin maglumatlarda açarsöz tapylmady"
+
+#: src/goabackend/goakerberosprovider.c:1527
+msgid "Identity service returned invalid key"
+msgstr "Şahsyýet hyzmaty nädogry açar gaýtardy"
+
+#: src/goabackend/goamailclient.c:851
+#, c-format
+msgid "Invalid email address “%s”"
+msgstr "Nädogry e-poçta salgysy “%s”"
+
+#: src/goabackend/goamsgraphprovider.c:64
+msgid "Microsoft 365"
+msgstr "Microsoft 365"
+
+#: src/goabackend/goamsgraphprovider.c:486
+msgid ""
+"Connect to Microsoft 365 to access email, calendars, contacts and files"
+msgstr ""
+"E-poçta, senenama, habarlaşmalar we faýllar üçin Microsoft 365-e birigiň"
+
+#: src/goabackend/goamsgraphprovider.c:490
+msgid "Use Organization Account"
+msgstr "Gurama hasabyny ulan"
+
+#: src/goabackend/goamsgraphprovider.c:491
+msgid "Connect using details from an organization or developer account"
+msgstr "Gurama ýa-da işläp düzüji hasabynyň maglumatlary bilen birik"
+
+#: src/goabackend/goamsgraphprovider.c:498
+msgid "Enter the details provided by your organization"
+msgstr "Guramaňyzyň beren maglumatlaryny giriziň"
+
+#: src/goabackend/goamsgraphprovider.c:500
+msgid "_Client ID (Optional)"
+msgstr "_Müşderi ID (hökmany däl)"
+
+#: src/goabackend/goamsgraphprovider.c:502
+msgid "_Tenant ID"
+msgstr "_Tenant ID"
+
+#: src/goabackend/goamsgraphprovider.c:503
+msgid "Example ID: 00000000-0000-0000-0000-000000000000"
+msgstr "Mysal ID: 00000000-0000-0000-0000-000000000000"
+
+#: src/goabackend/goamsgraphprovider.c:529
+#: src/goabackend/goaoauth2provider.c:959
+#: src/goabackend/goaproviderdialog.c:840
+msgid "_Sign In…"
+msgstr "_Gir…"
+
+#: src/goabackend/goamsgraphprovider.c:537
+#: src/goabackend/goaoauth2provider.c:967
+msgid "_Copy Link"
+msgstr "Salgylanmany _göçür"
+
+#: src/goabackend/goamsgraphprovider.c:550
+#: src/goabackend/goaoauth2provider.c:977
+msgid "Copy the authorization URL to continue with a specific web browser."
+msgstr "Belli bir brauzerde dowam etmek üçin ygtyýarlandyryş URL-ini göçüriň."
+
+#: src/goabackend/goaoauth2provider.c:653
+#, c-format
+msgid ""
+"Expected status 200 when requesting access token, instead got status %d (%s)"
+msgstr ""
+"Giriş tokenini soranyňyzda 200 ýagdaýy garaşylýardy, ýöne %d (%s) ýagdaýy "
+"geldi"
+
+#: src/goabackend/goaoauth2provider.c:797
+msgid "Authorization response: "
+msgstr "Ygtyýarlandyryş jogaby: "
+
+#: src/goabackend/goaoauth2provider.c:860
+#, c-format
+msgid "Authorization response: %s"
+msgstr "Ygtyýarlandyryş jogaby: %s"
+
+#: src/goabackend/goaoauth2provider.c:868
+msgid "Failed to authenticate"
+msgstr "Tanap bolmady"
+
+#: src/goabackend/goaoauth2provider.c:904
+msgid "Error getting an Access Token: "
+msgstr "Giriş tokenini almakda ýalňyşlyk: "
+
+#: src/goabackend/goaoauth2provider.c:920
+msgid "Error getting identity: "
+msgstr "Şahsyýeti almakda ýalňyşlyk: "
+
+#: src/goabackend/goaoauth2provider.c:950
+#, c-format
+msgid "Sign in to %s with your browser"
+msgstr "%s-a brauzeriňiz arkaly giriň"
+
+#: src/goabackend/goaoauth2provider.c:1182
+msgid "Failed to get session keyring"
+msgstr "Sessiýanyň açar halkasyny alyp bolmady"
+
+#: src/goabackend/goaoauth2provider.c:1477
+#: src/goabackend/goaoauth2provider.c:1645
+msgid "Copied to clipboard"
+msgstr "Alyş-çalyş buferine göçürildi"
+
+#: src/goabackend/goaoauth2provider.c:1596
+#, c-format
+msgid "Was asked to log in as %s, but logged in as %s"
+msgstr "%s hökmünde girmek soraldy, ýöne %s hökmünde girildi"
+
+#: src/goabackend/goaoauth2provider.c:1833
+msgid "Credentials do not contain access_token"
+msgstr "Maglumatlarda access_token ýok"
+
+#: src/goabackend/goaoauth2provider.c:1877
+#, c-format
+msgid "Failed to refresh access token (%s, %d): "
+msgstr "Giriş tokenini täzeläp bolmady (%s, %d): "
+
+#: src/goabackend/goaowncloudprovider.c:55
+msgid "Nextcloud"
+msgstr "Nextcloud"
+
+#: src/goabackend/goaprovider.c:118
+msgid "_Mail"
+msgstr "_Poçta"
+
+#: src/goabackend/goaprovider.c:123
+msgid "Cale_ndar"
+msgstr "_Senenama"
+
+#: src/goabackend/goaprovider.c:128
+msgid "_Contacts"
+msgstr "_Habarlaşmalar"
+
+#: src/goabackend/goaprovider.c:133
+msgid "C_hat"
+msgstr "_Söhbetdeşlik"
+
+#: src/goabackend/goaprovider.c:138
+msgid "_Documents"
+msgstr "_Resminamalar"
+
+#: src/goabackend/goaprovider.c:143
+msgid "M_usic"
+msgstr "_Saz"
+
+#: src/goabackend/goaprovider.c:148
+msgid "_Photos"
+msgstr "_Suratlar"
+
+#: src/goabackend/goaprovider.c:153
+msgid "_Files"
+msgstr "_Faýllar"
+
+#: src/goabackend/goaprovider.c:158
+msgid "Network _Resources"
+msgstr "Tor _çeşmeleri"
+
+#: src/goabackend/goaprovider.c:163
+msgid "_Read Later"
+msgstr "_Soňra oka"
+
+#: src/goabackend/goaprovider.c:168
+msgid "Prin_ters"
+msgstr "_Printerler"
+
+#: src/goabackend/goaprovider.c:173
+msgid "_Maps"
+msgstr "_Kartalar"
+
+#: src/goabackend/goaprovider.c:178
+msgid "T_o Do"
+msgstr "_Ýumuşlar"
+
+#: src/goabackend/goaprovider.c:1066
+msgid "Account is disabled"
+msgstr "Hasap öçürilen"
+
+#: src/goabackend/goaprovider.c:1079
+msgid "Unknown error"
+msgstr "Näbelli ýalňyşlyk"
+
+#: src/goabackend/goaprovider.c:1098
+#, c-format
+msgid "ensure_credentials_sync is not implemented on type %s"
+msgstr "ensure_credentials_sync %s görnüşinde durmuşa geçirilmedik"
+
+#: src/goabackend/goaproviderdialog.c:183
+#, c-format
+msgid "%s Account"
+msgstr "%s hasaby"
+
+#: src/goabackend/goaproviderdialog.c:627
+msgid "Remove this Account?"
+msgstr "Bu hasaby aýyrmalymy?"
+
+#: src/goabackend/goaproviderdialog.c:628
+msgid ""
+"If you remove this Online Account you will have to connect to it again to "
+"use it with apps and services."
+msgstr ""
+"Bu onlaýn hasaby aýyrsaňyz, programmalarda we hyzmatlarda ulanmak üçin oňa "
+"täzeden birikmeli bolarsyňyz."
+
+#: src/goabackend/goaproviderdialog.c:630
+msgid "_Cancel"
+msgstr "_Ýatyr"
+
+#: src/goabackend/goaproviderdialog.c:631
+msgid "_Remove"
+msgstr "_Aýyr"
+
+#: src/goabackend/goaproviderdialog.c:767
+msgid "An account with that name already exists"
+msgstr "Şeýle atly hasap eýýäm bar"
+
+#: src/goabackend/goaproviderdialog.c:839
+msgid "Sign in to reconnect to this account"
+msgstr "Bu hasaba täzeden birikmek üçin giriň"
+
+#: src/goabackend/goaproviderdialog.c:868
+msgid "_Account Name"
+msgstr "_Hasap ady"
+
+#: src/goabackend/goaproviderdialog.c:940
+msgid "_Remove…"
+msgstr "_Aýyr…"
+
+#: src/goabackend/goaproviderdialog.c:1036
+msgid "_Sign In"
+msgstr "_Gir"
+
+#: src/goabackend/goaproviderdialog.c:1098
+msgid "_Try Again"
+msgstr "_Gaýtadan synan"
+
+#: src/goabackend/goaproviderdialog.c:1102
+msgid "_Ignore"
+msgstr "_Äsgerme"
+
+#: src/goabackend/goaproviderdialog.c:1374
+msgid "Dialog was dismissed"
+msgstr "Dialog ýapyldy"
+
+#: src/goabackend/goasmtpauth.c:164
+msgid "TLS not available"
+msgstr "TLS elýeterli däl"
+
+#: src/goabackend/goasmtpauth.c:470
+msgid "Unknown authentication mechanism"
+msgstr "Näbelli tanamak mehanizmi"
+
+#: src/goabackend/goautils.c:80
+#, c-format
+msgid "A %s account already exists for %s"
+msgstr "%2$s üçin %1$s hasaby eýýäm bar"
+
+#: src/goabackend/goautils.c:193
+msgid "Failed to delete credentials from the keyring"
+msgstr "Maglumatlary açar halkasyndan pozup bolmady"
+
+#: src/goabackend/goautils.c:241
+msgid "Failed to retrieve credentials from the keyring"
+msgstr "Maglumatlary açar halkasyndan alyp bolmady"
+
+#: src/goabackend/goautils.c:251
+msgid "No credentials found in the keyring"
+msgstr "Açar halkasynda maglumat tapylmady"
+
+#: src/goabackend/goautils.c:264
+msgid "Error parsing result obtained from the keyring: "
+msgstr "Açar halkasyndan alnan netijäni derňemekde ýalňyşlyk: "
+
+#: src/goabackend/goautils.c:305
+#, c-format
+msgid "GOA %s credentials for identity %s"
+msgstr "%2$s şahsyýeti üçin GOA %1$s maglumatlary"
+
+#: src/goabackend/goautils.c:322
+msgid "Failed to store credentials in the keyring"
+msgstr "Maglumatlary açar halkasynda saklap bolmady"
+
+#: src/goabackend/goautils.c:790
+msgid "Not supported"
+msgstr "Goldanmaýar"
+
+#: src/goabackend/goautils.c:794
+msgid "Not found"
+msgstr "Tapylmady"
+
+#: src/goabackend/goautils.c:808
+#, c-format
+msgid "Code: %u — Unexpected response from server"
+msgstr "Kod: %u — Serwerden garaşylmadyk jogap"
+
+#: src/goabackend/goautils.c:833
+msgid "The signing certificate authority is not known."
+msgstr "Gol çeken sertifikat edarasy näbelli."
+
+#: src/goabackend/goautils.c:837
+msgid ""
+"The certificate does not match the expected identity of the site that it was"
+" retrieved from."
+msgstr "Sertifikat alnan saýtyň garaşylýan şahsyýetine gabat gelmeýär."
+
+#: src/goabackend/goautils.c:842
+msgid "The certificate’s activation time is still in the future."
+msgstr "Sertifikatyň güýje girýän wagty entek gelmedi."
+
+#: src/goabackend/goautils.c:846
+msgid "The certificate has expired."
+msgstr "Sertifikatyň möhleti geçdi."
+
+#: src/goabackend/goautils.c:850
+msgid "The certificate has been revoked."
+msgstr "Sertifikat ýatyryldy."
+
+#: src/goabackend/goautils.c:854
+msgid "The certificate’s algorithm is considered insecure."
+msgstr "Sertifikatyň algoritmi howpsuz däl hasaplanýar."
+
+#: src/goabackend/goautils.c:860
+msgid "Invalid certificate."
+msgstr "Nädogry sertifikat."
+
+#: src/goabackend/goautils.c:895
+#, c-format
+msgid "Did not find %s with identity “%s” in credentials"
+msgstr "Maglumatlarda “%2$s” şahsyýetli %1$s tapylmady"
+
+#: src/goabackend/goawebdavprovider.c:399
+msgid "Calendar, Contacts and Files"
+msgstr "Senenama, habarlaşmalar we faýllar"
+
+#: src/goabackend/goawebdavprovider.c:400
+msgid ""
+"Add a calendar, contacts and files account by entering your WebDAV server "
+"and account details"
+msgstr ""
+"WebDAV serweriňizi we hasap maglumatlaryny girizip, senenama, habarlaşma we "
+"faýl hasabyny goşuň"
+
+#: src/goabackend/goawebdavprovider.c:403
+msgid "_Server Address"
+msgstr "_Serwer salgysy"
+
+#: src/goabackend/goawebdavprovider.c:404
+msgid "Examples: example.com, 192.168.0.82"
+msgstr "Mysallar: example.com, 192.168.0.82"
+
+#: src/goabackend/goawebdavprovider.c:414
+msgid "Server Addresses (Optional)"
+msgstr "Serwer salgylary (hökmany däl)"
+
+#: src/goabackend/goawebdavprovider.c:415
+msgid "Files"
+msgstr "Faýllar"
+
+#: src/goabackend/goawebdavprovider.c:416
+msgid "Calendar (CalDAV)"
+msgstr "Senenama (CalDAV)"
+
+#: src/goabackend/goawebdavprovider.c:417
+msgid "Contacts (CardDAV)"
+msgstr "Habarlaşmalar (CardDAV)"
+
+#: src/goabackend/goawindowsliveprovider.c:56
+msgid "Microsoft"
+msgstr "Microsoft"
+
+#: src/goaidentity/goaidentityservice.c:564
+msgid "Initial secret key is invalid"
+msgstr "Başlangyç gizlin açar nädogry"
+
+#: src/goaidentity/goaidentityservice.c:786
+#, c-format
+msgid "Couldn't get GoaObject for object path %s"
+msgstr "%s obýekt ýoly üçin GoaObject alyp bolmady"
+
+#: src/goaidentity/goaidentityservice.c:1119
+#, c-format
+msgid "The network realm %s needs some information to sign you in."
+msgstr "%s tor realmy sizi girizmek üçin käbir maglumatlary talap edýär."
+
+#: src/goaidentity/goakerberosidentity.c:293
+#: src/goaidentity/goakerberosidentity.c:301
+#: src/goaidentity/goakerberosidentity.c:695
+msgid "Could not find identity in credential cache: "
+msgstr "Maglumat keşinde şahsyýet tapylmady: "
+
+#: src/goaidentity/goakerberosidentity.c:707
+msgid "Could not find identity credentials in cache: "
+msgstr "Keşde şahsyýet maglumatlary tapylmady: "
+
+#: src/goaidentity/goakerberosidentity.c:751
+msgid "Could not sift through identity credentials in cache: "
+msgstr "Keşdäki şahsyýet maglumatlaryny gözden geçirip bolmady: "
+
+#: src/goaidentity/goakerberosidentity.c:763
+msgid "Could not finish up sifting through identity credentials in cache: "
+msgstr "Keşdäki şahsyýet maglumatlaryny gözden geçirmegi tamamlap bolmady: "
+
+#: src/goaidentity/goakerberosidentity.c:1406
+msgid "No associated identification found"
+msgstr "Baglanyşykly şahsyýet tapylmady"
+
+#: src/goaidentity/goakerberosidentity.c:1535
+msgid "Could not create credential cache: "
+msgstr "Maglumat keşini döredip bolmady: "
+
+#: src/goaidentity/goakerberosidentity.c:1575
+msgid "Could not initialize credentials cache: "
+msgstr "Maglumat keşini taýýarlap bolmady: "
+
+#: src/goaidentity/goakerberosidentity.c:1588
+msgid "Could not store new credentials in credentials cache: "
+msgstr "Täze maglumatlary keşde saklap bolmady: "
+
+#: src/goaidentity/goakerberosidentity.c:1824
+msgid "Not signed in"
+msgstr "Girilmedik"
+
+#: src/goaidentity/goakerberosidentity.c:1837
+msgid "Could not get the default principal: "
+msgstr "Deslapky principal alyp bolmady: "
+
+#: src/goaidentity/goakerberosidentity.c:1850
+#, c-format
+msgid "Could not get renewed credentials from the KDC for identity %s: "
+msgstr "%s şahsyýeti üçin KDC-den täzelenen maglumatlary alyp bolmady: "
+
+#: src/goaidentity/goakerberosidentity.c:1898
+msgid "Could not erase identity: "
+msgstr "Şahsyýeti pozup bolmady: "
+
+#: src/goaidentity/goakerberosidentitymanager.c:955
+msgid "Could not find identity"
+msgstr "Şahsyýet tapylmady"
+
+#: src/goaidentity/goakerberosidentitymanager.c:1038
+msgid "Could not create credential cache for identity"
+msgstr "Şahsyýet üçin maglumat keşini döredip bolmady"
+
+#: src/goaidentity/goalinuxnotificationstream.c:58
+#, c-format
+msgid "Error closing file descriptor: %s"
+msgstr "Faýl deskriptoryny ýapmakda ýalňyşlyk: %s"

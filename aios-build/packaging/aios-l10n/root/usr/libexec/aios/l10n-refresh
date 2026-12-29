@@ -1,0 +1,94 @@
+#!/usr/bin/python3
+"""Keep AIOS's languages right after Debian updates.
+
+Runs from a dpkg trigger whenever a package puts translations into /usr/share/locale.
+For Uzbek and Turkmen it builds one catalog per program in /usr/share/locale/uz@aios and
+/usr/share/locale/tk@aios: AIOS's own translations first, then any newer strings from
+Debian's catalog (Uzbek ones turned into the new alphabet, Ö Ğ Ş Ç). LANGUAGE lists these
+before Debian's own, so a program updated with new text shows it in the AIOS alphabet, not in
+English or in the old alphabet. Strings Debian has that AIOS has not translated are listed in
+/var/lib/aios/l10n-missing.tsv (read it with: aios-l10n-status).
+
+  l10n-refresh [--root DIR]
+"""
+import glob, os, sys
+sys.path.insert(0, "/usr/lib/aios/l10n")
+import polib
+from uz_new_alphabet import convert
+
+ROOT = sys.argv[sys.argv.index("--root") + 1] if "--root" in sys.argv else "/"
+LOC = os.path.join(ROOT, "usr/share/locale")
+OURS = os.path.join(ROOT, "usr/share/aios/l10n/po")      # <domain>/<lang>.po
+STATE = os.path.join(ROOT, "var/lib/aios")
+
+
+def entries(path):
+    try:
+        cat = polib.mofile(path) if path.endswith((".mo", ".debian")) else polib.pofile(path)
+    except (OSError, IOError, ValueError):
+        return None, []
+    return cat, [e for e in cat if e.msgid and not e.obsolete]
+
+
+def key(e):
+    return (e.msgctxt or "", e.msgid)
+
+
+def translated(e):
+    return bool(e.msgstr) or any(e.msgstr_plural.values())
+
+
+def debian_catalog(lang, domain):
+    """Debian's own file: renamed to .debian where aios-l10n diverted it."""
+    base = os.path.join(LOC, lang, "LC_MESSAGES", domain + ".mo")
+    return base + ".debian" if os.path.exists(base + ".debian") else (base if os.path.exists(base) else None)
+
+
+def main():
+    missing = []
+    for lang in ("uz", "tk"):
+        domains = set()
+        for p in glob.glob(os.path.join(LOC, lang, "LC_MESSAGES", "*.mo*")):
+            n = os.path.basename(p)
+            domains.add(n[: n.index(".mo")])
+        domains |= {os.path.basename(os.path.dirname(p)) for p in glob.glob(os.path.join(OURS, "*", lang + ".po"))}
+        outdir = os.path.join(LOC, lang + "@aios", "LC_MESSAGES")
+        os.makedirs(outdir, exist_ok=True)
+        keep = set()
+        for dom in sorted(domains):
+            ours_cat, ours = entries(os.path.join(OURS, dom, lang + ".po"))
+            deb_path = debian_catalog(lang, dom)
+            deb_cat, deb = entries(deb_path) if deb_path else (None, [])
+            have = {key(e) for e in ours if translated(e)}
+            out = polib.MOFile()
+            out.metadata = (ours_cat or deb_cat).metadata if (ours_cat or deb_cat) else {"Content-Type": "text/plain; charset=UTF-8"}
+            for e in ours:
+                if translated(e):
+                    out.append(polib.MOEntry(msgctxt=e.msgctxt, msgid=e.msgid, msgid_plural=e.msgid_plural,
+                                             msgstr=e.msgstr, msgstr_plural=dict(e.msgstr_plural)))
+            added = 0
+            for e in deb:
+                if key(e) in have or not translated(e):
+                    continue
+                fix = convert if lang == "uz" else (lambda s: s)
+                out.append(polib.MOEntry(msgctxt=e.msgctxt, msgid=e.msgid, msgid_plural=e.msgid_plural,
+                                         msgstr=fix(e.msgstr),
+                                         msgstr_plural={k: fix(v) for k, v in e.msgstr_plural.items()}))
+                added += 1
+            if ours and added:
+                missing.append((lang, dom, added))
+            if len(out):
+                out.save(os.path.join(outdir, dom + ".mo"))
+                keep.add(dom + ".mo")
+        for old in os.listdir(outdir):          # programs that were removed
+            if old not in keep:
+                os.remove(os.path.join(outdir, old))
+    os.makedirs(STATE, exist_ok=True)
+    with open(os.path.join(STATE, "l10n-missing.tsv"), "w", encoding="utf-8") as f:
+        f.write("language\tprogram\tstrings_from_debian_only\n")
+        for row in missing:
+            f.write("%s\t%s\t%d\n" % row)
+
+
+if __name__ == "__main__":
+    main()

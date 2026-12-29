@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.deb
+*.iso
+*.gguf
+*.tzf
+*.onnx
+aios-site/public/
+aios-build/live/
+aios-build/out/
+packaging/keys/*.gpg
+*.key
+*.asc.secret

@@ -1,0 +1,11 @@
+[Unit]
+Description=AIOS: update sandboxed apps (Flatpak)
+After=network-online.target
+Wants=network-online.target
+ConditionACPower=true
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/flatpak update --system --noninteractive --assumeyes
+Nice=10
+IOSchedulingClass=idle

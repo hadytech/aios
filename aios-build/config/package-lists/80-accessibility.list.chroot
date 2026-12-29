@@ -1,0 +1,6 @@
+# Accessibility: screen reader with Uzbek and Turkmen voices (espeak-ng has uz and tk)
+orca
+speech-dispatcher
+speech-dispatcher-espeak-ng
+espeak-ng
+brltty

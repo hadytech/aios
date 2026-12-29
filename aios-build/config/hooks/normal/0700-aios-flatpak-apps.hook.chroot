@@ -1,0 +1,18 @@
+#!/bin/sh
+# Browser, mail and office come from Flathub as sandboxed apps: they get no access to your
+# files, camera or microphone unless they ask through the system (portals), and GNOME Settings
+# > Apps shows and changes each permission. GNOME's own apps stay Debian packages because the
+# AIOS translations are made for them.
+set -e
+flatpak remote-add --system --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+flatpak install --system --noninteractive --or-update flathub \
+    org.mozilla.firefox org.mozilla.Thunderbird org.libreoffice.LibreOffice
+# Tighten: LibreOffice asks for files through the file chooser instead of seeing the whole disk.
+flatpak override --system --nofilesystem=host --nofilesystem=home \
+    --filesystem=xdg-documents --filesystem=xdg-download --filesystem=xdg-desktop org.libreoffice.LibreOffice
+# Thunderbird sees only Downloads (attachments); other files go through the file chooser.
+flatpak override --system --nofilesystem=home --nofilesystem=host --filesystem=xdg-download org.mozilla.Thunderbird
+# Firefox policies (privacy defaults) through its system config extension point
+install -D -m 644 /etc/firefox/policies/policies.json \
+    /var/lib/flatpak/extension/org.mozilla.firefox.systemconfig/x86_64/stable/policies/policies.json
+flatpak list --system --app

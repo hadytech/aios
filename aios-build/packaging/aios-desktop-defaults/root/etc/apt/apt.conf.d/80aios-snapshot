@@ -1,0 +1,3 @@
+// AIOS: before packages change, take a system snapshot (btrfs, Timeshift) so any update can be
+// undone from the boot menu or Timeshift. At most one an hour; Timeshift keeps the last few.
+DPkg::Pre-Invoke { "[ -x /usr/libexec/aios/pre-update-snapshot ] && /usr/libexec/aios/pre-update-snapshot || true"; };

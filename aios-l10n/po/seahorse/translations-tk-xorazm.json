@@ -1,0 +1,2310 @@
+{
+"0": [
+"Ýörite",
+"Xos"
+],
+"1": [
+"Elementleri pozup bolmady",
+"Elementlanı öçürip bolmadı"
+],
+"2": [
+"Elementi eksport edip bolmady",
+"Elementni eksport qılıp bolmadı"
+],
+"3": [
+"Senäni gönüden-göni giriziň",
+"Sananı toğrıdan-toğrı kiritıng"
+],
+"4": [
+"Senäni senenamadan saýlaň",
+"Sananı kalendardan saylang"
+],
+"5": [
+"%u elementi hemişelik pozmak isleýändigiňize ynanýarsyňyzmy?",
+"%u elementni butunläy öçürişgä işonçıngız komilmi?"
+],
+"6": [
+"“%s” elementini hemişelik pozmak isleýändigiňize ynanýarsyňyzmy?",
+"“%s” nı butunläy öçürişgä işonçıngız komilmi?"
+],
+"7": [
+"Elementi pozsaňyz, ol hemişelik ýiter",
+"Elementni öçürsängiz, u butunläy yoqoladır"
+],
+"8": [
+"_Ýatyr",
+"_Bekar qılış"
+],
+"9": [
+"_Poz",
+"_Öçüriş"
+],
+"10": [
+"Şunuň üçin PIN ýa-da açar söz giriziň: %s",
+"Şu üçün PIN yaki parol kiritıng: %s"
+],
+"11": [
+"Ýok: açarlary çap etme",
+"Yoq: kalitlanı eʼlon qılmaş"
+],
+"12": [
+"_Iber",
+"_Yuboriş"
+],
+"13": [
+"Tassykla:",
+"Tasdiqlaş:"
+],
+"14": [
+"Açar sözler gabat gelmeýär",
+"Parolla mos kelmäydir"
+],
+"15": [
+"Açar söz giriziň",
+"Parol kiritıng"
+],
+"16": [
+"Açar sözüňizi giriziň",
+"Parolıngıznı kiritıng"
+],
+"17": [
+"Açar söz:",
+"Parol:"
+],
+"18": [
+"Açar sözler",
+"Parolla"
+],
+"19": [
+"Açarlar",
+"Kalitla"
+],
+"20": [
+"Sertifikatlar",
+"Sertifikatla"
+],
+"21": [
+"Serwer URL-i",
+"Server URL i"
+],
+"22": [
+"QR kod",
+"QR kod"
+],
+"23": [
+"Açar serwerini goş",
+"Kalit serveri qoşış"
+],
+"24": [
+"_Sakla",
+"_Saqlaş"
+],
+"25": [
+"Açar serweriniň görnüşi",
+"Kalit serveri turi"
+],
+"26": [
+"URL",
+"URL"
+],
+"27": [
+"Açar serwerleri",
+"Kalit serverläri"
+],
+"28": [
+"Açar serwerini goş",
+"Kalit serveri qoşış"
+],
+"29": [
+"Açarlary sinhronlamak",
+"Kalitlanı sinxronlaş"
+],
+"30": [
+"Açarlary şu ýerde _çap et:",
+"Kalitlanı şu jayda _eʼlon qılış:"
+],
+"31": [
+"Açarlary _açar serwerlerinden awtomatik al",
+"Kalitlanı _kalit serverläridän avtomatik alış"
+],
+"32": [
+"_Üýtgedilen açarlary açar serwerleri bilen awtomatik sinhronla",
+"_Özgärtilgän kalitlanı kalit serverläri bilän avtomatik sinxronlaş"
+],
+"33": [
+"LDAP açar serweri",
+"LDAP kalit serveri"
+],
+"34": [
+"HTTP açar serweri",
+"HTTP kalit serveri"
+],
+"35": [
+"HTTPS açar serweri",
+"HTTPS kalit serveri"
+],
+"36": [
+"_Ýap",
+"_Yapış"
+],
+"37": [
+"Näbelli",
+"Nomaʼlum"
+],
+"38": [
+"Hiç haçan",
+"Heç qaçan"
+],
+"39": [
+"Çäkli",
+"Çäkli"
+],
+"40": [
+"Doly",
+"Toliq"
+],
+"41": [
+"Iň ýokary",
+"Eng yuqarı"
+],
+"42": [
+"Öçürilen",
+"Öçürilgän"
+],
+"43": [
+"Ýatyrylan",
+"Bekar qılınğan"
+],
+"44": [
+"Umumy syn",
+"Umumiy köriniş"
+],
+"45": [
+"Kömek",
+"Yardam"
+],
+"46": [
+"Menýuny aç",
+"Menyunı açış"
+],
+"47": [
+"Täze element döret",
+"Yangı element yaratış"
+],
+"48": [
+"Elementi faýldan import et",
+"Elementni fayldan import qılış"
+],
+"49": [
+"Gözleg",
+"Qıdırış"
+],
+"50": [
+"Gysga ýollaryň sanawy",
+"Tez tugmala ruyxatı"
+],
+"51": [
+"Çyk",
+"Çıqış"
+],
+"52": [
+"Gezmek",
+"Yürüş"
+],
+"53": [
+"Öňki açar halkasyny saýla",
+"Aldıngı kalit halqasını saylaş"
+],
+"54": [
+"Indiki açar halkasyny saýla",
+"Keyingi kalit halqasını saylaş"
+],
+"55": [
+"Gapdal paneli görkez (kiçi ekranlarda)",
+"Yan panelni görsätiş (kiçik ekranlarda)"
+],
+"56": [
+"Açar halkasynyň mazmunyny görkez (kiçi ekranlarda)",
+"Kalit halqası içidägisini görsätiş (kiçik ekranlarda)"
+],
+"57": [
+"Açar sözler we açarlar",
+"Parolla va kalitla"
+],
+"58": [
+"Açar sözleriňizi we şifrleme açarlaryňyzy dolandyryň",
+"Parolla va şifrläş kalitlarıngıznı başqarıng"
+],
+"59": [
+"açar halkasy;şifrleme;howpsuzlyk;gol;ssh;gpg;pgp;seahorse;",
+"kalit halqası;şifrläş;xavfsizlik;imzo;ssh;gpg;pgp;seahorse;"
+],
+"60": [
+"Açarlary awtomatik al",
+"Kalitlanı avtomatik alış"
+],
+"61": [
+"Açarlaryň açar serwerlerinden awtomatik alynmalydygy.",
+"Kalitla kalit serverläridän avtomatik alınışı kerakmi."
+],
+"62": [
+"Açarlary awtomatik çap et",
+"Kalitlanı avtomatik eʼlon qılış"
+],
+"63": [
+"Üýtgedilen açarlaryň awtomatik çap edilmelidigi.",
+"Özgärtilgän kalitla avtomatik eʼlon qılınışı kerakmi."
+],
+"64": [
+"Açarlary şu açar serwerinde çap et",
+"Kalitlanı şu kalit serveridä eʼlon qılış"
+],
+"65": [
+"PGP açarlarynyň çap ediljek açar serweri. PGP açarlaryny çap etmezlik üçin boş goýuň.",
+"PGP kalitları eʼlon qılınatuğan kalit serveri. PGP kalitların eʼlon qılmaslik üçün boş qoldırıng."
+],
+"66": [
+"Açar serwerinde soňky gözleg nusgasy",
+"Kalit serveridägi songgı qıdırış nusxası"
+],
+"67": [
+"Açar serwerinde gözlenen soňky gözleg nusgasy.",
+"Kalit serveridä qıdırılğan songgı nusxa."
+],
+"68": [
+"Soňky ulanylan açar serwerleri",
+"Songgı işlätilgän kalit serverläri"
+],
+"69": [
+"Gözlegiň geçirilen soňky açar serweri ýa-da ähli açar serwerleri üçin boş.",
+"Qıdırış ötkäzilgän songgı kalit serveri yaki bütün serverla üçün boş."
+],
+"70": [
+"Açar halkalarynyň gapdal panelini görkez",
+"Kalit halqaları yan panelini görsätiş"
+],
+"71": [
+"Seahorse-da açar halkalarynyň gapdal panelini görkez.",
+"Seahorse da kalit halqaları yan panelini görsätiş."
+],
+"72": [
+"Haýsy elementleri görkezmeli",
+"Qaysı elementlanı görsätiş"
+],
+"73": [
+"Görkeziljek elementleri süz. Boş bolsa, ähli elementleri görkez, “personal” bolsa şahsy açarlary, “trusted” bolsa ynanylýanlary görkez.",
+"Körsätiladigän elementlanı süziş. Boş bolsa, bütün elementlanı, “personal” bolsa şaxsiy kalitlanı, “trusted” bolsa işonçlilarnı görsätiş."
+],
+"74": [
+"Gapdal paneliň ini",
+"Yan panel engi"
+],
+"75": [
+"Gapdal paneliň deslapky ini.",
+"Yan panelnıng dastlabki engi."
+],
+"76": [
+"Saýlanan açar halkalary",
+"Saylanğan kalit halqaları"
+],
+"77": [
+"Gapdal panelde saýlanan açar halkalarynyň URI-leri.",
+"Yan paneldä saylanğan kalit halqalarınıng URI läri."
+],
+"78": [
+"Seahorse açarlaryny tertiplemek üçin sütün",
+"Seahorse kalitların tartiblaş üçün ustun"
+],
+"79": [
+"Seahorse açar dolandyryjysynyň esasy penjiresini tertiplemek üçin sütüni görkeziň. Sütünler: “name”, “id”, “validity”, “expires”, “trust” we “type”. Kemelýän tertipde tertiplemek üçin sütüniň adynyň öňünde “-” goýuň.",
+"Seahorse kalit başqaruvçısı asosiy aynasını tartiblaş üçün ustunnı körsätıng. Ustunla: “name”, “id”, “validity”, “expires”, “trust” va “type”. Kamayuvçı tartibdä tartiblaş üçün ustun atı aldıgä “-” qoyıng."
+],
+"80": [
+"Hakykylyk sütünini görkez",
+"Haqiqiylik ustunını görsätiş"
+],
+"81": [
+"Indi ulanylmaýar.",
+"Endi işlätilmäydir."
+],
+"82": [
+"Möhlet sütünini görkez",
+"Muddat ustunını görsätiş"
+],
+"83": [
+"Ynam sütünini görkez",
+"Işonç ustunını görsätiş"
+],
+"84": [
+"Görnüş sütünini görkez",
+"Tur ustunını görsätiş"
+],
+"85": [
+"Açar sözler we açarlar şifrleme açarlaryny dolandyrmak üçin GNOME programmasy.",
+"Parolla va kalitla şifrläş kalitların başqarış üçün GNOME ilavası."
+],
+"86": [
+"Açar sözler we açarlar bilen PGP açarlaryny döredip we dolandyryp, SSH açarlaryny döredip we dolandyryp, açarlary açar serwerlerinde çap edip we olardan alyp, gizlin sözlemiňizi gaýta-gaýta ýazmazlyk üçin ýatda saklap, açarlaryňyzyň we açar halkaňyzyň ätiýaçlyk nusgasyny alyp bilersiňiz.",
+"Parolla va kalitla bilän PGP kalitların yarata va başqara, SSH kalitların yarata va başqara, kalitlanı kalit serverläridä eʼlon qıla va ulardan ala, maxfiy jümläni qayta-qayta yazmaslik üçün eslap qala va kalitla hamda kalit halqangıznıng zaxira nusxasını ala alasız."
+],
+"87": [
+"GNOME taslamasy",
+"GNOME loyihası"
+],
+"88": [
+"Penjiräniň ini",
+"Aynanıng engi"
+],
+"89": [
+"Penjiräniň ini (pikselde).",
+"Aynanıng engi (pikseldä)."
+],
+"90": [
+"Penjiräniň beýikligi",
+"Aynanıng boyı"
+],
+"91": [
+"Penjiräniň beýikligi (pikselde).",
+"Aynanıng boyı (pikseldä)."
+],
+"92": [
+"Açar söz goş",
+"Parol qoşış"
+],
+"93": [
+"_Goş",
+"_Qoşış"
+],
+"94": [
+"_Açar halkasy",
+"_Kalit halqası"
+],
+"95": [
+"_Beýany",
+"_Tavsifi"
+],
+"96": [
+"_Açar söz",
+"_Parol"
+],
+"97": [
+"Gulpy açyp bolmady",
+"Qulfnı açıp bolmadı"
+],
+"98": [
+"Element goşup bolmady",
+"Element qoşıp bolmadı"
+],
+"99": [
+"Açar söz halkasyny goş",
+"Parol halqası qoşış"
+],
+"100": [
+"Täze açar halkasy üçin at saýlaň. Sizden gulpy açmak üçin açar söz soralar.",
+"Yangı kalit halqası üçün at saylang. Sizdän qulf açış paroli soraladır."
+],
+"101": [
+"Täze açar halkasynyň ady:",
+"Yangı kalit halqası atı:"
+],
+"102": [
+"Açar halkasyny goşup bolmady",
+"Kalit halqasını qoşıp bolmadı"
+],
+"103": [
+"Saklanýan şahsy açar sözler, hasap maglumatlary we gizlinlikler",
+"Saqlanğan şaxsiy parolla, kiriş maʼlumatları va sirla"
+],
+"104": [
+"Açar söz ýa-da gizlinlik",
+"Parol yaki sir"
+],
+"105": [
+"Tor birikmesiniň gizlinligi",
+"Tarmaq ulanışı siri"
+],
+"106": [
+"Wi-Fi açar sözi",
+"Wi-Fi paroli"
+],
+"107": [
+"Tor açar sözi",
+"Tarmaq paroli"
+],
+"108": [
+"GNOME Web açar sözi",
+"GNOME Web paroli"
+],
+"109": [
+"Google Chrome açar sözi",
+"Google Chrome paroli"
+],
+"110": [
+"Gyssagly habarlaşma açar sözi",
+"Tezkor xabar paroli"
+],
+"111": [
+"Gyssagly habarlaşma hasabynyň açar sözi: ",
+"Tezkor xabar hisobı paroli: "
+],
+"112": [
+"Telepathy açar sözi",
+"Telepathy paroli"
+],
+"113": [
+"GNOME onlaýn hasaplar açar sözi",
+"GNOME onlayn hisobla paroli"
+],
+"114": [
+"Gizlinligi _poz",
+"Sirnı _öçüriş"
+],
+"115": [
+"Elementiň häsiýetleri",
+"Element xususiyatları"
+],
+"116": [
+"Beýany",
+"Tavsifi"
+],
+"117": [
+"Açar söz",
+"Parol"
+],
+"118": [
+"Gizlinligi alyş-çalyş buferine göçür",
+"Sirnı buferga nusxalaş"
+],
+"119": [
+"Ulanylyşy",
+"Işlätilişi"
+],
+"120": [
+"Görnüşi",
+"Turi"
+],
+"121": [
+"Serwer",
+"Server"
+],
+"122": [
+"Giriş ady",
+"Kiriş atı"
+],
+"123": [
+"Döredildi",
+"Yaratıldı"
+],
+"124": [
+"Üýtgedildi",
+"Özgärtildi"
+],
+"125": [
+"Jikme-jiklikler",
+"Tafsilatla"
+],
+"126": [
+"Tor paýlaşygyna ýa-da çeşmesine giriş",
+"Tarmaq ulaşmasıgä yaki resursıgä kiriş"
+],
+"127": [
+"Web sahypa giriş",
+"Veb saytqa kiriş"
+],
+"128": [
+"PGP açaryny açýar",
+"PGP kalitını açadır"
+],
+"129": [
+"Secure Shell açaryny açýar",
+"Secure Shell kalitını açadır"
+],
+"130": [
+"Saklanan açar söz ýa-da giriş",
+"Saqlanğan parol yaki kiriş"
+],
+"131": [
+"Tor hasap maglumatlary",
+"Tarmaq kiriş maʼlumatları"
+],
+"132": [
+"Açar sözi üýtgedip bolmady.",
+"Parolnı özgärtip bolmadı."
+],
+"133": [
+"Beýany belläp bolmady.",
+"Tavsifni qoyıp bolmadı."
+],
+"134": [
+"Gizlinlik alyş-çalyş buferine göçürildi",
+"Sir buferga nusxalandı"
+],
+"135": [
+"Gizlinligi pozup bolmady",
+"Sirnı öçürip bolmadı"
+],
+"136": [
+"Saklanan bellik",
+"Saqlanğan qayd"
+],
+"137": [
+"Açar halkasynyň açar sözi",
+"Kalit halqası paroli"
+],
+"138": [
+"Şifrleme açarynyň açar sözi",
+"Şifrläş kalitı paroli"
+],
+"139": [
+"Açar ammarynyň açar sözi",
+"Kalit omborı paroli"
+],
+"140": [
+"Network Manager gizlinligi",
+"Network Manager siri"
+],
+"141": [
+"Açar halkasyndaky ähli elementler hem hemişelik pozular!",
+"Kalit halqasıdagı bütün elementla ham butunläy öçüriladir!"
+],
+"142": [
+"_Deslapky edip belle",
+"_Asosiy qılıp qoyış"
+],
+"143": [
+"Açar sözi _üýtget",
+"Parolnı _özgärtiş"
+],
+"144": [
+"Açar halkasynyň häsiýetleri",
+"Kalit halqası xususiyatları"
+],
+"145": [
+"Ady",
+"Atı"
+],
+"146": [
+"Döredilen senesi",
+"Yaratılğan sana"
+],
+"147": [
+"Açar halkasy açyk",
+"Kalit halqası açıq"
+],
+"148": [
+"Açar halkasy gulply",
+"Kalit halqası qulflanğan"
+],
+"149": [
+"Näbelli sene",
+"Nomaʼlum sana"
+],
+"150": [
+"Girişde awtomatik açylýan açar halkasy",
+"Kirişdä avtomatik açıladığan kalit halqası"
+],
+"151": [
+"Açar sözleri saklamak üçin ulanylýan açar halkasy",
+"Parolla saqlaş üçün işlätiladigän kalit halqası"
+],
+"152": [
+"Deslapky açar halkasyny belläp bolmady",
+"Asosiy kalit halqasını qoyıp bolmadı"
+],
+"153": [
+"Açar halkasynyň açar sözüni üýtgedip bolmady",
+"Kalit halqası parolını özgärtip bolmadı"
+],
+"154": [
+"_Deslapky edip belle",
+"_Asosiy qılıp qoyış"
+],
+"155": [
+"_Açar sözi üýtget",
+"_Parolnı özgärtiş"
+],
+"156": [
+"%s üçin goşmaça açar goş",
+"%s gä qoşımça kalit qoşış"
+],
+"157": [
+"Açar _görnüşi",
+"Kalit _turi"
+],
+"158": [
+"Açaryň _ulanylyşy",
+"Kalit _işlätilişi"
+],
+"159": [
+"Açar _uzynlygy",
+"Kalit _uzunlığı"
+],
+"160": [
+"Möhletiň gutarýan senesi",
+"Muddat tugaş sanası"
+],
+"161": [
+"Möhleti hiç haçan _gutarmaýar",
+"Muddatı heç qaçan _tugamaydır"
+],
+"162": [
+"Açaryň möhleti hiç haçan gutarmasa",
+"Kalit muddatı heç qaçan tugamasa"
+],
+"163": [
+"_Döret",
+"_Yaratış"
+],
+"164": [
+"Täze goşmaça açar döret",
+"Yangı qoşımça kalit yaratış"
+],
+"165": [
+"Ulanyjy ID-sini goşup bolmady",
+"Faydalanuvçı ID sini qoşıp bolmadı"
+],
+"166": [
+"%s üçin ulanyjy ID-sini goş",
+"%s gä faydalanuvçı ID si qoşış"
+],
+"167": [
+"Ulanyjy ID-sini goş",
+"Faydalanuvçı ID si qoşış"
+],
+"168": [
+"Täze ulanyjy ID-sini döret",
+"Yangı faydalanuvçı ID si yaratış"
+],
+"169": [
+"Doly _ady",
+"Toliq _atı"
+],
+"170": [
+"Azyndan 5 nyşan bolmaly",
+"Kamida 5 belgi bolışı kerak"
+],
+"171": [
+"_E-poçta salgysy",
+"_E-poçta manzili"
+],
+"172": [
+"Islege bagly e-poçta salgysy",
+"Ixtiyoriy e-poçta manzili"
+],
+"173": [
+"Açar _teswiri",
+"Kalit _izohı"
+],
+"174": [
+"Açary beýan edýän islege bagly teswir",
+"Kalitnı tavsifläydigän ixtiyoriy izoh"
+],
+"175": [
+"Nädogry möhlet senesi",
+"Notoğrı muddat sanası"
+],
+"176": [
+"Möhletiň gutarýan senesi geljekde bolmaly",
+"Muddat tugaş sanası kelajakda bolışı kerak"
+],
+"177": [
+"Möhlet senesini üýtgedip bolmady",
+"Muddat sanasını özgärtip bolmadı"
+],
+"178": [
+"Möhleti: %s",
+"Muddatı: %s"
+],
+"179": [
+"Möhlet senesini üýtget",
+"Muddat sanasını özgärtiş"
+],
+"180": [
+"_Üýtget",
+"_Özgärtiş"
+],
+"181": [
+"Möhleti hiç haçan _gutarmaýar",
+"Muddatı heç qaçan _tugamaydır"
+],
+"182": [
+"PGP açaryny döredip bolmady",
+"PGP kalitını yaratıp bolmadı"
+],
+"183": [
+"Açar döredilende köp tötänleýin maglumat\ndöretmeli we munuň üçin kömegiňiz gerek.\nKlawiaturada ýazmak, syçanjygy hereketlendirmek,\nprogrammalary ulanmak ýaly başga işleri etmek gowy.\nBu ulgama gerek bolan tötänleýin maglumaty berýär.",
+"Kalit yaratılğanda köp tasodifiy maʼlumat\nyaratış kerak va buning üçün yardamıngız gäräk.\nKlaviaturada yazış, sıçqonçanı harakatlantırış,\nilavalanı işlätiş kibi başqa işlänı qılış yaxşı.\nBu tizimgä kerakli tasodifiy maʼlumatnı beredir."
+],
+"184": [
+"Açar döredilýär",
+"Kalit yaratılış"
+],
+"185": [
+"Täze PGP açary üçin gizlin sözlem",
+"Yangı PGP kalitı üçün maxfiy jümlä"
+],
+"186": [
+"Täze açaryňyz üçin gizlin sözlemi iki gezek giriziň.",
+"Yangı kalitıngız üçün maxfiy jümläni ikki märtä kiritıng."
+],
+"187": [
+"Täze PGP açary",
+"Yangı PGP kalitı"
+],
+"188": [
+"_Döret",
+"_Yaratış"
+],
+"189": [
+"Täze açar döret",
+"Yangı kalit yaratış"
+],
+"190": [
+"PGP açary e-poçtany ýa-da faýllary beýleki adamlar üçin şifrlemäge mümkinçilik berýär.",
+"PGP kalitı e-poçta yaki fayllanı başqa odamla üçün şifrläşgä imkan beredir."
+],
+"191": [
+"At azyndan 5 nyşan bolmaly.",
+"At kamida 5 belgi bolışı kerak."
+],
+"192": [
+"Açaryň giňişleýin opsiýalary",
+"Kalitnıng kengäytirilgän sazlamaları"
+],
+"193": [
+"_Teswir",
+"_Izoh"
+],
+"194": [
+"Şifrleme _görnüşi",
+"Şifrläş _turi"
+],
+"195": [
+"Açaryň _güýji (bit)",
+"Kalit _kuçi (bit)"
+],
+"196": [
+"Möhleti hiç _haçan gutarmaýar",
+"Muddatı heç _qaçan tugamaydır"
+],
+"197": [
+"Möhletiň _gutarýan senesi",
+"Muddat _tugaş sanası"
+],
+"198": [
+"Açar maglumatlary",
+"Kalit maʼlumatları"
+],
+"199": [
+"GPGME açaryny eksport et",
+"GPGME kalitını eksport qılış"
+],
+"200": [
+"Eksport",
+"Eksport"
+],
+"201": [
+"Örtülen PGP açarlary",
+"Himoyalanğan (armored) PGP kalitları"
+],
+"202": [
+"PGP açarlary",
+"PGP kalitları"
+],
+"203": [
+"Nädogry açar söz",
+"Notoğrı parol"
+],
+"204": [
+"Üçünji gezek nädogry açar söz girizdiňiz. Täzeden synanyşyň.",
+"Üçünçi märtä notoğrı parol kirittingiz. Qaytadan uruşıp köring."
+],
+"205": [
+"RSA",
+"RSA"
+],
+"206": [
+"RSA (diňe gol üçin)",
+"RSA (tek imzo üçün)"
+],
+"207": [
+"RSA (diňe şifrlemek üçin)",
+"RSA (tek şifrläş üçün)"
+],
+"208": [
+"DSA (diňe gol üçin)",
+"DSA (tek imzo üçün)"
+],
+"209": [
+"DSA ElGamal",
+"DSA ElGamal"
+],
+"210": [
+"ElGamal (diňe şifrlemek üçin)",
+"ElGamal (tek şifrläş üçün)"
+],
+"211": [
+"GPG açar halkasy",
+"GPG kalit halqası"
+],
+"212": [
+"Öý bukjasy",
+"Uy papkası"
+],
+"213": [
+"Wersiýa",
+"Versiya"
+],
+"214": [
+"Nädogry gizlin sözlem.",
+"Notoğrı maxfiy jümlä."
+],
+"215": [
+"“%s” üçin täze gizlin sözlem giriziň",
+"“%s” üçün yangı maxfiy jümlä kiritıng"
+],
+"216": [
+"“%s” üçin gizlin sözlem giriziň",
+"“%s” üçün maxfiy jümlä kiritıng"
+],
+"217": [
+"Täze gizlin sözlem giriziň",
+"Yangı maxfiy jümlä kiritıng"
+],
+"218": [
+"Gizlin sözlem giriziň",
+"Maxfiy jümlä kiritıng"
+],
+"219": [
+"Gizlin sözlem",
+"Maxfiy jümlä"
+],
+"220": [
+"%d açar ýüklendi",
+"%d kalit yükländi"
+],
+"221": [
+"Nädogry açar maglumatlary (UID ýok). Munuň sebäbi kompýuteriň senesiniň geljege bellenmegi ýa-da öz goly ýoklugy bolup biler.",
+"Notoğrı kalit maʼlumatları (UID yoq). Buning sababı kompyuter sanası kelajakqa qoyılğanı yaki öz imzosı yoqlığı bolışı mumkin."
+],
+"222": [
+"GnuPG açarlary",
+"GnuPG kalitları"
+],
+"223": [
+"GnuPG: deslapky açar halkasy bukjasy",
+"GnuPG: asosiy kalit halqası papkası"
+],
+"224": [
+"Surat goşup bolmady: nädogry format",
+"Surat qoşıp bolmadı: notoğrı format"
+],
+"225": [
+"Surat goşup bolmady: näbelli sebäp",
+"Surat qoşıp bolmadı: nomaʼlum sabab"
+],
+"226": [
+"Surat gaty uly",
+"Surat juda katta"
+],
+"227": [
+"Açaryňyzdaky surat üçin maslahat berilýän ölçeg %d × %d piksel",
+"Kalitıngızdagı surat üçün tavsiya qılınadığan ölçäm %d × %d piksel"
+],
+"228": [
+"_Ölçegini üýtgetme",
+"_Ölçämini özgärtmäş"
+],
+"229": [
+"_Ölçegini üýtget",
+"_Ölçämini özgärtiş"
+],
+"230": [
+"Bu surat faýly däl ýa-da tanalmaýan surat görnüşi. JPEG suratyny ulanyp görüň.",
+"Bu surat faylı emas yaki tanılmağan surat turi. JPEG suratını işlätip köring."
+],
+"231": [
+"Açara goşmak üçin surat saýlaň",
+"Kalitqa qoşış üçün surat saylang"
+],
+"232": [
+"Ähli surat faýllary",
+"Bütün surat fayllari"
+],
+"233": [
+"Ähli JPEG faýllary",
+"Bütün JPEG fayllari"
+],
+"234": [
+"Ähli faýllar",
+"Bütün faylla"
+],
+"235": [
+"Goşmaça açary ýatyryp bolmady",
+"Qoşımça kalitnı bekar qılıp bolmadı"
+],
+"236": [
+"Sebäp ýok",
+"Sabab yoq"
+],
+"237": [
+"Howp astynda",
+"Oşkor bolğan"
+],
+"238": [
+"Çalşyryldy",
+"Almaştırılğan"
+],
+"239": [
+"Ulanylmaýar",
+"Işlätilmäydir"
+],
+"240": [
+"Açary ýatyrmak üçin sebäp ýok",
+"Kalitnı bekar qılış üçün sabab yoq"
+],
+"241": [
+"Açar howp astynda galdy",
+"Kalit oşkor bolğan"
+],
+"242": [
+"Açar çalşyryldy",
+"Kalit almaştırılğan"
+],
+"243": [
+"Açar indi ulanylmaýar",
+"Kalit endi işlätilmäydir"
+],
+"244": [
+"Ýatyr: %s",
+"Bekar qılış: %s"
+],
+"245": [
+"Açary ýatyr",
+"Kalitnı bekar qılış"
+],
+"246": [
+"_Ýatyr",
+"_Bekar qılış"
+],
+"247": [
+"_Sebäp",
+"_Sabab"
+],
+"248": [
+"Ýatyrmagyň islege bagly beýany",
+"Bekar qılışnıng ixtiyoriy tavsifi"
+],
+"249": [
+"Bu açara eýýäm\n“%s” gol çekipdir",
+"Bu kalitnı allaqaçan\n“%s” imzolağan"
+],
+"250": [
+"Açara gol çekip bolmady",
+"Kalitnı imzolap bolmadı"
+],
+"251": [
+"Gol çekmek üçin ulanyp boljak açar ýok",
+"Imzolaş üçün işlätsä bolatuğan kalit yoq"
+],
+"252": [
+"Bu açara ynamyňyzy görkezmek üçin ulanyp boljak şahsy PGP açaryňyz ýok.",
+"Bu kalitqa işonçıngıznı körsätiş üçün işlätsä bolatuğan şaxsiy PGP kalitıngız yoq."
+],
+"253": [
+"Açara gol çek",
+"Kalitnı imzolaş"
+],
+"254": [
+"_Gol çek",
+"_Imzolaş"
+],
+"255": [
+"Gol çekmek bilen bu açaryň şu adama degişlidigine ynanýandygyňyzy görkezýärsiňiz:",
+"Imzolaş bilän bu kalit şu odamğa tegişli ekänigä işonçıngıznı körsätäsiz:"
+],
+"256": [
+"Açaryň ady",
+"Kalit atı"
+],
+"257": [
+"Bu açary näçe üns bilen barladyňyz?",
+"Bu kalitnı qanday diqqat bilän tekşirdingiz?"
+],
+"258": [
+"_Asla barlamadym",
+"_Umuman tekşirmädim"
+],
+"259": [
+"_Ýüzleý",
+"_Yüzaki"
+],
+"260": [
+"_Örän üns bilen",
+"_Juda diqqat bilän"
+],
+"261": [
+"<i>Asla barlamadym:</i> açaryň özüni eýesi diýip görkezýän adama degişlidigine ynanýandygyňyzy, ýöne muny barlap bilmändigiňizi ýa-da barlamandygyňyzy aňladýar.",
+"<i>Umuman tekşirmädim:</i> kalit özini egäsi dep körsätgän odamğa tegişli ekänigä işonasız, lekin bunı tekşirä almağansız yaki tekşirmägänsiz degäni."
+],
+"262": [
+"<i>Ýüzleý:</i> açaryň özüni eýesi diýip görkezýän adama degişlidigini ýüzleý barlandygyňyzy aňladýar. Meselem, açaryň barmak yzyny eýesine telefon arkaly okap berip bilersiňiz.",
+"<i>Yüzaki:</i> kalit özini egäsi dep körsätgän odamğa tegişli ekänini yüzaki tekşirgänsiz degäni. Masalan, kalitnıng barmaq izini egäsigä telefon orqalı oqıp berä alasız."
+],
+"263": [
+"<i>Örän üns bilen:</i> diňe bu açaryň hakykydygyna doly ynanýan bolsaňyz saýlaň.",
+"<i>Juda diqqat bilän:</i> tek bu kalit haqiqiy ekänigä toliq işonsangız saylang."
+],
+"264": [
+"Açardaky adyň dogrudygyny şahsyýetiňiz bilen barlamak üçin ýasalmasy kyn bolan suratly şahsyýetnamany (meselem, pasporty) ulanyp bilersiňiz. E-poçta salgysynyň eýesine degişlidigini barlamak üçin e-poçtany hem ulanmaly.",
+"Kalitdagı at toğrı ekänini özingiz tekşiriş üçün soxtalaştırılışı qıyın bolğan suratlı şaxsiyat hujjatını (masalan, pasportnı) işlätä alasız. E-poçta manzili egäsigä tegişli ekänini tekşiriş üçün e-poçtanı ham işlätiş kerak."
+],
+"265": [
+"Beýlekiler bu goly nähili görer",
+"Başqala bu imzonı qanday köradır"
+],
+"266": [
+"_Beýlekiler bu goly görmezligi mümkin",
+"_Başqala bu imzonı körmäsligi mumkin"
+],
+"267": [
+"Gol açar halkasy üçin ýerli bolsa we açar bilen eksport edilmese",
+"Imzo kalit halqası üçün mahalliy bolsa va kalit bilän eksport qılınmasa"
+],
+"268": [
+"Bu goly soňra _ýatyryp bilerin.",
+"Bu imzonı keyin _bekar qıla alaman."
+],
+"269": [
+"Goly ýatyryp bolýan bolsa",
+"Imzonı bekar qılsa bolsa"
+],
+"270": [
+"Açara şunuň ady bilen _gol çek",
+"Kalitnı şu at bilän _imzolaş"
+],
+"271": [
+"Näbelli",
+"Nomaʼlum"
+],
+"272": [
+"ElGamal",
+"ElGamal"
+],
+"273": [
+"Şifrden çykaryp bolmady. Belki sizde şifrden çykarmak açary ýokdur.",
+"Şifrdän çıqarıp bolmadı. Ehtimol, sizdä şifr oçış kalitı yoqdır."
+],
+"274": [
+"Amal ýatyryldy",
+"Amal bekar qılındı"
+],
+"275": [
+"Açary import edip bolmady: %s",
+"Kalitnı import qılıp bolmadı: %s"
+],
+"276": [
+"Açar üstünlikli import edildi",
+"Kalit muvaffaqiyatlı import qılındı"
+],
+"277": [
+"Import",
+"Import"
+],
+"278": [
+"Açar gözlegi şowsuz boldy.",
+"Kalit qıdırışı bajarılmadı."
+],
+"279": [
+"Uzakdaky açarlary tap",
+"Masafaviy kalitlanı tapış"
+],
+"280": [
+"_Gözle",
+"_Qıdırış"
+],
+"281": [
+"Bu internetde beýleki adamlaryň açarlaryny tapar. Soňra bu açarlary ýerli açar halkaňyza import edip bilersiňiz.",
+"Bu internetdä başqa odamlanıng kalitların tapadır. Songra ulanı mahalliy kalit halqangızğa import qıla alasız."
+],
+"282": [
+"Gözleg _sözleri",
+"Qıdırış _sözläri"
+],
+"283": [
+"Nirede gözlemeli",
+"Qayerdän qıdırış"
+],
+"284": [
+"Uzakdaky açarlar",
+"Masafaviy kalitla"
+],
+"285": [
+"Açary gözden geçirmek üçin iki gezek basyň ýa-da ýerli açar halkaňyza import etmek üçin import düwmesine basyň.",
+"Kalitnı körip çıqış üçün ikki märtä basıng yaki mahalliy kalit halqangızğa import qılış üçün import tugmasını basıng."
+],
+"286": [
+"Açarlary serwerde çap edip bolmady",
+"Kalitlanı serverdä eʼlon qılıp bolmadı"
+],
+"287": [
+"Açarlary serwerden alyp bolmady: %s",
+"Kalitlanı serverdän alıp bolmadı: %s"
+],
+"288": [
+"Açarlar sinhronlanýar…",
+"Kalitla sinxronlanış…"
+],
+"289": [
+"<b>Sinhronlamak üçin %d açar saýlandy</b>",
+"<b>Sinxronlaş üçün %d kalit saylandı</b>"
+],
+"290": [
+"Açarlary sinhronla",
+"Kalitlanı sinxronlaş"
+],
+"291": [
+"_Sinhronla",
+"_Sinxronlaş"
+],
+"292": [
+"Bu açar halkaňyzdaky açarlary beýlekiler ulanyp biler ýaly çap eder. Şeýle hem olaryň açarlaryny alanyňyzdan bäri beýlekileriň eden üýtgeşmelerini alarsyňyz.",
+"Bu kalit halqangızdagı kalitlanı başqala işlätä alsın dep eʼlon qıladır. Başqalanıng kalitların alğanıngızdan beri ula qılğan özgärişlänı ham alasız."
+],
+"293": [
+"Bu beýlekileriň açarlaryny alanyňyzdan bäri eden üýtgeşmelerini alar. Çap etmek üçin açar serweri saýlanmady, şonuň üçin açarlaryňyz beýlekilere elýeterli bolmaz.",
+"Bu başqalanıng kalitların alğanıngızdan beri ula qılğan özgärişlänı aladır. Eʼlon qılış üçün kalit serveri saylanmağan, şunıng üçün kalitlarıngız başqalarğa oçıq bolmaydır."
+],
+"294": [
+"_Açar serwerleri",
+"_Kalit serverläri"
+],
+"295": [
+"%s bilen aragatnaşyk saklap bolmady: %s",
+"%s bilän aloqa ornatıp bolmadı: %s"
+],
+"296": [
+"%s salgysyny çözüp bolmady",
+"%s manzilini aniqlap bolmadı"
+],
+"297": [
+"Nädogry URI: %s",
+"Notoğrı URI: %s"
+],
+"298": [
+"PGP açarlary",
+"PGP kalitları"
+],
+"299": [
+"PGP açarlary e-poçtany ýa-da faýllary şifrlemek üçin",
+"PGP kalitları e-poçta yaki fayllanı şifrläş üçün"
+],
+"300": [
+"DSA",
+"DSA"
+],
+"301": [
+"ECC",
+"ECC"
+],
+"302": [
+"ECDSA",
+"ECDSA"
+],
+"303": [
+"ECDH",
+"ECDH"
+],
+"304": [
+"EdDSA",
+"EdDSA"
+],
+"305": [
+"Açar sözi üýtgetmekde ýalňyşlyk",
+"Parolnı özgärtişdä xata"
+],
+"306": [
+"(näbelli)",
+"(nomaʼlum)"
+],
+"307": [
+"Bu açaryň möhleti %s senesinde gutardy",
+"Bu kalit muddatı %s da tugadı"
+],
+"308": [
+"Hiç haçan",
+"Heç qaçan"
+],
+"309": [
+"Ynamy üýtgedip bolmaýar",
+"Işonçnı özgärtip bolmaydır"
+],
+"310": [
+"Açary eksport edip bolmady",
+"Kalitnı eksport qılıp bolmadı"
+],
+"311": [
+"“%s” bu açaryň eýesi diýip ynanýaryn",
+"“%s” bu kalitnıng egäsi dep işonaman"
+],
+"312": [
+"%s — Açyk açar",
+"%s — Oçıq kalit"
+],
+"313": [
+"%s — Hususy açar",
+"%s — Xususiy kalit"
+],
+"314": [
+"Gizlin sözlemi _üýtget",
+"Maxfiy jümläni _özgärtiş"
+],
+"315": [
+"_Açyk açary eksport et",
+"_Oçıq kalitnı eksport qılış"
+],
+"316": [
+"_Gizlin açary eksport et",
+"_Maxfiy kalitnı eksport qılış"
+],
+"317": [
+"Açaryň eýesi açary ýatyrdy. Ol indi ulanylmaly däl.",
+"Kalit egäsi kalitnı bekar qıldı. U endi işlätilmäsligi kerak."
+],
+"318": [
+"Teswir",
+"Izoh"
+],
+"319": [
+"Açar ID-si",
+"Kalit ID si"
+],
+"320": [
+"Barmak yzy",
+"Barmaq izi"
+],
+"321": [
+"Möhleti",
+"Muddatı"
+],
+"322": [
+"Ynam",
+"Işonç"
+],
+"323": [
+"Gol ynamy",
+"Imzo işonçı"
+],
+"324": [
+"Bu açaryň beýleki açarlardaky gollaryna ynanýaryn",
+"Bu kalitnıng başqa kalitlardagı imzolarıgä işonaman"
+],
+"325": [
+"Açara gol çek",
+"Kalitnı imzolaş"
+],
+"326": [
+"Açara _gol çek",
+"Kalitnı _imzolaş"
+],
+"327": [
+"Açar goluny ýatyr",
+"Kalit imzosını bekar qılış"
+],
+"328": [
+"_Ýatyr",
+"_Bekar qılış"
+],
+"329": [
+"Eýesine ynam",
+"Egägä işonç"
+],
+"330": [
+"Bu açaryň eýesine ynam derejesini beriň",
+"Bu kalit egäsigä işonç darajasını bering"
+],
+"331": [
+"(we %d başga)",
+"(va yänä %d)"
+],
+"332": [
+"Şahsy PGP açary",
+"Şaxsiy PGP kalitı"
+],
+"333": [
+"PGP açary",
+"PGP kalitı"
+],
+"334": [
+"Surat goşup bolmady",
+"Surat qoşıp bolmadı"
+],
+"335": [
+"Esasy suraty üýtgedip bolmady",
+"Asosiy suratnı özgärtip bolmadı"
+],
+"336": [
+"Surat goş",
+"Surat qoşış"
+],
+"337": [
+"Möhlet senesini üýtget",
+"Muddat sanasını özgärtiş"
+],
+"338": [
+"Ýatyr",
+"Bekar qılış"
+],
+"339": [
+"Poz",
+"Öçüriş"
+],
+"340": [
+"Ulanylyşlary",
+"Işlätilişläri"
+],
+"341": [
+"Goşmaça açar goş",
+"Qoşımça kalit qoşış"
+],
+"342": [
+"Goşmaça açarlar",
+"Qoşımça kalitla"
+],
+"343": [
+"Goşmaça açary pozup bolmady",
+"Qoşımça kalitnı öçürip bolmadı"
+],
+"344": [
+"Goşmaça açar ýatyryldy",
+"Qoşımça kalit bekar qılındı"
+],
+"345": [
+"Goşmaça açaryň möhleti gutardy",
+"Qoşımça kalit muddatı tugadı"
+],
+"346": [
+"Goşmaça açar öçürilen",
+"Qoşımça kalit öçürilgän"
+],
+"347": [
+"Möhleti hiç haçan gutarmaýar",
+"Muddatı heç qaçan tugamaydır"
+],
+"348": [
+"%s (%d bit)",
+"%s (%d bit)"
+],
+"349": [
+"Näbelli",
+"Nomaʼlum"
+],
+"350": [
+"Ähli ulanylyşlar",
+"Bütün işlätilişlä"
+],
+"351": [
+"Diňe gol",
+"Tek imzo"
+],
+"352": [
+"Diňe şifrlemek",
+"Tek şifrläş"
+],
+"353": [
+"Şifrle",
+"Şifrläş"
+],
+"354": [
+"Bu goşmaça açar şifrlemek üçin ulanylyp bilner",
+"Bu qoşımça kalit şifrläş üçün işlätiladir"
+],
+"355": [
+"Gol çek",
+"Imzolaş"
+],
+"356": [
+"Bu goşmaça açar maglumat gollaryny döretmek üçin ulanylyp bilner",
+"Bu qoşımça kalit maʼlumat imzoların yaratış üçün işlätiladir"
+],
+"357": [
+"Sertifikatlaşdyr",
+"Sertifikatlaş"
+],
+"358": [
+"Bu goşmaça açar sertifikat döretmek üçin ulanylyp bilner",
+"Bu qoşımça kalit sertifikat yaratış üçün işlätiladir"
+],
+"359": [
+"Tanat",
+"Autentifikatsiya"
+],
+"360": [
+"Bu goşmaça açar tanamak üçin ulanylyp bilner",
+"Bu qoşımça kalit autentifikatsiya üçün işlätiladir"
+],
+"361": [
+"Açar",
+"Kalit"
+],
+"362": [
+"%2$s açarynyň %1$d-nji goşmaça açary",
+"%2$s nıng %1$d-qoşımça kalitı"
+],
+"363": [
+"_Esasy et",
+"_Asosiy qılış"
+],
+"364": [
+"Gollar",
+"Imzola"
+],
+"365": [
+"Diňe ynanýan adamlarymyň gollaryny görkez",
+"Tek işonğan odamlarımnıng imzoların görsätiş"
+],
+"366": [
+"Diňe ynanylýanlar",
+"Tek işonçlila"
+],
+"367": [
+"Gol ýok",
+"Imzo yoq"
+],
+"368": [
+"Ulanyjy ID-sini goş",
+"Faydalanuvçı ID si qoşış"
+],
+"369": [
+"Ulanyjy ID-leri",
+"Faydalanuvçı ID läri"
+],
+"370": [
+"Ulanyjy ID-sini pozup bolmady",
+"Faydalanuvçı ID sini öçürip bolmadı"
+],
+"371": [
+"Esasy ulanyjy ID-sini üýtgedip bolmady",
+"Asosiy faydalanuvçı ID sini özgärtip bolmadı"
+],
+"372": [
+"(Näbelli)",
+"(Nomaʼlum)"
+],
+"373": [
+"Maglumatlar eksport edilýär",
+"Maʼlumat eksport qılınış"
+],
+"374": [
+"Maglumatlar alynýar",
+"Maʼlumat alınış"
+],
+"375": [
+"Maglumatlar import edilýär",
+"Maʼlumat import qılınış"
+],
+"376": [
+"Maglumatlar iberilýär",
+"Maʼlumat yuborılış"
+],
+"377": [
+"Elýeterli däl",
+"Mavjud emas"
+],
+"378": [
+"SSH açaryny eksport et",
+"SSH kalitını eksport qılış"
+],
+"379": [
+"Sertifikatlar (DER kodlanan)",
+"Sertifikatla (DER kodlanğan)"
+],
+"380": [
+"Sertifikat",
+"Sertifikat"
+],
+"381": [
+"Sertifikat sora",
+"Sertifikat soraş"
+],
+"382": [
+"Hususy açar",
+"Xususiy kalit"
+],
+"383": [
+"Sertifikaty eksport edip bolmady",
+"Sertifikatnı eksport qılıp bolmadı"
+],
+"384": [
+"Sertifikaty / açar jübütini pozup bolmady",
+"Sertifikat / kalit juftini öçürip bolmadı"
+],
+"385": [
+"Şahsy sertifikat we açar",
+"Şaxsiy sertifikat va kalit"
+],
+"386": [
+"Şahsy sertifikat",
+"Şaxsiy sertifikat"
+],
+"387": [
+"Atsyz hususy açar",
+"Atsız xususiy kalit"
+],
+"388": [
+"Atsyz sertifikat",
+"Atsız sertifikat"
+],
+"389": [
+"Beren: %s",
+"Berüvçi: %s"
+],
+"390": [
+"Subýekt",
+"Subyekt"
+],
+"391": [
+"Beriji",
+"Berüvçi"
+],
+"392": [
+"Hereket möhleti",
+"Amal muddatı"
+],
+"393": [
+"Şu wagtdan öň hereket etmeýär",
+"Şu vaqtdan aldın amal qılmaydır"
+],
+"394": [
+"Şu wagtdan soň hereket etmeýär",
+"Şu vaqtdan song amal qılmaydır"
+],
+"395": [
+"Barmak yzlary",
+"Barmaq izläri"
+],
+"396": [
+"SHA-256",
+"SHA-256"
+],
+"397": [
+"MD5",
+"MD5"
+],
+"398": [
+"Açyk açar maglumaty",
+"Oçıq kalit maʼlumatı"
+],
+"399": [
+"Algoritm",
+"Algoritm"
+],
+"400": [
+"Açar ölçegi",
+"Kalit ölçämi"
+],
+"401": [
+"Algoritm parametrleri",
+"Algoritm parametrläri"
+],
+"402": [
+"Açyk açar",
+"Oçıq kalit"
+],
+"403": [
+"Açyk açary alyş-çalyş buferine göçür",
+"Oçıq kalitnı buferga nusxalaş"
+],
+"404": [
+"Dürli",
+"Har xil"
+],
+"405": [
+"Tertip belgisi",
+"Seriya raqamı"
+],
+"406": [
+"Umumy at",
+"Umumiy at"
+],
+"407": [
+"Gurama bölümi",
+"Taşkilot bölimi"
+],
+"408": [
+"Gurama",
+"Taşkilot"
+],
+"409": [
+"Ýurt",
+"Mämläkät"
+],
+"410": [
+"Atsyz sertifikat",
+"Atsız sertifikat"
+],
+"411": [
+"Möhleti %s senesinde gutarýar",
+"Muddatı %s da tugaydır"
+],
+"412": [
+"Möhlet senesi ýok",
+"Muddat sanası yoq"
+],
+"413": [
+"Berlen senesi ýok",
+"Berilgän sanası yoq"
+],
+"414": [
+"Möhüm giňeltme",
+"Muhim kengaytma"
+],
+"415": [
+"Giňeltme",
+"Kengaytma"
+],
+"416": [
+"Sertifikat merkezi",
+"Sertifikat markazı"
+],
+"417": [
+"Hawa",
+"Hä"
+],
+"418": [
+"Ýok",
+"Yoq"
+],
+"419": [
+"Ýoluň iň uly uzynlygy",
+"Yolnıng eng katta uzunlığı"
+],
+"420": [
+"Bellenmedik",
+"Belgilänmägän"
+],
+"421": [
+"Maksatlar",
+"Maqsadla"
+],
+"422": [
+"Syýasat",
+"Siyosat"
+],
+"423": [
+"Syýasat kesgitleýjisi",
+"Siyosat aniqlavçısı"
+],
+"424": [
+"Açar kesgitleýjisi",
+"Kalit identifikatorı"
+],
+"425": [
+"Usul: %s",
+"Usul: %s"
+],
+"426": [
+"Paýlaýyş nokady",
+"Tarqatış nuqtası"
+],
+"427": [
+"Çig baha",
+"Xom qiymat"
+],
+"428": [
+"Açyk açar alyş-çalyş buferine göçürildi",
+"Oçıq kalit buferga nusxalandı"
+],
+"429": [
+"Täze hususy açar",
+"Yangı xususiy kalit"
+],
+"430": [
+"Täze hususy açar döret",
+"Yangı xususiy kalit yaratış"
+],
+"431": [
+"Belgi",
+"Yorlıq"
+],
+"432": [
+"Saklanýan ýeri",
+"Saqlanğan jayı"
+],
+"433": [
+"Ýazylyp bolýan token tapylmady",
+"Yazılsa bolatuğan token tapılmadı"
+],
+"434": [
+"Açar _görnüşi",
+"Kalit _turi"
+],
+"435": [
+"Açar _ölçegi",
+"Kalit _ölçämi"
+],
+"436": [
+"Bitde",
+"Bitdä"
+],
+"437": [
+"Hususy açary döredip bolmady",
+"Xususiy kalitnı yaratıp bolmadı"
+],
+"438": [
+"Açar parametrleri",
+"Kalit parametrläri"
+],
+"439": [
+"Açar görnüşi",
+"Kalit turi"
+],
+"440": [
+"Hususy açar",
+"Xususiy kalit"
+],
+"441": [
+"Atsyz açar",
+"Atsız kalit"
+],
+"442": [
+"DH",
+"DH"
+],
+"443": [
+"Sertifikat soragy faýlyny döret",
+"Sertifikat sorawı faylını yaratış"
+],
+"444": [
+"Ady (CN)",
+"Atı (CN)"
+],
+"445": [
+"Sertifikat soragyna goýulýan umumy at (CN)",
+"Sertifikat sorawıgä qoyıladığan umumiy at (CN)"
+],
+"446": [
+"Sertifikat soragyny döredip bolmady",
+"Sertifikat sorawını yaratıp bolmadı"
+],
+"447": [
+"Sertifikat soragyny sakla",
+"Sertifikat sorawını saqlaş"
+],
+"448": [
+"Sertifikat soragy",
+"Sertifikat sorawı"
+],
+"449": [
+"PEM kodlanan sorag",
+"PEM kodlanğan soraw"
+],
+"450": [
+"Sertifikat soragy",
+"Sertifikat sorawı"
+],
+"451": [
+"Sertifikat soragyny saklap bolmady",
+"Sertifikat sorawını saqlap bolmadı"
+],
+"452": [
+"PKCS#11 token häsiýetleri",
+"PKCS#11 token xususiyatları"
+],
+"453": [
+"Öndüriji",
+"Işlab çıqaruvçı"
+],
+"454": [
+"Model",
+"Model"
+],
+"455": [
+"Tertip belgisi",
+"Seriya raqamı"
+],
+"456": [
+"Enjam wersiýasy",
+"Apparat versiyası"
+],
+"457": [
+"Programma üpjünçiligi wersiýasy",
+"Proşivka versiyası"
+],
+"458": [
+"Näbelli",
+"Nomaʼlum"
+],
+"459": [
+"X.509 sertifikatlary we degişli açarlar",
+"X.509 sertifikatları va tegişli kalitla"
+],
+"460": [
+"Bu programmanyň wersiýasy",
+"Bu ilava versiyası"
+],
+"461": [
+"Maglumatlary import et",
+"Maʼlumatnı import qılış"
+],
+"462": [
+"_Hemmesini import et",
+"_Hämmäsini import qılış"
+],
+"463": [
+"Giriş faýlyny okamak üçin açar söz gerek",
+"Kiriş faylını oqış üçün parol gäräk"
+],
+"464": [
+"Açar söz giriziň",
+"Parol kiritıng"
+],
+"465": [
+"Import şowsuz: %s",
+"Import bajarılmadı: %s"
+],
+"466": [
+"Faýly açyp bolmady",
+"Faylnı açıp bolmadı"
+],
+"467": [
+"Açary import et",
+"Kalitnı import qılış"
+],
+"468": [
+"Ähli açar faýllary",
+"Bütün kalit fayllari"
+],
+"469": [
+"Süýşürilen tekst",
+"Sürip tüşirilgän matn"
+],
+"470": [
+"Alyş-çalyş buferindäki tekst",
+"Buferdagı matn"
+],
+"471": [
+"Gulplap bolmady",
+"Qulflap bolmadı"
+],
+"472": [
+"'%s' pozup bolmady",
+"'%s' nı öçürip bolmadı"
+],
+"473": [
+"Ileri tutmalar",
+"Sazlamala"
+],
+"474": [
+"Gizlin sözlemi üýtget",
+"Maxfiy jümläni özgärtiş"
+],
+"475": [
+"Täze _gizlin sözlem:",
+"Yangı _maxfiy jümlä:"
+],
+"476": [
+"Täze gizlin sözlemi tassykla",
+"Yangı maxfiy jümläni tasdiqlaş"
+],
+"477": [
+"Gizlin sözlemi _tassykla:",
+"Maxfiy jümläni _tasdiqlaş:"
+],
+"478": [
+"Gizlinligi göçür",
+"Sirnı nusxalaş"
+],
+"479": [
+"Eksport…",
+"Eksport…"
+],
+"480": [
+"Häsiýetler",
+"Xususiyatla"
+],
+"481": [
+"Açary Secure Shell üçin sazla…",
+"Kalitnı Secure Shell üçün sazlaş…"
+],
+"482": [
+"Uzakdaky açarlary _tap…",
+"Masafaviy kalitlanı _tapış…"
+],
+"483": [
+"Açarlary _sinhronla we çap et…",
+"Kalitlanı _sinxronlaş va eʼlon qılış…"
+],
+"484": [
+"_Ileri tutmalar",
+"_Sazlamala"
+],
+"485": [
+"_Kömek",
+"_Yardam"
+],
+"486": [
+"_Klawiatura gysga ýollary",
+"_Tez tugmala"
+],
+"487": [
+"Açar sözler we açarlar _hakynda",
+"Parolla va kalitla _haqıda"
+],
+"488": [
+"Elementleri süz:",
+"Elementlanı süziş:"
+],
+"489": [
+"Ş_ahsylary görkez",
+"Ş_axsiylanı görsätiş"
+],
+"490": [
+"_Ynanylýanlary görkez",
+"_Işonçlilanı görsätiş"
+],
+"491": [
+"Islen_dikleri görkez",
+"Istäl_gänini görsätiş"
+],
+"492": [
+"Secure Shell açary",
+"Secure Shell kalitı"
+],
+"493": [
+"Beýleki kompýuterlere girmek üçin ulanylýar",
+"Başqa kompyuterlägä kiriş üçün işlätiladir"
+],
+"494": [
+"GPG açary",
+"GPG kalitı"
+],
+"495": [
+"E-poçtalary we faýllary şifrlemek üçin ulanylýar",
+"E-poçta va fayllanı şifrläş üçün işlätiladir"
+],
+"496": [
+"Açar söz halkasy",
+"Parol halqası"
+],
+"497": [
+"Programma we tor açar sözlerini saklamak üçin ulanylýar",
+"Ilava va tarmaq parolların saqlaş üçün işlätiladir"
+],
+"498": [
+"Açar sözi ýa-da gizlinligi howpsuz sakla",
+"Parol yaki sirnı xavfsiz saqlaş"
+],
+"499": [
+"Sertifikat soramak üçin ulanylýar",
+"Sertifikat soraş üçün işlätiladir"
+],
+"500": [
+"Faýldan import et…",
+"Fayldan import qılış…"
+],
+"501": [
+"Täze açar ýa-da element goş",
+"Yangı kalit yaki element qoşış"
+],
+"502": [
+"Esasy menýu",
+"Asosiy menyu"
+],
+"503": [
+"Açar ýa-da açar söz gözle",
+"Kalit yaki parol qıdırış"
+],
+"504": [
+"Süzgüç",
+"Süzgiç"
+],
+"505": [
+"Bu toplum boş ýaly",
+"Bu toplam boş ekän"
+],
+"506": [
+"Täze elementler goş",
+"Yangı elementla qoşış"
+],
+"507": [
+"Gulpy aç",
+"Qulfnı açış"
+],
+"508": [
+"%s toplumynyň gulpuny aç",
+"%s toplamı qulfını açış"
+],
+"509": [
+"%s toplumyny gulpla",
+"%s toplamını qulflaş"
+],
+"510": [
+"_Gulpla",
+"_Qulflaş"
+],
+"511": [
+"_Gulpy aç",
+"_Qulfnı açış"
+],
+"512": [
+"_Häsiýetler",
+"_Xususiyatla"
+],
+"513": [
+"Secure Shell",
+"Secure Shell"
+],
+"514": [
+"Beýleki kompýuterlere howpsuz birikmek üçin açarlar",
+"Başqa kompyuterlägä xavfsiz ulanış üçün kalitla"
+],
+"515": [
+"Täze Secure Shell açary",
+"Yangı Secure Shell kalitı"
+],
+"516": [
+"Secure Shell (SSH) açary beýleki kompýuterlere howpsuz birikmäge mümkinçilik berýär.",
+"Secure Shell (SSH) kalitı başqa kompyuterlägä xavfsiz ulanışqa imkan beredir."
+],
+"517": [
+"E-poçta salgyňyz ýa-da bu açaryň näme üçin ýatlatmasy.",
+"E-poçta manzilingiz yaki bu kalit nemä üçün ekänini eslätädigän söz."
+],
+"518": [
+"Bu açary ulanmak isleýän kompýuteriňiz bar bolsa, şol kompýuteri täze açaryňyzy tanar ýaly sazlap bilersiňiz.",
+"Bu kalitnı işlätmäkçi bolğan kompyuteringiz bolsa, unı yangı kalitıngıznı tanıydığan qılıp sazlay alasız."
+],
+"519": [
+"Secure Shell açary döredilýär",
+"Secure Shell kalitı yaratılış"
+],
+"520": [
+"Täze döredilen Secure Shell açaryny ýükläp bolmady",
+"Yangı yaratılğan Secure Shell kalitını yüklap bolmadı"
+],
+"521": [
+"Secure Shell açaryny döredip bolmady",
+"Secure Shell kalitını yaratıp bolmadı"
+],
+"522": [
+"Gizlin SSH açarlary",
+"Maxfiy SSH kalitları"
+],
+"523": [
+"Açyk SSH açarlary",
+"Oçıq SSH kalitları"
+],
+"524": [
+"Bu açar üçin açyk açar faýly ýok.",
+"Bu kalit üçün oçıq kalit faylı yoq."
+],
+"525": [
+"Bu açar üçin hususy açar faýly ýok.",
+"Bu kalit üçün xususiy kalit faylı yoq."
+],
+"526": [
+"1024 bit",
+"1024 bit"
+],
+"527": [
+"256 bit",
+"256 bit"
+],
+"528": [
+"Näbelli açar görnüşi!",
+"Nomaʼlum kalit turi!"
+],
+"529": [
+"Gizlin sözlemi _üýtget",
+"Maxfiy jümläni _özgärtiş"
+],
+"530": [
+"_Eksport et",
+"_Eksport qılış"
+],
+"531": [
+"SSH açary",
+"SSH kalitı"
+],
+"532": [
+"Ady",
+"Atı"
+],
+"533": [
+"Ýeri",
+"Jayı"
+],
+"534": [
+"Açyk açar",
+"Oçıq kalit"
+],
+"535": [
+"Açyk açaryň QR koduny döret",
+"Oçıq kalit QR kodını yaratış"
+],
+"536": [
+"Uzakdan giriş",
+"Masafaviy kiriş"
+],
+"537": [
+"Bu kompýuter",
+"Bu kompyuter"
+],
+"538": [
+"Bu açar bilen uzakdan girmäge rugsat ber",
+"Bu kalit bilän masafadän kirişgä ruxsat beriş"
+],
+"539": [
+"Uzakdaky maşyn",
+"Masafaviy maşina"
+],
+"540": [
+"Bu açar bilen uzakdaky maşyna girişi sazla",
+"Bu kalit bilän masafaviy maşinağa kirişni sazlaş"
+],
+"541": [
+"Sazla",
+"Sazlaş"
+],
+"542": [
+"Açary poz",
+"Kalitnı öçüriş"
+],
+"543": [
+"Näbelli görnüş",
+"Nomaʼlum tur"
+],
+"544": [
+"Açaryň adyny üýtgedip bolmady.",
+"Kalit atını özgärtip bolmadı."
+],
+"545": [
+"Açaryň ygtyýarlandyrmasyny üýtgedip bolmady.",
+"Kalit vakolatını özgärtip bolmadı."
+],
+"546": [
+"Açaryň gizlin sözlemini üýtgedip bolmady.",
+"Kalitnıng maxfiy jümläsini özgärtip bolmadı."
+],
+"547": [
+"Uzakdan giriş üstünlikli sazlandy",
+"Masafaviy kiriş muvaffaqiyatlı sazlandı"
+],
+"548": [
+"Uzakdan girişi sazlamakda ýalňyşlyk",
+"Masafaviy kirişni sazlaşda xata"
+],
+"549": [
+"Açary pozup bolmady",
+"Kalitnı öçürip bolmadı"
+],
+"550": [
+"Açary eksport edip bolmady",
+"Kalitnı eksport qılıp bolmadı"
+],
+"551": [
+"Secure Shell açary",
+"Secure Shell kalitı"
+],
+"552": [
+"Şahsy SSH açary",
+"Şaxsiy SSH kalitı"
+],
+"553": [
+"SSH açary",
+"SSH kalitı"
+],
+"554": [
+"Uzakdaky host açar sözi",
+"Masafaviy host paroli"
+],
+"555": [
+"Açaryň gizlin sözlemini giriziň",
+"Kalitnıng maxfiy jümläsini kiritıng"
+],
+"556": [
+"Täze Secure Shell açary üçin gizlin sözlem",
+"Yangı Secure Shell kalitı üçün maxfiy jümlä"
+],
+"557": [
+"Açar import edilýär: %s",
+"Kalit import qılınış: %s"
+],
+"558": [
+"Açar import edilýär. Gizlin sözlemi giriziň",
+"Kalit import qılınış. Maxfiy jümläni kiritıng"
+],
+"559": [
+"Secure Shell gizlin sözlemiňizi giriziň:",
+"Secure Shell maxfiy jümlängizni kiritıng:"
+],
+"560": [
+"Açaryň köne gizlin sözlemi",
+"Kalitnıng eski maxfiy jümläsi"
+],
+"561": [
+"Şunuň üçin köne gizlin sözlemi giriziň: %s",
+"Şu üçün eski maxfiy jümläni kiritıng: %s"
+],
+"562": [
+"Açaryň täze gizlin sözlemi",
+"Kalitnıng yangı maxfiy jümläsi"
+],
+"563": [
+"Şunuň üçin täze gizlin sözlemi giriziň: %s",
+"Şu üçün yangı maxfiy jümläni kiritıng: %s"
+],
+"564": [
+"Täze gizlin sözlemi ýene bir gezek giriziň: %s",
+"Yangı maxfiy jümläni yänä bir märtä kiritıng: %s"
+],
+"565": [
+"OpenSSH açarlary",
+"OpenSSH kalitları"
+],
+"566": [
+"OpenSSH: %s",
+"OpenSSH: %s"
+],
+"567": [
+"openssh://%s",
+"openssh://%s"
+],
+"568": [
+"Uzakdakyny sazla",
+"Masafaviyni sazlaş"
+],
+"569": [
+"_Sazla",
+"_Sazlaş"
+],
+"570": [
+"Secure Shell açaryňyzy SSH ulanýan başga kompýuter bilen ulanmak üçin şol kompýuterde eýýäm giriş hasabyňyz bolmaly.",
+"Secure Shell kalitıngıznı SSH işlätädigän başqa kompyuter bilän işlätiş üçün şu kompyuterdä allaqaçan kiriş hisobıngız bolışı kerak."
+],
+"571": [
+"_Serwer salgysy",
+"_Server manzili"
+],
+"572": [
+"Serweriň host ady ýa-da salgysy.",
+"Servernıng host atı yaki manzili."
+],
+"573": [
+"_Giriş ady",
+"_Kiriş atı"
+],
+"574": [
+"Serwerdäki giriş ady",
+"Serverdägi kiriş atı"
+],
+"575": [
+"Sazlanýar",
+"Sazlanış"
+],
+"576": [
+"Secure Shell açarlary sazlanýar…",
+"Secure Shell kalitları sazlanış…"
+]
+}

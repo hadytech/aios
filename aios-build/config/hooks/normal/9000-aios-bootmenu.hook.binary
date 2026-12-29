@@ -1,0 +1,46 @@
+#!/bin/sh
+# Replace live-build's English boot menu with the AIOS one (same menu for BIOS and UEFI, both GRUB):
+# try AIOS, try with saved changes (persistence), install, safe graphics, encrypted persistence, memory test.
+set -e
+CFG=boot/grub/grub.cfg
+[ -f "$CFG" ] || { echo "no $CFG in binary/"; exit 1; }
+mkdir -p boot/grub/themes
+if [ -d ../chroot/boot/grub/themes/aios ]; then rm -rf boot/grub/themes/aios; cp -a ../chroot/boot/grub/themes/aios boot/grub/themes/; fi
+python3 - "$CFG" <<'PY'
+import re, sys, os
+p = sys.argv[1]; s = open(p, encoding="utf-8").read()
+m = re.search(r"^\s*linux\s+(\S+)\s+(.*boot=live.*)$", s, re.M)
+i = re.search(r"^\s*initrd\s+(\S+)", s, re.M)
+if not (m and i):
+    sys.exit("could not find the live kernel and initrd lines in grub.cfg")
+kernel, append, initrd = m.group(1), m.group(2).strip(), i.group(1)
+append = re.sub(r"\s+(persistence\S*|aios\.install|nomodeset)\b", "", append)
+def entry(title, extra="", hotkey="", nosplash=False):
+    hk = f" --hotkey={hotkey}" if hotkey else ""
+    a = re.sub(r"\s*\bsplash\b", "", append) if nosplash else append
+    return f'menuentry "{title}"{hk} {{\n\tlinux\t{kernel} {a} {extra}\n\tinitrd\t{initrd}\n}}\n'
+fonts = sorted(f for f in os.listdir("boot/grub/themes/aios") if f.endswith(".pf2")) if os.path.isdir("boot/grub/themes/aios") else []
+head = ["set default=0", "set timeout=10", "set timeout_style=menu",
+        "insmod all_video", "insmod gfxterm", "insmod png", "set gfxmode=auto", "terminal_output gfxterm"]
+head += [f"loadfont /boot/grub/themes/aios/{f}" for f in fonts]
+if fonts: head.append("set theme=/boot/grub/themes/aios/theme.txt")
+out = "\n".join(head) + "\n\n"
+out += entry("AIOS'ni sınaş (ornatmasdan)", "", "s")
+out += entry("AIOS'ni sınaş, özgärişlärni saqlap", "persistence", "p")
+out += entry("AIOS'ni ornatış", "aios.install", "o")
+out += 'submenu "Qoşımça imkoniyatla" {\n'
+out += "  " + entry("Xavfsiz grafika rejimi", "nomodeset", nosplash=True).replace("\n", "\n  ").rstrip() + "\n"
+out += "  " + entry("Özgärişlärni şifrlänğän holda saqlap sınaş", "persistence persistence-encryption=luks").replace("\n", "\n  ").rstrip() + "\n"
+mt = "Xotirani tekşiriş (memtest86+)"
+out += '  if [ "$grub_platform" = "efi" ]; then\n'
+out += '    if [ -f /live/memtest.efi ]; then\n      menuentry "%s" {\n        chainloader /live/memtest.efi\n      }\n    fi\n' % mt
+out += '  else\n'
+for b in ("/live/memtest.bin", "/live/memtest"):
+    out += '    if [ -f %s ]; then\n      menuentry "%s" {\n        linux16 %s\n      }\n    fi\n' % (b, mt, b)
+out += '  fi\n}\n'
+out += 'if [ "$grub_platform" = "efi" ]; then\n  menuentry "UEFI sazlamaları" {\n    fwsetup\n  }\nfi\n'
+
+open(p, "w", encoding="utf-8").write(out)
+print("AIOS boot menu written:", kernel, initrd)
+PY
+# live-build may keep extra menu files that grub.cfg no longer sources; leave them, they are not shown.

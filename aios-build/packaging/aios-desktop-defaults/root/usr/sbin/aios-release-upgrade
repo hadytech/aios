@@ -1,0 +1,74 @@
+#!/bin/sh
+# AIOS: move to the next Debian release, keeping everything that makes AIOS itself.
+#   aios-release-upgrade NEW_CODENAME        e.g. aios-release-upgrade forky
+#   aios-release-upgrade --check NEW_CODENAME   only check that it is safe to start
+# Steps: checks (Debian has released it as stable, power, space, AIOS packages), a Timeshift
+# snapshot, new code name in the apt sources and the kernel pin, the upgrade itself keeping
+# AIOS's config files, then AIOS's own steps again (os-release, locale, keyboard, translations,
+# schemas, boot screen, boot menu) and a final check. If anything fails, the snapshot is the way
+# back: choose it in Timeshift, or run: timeshift --restore
+set -eu
+. gettext.sh; export TEXTDOMAIN=aios
+say() { printf '%s\n' "$*"; }
+die() { say "$*" >&2; exit 1; }
+[ "$(id -u)" -eq 0 ] || exec pkexec "$0" "$@"
+CHECK=0; [ "${1:-}" = "--check" ] && { CHECK=1; shift; }
+NEW=${1:-}; [ -n "$NEW" ] || die "$(gettext 'Give the code name of the new Debian release.')"
+. /usr/lib/os-release.debian; OLD=$VERSION_CODENAME
+[ "$NEW" != "$OLD" ] || die "$(eval_gettext 'AIOS is already on $NEW.')"
+
+# 1. Only a release Debian calls stable
+suite=$(curl -fsS "https://deb.debian.org/debian/dists/$NEW/Release" | awk -F': ' '/^Suite:/{print $2; exit}') || true
+[ "$suite" = stable ] || die "$(eval_gettext 'Debian $NEW is not the stable release yet. AIOS waits for it.')"
+# 2. Power and space
+if [ -r /sys/class/power_supply/AC/online ] && [ "$(cat /sys/class/power_supply/AC/online)" = 0 ]; then
+    die "$(gettext 'Connect the charger first.')"
+fi
+free=$(df -Pk / | awk 'NR==2{print $4}'); [ "$free" -gt 8000000 ] || die "$(gettext 'At least 8 GB of free space is needed.')"
+# 3. The system is up to date and healthy
+apt-get update -q
+apt-get -s -q full-upgrade | grep -q '^Inst' && die "$(gettext 'Install the current updates first, then start again.')"
+dpkg --audit | grep -q . && die "$(gettext 'Some packages are half installed. Repair them first: sudo dpkg --configure -a')"
+[ "$CHECK" = 1 ] && { say "$(gettext 'Ready to upgrade.')"; exit 0; }
+
+# 4. Snapshot
+if command -v timeshift >/dev/null && [ "$(findmnt -no FSTYPE /)" = btrfs ]; then
+    timeshift --create --scripted --tags O --comments "AIOS: before Debian $NEW" || die "$(gettext 'The snapshot failed, so nothing was changed.')"
+else
+    say "$(gettext 'No snapshot is possible on this disk. Back up your files before going on.')"
+    printf '%s ' "$(gettext 'Type yes to go on:')"; read -r a; [ "$a" = yes ] || exit 1
+fi
+# 5. New code name: Debian sources, AIOS sources, kernel pin
+for f in /etc/apt/sources.list.d/*.sources /etc/apt/preferences.d/aios-*; do
+    [ -f "$f" ] && sed -i "s/\b$OLD\b/$NEW/g" "$f"
+done
+# 6. Upgrade, keeping AIOS's settings
+export DEBIAN_FRONTEND=noninteractive
+opts='-o Dpkg::Options::=--force-confdef -o Dpkg::Options::=--force-confold'
+apt-get update
+apt-get $opts -y upgrade --without-new-pkgs
+apt-get $opts -y full-upgrade
+apt-get -y install aios-desktop-defaults aios-branding aios-l10n aios-assistant
+# 7. AIOS's own steps again
+/usr/libexec/aios/make-os-release || true
+locale-gen >/dev/null 2>&1 || true
+/usr/libexec/aios/patch-xkb || true
+/usr/libexec/aios/l10n-refresh || true
+glib-compile-schemas /usr/share/glib-2.0/schemas || true
+dconf update || true
+plymouth-set-default-theme aios || true
+if command -v dracut >/dev/null; then dracut --regenerate-all --force; else update-initramfs -u -k all; fi
+update-grub
+# 8. Check
+fail=0
+grep -q '^ID=aios' /usr/lib/os-release || fail=1
+grep -q "VERSION_CODENAME=$NEW" /usr/lib/os-release || fail=1
+locale -a | grep -qi 'uz_UZ.utf8@xorazm' || fail=1
+grep -q '<name>aios</name>' /usr/share/X11/xkb/rules/evdev.xml || fail=1
+[ -d /usr/share/locale/uz@aios ] || fail=1
+if [ "$fail" = 0 ]; then
+    say "$(eval_gettext 'AIOS is now on Debian $NEW. Restart to finish.')"
+else
+    say "$(gettext 'The upgrade finished, but an AIOS check failed. Run aios-release-upgrade again, or go back to the snapshot in Timeshift.')"
+    exit 2
+fi

@@ -1,0 +1,8 @@
+[Unit]
+Description=AIOS: notice when an update needs a restart
+
+[Path]
+PathExists=/run/reboot-required
+
+[Install]
+WantedBy=graphical-session.target

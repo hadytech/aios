@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=AIOS security chip notice
+Exec=/usr/libexec/aios/security-chip-notice
+NoDisplay=true
+X-GNOME-Autostart-Delay=30
+OnlyShowIn=GNOME;

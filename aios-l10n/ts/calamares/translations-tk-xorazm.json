@@ -1,0 +1,3530 @@
+{
+ "0": [
+  "<h1>%1</h1><br/><strong>%2<br/> %3 üçin</strong><br/><br/>",
+  "<h1>%1</h1><br/><strong>%2<br/> %3 üçün</strong><br/><br/>"
+ ],
+ "1": [
+  "<a href=\"https://calamares.io/team/\">Calamares toparyna</a> we <a href=\"https://app.transifex.com/calamares/calamares/\">Calamares terjimeçiler toparyna</a> sag bolsun.",
+  "<a href=\"https://calamares.io/team/\">Calamares jamaasıgä</a> va <a href=\"https://app.transifex.com/calamares/calamares/\">Calamares tarjimonları jamaasıgä</a> rahmat."
+ ],
+ "2": [
+  "Awtorlyk hukugy %1-%2 %3 &lt;%4&gt;<br/>",
+  "Mualliflik huquqı %1-%2 %3 &lt;%4&gt;<br/>"
+ ],
+ "3": [
+  "Ulgamy Active Directory-e hasaba al",
+  "Dizimnı Active Directory-gä ruyxatdan ötkäziş"
+ ],
+ "4": [
+  "Ulgam Active Directory-e hasaba alynýar…",
+  "Dizim Active Directory-gä ruyxatdan ötkäziliş…"
+ ],
+ "5": [
+  "Awtomatik birikdirme sazlamalary dolandyrylýar…",
+  "Avtomatik ulaş sazlamaları başqarılış…"
+ ],
+ "6": [
+  "Bu ulgamyň <strong>ýükleme gurşawy</strong>.<br><br>Köne x86 ulgamlary diňe <strong>BIOS</strong>-y goldaýar.<br>Häzirki ulgamlar adatça <strong>EFI</strong> ulanýar, emma gabat gelijilik tertibinde başlanan bolsa BIOS ýaly görünip biler.",
+  "Bu dizimnı <strong>yükläş muhiti</strong>.<br><br>Äski x86 dizimlari tek <strong>BIOS</strong>-nı qollaydır.<br>Yangı dizimla odatda <strong>EFI</strong> işlätädir, lekin moslik rejimidä başlanğan bolsa BIOS kibi körinişi mumkin."
+ ],
+ "7": [
+  "Bu ulgam <strong>EFI</strong> ýükleme gurşawy bilen başlady.<br><br>EFI gurşawyndan başlamagy sazlamak üçin bu gurnaýjy <strong>EFI ulgam bölüminde</strong> <strong>GRUB</strong> ýa-da <strong>systemd-boot</strong> ýaly ýükleýji programmany ýerleşdirmeli. Bu awtomatik edilýär, eger el bilen bölümlere bölmegi saýlamasaňyz; şeýle bolsa, ony özüňiz saýlamaly ýa-da döretmeli.",
+  "Bu dizim <strong>EFI</strong> yükläş muhitidä başlandı.<br><br>EFI muhitidän başlanışnı sazlaş üçün bu ornatıvçı <strong>EFI dizim bölimidä</strong> <strong>GRUB</strong> yaki <strong>systemd-boot</strong> kibi yüklävçi dasturnı jaylaşı gäräk. Bu avtomatik qılınadır; agar qolda bölimläşni saylasangız, uni özingiz saylaşıngız yaki yaratışıngız gäräk."
+ ],
+ "8": [
+  "Bu ulgam <strong>BIOS</strong> ýükleme gurşawy bilen başlady.<br><br>BIOS gurşawyndan başlamagy sazlamak üçin bu gurnaýjy <strong>GRUB</strong> ýaly ýükleýjini bölümiň başynda ýa-da bölüm tablisasynyň başyndaky <strong>Esasy ýükleme ýazgysynda</strong> (makul görülýär) gurnamaly. Bu awtomatik edilýär, eger el bilen bölümlere bölmegi saýlamasaňyz; şeýle bolsa, ony özüňiz sazlamaly.",
+  "Bu dizim <strong>BIOS</strong> yükläş muhitidä başlandı.<br><br>BIOS muhitidän başlanışnı sazlaş üçün bu ornatıvçı <strong>GRUB</strong> kibi yüklävçinı bölim başıda yaki bölim jadvalı başıdagı <strong>Asosiy yükläş yazuvıda</strong> (tavsiya etiladi) ornatışı gäräk. Bu avtomatik qılınadır; agar qolda bölimläşni saylasangız, uni özingiz sazlaşıngız gäräk."
+ ],
+ "9": [
+  "%1 esasy ýükleme ýazgysy",
+  "%1 asosiy yükläş yazuvı"
+ ],
+ "10": [
+  "Ýükleme bölümi",
+  "Yükläş bölimi"
+ ],
+ "11": [
+  "Ulgam bölümi",
+  "Dizim bölimi"
+ ],
+ "12": [
+  "Ýükleýji gurnama",
+  "Yüklävçinı ornatmang"
+ ],
+ "13": [
+  "%1 (%2)",
+  "%1 (%2)"
+ ],
+ "14": [
+  "Boş sahypa",
+  "Boş sahifa"
+ ],
+ "15": [
+  "GlobalStorage",
+  "GlobalStorage"
+ ],
+ "16": [
+  "JobQueue",
+  "JobQueue"
+ ],
+ "17": [
+  "Modullar",
+  "Modulla"
+ ],
+ "18": [
+  "Görnüşi:",
+  "Turi:"
+ ],
+ "19": [
+  "ýok",
+  "yoq"
+ ],
+ "20": [
+  "Interfeýs:",
+  "Interfeys:"
+ ],
+ "21": [
+  "Dr. Konqi seretmegi üçin Calamares-y bilkastlaýyn ýykýar.",
+  "Dr. Konqi qarap çıqışı üçün Calamares-nı ataylab buzadır."
+ ],
+ "22": [
+  "Stil faýlyny branding bukjasyndan täzeden ýükleýär.",
+  "Stil faylını branding papkasıdan qayta yüklädir."
+ ],
+ "23": [
+  "Stil faýlyny täzeden ýükle",
+  "Stil faylını qayta yükläş"
+ ],
+ "24": [
+  "Widget atlarynyň agajyny žurnalda görkezýär (stil näsazlygyny agtarmak üçin).",
+  "Vidjet atları daraxtını jurnalda görsätädir (stil xatasını izläş üçün)."
+ ],
+ "25": [
+  "Widget agajy",
+  "Vidjet daraxtı"
+ ],
+ "26": [
+  "Sessiýa žurnalyny sazlanan pastebin-e ýükleýär.",
+  "Seans jurnalını sazlanğan pastebin-gä yüklädir."
+ ],
+ "27": [
+  "Sessiýa žurnalyny iber",
+  "Seans jurnalını yubarış"
+ ],
+ "28": [
+  "Näsazlyk agtaryş maglumaty",
+  "Xata izläş maʼlumatı"
+ ],
+ "29": [
+  "%p%",
+  "%p%"
+ ],
+ "30": [
+  "Sazla",
+  "Sazlaş"
+ ],
+ "31": [
+  "Gurna",
+  "Ornatış"
+ ],
+ "32": [
+  "Iş şowsuz boldy (%1)",
+  "Iş amalgä aşmadı (%1)"
+ ],
+ "33": [
+  "Programmirlenen iş şowsuzlygy aýratyn soraldy.",
+  "Dasturlanğan iş xatası ataylab soraldı."
+ ],
+ "34": [
+  "Taýýar",
+  "Tayyar"
+ ],
+ "35": [
+  "Mysal iş (%1)",
+  "Misal iş (%1)"
+ ],
+ "36": [
+  "%1 buýrugy maksat ulgamda işledilýär…",
+  "%1 buyruğı maqsad dizimidä işlätiliş…"
+ ],
+ "37": [
+  "%1 buýrugy işledilýär…",
+  "%1 buyruğı işlätiliş…"
+ ],
+ "38": [
+  "%1 amaly ýerine ýetirilýär.",
+  "%1 amalı bajarılış."
+ ],
+ "39": [
+  "Iş bukjasynyň ýoly nädogry",
+  "Iş papkası yolı xata"
+ ],
+ "40": [
+  "%2 python işi üçin %1 iş bukjasyny okap bolmaýar.",
+  "%2 python işi üçün %1 iş papkasını oqıp bolmaydır."
+ ],
+ "41": [
+  "Esasy skript faýly nädogry",
+  "Asosiy skript faylı xata"
+ ],
+ "42": [
+  "%2 python işi üçin %1 esasy skript faýlyny okap bolmaýar.",
+  "%2 python işi üçün %1 asosiy skript faylını oqıp bolmaydır."
+ ],
+ "43": [
+  "Içki skript nädogry",
+  "Içki skript xata"
+ ],
+ "44": [
+  "%1 python işiniň içki skripti kadadan çykma döretdi.",
+  "%1 python işini içki skripti istisna çıqardı."
+ ],
+ "45": [
+  "%2 python işi üçin %1 esasy skript faýly kadadan çykma döredeni sebäpli ýüklenip bilinmedi.",
+  "%2 python işi üçün %1 asosiy skript faylı istisna çıqarğanı üçün yüklänmädi."
+ ],
+ "46": [
+  "%2 python işi üçin %1 esasy skript faýly kadadan çykma döretdi.",
+  "%2 python işi üçün %1 asosiy skript faylı istisna çıqardı."
+ ],
+ "47": [
+  "%2 python işi üçin %1 esasy skript faýly nädogry netijeler gaýtardy.",
+  "%2 python işi üçün %1 asosiy skript faylı xata natijala qaytardı."
+ ],
+ "48": [
+  "%2 python işi üçin %1 esasy skript faýlynda run() funksiýasy ýok.",
+  "%2 python işi üçün %1 asosiy skript faylıda run() funksiyası yoq."
+ ],
+ "49": [
+  "%1 amaly ýerine ýetirilýär…",
+  "%1 amalı bajarılış…"
+ ],
+ "50": [
+  "Iş bukjasynyň ýoly nädogry",
+  "Iş papkası yolı xata"
+ ],
+ "51": [
+  "%2 python işi üçin %1 iş bukjasyny okap bolmaýar.",
+  "%2 python işi üçün %1 iş papkasını oqıp bolmaydır."
+ ],
+ "52": [
+  "Esasy skript faýly nädogry",
+  "Asosiy skript faylı xata"
+ ],
+ "53": [
+  "%2 python işi üçin %1 esasy skript faýlyny okap bolmaýar.",
+  "%2 python işi üçün %1 asosiy skript faylını oqıp bolmaydır."
+ ],
+ "54": [
+  "\"%1\" işinde Boost.Python ýalňyşlygy",
+  "\"%1\" işidä Boost.Python xatası"
+ ],
+ "55": [
+  "Ýüklenýär…",
+  "Yükläniş…"
+ ],
+ "56": [
+  "QML ädimi <i>%1</i>.",
+  "QML qadamı <i>%1</i>."
+ ],
+ "57": [
+  "Ýükläp bolmady.",
+  "Yükläp bolmadı."
+ ],
+ "58": [
+  "'%1' moduly üçin talaplary barlamak tamamlandy.",
+  "'%1' modulı üçün talablanı tekşiriş tugadı."
+ ],
+ "59": [
+  "%n modula garaşylýar…",
+  "%n modulgä kutiliş…"
+ ],
+ "60": [
+  "(%n sekunt)",
+  "(%n soniya)"
+ ],
+ "61": [
+  "Ulgam talaplaryny barlamak tamamlandy.",
+  "Dizim talablarını tekşiriş tugadı."
+ ],
+ "62": [
+  "Ýüklemek şowsuz boldy. Web-paste edilmedi.",
+  "Yükläş amalgä aşmadı. Web-paste qılınmadı."
+ ],
+ "63": [
+  "Gurnama žurnaly şu ýerde ýerleşdirildi\n\n%1\n\nSalgy alyş-çalyş buferine göçürildi",
+  "Ornatış jurnalı şu jayga qoyıldı\n\n%1\n\nHavola vaqtinçalıq xatırağa nusxalandı"
+ ],
+ "64": [
+  "Gurnama žurnalynyň salgysy",
+  "Ornatış jurnalı havolası"
+ ],
+ "65": [
+  "&Hawa",
+  "&Ha"
+ ],
+ "66": [
+  "&Ýok",
+  "&Yoq"
+ ],
+ "67": [
+  "&Ýap",
+  "&Yapış"
+ ],
+ "68": [
+  "Sazlamak şowsuz boldy",
+  "Sazlaş amalgä aşmadı"
+ ],
+ "69": [
+  "Gurnamak şowsuz boldy",
+  "Ornatış amalgä aşmadı"
+ ],
+ "70": [
+  "Ýalňyşlyk",
+  "Xata"
+ ],
+ "71": [
+  "Calamares-y başlatmak şowsuz boldy",
+  "Calamares-nı başlaş amalgä aşmadı"
+ ],
+ "72": [
+  "%1 gurnalyp bilinmeýär. Calamares sazlanan ähli modullary ýükläp bilmedi. Bu paýlanyşyň Calamares-y ulanyşyndaky mesele.",
+  "%1 ornatılıp bolmaydır. Calamares sazlanğan bütün modullanı yükläp bilmädi. Bu tarqatma Calamares-nı işlätişidägi muammo."
+ ],
+ "73": [
+  "<br/>Şu modullar ýüklenip bilinmedi:",
+  "<br/>Şu modulla yüklänmädi:"
+ ],
+ "74": [
+  "Sazlamagy dowam etmelimi?",
+  "Sazlaşnı davam ettirişmi?"
+ ],
+ "75": [
+  "Gurnamagy dowam etmelimi?",
+  "Ornatışnı davam ettirişmi?"
+ ],
+ "76": [
+  "%1 sazlaýjy programma %2 sazlamak üçin diskiňizde üýtgeşmeler etjek.<br/><strong>Bu üýtgeşmeleri yzyna gaýtaryp bilmersiňiz.</strong>",
+  "%1 sazlaş dasturı %2 sazlaş üçün diskıngızda özgärişlä qılajaq.<br/><strong>Bu özgärişlänı qaytarıp bolmaydır.</strong>"
+ ],
+ "77": [
+  "%1 gurnaýjy %2 gurnamak üçin diskiňizde üýtgeşmeler etjek.<br/><strong>Bu üýtgeşmeleri yzyna gaýtaryp bilmersiňiz.</strong>",
+  "%1 ornatıvçı %2 ornatış üçün diskıngızda özgärişlä qılajaq.<br/><strong>Bu özgärişlänı qaytarıp bolmaydır.</strong>"
+ ],
+ "78": [
+  "&Häzir sazla",
+  "&Hazır sazlaş"
+ ],
+ "79": [
+  "&Häzir gurna",
+  "&Hazır ornatış"
+ ],
+ "80": [
+  "&Yza gaýt",
+  "&Arqağa qaytış"
+ ],
+ "81": [
+  "&Sazla",
+  "&Sazlaş"
+ ],
+ "82": [
+  "&Gurna",
+  "&Ornatış"
+ ],
+ "83": [
+  "Sazlama tamamlandy. Sazlaýjy programmany ýapyň.",
+  "Sazlaş tugadı. Sazlaş dasturını yapıng."
+ ],
+ "84": [
+  "Gurnama tamamlandy. Gurnaýjyny ýapyň.",
+  "Ornatış tugadı. Ornatıvçını yapıng."
+ ],
+ "85": [
+  "Ulgamy üýtgetmezden sazlamagy ýatyr.",
+  "Dizimnı özgärtmäy sazlaşnı bekar qılış."
+ ],
+ "86": [
+  "Ulgamy üýtgetmezden gurnamagy ýatyr.",
+  "Dizimnı özgärtmäy ornatışnı bekar qılış."
+ ],
+ "87": [
+  "&Indiki",
+  "&Keyingi"
+ ],
+ "88": [
+  "&Yza",
+  "&Arqağa"
+ ],
+ "89": [
+  "&Taýýar",
+  "&Tayyar"
+ ],
+ "90": [
+  "&Ýatyr",
+  "&Bekar qılış"
+ ],
+ "91": [
+  "Sazlama ýatyrylsynmy?",
+  "Sazlaş bekar qılınsınmı?"
+ ],
+ "92": [
+  "Gurnama ýatyrylsynmy?",
+  "Ornatış bekar qılınsınmı?"
+ ],
+ "93": [
+  "Häzirki sazlamagy hakykatdan ýatyrmak isleýärsiňizmi?\nSazlaýjy programma ýapylar we ähli üýtgeşmeler ýiter.",
+  "Joriy sazlaşnı rostdan bekar qılmaqçımısız?\nSazlaş dasturı yapıladır va bütün özgärişlä yoqoladır."
+ ],
+ "94": [
+  "Häzirki gurnamagy hakykatdan ýatyrmak isleýärsiňizmi?\nGurnaýjy ýapylar we ähli üýtgeşmeler ýiter.",
+  "Joriy ornatışnı rostdan bekar qılmaqçımısız?\nOrnatıvçı yapıladır va bütün özgärişlä yoqoladır."
+ ],
+ "95": [
+  "Näbelli kadadan çykma görnüşi",
+  "Nomaʼlum istisna turi"
+ ],
+ "96": [
+  "Seljerip bolmaýan Python ýalňyşlygy",
+  "Tahlil qılıp bolmaydığan Python xatası"
+ ],
+ "97": [
+  "Seljerip bolmaýan Python yzarlamasy",
+  "Tahlil qılıp bolmaydığan Python izi"
+ ],
+ "98": [
+  "Alyp bolmaýan Python ýalňyşlygy",
+  "Alıp bolmaydığan Python xatası"
+ ],
+ "99": [
+  "%1 sazlaýjy programmasy",
+  "%1 sazlaş dasturı"
+ ],
+ "100": [
+  "%1 gurnaýjysy",
+  "%1 ornatıvçısı"
+ ],
+ "101": [
+  "%1 üçin faýl ulgamynyň belligini goý",
+  "%1 üçün fayl dizimi belgisini qoyış"
+ ],
+ "102": [
+  "<strong>%2</strong> bölümine <strong>%1</strong> faýl ulgamy belligini goý",
+  "<strong>%2</strong> bölimigä <strong>%1</strong> fayl dizimi belgisini qoyış"
+ ],
+ "103": [
+  "<strong>%2</strong> bölümine <strong>%1</strong> faýl ulgamy belligi goýulýar…",
+  "<strong>%2</strong> bölimigä <strong>%1</strong> fayl dizimi belgisi qoyılış…"
+ ],
+ "104": [
+  "Gurnaýjy '%1' diskindäki bölüm tablisasyny täzeläp bilmedi.",
+  "Ornatıvçı '%1' diskidägi bölim jadvalını yangılap bilmädi."
+ ],
+ "105": [
+  "Ulgam maglumatlary ýygnalýar...",
+  "Dizim maʼlumatları yığılış..."
+ ],
+ "106": [
+  "Saklaýyş en&jamyny saýla:",
+  "Saqlaş qu&rılmasını saylang:"
+ ],
+ "107": [
+  "Häzirki:",
+  "Hazır:"
+ ],
+ "108": [
+  "Soň:",
+  "Keyin:"
+ ],
+ "109": [
+  "%1 bölümini %2 üçin öý bölümi hökmünde gaýtadan ulan",
+  "%1 bölimini %2 üçün uy bölimi sifatıda qayta işlätiş"
+ ],
+ "110": [
+  "<strong>Kiçeltmek üçin bölümi saýlaň, soň ölçegini üýtgetmek üçin aşaky zolagy süýşüriň</strong>",
+  "<strong>Kiçiraytış üçün bölimni saylang, keyin ölçämini özgärtiş üçün pastqı çiziqnı süring</strong>"
+ ],
+ "111": [
+  "%1 %2MiB çenli kiçeldiler we %4 üçin täze %3MiB bölüm dörediler.",
+  "%1 %2MiB-gä qädär kiçiraytıladır va %4 üçün yangı %3MiB bölim yaratıladır."
+ ],
+ "112": [
+  "<strong>Gurnamak üçin bölümi saýlaň</strong>",
+  "<strong>Ornatış üçün bölimni saylang</strong>"
+ ],
+ "113": [
+  "Bu ulgamda hiç ýerde EFI ulgam bölümi tapylmady. Yza gaýdyp, %1 sazlamak üçin el bilen bölmegi ulanyň.",
+  "Bu dizimda heç jayda EFI dizim bölimi tapılmadı. Arqağa qaytıp, %1 sazlaş üçün qolda bölimläşni işläting."
+ ],
+ "114": [
+  "%1 ýerindäki EFI ulgam bölümi %2 başlatmak üçin ulanylar.",
+  "%1 dägi EFI dizim bölimi %2 başlaş üçün işlätilädir."
+ ],
+ "115": [
+  "EFI ulgam bölümi:",
+  "EFI dizim bölimi:"
+ ],
+ "116": [
+  "Bu saklaýyş enjamynda operasion ulgam ýok ýaly. Näme etmek isleýärsiňiz?<br/>Saklaýyş enjamynda haýsydyr bir üýtgeşme edilmezden öň saýlawlaryňyzy gözden geçirip we tassyklap bilersiňiz.",
+  "Bu saqlaş qurılmasıda operatsion dizim yoq kibi. Nimä qılmaqçısız?<br/>Saqlaş qurılmasıda heç bir özgäriş qılınmasdan aldın saylağanlarıngıznı körip çıqıp tasdiqlap bilasız."
+ ],
+ "117": [
+  "<strong>Diski arassala</strong><br/>Bu saýlanan saklaýyş enjamyndaky ähli maglumatlary <font color=\"red\">öçürer</font>.",
+  "<strong>Disknı tazalaş</strong><br/>Bu saylanğan saqlaş qurılmasıdagı bütün maʼlumatlanı <font color=\"red\">öçürädir</font>."
+ ],
+ "118": [
+  "<strong>Ýanynda gurna</strong><br/>Gurnaýjy %1 üçin ýer boşatmak üçin bir bölümi kiçelder.",
+  "<strong>Yanıda ornatış</strong><br/>Ornatıvçı %1 üçün jay boşatış üçün bir bölimni kiçiraytadır."
+ ],
+ "119": [
+  "<strong>Bölümi çalyş</strong><br/>Bir bölümi %1 bilen çalyşýar.",
+  "<strong>Bölimni almaştırış</strong><br/>Bir bölimni %1 bilän almaştıradır."
+ ],
+ "120": [
+  "Bu saklaýyş enjamynda %1 bar. Näme etmek isleýärsiňiz?<br/>Saklaýyş enjamynda haýsydyr bir üýtgeşme edilmezden öň saýlawlaryňyzy gözden geçirip we tassyklap bilersiňiz.",
+  "Bu saqlaş qurılmasıda %1 bar. Nimä qılmaqçısız?<br/>Saqlaş qurılmasıda heç bir özgäriş qılınmasdan aldın saylağanlarıngıznı körip çıqıp tasdiqlap bilasız."
+ ],
+ "121": [
+  "Bu saklaýyş enjamynda eýýäm operasion ulgam bar. Näme etmek isleýärsiňiz?<br/>Saklaýyş enjamynda haýsydyr bir üýtgeşme edilmezden öň saýlawlaryňyzy gözden geçirip we tassyklap bilersiňiz.",
+  "Bu saqlaş qurılmasıda operatsion dizim bar. Nimä qılmaqçısız?<br/>Saqlaş qurılmasıda heç bir özgäriş qılınmasdan aldın saylağanlarıngıznı körip çıqıp tasdiqlap bilasız."
+ ],
+ "122": [
+  "Bu saklaýyş enjamynda birnäçe operasion ulgam bar. Näme etmek isleýärsiňiz?<br/>Saklaýyş enjamynda haýsydyr bir üýtgeşme edilmezden öň saýlawlaryňyzy gözden geçirip we tassyklap bilersiňiz.",
+  "Bu saqlaş qurılmasıda bir neçä operatsion dizim bar. Nimä qılmaqçısız?<br/>Saqlaş qurılmasıda heç bir özgäriş qılınmasdan aldın saylağanlarıngıznı körip çıqıp tasdiqlap bilasız."
+ ],
+ "123": [
+  "Bu saklaýyş enjamynda eýýäm operasion ulgam bar, emma <strong>%1</strong> bölüm tablisasy gerekli <strong>%2</strong> bilen gabat gelmeýär.<br/>",
+  "Bu saqlaş qurılmasıda operatsion dizim bar, lekin <strong>%1</strong> bölim jadvalı gäräkli <strong>%2</strong> dän farq qıladır.<br/>"
+ ],
+ "124": [
+  "Bu saklaýyş enjamynyň bölümleriniň biri <strong>birikdirilen</strong>.",
+  "Bu saqlaş qurılmasını bölimläridän biri <strong>ulanğan</strong>."
+ ],
+ "125": [
+  "Bu saklaýyş enjamy <strong>işjeň däl RAID</strong> enjamynyň bir bölegi.",
+  "Bu saqlaş qurılması <strong>nofaol RAID</strong> qurılmasını bir qısmı."
+ ],
+ "126": [
+  "Swap ýok",
+  "Swap yoq"
+ ],
+ "127": [
+  "Swap-y gaýtadan ulan",
+  "Swap-nı qayta işlätiş"
+ ],
+ "128": [
+  "Swap (uky ýagdaýysyz)",
+  "Swap (uyqu rejimisiz)"
+ ],
+ "129": [
+  "Swap (uky ýagdaýy bilen)",
+  "Swap (uyqu rejimi bilän)"
+ ],
+ "130": [
+  "Faýla swap",
+  "Faylgä swap"
+ ],
+ "131": [
+  "<strong>El bilen bölmek</strong><br/>Bölümleri özüňiz döredip ýa-da ölçeglerini üýtgedip bilersiňiz.",
+  "<strong>Qolda bölimläş</strong><br/>Bölimlanı özingiz yaratıp yaki ölçämini özgärtip bilasız."
+ ],
+ "132": [
+  "Ýükleýjiniň ýeri:",
+  "Yüklävçi jayı:"
+ ],
+ "133": [
+  "%1 üstünlikli aýryldy.",
+  "%1 muvaffaqiyatlı uzıldı."
+ ],
+ "134": [
+  "%1 swap üstünlikli öçürildi.",
+  "%1 swap muvaffaqiyatlı öçürildi."
+ ],
+ "135": [
+  "%1 swap üstünlikli arassalandy.",
+  "%1 swap muvaffaqiyatlı tazalandı."
+ ],
+ "136": [
+  "%1 mapper enjamy üstünlikli ýapyldy.",
+  "%1 mapper qurılması muvaffaqiyatlı yapıldı."
+ ],
+ "137": [
+  "%1 tom topary üstünlikli öçürildi.",
+  "%1 hajm guruhı muvaffaqiyatlı öçürildi."
+ ],
+ "138": [
+  "%1-de bölmek amallary üçin birikdirmeleri arassala",
+  "%1 dä bölimläş amalları üçün ulanışlanı tazalaş"
+ ],
+ "139": [
+  "%1-de bölmek amallary üçin birikdirmeler arassalanýar…",
+  "%1 dä bölimläş amalları üçün ulanışla tazalanış…"
+ ],
+ "140": [
+  "%1 üçin ähli birikdirmeler arassalandy",
+  "%1 üçün bütün ulanışla tazalandı"
+ ],
+ "141": [
+  "Ähli wagtlaýyn birikdirmeler arassalanýar…",
+  "Bütün vaqtinçalıq ulanışla tazalanış…"
+ ],
+ "142": [
+  "Ähli wagtlaýyn birikdirmeler arassalandy.",
+  "Bütün vaqtinçalıq ulanışla tazalandı."
+ ],
+ "143": [
+  "Buýrugy işledip bolmady.",
+  "Buyruqnı işlätip bolmadı."
+ ],
+ "144": [
+  "Buýruklar kesgitlenmedik üýtgeýänleri ulanýar. Ýetmeýän üýtgeýänler: %1.",
+  "Buyruqla belgilänmägän özgäruvçilanı işlätädir. Yetişmäydigän özgäruvçila: %1."
+ ],
+ "145": [
+  "Sazlamak şowsuz boldy",
+  "Sazlaş amalgä aşmadı"
+ ],
+ "146": [
+  "Gurnamak şowsuz boldy",
+  "Ornatış amalgä aşmadı"
+ ],
+ "147": [
+  "%1 sazlamak üstünlikli tamamlanmady.",
+  "%1 sazlaş muvaffaqiyatlı tugamadı."
+ ],
+ "148": [
+  "%1 gurnamak üstünlikli tamamlanmady.",
+  "%1 ornatış muvaffaqiyatlı tugamadı."
+ ],
+ "149": [
+  "Sazlama tamamlandy",
+  "Sazlaş tugadı"
+ ],
+ "150": [
+  "Gurnama tamamlandy",
+  "Ornatış tugadı"
+ ],
+ "151": [
+  "%1 sazlamak tamamlandy.",
+  "%1 sazlaş tugadı."
+ ],
+ "152": [
+  "%1 gurnamak tamamlandy.",
+  "%1 ornatış tugadı."
+ ],
+ "153": [
+  "Klawiatura modeli %1 edilip bellendi.",
+  "Klaviatura modeli %1 qılıp belgilandi."
+ ],
+ "154": [
+  "Klawiatura ýerleşişi %1/%2 edilip bellendi.",
+  "Klaviatura tartibi %1/%2 qılıp belgilandi."
+ ],
+ "155": [
+  "Sagat guşagyny %1 edip belle.",
+  "Saat mintaqasını %1 qılıp belgiläş."
+ ],
+ "156": [
+  "Ulgamyň dili %1 edilip bellener.",
+  "Dizim tili %1 qılıp belgilänädir."
+ ],
+ "157": [
+  "Sanlaryň we senäniň sebit sazlamasy %1 edilip bellener.",
+  "San va sana mintaqa sazlaması %1 qılıp belgilänädir."
+ ],
+ "158": [
+  "Tor arkaly gurnama. (Öçürildi: nädogry sazlama)",
+  "Tarmaq orqalı ornatış. (Öçürildi: sazlama xata)"
+ ],
+ "159": [
+  "Tor arkaly gurnama. (Öçürildi: nädogry topar maglumatlary alyndy)",
+  "Tarmaq orqalı ornatış. (Öçürildi: guruh maʼlumatları xata gäldi)"
+ ],
+ "160": [
+  "Tor arkaly gurnama. (Öçürildi: içki ýalňyşlyk)",
+  "Tarmaq orqalı ornatış. (Öçürildi: içki xata)"
+ ],
+ "161": [
+  "Tor arkaly gurnama. (Öçürildi: bukja sanawlaryny alyp bolmady, tor birikmäňizi barlaň)",
+  "Tarmaq orqalı ornatış. (Öçürildi: paket ruyxatlarını alıp bolmadı, tarmaq ulanışıngıznı tekşiring)"
+ ],
+ "162": [
+  "Tor arkaly gurnama. (Öçürildi: bukja sanawy ýok)",
+  "Tarmaq orqalı ornatış. (Öçürildi: paket ruyxatı yoq)"
+ ],
+ "163": [
+  "Bukja saýlawy",
+  "Paket saylaş"
+ ],
+ "164": [
+  "Bukja saýlawy",
+  "Paket saylaş"
+ ],
+ "165": [
+  "Sanawdan bir önüm saýlaň. Saýlanan önüm gurnalar.",
+  "Ruyxatdan bir mahsulat saylang. Saylanğan mahsulat ornatıladır."
+ ],
+ "166": [
+  "Bukjalar",
+  "Paketla"
+ ],
+ "167": [
+  "Gurnama opsiýasy: <strong>%1</strong>",
+  "Ornatış variantı: <strong>%1</strong>"
+ ],
+ "168": [
+  "Hiç biri",
+  "Heç biri"
+ ],
+ "169": [
+  "Gysgaça mazmun",
+  "Qısqaça"
+ ],
+ "170": [
+  "Bu, sazlamagy başlansaňyz näme boljakdygynyň gysgaça synydyr.",
+  "Bu sazlaşnı başlasangız nimä bolajağını qısqaça körinişi."
+ ],
+ "171": [
+  "Bu, gurnamagy başlansaňyz näme boljakdygynyň gysgaça synydyr.",
+  "Bu ornatışnı başlasangız nimä bolajağını qısqaça körinişi."
+ ],
+ "172": [
+  "Ulanyjy adyňyz örän uzyn.",
+  "Faydalanuvçı atıngız juda uzun."
+ ],
+ "173": [
+  "Ulanyjy adyňyz kiçi harp ýa-da aşaky çyzyk bilen başlamaly.",
+  "Faydalanuvçı atıngız kiçik harf yaki pastqı çiziq bilän başlanışı gäräk."
+ ],
+ "174": [
+  "Diňe kiçi harplar, sanlar, aşaky çyzyk we defis rugsat berilýär.",
+  "Tek kiçik harfla, raqamla, pastqı çiziq va defis mumkin."
+ ],
+ "175": [
+  "'%1' ulanyjy ady hökmünde rugsat berilmeýär.",
+  "'%1' faydalanuvçı atı sifatıda mumkin emas."
+ ],
+ "176": [
+  "Kompýuteriňiziň ady örän gysga.",
+  "Kompyuter atıngız juda qısqa."
+ ],
+ "177": [
+  "Kompýuteriňiziň ady örän uzyn.",
+  "Kompyuter atıngız juda uzun."
+ ],
+ "178": [
+  "'%1' kompýuter ady hökmünde rugsat berilmeýär.",
+  "'%1' kompyuter atı sifatıda mumkin emas."
+ ],
+ "179": [
+  "Diňe harplar, sanlar, aşaky çyzyk we defis rugsat berilýär.",
+  "Tek harfla, raqamla, pastqı çiziq va defis mumkin."
+ ],
+ "180": [
+  "Açar sözleriňiz gabat gelmeýär!",
+  "Parollarıngız mos gälmäydir!"
+ ],
+ "181": [
+  "Bolýar!",
+  "Yaxşı!"
+ ],
+ "182": [
+  "Bu kompýuter %1 sazlamak üçin iň az talaplary kanagatlandyrmaýar.<br/>Sazlama dowam edip bilmez.",
+  "Bu kompyuter %1 sazlaş üçün äng kam talablarğa javab bermäydir.<br/>Sazlaş davam etä almaydır."
+ ],
+ "183": [
+  "Bu kompýuter %1 gurnamak üçin iň az talaplary kanagatlandyrmaýar.<br/>Gurnama dowam edip bilmez.",
+  "Bu kompyuter %1 ornatış üçün äng kam talablarğa javab bermäydir.<br/>Ornatış davam etä almaydır."
+ ],
+ "184": [
+  "Bu kompýuter %1 sazlamak üçin maslahat berilýän käbir talaplary kanagatlandyrmaýar.<br/>Sazlama dowam edip biler, emma käbir aýratynlyklar öçürilip bilner.",
+  "Bu kompyuter %1 sazlaş üçün tavsiya etilgän baʼzi talablarğa javab bermäydir.<br/>Sazlaş davam etişi mumkin, lekin baʼzi imkaniyatla öçürilişi mumkin."
+ ],
+ "185": [
+  "Bu kompýuter %1 gurnamak üçin maslahat berilýän käbir talaplary kanagatlandyrmaýar.<br/>Gurnama dowam edip biler, emma käbir aýratynlyklar öçürilip bilner.",
+  "Bu kompyuter %1 ornatış üçün tavsiya etilgän baʼzi talablarğa javab bermäydir.<br/>Ornatış davam etişi mumkin, lekin baʼzi imkaniyatla öçürilişi mumkin."
+ ],
+ "186": [
+  "Bu programma size birnäçe sorag berer we kompýuteriňizde %2 sazlar.",
+  "Bu dastur sizgä bir neçä savol beradır va kompyuteringizdä %2 sazlaydır."
+ ],
+ "187": [
+  "<h1>%1 üçin Calamares sazlaýjy programmasyna hoş geldiňiz</h1>",
+  "<h1>%1 üçün Calamares sazlaş dasturıgä xoş gäldingiz</h1>"
+ ],
+ "188": [
+  "<h1>%1 sazlamasyna hoş geldiňiz</h1>",
+  "<h1>%1 sazlaşıgä xoş gäldingiz</h1>"
+ ],
+ "189": [
+  "<h1>%1 üçin Calamares gurnaýjysyna hoş geldiňiz</h1>",
+  "<h1>%1 üçün Calamares ornatıvçısıgä xoş gäldingiz</h1>"
+ ],
+ "190": [
+  "<h1>%1 gurnaýjysyna hoş geldiňiz</h1>",
+  "<h1>%1 ornatıvçısıgä xoş gäldingiz</h1>"
+ ],
+ "191": [
+  "Kontekst prosesleriniň işi ýerine ýetirilýär…",
+  "Kontekst jarayonları işi bajarılış…"
+ ],
+ "192": [
+  "Bölüm döret",
+  "Bölim yaratış"
+ ],
+ "193": [
+  "Ö&lçegi:",
+  "Öl&çämi:"
+ ],
+ "194": [
+  " MiB",
+  " MiB"
+ ],
+ "195": [
+  "Bölümiň &görnüşi:",
+  "Bölim &turi:"
+ ],
+ "196": [
+  "Es&asy",
+  "As&osiy"
+ ],
+ "197": [
+  "Gi&ňeldilen",
+  "Ken&gaytırılgan"
+ ],
+ "198": [
+  "Fa&ýl ulgamy:",
+  "Fa&yl dizimi:"
+ ],
+ "199": [
+  "LVM LV ady",
+  "LVM LV atı"
+ ],
+ "200": [
+  "&Birikdiriş nokady:",
+  "&Ulaş nuqtası:"
+ ],
+ "201": [
+  "Baýdaklar:",
+  "Bayraqla:"
+ ],
+ "202": [
+  "Faýl ulgamynyň belligi",
+  "Fayl dizimi belgisi"
+ ],
+ "203": [
+  "FU belligi:",
+  "FD belgisi:"
+ ],
+ "204": [
+  "Şi&frle",
+  "Şif&rläş"
+ ],
+ "205": [
+  "Logiki",
+  "Mantiqiy"
+ ],
+ "206": [
+  "Esasy",
+  "Asosiy"
+ ],
+ "207": [
+  "GPT",
+  "GPT"
+ ],
+ "208": [
+  "Birikdiriş nokady eýýäm ulanylýar. Başgasyny saýlaň.",
+  "Ulaş nuqtası band. Başqasını saylang."
+ ],
+ "209": [
+  "Birikdiriş nokady <tt>/</tt> bilen başlamaly.",
+  "Ulaş nuqtası <tt>/</tt> bilän başlanışı gäräk."
+ ],
+ "210": [
+  "%3 (%2) diskinde %4 ýazgylary bilen täze %1MiB bölüm döret",
+  "%3 (%2) dä %4 yazuvları bilän yangı %1MiB bölim yaratış"
+ ],
+ "211": [
+  "%3 (%2) diskinde täze %1MiB bölüm döret",
+  "%3 (%2) dä yangı %1MiB bölim yaratış"
+ ],
+ "212": [
+  "%4 (%3) diskinde %1 faýl ulgamy bilen täze %2MiB bölüm döret",
+  "%4 (%3) dä %1 fayl dizimi bilän yangı %2MiB bölim yaratış"
+ ],
+ "213": [
+  "<strong>%3</strong> (%2) diskinde <em>%4</em> ýazgylary bilen täze <strong>%1MiB</strong> bölüm döret",
+  "<strong>%3</strong> (%2) dä <em>%4</em> yazuvları bilän yangı <strong>%1MiB</strong> bölim yaratış"
+ ],
+ "214": [
+  "<strong>%3</strong> (%2) diskinde täze <strong>%1MiB</strong> bölüm döret",
+  "<strong>%3</strong> (%2) dä yangı <strong>%1MiB</strong> bölim yaratış"
+ ],
+ "215": [
+  "<strong>%4</strong> (%3) diskinde <strong>%1</strong> faýl ulgamy bilen täze <strong>%2MiB</strong> bölüm döret",
+  "<strong>%4</strong> (%3) dä <strong>%1</strong> fayl dizimi bilän yangı <strong>%2MiB</strong> bölim yaratış"
+ ],
+ "216": [
+  "%2 diskinde täze %1 bölüm döredilýär…",
+  "%2 dä yangı %1 bölim yaratılış…"
+ ],
+ "217": [
+  "Gurnaýjy '%1' diskinde bölüm döredip bilmedi.",
+  "Ornatıvçı '%1' diskidä bölim yaratıp bilmädi."
+ ],
+ "218": [
+  "Bölüm tablisasyny döret",
+  "Bölim jadvalını yaratış"
+ ],
+ "219": [
+  "Täze bölüm tablisasyny döretmek diskdäki ähli bar bolan maglumatlary öçürer.",
+  "Yangı bölim jadvalını yaratış diskdägi bütün maʼlumatlanı öçürädir."
+ ],
+ "220": [
+  "Haýsy görnüşli bölüm tablisasyny döretmek isleýärsiňiz?",
+  "Qanday bölim jadvalını yaratmaqçısız?"
+ ],
+ "221": [
+  "Esasy ýükleme ýazgysy (MBR)",
+  "Asosiy yükläş yazuvı (MBR)"
+ ],
+ "222": [
+  "GUID bölüm tablisasy (GPT)",
+  "GUID bölim jadvalı (GPT)"
+ ],
+ "223": [
+  "%2 diskinde täze %1 bölüm tablisasy döredilýär…",
+  "%2 dä yangı %1 bölim jadvalı yaratılış…"
+ ],
+ "224": [
+  "<strong>%2</strong> (%3) diskinde täze <strong>%1</strong> bölüm tablisasy döredilýär…",
+  "<strong>%2</strong> (%3) dä yangı <strong>%1</strong> bölim jadvalı yaratılış…"
+ ],
+ "225": [
+  "Gurnaýjy %1 diskinde bölüm tablisasyny döredip bilmedi.",
+  "Ornatıvçı %1 dä bölim jadvalını yaratıp bilmädi."
+ ],
+ "226": [
+  "%1 ulanyjysyny döret",
+  "%1 faydalanuvçısını yaratış"
+ ],
+ "227": [
+  "<strong>%1</strong> ulanyjysyny döret",
+  "<strong>%1</strong> faydalanuvçısını yaratış"
+ ],
+ "228": [
+  "%1 ulanyjysy döredilýär…",
+  "%1 faydalanuvçısı yaratılış…"
+ ],
+ "229": [
+  "Öý bukjasy saklanýar…",
+  "Uy papkası saqlanış…"
+ ],
+ "230": [
+  "%1 ulanyjysy sazlanýar",
+  "%1 faydalanuvçısı sazlanış"
+ ],
+ "231": [
+  "Faýl rugsatlary bellenýär…",
+  "Fayl ruxsatları belgilänış…"
+ ],
+ "232": [
+  "Tom toparyny döret",
+  "Hajm guruhını yaratış"
+ ],
+ "233": [
+  "%1 atly täze tom topary döredilýär…",
+  "%1 atlı yangı hajm guruhı yaratılış…"
+ ],
+ "234": [
+  "<strong>%1</strong> atly täze tom topary döredilýär…",
+  "<strong>%1</strong> atlı yangı hajm guruhı yaratılış…"
+ ],
+ "235": [
+  "Gurnaýjy '%1' atly tom toparyny döredip bilmedi.",
+  "Ornatıvçı '%1' atlı hajm guruhını yaratıp bilmädi."
+ ],
+ "236": [
+  "%1 atly tom topary öçürilýär…",
+  "%1 atlı hajm guruhı öçüriliş…"
+ ],
+ "237": [
+  "<strong>%1</strong> atly tom topary öçürilýär…",
+  "<strong>%1</strong> atlı hajm guruhı öçüriliş…"
+ ],
+ "238": [
+  "Gurnaýjy %1 atly tom toparyny öçürip bilmedi.",
+  "Ornatıvçı %1 atlı hajm guruhını öçürip bilmädi."
+ ],
+ "239": [
+  "%1 bölümi pozulýar…",
+  "%1 bölimi öçüriliş…"
+ ],
+ "240": [
+  "<strong>%1</strong> bölümi pozulýar…",
+  "<strong>%1</strong> bölimi öçüriliş…"
+ ],
+ "241": [
+  "Gurnaýjy %1 bölümini pozup bilmedi.",
+  "Ornatıvçı %1 bölimini öçürip bilmädi."
+ ],
+ "242": [
+  "<br><br>Bu bölüm tablisasynyň görnüşi diňe <strong>BIOS</strong> ýükleme gurşawyndan başlaýan köne ulgamlar üçin maslahat berilýär. Beýleki ýagdaýlaryň köpüsinde GPT maslahat berilýär.<br><br><strong>Duýduryş:</strong> MBR bölüm tablisasy MS-DOS döwrüniň könelen standartydyr.<br>Diňe 4 <em>esasy</em> bölüm döredip bolýar we olaryň biri köp <em>logiki</em> bölümi öz içine alyp bilýän <em>giňeldilen</em> bölüm bolup biler.",
+  "<br><br>Bu bölim jadvalı turi tek <strong>BIOS</strong> yükläş muhitidän başlanadığan äski dizimla üçün tavsiya etiladi. Başqa holatlanı köpidä GPT tavsiya etiladi.<br><br><strong>Ogohlantırış:</strong> MBR bölim jadvalı MS-DOS davrıdan qalğan eskirgän standart.<br>Tek 4 <em>asosiy</em> bölim yaratış mumkin, ulardan biri köp <em>mantiqiy</em> bölimlanı öz içigä alalaydığan <em>kengaytırılgan</em> bölim bolışı mumkin."
+ ],
+ "243": [
+  "<br><br>Bu <strong>EFI</strong> ýükleme gurşawyndan başlaýan häzirki zaman ulgamlary üçin maslahat berilýän bölüm tablisasynyň görnüşidir.",
+  "<br><br>Bu <strong>EFI</strong> yükläş muhitidän başlanadığan yangı dizimla üçün tavsiya etilgän bölim jadvalı turi."
+ ],
+ "244": [
+  "Bu <strong>loop</strong> enjamy.<br><br>Bu bölüm tablisasy bolmadyk, faýly blok enjamy hökmünde elýeterli edýän ýasama enjamdyr. Beýle sazlamada adatça diňe bir faýl ulgamy bolýar.",
+  "Bu <strong>loop</strong> qurılması.<br><br>Bu bölim jadvalı yoq, faylnı blok qurılması sifatıda işlätişgä imkan beradığan soxta qurılma. Bunday sazlamada odatda tek bitta fayl dizimi boladır."
+ ],
+ "245": [
+  "Bu gurnaýjy saýlanan saklaýyş enjamynda <strong>bölüm tablisasyny tapyp bilmeýär</strong>.<br><br>Enjamda ýa bölüm tablisasy ýok, ýa-da bölüm tablisasy zaýalanan ýa-da näbelli görnüşde.<br>Bu gurnaýjy siziň üçin täze bölüm tablisasyny awtomatik ýa-da el bilen bölmek sahypasy arkaly döredip biler.",
+  "Bu ornatıvçı saylanğan saqlaş qurılmasıda <strong>bölim jadvalını tapa almaydır</strong>.<br><br>Qurılmada yaki bölim jadvalı yoq, yaki bölim jadvalı buzılğan yaki nomaʼlum turda.<br>Bu ornatıvçı sizgä yangı bölim jadvalını avtomatik yaki qolda bölimläş sahifası orqalı yaratıp beradır."
+ ],
+ "246": [
+  "Bu enjamda <strong>%1</strong> bölüm tablisasy bar.",
+  "Bu qurılmada <strong>%1</strong> bölim jadvalı bar."
+ ],
+ "247": [
+  "Saýlanan saklaýyş enjamyndaky <strong>bölüm tablisasynyň</strong> görnüşi.<br><br>Bölüm tablisasynyň görnüşini üýtgetmegiň ýeke-täk ýoly ony pozup, täzeden döretmekdir, bu bolsa saklaýyş enjamyndaky ähli maglumatlary ýok edýär.<br>Bu gurnaýjy, siz başgaça saýlamasaňyz, häzirki bölüm tablisasyny saklar.<br>Ikirjiňlenseňiz, häzirki ulgamlarda GPT makul görülýär.",
+  "Saylanğan saqlaş qurılmasıdagı <strong>bölim jadvalı</strong> turi.<br><br>Bölim jadvalı turini özgärtişni yagona yolı uni öçürip, qaytadan yaratış, bu esä saqlaş qurılmasıdagı bütün maʼlumatlanı yoq qıladır.<br>Bu ornatıvçı, siz başqaça saylamasangız, joriy bölim jadvalını saqlaydır.<br>Ikkilansangız, yangı dizimlarda GPT afzal."
+ ],
+ "248": [
+  "%1 - %2 (%3)",
+  "%1 - %2 (%3)"
+ ],
+ "249": [
+  "%1 - (%2)",
+  "%1 - (%2)"
+ ],
+ "250": [
+  "Dracut üçin LUKS sazlamasy %1 faýlyna ýazylýar…",
+  "Dracut üçün LUKS sazlaması %1 gä yazılış…"
+ ],
+ "251": [
+  "Dracut üçin LUKS sazlamasy ýazylmaýar: \"/\" bölümi şifrlenmedik",
+  "Dracut üçün LUKS sazlaması yazılmaydır: \"/\" bölimi şifrlänmägän"
+ ],
+ "252": [
+  "%1 açyp bolmady",
+  "%1 açıp bolmadı"
+ ],
+ "253": [
+  "Synag C++ işi ýerine ýetirilýär…",
+  "Sınav C++ işi bajarılış…"
+ ],
+ "254": [
+  "Bar bolan bölümi üýtget",
+  "Bar bölimni tahrirläş"
+ ],
+ "255": [
+  "Maz&mun:",
+  "Maz&mun:"
+ ],
+ "256": [
+  "&Sakla",
+  "&Saqlaş"
+ ],
+ "257": [
+  "Formatla",
+  "Formatläş"
+ ],
+ "258": [
+  "Duýduryş: bölümi formatlamak ondaky ähli maglumatlary öçürer.",
+  "Ogohlantırış: bölimni formatläş undagı bütün maʼlumatlanı öçürädir."
+ ],
+ "259": [
+  "&Birikdiriş nokady:",
+  "&Ulaş nuqtası:"
+ ],
+ "260": [
+  "Ö&lçegi:",
+  "Öl&çämi:"
+ ],
+ "261": [
+  " MiB",
+  " MiB"
+ ],
+ "262": [
+  "Fa&ýl ulgamy:",
+  "Fa&yl dizimi:"
+ ],
+ "263": [
+  "Baýdaklar:",
+  "Bayraqla:"
+ ],
+ "264": [
+  "Faýl ulgamynyň belligi",
+  "Fayl dizimi belgisi"
+ ],
+ "265": [
+  "FU belligi:",
+  "FD belgisi:"
+ ],
+ "266": [
+  "Bar bolan bölümiň parol sözlemi",
+  "Bar bölimni parol jumlası"
+ ],
+ "267": [
+  "%1 bölümini berlen parol sözlemi bilen açyp bolmady.<br/><br/>Bölümi täzeden üýtgedip, dogry parol sözlemini beriň ýa-da ony pozup, täze şifrlenen bölüm dörediň.",
+  "%1 bölimini berilgän parol jumlası bilän açıp bolmadı.<br/><br/>Bölimni qayta tahrirläp, toğrı parol jumlasını bering yaki uni öçürip, yangı şifrlängän bölim yarating."
+ ],
+ "268": [
+  "Ulgamy şi&frle",
+  "Dizimnı şif&rläş"
+ ],
+ "269": [
+  "Ulgamyňyz tutuş ulgamy şifrlemek üçin şifrlemäni ýeterlik goldamaýan ýaly. Şifrlemäni açyp bilersiňiz, emma öndürijilik peselip biler.",
+  "Dizimingiz bütün dizimnı şifrläş üçün şifrläşni yetärli qollamaydığan kibi. Şifrläşni yaqıp bilasız, lekin tezlik pasayışı mumkin."
+ ],
+ "270": [
+  "Parol sözlemi",
+  "Parol jumlası"
+ ],
+ "271": [
+  "Parol sözlemini tassykla",
+  "Parol jumlasını tasdiqlaş"
+ ],
+ "272": [
+  "Iki meýdança hem şol bir parol sözlemini giriziň.",
+  "Ikki maydanğa häm bir xil parol jumlasını giriting."
+ ],
+ "273": [
+  "Açar söz azyndan %1 nyşan bolmaly.",
+  "Parol äng kamı %1 belgi bolışı gäräk."
+ ],
+ "274": [
+  "Jikme-jiklikler:",
+  "Tafsilatla:"
+ ],
+ "275": [
+  "Gurnama žurnalyny internete ýerleşdirmek isleýärsiňizmi?",
+  "Ornatış jurnalını internetgä qoymaqçımısız?"
+ ],
+ "276": [
+  "Gurallar ýetmeýär",
+  "Asbabla yetişmäydir"
+ ],
+ "277": [
+  "Ulgamda <i>%1</i> guraly gurnalmadyk.",
+  "Dizimda <i>%1</i> asbabı ornatılmağan."
+ ],
+ "278": [
+  "fsarchiver sazlamasy nädogry",
+  "fsarchiver sazlaması xata"
+ ],
+ "279": [
+  "<i>%1</i> çeşme arhiwi ýok.",
+  "<i>%1</i> manba arxivi yoq."
+ ],
+ "280": [
+  "<i>%1</i> üçin barmaly ýer tapylmady.",
+  "<i>%1</i> üçün manzil tapılmadı."
+ ],
+ "281": [
+  "Bölüm maglumatyny belle",
+  "Bölim maʼlumatını belgiläş"
+ ],
+ "282": [
+  "%1-i <em>%3</em> aýratynlyklary bilen <strong>täze</strong> %2 ulgam bölümine gurna",
+  "%1 nı <em>%3</em> xususiyatları bilän <strong>yangı</strong> %2 dizim bölimigä ornatış"
+ ],
+ "283": [
+  "%1-i <strong>täze</strong> %2 ulgam bölümine gurna",
+  "%1 nı <strong>yangı</strong> %2 dizim bölimigä ornatış"
+ ],
+ "284": [
+  "<strong>%1</strong> birikdiriş nokady we <em>%3</em> aýratynlyklary bilen <strong>täze</strong> %2 bölümini sazla",
+  "<strong>%1</strong> ulaş nuqtası va <em>%3</em> xususiyatları bilän <strong>yangı</strong> %2 bölimini sazlaş"
+ ],
+ "285": [
+  "<strong>%1</strong>%3 birikdiriş nokady bilen <strong>täze</strong> %2 bölümini sazla",
+  "<strong>%1</strong>%3 ulaş nuqtası bilän <strong>yangı</strong> %2 bölimini sazlaş"
+ ],
+ "286": [
+  "%2-i <em>%4</em> aýratynlyklary bilen <strong>%1</strong> %3 ulgam bölümine gurna",
+  "%2 nı <em>%4</em> xususiyatları bilän <strong>%1</strong> %3 dizim bölimigä ornatış"
+ ],
+ "287": [
+  "%2-i <strong>%1</strong> %3 ulgam bölümine gurna",
+  "%2 nı <strong>%1</strong> %3 dizim bölimigä ornatış"
+ ],
+ "288": [
+  "<strong>%1</strong> %3 bölümini <strong>%2</strong> birikdiriş nokady we <em>%4</em> aýratynlyklary bilen sazla",
+  "<strong>%1</strong> %3 bölimini <strong>%2</strong> ulaş nuqtası va <em>%4</em> xususiyatları bilän sazlaş"
+ ],
+ "289": [
+  "<strong>%1</strong> %3 bölümini <strong>%2</strong>%4 birikdiriş nokady bilen sazla…",
+  "<strong>%1</strong> %3 bölimini <strong>%2</strong>%4 ulaş nuqtası bilän sazlaş…"
+ ],
+ "290": [
+  "Ýükleýji <strong>%1</strong> diskine gurnalýar…",
+  "Yüklävçi <strong>%1</strong> gä ornatılış…"
+ ],
+ "291": [
+  "Birikdiriş nokatlary sazlanýar…",
+  "Ulaş nuqtaları sazlanış…"
+ ],
+ "292": [
+  "&Häzir täzeden başla",
+  "&Hazır qayta başlaş"
+ ],
+ "293": [
+  "<h1>Hemmesi taýýar.</h1><br/>%1 kompýuteriňizde sazlandy.<br/>Indi täze ulgamyňyzy ulanyp başlap bilersiňiz.",
+  "<h1>Hämmäsi tayyar.</h1><br/>%1 kompyuteringizdä sazlandı.<br/>Endi yangı dizimingiznı işlätip başlasangız bolädir."
+ ],
+ "294": [
+  "<html><head/><body><p>Bu bellik goýlan bolsa, <span style=\"font-style:italic;\">Taýýar</span> düwmesine basanyňyzda ýa-da sazlaýjy programmany ýapanyňyzda ulgamyňyz derrew täzeden başlar.</p></body></html>",
+  "<html><head/><body><p>Bu belgi qoyılsa, <span style=\"font-style:italic;\">Tayyar</span> tugmasını basğanıngızda yaki sazlaş dasturını yapğanıngızda dizimingiz därhal qayta başlanadır.</p></body></html>"
+ ],
+ "295": [
+  "<h1>Hemmesi taýýar.</h1><br/>%1 kompýuteriňize gurnaldy.<br/>Indi täze ulgamyňyza täzeden başlap bilersiňiz ýa-da %2 Live gurşawyny ulanmagy dowam edip bilersiňiz.",
+  "<h1>Hämmäsi tayyar.</h1><br/>%1 kompyuteringizgä ornatıldı.<br/>Endi yangı dizimingizgä qayta başlasangız yaki %2 Live muhitini işlätişni davam ettirsängiz bolädir."
+ ],
+ "296": [
+  "<html><head/><body><p>Bu bellik goýlan bolsa, <span style=\"font-style:italic;\">Taýýar</span> düwmesine basanyňyzda ýa-da gurnaýjyny ýapanyňyzda ulgamyňyz derrew täzeden başlar.</p></body></html>",
+  "<html><head/><body><p>Bu belgi qoyılsa, <span style=\"font-style:italic;\">Tayyar</span> tugmasını basğanıngızda yaki ornatıvçını yapğanıngızda dizimingiz därhal qayta başlanadır.</p></body></html>"
+ ],
+ "297": [
+  "<h1>Sazlamak şowsuz boldy</h1><br/>%1 kompýuteriňizde sazlanmady.<br/>Ýalňyşlyk habary: %2.",
+  "<h1>Sazlaş amalgä aşmadı</h1><br/>%1 kompyuteringizdä sazlanmadı.<br/>Xata xabarı: %2."
+ ],
+ "298": [
+  "<h1>Gurnamak şowsuz boldy</h1><br/>%1 kompýuteriňize gurnalmady.<br/>Ýalňyşlyk habary: %2.",
+  "<h1>Ornatış amalgä aşmadı</h1><br/>%1 kompyuteringizgä ornatılmadı.<br/>Xata xabarı: %2."
+ ],
+ "299": [
+  "Tamamla",
+  "Tugatış"
+ ],
+ "300": [
+  "Tamamla",
+  "Tugatış"
+ ],
+ "301": [
+  "%4 diskindäki %1 bölümini formatla (faýl ulgamy: %2, ölçegi: %3 MiB)",
+  "%4 dägi %1 bölimini formatläş (fayl dizimi: %2, ölçämi: %3 MiB)"
+ ],
+ "302": [
+  "<strong>%3MiB</strong> <strong>%1</strong> bölümini <strong>%2</strong> faýl ulgamy bilen formatla",
+  "<strong>%3MiB</strong> <strong>%1</strong> bölimini <strong>%2</strong> fayl dizimi bilän formatläş"
+ ],
+ "303": [
+  "%1 (%2)",
+  "%1 (%2)"
+ ],
+ "304": [
+  "%1 bölümi %2 faýl ulgamy bilen formatlanýar…",
+  "%1 bölimi %2 fayl dizimi bilän formatlänış…"
+ ],
+ "305": [
+  "Gurnaýjy '%2' diskindäki %1 bölümini formatlap bilmedi.",
+  "Ornatıvçı '%2' diskidägi %1 bölimini formatlap bilmädi."
+ ],
+ "306": [
+  "Ulgamda azyndan %1 GiB boş disk ýeriniň bardygyna göz ýetiriň.",
+  "Dizimda äng kamı %1 GiB boş disk jayı barlığını tekşiring."
+ ],
+ "307": [
+  "Elýeterli disk ýeri ulgama birikdirilen ähli gaty diskler we SSD-lerdir.",
+  "Mavjud disk jayı dizimgä ulanğan bütün qattıq diskla va SSD-la."
+ ],
+ "308": [
+  "Disk ýeri ýeterlik däl. Azyndan %1 GiB gerek.",
+  "Disk jayı yetärli emas. Äng kamı %1 GiB gäräk."
+ ],
+ "309": [
+  "azyndan %1 GiB operatiw ýady bar",
+  "äng kamı %1 GiB operativ xatırası bar"
+ ],
+ "310": [
+  "Ulgamda operatiw ýat ýeterlik däl. Azyndan %1 GiB gerek.",
+  "Dizimda operativ xatıra yetärli emas. Äng kamı %1 GiB gäräk."
+ ],
+ "311": [
+  "tok çeşmesine birikdirilen",
+  "quvvat manbasıgä ulanğan"
+ ],
+ "312": [
+  "Ulgam tok çeşmesine birikdirilmedik.",
+  "Dizim quvvat manbasıgä ulanmağan."
+ ],
+ "313": [
+  "internete birikdirilen",
+  "internetgä ulanğan"
+ ],
+ "314": [
+  "Ulgam internete birikdirilmedik.",
+  "Dizim internetgä ulanmağan."
+ ],
+ "315": [
+  "gurnaýjyny administrator (root) hökmünde işledýär",
+  "ornatıvçını administrator (root) sifatıda işlätädir"
+ ],
+ "316": [
+  "Sazlaýjy programma administrator hukuklary bilen işlemeýär.",
+  "Sazlaş dasturı administrator huquqları bilän işlämäydir."
+ ],
+ "317": [
+  "Gurnaýjy administrator hukuklary bilen işlemeýär.",
+  "Ornatıvçı administrator huquqları bilän işlämäydir."
+ ],
+ "318": [
+  "tutuş gurnaýjyny görkezmäge ýeterlik uly ekrany bar",
+  "bütün ornatıvçını görsätişgä yetärli katta ekranı bar"
+ ],
+ "319": [
+  "Ekran sazlaýjy programmany görkezmek üçin örän kiçi.",
+  "Ekran sazlaş dasturını görsätiş üçün juda kiçik."
+ ],
+ "320": [
+  "Ekran gurnaýjyny görkezmek üçin örän kiçi.",
+  "Ekran ornatıvçını görsätiş üçün juda kiçik."
+ ],
+ "321": [
+  "hemişe ýalan",
+  "har dayım yalğan"
+ ],
+ "322": [
+  "Kompýuter ýok diýýär.",
+  "Kompyuter yoq deydir."
+ ],
+ "323": [
+  "hemişe ýalan (haýal)",
+  "har dayım yalğan (sekin)"
+ ],
+ "324": [
+  "Kompýuter ýok diýýär (haýal).",
+  "Kompyuter yoq deydir (sekin)."
+ ],
+ "325": [
+  "hemişe dogry",
+  "har dayım rost"
+ ],
+ "326": [
+  "Kompýuter hawa diýýär.",
+  "Kompyuter ha deydir."
+ ],
+ "327": [
+  "hemişe dogry (haýal)",
+  "har dayım rost (sekin)"
+ ],
+ "328": [
+  "Kompýuter hawa diýýär (haýal).",
+  "Kompyuter ha deydir (sekin)."
+ ],
+ "329": [
+  "üç gezek barlandy.",
+  "üç marta tekşirildi."
+ ],
+ "330": [
+  "Snark üç gezek barlanmady.",
+  "Snark üç marta tekşirilmädi."
+ ],
+ "331": [
+  "Kompýuteriňiz barada maglumat ýygnalýar…",
+  "Kompyuteringiz haqıda maʼlumat yığılış…"
+ ],
+ "332": [
+  "OEM topar identifikatory",
+  "OEM guruh identifikatorı"
+ ],
+ "333": [
+  "<code>%1</code> bukjalaryny döredip bolmady.",
+  "<code>%1</code> papkalarını yaratıp bolmadı."
+ ],
+ "334": [
+  "<code>%1</code> faýlyny açyp bolmady.",
+  "<code>%1</code> faylını açıp bolmadı."
+ ],
+ "335": [
+  "<code>%1</code> faýlyna ýazyp bolmady.",
+  "<code>%1</code> faylıgä yazıp bolmadı."
+ ],
+ "336": [
+  "mkinitcpio bilen initramfs döredilýär…",
+  "mkinitcpio bilän initramfs yaratılış…"
+ ],
+ "337": [
+  "Initramfs döredilýär…",
+  "Initramfs yaratılış…"
+ ],
+ "338": [
+  "Konsole gurnalmadyk.",
+  "Konsole ornatılmağan."
+ ],
+ "339": [
+  "KDE Konsole gurnaň we gaýtadan synanyşyň!",
+  "KDE Konsole ornatıp, qayta urınıp göring!"
+ ],
+ "340": [
+  "Skript ýerine ýetirilýär: &nbsp;<code>%1</code>",
+  "Skript bajarılış: &nbsp;<code>%1</code>"
+ ],
+ "341": [
+  "Skript",
+  "Skript"
+ ],
+ "342": [
+  "Klawiatura",
+  "Klaviatura"
+ ],
+ "343": [
+  "Klawiatura",
+  "Klaviatura"
+ ],
+ "344": [
+  "Ulgamyň sebit sazlamasy",
+  "Dizim mintaqa sazlaması"
+ ],
+ "345": [
+  "Ulgamyň sebit sazlamasy buýruk setiriniň käbir elementleriniň diline we nyşanlar toplumyna täsir edýär.<br/>Häzirki sazlama: <strong>%1</strong>.",
+  "Dizim mintaqa sazlaması buyruq qatorını baʼzi elementläri tiligä va belgi toplamıgä taʼsir etädir.<br/>Joriy sazlama: <strong>%1</strong>."
+ ],
+ "346": [
+  "&Ýatyr",
+  "&Bekar qılış"
+ ],
+ "347": [
+  "&Bolýar",
+  "&Yaxşı"
+ ],
+ "348": [
+  "Şifrlenen swap sazlanýar.",
+  "Şifrlängän swap sazlanış."
+ ],
+ "349": [
+  "Maksat ulgam ýok.",
+  "Maqsad dizimi yoq."
+ ],
+ "350": [
+  "rootMountPoint bellenmedik.",
+  "rootMountPoint belgilänmägän."
+ ],
+ "351": [
+  "configFilePath bellenmedik.",
+  "configFilePath belgilänmägän."
+ ],
+ "352": [
+  "<h1>Ygtyýarnama ylalaşygy</h1>",
+  "<h1>Litsenziya kelişuvı</h1>"
+ ],
+ "353": [
+  "Ýokardaky şertleri kabul edýärin.",
+  "Yuqarıdagı şartlanı qabıl etämän."
+ ],
+ "354": [
+  "Ahyrky ulanyjy ygtyýarnama ylalaşyklaryny (EULA) gözden geçiriň.",
+  "Songgı faydalanuvçı litsenziya kelişuvlarını (EULA) körip çıqıng."
+ ],
+ "355": [
+  "Bu sazlama ygtyýarnama şertlerine bagly hususy programma üpjünçiligini gurnar.",
+  "Bu sazlaş litsenziya şartlarıgä bağlı xususiy dasturnı ornatadır."
+ ],
+ "356": [
+  "Şertler bilen ylalaşmasaňyz, sazlama dowam edip bilmez.",
+  "Şartlarğa rozı bolmasangız, sazlaş davam etä almaydır."
+ ],
+ "357": [
+  "Bu sazlama goşmaça aýratynlyklar bermek we ulanyş tejribesini gowulandyrmak üçin ygtyýarnama şertlerine bagly hususy programma üpjünçiligini gurnap biler.",
+  "Bu sazlaş qoşımça imkaniyatla beriş va faydalanışnı yaxşılaş üçün litsenziya şartlarıgä bağlı xususiy dasturnı ornatışı mumkin."
+ ],
+ "358": [
+  "Şertler bilen ylalaşmasaňyz, hususy programma gurnalmaz we onuň ýerine açyk çeşmeli alternatiwalar ulanylar.",
+  "Şartlarğa rozı bolmasangız, xususiy dastur ornatılmaydır va unıng ornıgä açıq manbalı muqobilla işlätilädir."
+ ],
+ "359": [
+  "Ygtyýarnama",
+  "Litsenziya"
+ ],
+ "360": [
+  "URL: %1",
+  "URL: %1"
+ ],
+ "361": [
+  "<strong>%1 draýweri</strong><br/>%2 tarapyndan",
+  "<strong>%1 drayveri</strong><br/>%2 tamanıdan"
+ ],
+ "362": [
+  "<strong>%1 grafika draýweri</strong><br/><font color=\"Grey\">%2 tarapyndan</font>",
+  "<strong>%1 grafika drayveri</strong><br/><font color=\"Grey\">%2 tamanıdan</font>"
+ ],
+ "363": [
+  "<strong>%1 brauzer goşmaçasy</strong><br/><font color=\"Grey\">%2 tarapyndan</font>",
+  "<strong>%1 brauzer qoşımçası</strong><br/><font color=\"Grey\">%2 tamanıdan</font>"
+ ],
+ "364": [
+  "<strong>%1 kodek</strong><br/><font color=\"Grey\">%2 tarapyndan</font>",
+  "<strong>%1 kodek</strong><br/><font color=\"Grey\">%2 tamanıdan</font>"
+ ],
+ "365": [
+  "<strong>%1 bukja</strong><br/><font color=\"Grey\">%2 tarapyndan</font>",
+  "<strong>%1 paket</strong><br/><font color=\"Grey\">%2 tamanıdan</font>"
+ ],
+ "366": [
+  "<strong>%1</strong><br/><font color=\"Grey\">%2 tarapyndan</font>",
+  "<strong>%1</strong><br/><font color=\"Grey\">%2 tamanıdan</font>"
+ ],
+ "367": [
+  "Faýl: %1",
+  "Fayl: %1"
+ ],
+ "368": [
+  "Ygtyýarnama tekstini gizle",
+  "Litsenziya matnını yaşırış"
+ ],
+ "369": [
+  "Ygtyýarnama tekstini görkez",
+  "Litsenziya matnını görsätiş"
+ ],
+ "370": [
+  "Ygtyýarnama ylalaşygyny brauzerde aç",
+  "Litsenziya kelişuvını brauzerdä açış"
+ ],
+ "371": [
+  "Sebit:",
+  "Mintaqa:"
+ ],
+ "372": [
+  "Zona:",
+  "Zona:"
+ ],
+ "373": [
+  "&Üýtget…",
+  "&Özgärtiş…"
+ ],
+ "374": [
+  "Ýerleşiş",
+  "Jaylaşuv"
+ ],
+ "375": [
+  "Çyk",
+  "Çıqış"
+ ],
+ "376": [
+  "Ýerleşiş",
+  "Jaylaşuv"
+ ],
+ "377": [
+  "LUKS açar faýly sazlanýar.",
+  "LUKS kalit faylı sazlanış."
+ ],
+ "378": [
+  "Hiç hili bölüm kesgitlenmedik.",
+  "Heç qanday bölim belgilänmägän."
+ ],
+ "379": [
+  "Şifrlenen kök faýl ulgamyny sazlamak ýalňyşlygy",
+  "Şifrlängän ildiz fayl dizimini sazlaş xatası"
+ ],
+ "380": [
+  "%1 kök bölümi LUKS, emma parol sözlemi bellenmedik.",
+  "%1 ildiz bölimi LUKS, lekin parol jumlası belgilänmägän."
+ ],
+ "381": [
+  "%1 kök bölümi üçin LUKS açar faýlyny döredip bolmady.",
+  "%1 ildiz bölimi üçün LUKS kalit faylını yaratıp bolmadı."
+ ],
+ "382": [
+  "machine-id döret.",
+  "machine-id yaratış."
+ ],
+ "383": [
+  "Sazlama ýalňyşlygy",
+  "Sazlama xatası"
+ ],
+ "384": [
+  "MachineId üçin kök birikdiriş nokady bellenmedik.",
+  "MachineId üçün ildiz ulaş nuqtası belgilänmägän."
+ ],
+ "385": [
+  "Faýl tapylmady",
+  "Fayl tapılmadı"
+ ],
+ "386": [
+  "<pre>%1</pre> ýoly doly ýol bolmaly.",
+  "<pre>%1</pre> yolı toliq yol bolışı gäräk."
+ ],
+ "387": [
+  "Täze tötänleýin <pre>%1</pre> faýlyny döredip bolmady.",
+  "Yangı tasodifiy <pre>%1</pre> faylını yaratıp bolmadı."
+ ],
+ "388": [
+  "Sagat guşagy: %1",
+  "Saat mintaqası: %1"
+ ],
+ "389": [
+  "Gurnaýjy size sebit we sagat guşagy sazlamalaryny teklip edip biler ýaly, kartada makul görýän ýeriňizi saýlaň.\n            Teklip edilen sazlamalary aşakda takyklap bilersiňiz. Kartany süýşürmek üçin çekiň,\n            ulaltmak/kiçeltmek üçin +/- düwmelerini ýa-da syçanyň tigirini ulanyň.",
+  "Ornatıvçı sizgä mintaqa va saat mintaqası sazlamalarını taklif etä bilişi üçün xaritada özingizgä mos jaynı saylang.\n            Taklif etilgän sazlamalanı pastda aniqlaştırıp bilasız. Xaritanı süriş üçün tortıng,\n            kattalaştırış yaki kiçiraytış üçün +/- tugmalarını yaki sıçqança ğildiragını işläting."
+ ],
+ "390": [
+  "Sagat guşagy: %1",
+  "Saat mintaqası: %1"
+ ],
+ "391": [
+  "Gurnaýjy size sebit we sagat guşagy sazlamalaryny teklip edip biler ýaly, kartada makul görýän ýeriňizi saýlaň.\n            Teklip edilen sazlamalary aşakda takyklap bilersiňiz. Kartany süýşürmek üçin çekiň,\n            ulaltmak/kiçeltmek üçin +/- düwmelerini ýa-da syçanyň tigirini ulanyň.",
+  "Ornatıvçı sizgä mintaqa va saat mintaqası sazlamalarını taklif etä bilişi üçün xaritada özingizgä mos jaynı saylang.\n            Taklif etilgän sazlamalanı pastda aniqlaştırıp bilasız. Xaritanı süriş üçün tortıng,\n            kattalaştırış yaki kiçiraytış üçün +/- tugmalarını yaki sıçqança ğildiragını işläting."
+ ],
+ "392": [
+  "Bukja saýlawy",
+  "Paket saylaş"
+ ],
+ "393": [
+  "Ofis programmalary",
+  "Ofis dasturları"
+ ],
+ "394": [
+  "Ofis bukjasy",
+  "Ofis paketi"
+ ],
+ "395": [
+  "Brauzer programmalary",
+  "Brauzer dasturları"
+ ],
+ "396": [
+  "Brauzer bukjasy",
+  "Brauzer paketi"
+ ],
+ "397": [
+  "Web brauzer",
+  "Veb brauzer"
+ ],
+ "398": [
+  "Ýadro",
+  "Yadro"
+ ],
+ "399": [
+  "Hyzmatlar",
+  "Xizmatla"
+ ],
+ "400": [
+  "Giriş",
+  "Giriş"
+ ],
+ "401": [
+  "Iş stoly",
+  "Iş stoli"
+ ],
+ "402": [
+  "Programmalar",
+  "Ilavala"
+ ],
+ "403": [
+  "Aragatnaşyk",
+  "Aloqa"
+ ],
+ "404": [
+  "Işläp düzmek",
+  "Dasturlaş"
+ ],
+ "405": [
+  "Ofis",
+  "Ofis"
+ ],
+ "406": [
+  "Multimediýa",
+  "Multimedia"
+ ],
+ "407": [
+  "Internet",
+  "Internet"
+ ],
+ "408": [
+  "Bezeg",
+  "Bezäk"
+ ],
+ "409": [
+  "Oýunlar",
+  "Oyınla"
+ ],
+ "410": [
+  "Kömekçi gurallar",
+  "Yardamçı asbabla"
+ ],
+ "411": [
+  "Bellikler",
+  "Qaydla"
+ ],
+ "412": [
+  "To&par:",
+  "Gu&ruh:"
+ ],
+ "413": [
+  "<html><head/><body><p>Bu ýere topar identifikatoryny giriziň. Ol maksat ulgamda saklanar.</p></body></html>",
+  "<html><head/><body><p>Bu jayga guruh identifikatorını giriting. U maqsad dizimidä saqlanadır.</p></body></html>"
+ ],
+ "414": [
+  "<html><head/><body><h1>OEM sazlamasy</h1><p>Calamares maksat ulgamy sazlanda OEM sazlamalaryny ulanar.</p></body></html>",
+  "<html><head/><body><h1>OEM sazlaması</h1><p>Calamares maqsad dizimini sazlağanda OEM sazlamalarını işlätädir.</p></body></html>"
+ ],
+ "415": [
+  "OEM sazlamasy",
+  "OEM sazlaması"
+ ],
+ "416": [
+  "OEM topar identifikatoryny <code>%1</code> edip belle.",
+  "OEM guruh identifikatorını <code>%1</code> qılıp belgiläş."
+ ],
+ "417": [
+  "Makul görýän sebitiňizi saýlaň ýa-da deslapky sazlamalary ulanyň",
+  "Özingizgä mos mintaqanı saylang yaki dastlabki sazlamalanı işläting"
+ ],
+ "418": [
+  "Sagat guşagy: %1",
+  "Saat mintaqası: %1"
+ ],
+ "419": [
+  "Sebitiňiziň içinde makul görýän zonaňyzy saýlaň",
+  "Mintaqangız içidä özingizgä mos zonanı saylang"
+ ],
+ "420": [
+  "Zonalar",
+  "Zonala"
+ ],
+ "421": [
+  "Dil we sebit sazlamalaryny aşakda takyklap bilersiňiz",
+  "Til va mintaqa sazlamalarını pastda aniqlaştırıp bilasız"
+ ],
+ "422": [
+  "Makul görýän sebitiňizi saýlaň ýa-da deslapky sazlamalary ulanyň",
+  "Özingizgä mos mintaqanı saylang yaki dastlabki sazlamalanı işläting"
+ ],
+ "423": [
+  "Sagat guşagy: %1",
+  "Saat mintaqası: %1"
+ ],
+ "424": [
+  "Sebitiňiziň içinde makul görýän zonaňyzy saýlaň",
+  "Mintaqangız içidä özingizgä mos zonanı saylang"
+ ],
+ "425": [
+  "Zonalar",
+  "Zonala"
+ ],
+ "426": [
+  "Dil we sebit sazlamalaryny aşakda takyklap bilersiňiz",
+  "Til va mintaqa sazlamalarını pastda aniqlaştırıp bilasız"
+ ],
+ "427": [
+  "Açar söz örän gysga",
+  "Parol juda qısqa"
+ ],
+ "428": [
+  "Açar söz örän uzyn",
+  "Parol juda uzun"
+ ],
+ "429": [
+  "Açar söz örän gowşak",
+  "Parol juda zaif"
+ ],
+ "430": [
+  "'%1' bellenende ýat paýlamak ýalňyşlygy",
+  "'%1' belgilänğändä xatıra ajratış xatası"
+ ],
+ "431": [
+  "Ýat paýlamak ýalňyşlygy",
+  "Xatıra ajratış xatası"
+ ],
+ "432": [
+  "Açar söz köne açar söz bilen birmeňzeş",
+  "Parol äski parol bilän bir xil"
+ ],
+ "433": [
+  "Açar söz palindrom",
+  "Parol palindrom"
+ ],
+ "434": [
+  "Açar söz diňe harplaryň ululygy bilen tapawutlanýar",
+  "Parol tek harf kattalığı bilän farq qıladır"
+ ],
+ "435": [
+  "Açar söz köne açar söze örän meňzeş",
+  "Parol äski parolgä juda oxşaş"
+ ],
+ "436": [
+  "Açar sözde ulanyjy ady haýsydyr bir görnüşde bar",
+  "Parolda faydalanuvçı atı qanday bolsa häm bar"
+ ],
+ "437": [
+  "Açar sözde ulanyjynyň hakyky adyndan sözler haýsydyr bir görnüşde bar",
+  "Parolda faydalanuvçı haqiqiy atıdan sözlä qanday bolsa häm bar"
+ ],
+ "438": [
+  "Açar sözde gadagan sözler haýsydyr bir görnüşde bar",
+  "Parolda taqiqlanğan sözlä qanday bolsa häm bar"
+ ],
+ "439": [
+  "Açar sözde %n sandan az san bar",
+  "Parolda %n tadan kam raqam bar"
+ ],
+ "440": [
+  "Açar sözde sanlar örän az",
+  "Parolda raqamla juda kam"
+ ],
+ "441": [
+  "Açar sözde %n-den az baş harp bar",
+  "Parolda %n tadan kam bas harf bar"
+ ],
+ "442": [
+  "Açar sözde baş harplar örän az",
+  "Parolda bas harfla juda kam"
+ ],
+ "443": [
+  "Açar sözde %n-den az kiçi harp bar",
+  "Parolda %n tadan kam kiçik harf bar"
+ ],
+ "444": [
+  "Açar sözde kiçi harplar örän az",
+  "Parolda kiçik harfla juda kam"
+ ],
+ "445": [
+  "Açar sözde %n-den az harp-san däl nyşan bar",
+  "Parolda %n tadan kam harf-raqam bolmağan belgi bar"
+ ],
+ "446": [
+  "Açar sözde harp-san däl nyşanlar örän az",
+  "Parolda harf-raqam bolmağan belgila juda kam"
+ ],
+ "447": [
+  "Açar söz %n nyşandan gysga",
+  "Parol %n belgidän qısqa"
+ ],
+ "448": [
+  "Açar söz örän gysga",
+  "Parol juda qısqa"
+ ],
+ "449": [
+  "Açar söz öňküsiniň aýlanan görnüşi",
+  "Parol aldıngısını aylandırılğan körinişi"
+ ],
+ "450": [
+  "Açar sözde %n-den az nyşan topary bar",
+  "Parolda %n tadan kam belgi turi bar"
+ ],
+ "451": [
+  "Açar sözde nyşan toparlary ýeterlik däl",
+  "Parolda belgi turläri yetärli emas"
+ ],
+ "452": [
+  "Açar sözde yzly-yzyna %n-den köp birmeňzeş nyşan bar",
+  "Parolda katma-ket %n tadan ortıq bir xil belgi bar"
+ ],
+ "453": [
+  "Açar sözde yzly-yzyna birmeňzeş nyşanlar örän köp",
+  "Parolda katma-ket bir xil belgila juda köp"
+ ],
+ "454": [
+  "Açar sözde yzly-yzyna şol bir topardan %n-den köp nyşan bar",
+  "Parolda katma-ket bir turdan %n tadan ortıq belgi bar"
+ ],
+ "455": [
+  "Açar sözde yzly-yzyna şol bir topardan nyşanlar örän köp",
+  "Parolda katma-ket bir turdan belgila juda köp"
+ ],
+ "456": [
+  "Açar sözde %n nyşandan uzyn yzygiderli yzygiderlik bar",
+  "Parolda %n belgidän uzun ketma-ketlik bar"
+ ],
+ "457": [
+  "Açar sözde yzygiderli nyşanlaryň hatary örän uzyn",
+  "Parolda ketma-ket belgila qatarı juda uzun"
+ ],
+ "458": [
+  "Açar söz berilmedi",
+  "Parol berilmädi"
+ ],
+ "459": [
+  "RNG enjamyndan tötänleýin sanlary alyp bolmaýar",
+  "RNG qurılmasıdan tasodifiy sanlanı alıp bolmaydır"
+ ],
+ "460": [
+  "Açar söz döretmek şowsuz boldy - sazlamalar üçin entropiýa örän pes",
+  "Parol yaratış amalgä aşmadı - sazlamala üçün entropiya juda past"
+ ],
+ "461": [
+  "Açar söz sözlük barlagyndan geçmedi - %1",
+  "Parol luğat tekşirişidän ötmädi - %1"
+ ],
+ "462": [
+  "Açar söz sözlük barlagyndan geçmedi",
+  "Parol luğat tekşirişidän ötmädi"
+ ],
+ "463": [
+  "Näbelli sazlama - %1",
+  "Nomaʼlum sazlama - %1"
+ ],
+ "464": [
+  "Näbelli sazlama",
+  "Nomaʼlum sazlama"
+ ],
+ "465": [
+  "Sazlamanyň nädogry bitin san bahasy - %1",
+  "Sazlamanı xata butun san qiymatı - %1"
+ ],
+ "466": [
+  "Nädogry bitin san bahasy",
+  "Xata butun san qiymatı"
+ ],
+ "467": [
+  "%1 sazlamasy bitin san görnüşinde däl",
+  "%1 sazlaması butun san turidä emas"
+ ],
+ "468": [
+  "Sazlama bitin san görnüşinde däl",
+  "Sazlama butun san turidä emas"
+ ],
+ "469": [
+  "%1 sazlamasy setir görnüşinde däl",
+  "%1 sazlaması qatar turidä emas"
+ ],
+ "470": [
+  "Sazlama setir görnüşinde däl",
+  "Sazlama qatar turidä emas"
+ ],
+ "471": [
+  "Sazlama faýlyny açyp bolmady",
+  "Sazlama faylını açıp bolmadı"
+ ],
+ "472": [
+  "Sazlama faýly nädogry düzülen",
+  "Sazlama faylı xata tuzilgän"
+ ],
+ "473": [
+  "Agyr şowsuzlyk",
+  "Jiddiy xata"
+ ],
+ "474": [
+  "Näbelli ýalňyşlyk",
+  "Nomaʼlum xata"
+ ],
+ "475": [
+  "Önümiň ady",
+  "Mahsulat atı"
+ ],
+ "476": [
+  "TextLabel",
+  "TextLabel"
+ ],
+ "477": [
+  "Önümiň uzyn düşündirişi",
+  "Mahsulatnı uzun tavsifi"
+ ],
+ "478": [
+  "Bukja saýlawy",
+  "Paket saylaş"
+ ],
+ "479": [
+  "Sanawdan bir önüm saýlaň. Saýlanan önüm gurnalar.",
+  "Ruyxatdan bir mahsulat saylang. Saylanğan mahsulat ornatıladır."
+ ],
+ "480": [
+  "Ady",
+  "At"
+ ],
+ "481": [
+  "Düşündiriş",
+  "Tavsif"
+ ],
+ "482": [
+  "Klawiatura modeli:",
+  "Klaviatura modeli:"
+ ],
+ "483": [
+  "Klawiaturaňyzy barlamak üçin şu ýerde ýazyň",
+  "Klaviaturangıznı sınaş üçün şu jayda yazıng"
+ ],
+ "484": [
+  "Klawiaturany çalyş:",
+  "Klaviaturanı almaştırış:"
+ ],
+ "485": [
+  "Adyňyz näme?",
+  "Atıngız nimä?"
+ ],
+ "486": [
+  "Doly adyňyz",
+  "Toliq atıngız"
+ ],
+ "487": [
+  "Girmek üçin haýsy ady ulanmak isleýärsiňiz?",
+  "Giriş üçün qaysı atnı işlätmäkçisiz?"
+ ],
+ "488": [
+  "giriş",
+  "giriş"
+ ],
+ "489": [
+  "Bu kompýuteriň ady näme?",
+  "Bu kompyuterni atı nimä?"
+ ],
+ "490": [
+  "<small>Kompýuteri torda beýlekilere görünýän etseňiz, bu at ulanylar.</small>",
+  "<small>Kompyuternı tarmaqda başqalarğa körinädigän qılsangız, bu at işlätilädir.</small>"
+ ],
+ "491": [
+  "Kompýuteriň ady",
+  "Kompyuter atı"
+ ],
+ "492": [
+  "Hasabyňyzy goramak üçin açar söz saýlaň.",
+  "Hisabıngıznı qoruş üçün parol saylang."
+ ],
+ "493": [
+  "<small>Ýazuw ýalňyşlyklaryny barlap bolar ýaly şol bir açar sözi iki gezek giriziň. Gowy açar sözde harplar, sanlar we dyngy belgileri garyşyk bolar, uzynlygy azyndan sekiz nyşan bolmaly we wagtal-wagtal üýtgedilmelidir.</small>",
+  "<small>Yazuv xatalarını tekşiriş üçün bir xil parolnı ikki marta giriting. Yaxşı parolda harfla, raqamla va tıniş belgiläri aralaş boladır, uzunlığı äng kamı säkiz belgi bolışı va vaqtı-vaqtı bilän özgärtilişi gäräk.</small>"
+ ],
+ "494": [
+  "Açar söz",
+  "Parol"
+ ],
+ "495": [
+  "Açar sözi gaýtala",
+  "Parolnı qaytalaş"
+ ],
+ "496": [
+  "Bu bellik goýlan bolsa, açar sözüň berkligi barlanar we gowşak açar söz ulanyp bilmersiňiz.",
+  "Bu belgi qoyılsa, parol mustahkamlığı tekşirilädir va zaif parolnı işlätä almaysız."
+ ],
+ "497": [
+  "Berk açar sözleri talap et.",
+  "Mustahkam parolla talab qılınsın."
+ ],
+ "498": [
+  "Açar sözi soramazdan awtomatik gir.",
+  "Parol soramay avtomatik giriş."
+ ],
+ "499": [
+  "Administrator hasaby üçin şol bir açar sözi ulan.",
+  "Administrator hisabı üçün häm şu parolnı işlätiş."
+ ],
+ "500": [
+  "Administrator hasaby üçin açar söz saýlaň.",
+  "Administrator hisabı üçün parol saylang."
+ ],
+ "501": [
+  "<small>Ýazuw ýalňyşlyklaryny barlap bolar ýaly şol bir açar sözi iki gezek giriziň.</small>",
+  "<small>Yazuv xatalarını tekşiriş üçün bir xil parolnı ikki marta giriting.</small>"
+ ],
+ "502": [
+  "Active Directory ulan",
+  "Active Directory işlätiş"
+ ],
+ "503": [
+  "Domen:",
+  "Domen:"
+ ],
+ "504": [
+  "Domen administratory:",
+  "Domen administratorı:"
+ ],
+ "505": [
+  "Açar söz:",
+  "Parol:"
+ ],
+ "506": [
+  "IP salgysy (hökmany däl):",
+  "IP manzili (majburiy emas):"
+ ],
+ "507": [
+  "Kök",
+  "Ildiz"
+ ],
+ "508": [
+  "Öý",
+  "Uy"
+ ],
+ "509": [
+  "Ýükleme",
+  "Yükläş"
+ ],
+ "510": [
+  "EFI ulgamy",
+  "EFI dizimi"
+ ],
+ "511": [
+  "Swap",
+  "Swap"
+ ],
+ "512": [
+  "%1 üçin täze bölüm",
+  "%1 üçün yangı bölim"
+ ],
+ "513": [
+  "Täze bölüm",
+  "Yangı bölim"
+ ],
+ "514": [
+  "%1  %2",
+  "%1  %2"
+ ],
+ "515": [
+  "Boş ýer",
+  "Boş jay"
+ ],
+ "516": [
+  "Täze bölüm",
+  "Yangı bölim"
+ ],
+ "517": [
+  "Ady",
+  "At"
+ ],
+ "518": [
+  "Faýl ulgamy",
+  "Fayl dizimi"
+ ],
+ "519": [
+  "Faýl ulgamynyň belligi",
+  "Fayl dizimi belgisi"
+ ],
+ "520": [
+  "Birikdiriş nokady",
+  "Ulaş nuqtası"
+ ],
+ "521": [
+  "Ölçegi",
+  "Ölçämi"
+ ],
+ "522": [
+  "Saklaýyş en&jamy:",
+  "Saqlaş qu&rılması:"
+ ],
+ "523": [
+  "Ähli üýtgeşmeleri &yzyna gaýtar",
+  "Bütün özgärişlänı &qaytarış"
+ ],
+ "524": [
+  "Täze bölüm &tablisasy",
+  "Yangı bölim &jadvalı"
+ ],
+ "525": [
+  "Dö&ret",
+  "Yara&tış"
+ ],
+ "526": [
+  "Ü&ýtget",
+  "&Tahrirläş"
+ ],
+ "527": [
+  "&Poz",
+  "&Öçüriş"
+ ],
+ "528": [
+  "Täze tom topary",
+  "Yangı hajm guruhı"
+ ],
+ "529": [
+  "Tom toparynyň ölçegini üýtget",
+  "Hajm guruhı ölçämini özgärtiş"
+ ],
+ "530": [
+  "Tom toparyny öçür",
+  "Hajm guruhını öçüriş"
+ ],
+ "531": [
+  "Tom toparyny aýyr",
+  "Hajm guruhını alıp daşlaş"
+ ],
+ "532": [
+  "Ýükleýjini şu ýere gu&rna:",
+  "Yüklävçinı şu jayga or&natış:"
+ ],
+ "533": [
+  "%1 diskinde täze bölüm tablisasyny döretmek isleýändigiňize ynanýarsyňyzmy?",
+  "%1 dä yangı bölim jadvalını yaratmaqçı ekänıngızgä işonçıngız kamilmi?"
+ ],
+ "534": [
+  "Täze bölüm döredip bolmaýar",
+  "Yangı bölim yaratıp bolmaydır"
+ ],
+ "535": [
+  "%1 diskindäki bölüm tablisasynda eýýäm %2 esasy bölüm bar we başga goşup bolmaýar. Onuň ýerine bir esasy bölümi aýyryp, giňeldilen bölüm goşuň.",
+  "%1 dägi bölim jadvalıda %2 asosiy bölim bar va başqa qoşıp bolmaydır. Unıng ornıgä bitta asosiy bölimni alıp daşlap, kengaytırılgan bölim qoşıng."
+ ],
+ "536": [
+  "Ulgam maglumatlary ýygnalýar…",
+  "Dizim maʼlumatları yığılış…"
+ ],
+ "537": [
+  "Bölümler",
+  "Bölimla"
+ ],
+ "538": [
+  "%1-i başga operasion ulgamyň <strong>ýanynda</strong> gurna",
+  "%1 nı başqa operatsion dizim <strong>yanıda</strong> ornatış"
+ ],
+ "539": [
+  "Diski <strong>arassala</strong> we %1-i gurna",
+  "Disknı <strong>tazalaş</strong> va %1 nı ornatış"
+ ],
+ "540": [
+  "Bölümi %1 bilen <strong>çalyş</strong>",
+  "Bölimni %1 bilän <strong>almaştırış</strong>"
+ ],
+ "541": [
+  "<strong>El bilen</strong> bölmek",
+  "<strong>Qolda</strong> bölimläş"
+ ],
+ "542": [
+  "%1-i <strong>%2</strong> (%3) diskinde başga operasion ulgamyň <strong>ýanynda</strong> gurna",
+  "%1 nı <strong>%2</strong> (%3) diskidä başqa operatsion dizim <strong>yanıda</strong> ornatış"
+ ],
+ "543": [
+  "<strong>%2</strong> (%3) diskini <strong>arassala</strong> we %1-i gurna",
+  "<strong>%2</strong> (%3) disknı <strong>tazalaş</strong> va %1 nı ornatış"
+ ],
+ "544": [
+  "<strong>%2</strong> (%3) diskindäki bölümi %1 bilen <strong>çalyş</strong>",
+  "<strong>%2</strong> (%3) diskidägi bölimni %1 bilän <strong>almaştırış</strong>"
+ ],
+ "545": [
+  "<strong>%1</strong> (%2) diskinde <strong>el bilen</strong> bölmek",
+  "<strong>%1</strong> (%2) diskidä <strong>qolda</strong> bölimläş"
+ ],
+ "546": [
+  "<strong>%1</strong> (%2) diski",
+  "<strong>%1</strong> (%2) disk"
+ ],
+ "547": [
+  "Swap faýlyny döret.",
+  "Swap faylını yaratış."
+ ],
+ "548": [
+  "Howply bölüm amallary açyk.",
+  "Xavfli bölim amalları yaqıq."
+ ],
+ "549": [
+  "Bölmek <b>hemişe</b> şowsuz bolar ýaly sazlanan.",
+  "Bölimläş <b>har dayım</b> xata beradığan qılıp sazlanğan."
+ ],
+ "550": [
+  "Hiç bir bölüm üýtgedilmez.",
+  "Heç bir bölim özgärtilmäydir."
+ ],
+ "551": [
+  "Häzirki:",
+  "Hazır:"
+ ],
+ "552": [
+  "Soň:",
+  "Keyin:"
+ ],
+ "553": [
+  "%1 başlatmak üçin EFI ulgam bölümi gerek.<br/><br/>EFI ulgam bölümini sazlamak üçin yza gaýdyp, laýyk faýl ulgamyny saýlaň ýa-da dörediň.",
+  "%1 nı başlaş üçün EFI dizim bölimi gäräk.<br/><br/>EFI dizim bölimini sazlaş üçün arqağa qaytıp, mos fayl dizimini saylang yaki yarating."
+ ],
+ "554": [
+  "%1 başlatmak üçin EFI ulgam bölümi gerek.<br/><br/>EFI ulgam bölümi maslahatlara laýyk gelmeýär. Yza gaýdyp, laýyk faýl ulgamyny saýlamak ýa-da döretmek maslahat berilýär.",
+  "%1 nı başlaş üçün EFI dizim bölimi gäräk.<br/><br/>EFI dizim bölimi tavsiyalarğa mos emas. Arqağa qaytıp, mos fayl dizimini saylaş yaki yaratış tavsiya etiladi."
+ ],
+ "555": [
+  "Faýl ulgamy <strong>%1</strong> nokadyna birikdirilmeli.",
+  "Fayl dizimi <strong>%1</strong> gä ulanışı gäräk."
+ ],
+ "556": [
+  "Faýl ulgamy FAT32 görnüşinde bolmaly.",
+  "Fayl dizimi FAT32 turidä bolışı gäräk."
+ ],
+ "557": [
+  "Faýl ulgamynda <strong>%1</strong> baýdagy bellenmeli.",
+  "Fayl dizimidä <strong>%1</strong> bayrağı belgilänışi gäräk."
+ ],
+ "558": [
+  "Faýl ulgamynyň ölçegi azyndan %1 MiB bolmaly.",
+  "Fayl dizimi ölçämi äng kamı %1 MiB bolışı gäräk."
+ ],
+ "559": [
+  "Faýl ulgamy üçin maslahat berilýän iň az ölçeg %1 MiB.",
+  "Fayl dizimi üçün tavsiya etilgän äng kam ölçäm %1 MiB."
+ ],
+ "560": [
+  "EFI ulgam bölümini sazlamazdan dowam edip bilersiňiz, emma ulgamyňyz başlamazlygy mümkin.",
+  "EFI dizim bölimini sazlamasdan davam etä bilasız, lekin dizimingiz başlanmaslığı mumkin."
+ ],
+ "561": [
+  "Bu EFI ulgam bölüminiň sazlamasy bilen dowam edip bilersiňiz, emma ulgamyňyz başlamazlygy mümkin.",
+  "Bu EFI dizim bölimi sazlaması bilän davam etä bilasız, lekin dizimingiz başlanmaslığı mumkin."
+ ],
+ "562": [
+  "EFI ulgam bölümi sazlanmadyk",
+  "EFI dizim bölimi sazlanmağan"
+ ],
+ "563": [
+  "EFI ulgam bölümi nädogry sazlanan",
+  "EFI dizim bölimi xata sazlanğan"
+ ],
+ "564": [
+  "EFI ulgam bölümi boýunça maslahat",
+  "EFI dizim bölimi boyıça tavsiya"
+ ],
+ "565": [
+  "BIOS-da GPT ulanmak opsiýasy",
+  "BIOS-da GPT işlätiş variantı"
+ ],
+ "566": [
+  "GPT bölüm tablisasy ähli ulgamlar üçin iň gowy saýlawdyr. Bu gurnaýjy şeýle sazlamany BIOS ulgamlary üçin hem goldaýar.<br/><br/>BIOS-da GPT bölüm tablisasyny sazlamak üçin (eger entek edilmedik bolsa) yza gaýdyp, bölüm tablisasyny GPT edip belläň, soň <strong>%2</strong> baýdagy açyk bolan 8 MB formatlanmadyk bölüm dörediň.<br/><br/>GPT bilen BIOS ulgamynda %1 başlatmak üçin formatlanmadyk 8 MB bölüm gerek.",
+  "GPT bölim jadvalı bütün dizimla üçün äng yaxşı variant. Bu ornatıvçı bunday sazlamanı BIOS dizimlari üçün häm qollaydır.<br/><br/>BIOS-da GPT bölim jadvalını sazlaş üçün (hali qılınmağan bolsa) arqağa qaytıp, bölim jadvalını GPT qılıp belgiläng, keyin <strong>%2</strong> bayrağı yaqılgan 8 MB formatlänmägän bölim yarating.<br/><br/>GPT bilän BIOS dizimidä %1 nı başlaş üçün formatlänmägän 8 MB bölim gäräk."
+ ],
+ "567": [
+  "Ýükleme bölümi şifrlenmedik",
+  "Yükläş bölimi şifrlänmägän"
+ ],
+ "568": [
+  "Şifrlenen kök bölümi bilen bilelikde aýratyn ýükleme bölümi sazlandy, emma ýükleme bölümi şifrlenmedik.<br/><br/>Beýle sazlamada howpsuzlyk meseleleri bar, sebäbi möhüm ulgam faýllary şifrlenmedik bölümde saklanýar.<br/>Isleseňiz dowam edip bilersiňiz, emma faýl ulgamynyň gulpy ulgam başlanda soňrak açylar.<br/>Ýükleme bölümini şifrlemek üçin yza gaýdyp, ony täzeden dörediň we bölüm döretmek penjiresinde <strong>Şifrle</strong> saýlaň.",
+  "Şifrlängän ildiz bölimi bilän birgä alohida yükläş bölimi sazlandı, lekin yükläş bölimi şifrlänmägän.<br/><br/>Bunday sazlamada xavfsizlik muammoları bar, çunki muhim dizim faylları şifrlänmägän bölimdä saqlanadır.<br/>Xohlasangız davam etä bilasız, lekin fayl dizimi qulfı dizim başlanğanda keyinräk açıladır.<br/>Yükläş bölimini şifrläş üçün arqağa qaytıp, uni qayta yarating va bölim yaratış aynasıda <strong>Şifrläş</strong> nı saylang."
+ ],
+ "569": [
+  "azyndan bir disk enjamy elýeterli.",
+  "äng kamı bitta disk qurılması mavjud."
+ ],
+ "570": [
+  "Gurnamak üçin bölüm ýok.",
+  "Ornatış üçün bölim yoq."
+ ],
+ "571": [
+  "Plasma daşky görnüşi ulanylýar…",
+  "Plasma taşqı körinişi qollanış…"
+ ],
+ "572": [
+  "KDE Plasma daşky görnüş bukjasyny saýlap bolmady",
+  "KDE Plasma taşqı köriniş paketini saylap bolmadı"
+ ],
+ "573": [
+  "KDE Plasma iş stoly üçin daşky görnüş saýlaň. Bu ädimi geçip, ulgam sazlanandan soň daşky görnüşi sazlap hem bilersiňiz. Daşky görnüşe basanyňyzda onuň janly öňünden syny görkeziler.",
+  "KDE Plasma iş stoli üçün taşqı köriniş saylang. Bu qadamnı ötkäzip, dizim sazlanğandan keyin taşqı körinişni sazlasangız häm bolädir. Taşqı körinişni basğanıngızda unıng jonlı aldındagı körinişi görsätilädir."
+ ],
+ "574": [
+  "KDE Plasma iş stoly üçin daşky görnüş saýlaň. Bu ädimi geçip, ulgam gurnalandan soň daşky görnüşi sazlap hem bilersiňiz. Daşky görnüşe basanyňyzda onuň janly öňünden syny görkeziler.",
+  "KDE Plasma iş stoli üçün taşqı köriniş saylang. Bu qadamnı ötkäzip, dizim ornatılğandan keyin taşqı körinişni sazlasangız häm bolädir. Taşqı körinişni basğanıngızda unıng jonlı aldındagı körinişi görsätilädir."
+ ],
+ "575": [
+  "Daşky görnüş",
+  "Taşqı köriniş"
+ ],
+ "576": [
+  "Calamares",
+  "Calamares"
+ ],
+ "577": [
+  "Gurnama dowam edýär",
+  "Ornatış davam etädir"
+ ],
+ "578": [
+  "Faýllar soňra üçin saklanýar…",
+  "Fayllar keyin üçün saqlanış…"
+ ],
+ "579": [
+  "Soňra üçin saklanmaly faýl sazlanmadyk.",
+  "Keyin üçün saqlanajaq fayl sazlanmağan."
+ ],
+ "580": [
+  "Sazlanan faýllaryň hemmesini saklap bolmady.",
+  "Sazlanğan fayllanı hämmäsini saqlap bolmadı."
+ ],
+ "581": [
+  "\nBuýrukdan hiç hili çykyş bolmady.",
+  "\nBuyruqdan heç qanday natija çıqmadı."
+ ],
+ "582": [
+  "\nÇykyş:\n",
+  "\nNatija:\n"
+ ],
+ "583": [
+  "Daşky buýruk ýykyldy.",
+  "Taşqı buyruq buzıldı."
+ ],
+ "584": [
+  "<i>%1</i> buýrugy ýykyldy.",
+  "<i>%1</i> buyruğı buzıldı."
+ ],
+ "585": [
+  "Daşky buýruk başlamady.",
+  "Taşqı buyruq başlanmadı."
+ ],
+ "586": [
+  "<i>%1</i> buýrugy başlamady.",
+  "<i>%1</i> buyruğı başlanmadı."
+ ],
+ "587": [
+  "Buýrugy başlatmakda içki ýalňyşlyk.",
+  "Buyruqnı başlaşda içki xata."
+ ],
+ "588": [
+  "Proses işiniň çagyryşy üçin nädogry parametrler.",
+  "Jarayon işini çaqırış üçün xata parametrla."
+ ],
+ "589": [
+  "Daşky buýruk tamamlanmady.",
+  "Taşqı buyruq tugamadı."
+ ],
+ "590": [
+  "<i>%1</i> buýrugy %2 sekuntda tamamlanmady.",
+  "<i>%1</i> buyruğı %2 soniyada tugamadı."
+ ],
+ "591": [
+  "Daşky buýruk ýalňyşlyklar bilen tamamlandy.",
+  "Taşqı buyruq xatala bilän tugadı."
+ ],
+ "592": [
+  "<i>%1</i> buýrugy %2 çykyş kody bilen tamamlandy.",
+  "<i>%1</i> buyruğı %2 çıqış kodı bilän tugadı."
+ ],
+ "593": [
+  "%1 (%2)",
+  "%1 (%2)"
+ ],
+ "594": [
+  "näbelli",
+  "nomaʼlum"
+ ],
+ "595": [
+  "giňeldilen",
+  "kengaytırılgan"
+ ],
+ "596": [
+  "formatlanmadyk",
+  "formatlänmägän"
+ ],
+ "597": [
+  "swap",
+  "swap"
+ ],
+ "598": [
+  "Deslapky",
+  "Dastlabki"
+ ],
+ "599": [
+  "Bukja tapylmady",
+  "Papka tapılmadı"
+ ],
+ "600": [
+  "Täze tötänleýin <pre>%1</pre> faýlyny döredip bolmady.",
+  "Yangı tasodifiy <pre>%1</pre> faylını yaratıp bolmadı."
+ ],
+ "601": [
+  "Önüm ýok",
+  "Mahsulat yoq"
+ ],
+ "602": [
+  "Düşündiriş berilmedi.",
+  "Tavsif berilmägän."
+ ],
+ "603": [
+  "(birikdiriş nokady ýok)",
+  "(ulaş nuqtası yoq)"
+ ],
+ "604": [
+  "Bölünmedik ýer ýa-da näbelli bölüm tablisasy",
+  "Bölimlänmägän jay yaki nomaʼlum bölim jadvalı"
+ ],
+ "605": [
+  "<p>Bu kompýuter %1 sazlamak üçin maslahat berilýän käbir talaplary kanagatlandyrmaýar.<br/>\n        Sazlama dowam edip biler, emma käbir aýratynlyklar öçürilip bilner.</p>",
+  "<p>Bu kompyuter %1 sazlaş üçün tavsiya etilgän baʼzi talablarğa javab bermäydir.<br/>\n        Sazlaş davam etişi mumkin, lekin baʼzi imkaniyatla öçürilişi mumkin.</p>"
+ ],
+ "606": [
+  "Live ulanyjysy maksat ulgamdan aýrylýar…",
+  "Live faydalanuvçısı maqsad dizimidän alıp daşlanış…"
+ ],
+ "607": [
+  "%1 atly tom topary aýrylýar…",
+  "%1 atlı hajm guruhı alıp daşlanış…"
+ ],
+ "608": [
+  "<strong>%1</strong> atly tom topary aýrylýar…",
+  "<strong>%1</strong> atlı hajm guruhı alıp daşlanış…"
+ ],
+ "609": [
+  "Gurnaýjy '%1' atly tom toparyny aýryp bilmedi.",
+  "Ornatıvçı '%1' atlı hajm guruhını alıp daşlap bilmädi."
+ ],
+ "610": [
+  "<p>Bu kompýuter %1 gurnamak üçin iň az talaplary kanagatlandyrmaýar.<br/>\n        Gurnama dowam edip bilmez.</p>",
+  "<p>Bu kompyuter %1 ornatış üçün äng kam talablarğa javab bermäydir.<br/>\n        Ornatış davam etä almaydır.</p>"
+ ],
+ "611": [
+  "<p>Bu kompýuter %1 sazlamak üçin maslahat berilýän käbir talaplary kanagatlandyrmaýar.<br/>\n        Sazlama dowam edip biler, emma käbir aýratynlyklar öçürilip bilner.</p>",
+  "<p>Bu kompyuter %1 sazlaş üçün tavsiya etilgän baʼzi talablarğa javab bermäydir.<br/>\n        Sazlaş davam etişi mumkin, lekin baʼzi imkaniyatla öçürilişi mumkin.</p>"
+ ],
+ "612": [
+  "Faýl ulgamynyň ölçegi üýtgedilýär…",
+  "Fayl dizimi ölçämi özgärtiliş…"
+ ],
+ "613": [
+  "Nädogry sazlama",
+  "Xata sazlama"
+ ],
+ "614": [
+  "Faýl ulgamynyň ölçegini üýtgetmek işiniň sazlamasy nädogry we ol işlemez.",
+  "Fayl dizimi ölçämini özgärtiş işini sazlaması xata va u işlämäydir."
+ ],
+ "615": [
+  "KPMCore elýeterli däl",
+  "KPMCore yoq"
+ ],
+ "616": [
+  "Calamares faýl ulgamynyň ölçegini üýtgetmek işi üçin KPMCore-y başladyp bilmeýär.",
+  "Calamares fayl dizimi ölçämini özgärtiş işi üçün KPMCore-nı başlap bilmäydir."
+ ],
+ "617": [
+  "Ölçegini üýtgetmek şowsuz boldy.",
+  "Ölçämini özgärtiş amalgä aşmadı."
+ ],
+ "618": [
+  "%1 faýl ulgamy bu ulgamda tapylmady we ölçegini üýtgedip bolmaýar.",
+  "%1 fayl dizimi bu dizimda tapılmadı va ölçämini özgärtip bolmaydır."
+ ],
+ "619": [
+  "%1 enjamy bu ulgamda tapylmady we ölçegini üýtgedip bolmaýar.",
+  "%1 qurılması bu dizimda tapılmadı va ölçämini özgärtip bolmaydır."
+ ],
+ "620": [
+  "Ölçegini üýtgetmek şowsuz boldy",
+  "Ölçämini özgärtiş amalgä aşmadı"
+ ],
+ "621": [
+  "%1 faýl ulgamynyň ölçegini üýtgedip bolmaýar.",
+  "%1 fayl dizimi ölçämini özgärtip bolmaydır."
+ ],
+ "622": [
+  "%1 enjamynyň ölçegini üýtgedip bolmaýar.",
+  "%1 qurılması ölçämini özgärtip bolmaydır."
+ ],
+ "623": [
+  "%1 faýl ulgamynyň ölçegini üýtgetmeli, emma bolmaýar.",
+  "%1 fayl dizimi ölçämini özgärtiş gäräk, lekin bolmaydır."
+ ],
+ "624": [
+  "%1 enjamynyň ölçegini üýtgetmeli, emma bolmaýar",
+  "%1 qurılması ölçämini özgärtiş gäräk, lekin bolmaydır"
+ ],
+ "625": [
+  "%1 bölüminiň ölçegini üýtget",
+  "%1 bölimi ölçämini özgärtiş"
+ ],
+ "626": [
+  "<strong>%2MiB</strong> <strong>%1</strong> bölüminiň ölçegini <strong>%3MiB</strong> et",
+  "<strong>%2MiB</strong> <strong>%1</strong> bölimini <strong>%3MiB</strong> qılış"
+ ],
+ "627": [
+  "%2MiB %1 bölüminiň ölçegi %3MiB edilýär…",
+  "%2MiB %1 bölimi %3MiB qılınış…"
+ ],
+ "628": [
+  "Gurnaýjy '%2' diskindäki %1 bölüminiň ölçegini üýtgedip bilmedi.",
+  "Ornatıvçı '%2' diskidägi %1 bölimi ölçämini özgärtip bilmädi."
+ ],
+ "629": [
+  "Tom toparynyň ölçegini üýtget",
+  "Hajm guruhı ölçämini özgärtiş"
+ ],
+ "630": [
+  "%1 atly tom toparynyň ölçegini %2-den %3-e üýtget",
+  "%1 atlı hajm guruhını %2 dän %3 gä özgärtiş"
+ ],
+ "631": [
+  "<strong>%1</strong> atly tom toparynyň ölçegini <strong>%2</strong>-den <strong>%3</strong>-e üýtget",
+  "<strong>%1</strong> atlı hajm guruhını <strong>%2</strong> dän <strong>%3</strong> gä özgärtiş"
+ ],
+ "632": [
+  "%1 atly tom toparynyň ölçegi %2-den %3-e üýtgedilýär…",
+  "%1 atlı hajm guruhı %2 dän %3 gä özgärtiliş…"
+ ],
+ "633": [
+  "Gurnaýjy '%1' atly tom toparynyň ölçegini üýtgedip bilmedi.",
+  "Ornatıvçı '%1' atlı hajm guruhı ölçämini özgärtip bilmädi."
+ ],
+ "634": [
+  "Talaplar birnäçe sekuntdan täzeden barlanar ...",
+  "Talabla bir neçä soniyadan keyin qayta tekşirilädir ..."
+ ],
+ "635": [
+  "Saklaýyş enjamlary gözden geçirilýär…",
+  "Saqlaş qurılmaları tekşiriliş…"
+ ],
+ "636": [
+  "Bölünýär…",
+  "Bölimläniş…"
+ ],
+ "637": [
+  "%1 kompýuter adyny belle",
+  "%1 kompyuter atını belgiläş"
+ ],
+ "638": [
+  "<strong>%1</strong> kompýuter adyny belle.",
+  "<strong>%1</strong> kompyuter atını belgiläş."
+ ],
+ "639": [
+  "%1 kompýuter ady bellenýär…",
+  "%1 kompyuter atı belgilänış…"
+ ],
+ "640": [
+  "Içki ýalňyşlyk",
+  "Içki xata"
+ ],
+ "641": [
+  "Kompýuter adyny maksat ulgama ýazyp bolmaýar",
+  "Kompyuter atını maqsad dizimigä yazıp bolmaydır"
+ ],
+ "642": [
+  "Klawiatura modeli %1, ýerleşişi %2-%3 edilip bellenýär…",
+  "Klaviatura modeli %1, tartibi %2-%3 qılıp belgilänış…"
+ ],
+ "643": [
+  "Wirtual konsol üçin klawiatura sazlamasyny ýazyp bolmady.",
+  "Virtual konsol üçün klaviatura sazlamasını yazıp bolmadı."
+ ],
+ "644": [
+  "%1 faýlyna ýazyp bolmady",
+  "%1 gä yazıp bolmadı"
+ ],
+ "645": [
+  "X11 üçin klawiatura sazlamasyny ýazyp bolmady.",
+  "X11 üçün klaviatura sazlamasını yazıp bolmadı."
+ ],
+ "646": [
+  "%1 faýlyna ýazyp bolmady",
+  "%1 gä yazıp bolmadı"
+ ],
+ "647": [
+  "Klawiatura sazlamasyny bar bolan /etc/default bukjasyna ýazyp bolmady.",
+  "Klaviatura sazlamasını bar /etc/default papkasıgä yazıp bolmadı."
+ ],
+ "648": [
+  "%1 faýlyna ýazyp bolmady",
+  "%1 gä yazıp bolmadı"
+ ],
+ "649": [
+  "%1 bölüminiň baýdaklaryny belle",
+  "%1 bölimi bayraqlarını belgiläş"
+ ],
+ "650": [
+  "%1MiB %2 bölüminiň baýdaklaryny belle",
+  "%1MiB %2 bölimi bayraqlarını belgiläş"
+ ],
+ "651": [
+  "Täze bölümiň baýdaklaryny belle",
+  "Yangı bölim bayraqlarını belgiläş"
+ ],
+ "652": [
+  "<strong>%1</strong> bölüminiň baýdaklaryny arassala",
+  "<strong>%1</strong> bölimi bayraqlarını tazalaş"
+ ],
+ "653": [
+  "%1MiB <strong>%2</strong> bölüminiň baýdaklaryny arassala",
+  "%1MiB <strong>%2</strong> bölimi bayraqlarını tazalaş"
+ ],
+ "654": [
+  "Täze bölümiň baýdaklaryny arassala",
+  "Yangı bölim bayraqlarını tazalaş"
+ ],
+ "655": [
+  "<strong>%1</strong> bölüminiň baýdaklaryny <strong>%2</strong> edip belle",
+  "<strong>%1</strong> bölimi bayraqlarını <strong>%2</strong> qılıp belgiläş"
+ ],
+ "656": [
+  "%1MiB <strong>%2</strong> bölüminiň baýdaklaryny <strong>%3</strong> edip belle",
+  "%1MiB <strong>%2</strong> bölimi bayraqlarını <strong>%3</strong> qılıp belgiläş"
+ ],
+ "657": [
+  "Täze bölümiň baýdaklaryny <strong>%1</strong> edip belle",
+  "Yangı bölim bayraqlarını <strong>%1</strong> qılıp belgiläş"
+ ],
+ "658": [
+  "<strong>%1</strong> bölüminiň baýdaklary arassalanýar…",
+  "<strong>%1</strong> bölimi bayraqları tazalanış…"
+ ],
+ "659": [
+  "%1MiB <strong>%2</strong> bölüminiň baýdaklary arassalanýar…",
+  "%1MiB <strong>%2</strong> bölimi bayraqları tazalanış…"
+ ],
+ "660": [
+  "Täze bölümiň baýdaklary arassalanýar…",
+  "Yangı bölim bayraqları tazalanış…"
+ ],
+ "661": [
+  "<strong>%1</strong> bölümine <strong>%2</strong> baýdaklary bellenýär…",
+  "<strong>%1</strong> bölimigä <strong>%2</strong> bayraqları belgilänış…"
+ ],
+ "662": [
+  "%1MiB <strong>%2</strong> bölümine <strong>%3</strong> baýdaklary bellenýär…",
+  "%1MiB <strong>%2</strong> bölimigä <strong>%3</strong> bayraqları belgilänış…"
+ ],
+ "663": [
+  "Täze bölüme <strong>%1</strong> baýdaklary bellenýär…",
+  "Yangı bölimgä <strong>%1</strong> bayraqları belgilänış…"
+ ],
+ "664": [
+  "Gurnaýjy %1 bölüminiň baýdaklaryny belläp bilmedi.",
+  "Ornatıvçı %1 bölimi bayraqlarını belgiläp bilmädi."
+ ],
+ "665": [
+  "%1 ulanyjysy üçin açar söz belle",
+  "%1 faydalanuvçısı üçün parol belgiläş"
+ ],
+ "666": [
+  "%1 ulanyjysy üçin açar söz bellenýär…",
+  "%1 faydalanuvçısı üçün parol belgilänış…"
+ ],
+ "667": [
+  "Maksat ulgamyň ýoly nädogry.",
+  "Maqsad dizimi yolı xata."
+ ],
+ "668": [
+  "rootMountPoint %1",
+  "rootMountPoint %1"
+ ],
+ "669": [
+  "Kök hasaby öçürip bolmaýar.",
+  "Ildiz hisabını öçürip bolmaydır."
+ ],
+ "670": [
+  "usermod %1 ýalňyşlyk kody bilen tamamlandy.",
+  "usermod %1 xata kodı bilän tugadı."
+ ],
+ "671": [
+  "%1 ulanyjysy üçin açar söz belläp bolmaýar.",
+  "%1 faydalanuvçısı üçün parol belgiläp bolmaydır."
+ ],
+ "672": [
+  "Sagat guşagy %1/%2 edilip bellenýär…",
+  "Saat mintaqası %1/%2 qılıp belgilänış…"
+ ],
+ "673": [
+  "Saýlanan sagat guşagynyň ýoluna girip bolmaýar.",
+  "Saylanğan saat mintaqası yolıgä girip bolmaydır."
+ ],
+ "674": [
+  "Nädogry ýol: %1",
+  "Xata yol: %1"
+ ],
+ "675": [
+  "Sagat guşagyny belläp bolmaýar.",
+  "Saat mintaqasını belgiläp bolmaydır."
+ ],
+ "676": [
+  "Salgylanma döretmek şowsuz boldy, maksat: %1; salgylanma ady: %2",
+  "Havola yaratış amalgä aşmadı, maqsad: %1; havola atı: %2"
+ ],
+ "677": [
+  "/etc/timezone faýlyny ýazmak üçin açyp bolmaýar",
+  "/etc/timezone faylını yazış üçün açıp bolmaydır"
+ ],
+ "678": [
+  "Toparlar taýýarlanýar…",
+  "Guruhla tayyarlanış…"
+ ],
+ "679": [
+  "Maksat ulgamda toparlary döredip bolmady",
+  "Maqsad dizimidä guruhlanı yaratıp bolmadı"
+ ],
+ "680": [
+  "Bu toparlar maksat ulgamda ýok: %1",
+  "Bu guruhla maqsad dizimidä yoq: %1"
+ ],
+ "681": [
+  "<pre>sudo</pre> ulanyjylary sazlanýar…",
+  "<pre>sudo</pre> faydalanuvçıları sazlanış…"
+ ],
+ "682": [
+  "sudoers faýlynyň rugsatlaryny üýtgedip bolmaýar.",
+  "sudoers faylı ruxsatlarını özgärtip bolmaydır."
+ ],
+ "683": [
+  "Ýazmak üçin sudoers faýlyny döredip bolmaýar.",
+  "Yazış üçün sudoers faylını yaratıp bolmaydır."
+ ],
+ "684": [
+  "Shell prosesleri işledilýär…",
+  "Shell jarayonları işlätiliş…"
+ ],
+ "685": [
+  "%L1 / %L2",
+  "%L1 / %L2"
+ ],
+ "686": [
+  "&Bolýar",
+  "&Yaxşı"
+ ],
+ "687": [
+  "&Hawa",
+  "&Ha"
+ ],
+ "688": [
+  "&Ýok",
+  "&Yoq"
+ ],
+ "689": [
+  "&Ýatyr",
+  "&Bekar qılış"
+ ],
+ "690": [
+  "&Ýap",
+  "&Yapış"
+ ],
+ "691": [
+  "Tarball sazlamasy nädogry",
+  "Tarball sazlaması xata"
+ ],
+ "692": [
+  "<i>%1</i> çeşme arhiwi ýok.",
+  "<i>%1</i> manba arxivi yoq."
+ ],
+ "693": [
+  "Gurallar ýetmeýär",
+  "Asbabla yetişmäydir"
+ ],
+ "694": [
+  "Ulgamda <i>%1</i> guraly gurnalmadyk.",
+  "Dizimda <i>%1</i> asbabı ornatılmağan."
+ ],
+ "695": [
+  "<i>%1</i> üçin barmaly ýer tapylmady.",
+  "<i>%1</i> üçün manzil tapılmadı."
+ ],
+ "696": [
+  "%1 tarball faýlyny aç",
+  "%1 tarball faylını açış"
+ ],
+ "697": [
+  "Gurnama barada seslenme",
+  "Ornatış haqıda fikr"
+ ],
+ "698": [
+  "Gurnama barada seslenme iberilýär…",
+  "Ornatış haqıda fikr yubarılış…"
+ ],
+ "699": [
+  "Gurnamany yzarlamakda içki ýalňyşlyk.",
+  "Ornatışnı kuzätişdä içki xata."
+ ],
+ "700": [
+  "HTTP soragynyň wagty geçdi.",
+  "HTTP sorav vaqtı tugadı."
+ ],
+ "701": [
+  "KDE ulanyjy seslenmesi",
+  "KDE faydalanuvçı fikri"
+ ],
+ "702": [
+  "KDE ulanyjy seslenmesi sazlanýar…",
+  "KDE faydalanuvçı fikri sazlanış…"
+ ],
+ "703": [
+  "KDE ulanyjy seslenmesiniň sazlamasynda ýalňyşlyk.",
+  "KDE faydalanuvçı fikri sazlamasıda xata."
+ ],
+ "704": [
+  "KDE ulanyjy seslenmesini dogry sazlap bolmady, skript ýalňyşlygy %1.",
+  "KDE faydalanuvçı fikrini toğrı sazlap bolmadı, skript xatası %1."
+ ],
+ "705": [
+  "KDE ulanyjy seslenmesini dogry sazlap bolmady, Calamares ýalňyşlygy %1.",
+  "KDE faydalanuvçı fikrini toğrı sazlap bolmadı, Calamares xatası %1."
+ ],
+ "706": [
+  "Kompýuter seslenmesi",
+  "Kompyuter fikri"
+ ],
+ "707": [
+  "Kompýuter seslenmesi sazlanýar…",
+  "Kompyuter fikri sazlanış…"
+ ],
+ "708": [
+  "Kompýuter seslenmesiniň sazlamasynda ýalňyşlyk.",
+  "Kompyuter fikri sazlamasıda xata."
+ ],
+ "709": [
+  "Kompýuter seslenmesini dogry sazlap bolmady, skript ýalňyşlygy %1.",
+  "Kompyuter fikrini toğrı sazlap bolmadı, skript xatası %1."
+ ],
+ "710": [
+  "Kompýuter seslenmesini dogry sazlap bolmady, Calamares ýalňyşlygy %1.",
+  "Kompyuter fikrini toğrı sazlap bolmadı, Calamares xatası %1."
+ ],
+ "711": [
+  "Ýer tutujy",
+  "Joy egäsi"
+ ],
+ "712": [
+  "<html><head/><body><p>Gurnamaňyz barada <span style=\" font-weight:600;\">hiç hili maglumat ibermezlik</span> üçin şu ýere basyň.</p></body></html>",
+  "<html><head/><body><p>Ornatışıngız haqıda <span style=\" font-weight:600;\">heç qanday maʼlumat yubarmaslıq</span> üçün şu jayga basıng.</p></body></html>"
+ ],
+ "713": [
+  "<html><head/><body><p><a href=\"placeholder\"><span style=\" text-decoration: underline; color:#2980b9;\">Ulanyjy seslenmesi barada has köp maglumat üçin şu ýere basyň</span></a></p></body></html>",
+  "<html><head/><body><p><a href=\"placeholder\"><span style=\" text-decoration: underline; color:#2980b9;\">Faydalanuvçı fikri haqıda batafsil maʼlumat üçün şu jayga basıng</span></a></p></body></html>"
+ ],
+ "714": [
+  "Yzarlama %1-e onuň näçe gezek gurnalýandygyny, haýsy enjamlara gurnalýandygyny we haýsy programmalaryň ulanylýandygyny görmäge kömek edýär. Näme iberiljekdigini görmek üçin her bölümiň ýanyndaky kömek nyşanyna basyň.",
+  "Kuzätiş %1 gä u qançalıq köp ornatılışını, qaysı qurılmalarğa ornatılışını va qaysı ilavala işlätilişini körişgä yardam beradır. Nimä yubarılajağını köriş üçün har bölim yanıdagı yardam belgisini basıng."
+ ],
+ "715": [
+  "Muny saýlasaňyz, gurnamaňyz we enjamyňyz barada maglumat ibererler. Bu maglumat diňe gurnama tamamlanandan soň <b>bir gezek</b> iberiler.",
+  "Buni saylasangız, ornatışıngız va qurılmangız haqıda maʼlumat yubarıladır. Bu maʼlumat tek ornatış tugağandan keyin <b>bir marta</b> yubarıladır."
+ ],
+ "716": [
+  "Muny saýlasaňyz, <b>kompýuteriňiziň</b> gurnamasy, enjamy we programmalary barada maglumat wagtal-wagtal %1-e iberiler.",
+  "Buni saylasangız, <b>kompyuteringiz</b> ornatışı, qurılması va ilavaları haqıda maʼlumat vaqtı-vaqtı bilän %1 gä yubarıladır."
+ ],
+ "717": [
+  "Muny saýlasaňyz, <b>ulanyjy</b> gurnamaňyz, enjamyňyz, programmalaryňyz we olary ulanyş endikleriňiz barada maglumat yzygiderli %1-e iberiler.",
+  "Buni saylasangız, <b>faydalanuvçı</b> ornatışıngız, qurılmangız, ilavalarıngız va ulanı işlätiş odatlarıngız haqıda maʼlumat muntazam %1 gä yubarıladır."
+ ],
+ "718": [
+  "Seslenme",
+  "Fikr"
+ ],
+ "719": [
+  "Faýl ulgamlary aýrylýar…",
+  "Fayl dizimläri uzılış…"
+ ],
+ "720": [
+  "Maksat ulgam ýok.",
+  "Maqsad dizimi yoq."
+ ],
+ "721": [
+  "rootMountPoint bellenmedik.",
+  "rootMountPoint belgilänmägän."
+ ],
+ "722": [
+  "Faýl ulgamlaryny aç",
+  "Fayl dizimlarını yazış"
+ ],
+ "723": [
+  "Unsquash sazlamasy nädogry",
+  "Unsquash sazlaması xata"
+ ],
+ "724": [
+  "<i>%1</i> çeşme arhiwi ýok.",
+  "<i>%1</i> manba arxivi yoq."
+ ],
+ "725": [
+  "Gurallar ýetmeýär",
+  "Asbabla yetişmäydir"
+ ],
+ "726": [
+  "Ulgamda <i>%1</i> guraly gurnalmadyk.",
+  "Dizimda <i>%1</i> asbabı ornatılmağan."
+ ],
+ "727": [
+  "<i>%1</i> üçin barmaly ýer tapylmady.",
+  "<i>%1</i> üçün manzil tapılmadı."
+ ],
+ "728": [
+  "%1 faýlyny unsquash et",
+  "%1 faylını unsquash qılış"
+ ],
+ "729": [
+  "<small>Bu kompýuteri birden köp adam ulanjak bolsa, sazlamadan soň birnäçe hasap döredip bilersiňiz.</small>",
+  "<small>Bu kompyuternı birdän ortıq adam işlätäjäk bolsa, sazlaşdan keyin bir neçä hisab yaratıp bilasız.</small>"
+ ],
+ "730": [
+  "<small>Bu kompýuteri birden köp adam ulanjak bolsa, gurnamadan soň birnäçe hasap döredip bilersiňiz.</small>",
+  "<small>Bu kompyuternı birdän ortıq adam işlätäjäk bolsa, ornatışdan keyin bir neçä hisab yaratıp bilasız.</small>"
+ ],
+ "731": [
+  "Ulanyjylar",
+  "Faydalanuvçıla"
+ ],
+ "732": [
+  "Ulanyjylar",
+  "Faydalanuvçıla"
+ ],
+ "733": [
+  "Açar",
+  "Kalit"
+ ],
+ "734": [
+  "Baha",
+  "Qiymat"
+ ],
+ "735": [
+  "Tom toparyny döret",
+  "Hajm guruhını yaratış"
+ ],
+ "736": [
+  "Fiziki tomlaryň sanawy",
+  "Fizik hajmla ruyxatı"
+ ],
+ "737": [
+  "Tom toparynyň ady:",
+  "Hajm guruhı atı:"
+ ],
+ "738": [
+  "Tom toparynyň görnüşi:",
+  "Hajm guruhı turi:"
+ ],
+ "739": [
+  "Fiziki bölegiň ölçegi:",
+  "Fizik qısm ölçämi:"
+ ],
+ "740": [
+  " MiB",
+  " MiB"
+ ],
+ "741": [
+  "Jemi ölçegi:",
+  "Jami ölçäm:"
+ ],
+ "742": [
+  "Ulanylan ölçeg:",
+  "Işlätilgän ölçäm:"
+ ],
+ "743": [
+  "Jemi sektorlar:",
+  "Jami sektorla:"
+ ],
+ "744": [
+  "LV-leriň sany:",
+  "LV-la sanı:"
+ ],
+ "745": [
+  "Programmanyň we ulgamyň dilini saýlaň",
+  "Dastur va dizim tilini saylang"
+ ],
+ "746": [
+  "Haýyr-sahawat sahypasyny aç",
+  "Xayriya saytını açış"
+ ],
+ "747": [
+  "&Goldaw et",
+  "&Xayriya qılış"
+ ],
+ "748": [
+  "Kömek we goldaw sahypasyny aç",
+  "Yardam va qollab-quvvatlaş saytını açış"
+ ],
+ "749": [
+  "&Goldaw",
+  "&Yardam"
+ ],
+ "750": [
+  "Meseleler we ýalňyşlyklary yzarlaýyş sahypasyny aç",
+  "Muammola va xatala saytını açış"
+ ],
+ "751": [
+  "&Belli meseleler",
+  "&Maʼlum muammola"
+ ],
+ "752": [
+  "Wersiýa bellikleri sahypasyny aç",
+  "Versiya qaydları saytını açış"
+ ],
+ "753": [
+  "&Wersiýa bellikleri",
+  "&Versiya qaydları"
+ ],
+ "754": [
+  "%1 sazlaýjysy hakynda",
+  "%1 sazlaş dasturı haqıda"
+ ],
+ "755": [
+  "%1 gurnaýjysy hakynda",
+  "%1 ornatıvçısı haqıda"
+ ],
+ "756": [
+  "%1 goldawy",
+  "%1 yardamı"
+ ],
+ "757": [
+  "Hoş geldiňiz",
+  "Xoş gäldingiz"
+ ],
+ "758": [
+  "Hoş geldiňiz",
+  "Xoş gäldingiz"
+ ],
+ "759": [
+  "ZFS howuzlary we maglumat toplumlary döredilýär…",
+  "ZFS hovuzları va maʼlumat toplamları yaratılış…"
+ ],
+ "760": [
+  "zpool döredip bolmady: ",
+  "zpool yaratıp bolmadı: "
+ ],
+ "761": [
+  "Sazlama ýalňyşlygy",
+  "Sazlama xatası"
+ ],
+ "762": [
+  "ZFS üçin bölüm ýok.",
+  "ZFS üçün bölim yoq."
+ ],
+ "763": [
+  "Içki maglumatlar ýok",
+  "Içki maʼlumatla yoq"
+ ],
+ "764": [
+  "zpool döredip bolmady",
+  "zpool yaratıp bolmadı"
+ ],
+ "765": [
+  "Maglumat toplumyny döredip bolmady",
+  "Maʼlumat toplamını yaratıp bolmadı"
+ ],
+ "766": [
+  "Çykyş: ",
+  "Natija: "
+ ],
+ "767": [
+  "Hakynda",
+  "Haqıda"
+ ],
+ "768": [
+  "Näsazlyk agtaryş",
+  "Xata izläş"
+ ],
+ "769": [
+  "Hakynda",
+  "Haqıda"
+ ],
+ "770": [
+  "Calamares barada maglumat görkez",
+  "Calamares haqıda maʼlumat görsätiş"
+ ],
+ "771": [
+  "Näsazlyk agtaryş",
+  "Xata izläş"
+ ],
+ "772": [
+  "Näsazlyk agtaryş maglumatyny görkez",
+  "Xata izläş maʼlumatını görsätiş"
+ ],
+ "773": [
+  "Gurnama tamamlandy",
+  "Ornatış tugadı"
+ ],
+ "774": [
+  "%1 kompýuteriňize gurnaldy.<br/>\n            Indi täze ulgamyňyza täzeden başlap bilersiňiz ýa-da Live gurşawyny ulanmagy dowam edip bilersiňiz.",
+  "%1 kompyuteringizgä ornatıldı.<br/>\n            Endi yangı dizimingizgä qayta başlasangız yaki Live muhitini işlätişni davam ettirsängiz bolädir."
+ ],
+ "775": [
+  "Gurnaýjyny ýap",
+  "Ornatıvçını yapış"
+ ],
+ "776": [
+  "Ulgamy täzeden başla",
+  "Dizimnı qayta başlaş"
+ ],
+ "777": [
+  "<p>Gurnamanyň doly žurnaly Live ulanyjysynyň öý bukjasynda installation.log ady bilen elýeterli.<br/>\n            Bu žurnal maksat ulgamyň /var/log/installation.log faýlyna göçürilýär.</p>",
+  "<p>Ornatışnı toliq jurnalı Live faydalanuvçısı uy papkasıda installation.log atı bilän bar.<br/>\n            Bu jurnal maqsad dizimini /var/log/installation.log faylıgä nusxalanadır.</p>"
+ ],
+ "778": [
+  "Gurnama tamamlandy",
+  "Ornatış tugadı"
+ ],
+ "779": [
+  "%1 kompýuteriňize gurnaldy.<br/>\n            Indi täze ulgamyňyza täzeden başlap bilersiňiz ýa-da Live gurşawyny ulanmagy dowam edip bilersiňiz.",
+  "%1 kompyuteringizgä ornatıldı.<br/>\n            Endi yangı dizimingizgä qayta başlasangız yaki Live muhitini işlätişni davam ettirsängiz bolädir."
+ ],
+ "780": [
+  "Gurnaýjyny ýap",
+  "Ornatıvçını yapış"
+ ],
+ "781": [
+  "Ulgamy täzeden başla",
+  "Dizimnı qayta başlaş"
+ ],
+ "782": [
+  "<p>Gurnamanyň doly žurnaly Live ulanyjysynyň öý bukjasynda installation.log ady bilen elýeterli.<br/>\n            Bu žurnal maksat ulgamyň /var/log/installation.log faýlyna göçürilýär.</p>",
+  "<p>Ornatışnı toliq jurnalı Live faydalanuvçısı uy papkasıda installation.log atı bilän bar.<br/>\n            Bu jurnal maqsad dizimini /var/log/installation.log faylıgä nusxalanadır.</p>"
+ ],
+ "783": [
+  "Gurnama tamamlandy",
+  "Ornatış tugadı"
+ ],
+ "784": [
+  "%1 kompýuteriňize gurnaldy.<br/>\n            Indi enjamyňyzy täzeden başladyp bilersiňiz.",
+  "%1 kompyuteringizgä ornatıldı.<br/>\n            Endi qurılmangıznı qayta başlasangız bolädir."
+ ],
+ "785": [
+  "Ýap",
+  "Yapış"
+ ],
+ "786": [
+  "Täzeden başla",
+  "Qayta başlaş"
+ ],
+ "787": [
+  "Klawiaturanyň öňünden synyny açmak üçin ýerleşiş saýlaň",
+  "Klaviatura aldındagı körinişini yaqış üçün tartib saylang"
+ ],
+ "788": [
+  "<b>Klawiatura modeli:&nbsp;&nbsp;</b>",
+  "<b>Klaviatura modeli:&nbsp;&nbsp;</b>"
+ ],
+ "789": [
+  "Ýerleşiş",
+  "Tartib"
+ ],
+ "790": [
+  "Warianty",
+  "Variant"
+ ],
+ "791": [
+  "Klawiaturaňyzy barlamak üçin şu ýerde ýazyň…",
+  "Klaviaturangıznı sınaş üçün şu jayda yazıng…"
+ ],
+ "792": [
+  "Klawiaturanyň öňünden synyny açmak üçin ýerleşiş saýlaň",
+  "Klaviatura aldındagı körinişini yaqış üçün tartib saylang"
+ ],
+ "793": [
+  "<b>Klawiatura modeli:&nbsp;&nbsp;</b>",
+  "<b>Klaviatura modeli:&nbsp;&nbsp;</b>"
+ ],
+ "794": [
+  "Ýerleşiş",
+  "Tartib"
+ ],
+ "795": [
+  "Warianty",
+  "Variant"
+ ],
+ "796": [
+  "Klawiaturaňyzy barlamak üçin şu ýerde ýazyň…",
+  "Klaviaturangıznı sınaş üçün şu jayda yazıng…"
+ ],
+ "797": [
+  "Üýtget",
+  "Özgärtiş"
+ ],
+ "798": [
+  "<h3>Diller</h3> </br>\n                            Ulgamyň sebit sazlamasy buýruk setiriniň käbir elementleriniň diline we nyşanlar toplumyna täsir edýär. Häzirki sazlama: <strong>%1</strong>.",
+  "<h3>Tilla</h3> </br>\n                            Dizim mintaqa sazlaması buyruq qatorını baʼzi elementläri tiligä va belgi toplamıgä taʼsir etädir. Joriy sazlama: <strong>%1</strong>."
+ ],
+ "799": [
+  "<h3>Sebit sazlamalary</h3> </br>\n                                Ulgamyň sebit sazlamasy sanlaryň we senäniň formatyna täsir edýär. Häzirki sazlama: <strong>%1</strong>.",
+  "<h3>Mintaqa sazlamaları</h3> </br>\n                                Dizim mintaqa sazlaması san va sana formatıgä taʼsir etädir. Joriy sazlama: <strong>%1</strong>."
+ ],
+ "800": [
+  "Üýtget",
+  "Özgärtiş"
+ ],
+ "801": [
+  "<h3>Diller</h3> </br>\n                            Ulgamyň sebit sazlamasy buýruk setiriniň käbir elementleriniň diline we nyşanlar toplumyna täsir edýär. Häzirki sazlama: <strong>%1</strong>.",
+  "<h3>Tilla</h3> </br>\n                            Dizim mintaqa sazlaması buyruq qatorını baʼzi elementläri tiligä va belgi toplamıgä taʼsir etädir. Joriy sazlama: <strong>%1</strong>."
+ ],
+ "802": [
+  "<h3>Sebit sazlamalary</h3> </br>\n                                Ulgamyň sebit sazlamasy sanlaryň we senäniň formatyna täsir edýär. Häzirki sazlama: <strong>%1</strong>.",
+  "<h3>Mintaqa sazlamaları</h3> </br>\n                                Dizim mintaqa sazlaması san va sana formatıgä taʼsir etädir. Joriy sazlama: <strong>%1</strong>."
+ ],
+ "803": [
+  "<h3>%1</h3>\n            <p>Bular mysal wersiýa bellikleri.</p>",
+  "<h3>%1</h3>\n            <p>Bular misal versiya qaydları.</p>"
+ ],
+ "804": [
+  "LibreOffice dünýäniň dürli ýerlerinde millionlarça adamyň ulanýan güýçli we mugt ofis toplumydyr. Ol ony bazardaky iň köptaraply Erkin we Açyk çeşmeli ofis toplumyna öwürýän birnäçe programmany öz içine alýar.<br/>\n                    Deslapky saýlaw.",
+  "LibreOffice dünya boyıça millionlab adam işlätädigän kuçli va bepul ofis toplamı. U içidägi bir neçä ilava uni bozardagı äng köp imkaniyatlı Erkin va Açıq manbalı ofis toplamı qıladır.<br/>\n                    Dastlabki variant."
+ ],
+ "805": [
+  "LibreOffice",
+  "LibreOffice"
+ ],
+ "806": [
+  "Ofis toplumyny gurnamak islemeseňiz, Ofis toplumy ýok saýlaň. Gerek bolanda gurnalan ulgamyňyza soňra bir ýa-da birnäçe ofis toplumyny goşup bilersiňiz.",
+  "Ofis toplamını ornatmaqçı bolmasangız, Ofis toplamı yoq nı saylang. Gäräk bolğanda ornatılgan dizimingizgä keyin bir yaki bir neçä toplam qoşıp bilasız."
+ ],
+ "807": [
+  "Ofis toplumy ýok",
+  "Ofis toplamı yoq"
+ ],
+ "808": [
+  "Minimal iş stoly gurnamasyny dörediň, ähli goşmaça programmalary aýyryň we ulgamyňyza näme goşjakdygyňyzy soňra çözüň. Beýle gurnamada ofis toplumy, media oýnadyjylar, surat görüji ýa-da çap goldawy bolmaz. Diňe iş stoly, faýl dolandyryjy, bukja dolandyryjy, tekst redaktory we ýönekeý web brauzer bolar.",
+  "Minimal iş stoli ornatışını yarating, bütün qoşımça ilavalanı alıp daşlang va dizimingizgä nimä qoşışnı keyin hal qılıng. Bunday ornatışda ofis toplamı, media pleyerla, surat körgiç yaki çap qılış bolmaydır. Tek iş stoli, fayl başqarğıç, paket başqarğıç, matn muharriri va oddiy veb brauzer boladır."
+ ],
+ "809": [
+  "Minimal gurnama",
+  "Minimal ornatış"
+ ],
+ "810": [
+  "Gurnamaňyz üçin bir opsiýa saýlaň ýa-da deslapkysyny ulanyň: LibreOffice bilen.",
+  "Ornatışıngız üçün bir variant saylang yaki dastlabkisını işläting: LibreOffice bilän."
+ ],
+ "811": [
+  "LibreOffice dünýäniň dürli ýerlerinde millionlarça adamyň ulanýan güýçli we mugt ofis toplumydyr. Ol ony bazardaky iň köptaraply Erkin we Açyk çeşmeli ofis toplumyna öwürýän birnäçe programmany öz içine alýar.<br/>\n                    Deslapky saýlaw.",
+  "LibreOffice dünya boyıça millionlab adam işlätädigän kuçli va bepul ofis toplamı. U içidägi bir neçä ilava uni bozardagı äng köp imkaniyatlı Erkin va Açıq manbalı ofis toplamı qıladır.<br/>\n                    Dastlabki variant."
+ ],
+ "812": [
+  "LibreOffice",
+  "LibreOffice"
+ ],
+ "813": [
+  "Ofis toplumyny gurnamak islemeseňiz, Ofis toplumy ýok saýlaň. Gerek bolanda gurnalan ulgamyňyza soňra bir ýa-da birnäçe ofis toplumyny goşup bilersiňiz.",
+  "Ofis toplamını ornatmaqçı bolmasangız, Ofis toplamı yoq nı saylang. Gäräk bolğanda ornatılgan dizimingizgä keyin bir yaki bir neçä toplam qoşıp bilasız."
+ ],
+ "814": [
+  "Ofis toplumy ýok",
+  "Ofis toplamı yoq"
+ ],
+ "815": [
+  "Minimal iş stoly gurnamasyny dörediň, ähli goşmaça programmalary aýyryň we ulgamyňyza näme goşjakdygyňyzy soňra çözüň. Beýle gurnamada ofis toplumy, media oýnadyjylar, surat görüji ýa-da çap goldawy bolmaz. Diňe iş stoly, faýl dolandyryjy, bukja dolandyryjy, tekst redaktory we ýönekeý web brauzer bolar.",
+  "Minimal iş stoli ornatışını yarating, bütün qoşımça ilavalanı alıp daşlang va dizimingizgä nimä qoşışnı keyin hal qılıng. Bunday ornatışda ofis toplamı, media pleyerla, surat körgiç yaki çap qılış bolmaydır. Tek iş stoli, fayl başqarğıç, paket başqarğıç, matn muharriri va oddiy veb brauzer boladır."
+ ],
+ "816": [
+  "Minimal gurnama",
+  "Minimal ornatış"
+ ],
+ "817": [
+  "Gurnamaňyz üçin bir opsiýa saýlaň ýa-da deslapkysyny ulanyň: LibreOffice bilen.",
+  "Ornatışıngız üçün bir variant saylang yaki dastlabkisını işläting: LibreOffice bilän."
+ ],
+ "818": [
+  "### %1\nBu Flickable mazmunly Markdown-da opsiýalary görkezýän mysal QML faýly.\n\nRichText bilen QML HTML belliklerini, Markdown bilen bolsa ýönekeý Markdown sintaksisini ulanyp bilýär; Flickable mazmuny sensor ekranlar üçin peýdaly.\n\n**Bu galyň tekst**\n\n*Bu ýapgyt tekst*\n\n_Bu aşagy çyzylan tekst_\n\n> sitata\n\n~~Bu üsti çyzylan tekst~~\n\nKod mysaly:\n```\nls -l /home\n```\n\n**Sanawlar:**\n * Intel CPU ulgamlary\n * AMD CPU ulgamlary\n\nDik aýlaw zolagy sazlanýar, häzirki ini 10.",
+  "### %1\nBu Flickable mazmunlı Markdown-da variantlanı görsätädigän misal QML faylı.\n\nRichText bilän QML HTML teglarını, Markdown bilän esä oddiy Markdown sintaksisini işlätä aladır; Flickable mazmunı sensor ekranla üçün foydalı.\n\n**Bu qalın matn**\n\n*Bu qıya matn*\n\n_Bu tagı çizilgän matn_\n\n> iqtibos\n\n~~Bu üsti çizilgän matn~~\n\nKod misalı:\n```\nls -l /home\n```\n\n**Ruyxatla:**\n * Intel CPU dizimlari\n * AMD CPU dizimlari\n\nTik aylantırış çizığı sazlanadır, joriy kängligi 10."
+ ],
+ "819": [
+  "Yza",
+  "Arqağa"
+ ],
+ "820": [
+  "Girmek we administrator işlerini ýerine ýetirmek üçin ulanyjy adyňyzy we maglumatlaryňyzy saýlaň",
+  "Giriş va administrator işlärini bajarış üçün faydalanuvçı atıngız va maʼlumatlarıngıznı saylang"
+ ],
+ "821": [
+  "Adyňyz näme?",
+  "Atıngız nimä?"
+ ],
+ "822": [
+  "Doly adyňyz",
+  "Toliq atıngız"
+ ],
+ "823": [
+  "Girmek üçin haýsy ady ulanmak isleýärsiňiz?",
+  "Giriş üçün qaysı atnı işlätmäkçisiz?"
+ ],
+ "824": [
+  "Giriş ady",
+  "Giriş atı"
+ ],
+ "825": [
+  "Bu kompýuteri birden köp adam ulanjak bolsa, gurnamadan soň birnäçe hasap döredip bilersiňiz.",
+  "Bu kompyuternı birdän ortıq adam işlätäjäk bolsa, ornatışdan keyin bir neçä hisab yaratıp bilasız."
+ ],
+ "826": [
+  "Diňe kiçi harplar, sanlar, aşaky çyzyk we defis rugsat berilýär.",
+  "Tek kiçik harfla, raqamla, pastqı çiziq va defis mumkin."
+ ],
+ "827": [
+  "root ulanyjy ady hökmünde rugsat berilmeýär.",
+  "root faydalanuvçı atı sifatıda mumkin emas."
+ ],
+ "828": [
+  "Bu kompýuteriň ady näme?",
+  "Bu kompyuterni atı nimä?"
+ ],
+ "829": [
+  "Kompýuteriň ady",
+  "Kompyuter atı"
+ ],
+ "830": [
+  "Kompýuteri torda beýlekilere görünýän etseňiz, bu at ulanylar.",
+  "Kompyuternı tarmaqda başqalarğa körinädigän qılsangız, bu at işlätilädir."
+ ],
+ "831": [
+  "Diňe harplar, sanlar, aşaky çyzyk we defis rugsat berilýär, azyndan iki nyşan.",
+  "Tek harfla, raqamla, pastqı çiziq va defis mumkin, äng kamı ikki belgi."
+ ],
+ "832": [
+  "localhost kompýuter ady hökmünde rugsat berilmeýär.",
+  "localhost kompyuter atı sifatıda mumkin emas."
+ ],
+ "833": [
+  "Hasabyňyzy goramak üçin açar söz saýlaň.",
+  "Hisabıngıznı qoruş üçün parol saylang."
+ ],
+ "834": [
+  "Açar söz",
+  "Parol"
+ ],
+ "835": [
+  "Açar sözi gaýtala",
+  "Parolnı qaytalaş"
+ ],
+ "836": [
+  "Ýazuw ýalňyşlyklaryny barlap bolar ýaly şol bir açar sözi iki gezek giriziň. Gowy açar sözde harplar, sanlar we dyngy belgileri garyşyk bolar, uzynlygy azyndan sekiz nyşan bolmaly we wagtal-wagtal üýtgedilmelidir.",
+  "Yazuv xatalarını tekşiriş üçün bir xil parolnı ikki marta giriting. Yaxşı parolda harfla, raqamla va tıniş belgiläri aralaş boladır, uzunlığı äng kamı säkiz belgi bolışı va vaqtı-vaqtı bilän özgärtilişi gäräk."
+ ],
+ "837": [
+  "Ulanyjy açar sözüni root açar sözi hökmünde gaýtadan ulan",
+  "Faydalanuvçı parolını root parolı sifatıda häm işlätiş"
+ ],
+ "838": [
+  "Administrator hasaby üçin şol bir açar sözi ulan.",
+  "Administrator hisabı üçün häm şu parolnı işlätiş."
+ ],
+ "839": [
+  "Hasabyňyzy goramak üçin root açar sözüni saýlaň.",
+  "Hisabıngıznı qoruş üçün root parolını saylang."
+ ],
+ "840": [
+  "Root açar sözi",
+  "Root parolı"
+ ],
+ "841": [
+  "Root açar sözüni gaýtala",
+  "Root parolını qaytalaş"
+ ],
+ "842": [
+  "Ýazuw ýalňyşlyklaryny barlap bolar ýaly şol bir açar sözi iki gezek giriziň.",
+  "Yazuv xatalarını tekşiriş üçün bir xil parolnı ikki marta giriting."
+ ],
+ "843": [
+  "Açar sözi soramazdan awtomatik gir",
+  "Parol soramay avtomatik giriş"
+ ],
+ "844": [
+  "Açar sözleriň hilini barla",
+  "Parolla sifatını tekşiriş"
+ ],
+ "845": [
+  "Bu bellik goýlan bolsa, açar sözüň berkligi barlanar we gowşak açar söz ulanyp bilmersiňiz.",
+  "Bu belgi qoyılsa, parol mustahkamlığı tekşirilädir va zaif parolnı işlätä almaysız."
+ ],
+ "846": [
+  "Girmek we administrator işlerini ýerine ýetirmek üçin ulanyjy adyňyzy we maglumatlaryňyzy saýlaň",
+  "Giriş va administrator işlärini bajarış üçün faydalanuvçı atıngız va maʼlumatlarıngıznı saylang"
+ ],
+ "847": [
+  "Adyňyz näme?",
+  "Atıngız nimä?"
+ ],
+ "848": [
+  "Doly adyňyz",
+  "Toliq atıngız"
+ ],
+ "849": [
+  "Girmek üçin haýsy ady ulanmak isleýärsiňiz?",
+  "Giriş üçün qaysı atnı işlätmäkçisiz?"
+ ],
+ "850": [
+  "Giriş ady",
+  "Giriş atı"
+ ],
+ "851": [
+  "Bu kompýuteri birden köp adam ulanjak bolsa, gurnamadan soň birnäçe hasap döredip bilersiňiz.",
+  "Bu kompyuternı birdän ortıq adam işlätäjäk bolsa, ornatışdan keyin bir neçä hisab yaratıp bilasız."
+ ],
+ "852": [
+  "Diňe kiçi harplar, sanlar, aşaky çyzyk we defis rugsat berilýär.",
+  "Tek kiçik harfla, raqamla, pastqı çiziq va defis mumkin."
+ ],
+ "853": [
+  "root ulanyjy ady hökmünde rugsat berilmeýär.",
+  "root faydalanuvçı atı sifatıda mumkin emas."
+ ],
+ "854": [
+  "Bu kompýuteriň ady näme?",
+  "Bu kompyuterni atı nimä?"
+ ],
+ "855": [
+  "Kompýuteriň ady",
+  "Kompyuter atı"
+ ],
+ "856": [
+  "Kompýuteri torda beýlekilere görünýän etseňiz, bu at ulanylar.",
+  "Kompyuternı tarmaqda başqalarğa körinädigän qılsangız, bu at işlätilädir."
+ ],
+ "857": [
+  "Diňe harplar, sanlar, aşaky çyzyk we defis rugsat berilýär, azyndan iki nyşan.",
+  "Tek harfla, raqamla, pastqı çiziq va defis mumkin, äng kamı ikki belgi."
+ ],
+ "858": [
+  "localhost kompýuter ady hökmünde rugsat berilmeýär.",
+  "localhost kompyuter atı sifatıda mumkin emas."
+ ],
+ "859": [
+  "Hasabyňyzy goramak üçin açar söz saýlaň.",
+  "Hisabıngıznı qoruş üçün parol saylang."
+ ],
+ "860": [
+  "Açar söz",
+  "Parol"
+ ],
+ "861": [
+  "Açar sözi gaýtala",
+  "Parolnı qaytalaş"
+ ],
+ "862": [
+  "Ýazuw ýalňyşlyklaryny barlap bolar ýaly şol bir açar sözi iki gezek giriziň. Gowy açar sözde harplar, sanlar we dyngy belgileri garyşyk bolar, uzynlygy azyndan sekiz nyşan bolmaly we wagtal-wagtal üýtgedilmelidir.",
+  "Yazuv xatalarını tekşiriş üçün bir xil parolnı ikki marta giriting. Yaxşı parolda harfla, raqamla va tıniş belgiläri aralaş boladır, uzunlığı äng kamı säkiz belgi bolışı va vaqtı-vaqtı bilän özgärtilişi gäräk."
+ ],
+ "863": [
+  "Ulanyjy açar sözüni root açar sözi hökmünde gaýtadan ulan",
+  "Faydalanuvçı parolını root parolı sifatıda häm işlätiş"
+ ],
+ "864": [
+  "Administrator hasaby üçin şol bir açar sözi ulan.",
+  "Administrator hisabı üçün häm şu parolnı işlätiş."
+ ],
+ "865": [
+  "Hasabyňyzy goramak üçin root açar sözüni saýlaň.",
+  "Hisabıngıznı qoruş üçün root parolını saylang."
+ ],
+ "866": [
+  "Root açar sözi",
+  "Root parolı"
+ ],
+ "867": [
+  "Root açar sözüni gaýtala",
+  "Root parolını qaytalaş"
+ ],
+ "868": [
+  "Ýazuw ýalňyşlyklaryny barlap bolar ýaly şol bir açar sözi iki gezek giriziň.",
+  "Yazuv xatalarını tekşiriş üçün bir xil parolnı ikki marta giriting."
+ ],
+ "869": [
+  "Açar sözi soramazdan awtomatik gir",
+  "Parol soramay avtomatik giriş"
+ ],
+ "870": [
+  "Açar sözleriň hilini barla",
+  "Parolla sifatını tekşiriş"
+ ],
+ "871": [
+  "Bu bellik goýlan bolsa, açar sözüň berkligi barlanar we gowşak açar söz ulanyp bilmersiňiz.",
+  "Bu belgi qoyılsa, parol mustahkamlığı tekşirilädir va zaif parolnı işlätä almaysız."
+ ],
+ "872": [
+  "<h3>%1 <quote>%2</quote> gurnaýjysyna hoş geldiňiz</h3>\n            <p>Bu programma size birnäçe sorag berer we kompýuteriňizde %1 sazlar.</p>",
+  "<h3>%1 <quote>%2</quote> ornatıvçısıgä xoş gäldingiz</h3>\n            <p>Bu dastur sizgä bir neçä savol beradır va kompyuteringizdä %1 nı sazlaydır.</p>"
+ ],
+ "873": [
+  "Goldaw",
+  "Yardam"
+ ],
+ "874": [
+  "Belli meseleler",
+  "Maʼlum muammola"
+ ],
+ "875": [
+  "Wersiýa bellikleri",
+  "Versiya qaydları"
+ ],
+ "876": [
+  "Haýyr-sahawat",
+  "Xayriya"
+ ],
+ "877": [
+  "<h3>%1 <quote>%2</quote> gurnaýjysyna hoş geldiňiz</h3>\n            <p>Bu programma size birnäçe sorag berer we kompýuteriňizde %1 sazlar.</p>",
+  "<h3>%1 <quote>%2</quote> ornatıvçısıgä xoş gäldingiz</h3>\n            <p>Bu dastur sizgä bir neçä savol beradır va kompyuteringizdä %1 nı sazlaydır.</p>"
+ ],
+ "878": [
+  "Goldaw",
+  "Yardam"
+ ],
+ "879": [
+  "Belli meseleler",
+  "Maʼlum muammola"
+ ],
+ "880": [
+  "Wersiýa bellikleri",
+  "Versiya qaydları"
+ ],
+ "881": [
+  "Haýyr-sahawat",
+  "Xayriya"
+ ]
+}

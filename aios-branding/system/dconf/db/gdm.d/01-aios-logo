@@ -1,0 +1,6 @@
+[org/gnome/login-screen]
+logo='/usr/share/pixmaps/aios-gdm-logo.png'
+
+[org/gnome/desktop/interface]
+font-name='IBM Plex Sans 11'
+accent-color='teal'

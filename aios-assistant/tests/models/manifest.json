@@ -1,0 +1,1 @@
+{"llm": [{"name": "test", "label": "Test model", "file": "test.gguf", "sha256": "c0bf5a72378e87555b4e388b9d28e8e715fe06a931845550d0d920a5176b6b1c", "size": 4096, "min_ram_gb": 0, "ram_mb": 10}]}

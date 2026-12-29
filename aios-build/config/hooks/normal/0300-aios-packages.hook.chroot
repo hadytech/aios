@@ -1,0 +1,13 @@
+#!/bin/sh
+# Make sure the AIOS defaults ran (locale, keyboard, firewall) and check translations reach real programs.
+set -e
+dpkg-reconfigure -fnoninteractive aios-desktop-defaults || true
+locale -a | grep -qi 'uz_UZ.utf8@xorazm' || { echo "Khorezmian locale was not generated"; exit 1; }
+grep -q 'AIOS-BEGIN' /usr/share/X11/xkb/symbols/uz || { echo "AIOS keyboard variant missing"; exit 1; }
+# Warn about translation domains no installed program uses (wrong domain name or program not installed)
+miss=""
+for mo in /usr/share/locale/uz@xorazm/LC_MESSAGES/*.mo; do
+  d=$(basename "$mo" .mo)
+  ls /usr/share/locale/*/LC_MESSAGES/"$d".mo 2>/dev/null | grep -v -e '/uz@xorazm/' -e '/tk/' -e '/uz/' -q || miss="$miss $d"
+done
+[ -z "$miss" ] || echo "WARNING: no other language ships these domains, check their names:$miss"

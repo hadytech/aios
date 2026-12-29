@@ -1,0 +1,27 @@
+#!/bin/sh
+# Add the "aios" variant to the Uzbek XKB layout and to the layout list GNOME reads.
+# Idempotent; re-run by a dpkg trigger whenever xkb-data replaces these files.
+set -e
+SYM=/usr/share/X11/xkb/symbols/uz
+SRC=/usr/share/aios/xkb/uz-aios.symbols
+[ -f "$SYM" ] || exit 0
+if ! grep -q 'AIOS-BEGIN' "$SYM"; then
+  printf '\n' >> "$SYM"; cat "$SRC" >> "$SYM"
+fi
+for XML in /usr/share/X11/xkb/rules/base.xml /usr/share/X11/xkb/rules/evdev.xml; do
+  [ -f "$XML" ] && [ ! -L "$XML" ] || continue
+  grep -q '<name>aios</name>' "$XML" && continue
+  python3 - "$XML" <<'PY'
+import sys, re
+p = sys.argv[1]; s = open(p, encoding="utf-8").read()
+m = re.search(r"<layout>\s*<configItem>\s*<name>uz</name>.*?<variantList>", s, re.S)
+if not m:
+    sys.exit(0)
+entry = ("\n        <variant>\n          <configItem>\n            <name>aios</name>\n"
+         "            <description>Özbek (AIOS)</description>\n"
+         "            <languageList><iso639Id>uzb</iso639Id></languageList>\n"
+         "          </configItem>\n        </variant>")
+s = s[:m.end()] + entry + s[m.end():]
+open(p, "w", encoding="utf-8").write(s)
+PY
+done

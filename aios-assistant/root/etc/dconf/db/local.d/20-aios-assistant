@@ -1,0 +1,10 @@
+# Relocatable custom keybindings cannot be set by a schema override, so they live here.
+[org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/aios-voice]
+name='AIOS voice assistant'
+command='aios-voice listen'
+binding='<Super><Alt>space'
+
+[org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/aios-assistant]
+name='AIOS Assistant'
+command='aios-assistant'
+binding='<Super>i'

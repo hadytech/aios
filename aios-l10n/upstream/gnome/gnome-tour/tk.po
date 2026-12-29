@@ -1,0 +1,125 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-tour main\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-tour/issues/\n"
+"POT-Creation-Date: 2025-03-17 14:11+0000\n"
+"PO-Revision-Date: 2026-12-29 07:23+0000\n"
+"Last-Translator: AIOS translation team\n"
+"Language-Team: AIOS Türkmen dili\n"
+"Language: tk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: AIOS translation (AI-made, review by a native speaker before submitting)\n"
+
+#: data/org.gnome.Tour.desktop.in.in:3
+#: data/org.gnome.Tour.metainfo.xml.in.in:7 src/main.rs:27
+msgid "Tour"
+msgstr "Gezelenç"
+
+#: data/org.gnome.Tour.desktop.in.in:4
+msgid "Greeter & Tour"
+msgstr "Garşylaýjy we gezelenç"
+
+#: data/org.gnome.Tour.desktop.in.in:9
+msgid "Gnome;GTK;"
+msgstr "Gnome;GTK;"
+
+#: data/org.gnome.Tour.metainfo.xml.in.in:8
+msgid "GNOME Tour and Greeter"
+msgstr "GNOME gezelenji we garşylaýjysy"
+
+#: data/org.gnome.Tour.metainfo.xml.in.in:10
+msgid "A guided tour and greeter for GNOME."
+msgstr "GNOME üçin gollanmaly gezelenç we garşylaýjy."
+
+#: data/org.gnome.Tour.metainfo.xml.in.in:53
+msgid "The GNOME Project"
+msgstr "GNOME taslamasy"
+
+#: data/resources/ui/paginator.ui:25
+msgid "Previous"
+msgstr "Öňki"
+
+#: data/resources/ui/paginator.ui:38
+msgid "Next"
+msgstr "Indiki"
+
+#: data/resources/ui/paginator.ui:51
+msgid "Start"
+msgstr "Başla"
+
+#: data/resources/ui/window.ui:11
+msgid "Let's Begin"
+msgstr "Başlalyň"
+
+#: data/resources/ui/window.ui:17
+msgid "Get an Overview"
+msgstr "Umumy syn"
+
+#: data/resources/ui/window.ui:18
+msgid ""
+"The overview shows all your apps and windows. Press the Super (Windows) key "
+"to open it."
+msgstr ""
+"Umumy syn ähli programmalaryňyzy we penjireleriňizi görkezýär. Ony açmak "
+"üçin Super (Windows) düwmesine basyň."
+
+#: data/resources/ui/window.ui:24
+msgid "Powerful Search"
+msgstr "Güýçli gözleg"
+
+#: data/resources/ui/window.ui:25
+msgid ""
+"To search, just start typing in the overview. You can use search to launch "
+"apps, find files, perform calculations, and more."
+msgstr ""
+"Gözlemek üçin umumy synda ýazyp başlaň. Gözleg bilen programmalary açyp, "
+"faýllary tapyp, hasaplamalary geçirip we başga-da köp zat edip bilersiňiz."
+
+#: data/resources/ui/window.ui:31
+msgid "Stay Organized With Workspaces"
+msgstr "Iş meýdançalary bilen tertipli boluň"
+
+#: data/resources/ui/window.ui:32
+msgid ""
+"Organize your windows by moving them into different workspaces. This can be "
+"done by dragging them in the overview."
+msgstr ""
+"Penjireleriňizi dürli iş meýdançalaryna geçirip tertipläň. Muny umumy synda "
+"olary süýşürip edip bolýar."
+
+#: data/resources/ui/window.ui:38
+msgid "Swipe Up and Down"
+msgstr "Ýokary we aşak süýşüriň"
+
+#: data/resources/ui/window.ui:39
+msgid ""
+"To quickly open the overview with a touchpad, swipe up with three fingers."
+msgstr ""
+"Sensor panel bilen umumy syny çalt açmak üçin üç barmak bilen ýokary "
+"süýşüriň."
+
+#: data/resources/ui/window.ui:45
+msgid "Swipe Left and Right"
+msgstr "Çepe we saga süýşüriň"
+
+#: data/resources/ui/window.ui:46
+msgid "To move between workspaces, swipe three fingers horizontally."
+msgstr ""
+"Iş meýdançalarynyň arasynda geçmek üçin üç barmagy keseligine süýşüriň."
+
+#: data/resources/ui/window.ui:52
+msgid "That's It!"
+msgstr "Boldy!"
+
+#: data/resources/ui/window.ui:53
+msgid "To get more advice and tips, see the Help app."
+msgstr ""
+"Has köp maslahat we peýdaly bellikler üçin Kömek programmasyna serediň."
+
+#: src/widgets/window.rs:69
+msgid "Learn about the key features in {name} {version}."
+msgstr "{name} {version} wersiýasynyň esasy aýratynlyklary bilen tanyşyň."

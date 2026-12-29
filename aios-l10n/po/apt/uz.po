@@ -1,0 +1,4167 @@
+# Uzbek translation (new Latin alphabet) for apt, made for AIOS from the upstream template.
+msgid ""
+msgstr ""
+"Project-Id-Version: apt 2.6.0\n"
+"Report-Msgid-Bugs-To: APT Development Team <deity@lists.debian.org>\n"
+"POT-Creation-Date: 2025-10-21 19:28+0200\n"
+"PO-Revision-Date: 2023-04-19 15:15+0300\n"
+"Last-Translator: AIOS translation team\n"
+"Language-Team: Uzbek (AIOS)\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 2.2.1\n"
+"X-Poedit-Basepath: .\n"
+"X-Poedit-SearchPath-0: .\n"
+
+#: apt-pkg/acquire-item.cc
+msgid ""
+"Updating from such a repository can't be done securely, and is therefore "
+"disabled by default."
+msgstr ""
+"Bunday ombordan yangilaşni xavfsiz amalga oşirib bölmaydi, şuning uçun u "
+"sukut böyiça öçirilgan."
+
+#: apt-pkg/acquire-item.cc
+msgid ""
+"Data from such a repository can't be authenticated and is therefore "
+"potentially dangerous to use."
+msgstr ""
+"Bunday ombor maʼlumotlarini autentifikatsiya qilib bölmaydi, şuning uçun "
+"ulardan foydalaniş xavfli bölişi mumkin."
+
+#: apt-pkg/acquire-item.cc
+msgid ""
+"See apt-secure(8) manpage for repository creation and user configuration "
+"details."
+msgstr ""
+"Ombor yaratiş va foydalanuvçi sozlamalari tafsilotlari uçun apt-secure(8) "
+"qöllanmasiga qarang."
+
+#: apt-pkg/acquire-item.cc
+#, c-format
+msgid "The repository '%s' is no longer signed."
+msgstr "'%s' ombori endi imzolanmagan."
+
+#: apt-pkg/acquire-item.cc
+#, c-format
+msgid "The repository '%s' no longer has a Release file."
+msgstr "'%s' omborida endi Release fayli yöq."
+
+#: apt-pkg/acquire-item.cc
+msgid ""
+"This is normally not allowed, but the option "
+"Acquire::AllowDowngradeToInsecureRepositories was given to override it."
+msgstr ""
+"Bunga odatda ruxsat berilmaydi, lekin uni bekor qiliş uçun "
+"Acquire::AllowDowngradeToInsecureRepositories varianti berilgan."
+
+#: apt-pkg/acquire-item.cc
+#, c-format
+msgid "The repository '%s' is not signed."
+msgstr "'%s' ombori imzolanmagan."
+
+#: apt-pkg/acquire-item.cc
+#, c-format
+msgid "The repository '%s' does not have a Release file."
+msgstr "'%s' omborida Release fayli yöq."
+
+#: apt-pkg/acquire-item.cc
+#, c-format
+msgid "The repository '%s' provides only weak security information."
+msgstr "'%s' ombori faqat zaif xavfsizlik maʼlumotini taqdim etadi."
+
+#: apt-pkg/acquire-item.cc ftparchive/writer.cc
+#, c-format
+msgid "Failed to readlink %s"
+msgstr "%s uçun readlink bajarilmadi"
+
+#: apt-pkg/acquire-item.cc ftparchive/cachedb.cc methods/rred.cc
+#, c-format
+msgid "Failed to stat %s"
+msgstr "%s uçun stat bajarilmadi"
+
+#: apt-pkg/acquire-item.cc
+msgid "Hash Sum mismatch"
+msgstr "Haş yiğindisi mos kelmadi"
+
+#: apt-pkg/acquire-item.cc
+msgid "Insufficient information available to perform this download securely"
+msgstr "Uşbu yuklab olişni xavfsiz bajariş uçun maʼlumot yetarli emas"
+
+#: apt-pkg/acquire-item.cc apt-pkg/contrib/fileutl.cc
+#, c-format
+msgid "rename failed, %s (%s -> %s)."
+msgstr "nomini özgartirib bölmadi, %s (%s -> %s)."
+
+#: apt-pkg/acquire-item.cc
+msgid "Size mismatch"
+msgstr "Hajm mos kelmadi"
+
+#: apt-pkg/acquire-item.cc
+msgid "Invalid file format"
+msgstr "Fayl formati notöğri"
+
+#: apt-pkg/acquire-item.cc
+msgid "Signature error"
+msgstr "Imzo xatosi"
+
+#. TRANSLATORS: %s is a single techy word like 'NODATA'
+#: apt-pkg/acquire-item.cc methods/gpgv.cc
+#, c-format
+msgid ""
+"Clearsigned file isn't valid, got '%s' (does the network require "
+"authentication?)"
+msgstr ""
+"Oçiq imzolangan fayl yaroqsiz, '%s' olindi (tarmoq autentifikatsiya talab "
+"qiladimi?)"
+
+#: apt-pkg/acquire-item.cc
+#, c-format
+msgid ""
+"An error occurred during the signature verification. The repository is not "
+"updated and the previous index files will be used. OpenPGP signature "
+"verification failed: %s: %s"
+msgstr ""
+"Imzoni tekşirişda xato yuz berdi. Ombor yangilanmadi va avvalgi indeks "
+"fayllari işlatiladi. OpenPGP imzosini tekşiriş muvaffaqiyatsiz: %s: %s"
+
+#. Invalid signature file, reject (LP: #346386) (Closes: #627642)
+#: apt-pkg/acquire-item.cc
+#, c-format
+msgid "OpenPGP signature verification failed: %s: %s"
+msgstr "OpenPGP imzosini tekşiriş muvaffaqiyatsiz: %s: %s"
+
+#: apt-pkg/acquire-item.cc
+#, c-format
+msgid ""
+"Skipping acquire of configured file '%s' as repository '%s' doesn't have the"
+" component '%s' (component misspelt in sources.list?)"
+msgstr ""
+"'%s' sozlangan faylini oliş ötkazib yuborildi, çunki '%s' omborida '%s' "
+"komponenti yöq (sources.list da komponent notöğri yozilganmi?)"
+
+#: apt-pkg/acquire-item.cc
+#, c-format
+msgid ""
+"Skipping acquire of configured file '%s' as repository '%s' doesn't support "
+"architecture '%s'"
+msgstr ""
+"'%s' sozlangan faylini oliş ötkazib yuborildi, çunki '%s' ombori '%s' "
+"arxitekturasini qöllamaydi"
+
+#: apt-pkg/acquire-item.cc
+#, c-format
+msgid ""
+"Skipping acquire of configured file '%s' as repository '%s' does not seem to"
+" provide it (sources.list entry misspelt?)"
+msgstr ""
+"'%s' sozlangan faylini oliş ötkazib yuborildi, çunki '%s' ombori uni taqdim "
+"etmaydiganga öxşaydi (sources.list yozuvi notöğrimi?)"
+
+#: apt-pkg/acquire-item.cc
+#, c-format
+msgid ""
+"Skipping acquire of configured file '%s' as repository '%s' provides only "
+"weak security information for it"
+msgstr ""
+"'%s' sozlangan faylini oliş ötkazib yuborildi, çunki '%s' ombori u uçun "
+"faqat zaif xavfsizlik maʼlumotini taqdim etadi"
+
+#. TRANSLATOR: The first %s is the URL of the bad Release file, the second is
+#. the time since then the file is invalid - formatted in the same way as in
+#. the download progress display (e.g. 7d 3h 42min 1s)
+#: apt-pkg/acquire-item.cc
+#, c-format
+msgid ""
+"Release file for %s is expired (invalid since %s). Updates for this "
+"repository will not be applied."
+msgstr ""
+"%s uçun Release faylining muddati tugagan (%s dan beri yaroqsiz). Bu ombor "
+"uçun yangilanişlar qöllanmaydi."
+
+#. TRANSLATOR: The first %s is the URL of the bad Release file, the second is
+#. the time until the file will be valid - formatted in the same way as in
+#. the download progress display (e.g. 7d 3h 42min 1s)
+#: apt-pkg/acquire-item.cc
+#, c-format
+msgid ""
+"Release file for %s is not valid yet (invalid for another %s). Updates for "
+"this repository will not be applied."
+msgstr ""
+"%s uçun Release fayli hali amal qilmaydi (yana %s yaroqsiz). Bu ombor uçun "
+"yangilanişlar qöllanmaydi."
+
+#: apt-pkg/acquire-item.cc
+#, c-format
+msgid "Conflicting distribution: %s (expected %s but got %s)"
+msgstr "Ziddiyatli distributiv: %s (%s kutilgan edi, lekin %s olindi)"
+
+#: apt-pkg/acquire-item.cc
+#, c-format
+msgid "Repository '%s' changed its '%s' value from '%s' to '%s'"
+msgstr "'%s' ombori '%s' qiymatini '%s' dan '%s' ga özgartirdi"
+
+#: apt-pkg/acquire-item.cc
+#, c-format
+msgid "Repository '%s' changed its default priority for %s from %hi to %hi."
+msgstr "'%s' ombori %s uçun standart ustuvorlikni %hi dan %hi ga özgartirdi."
+
+#. TRANSLATOR: the "this" refers to changes in the repository like a new
+#. release or owner change
+#: apt-pkg/acquire-item.cc
+#, c-format
+msgid ""
+"More information about this can be found online in the Release notes at: %s"
+msgstr ""
+"Bu haqda köproq maʼlumotni Reliz eslatmalarida onlayn topiş mumkin: %s"
+
+#. TRANSLATOR: %s is the name of the manpage in question, e.g. apt-secure(8)
+#: apt-pkg/acquire-item.cc
+#, c-format
+msgid ""
+"This must be accepted explicitly before updates for this repository can be "
+"applied. See %s manpage for details."
+msgstr ""
+"Bu ombor uçun yangilanişlar qöllanişidan oldin buni aniq qabul qiliş kerak. "
+"Tafsilotlar uçun %s qöllanmasiga qarang."
+
+#: apt-pkg/acquire-item.cc apt-pkg/update.cc apt-private/private-download.cc
+#, c-format
+msgid "Failed to fetch %s  %s"
+msgstr "%s ni olib bölmadi  %s"
+
+#: apt-pkg/acquire-item.cc
+#, c-format
+msgid ""
+"Repositories should provide a clear-signed InRelease file, but none found at"
+" %s."
+msgstr ""
+"Omborlar oçiq imzolangan InRelease faylini taqdim etişi kerak, lekin %s da "
+"topilmadi."
+
+#: apt-pkg/acquire-item.cc
+#, c-format
+msgid ""
+"I wasn't able to locate a file for the %s package. This might mean you need "
+"to manually fix this package. (due to missing arch)"
+msgstr ""
+"%s paketi uçun faylni topa olmadim. Bu paketni qölda tuzatişingiz "
+"kerakligini anglatişi mumkin. (arxitektura yöqligi sababli)"
+
+#: apt-pkg/acquire-item.cc
+#, c-format
+msgid "Can't find a source to download version '%s' of '%s'"
+msgstr "'%2$s' ning '%1$s' versiyasini yuklab oliş uçun manba topilmadi"
+
+#. TRANSLATOR: %s=%s is sourcename=sourceversion, e.g. apt=1.1
+#: apt-pkg/acquire-item.cc
+#, c-format
+msgid "Changelog unavailable for %s=%s"
+msgstr "%s=%s uçun özgarişlar jurnali mavjud emas"
+
+#: apt-pkg/acquire-worker.cc
+#, c-format
+msgid "The method '%s' is explicitly disabled via configuration."
+msgstr "'%s' usuli sozlama orqali aniq öçirilgan."
+
+#: apt-pkg/acquire-worker.cc methods/connect.cc
+#, c-format
+msgid "If you meant to use Tor remember to use %s instead of %s."
+msgstr ""
+"Agar Tor dan foydalanmoqçi bölsangiz, %2$s örniga %1$s işlatişni unutmang."
+
+#: apt-pkg/acquire-worker.cc
+#, c-format
+msgid "The method driver %s could not be found."
+msgstr "%s usul drayveri topilmadi."
+
+#: apt-pkg/acquire-worker.cc
+#, c-format
+msgid "Is the package %s installed?"
+msgstr "%s paketi örnatilganmi?"
+
+#: apt-pkg/acquire-worker.cc
+#, c-format
+msgid "Method %s did not start correctly"
+msgstr "%s usuli töğri işga tuşmadi"
+
+#: apt-pkg/acquire-worker.cc
+#, c-format
+msgid ""
+"Please insert the disc labeled: '%s' in the drive '%s' and press [Enter]."
+msgstr ""
+"'%2$s' diskovodiga '%1$s' yorliğli diskni qöying va [Enter] ni bosing."
+
+#: apt-pkg/acquire.cc apt-pkg/cdrom.cc
+#, c-format
+msgid "List directory %s is missing."
+msgstr "%s röyxat jildi yöq."
+
+#: apt-pkg/acquire.cc
+#, c-format
+msgid "Archives directory %s is missing."
+msgstr "%s arxivlar jildi yöq."
+
+#: apt-pkg/acquire.cc
+#, c-format
+msgid "Unable to lock directory %s"
+msgstr "%s jildini qulflab bölmadi"
+
+#: apt-pkg/acquire.cc
+#, c-format
+msgid "No sandbox user '%s' on the system, can not drop privileges"
+msgstr ""
+"Tizimda '%s' sandbox foydalanuvçisi yöq, imtiyozlardan voz keçib bölmaydi"
+
+#: apt-pkg/acquire.cc
+#, c-format
+msgid ""
+"Download is performed unsandboxed as root as file '%s' couldn't be accessed "
+"by user '%s'."
+msgstr ""
+"Yuklab oliş sandboxsiz root sifatida bajariladi, çunki '%s' fayliga '%s' "
+"foydalanuvçisi kira olmadi."
+
+#: apt-pkg/acquire.cc apt-pkg/clean.cc
+#, c-format
+msgid "Clean of %s is not supported"
+msgstr "%s ni tozalaş qöllab-quvvatlanmaydi"
+
+#. Only warn if there are no sources.list.d.
+#. Only warn if there is no sources.list file.
+#: apt-pkg/acquire.cc apt-pkg/clean.cc apt-pkg/contrib/cdromutl.cc
+#: apt-pkg/contrib/fileutl.cc apt-pkg/deb/dpkgpm.cc apt-pkg/init.cc
+#: apt-pkg/policy.cc apt-pkg/sourcelist.cc
+#, c-format
+msgid "Unable to read %s"
+msgstr "%s ni öqib bölmadi"
+
+#: apt-pkg/acquire.cc
+#, c-format
+msgid "Retrieving file %li of %li (%s remaining)"
+msgstr "%li / %li fayl olinmoqda (%s qoldi)"
+
+#: apt-pkg/acquire.cc
+#, c-format
+msgid "Retrieving file %li of %li"
+msgstr "%li / %li fayl olinmoqda"
+
+#: apt-pkg/algorithms.cc
+#, c-format
+msgid ""
+"The package %s needs to be reinstalled, but I can't find an archive for it."
+msgstr "%s paketini qayta örnatiş kerak, lekin uning uçun arxiv topa olmadim."
+
+#: apt-pkg/algorithms.cc
+msgid ""
+"Error, pkgProblemResolver::Resolve generated breaks, this may be caused by "
+"held packages."
+msgstr ""
+"Xato, pkgProblemResolver::Resolve buzilişlar hosil qildi, bunga uşlab "
+"turilgan paketlar sabab bölişi mumkin."
+
+#: apt-pkg/algorithms.cc
+msgid "Unable to correct problems, you have held broken packages."
+msgstr ""
+"Muammolarni tuzatib bölmadi, sizda uşlab turilgan buzilgan paketlar bor."
+
+#: apt-pkg/cachefile.cc
+msgid "The package lists or status file could not be parsed or opened."
+msgstr "Paket röyxatlari yoki holat faylini tahlil qilib yoki oçib bölmadi."
+
+#: apt-pkg/cachefile.cc
+msgid "You may want to run apt-get update to correct these problems"
+msgstr "Bu muammolarni tuzatiş uçun apt-get update ni işga tuşiriş mumkin"
+
+#: apt-pkg/cachefile.cc methods/mirror.cc
+msgid "The list of sources could not be read."
+msgstr "Manbalar röyxatini öqib bölmadi."
+
+#: apt-pkg/cachefilter-patterns.cc apt-pkg/cachefilter.cc
+#: apt-private/private-output.cc
+#, c-format
+msgid "Regex compilation error - %s"
+msgstr "Regex kompilyatsiya xatosi - %s"
+
+#: apt-pkg/cacheset.cc
+#, c-format
+msgid "Couldn't find task '%s'"
+msgstr "'%s' vazifasi topilmadi"
+
+#: apt-pkg/cacheset.cc
+#, c-format
+msgid "Couldn't find any package by regex '%s'"
+msgstr "'%s' regex böyiça heç qanday paket topilmadi"
+
+#: apt-pkg/cacheset.cc
+#, c-format
+msgid "Couldn't find any package by glob '%s'"
+msgstr "'%s' glob böyiça heç qanday paket topilmadi"
+
+#: apt-pkg/cacheset.cc apt-private/private-show.cc
+#, c-format
+msgid "Unable to locate package %s"
+msgstr "%s paketi topilmadi"
+
+#: apt-pkg/cacheset.cc
+#, c-format
+msgid "Can't select versions from package '%s' as it is purely virtual"
+msgstr "'%s' paketidan versiya tanlab bölmaydi, çunki u töliq virtual"
+
+#: apt-pkg/cacheset.cc
+#, c-format
+msgid "Can't select newest version from package '%s' as it is purely virtual"
+msgstr ""
+"'%s' paketidan eng yangi versiyani tanlab bölmaydi, çunki u töliq virtual"
+
+#: apt-pkg/cacheset.cc
+#, c-format
+msgid "Can't select candidate version from package %s as it has no candidate"
+msgstr "%s paketidan nomzod versiyani tanlab bölmaydi, çunki unda nomzod yöq"
+
+#: apt-pkg/cacheset.cc
+#, c-format
+msgid "Can't select installed version from package %s as it is not installed"
+msgstr ""
+"%s paketidan örnatilgan versiyani tanlab bölmaydi, çunki u örnatilmagan"
+
+#: apt-pkg/cacheset.cc
+#, c-format
+msgid ""
+"Can't select installed nor candidate version from package '%s' as it has "
+"neither of them"
+msgstr ""
+"'%s' paketidan örnatilgan ham, nomzod versiyani ham tanlab bölmaydi, çunki "
+"unda ikkalasi ham yöq"
+
+#: apt-pkg/cacheset.cc
+#, c-format
+msgid "Release '%s' for '%s' was not found"
+msgstr "'%2$s' uçun '%1$s' relizi topilmadi"
+
+#: apt-pkg/cacheset.cc
+#, c-format
+msgid "Version '%s' for '%s' was not found"
+msgstr "'%2$s' uçun '%1$s' versiyasi topilmadi"
+
+#: apt-pkg/cdrom.cc
+msgid "Unmounting CD-ROM...\n"
+msgstr "CD-ROM uzilmoqda...\n"
+
+#: apt-pkg/cdrom.cc
+#, c-format
+msgid "Using CD-ROM mount point %s\n"
+msgstr "CD-ROM ulaniş nuqtasi %s işlatilmoqda\n"
+
+#: apt-pkg/cdrom.cc
+msgid "Waiting for disc...\n"
+msgstr "Disk kutilmoqda...\n"
+
+#: apt-pkg/cdrom.cc
+msgid "Mounting CD-ROM...\n"
+msgstr "CD-ROM ulanmoqda...\n"
+
+#: apt-pkg/cdrom.cc
+msgid "Identifying... "
+msgstr "Aniqlanmoqda... "
+
+#: apt-pkg/cdrom.cc
+#, c-format
+msgid "Stored label: %s\n"
+msgstr "Saqlangan yorliq: %s\n"
+
+#: apt-pkg/cdrom.cc
+msgid "Scanning disc for index files...\n"
+msgstr "Disk indeks fayllari uçun skanerlanmoqda...\n"
+
+#: apt-pkg/cdrom.cc
+#, c-format
+msgid ""
+"Found %zu package indexes, %zu source indexes, %zu translation indexes and "
+"%zu signatures\n"
+msgstr ""
+"%zu ta paket indeksi, %zu ta manba indeksi, %zu ta tarjima indeksi va %zu ta"
+" imzo topildi\n"
+
+#: apt-pkg/cdrom.cc
+msgid ""
+"Unable to locate any package files, perhaps this is not a Debian Disc or the"
+" wrong architecture?"
+msgstr ""
+"Heç qanday paket fayli topilmadi, ehtimol bu Debian diski emas yoki "
+"arxitektura notöğri?"
+
+#: apt-pkg/cdrom.cc
+#, c-format
+msgid "Found label '%s'\n"
+msgstr "'%s' yorliği topildi\n"
+
+#: apt-pkg/cdrom.cc
+msgid "That is not a valid name, try again.\n"
+msgstr "Bu yaroqli nom emas, qayta urinib köring.\n"
+
+#: apt-pkg/cdrom.cc
+#, c-format
+msgid ""
+"This disc is called: \n"
+"'%s'\n"
+msgstr ""
+"Bu diskning nomi: \n"
+"'%s'\n"
+
+#: apt-pkg/cdrom.cc
+msgid "Copying package lists..."
+msgstr "Paket röyxatlari nusxalanmoqda..."
+
+#: apt-pkg/cdrom.cc
+msgid "Writing new source list\n"
+msgstr "Yangi manbalar röyxati yozilmoqda\n"
+
+#: apt-pkg/cdrom.cc
+msgid "Source list entries for this disc are:\n"
+msgstr "Bu disk uçun manbalar röyxati yozuvlari:\n"
+
+#: apt-pkg/clean.cc
+#, c-format
+msgid "Unable to stat %s."
+msgstr "%s uçun stat bajarilmadi."
+
+#: apt-pkg/contrib/arfile.cc
+msgid "Invalid archive signature"
+msgstr "Arxiv imzosi notöğri"
+
+#: apt-pkg/contrib/arfile.cc
+msgid "Error reading archive member header"
+msgstr "Arxiv aʼzosi sarlavhasini öqişda xato"
+
+#: apt-pkg/contrib/arfile.cc
+msgid "Invalid archive member header"
+msgstr "Arxiv aʼzosi sarlavhasi notöğri"
+
+#: apt-pkg/contrib/arfile.cc
+msgid "Archive is too short"
+msgstr "Arxiv juda qisqa"
+
+#: apt-pkg/contrib/arfile.cc
+msgid "Failed to read the archive headers"
+msgstr "Arxiv sarlavhalarini öqib bölmadi"
+
+#: apt-pkg/contrib/cdromutl.cc
+#, c-format
+msgid "Unable to stat the mount point %s"
+msgstr "%s ulaniş nuqtasi uçun stat bajarilmadi"
+
+#: apt-pkg/contrib/cdromutl.cc
+msgid "Failed to stat the cdrom"
+msgstr "cdrom uçun stat bajarilmadi"
+
+#: apt-pkg/contrib/cmndline.cc
+#, c-format
+msgid ""
+"Command line option '%c' [from %s] is not understood in combination with the"
+" other options."
+msgstr ""
+"'%c' buyruq qatori varianti [%s dan] boşqa variantlar bilan birga "
+"tuşunilmaydi."
+
+#: apt-pkg/contrib/cmndline.cc
+#, c-format
+msgid ""
+"Command line option %s is not understood in combination with the other "
+"options"
+msgstr "%s buyruq qatori varianti boşqa variantlar bilan birga tuşunilmaydi"
+
+#: apt-pkg/contrib/cmndline.cc
+#, c-format
+msgid "Command line option %s is not boolean"
+msgstr "%s buyruq qatori varianti mantiqiy emas"
+
+#: apt-pkg/contrib/cmndline.cc
+#, c-format
+msgid "Option %s requires an argument."
+msgstr "%s varianti argument talab qiladi."
+
+#: apt-pkg/contrib/cmndline.cc
+#, c-format
+msgid "Option %s: Configuration item specification must have an =<val>."
+msgstr ""
+"%s varianti: Sozlama elementi spetsifikatsiyasida =<val> bölişi kerak."
+
+#: apt-pkg/contrib/cmndline.cc
+#, c-format
+msgid "Option %s requires an integer argument, not '%s'"
+msgstr "%s varianti '%s' emas, butun son argumentini talab qiladi"
+
+#: apt-pkg/contrib/cmndline.cc
+#, c-format
+msgid "Option '%s' is too long"
+msgstr "'%s' varianti juda uzun"
+
+#: apt-pkg/contrib/cmndline.cc
+#, c-format
+msgid "Sense %s is not understood, try true or false."
+msgstr "%s maʼnosi tuşunilmadi, true yoki false ni sinab köring."
+
+#: apt-pkg/contrib/cmndline.cc
+#, c-format
+msgid "Invalid operation %s"
+msgstr "Notöğri amal %s"
+
+#: apt-pkg/contrib/configuration.cc
+#, c-format
+msgid "Unrecognized type abbreviation: '%c'"
+msgstr "Tanilmagan tur qisqartmasi: '%c'"
+
+#: apt-pkg/contrib/configuration.cc
+#, c-format
+msgid "Syntax error %s:%u: Block starts with no name."
+msgstr "Sintaksis xatosi %s:%u: Blok nomsiz boşlanadi."
+
+#: apt-pkg/contrib/configuration.cc
+#, c-format
+msgid "Syntax error %s:%u: Malformed tag"
+msgstr "Sintaksis xatosi %s:%u: Teg notöğri tuzilgan"
+
+#: apt-pkg/contrib/configuration.cc
+#, c-format
+msgid "Syntax error %s:%u: Extra junk after value"
+msgstr "Sintaksis xatosi %s:%u: Qiymatdan keyin ortiqça axlat"
+
+#: apt-pkg/contrib/configuration.cc
+#, c-format
+msgid "Syntax error %s:%u: Directives can only be done at the top level"
+msgstr ""
+"Sintaksis xatosi %s:%u: Direktivalar faqat yuqori darajada berilişi mumkin"
+
+#: apt-pkg/contrib/configuration.cc
+#, c-format
+msgid "Syntax error %s:%u: Too many nested includes"
+msgstr "Sintaksis xatosi %s:%u: Içma-ich qöşişlar juda köp"
+
+#: apt-pkg/contrib/configuration.cc
+#, c-format
+msgid "Syntax error %s:%u: Included from here"
+msgstr "Sintaksis xatosi %s:%u: Şu yerdan qöşilgan"
+
+#: apt-pkg/contrib/configuration.cc
+#, c-format
+msgid "Syntax error %s:%u: Unsupported directive '%s'"
+msgstr "Sintaksis xatosi %s:%u: Qöllanmaydigan direktiva '%s'"
+
+#: apt-pkg/contrib/configuration.cc
+#, c-format
+msgid ""
+"Syntax error %s:%u: clear directive requires an option tree as argument"
+msgstr ""
+"Sintaksis xatosi %s:%u: clear direktivasi argument sifatida variantlar "
+"daraxtini talab qiladi"
+
+#: apt-pkg/contrib/configuration.cc
+#, c-format
+msgid "Syntax error %s:%u: Extra junk at end of file"
+msgstr "Sintaksis xatosi %s:%u: Fayl oxirida ortiqça axlat"
+
+#. TRANSLATOR: This is a warning level displayed before the message
+#: apt-pkg/contrib/error.cc
+msgid "Error:"
+msgstr "Xato:"
+
+#. TRANSLATOR: This is a warning level displayed before the message
+#: apt-pkg/contrib/error.cc
+msgid "Warning:"
+msgstr "Ogohlantiriş:"
+
+#. TRANSLATOR: This is a warning level displayed before the message
+#: apt-pkg/contrib/error.cc
+msgid "Notice:"
+msgstr "Eslatma:"
+
+#: apt-pkg/contrib/error.cc
+msgid "Audit:"
+msgstr "Audit:"
+
+#. TRANSLATOR: This is a warning level displayed before the message
+#: apt-pkg/contrib/error.cc
+msgid "Debug:"
+msgstr "Nosozlik:"
+
+#: apt-pkg/contrib/extracttar.cc
+#, c-format
+msgid "Cannot find a configured compressor for '%s'"
+msgstr "'%s' uçun sozlangan siquvçi topilmadi"
+
+#: apt-pkg/contrib/extracttar.cc
+msgid "Corrupted archive"
+msgstr "Arxiv buzilgan"
+
+#: apt-pkg/contrib/extracttar.cc
+msgid "Tar checksum failed, archive corrupted"
+msgstr "Tar nazorat yiğindisi xato, arxiv buzilgan"
+
+#: apt-pkg/contrib/extracttar.cc
+#, c-format
+msgid "Unknown TAR header type %u"
+msgstr "Nomaʼlum TAR sarlavha turi %u"
+
+#: apt-pkg/contrib/fileutl.cc
+#, c-format
+msgid "Problem unlinking the file %s"
+msgstr "%s faylini öçirişda muammo"
+
+#: apt-pkg/contrib/fileutl.cc
+#, c-format
+msgid "Not using locking for read only lock file %s"
+msgstr "Faqat öqiş uçun bölgan %s qulf fayli uçun qulflaş işlatilmaydi"
+
+#: apt-pkg/contrib/fileutl.cc
+#, c-format
+msgid "Could not open lock file %s"
+msgstr "%s qulf faylini oçib bölmadi"
+
+#: apt-pkg/contrib/fileutl.cc
+#, c-format
+msgid "Not using locking for nfs mounted lock file %s"
+msgstr "nfs orqali ulangan %s qulf fayli uçun qulflaş işlatilmaydi"
+
+#: apt-pkg/contrib/fileutl.cc
+#, c-format
+msgid "Could not get lock %s. It is held by process %d"
+msgstr "%s qulfini olib bölmadi. U %d jarayon tomonidan uşlab turilibdi"
+
+#: apt-pkg/contrib/fileutl.cc
+#, c-format
+msgid "Could not get lock %s. It is held by process %d (%s)"
+msgstr "%s qulfini olib bölmadi. U %d jarayon (%s) tomonidan uşlab turilibdi"
+
+#: apt-pkg/contrib/fileutl.cc
+#, c-format
+msgid "Could not get lock %s"
+msgstr "%s qulfini olib bölmadi"
+
+#: apt-pkg/contrib/fileutl.cc
+msgid ""
+"Be aware that removing the lock file is not a solution and may break your "
+"system."
+msgstr ""
+"Qulf faylini öçiriş yeçim emasligini va tizimingizni buzişi mumkinligini "
+"unutmang."
+
+#: apt-pkg/contrib/fileutl.cc
+#, c-format
+msgid "List of files can't be created as '%s' is not a directory"
+msgstr "Fayllar röyxatini yaratib bölmaydi, çunki '%s' jild emas"
+
+#: apt-pkg/contrib/fileutl.cc
+#, c-format
+msgid "Ignoring '%s' in directory '%s' as it is not a regular file"
+msgstr ""
+"'%2$s' jildidagi '%1$s' eʼtiborsiz qoldirildi, çunki u oddiy fayl emas"
+
+#: apt-pkg/contrib/fileutl.cc
+#, c-format
+msgid "Ignoring file '%s' in directory '%s' as it has no filename extension"
+msgstr ""
+"'%2$s' jildidagi '%1$s' fayli eʼtiborsiz qoldirildi, çunki uning fayl nomi "
+"kengaytmasi yöq"
+
+#: apt-pkg/contrib/fileutl.cc
+#, c-format
+msgid ""
+"Ignoring file '%s' in directory '%s' as it has an invalid filename extension"
+msgstr ""
+"'%2$s' jildidagi '%1$s' fayli eʼtiborsiz qoldirildi, çunki uning fayl nomi "
+"kengaytmasi yaroqsiz"
+
+#: apt-pkg/contrib/fileutl.cc apt-pkg/contrib/gpgv.cc apt-pkg/deb/debsystem.cc
+#: cmdline/apt-dump-solver.cc
+#, c-format
+msgid "Waited for %s but it wasn't there"
+msgstr "%s kutildi, lekin u yöq edi"
+
+#: apt-pkg/contrib/fileutl.cc
+#, c-format
+msgid "Sub-process %s received a segmentation fault."
+msgstr "%s quyi jarayoni segmentatsiya xatosini oldi."
+
+#: apt-pkg/contrib/fileutl.cc
+#, c-format
+msgid "Sub-process %s received signal %u."
+msgstr "%s quyi jarayoni %u signalini oldi."
+
+#. we forward the statuscode, so don't generate a message on the fd in this
+#. case
+#: apt-pkg/contrib/fileutl.cc apt-pkg/contrib/gpgv.cc
+#, c-format
+msgid "Sub-process %s returned an error code (%u)"
+msgstr "%s quyi jarayoni xato kodini qaytardi (%u)"
+
+#: apt-pkg/contrib/fileutl.cc apt-pkg/contrib/gpgv.cc
+#, c-format
+msgid "Sub-process %s exited unexpectedly"
+msgstr "%s quyi jarayoni kutilmaganda çiqib ketdi"
+
+#: apt-pkg/contrib/fileutl.cc
+msgid "Read error"
+msgstr "Öqiş xatosi"
+
+#: apt-pkg/contrib/fileutl.cc
+msgid "Write error"
+msgstr "Yoziş xatosi"
+
+#: apt-pkg/contrib/fileutl.cc
+#, c-format
+msgid "Problem closing the gzip file %s"
+msgstr "%s gzip faylini yopişda muammo"
+
+#: apt-pkg/contrib/fileutl.cc
+msgid "Unexpected end of file"
+msgstr "Fayl kutilmaganda tugadi"
+
+#: apt-pkg/contrib/fileutl.cc
+msgid "Failed to create subprocess IPC"
+msgstr "Quyi jarayon IPC sini yaratib bölmadi"
+
+#: apt-pkg/contrib/fileutl.cc
+msgid "Failed to exec compressor "
+msgstr "Siquvçini işga tuşirib bölmadi "
+
+#: apt-pkg/contrib/fileutl.cc
+#, c-format
+msgid "Could not open file %s"
+msgstr "%s faylini oçib bölmadi"
+
+#: apt-pkg/contrib/fileutl.cc
+#, c-format
+msgid "Could not open file descriptor %d"
+msgstr "%d fayl deskriptorini oçib bölmadi"
+
+#: apt-pkg/contrib/fileutl.cc
+#, c-format
+msgid "read, still have %llu to read but none left"
+msgstr "öqiş, yana %llu öqiş kerak, lekin heç narsa qolmadi"
+
+#: apt-pkg/contrib/fileutl.cc
+#, c-format
+msgid "write, still have %llu to write but couldn't"
+msgstr "yoziş, yana %llu yoziş kerak, lekin yozib bölmadi"
+
+#: apt-pkg/contrib/fileutl.cc
+#, c-format
+msgid "Problem closing the file %s"
+msgstr "%s faylini yopişda muammo"
+
+#: apt-pkg/contrib/fileutl.cc
+#, c-format
+msgid "Problem renaming the file %s to %s"
+msgstr "%s faylini %s ga qayta nomlaşda muammo"
+
+#: apt-pkg/contrib/fileutl.cc
+msgid "Problem syncing the file"
+msgstr "Faylni sinxronlaşda muammo"
+
+#: apt-pkg/contrib/fileutl.cc
+#, c-format
+msgid "Unable to mkstemp %s"
+msgstr "%s uçun mkstemp bajarilmadi"
+
+#: apt-pkg/contrib/fileutl.cc
+#, c-format
+msgid "Unable to write to %s"
+msgstr "%s ga yozib bölmadi"
+
+#: apt-pkg/contrib/mmap.cc
+msgid "Can't mmap an empty file"
+msgstr "Böş faylni mmap qilib bölmaydi"
+
+#: apt-pkg/contrib/mmap.cc
+#, c-format
+msgid "Couldn't make mmap of %llu bytes"
+msgstr "%llu baytlik mmap yaratib bölmadi"
+
+#: apt-pkg/contrib/mmap.cc
+#, c-format
+msgid "Couldn't duplicate file descriptor %i"
+msgstr "%i fayl deskriptorini nusxalab bölmadi"
+
+#: apt-pkg/contrib/mmap.cc
+msgid "Unable to close mmap"
+msgstr "mmap ni yopib bölmadi"
+
+#: apt-pkg/contrib/mmap.cc
+msgid "Unable to synchronize mmap"
+msgstr "mmap ni sinxronlab bölmadi"
+
+#: apt-pkg/contrib/mmap.cc
+#, c-format
+msgid "Couldn't make mmap of %lu bytes"
+msgstr "%lu baytlik mmap yaratib bölmadi"
+
+#: apt-pkg/contrib/mmap.cc
+msgid "Failed to truncate file"
+msgstr "Faylni qisqartirib bölmadi"
+
+#: apt-pkg/contrib/mmap.cc
+#, c-format
+msgid ""
+"Dynamic MMap ran out of room. Please increase the size of APT::Cache-Start. "
+"Current value: %lu. (man 5 apt.conf)"
+msgstr ""
+"Dinamik MMap uçun joy tugadi. APT::Cache-Start hajmini oşiring. Joriy "
+"qiymat: %lu. (man 5 apt.conf)"
+
+#: apt-pkg/contrib/mmap.cc
+#, c-format
+msgid ""
+"Unable to increase the size of the MMap as the limit of %lu bytes is already"
+" reached."
+msgstr "MMap hajmini oşirib bölmaydi, çunki %lu bayt çegarasiga yetildi."
+
+#: apt-pkg/contrib/mmap.cc
+msgid ""
+"Unable to increase size of the MMap as automatic growing is disabled by "
+"user."
+msgstr ""
+"MMap hajmini oşirib bölmaydi, çunki avtomatik ösiş foydalanuvçi tomonidan "
+"öçirilgan."
+
+#: apt-pkg/contrib/netrc.cc
+#, c-format
+msgid ""
+"%s: Credentials for %s match, but the protocol is not encrypted. Annotate "
+"with %s:// to use."
+msgstr ""
+"%s: %s uçun hisob maʼlumotlari mos keldi, lekin protokol şifrlanmagan. "
+"Foydalaniş uçun %s:// bilan belgilang."
+
+#: apt-pkg/contrib/progress.cc
+#, c-format
+msgid "%c%s... Error!"
+msgstr "%c%s... Xato!"
+
+#: apt-pkg/contrib/progress.cc
+#, c-format
+msgid "%c%s... Done"
+msgstr "%c%s... Tayyor"
+
+#: apt-pkg/contrib/progress.cc
+msgid "..."
+msgstr "..."
+
+#: apt-pkg/contrib/progress.cc
+#, c-format
+msgid "%c%s... %llu/%llus"
+msgstr "%c%s... %llu/%llus"
+
+#: apt-pkg/contrib/progress.cc
+#, c-format
+msgid "%c%s... %llus"
+msgstr "%c%s... %llus"
+
+#: apt-pkg/contrib/progress.cc
+#, c-format
+msgid "%c%s... %u%%"
+msgstr "%c%s... %u%%"
+
+#. TRANSLATOR: d means days, h means hours, min means minutes, s means seconds
+#: apt-pkg/contrib/strutl.cc
+#, c-format
+msgid "%lid %lih %limin %lis"
+msgstr "%likun %lisoat %lidaq %lison"
+
+#. TRANSLATOR: h means hours, min means minutes, s means seconds
+#: apt-pkg/contrib/strutl.cc
+#, c-format
+msgid "%lih %limin %lis"
+msgstr "%lisoat %lidaq %lison"
+
+#. TRANSLATOR: min means minutes, s means seconds
+#: apt-pkg/contrib/strutl.cc
+#, c-format
+msgid "%limin %lis"
+msgstr "%lidaq %lison"
+
+#. TRANSLATOR: s means seconds
+#: apt-pkg/contrib/strutl.cc
+#, c-format
+msgid "%lis"
+msgstr "%lison"
+
+#: apt-pkg/contrib/strutl.cc
+#, c-format
+msgid "Selection %s not found"
+msgstr "%s tanlovi topilmadi"
+
+#: apt-pkg/deb/debfile.cc
+#, c-format
+msgid "This is not a valid DEB archive, missing '%s' member"
+msgstr "Bu yaroqli DEB arxivi emas, '%s' aʼzosi yöq"
+
+#: apt-pkg/deb/debfile.cc
+#, c-format
+msgid "Internal error, could not locate member %s"
+msgstr "Içki xato, %s aʼzosini topib bölmadi"
+
+#: apt-pkg/deb/debfile.cc
+msgid "Unparsable control file"
+msgstr "Boşqaruv faylini tahlil qilib bölmaydi"
+
+#: apt-pkg/deb/debindexfile.cc
+#, c-format
+msgid "Could not read meta data from %s"
+msgstr "%s dan meta maʼlumotlarni öqib bölmadi"
+
+#. TRANSLATOR: an identifier like Packages; Releasefile key indicating
+#. a file like main/binary-amd64/Packages; another identifier like Contents;
+#. filename and linenumber of the sources.list entry currently parsed
+#: apt-pkg/deb/debmetaindex.cc
+#, c-format
+msgid "Target %s wants to acquire the same file (%s) as %s from source %s"
+msgstr "%s maqsadi %s bilan bir xil faylni (%s) %s manbasidan olmoqçi"
+
+#. TRANSLATOR: an identifier like Packages; Releasefile key indicating
+#. a file like main/binary-amd64/Packages; filename and linenumber of
+#. two sources.list entries
+#: apt-pkg/deb/debmetaindex.cc
+#, c-format
+msgid "Target %s (%s) is configured multiple times in %s and %s"
+msgstr "%s maqsadi (%s) %s va %s da bir neça marta sozlangan"
+
+#: apt-pkg/deb/debmetaindex.cc
+#, c-format
+msgid "Unable to parse Release file %s"
+msgstr "%s Release faylini tahlil qilib bölmadi"
+
+#: apt-pkg/deb/debmetaindex.cc
+#, c-format
+msgid "No sections in Release file %s"
+msgstr "%s Release faylida bölimlar yöq"
+
+#: apt-pkg/deb/debmetaindex.cc
+#, c-format
+msgid "No Hash entry in Release file %s"
+msgstr "%s Release faylida Haş yozuvi yöq"
+
+#: apt-pkg/deb/debmetaindex.cc
+#, c-format
+msgid ""
+"No Hash entry in Release file %s which is considered strong enough for "
+"security purposes"
+msgstr "%s Release faylida xavfsizlik uçun yetarliça kuçli Haş yozuvi yöq"
+
+#: apt-pkg/deb/debmetaindex.cc
+#, c-format
+msgid "Invalid '%s' entry in Release file %s"
+msgstr "%2$s Release faylida '%1$s' yozuvi yaroqsiz"
+
+#. TRANSLATOR: The first is an option name from sources.list manpage, the
+#. other two URI and Suite
+#: apt-pkg/deb/debmetaindex.cc
+#, c-format
+msgid "Conflicting values set for option %s regarding source %s %s"
+msgstr ""
+"%2$s %3$s manbasi böyiça %1$s varianti uçun ziddiyatli qiymatlar berilgan"
+
+#: apt-pkg/deb/debmetaindex.cc
+#, c-format
+msgid "Invalid value set for option %s regarding source %s %s (%s)"
+msgstr ""
+"%2$s %3$s manbasi böyiça %1$s varianti uçun yaroqsiz qiymat berilgan (%4$s)"
+
+#: apt-pkg/deb/debmetaindex.cc
+#, c-format
+msgid "Conflicting values set for option %s regarding source %s %s: %s != %s"
+msgstr ""
+"%2$s %3$s manbasi böyiça %1$s varianti uçun ziddiyatli qiymatlar berilgan: "
+"%4$s != %5$s"
+
+#: apt-pkg/deb/debrecords.cc apt-pkg/tagfile.cc
+#, c-format
+msgid "Unable to parse package file %s (%d)"
+msgstr "%s paket faylini tahlil qilib bölmadi (%d)"
+
+#: apt-pkg/deb/debsystem.cc
+#, c-format
+msgid "Waiting for cache lock: %s"
+msgstr "Keş qulfi kutilmoqda: %s"
+
+#: apt-pkg/deb/debsystem.cc
+#, c-format
+msgid ""
+"Unable to acquire the dpkg frontend lock (%s), is another process using it?"
+msgstr ""
+"dpkg frontend qulfini (%s) olib bölmadi, uni boşqa jarayon işlatyaptimi?"
+
+#: apt-pkg/deb/debsystem.cc
+#, c-format
+msgid "Unable to acquire the dpkg frontend lock (%s), are you root?"
+msgstr "dpkg frontend qulfini (%s) olib bölmadi, siz rootmisiz?"
+
+#. TRANSLATORS: the %s contains the recovery command, usually
+#. dpkg --configure -a
+#: apt-pkg/deb/debsystem.cc
+#, c-format
+msgid ""
+"dpkg was interrupted, you must manually run '%s' to correct the problem. "
+msgstr ""
+"dpkg töxtatildi, muammoni tuzatiş uçun '%s' ni qölda işga tuşirişingiz "
+"kerak. "
+
+#: apt-pkg/deb/debsystem.cc
+#, c-format
+msgid ""
+"Unable to lock the administration directory (%s), is another process using "
+"it?"
+msgstr ""
+"Boşqaruv jildini (%s) qulflab bölmadi, uni boşqa jarayon işlatyaptimi?"
+
+#: apt-pkg/deb/debsystem.cc
+#, c-format
+msgid "Unable to lock the administration directory (%s), are you root?"
+msgstr "Boşqaruv jildini (%s) qulflab bölmadi, siz rootmisiz?"
+
+#: apt-pkg/deb/debsystem.cc
+msgid "Not locked"
+msgstr "Qulflanmagan"
+
+#: apt-pkg/deb/debsystem.cc
+msgid ""
+"The dpkg executable set in Dir::Bin::dpkg is missing, falling back to using "
+"default dpkg."
+msgstr ""
+"Dir::Bin::dpkg da körsatilgan dpkg dasturi yöq, standart dpkg işlatiladi."
+
+#. we don't care for the difference
+#: apt-pkg/deb/dpkgpm.cc
+#, c-format
+msgid "Preparing %s"
+msgstr "%s tayyorlanmoqda"
+
+#: apt-pkg/deb/dpkgpm.cc
+#, c-format
+msgid "Preparing to configure %s"
+msgstr "%s ni sozlaşga tayyorlanmoqda"
+
+#: apt-pkg/deb/dpkgpm.cc
+#, c-format
+msgid "Preparing for removal of %s"
+msgstr "%s ni olib taşlaşga tayyorlanmoqda"
+
+#: apt-pkg/deb/dpkgpm.cc
+#, c-format
+msgid "Preparing to completely remove %s"
+msgstr "%s ni butunlay olib taşlaşga tayyorlanmoqda"
+
+#: apt-pkg/deb/dpkgpm.cc
+#, c-format
+msgid "Noting disappearance of %s"
+msgstr "%s yöqolgani qayd etilmoqda"
+
+#: apt-pkg/deb/dpkgpm.cc
+#, c-format
+msgid "Running post-installation trigger %s"
+msgstr "Örnatişdan keyingi %s triggeri işga tuşirilmoqda"
+
+#: apt-pkg/deb/dpkgpm.cc
+#, c-format
+msgid "Installed %s"
+msgstr "%s örnatildi"
+
+#: apt-pkg/deb/dpkgpm.cc
+#, c-format
+msgid "Configuring %s"
+msgstr "%s sozlanmoqda"
+
+#. FIXME: use a better string after freeze
+#: apt-pkg/deb/dpkgpm.cc
+#, c-format
+msgid "Directory '%s' missing"
+msgstr "'%s' jildi yöq"
+
+#: apt-pkg/deb/dpkgpm.cc apt-pkg/edsp.cc
+#, c-format
+msgid "Could not open file '%s'"
+msgstr "'%s' faylini oçib bölmadi"
+
+#: apt-pkg/deb/dpkgpm.cc
+#, c-format
+msgid "Unpacking %s"
+msgstr "%s oçilmoqda"
+
+#: apt-pkg/deb/dpkgpm.cc
+#, c-format
+msgid "Installing %s"
+msgstr "%s örnatilmoqda"
+
+#: apt-pkg/deb/dpkgpm.cc
+#, c-format
+msgid "Removing %s"
+msgstr "%s olib taşlanmoqda"
+
+#: apt-pkg/deb/dpkgpm.cc
+#, c-format
+msgid "Completely removing %s"
+msgstr "%s butunlay olib taşlanmoqda"
+
+#: apt-pkg/deb/dpkgpm.cc
+#, c-format
+msgid "Completely removed %s"
+msgstr "%s butunlay olib taşlandi"
+
+#: apt-pkg/deb/dpkgpm.cc
+#, c-format
+msgid "Can not write log (%s)"
+msgstr "Jurnalni yozib bölmadi (%s)"
+
+#: apt-pkg/deb/dpkgpm.cc
+msgid "Is /dev/pts mounted?"
+msgstr "/dev/pts ulanganmi?"
+
+#: apt-pkg/deb/dpkgpm.cc
+msgid "Operation was interrupted before it could finish"
+msgstr "Amal tugaşidan oldin töxtatildi"
+
+#: apt-pkg/deb/dpkgpm.cc
+msgid "No apport report written because MaxReports is reached already"
+msgstr "apport hisoboti yozilmadi, çunki MaxReports ga allaqaçon yetildi"
+
+#. check if its not a follow up error
+#: apt-pkg/deb/dpkgpm.cc
+msgid "dependency problems - leaving unconfigured"
+msgstr "boğliqlik muammolari - sozlanmagan holda qoldirilmoqda"
+
+#: apt-pkg/deb/dpkgpm.cc
+msgid ""
+"No apport report written because the error message indicates its a followup "
+"error from a previous failure."
+msgstr ""
+"apport hisoboti yozilmadi, çunki xato xabari bu avvalgi nosozlikdan kelib "
+"çiqqan xato ekanini körsatadi."
+
+#: apt-pkg/deb/dpkgpm.cc
+msgid ""
+"No apport report written because the error message indicates a disk full "
+"error"
+msgstr "apport hisoboti yozilmadi, çunki xato xabari disk tölganini körsatadi"
+
+#: apt-pkg/deb/dpkgpm.cc
+msgid ""
+"No apport report written because the error message indicates a out of memory"
+" error"
+msgstr ""
+"apport hisoboti yozilmadi, çunki xato xabari xotira yetişmasligini körsatadi"
+
+#: apt-pkg/deb/dpkgpm.cc
+msgid ""
+"No apport report written because the error message indicates an issue on the"
+" local system"
+msgstr ""
+"apport hisoboti yozilmadi, çunki xato xabari mahalliy tizimdagi muammoni "
+"körsatadi"
+
+#: apt-pkg/deb/dpkgpm.cc
+msgid ""
+"No apport report written because the error message indicates a dpkg I/O "
+"error"
+msgstr ""
+"apport hisoboti yozilmadi, çunki xato xabari dpkg I/O xatosini körsatadi"
+
+#: apt-pkg/depcache.cc
+msgid "Building dependency tree"
+msgstr "Boğliqliklar daraxti qurilmoqda"
+
+#: apt-pkg/depcache.cc
+msgid "Candidate versions"
+msgstr "Nomzod versiyalar"
+
+#: apt-pkg/depcache.cc
+msgid "Dependency generation"
+msgstr "Boğliqliklarni hosil qiliş"
+
+#: apt-pkg/depcache.cc
+msgid "Reading state information"
+msgstr "Holat maʼlumoti öqilmoqda"
+
+#: apt-pkg/depcache.cc
+#, c-format
+msgid "Failed to open StateFile %s"
+msgstr "%s StateFile ni oçib bölmadi"
+
+#: apt-pkg/depcache.cc
+#, c-format
+msgid "Failed to write temporary StateFile %s"
+msgstr "%s vaqtinçalik StateFile ni yozib bölmadi"
+
+#: apt-pkg/dirstream.cc
+#, c-format
+msgid "Failed to write file %s"
+msgstr "%s faylini yozib bölmadi"
+
+#: apt-pkg/dirstream.cc
+#, c-format
+msgid "Failed to close file %s"
+msgstr "%s faylini yopib bölmadi"
+
+#: apt-pkg/edsp.cc
+msgid "Send scenario to solver"
+msgstr "Ssenariyni hal qiluvçiga yuboriş"
+
+#: apt-pkg/edsp.cc
+msgid "Send request to solver"
+msgstr "Sörovni hal qiluvçiga yuboriş"
+
+#: apt-pkg/edsp.cc
+msgid "Prepare for receiving solution"
+msgstr "Yeçimni qabul qilişga tayyorlaniş"
+
+#: apt-pkg/edsp.cc
+msgid "External solver failed without a proper error message"
+msgstr "Taşqi hal qiluvçi tegişli xato xabarisiz işdan çiqdi"
+
+#: apt-pkg/edsp.cc apt-pkg/upgrade.cc
+msgid "Calculating upgrade"
+msgstr "Yangilaş hisoblanmoqda"
+
+#: apt-pkg/edsp.cc
+msgid "Solving dependencies"
+msgstr "Boğliqliklar hal qilinmoqda"
+
+#: apt-pkg/edsp.cc
+msgid "Execute external solver"
+msgstr "Taşqi hal qiluvçini işga tuşiriş"
+
+#: apt-pkg/edsp.cc
+msgid "Execute external planner"
+msgstr "Taşqi rejalaştiruvçini işga tuşiriş"
+
+#: apt-pkg/edsp.cc
+msgid "Send request to planner"
+msgstr "Sörovni rejalaştiruvçiga yuboriş"
+
+#: apt-pkg/edsp.cc
+msgid "Send scenario to planner"
+msgstr "Ssenariyni rejalaştiruvçiga yuboriş"
+
+#: apt-pkg/edsp.cc
+msgid "External planner failed without a proper error message"
+msgstr "Taşqi rejalaştiruvçi tegişli xato xabarisiz işdan çiqdi"
+
+#: apt-pkg/history.cc
+#, c-format
+msgid "Unknown flag: %s"
+msgstr "Nomaʼlum bayroq: %s"
+
+#: apt-pkg/history.cc
+#, c-format
+msgid "Cannot find history files: %s"
+msgstr "Tarix fayllarini topib bölmadi: %s"
+
+#: apt-pkg/history.cc
+#, c-format
+msgid "Could not open file: %s"
+msgstr "Faylni oçib bölmadi: %s"
+
+#: apt-pkg/history.cc
+#, c-format
+msgid "Could not parse file: %s"
+msgstr "Faylni tahlil qilib bölmadi: %s"
+
+#: apt-pkg/history.cc
+#, c-format
+msgid "Could not close file: %s"
+msgstr "Faylni yopib bölmadi: %s"
+
+#: apt-pkg/indexcopy.cc
+#, c-format
+msgid "Wrote %i records.\n"
+msgstr "%i ta yozuv yozildi.\n"
+
+#: apt-pkg/indexcopy.cc
+#, c-format
+msgid "Wrote %i records with %i missing files.\n"
+msgstr "%i ta yozuv yozildi, %i ta fayl yöq.\n"
+
+#: apt-pkg/indexcopy.cc
+#, c-format
+msgid "Wrote %i records with %i mismatched files\n"
+msgstr "%i ta yozuv yozildi, %i ta fayl mos kelmadi\n"
+
+#: apt-pkg/indexcopy.cc
+#, c-format
+msgid "Wrote %i records with %i missing files and %i mismatched files\n"
+msgstr "%i ta yozuv yozildi, %i ta fayl yöq va %i ta fayl mos kelmadi\n"
+
+#: apt-pkg/indexcopy.cc
+#, c-format
+msgid "Can't find authentication record for: %s"
+msgstr "Autentifikatsiya yozuvi topilmadi: %s"
+
+#: apt-pkg/indexcopy.cc
+#, c-format
+msgid "Hash mismatch for: %s"
+msgstr "Haş mos kelmadi: %s"
+
+#: apt-pkg/init.cc
+#, c-format
+msgid "Packaging system '%s' is not supported"
+msgstr "'%s' paket tizimi qöllanmaydi"
+
+#: apt-pkg/init.cc
+msgid "Unable to determine a suitable packaging system type"
+msgstr "Mos paket tizimi turini aniqlab bölmadi"
+
+#: apt-pkg/install-progress.cc
+#, c-format
+msgid "Progress: [%3li%%]"
+msgstr "Jarayon: [%3li%%]"
+
+#. send status information that we are about to fork dpkg
+#: apt-pkg/install-progress.cc
+msgid "Running dpkg"
+msgstr "dpkg işga tuşirilmoqda"
+
+#: apt-pkg/packagemanager.cc
+#, c-format
+msgid ""
+"Could not perform immediate configuration on '%s'. Please see man 5 apt.conf"
+" under APT::Immediate-Configure for details. (%d)"
+msgstr ""
+"'%s' uçun darhol sozlaşni bajarib bölmadi. Tafsilotlar uçun man 5 apt.conf "
+"dagi APT::Immediate-Configure bölimiga qarang. (%d)"
+
+#: apt-pkg/packagemanager.cc
+#, c-format
+msgid "Could not configure '%s'. "
+msgstr "'%s' ni sozlab bölmadi. "
+
+#: apt-pkg/packagemanager.cc
+#, c-format
+msgid ""
+"This installation run will require temporarily removing the essential "
+"package %s due to a Conflicts/Pre-Depends loop. This is often bad, but if "
+"you really want to do it, activate the APT::Force-LoopBreak option."
+msgstr ""
+"Bu örnatiş Conflicts/Pre-Depends halqasi sababli %s muhim paketini vaqtinça "
+"olib taşlaşni talab qiladi. Bu köpinça yomon, lekin agar haqiqatan ham şuni "
+"xohlasangiz, APT::Force-LoopBreak variantini yoqing."
+
+#: apt-pkg/pkgcache.cc
+msgid "Empty package cache"
+msgstr "Paket keşi böş"
+
+#: apt-pkg/pkgcache.cc
+msgid "The package cache file is corrupted"
+msgstr "Paket keş fayli buzilgan"
+
+#: apt-pkg/pkgcache.cc
+msgid "The package cache file is an incompatible version"
+msgstr "Paket keş fayli mos kelmaydigan versiyada"
+
+#: apt-pkg/pkgcache.cc
+#, c-format
+msgid "This APT does not support the versioning system '%s'"
+msgstr "Bu APT '%s' versiyalaş tizimini qöllamaydi"
+
+#: apt-pkg/pkgcache.cc
+#, c-format
+msgid "The package cache was built for different architectures: %s vs %s"
+msgstr "Paket keşi boşqa arxitekturalar uçun qurilgan: %s va %s"
+
+#: apt-pkg/pkgcache.cc
+msgid "The package cache file is corrupted, it has the wrong hash"
+msgstr "Paket keş fayli buzilgan, uning haşi notöğri"
+
+#: apt-pkg/pkgcache.cc
+msgid "Depends"
+msgstr "Boğliq"
+
+#: apt-pkg/pkgcache.cc
+msgid "PreDepends"
+msgstr "Oldindan boğliq"
+
+#: apt-pkg/pkgcache.cc
+msgid "Suggests"
+msgstr "Taklif qiladi"
+
+#: apt-pkg/pkgcache.cc
+msgid "Conflicts"
+msgstr "Zid"
+
+#: apt-pkg/pkgcache.cc
+msgid "Recommends"
+msgstr "Tavsiya qiladi"
+
+#: apt-pkg/pkgcache.cc
+msgid "Replaces"
+msgstr "Almaştiradi"
+
+#: apt-pkg/pkgcache.cc
+msgid "Breaks"
+msgstr "Buzadi"
+
+#: apt-pkg/pkgcache.cc
+msgid "Enhances"
+msgstr "Kengaytiradi"
+
+#: apt-pkg/pkgcache.cc
+msgid "Obsoletes"
+msgstr "Eskirtiradi"
+
+#: apt-pkg/pkgcache.cc
+msgid "important"
+msgstr "muhim"
+
+#: apt-pkg/pkgcache.cc
+msgid "required"
+msgstr "zarur"
+
+#: apt-pkg/pkgcache.cc
+msgid "standard"
+msgstr "standart"
+
+#: apt-pkg/pkgcache.cc
+msgid "extra"
+msgstr "qöşimça"
+
+#: apt-pkg/pkgcache.cc
+msgid "optional"
+msgstr "ixtiyoriy"
+
+#: apt-pkg/pkgcachegen.cc
+msgid "Cache has an incompatible versioning system"
+msgstr "Keşda mos kelmaydigan versiyalaş tizimi bor"
+
+#. TRANSLATOR: The first placeholder is a package name,
+#. the other two should be copied verbatim as they include debug info
+#: apt-pkg/pkgcachegen.cc
+#, c-format
+msgid "Error occurred while processing %s (%s%d)"
+msgstr "%s ni qayta işlaşda xato yuz berdi (%s%d)"
+
+#: apt-pkg/pkgcachegen.cc
+msgid "Wow, you exceeded the number of package names this APT is capable of."
+msgstr "Voy, siz bu APT kötara oladigan paket nomlari sonidan oşib ketdingiz."
+
+#: apt-pkg/pkgcachegen.cc
+msgid "Wow, you exceeded the number of versions this APT is capable of."
+msgstr "Voy, siz bu APT kötara oladigan versiyalar sonidan oşib ketdingiz."
+
+#: apt-pkg/pkgcachegen.cc
+msgid "Wow, you exceeded the number of descriptions this APT is capable of."
+msgstr "Voy, siz bu APT kötara oladigan tavsiflar sonidan oşib ketdingiz."
+
+#: apt-pkg/pkgcachegen.cc
+msgid "Wow, you exceeded the number of dependencies this APT is capable of."
+msgstr "Voy, siz bu APT kötara oladigan boğliqliklar sonidan oşib ketdingiz."
+
+#: apt-pkg/pkgcachegen.cc
+msgid "Reading package lists"
+msgstr "Paket röyxatlari öqilmoqda"
+
+#: apt-pkg/pkgcachegen.cc
+msgid "IO Error saving source cache"
+msgstr "Manba keşini saqlaşda IO xatosi"
+
+#: apt-pkg/pkgrecords.cc
+#, c-format
+msgid "Index file type '%s' is not supported"
+msgstr "'%s' indeks fayli turi qöllanmaydi"
+
+#: apt-pkg/policy.cc
+#, c-format
+msgid ""
+"The value '%s' is invalid for APT::Default-Release as such a release is not "
+"available in the sources"
+msgstr ""
+"'%s' qiymati APT::Default-Release uçun yaroqsiz, çunki bunday reliz "
+"manbalarda mavjud emas"
+
+#: apt-pkg/policy.cc
+#, c-format
+msgid "Invalid record in the preferences file %s, no Package header"
+msgstr "%s afzalliklar faylida yaroqsiz yozuv, Package sarlavhasi yöq"
+
+#: apt-pkg/policy.cc
+#, c-format
+msgid "Did not understand pin type %s"
+msgstr "%s pin turi tuşunilmadi"
+
+#: apt-pkg/policy.cc
+#, c-format
+msgid ""
+"%s: The special 'Pin-Priority: %s' can only be used for 'Package: *' records"
+msgstr ""
+"%s: Maxsus 'Pin-Priority: %s' faqat 'Package: *' yozuvlari uçun işlatilişi "
+"mumkin"
+
+#: apt-pkg/policy.cc
+#, c-format
+msgid "%s: Value %s is outside the range of valid pin priorities (%d to %d)"
+msgstr ""
+"%s: %s qiymati yaroqli pin ustuvorliklari oraliğidan taşqarida (%d dan %d "
+"gaça)"
+
+#: apt-pkg/policy.cc
+msgid "No priority (or zero) specified for pin"
+msgstr "Pin uçun ustuvorlik (yoki nol) körsatilmagan"
+
+#. TRANSLATOR: %u is a line number, the first %s is a filename of a file with
+#. the extension "second %s" and the third %s is a unique identifier for
+#. bugreports
+#: apt-pkg/sourcelist.cc
+#, c-format
+msgid "Malformed entry %u in %s file %s (%s)"
+msgstr "%3$s %2$s faylida %1$u-yozuv notöğri tuzilgan (%4$s)"
+
+#: apt-pkg/sourcelist.cc
+#, c-format
+msgid "Malformed line %u in source list %s (type)"
+msgstr "%2$s manbalar röyxatida %1$u-qator notöğri tuzilgan (tur)"
+
+#: apt-pkg/sourcelist.cc
+#, c-format
+msgid "Type '%s' is not known on line %u in source list %s"
+msgstr "'%1$s' turi %3$s manbalar röyxatining %2$u-qatorida nomaʼlum"
+
+#: apt-pkg/sourcelist.cc
+#, c-format
+msgid "Malformed stanza %u in source list %s (type)"
+msgstr "%2$s manbalar röyxatida %1$u-bölak notöğri tuzilgan (tur)"
+
+#: apt-pkg/sourcelist.cc
+#, c-format
+msgid "Type '%s' is not known on stanza %u in source list %s"
+msgstr "'%1$s' turi %3$s manbalar röyxatining %2$u-bo'lagida noma'lum"
+
+#: apt-pkg/sourcelist.cc apt-private/private-install.cc
+#, c-format
+msgid "Unsupported file %s given on commandline"
+msgstr "Buyruq qatorida qöllanmaydigan %s fayli berildi"
+
+#: apt-pkg/srcrecords.cc
+msgid "You must put some 'deb-src' URIs in your sources.list"
+msgstr "sources.list ga bir neçta 'deb-src' URI qöşişingiz kerak"
+
+#: apt-pkg/tagfile.cc
+#, c-format
+msgid "Cannot convert %s to integer: out of range"
+msgstr "%s ni butun songa aylantirib bölmadi: oraliqdan taşqarida"
+
+#: apt-pkg/update.cc
+msgid ""
+"Some index files failed to download. They have been ignored, or old ones "
+"used instead."
+msgstr ""
+"Baʼzi indeks fayllarini yuklab bölmadi. Ular eʼtiborsiz qoldirildi yoki "
+"örniga eskilari işlatildi."
+
+#. TRANSLATOR: Very short word to be displayed before unchanged files in 'apt-
+#. get update'
+#: apt-private/acqprogress.cc
+#, c-format
+msgid "Hit:%lu %s"
+msgstr "Bor:%lu %s"
+
+#. TRANSLATOR: Very short word to be displayed for files processed in 'apt-get
+#. update'
+#. Potentially replaced later by "Hit:", "Ign:" or "Err:" if something (bad)
+#. happens
+#: apt-private/acqprogress.cc
+#, c-format
+msgid "Get:%lu %s"
+msgstr "Oliş:%lu %s"
+
+#. TRANSLATOR: Very short word to be displayed for files in 'apt-get update'
+#. which failed to download, but the error is ignored (compare "Err:")
+#: apt-private/acqprogress.cc
+#, c-format
+msgid "Ign:%lu %s"
+msgstr "Eʼtib.:%lu %s"
+
+#. TRANSLATOR: Very short word to be displayed for files in 'apt-get update'
+#. which failed to download and the error is critical (compare "Ign:")
+#: apt-private/acqprogress.cc
+#, c-format
+msgid "Err:%lu %s"
+msgstr "Xato:%lu %s"
+
+#: apt-private/acqprogress.cc
+#, c-format
+msgid "Fetched %sB in %s (%sB/s)\n"
+msgstr "%sB %s da olindi (%sB/s)\n"
+
+#: apt-private/acqprogress.cc
+msgid " [Working]"
+msgstr " [Işlamoqda]"
+
+#: apt-private/acqprogress.cc
+#, c-format
+msgid ""
+"Media change: please insert the disc labeled\n"
+" '%s'\n"
+"in the drive '%s' and press [Enter]\n"
+msgstr ""
+"Disk almaştiriş: '%2$s' diskovodiga\n"
+" '%1$s'\n"
+"yorliğli diskni qöying va [Enter] ni bosing\n"
+
+#: apt-private/acqprogress.cc
+msgid ""
+"Do you want to accept these changes and continue updating from this "
+"repository?"
+msgstr ""
+"Bu özgarişlarni qabul qilib, uşbu ombordan yangilaşni davom ettirasizmi?"
+
+#: apt-private/private-cachefile.cc
+msgid "Correcting dependencies..."
+msgstr "Boğliqliklar tuzatilmoqda..."
+
+#: apt-private/private-cachefile.cc
+msgid " failed."
+msgstr " bajarilmadi."
+
+#: apt-private/private-cachefile.cc
+msgid "Unable to correct dependencies"
+msgstr "Boğliqliklarni tuzatib bölmadi"
+
+#: apt-private/private-cachefile.cc
+msgid "Unable to minimize the upgrade set"
+msgstr "Yangilaş töplamini kamaytirib bölmadi"
+
+#: apt-private/private-cachefile.cc
+msgid " Done"
+msgstr " Tayyor"
+
+#: apt-private/private-cachefile.cc apt-private/private-install.cc
+msgid "You might want to run 'apt --fix-broken install' to correct these."
+msgstr ""
+"Bularni tuzatiş uçun 'apt --fix-broken install' ni işga tuşiriş mumkin."
+
+#: apt-private/private-cachefile.cc apt-private/private-install.cc
+msgid ""
+"Unmet dependencies. Try 'apt --fix-broken install' with no packages (or "
+"specify a solution)."
+msgstr ""
+"Qondirilmagan boğliqliklar. Paketlarsiz 'apt --fix-broken install' ni sinab "
+"köring (yoki yeçim körsating)."
+
+#: apt-private/private-cacheset.cc apt-private/private-search.cc
+msgid "Sorting"
+msgstr "Saralanmoqda"
+
+#: apt-private/private-cacheset.cc
+#, c-format
+msgid "Note, selecting '%s' for task '%s'\n"
+msgstr "Eslatma, '%2$s' vazifasi uçun '%1$s' tanlanmoqda\n"
+
+#: apt-private/private-cacheset.cc
+#, c-format
+msgid "Note, selecting '%s' for glob '%s'\n"
+msgstr "Eslatma, '%2$s' glob uçun '%1$s' tanlanmoqda\n"
+
+#: apt-private/private-cacheset.cc
+#, c-format
+msgid "Note, selecting '%s' for regex '%s'\n"
+msgstr "Eslatma, '%2$s' regex uçun '%1$s' tanlanmoqda\n"
+
+#: apt-private/private-cacheset.cc
+#, c-format
+msgid "Package %s is a virtual package provided by:\n"
+msgstr "%s paketi virtual paket, uni quyidagilar taqdim etadi:\n"
+
+#: apt-private/private-cacheset.cc
+msgid " [Installed]"
+msgstr " [Örnatilgan]"
+
+#: apt-private/private-cacheset.cc
+msgid " [Not candidate version]"
+msgstr " [Nomzod versiya emas]"
+
+#: apt-private/private-cacheset.cc
+msgid "You should explicitly select one to install."
+msgstr "Örnatiş uçun birini aniq tanlaşingiz kerak."
+
+#: apt-private/private-cacheset.cc
+#, c-format
+msgid ""
+"Package %s is not available, but is referred to by another package.\n"
+"This may mean that the package is missing, has been obsoleted, or\n"
+"is only available from another source\n"
+msgstr ""
+"%s paketi mavjud emas, lekin boşqa paket unga murojaat qiladi.\n"
+"Bu paket yöqolgan, eskirgan yoki\n"
+"faqat boşqa manbada mavjudligini anglatişi mumkin\n"
+
+#: apt-private/private-cacheset.cc
+msgid "However the following packages replace it:"
+msgstr "Biroq quyidagi paketlar uning örnini bosadi:"
+
+#: apt-private/private-cacheset.cc
+#, c-format
+msgid "Package '%s' has no installation candidate"
+msgstr "'%s' paketining örnatiş nomzodi yöq"
+
+#: apt-private/private-cacheset.cc
+#, c-format
+msgid "Virtual packages like '%s' can't be removed\n"
+msgstr "'%s' kabi virtual paketlarni olib taşlab bölmaydi\n"
+
+#. TRANSLATORS: Note, this is not an interactive question
+#: apt-private/private-cacheset.cc apt-private/private-install.cc
+#, c-format
+msgid "Package '%s' is not installed, so not removed. Did you mean '%s'?\n"
+msgstr ""
+"'%s' paketi örnatilmagan, şuning uçun olib taşlanmadi. '%s' ni nazarda "
+"tutdingizmi?\n"
+
+#: apt-private/private-cacheset.cc apt-private/private-install.cc
+#, c-format
+msgid "Package '%s' is not installed, so not removed\n"
+msgstr "'%s' paketi örnatilmagan, şuning uçun olib taşlanmadi\n"
+
+#: apt-private/private-cacheset.cc
+#, c-format
+msgid "Note, selecting '%s' instead of '%s'\n"
+msgstr "Eslatma, '%2$s' örniga '%1$s' tanlanmoqda\n"
+
+#: apt-private/private-cmndline.cc
+msgid "Most used commands:"
+msgstr "Eng köp işlatiladigan buyruqlar:"
+
+#: apt-private/private-cmndline.cc
+#, c-format
+msgid "See %s for more information about the available commands."
+msgstr "Mavjud buyruqlar haqida köproq maʼlumot uçun %s ga qarang."
+
+#: apt-private/private-cmndline.cc
+msgid ""
+"Configuration options and syntax is detailed in apt.conf(5).\n"
+"Information about how to configure sources can be found in sources.list(5).\n"
+"Package and version choices can be expressed via apt_preferences(5).\n"
+"Security details are available in apt-secure(8).\n"
+msgstr ""
+"Sozlama variantlari va sintaksis apt.conf(5) da batafsil yoritilgan.\n"
+"Manbalarni sozlaş haqida maʼlumotni sources.list(5) da topiş mumkin.\n"
+"Paket va versiya tanlovlarini apt_preferences(5) orqali ifodalaş mumkin.\n"
+"Xavfsizlik tafsilotlari apt-secure(8) da keltirilgan.\n"
+
+#: apt-private/private-cmndline.cc
+msgid "This APT has Super Cow Powers."
+msgstr "Bu APT da Super Sigir Kuçlari bor."
+
+#: apt-private/private-cmndline.cc
+msgid "This APT helper has Super Meep Powers."
+msgstr "Bu APT yordamçisida Super Meep Kuçlari bor."
+
+#: apt-private/private-cmndline.cc
+msgid ""
+"--force-yes is deprecated, use one of the options starting with --allow "
+"instead."
+msgstr ""
+"--force-yes eskirgan, örniga --allow bilan boşlanadigan variantlardan birini"
+" işlating."
+
+#: apt-private/private-depends.cc apt-private/private-download.cc
+#: apt-private/private-show.cc cmdline/apt-mark.cc
+msgid "No packages found"
+msgstr "Heç qanday paket topilmadi"
+
+#: apt-private/private-download.cc
+msgid "WARNING: The following packages cannot be authenticated!"
+msgstr "OGOHLANTIRISH: Quyidagi paketlarni autentifikatsiya qilib bölmaydi!"
+
+#: apt-private/private-download.cc
+msgid "Authentication warning overridden.\n"
+msgstr "Autentifikatsiya ogohlantirişi bekor qilindi.\n"
+
+#: apt-private/private-download.cc
+msgid "Some packages could not be authenticated"
+msgstr "Baʼzi paketlarni autentifikatsiya qilib bölmadi"
+
+#: apt-private/private-download.cc
+msgid "Install these packages without verification?"
+msgstr "Bu paketlar tekşiruvsiz örnatilsinmi?"
+
+#: apt-private/private-download.cc
+msgid ""
+"There were unauthenticated packages and -y was used without --allow-"
+"unauthenticated"
+msgstr ""
+"Autentifikatsiyadan ötmagan paketlar bor edi va -y --allow-unauthenticated "
+"siz işlatildi"
+
+#: apt-private/private-download.cc
+#, c-format
+msgid "Couldn't determine free space in %s"
+msgstr "%s dagi böş joyni aniqlab bölmadi"
+
+#: apt-private/private-download.cc
+#, c-format
+msgid "You don't have enough free space in %s."
+msgstr "%s da yetarli böş joy yöq."
+
+#: apt-private/private-download.cc
+msgid "Unable to lock the download directory"
+msgstr "Yuklab oliş jildini qulflab bölmadi"
+
+#: apt-private/private-history.cc
+msgid "Install"
+msgstr "Örnatiş"
+
+#: apt-private/private-history.cc
+msgid "Reinstall"
+msgstr "Qayta örnatiş"
+
+#: apt-private/private-history.cc
+msgid "Upgrade"
+msgstr "Yangilaş"
+
+#: apt-private/private-history.cc
+msgid "Downgrade"
+msgstr "Pasaytiriş"
+
+#: apt-private/private-history.cc
+msgid "Remove"
+msgstr "Olib taşlaş"
+
+#: apt-private/private-history.cc
+msgid "Purge"
+msgstr "Tozalab öçiriş"
+
+#: apt-private/private-history.cc
+msgid "Undefined"
+msgstr "Aniqlanmagan"
+
+#: apt-private/private-history.cc
+msgid "ID"
+msgstr "ID"
+
+#: apt-private/private-history.cc
+msgid "Command line"
+msgstr "Buyruq qatori"
+
+#. NOTE: if date format is different,
+#. this width needs to change
+#: apt-private/private-history.cc
+msgid "Date and Time"
+msgstr "Sana va vaqt"
+
+#. width for datestring
+#: apt-private/private-history.cc
+msgid "Action"
+msgstr "Amal"
+
+#. 9 chars longest action type
+#: apt-private/private-history.cc
+msgid "Changes"
+msgstr "Özgarişlar"
+
+#: apt-private/private-history.cc
+msgid "automatic"
+msgstr "avtomatik"
+
+#: apt-private/private-history.cc
+msgid "Transaction ID"
+msgstr "Tranzaksiya ID"
+
+#: apt-private/private-history.cc
+msgid "Start time"
+msgstr "Boşlaniş vaqti"
+
+#: apt-private/private-history.cc
+msgid "End time"
+msgstr "Tugaş vaqti"
+
+#: apt-private/private-history.cc
+msgid "Requested by"
+msgstr "Söragan"
+
+#: apt-private/private-history.cc
+msgid "Error"
+msgstr "Xato"
+
+#: apt-private/private-history.cc
+msgid "Comment"
+msgstr "Izoh"
+
+#. For each performed action, print what it did to each package
+#: apt-private/private-history.cc
+msgid "Packages changed"
+msgstr "Özgargan paketlar"
+
+#: apt-private/private-history.cc
+#, c-format
+msgid "Could not find package %s"
+msgstr "%s paketi topilmadi"
+
+#: apt-private/private-history.cc
+#, c-format
+msgid "Tried to remove %s, but it is not installed"
+msgstr "%s ni olib taşlaşga urinildi, lekin u örnatilmagan"
+
+#: apt-private/private-history.cc
+#, c-format
+msgid "Could not find given version %s of %s"
+msgstr "%2$s ning berilgan %1$s versiyasi topilmadi"
+
+#: apt-private/private-history.cc
+msgid "Incorrect usage, no ID was given."
+msgstr "Notöğri foydalaniş, ID berilmadi."
+
+#: apt-private/private-history.cc
+#, c-format
+msgid "'%s' not a valid ID."
+msgstr "'%s' yaroqli ID emas."
+
+#: apt-private/private-history.cc
+#, c-format
+msgid "Transaction ID '%ld' out of bounds."
+msgstr "'%ld' tranzaksiya ID si çegaradan taşqarida."
+
+#: apt-private/private-history.cc
+#, c-format
+msgid "Could not read %s"
+msgstr "%s ni öqib bölmadi"
+
+#: apt-private/private-history.cc
+#, c-format
+msgid "Could not read: %s"
+msgstr "Öqib bölmadi: %s"
+
+#: apt-private/private-install.cc
+msgid ""
+"Some packages could not be installed. This may mean that you have\n"
+"requested an impossible situation or if you are using the unstable\n"
+"distribution that some required packages have not yet been created\n"
+"or been moved out of Incoming."
+msgstr ""
+"Baʼzi paketlarni örnatib bölmadi. Bu imkonsiz vaziyatni\n"
+"söraganingizni yoki unstable distributividan foydalansangiz,\n"
+"baʼzi zarur paketlar hali yaratilmagani yoki Incoming dan\n"
+"köçirilmaganini anglatişi mumkin."
+
+#. if (Packages == 1)
+#. {
+#. c1out << std::endl;
+#. c1out <<
+#. _("Since you only requested a single operation it is extremely likely
+#. that\n"
+#. "the package is simply not installable and a bug report against\n"
+#. "that package should be filed.") << std::endl;
+#. }
+#: apt-private/private-install.cc
+msgid "The following information may help to resolve the situation:"
+msgstr "Quyidagi maʼlumot vaziyatni hal qilişga yordam berişi mumkin:"
+
+#: apt-private/private-install.cc
+msgid "Broken packages"
+msgstr "Buzilgan paketlar"
+
+#: apt-private/private-install.cc
+msgid "Writing error report"
+msgstr "Xato hisoboti yozilmoqda"
+
+#: apt-private/private-install.cc
+msgid ""
+"Unmerged usr is no longer supported, use usrmerge to convert to a merged-usr"
+" system."
+msgstr ""
+"Birlaştirilmagan usr endi qöllanmaydi, merged-usr tizimiga ötiş uçun "
+"usrmerge dan foydalaning."
+
+#. TRANSLATORS: %s is a url to a page describing merged-usr (bookworm release
+#. notes)
+#: apt-private/private-install.cc
+#, c-format
+msgid "See %s for more details."
+msgstr "Batafsil maʼlumot uçun %s ga qarang."
+
+#: apt-private/private-install.cc
+msgid ""
+"Unable to fetch some archives, maybe run apt update or try with --fix-"
+"missing?"
+msgstr ""
+"Baʼzi arxivlarni olib bölmadi, apt update ni işga tuşirib yoki --fix-missing"
+" bilan sinab körasizmi?"
+
+#: apt-private/private-install.cc
+msgid "Internal error, InstallPackages was called with broken packages!"
+msgstr "Içki xato, InstallPackages buzilgan paketlar bilan çaqirildi!"
+
+#: apt-private/private-install.cc
+msgid "Packages need to be removed but remove is disabled."
+msgstr "Paketlarni olib taşlaş kerak, lekin olib taşlaş öçirilgan."
+
+#: apt-private/private-install.cc
+msgid ""
+"Essential packages were removed and -y was used without --allow-remove-"
+"essential."
+msgstr ""
+"Muhim paketlar olib taşlandi va -y --allow-remove-essential siz işlatildi."
+
+#: apt-private/private-install.cc
+msgid "Packages were downgraded and -y was used without --allow-downgrades."
+msgstr "Paketlar pasaytirildi va -y --allow-downgrades siz işlatildi."
+
+#: apt-private/private-install.cc
+msgid ""
+"Held packages were changed and -y was used without --allow-change-held-"
+"packages."
+msgstr ""
+"Uşlab turilgan paketlar özgartirildi va -y --allow-change-held-packages siz "
+"işlatildi."
+
+#: apt-private/private-install.cc
+msgid "Internal error, Ordering didn't finish"
+msgstr "Içki xato, tartiblaş tugamadi"
+
+#: apt-private/private-install.cc
+msgid "How odd... The sizes didn't match, email apt@packages.debian.org"
+msgstr "Qiziq... Ölçamlar mos kelmadi, apt@packages.debian.org ga yozing"
+
+#: apt-private/private-install.cc
+#, c-format
+msgid "  Download size: %sB / %sB\n"
+msgstr "  Yuklab oliş hajmi: %sB / %sB\n"
+
+#. TRANSLATOR: The required space between number and unit is already included
+#. in the replacement strings, so %sB will be correctly translate in e.g. 1,5
+#. MB
+#: apt-private/private-install.cc
+#, c-format
+msgid "Need to get %sB/%sB of archives.\n"
+msgstr "%sB/%sB arxiv oliş kerak.\n"
+
+#: apt-private/private-install.cc
+#, c-format
+msgid "  Download size: %sB\n"
+msgstr "  Yuklab oliş hajmi: %sB\n"
+
+#. TRANSLATOR: The required space between number and unit is already included
+#. in the replacement string, so %sB will be correctly translate in e.g. 1,5
+#. MB
+#: apt-private/private-install.cc
+#, c-format
+msgid "Need to get %sB of archives.\n"
+msgstr "%sB arxiv oliş kerak.\n"
+
+#: apt-private/private-install.cc
+#, c-format
+msgid "After this operation, %sB of additional disk space will be used.\n"
+msgstr "Bu amaldan keyin qöşimça %sB disk joyi işlatiladi.\n"
+
+#. TRANSLATOR: The required space between number and unit is already included
+#. in the replacement string, so %sB will be correctly translate in e.g. 1,5
+#. MB
+#: apt-private/private-install.cc
+#, c-format
+msgid "Space needed: %sB / %sB available\n"
+msgstr "Kerakli joy: %sB / %sB mavjud\n"
+
+#. TRANSLATOR: The required space between number and unit is already included
+#. in the replacement string, so %sB will be correctly translate in e.g. 1,5
+#. MB
+#: apt-private/private-install.cc
+#, c-format
+msgid "More space needed than available: %sB > %sB, installation may fail"
+msgstr ""
+"Mavjuddan köproq joy kerak: %sB > %sB, örnatiş muvaffaqiyatsiz bölişi mumkin"
+
+#. TRANSLATOR: The required space between number and unit is already included
+#. in the replacement string, so %sB will be correctly translate in e.g. 1,5
+#. MB -
+#. The first %s is the location of the boot directory (determined from
+#. Dir::Boot),
+#. and it tells the space being needed there.
+#. (We have two spaces to align with parent "space needed:"for /boot)
+#: apt-private/private-install.cc
+#, c-format
+msgid "in %s:  %sB / %sB available\n"
+msgstr "%s da:  %sB / %sB mavjud\n"
+
+#. TRANSLATOR: The required space between number and unit is already included
+#. in the replacement string, so %sB will be correctly translate in e.g. 1,5
+#. MB
+#. The first %s is the location of the boot directory (determined from
+#. Dir::Boot)
+#: apt-private/private-install.cc
+#, c-format
+msgid ""
+"More space needed in %s than available: %sB > %sB, installation may fail"
+msgstr ""
+"%s da mavjuddan köproq joy kerak: %sB > %sB, örnatiş muvaffaqiyatsiz bölişi "
+"mumkin"
+
+#: apt-private/private-install.cc
+#, c-format
+msgid "Space needed: %sB\n"
+msgstr "Kerakli joy: %sB\n"
+
+#: apt-private/private-install.cc
+#, c-format
+msgid "  Freed space: %sB\n"
+msgstr "  Böşatilgan joy: %sB\n"
+
+#. TRANSLATOR: The required space between number and unit is already included
+#. in the replacement string, so %sB will be correctly translate in e.g. 1,5
+#. MB
+#: apt-private/private-install.cc
+#, c-format
+msgid "After this operation, %sB disk space will be freed.\n"
+msgstr "Bu amaldan keyin %sB disk joyi böşatiladi.\n"
+
+#: apt-private/private-install.cc
+msgid "Trivial Only specified but this is not a trivial operation."
+msgstr "Faqat Trivial körsatilgan, lekin bu oddiy amal emas."
+
+#: apt-private/private-install.cc
+msgid ""
+"Removing essential system-critical packages is not permitted. This might "
+"break the system."
+msgstr ""
+"Tizim uçun hayotiy muhim paketlarni olib taşlaşga ruxsat yöq. Bu tizimni "
+"buzişi mumkin."
+
+#: apt-private/private-install.cc
+msgid "Continue anyway?"
+msgstr "Baribir davom etilsinmi?"
+
+#: apt-private/private-install.cc
+msgid "Continue?"
+msgstr "Davom etilsinmi?"
+
+#: apt-private/private-install.cc cmdline/apt-mark.cc
+msgid "Do you want to continue?"
+msgstr "Davom etişni xohlaysizmi?"
+
+#: apt-private/private-install.cc
+msgid "Abort."
+msgstr "Töxtatildi."
+
+#: apt-private/private-install.cc
+msgid "Some files failed to download"
+msgstr "Baʼzi fayllarni yuklab bölmadi"
+
+#: apt-private/private-install.cc apt-private/private-source.cc
+msgid "Download complete and in download only mode"
+msgstr "Yuklab oliş tugadi, faqat yuklab oliş rejimida"
+
+#: apt-private/private-install.cc
+msgid "--fix-missing and media swapping is not currently supported"
+msgstr "--fix-missing va disk almaştiriş hozirça qöllanmaydi"
+
+#: apt-private/private-install.cc
+msgid "Unable to correct missing packages."
+msgstr "Yetişmayotgan paketlarni tuzatib bölmadi."
+
+#: apt-private/private-install.cc
+msgid "Aborting install."
+msgstr "Örnatiş töxtatilmoqda."
+
+#: apt-private/private-install.cc
+msgid ""
+"The following package disappeared from your system as\n"
+"all files have been overwritten by other packages:"
+msgid_plural ""
+"The following packages disappeared from your system as\n"
+"all files have been overwritten by other packages:"
+msgstr[0] ""
+"Quyidagi paket tizimingizdan yöqoldi, çunki\n"
+"uning barça fayllari boşqa paketlar tomonidan qayta yozildi:"
+msgstr[1] ""
+"Quyidagi paketlar tizimingizdan yöqoldi, çunki\n"
+"ularning barça fayllari boşqa paketlar tomonidan qayta yozildi:"
+
+#: apt-private/private-install.cc
+msgid "Note: This is done automatically and on purpose by dpkg."
+msgstr "Eslatma: Bu dpkg tomonidan avtomatik va ataylab qilinadi."
+
+#: apt-private/private-install.cc
+msgid "We are not supposed to delete stuff, can't start AutoRemover"
+msgstr ""
+"Biz narsalarni öçirmasligimiz kerak, AutoRemover ni işga tuşirib bölmaydi"
+
+#: apt-private/private-install.cc
+msgid ""
+"Hmm, seems like the AutoRemover destroyed something which really\n"
+"shouldn't happen. Please file a bug report against apt."
+msgstr ""
+"Hmm, AutoRemover haqiqatan ham sodir bölmasligi kerak bölgan\n"
+"narsani buzganga öxşaydi. apt ga qarşi xato hisobotini yuboring."
+
+#: apt-private/private-install.cc
+msgid "Internal Error, AutoRemover broke stuff"
+msgstr "Içki xato, AutoRemover narsalarni buzdi"
+
+#: apt-private/private-install.cc
+#, c-format
+msgid "Use '%s' to remove it."
+msgid_plural "Use '%s' to remove them."
+msgstr[0] "Uni olib taşlaş uçun '%s' dan foydalaning."
+msgstr[1] "Ularni olib taşlaş uçun '%s' dan foydalaning."
+
+#: apt-private/private-install.cc
+msgid ""
+"The following package was automatically installed and is no longer required:"
+msgid_plural ""
+"The following packages were automatically installed and are no longer "
+"required:"
+msgstr[0] "Quyidagi paket avtomatik örnatilgan va endi kerak emas:"
+msgstr[1] "Quyidagi paketlar avtomatik örnatilgan va endi kerak emas:"
+
+#: apt-private/private-install.cc
+#, c-format
+msgid "%lu package was automatically installed and is no longer required.\n"
+msgid_plural ""
+"%lu packages were automatically installed and are no longer required.\n"
+msgstr[0] "%lu ta paket avtomatik örnatilgan va endi kerak emas.\n"
+msgstr[1] "%lu ta paket avtomatik örnatilgan va endi kerak emas.\n"
+
+#: apt-private/private-install.cc
+msgid "Result calculated by the 3.0 solver."
+msgstr "Natija 3.0 hal qiluvçi tomonidan hisoblandi."
+
+#: apt-private/private-install.cc
+msgid "Suggested packages:"
+msgstr "Taklif qilingan paketlar:"
+
+#: apt-private/private-install.cc
+msgid "Recommended packages:"
+msgstr "Tavsiya etilgan paketlar:"
+
+#: apt-private/private-install.cc
+msgid "The following additional packages will be installed:"
+msgstr "Quyidagi qöşimça paketlar örnatiladi:"
+
+#: apt-private/private-install.cc
+#, c-format
+msgid "Skipping %s, it is already installed and upgrade is not set.\n"
+msgstr ""
+"%s ötkazib yuborilmoqda, u allaqaçon örnatilgan va yangilaş belgilanmagan.\n"
+
+#: apt-private/private-install.cc
+#, c-format
+msgid "Skipping %s, it is not installed and only upgrades are requested.\n"
+msgstr ""
+"%s ötkazib yuborilmoqda, u örnatilmagan va faqat yangilaşlar söralgan.\n"
+
+#: apt-private/private-install.cc
+#, c-format
+msgid "Reinstallation of %s is not possible, it cannot be downloaded.\n"
+msgstr "%s ni qayta örnatib bölmaydi, uni yuklab olib bölmaydi.\n"
+
+#. TRANSLATORS: First string is package name, second is version
+#: apt-private/private-install.cc
+#, c-format
+msgid "%s is already the newest version (%s).\n"
+msgstr "%s allaqaçon eng yangi versiyada (%s).\n"
+
+#: apt-private/private-install.cc cmdline/apt-get.cc cmdline/apt-mark.cc
+#, c-format
+msgid "%s set to manually installed.\n"
+msgstr "%s qölda örnatilgan deb belgilandi.\n"
+
+#: apt-private/private-install.cc
+#, c-format
+msgid "Selected version '%s' (%s) for '%s'\n"
+msgstr "'%3$s' uçun '%1$s' (%2$s) versiyasi tanlandi\n"
+
+#: apt-private/private-install.cc
+#, c-format
+msgid "Selected version '%s' (%s) for '%s' because of '%s'\n"
+msgstr "'%4$s' sababli '%3$s' uçun '%1$s' (%2$s) versiyasi tanlandi\n"
+
+#: apt-private/private-list.cc
+msgid "Listing"
+msgstr "Röyxat tuzilmoqda"
+
+#: apt-private/private-list.cc
+#, c-format
+msgid "There is %i additional version. Please use the '-a' switch to see it"
+msgid_plural ""
+"There are %i additional versions. Please use the '-a' switch to see them."
+msgstr[0] "Yana %i ta versiya bor. Uni köriş uçun '-a' kalitidan foydalaning"
+msgstr[1] ""
+"Yana %i ta versiya bor. Ularni köriş uçun '-a' kalitidan foydalaning."
+
+#. TRANSLATORS: placeholder is a binary name like apt or apt-get
+#: apt-private/private-main.cc
+#, c-format
+msgid ""
+"NOTE: This is only a simulation!\n"
+"      %s needs root privileges for real execution.\n"
+"      Keep also in mind that locking is deactivated,\n"
+"      so don't depend on the relevance to the real current situation!\n"
+msgstr ""
+"ESLATMA: Bu faqat simulyatsiya!\n"
+"      Haqiqiy bajariş uçun %s ga root huquqlari kerak.\n"
+"      Şuni ham yodda tutingki, qulflaş öçirilgan,\n"
+"      şuning uçun bunga haqiqiy joriy vaziyat sifatida tayanmang!\n"
+
+#: apt-private/private-output.cc apt-private/private-show.cc
+msgid "unknown"
+msgstr "nomaʼlum"
+
+#: apt-private/private-output.cc
+#, c-format
+msgid "[installed,upgradable to: %s]"
+msgstr "[örnatilgan, yangilaş mumkin: %s]"
+
+#: apt-private/private-output.cc
+msgid "[installed,local]"
+msgstr "[örnatilgan, mahalliy]"
+
+#: apt-private/private-output.cc
+msgid "[installed,auto-removable]"
+msgstr "[örnatilgan, avto-olib taşlanadigan]"
+
+#: apt-private/private-output.cc
+msgid "[installed,automatic]"
+msgstr "[örnatilgan, avtomatik]"
+
+#: apt-private/private-output.cc
+msgid "[installed]"
+msgstr "[örnatilgan]"
+
+#: apt-private/private-output.cc
+#, c-format
+msgid "[upgradable from: %s]"
+msgstr "[yangilaş mumkin: %s dan]"
+
+#: apt-private/private-output.cc
+msgid "[residual-config]"
+msgstr "[qoldiq-sozlama]"
+
+#: apt-private/private-output.cc
+#, c-format
+msgid "but %s is installed"
+msgstr "lekin %s örnatilgan"
+
+#: apt-private/private-output.cc
+#, c-format
+msgid "but %s is to be installed"
+msgstr "lekin %s örnatilişi kerak"
+
+#: apt-private/private-output.cc
+msgid "but it is not installable"
+msgstr "lekin uni örnatib bölmaydi"
+
+#: apt-private/private-output.cc
+msgid "but it is a virtual package"
+msgstr "lekin u virtual paket"
+
+#: apt-private/private-output.cc
+msgid "but it is not going to be installed"
+msgstr "lekin u örnatilmaydi"
+
+#: apt-private/private-output.cc
+msgid "but it is not installed"
+msgstr "lekin u örnatilmagan"
+
+#: apt-private/private-output.cc
+msgid " or"
+msgstr " yoki"
+
+#: apt-private/private-output.cc
+msgid "The following packages have unmet dependencies:"
+msgstr "Quyidagi paketlarda qondirilmagan boğliqliklar bor:"
+
+#: apt-private/private-output.cc
+msgid "Unsatisfied dependencies:"
+msgstr "Qondirilmagan boğliqliklar:"
+
+#: apt-private/private-output.cc
+msgid "The following NEW packages will be installed:"
+msgstr "Quyidagi YANGI paketlar örnatiladi:"
+
+#: apt-private/private-output.cc
+msgid "Installing:"
+msgstr "Örnatilmoqda:"
+
+#: apt-private/private-output.cc
+msgid "Installing dependencies:"
+msgstr "Boğliqliklar örnatilmoqda:"
+
+#: apt-private/private-output.cc
+msgid "REMOVING:"
+msgstr "OLIB TASHLANMOQDA:"
+
+#: apt-private/private-output.cc
+msgid "The following packages will be REMOVED:"
+msgstr "Quyidagi paketlar OLIB TASHLANADI:"
+
+#: apt-private/private-output.cc
+msgid "The following upgrades have been deferred due to phasing:"
+msgstr "Quyidagi yangilaşlar bosqiçma-bosqich çiqariş sababli keçiktirildi:"
+
+#: apt-private/private-output.cc
+msgid "Not upgrading yet due to phasing:"
+msgstr "Bosqiçma-bosqich çiqariş sababli hali yangilanmayapti:"
+
+#: apt-private/private-output.cc
+msgid "Not upgrading:"
+msgstr "Yangilanmayapti:"
+
+#: apt-private/private-output.cc
+msgid "The following packages have been kept back:"
+msgstr "Quyidagi paketlar uşlab qolindi:"
+
+#: apt-private/private-output.cc
+msgid "The following packages will be upgraded:"
+msgstr "Quyidagi paketlar yangilanadi:"
+
+#: apt-private/private-output.cc
+msgid "Upgrading:"
+msgstr "Yangilanmoqda:"
+
+#: apt-private/private-output.cc
+msgid "DOWNGRADING:"
+msgstr "PASAYTIRILMOQDA:"
+
+#: apt-private/private-output.cc
+msgid "The following packages will be DOWNGRADED:"
+msgstr "Quyidagi paketlar PASAYTIRILADI:"
+
+#: apt-private/private-output.cc
+msgid "Changing held packages:"
+msgstr "Uşlab turilgan paketlar özgartirilmoqda:"
+
+#: apt-private/private-output.cc
+msgid "The following held packages will be changed:"
+msgstr "Quyidagi uşlab turilgan paketlar özgartiriladi:"
+
+#: apt-private/private-output.cc
+#, c-format
+msgid "%s (due to %s)"
+msgstr "%s (%s sababli)"
+
+#: apt-private/private-output.cc
+msgid ""
+"WARNING: The following essential packages will be removed.\n"
+"This should NOT be done unless you know exactly what you are doing!"
+msgstr ""
+"OGOHLANTIRISH: Quyidagi muhim paketlar olib taşlanadi.\n"
+"Nima qilayotganingizni aniq bilmasangiz, buni QILMASLIK kerak!"
+
+#: apt-private/private-output.cc
+msgid "Summary:"
+msgstr "Xulosa:"
+
+#: apt-private/private-output.cc
+#, c-format
+msgid "%lu upgraded, %lu newly installed, "
+msgstr "%lu ta yangilandi, %lu ta yangi örnatildi, "
+
+#: apt-private/private-output.cc
+#, c-format
+msgid "Upgrading: %lu, Installing: %lu, "
+msgstr "Yangilanmoqda: %lu, Örnatilmoqda: %lu, "
+
+#: apt-private/private-output.cc
+#, c-format
+msgid "%lu reinstalled, "
+msgstr "%lu ta qayta örnatildi, "
+
+#: apt-private/private-output.cc
+#, c-format
+msgid "Reinstalling: %lu, "
+msgstr "Qayta örnatilmoqda: %lu, "
+
+#: apt-private/private-output.cc
+#, c-format
+msgid "%lu downgraded, "
+msgstr "%lu ta pasaytirildi, "
+
+#: apt-private/private-output.cc
+#, c-format
+msgid "Downgrading: %lu, "
+msgstr "Pasaytirilmoqda: %lu, "
+
+#: apt-private/private-output.cc
+#, c-format
+msgid "%lu to remove and %lu not upgraded.\n"
+msgstr "%lu ta olib taşlanadi va %lu ta yangilanmaydi.\n"
+
+#: apt-private/private-output.cc
+#, c-format
+msgid "Removing: %lu, Not Upgrading: %lu\n"
+msgstr "Olib taşlanmoqda: %lu, Yangilanmayapti: %lu\n"
+
+#: apt-private/private-output.cc
+#, c-format
+msgid "%lu not fully installed or removed.\n"
+msgstr "%lu ta töliq örnatilmagan yoki olib taşlanmagan.\n"
+
+#. TRANSLATOR: Yes/No question help-text: defaulting to Y[es]
+#. e.g. "Do you want to continue? [Y/n] "
+#. The user has to answer with an input matching the
+#. YESEXPR/NOEXPR defined in your l10n.
+#: apt-private/private-output.cc
+msgid "[Y/n]"
+msgstr "[H/y]"
+
+#. TRANSLATOR: Yes/No question help-text: defaulting to N[o]
+#. e.g. "Should this file be removed? [y/N] "
+#. The user has to answer with an input matching the
+#. YESEXPR/NOEXPR defined in your l10n.
+#: apt-private/private-output.cc
+msgid "[y/N]"
+msgstr "[h/Y]"
+
+#. TRANSLATOR: "Yes" answer printed for a yes/no question if --assume-yes is
+#. set
+#: apt-private/private-output.cc
+msgid "Y"
+msgstr "H"
+
+#. TRANSLATOR: "No" answer printed for a yes/no question if --assume-no is set
+#: apt-private/private-output.cc apt-private/private-sources.cc
+msgid "N"
+msgstr "Y"
+
+#: apt-private/private-search.cc
+msgid "You must give at least one search pattern"
+msgstr "Kamida bitta qidiruv namunasini berişingiz kerak"
+
+#: apt-private/private-search.cc
+msgid "Full Text Search"
+msgstr "Töliq matnli qidiruv"
+
+#: apt-private/private-show.cc
+#, c-format
+msgid "There is %i additional record. Please use the '-a' switch to see it"
+msgid_plural ""
+"There are %i additional records. Please use the '-a' switch to see them."
+msgstr[0] "Yana %i ta yozuv bor. Uni köriş uçun '-a' kalitidan foydalaning"
+msgstr[1] ""
+"Yana %i ta yozuv bor. Ularni köriş uçun '-a' kalitidan foydalaning."
+
+#: apt-private/private-show.cc
+msgid "not a real package (virtual)"
+msgstr "haqiqiy paket emas (virtual)"
+
+#: apt-private/private-show.cc
+msgid "Package files:"
+msgstr "Paket fayllari:"
+
+#: apt-private/private-show.cc
+msgid "Cache is out of sync, can't x-ref a package file"
+msgstr "Keş sinxron emas, paket fayliga havola qilib bölmaydi"
+
+#. Show any packages have explicit pins
+#: apt-private/private-show.cc
+msgid "Pinned packages:"
+msgstr "Mahkamlangan paketlar:"
+
+#. Print the package name and the version we are forcing to
+#: apt-private/private-show.cc
+#, c-format
+msgid "%s -> %s with priority %d\n"
+msgstr "%s -> %s, ustuvorlik %d\n"
+
+#: apt-private/private-show.cc
+msgid "  Installed: "
+msgstr "  Örnatilgan: "
+
+#: apt-private/private-show.cc
+msgid "  Candidate: "
+msgstr "  Nomzod: "
+
+#: apt-private/private-show.cc
+msgid "(none)"
+msgstr "(yöq)"
+
+#. Show the priority tables
+#: apt-private/private-show.cc
+msgid "  Version table:"
+msgstr "  Versiyalar jadvali:"
+
+#: apt-private/private-show.cc
+msgid "phased"
+msgstr "bosqiçli"
+
+#: apt-private/private-source.cc
+#, c-format
+msgid "Can not find a package for architecture '%s'"
+msgstr "'%s' arxitekturasi uçun paket topilmadi"
+
+#: apt-private/private-source.cc
+#, c-format
+msgid "Can not find a package '%s' with version '%s'"
+msgstr "'%2$s' versiyali '%1$s' paketi topilmadi"
+
+#: apt-private/private-source.cc
+#, c-format
+msgid "Can not find a package '%s' with release '%s'"
+msgstr "'%2$s' relizli '%1$s' paketi topilmadi"
+
+#: apt-private/private-source.cc
+#, c-format
+msgid "Picking '%s' as source package instead of '%s'\n"
+msgstr "'%2$s' örniga manba paketi sifatida '%1$s' tanlanmoqda\n"
+
+#: apt-private/private-source.cc
+#, c-format
+msgid "Can not find version '%s' of package '%s'"
+msgstr "'%2$s' paketining '%1$s' versiyasi topilmadi"
+
+#: apt-private/private-source.cc
+msgid "Must specify at least one package to fetch source for"
+msgstr "Manbasini oliş uçun kamida bitta paket körsatiş kerak"
+
+#: apt-private/private-source.cc
+#, c-format
+msgid "Unable to find a source package for %s"
+msgstr "%s uçun manba paketi topilmadi"
+
+#: apt-private/private-source.cc
+#, c-format
+msgid ""
+"NOTICE: '%s' packaging is maintained in the '%s' version control system at:\n"
+"%s\n"
+msgstr ""
+"DIQQAT: '%s' paketlaş '%s' versiyalarni boşqariş tizimida quyidagi manzilda yuritiladi:\n"
+"%s\n"
+
+#: apt-private/private-source.cc
+#, c-format
+msgid ""
+"Please use:\n"
+"%s\n"
+"to retrieve the latest (possibly unreleased) updates to the package.\n"
+msgstr ""
+"Paketning eng sönggi (ehtimol çiqarilmagan) yangilanişlarini oliş uçun\n"
+"%s\n"
+"buyruğidan foydalaning.\n"
+
+#: apt-private/private-source.cc
+#, c-format
+msgid "Skipping already downloaded file '%s'\n"
+msgstr "Allaqaçon yuklab olingan '%s' fayli ötkazib yuborilmoqda\n"
+
+#. TRANSLATOR: The required space between number and unit is already included
+#. in the replacement strings, so %sB will be correctly translate in e.g. 1,5
+#. MB
+#: apt-private/private-source.cc
+#, c-format
+msgid "Need to get %sB/%sB of source archives.\n"
+msgstr "%sB/%sB manba arxivlarini oliş kerak.\n"
+
+#. TRANSLATOR: The required space between number and unit is already included
+#. in the replacement string, so %sB will be correctly translate in e.g. 1,5
+#. MB
+#: apt-private/private-source.cc
+#, c-format
+msgid "Need to get %sB of source archives.\n"
+msgstr "%sB manba arxivlarini oliş kerak.\n"
+
+#: apt-private/private-source.cc
+#, c-format
+msgid "Fetch source %s\n"
+msgstr "%s manbasini oliş\n"
+
+#: apt-private/private-source.cc
+msgid "Failed to fetch some archives."
+msgstr "Baʼzi arxivlarni olib bölmadi."
+
+#: apt-private/private-source.cc
+#, c-format
+msgid "Skipping unpack of already unpacked source in %s\n"
+msgstr "%s dagi allaqaçon oçilgan manbani oçiş ötkazib yuborilmoqda\n"
+
+#: apt-private/private-source.cc
+#, c-format
+msgid "Unpack command '%s' failed.\n"
+msgstr "'%s' oçiş buyruği bajarilmadi.\n"
+
+#: apt-private/private-source.cc
+msgid "Check if the 'dpkg-dev' package is installed.\n"
+msgstr "'dpkg-dev' paketi örnatilganligini tekşiring.\n"
+
+#: apt-private/private-source.cc
+#, c-format
+msgid "Build command '%s' failed.\n"
+msgstr "'%s' quriş buyruği bajarilmadi.\n"
+
+#: apt-private/private-source.cc
+#, c-format
+msgid "Unable to get build-dependency information for %s"
+msgstr "%s uçun quriş boğliqligi maʼlumotini olib bölmadi"
+
+#: apt-private/private-source.cc
+#, c-format
+msgid "%s has no build depends.\n"
+msgstr "%s ning quriş boğliqliklari yöq.\n"
+
+#: apt-private/private-source.cc
+#, c-format
+msgid ""
+"No architecture information available for %s. See apt.conf(5) "
+"APT::Architectures for setup"
+msgstr ""
+"%s uçun arxitektura maʼlumoti yöq. Sozlaş uçun apt.conf(5) dagi "
+"APT::Architectures ga qarang"
+
+#: apt-private/private-source.cc
+msgid "Must specify at least one package to check builddeps for"
+msgstr "Quriş boğliqliklarini tekşiriş uçun kamida bitta paket körsatiş kerak"
+
+#: apt-private/private-source.cc
+#, c-format
+msgid ""
+"Invalid operator '%c' at offset %d, did you mean '%c%c' or '%c='? - in: %s"
+msgstr ""
+"%2$d örinda yaroqsiz '%1$c' operatori, '%3$c%4$c' yoki '%5$c=' ni nazarda "
+"tutdingizmi? - içida: %6$s"
+
+#: apt-private/private-source.cc
+#, c-format
+msgid "Note, using directory '%s' to get the build dependencies\n"
+msgstr "Eslatma, quriş boğliqliklarini oliş uçun '%s' jildi işlatilmoqda\n"
+
+#: apt-private/private-source.cc
+#, c-format
+msgid "Note, using file '%s' to get the build dependencies\n"
+msgstr "Eslatma, quriş boğliqliklarini oliş uçun '%s' fayli işlatilmoqda\n"
+
+#: apt-private/private-source.cc
+msgid "Failed to process build dependencies"
+msgstr "Quriş boğliqliklarini qayta işlab bölmadi"
+
+#: apt-private/private-sources.cc
+#, c-format
+msgid "Failed to parse %s. Edit again? "
+msgstr "%s ni tahlil qilib bölmadi. Qayta tahrirlansinmi? "
+
+#: apt-private/private-sources.cc
+#, c-format
+msgid "Your '%s' file changed, please run 'apt-get update'.\n"
+msgstr "'%s' faylingiz özgardi, 'apt-get update' ni işga tuşiring.\n"
+
+#: apt-private/private-sources.cc
+#, c-format
+msgid "Rewrite %zu sources?"
+msgstr "%zu ta manba qayta yozilsinmi?"
+
+#: apt-private/private-unmet.cc
+#, c-format
+msgid "Package %s version %s has an unmet dep:\n"
+msgstr "%s paketining %s versiyasida qondirilmagan boğliqlik bor:\n"
+
+#: apt-private/private-update.cc
+msgid "The update command takes no arguments"
+msgstr "update buyruği argument qabul qilmaydi"
+
+#. TRANSLATOR: the first two are manpage references, the last the URI from a
+#. sources.list
+#: apt-private/private-update.cc
+#, c-format
+msgid ""
+"Usage of %s should be preferred over embedding login information directly in"
+" the %s entry for '%s'"
+msgstr ""
+"'%3$s' uçun %2$s yozuviga kiriş maʼlumotlarini bevosita joylaşdan köra %1$s "
+"dan foydalaniş afzal"
+
+#. TRANSLATOR: the first is manpage reference, the last the URI from a
+#. sources.list
+#: apt-private/private-update.cc
+#, c-format
+msgid "The %s entry for '%s' should be upgraded to deb822 .sources"
+msgstr "'%2$s' uçun %1$s yozuvini deb822 .sources ga yangilaş kerak"
+
+#. TRANSLATOR: the first is manpage reference, the last the URI from a
+#. sources.list
+#: apt-private/private-update.cc
+#, c-format
+msgid "Missing Signed-By in the %s entry for '%s'"
+msgstr "'%2$s' uçun %1$s yozuvida Signed-By yöq"
+
+#: apt-private/private-update.cc
+msgid ""
+"Consider migrating all sources.list(5) entries to the deb822 .sources format"
+msgstr ""
+"Barça sources.list(5) yozuvlarini deb822 .sources formatiga ötkazişni körib "
+"çiqing"
+
+#: apt-private/private-update.cc
+msgid ""
+"The deb822 .sources format supports both embedded as well as external "
+"OpenPGP keys"
+msgstr ""
+"deb822 .sources formati ham içki, ham taşqi OpenPGP kalitlarini qöllaydi"
+
+#: apt-private/private-update.cc
+msgid ""
+"See apt-secure(8) for best practices in configuring repository signing."
+msgstr ""
+"Ombor imzosini sozlaşning eng yaxşi usullari uçun apt-secure(8) ga qarang."
+
+#: apt-private/private-update.cc
+msgid "Some sources can be modernized. Run 'apt modernize-sources' to do so."
+msgstr ""
+"Baʼzi manbalarni zamonaviylaştiriş mumkin. Buning uçun 'apt modernize-"
+"sources' ni işga tuşiring."
+
+#: apt-private/private-update.cc
+#, c-format
+msgid "%i package can be upgraded. Run 'apt list --upgradable' to see it.\n"
+msgid_plural ""
+"%i packages can be upgraded. Run 'apt list --upgradable' to see them.\n"
+msgstr[0] ""
+"%i ta paketni yangilaş mumkin. Uni köriş uçun 'apt list --upgradable' ni "
+"işga tuşiring.\n"
+msgstr[1] ""
+"%i ta paketni yangilaş mumkin. Ularni köriş uçun 'apt list --upgradable' ni "
+"işga tuşiring.\n"
+
+#: apt-private/private-update.cc
+msgid "All packages are up to date."
+msgstr "Barça paketlar yangi."
+
+#: cmdline/apt-cache.cc cmdline/apt-mark.cc
+#, c-format
+msgid "%s does not take any arguments"
+msgstr "%s heç qanday argument qabul qilmaydi"
+
+#: cmdline/apt-cache.cc
+msgid "Total package names: "
+msgstr "Jami paket nomlari: "
+
+#: cmdline/apt-cache.cc
+msgid "Total package structures: "
+msgstr "Jami paket tuzilmalari: "
+
+#: cmdline/apt-cache.cc
+msgid "  Normal packages: "
+msgstr "  Oddiy paketlar: "
+
+#: cmdline/apt-cache.cc
+msgid "  Pure virtual packages: "
+msgstr "  Sof virtual paketlar: "
+
+#: cmdline/apt-cache.cc
+msgid "  Single virtual packages: "
+msgstr "  Yakka virtual paketlar: "
+
+#: cmdline/apt-cache.cc
+msgid "  Mixed virtual packages: "
+msgstr "  Aralaş virtual paketlar: "
+
+#: cmdline/apt-cache.cc
+msgid "  Missing: "
+msgstr "  Yöq: "
+
+#: cmdline/apt-cache.cc
+msgid "Total distinct source versions: "
+msgstr "Jami alohida manba versiyalari: "
+
+#: cmdline/apt-cache.cc
+msgid "Total distinct versions: "
+msgstr "Jami alohida versiyalar: "
+
+#: cmdline/apt-cache.cc
+msgid "Total distinct descriptions: "
+msgstr "Jami alohida tavsiflar: "
+
+#: cmdline/apt-cache.cc
+msgid "Total dependencies: "
+msgstr "Jami boğliqliklar: "
+
+#: cmdline/apt-cache.cc
+msgid "Total ver/file relations: "
+msgstr "Jami versiya/fayl boğlanişlari: "
+
+#: cmdline/apt-cache.cc
+msgid "Total Desc/File relations: "
+msgstr "Jami tavsif/fayl boğlanişlari: "
+
+#: cmdline/apt-cache.cc
+msgid "Total Provides mappings: "
+msgstr "Jami Provides moslaşuvlari: "
+
+#: cmdline/apt-cache.cc
+msgid "Total globbed strings: "
+msgstr "Jami glob qatorlari: "
+
+#: cmdline/apt-cache.cc
+msgid "Total slack space: "
+msgstr "Jami böş joy: "
+
+#: cmdline/apt-cache.cc
+msgid "Total space accounted for: "
+msgstr "Jami hisobga olingan joy: "
+
+#: cmdline/apt-cache.cc
+msgid "This command is deprecated. Please use 'apt-mark showauto' instead."
+msgstr "Bu buyruq eskirgan. Örniga 'apt-mark showauto' dan foydalaning."
+
+#: cmdline/apt-cache.cc
+msgid ""
+"Usage: apt-cache [options] command\n"
+"       apt-cache [options] show pkg1 [pkg2 ...]\n"
+"\n"
+"apt-cache queries and displays available information about installed\n"
+"and installable packages. It works exclusively on the data acquired\n"
+"into the local cache via the 'update' command of e.g. apt-get. The\n"
+"displayed information may therefore be outdated if the last update was\n"
+"too long ago, but in exchange apt-cache works independently of the\n"
+"availability of the configured sources (e.g. offline).\n"
+msgstr ""
+"Foydalaniş: apt-cache [options] command\n"
+"       apt-cache [options] show pkg1 [pkg2 ...]\n"
+"\n"
+"apt-cache örnatilgan va örnatiş mumkin bölgan paketlar haqidagi\n"
+"maʼlumotlarni söraydi va körsatadi. U faqat masalan apt-get ning\n"
+"'update' buyruği orqali mahalliy keşga olingan maʼlumotlar bilan\n"
+"işlaydi. Şuning uçun oxirgi yangilaş ança oldin bölgan bölsa,\n"
+"körsatilgan maʼlumot eskirgan bölişi mumkin, lekin buning evaziga\n"
+"apt-cache sozlangan manbalar mavjudligidan mustaqil işlaydi (masalan, oflayn).\n"
+
+#: cmdline/apt-cache.cc
+msgid "Show source records"
+msgstr "Manba yozuvlarini körsatiş"
+
+#: cmdline/apt-cache.cc
+msgid "Search the package list for a regex pattern"
+msgstr "Paketlar röyxatidan regex namunasi böyiça qidiriş"
+
+#: cmdline/apt-cache.cc
+msgid "Show raw dependency information for a package"
+msgstr "Paket uçun xom boğliqlik maʼlumotini körsatiş"
+
+#: cmdline/apt-cache.cc
+msgid "Show reverse dependency information for a package"
+msgstr "Paket uçun teskari boğliqlik maʼlumotini körsatiş"
+
+#: cmdline/apt-cache.cc
+msgid "Show a readable record for the package"
+msgstr "Paket uçun öqiladigan yozuvni körsatiş"
+
+#: cmdline/apt-cache.cc
+msgid "List the names of all packages in the system"
+msgstr "Tizimdagi barça paketlar nomlarini sanab ötiş"
+
+#: cmdline/apt-cache.cc
+msgid "Show policy settings"
+msgstr "Siyosat sozlamalarini körsatiş"
+
+#: cmdline/apt-cdrom.cc
+msgid "Please provide a name for this Disc, such as 'Debian 5.0.3 Disk 1'"
+msgstr "Bu Disk uçun nom bering, masalan 'Debian 5.0.3 Disk 1'"
+
+#: cmdline/apt-cdrom.cc
+msgid "Please insert a Disc in the drive and press [Enter]"
+msgstr "Diskovodga disk qöying va [Enter] ni bosing"
+
+#: cmdline/apt-cdrom.cc
+#, c-format
+msgid "Failed to mount '%s' to '%s'"
+msgstr "'%s' ni '%s' ga ulab bölmadi"
+
+#: cmdline/apt-cdrom.cc
+msgid ""
+"No CD-ROM could be auto-detected or found using the default mount point.\n"
+"You may try the --cdrom option to set the CD-ROM mount point.\n"
+"See 'man apt-cdrom' for more information about the CD-ROM auto-detection and mount point."
+msgstr ""
+"Heç qanday CD-ROM avtomatik aniqlanmadi yoki standart ulaniş nuqtasida topilmadi.\n"
+"CD-ROM ulaniş nuqtasini belgilaş uçun --cdrom variantini sinab körişingiz mumkin.\n"
+"CD-ROM ni avtomatik aniqlaş va ulaniş nuqtasi haqida köproq maʼlumot uçun 'man apt-cdrom' ga qarang."
+
+#: cmdline/apt-cdrom.cc
+msgid "Repeat this process for the rest of the CDs in your set."
+msgstr "Bu jarayonni töplamingizdagi qolgan CD lar uçun takrorlang."
+
+#: cmdline/apt-cdrom.cc
+msgid ""
+"Usage: apt-cdrom [options] command\n"
+"\n"
+"apt-cdrom is used to add CDROM's, USB flashdrives and other removable\n"
+"media types as package sources to APT. The mount point and device\n"
+"information is taken from apt.conf(5), udev(7) and fstab(5).\n"
+msgstr ""
+"Foydalaniş: apt-cdrom [options] command\n"
+"\n"
+"apt-cdrom CDROM, USB fleşka va boşqa olinadigan\n"
+"muhit turlarini APT uçun paket manbalari sifatida qöşiş uçun işlatiladi.\n"
+"Ulaniş nuqtasi va qurilma maʼlumoti apt.conf(5), udev(7) va fstab(5) dan olinadi.\n"
+
+#: cmdline/apt-config.cc
+msgid "Arguments not in pairs"
+msgstr "Argumentlar juft emas"
+
+#: cmdline/apt-config.cc
+msgid ""
+"Usage: apt-config [options] command\n"
+"\n"
+"apt-config is an interface to the configuration settings used by\n"
+"all APT tools, mainly intended for debugging and shell scripting.\n"
+msgstr ""
+"Foydalaniş: apt-config [options] command\n"
+"\n"
+"apt-config barça APT vositalari işlatadigan sozlamalar interfeysi bölib,\n"
+"asosan nosozliklarni tuzatiş va shell skriptlari uçun möljallangan.\n"
+
+#: cmdline/apt-config.cc
+msgid "get configuration values via shell evaluation"
+msgstr "sozlama qiymatlarini shell orqali oliş"
+
+#: cmdline/apt-config.cc
+msgid "show the active configuration setting"
+msgstr "faol sozlamani körsatiş"
+
+#: cmdline/apt-dump-solver.cc
+msgid ""
+"Usage: apt-dump-solver\n"
+"\n"
+"apt-dump-solver is an interface to store an EDSP scenario in\n"
+"a file and optionally forwards it to another solver.\n"
+msgstr ""
+"Foydalaniş: apt-dump-solver\n"
+"\n"
+"apt-dump-solver EDSP ssenariysini faylga saqlaş va uni ixtiyoriy\n"
+"ravişda boşqa hal qiluvçiga uzatiş uçun interfeys.\n"
+
+#: cmdline/apt-extracttemplates.cc
+msgid ""
+"Usage: apt-extracttemplates file1 [file2 ...]\n"
+"\n"
+"apt-extracttemplates is used to extract config and template files\n"
+"from debian packages. It is used mainly by debconf(1) to prompt for\n"
+"configuration questions before installation of packages.\n"
+msgstr ""
+"Foydalaniş: apt-extracttemplates file1 [file2 ...]\n"
+"\n"
+"apt-extracttemplates debian paketlaridan sozlama va şablon fayllarini\n"
+"çiqarib oliş uçun işlatiladi. U asosan debconf(1) tomonidan paketlarni\n"
+"örnatişdan oldin sozlaş savollarini beriş uçun işlatiladi.\n"
+
+#: cmdline/apt-extracttemplates.cc
+msgid "Cannot get debconf version. Is debconf installed?"
+msgstr "debconf versiyasini olib bölmadi. debconf örnatilganmi?"
+
+#: cmdline/apt-get.cc
+#, c-format
+msgid "Couldn't find package %s"
+msgstr "%s paketi topilmadi"
+
+#: cmdline/apt-get.cc cmdline/apt-mark.cc
+#, c-format
+msgid "%s set to automatically installed.\n"
+msgstr "%s avtomatik örnatilgan deb belgilandi.\n"
+
+#: cmdline/apt-get.cc cmdline/apt-mark.cc
+msgid ""
+"This command is deprecated. Please use 'apt-mark auto' and 'apt-mark manual'"
+" instead."
+msgstr ""
+"Bu buyruq eskirgan. Örniga 'apt-mark auto' va 'apt-mark manual' dan "
+"foydalaning."
+
+#: cmdline/apt-get.cc
+msgid "Internal error, problem resolver broke stuff"
+msgstr "Içki xato, muammo hal qiluvçi narsalarni buzdi"
+
+#: cmdline/apt-get.cc
+msgid "Supported modules:"
+msgstr "Qöllanadigan modullar:"
+
+#: cmdline/apt-get.cc
+msgid ""
+"Usage: apt-get [options] command\n"
+"       apt-get [options] install|remove pkg1 [pkg2 ...]\n"
+"       apt-get [options] source pkg1 [pkg2 ...]\n"
+"\n"
+"apt-get is a command line interface for retrieval of packages\n"
+"and information about them from authenticated sources and\n"
+"for installation, upgrade and removal of packages together\n"
+"with their dependencies.\n"
+msgstr ""
+"Foydalaniş: apt-get [options] command\n"
+"       apt-get [options] install|remove pkg1 [pkg2 ...]\n"
+"       apt-get [options] source pkg1 [pkg2 ...]\n"
+"\n"
+"apt-get autentifikatsiyalangan manbalardan paketlarni va ular haqidagi\n"
+"maʼlumotni oliş hamda\n"
+"paketlarni boğliqliklari bilan birga örnatiş,\n"
+"yangilaş va olib taşlaş uçun buyruq qatori interfeysi.\n"
+
+#: cmdline/apt-get.cc
+msgid "Retrieve new lists of packages"
+msgstr "Yangi paketlar röyxatini oliş"
+
+#: cmdline/apt-get.cc
+msgid "Perform an upgrade"
+msgstr "Yangilaşni bajariş"
+
+#: cmdline/apt-get.cc
+msgid "Install new packages (pkg is libc6 not libc6.deb)"
+msgstr "Yangi paketlarni örnatiş (pkg - libc6, libc6.deb emas)"
+
+#: cmdline/apt-get.cc
+msgid "Reinstall packages (pkg is libc6 not libc6.deb)"
+msgstr "Paketlarni qayta örnatiş (pkg - libc6, libc6.deb emas)"
+
+#: cmdline/apt-get.cc
+msgid "Remove packages"
+msgstr "Paketlarni olib taşlaş"
+
+#: cmdline/apt-get.cc
+msgid "Remove packages and config files"
+msgstr "Paketlar va sozlama fayllarini olib taşlaş"
+
+#: cmdline/apt-get.cc
+msgid "Remove automatically all unused packages"
+msgstr "Barça işlatilmayotgan paketlarni avtomatik olib taşlaş"
+
+#: cmdline/apt-get.cc
+msgid "Distribution upgrade, see apt-get(8)"
+msgstr "Distributivni yangilaş, apt-get(8) ga qarang"
+
+#: cmdline/apt-get.cc
+msgid "Follow dselect selections"
+msgstr "dselect tanlovlariga amal qiliş"
+
+#: cmdline/apt-get.cc
+msgid "Configure build-dependencies for source packages"
+msgstr "Manba paketlari uçun quriş boğliqliklarini sozlaş"
+
+#: cmdline/apt-get.cc
+msgid "Satisfy dependency strings"
+msgstr "Boğliqlik qatorlarini qondiriş"
+
+#: cmdline/apt-get.cc
+msgid "Erase downloaded archive files"
+msgstr "Yuklab olingan arxiv fayllarini öçiriş"
+
+#: cmdline/apt-get.cc
+msgid "Erase old downloaded archive files"
+msgstr "Eski yuklab olingan arxiv fayllarini öçiriş"
+
+#: cmdline/apt-get.cc
+msgid "Verify that there are no broken dependencies"
+msgstr "Buzilgan boğliqliklar yöqligini tekşiriş"
+
+#: cmdline/apt-get.cc
+msgid "Download source archives"
+msgstr "Manba arxivlarini yuklab oliş"
+
+#: cmdline/apt-get.cc
+msgid "Download the binary package into the current directory"
+msgstr "Ikkilik paketni joriy jildga yuklab oliş"
+
+#: cmdline/apt-get.cc
+msgid "Download and display the changelog for the given package"
+msgstr "Berilgan paketning özgarişlar jurnalini yuklab oliş va körsatiş"
+
+#: cmdline/apt-helper.cc
+msgid "Need one URL as argument"
+msgstr "Argument sifatida bitta URL kerak"
+
+#: cmdline/apt-helper.cc
+msgid "Must specify at least one pair url/filename"
+msgstr "Kamida bitta url/fayl nomi juftini körsatiş kerak"
+
+#: cmdline/apt-helper.cc
+msgid "Download Failed"
+msgstr "Yuklab oliş bajarilmadi"
+
+#: cmdline/apt-helper.cc
+#, c-format
+msgid "GetSrvRec failed for %s"
+msgstr "%s uçun GetSrvRec bajarilmadi"
+
+#: cmdline/apt-helper.cc
+msgid ""
+"Usage: apt-helper [options] command\n"
+"       apt-helper [options] cat-file file ...\n"
+"       apt-helper [options] download-file uri target-path\n"
+"\n"
+"apt-helper bundles a variety of commands for shell scripts to use\n"
+"e.g. the same proxy configuration or acquire system as APT would.\n"
+msgstr ""
+"Foydalaniş: apt-helper [options] command\n"
+"       apt-helper [options] cat-file file ...\n"
+"       apt-helper [options] download-file uri target-path\n"
+"\n"
+"apt-helper shell skriptlari foydalanişi uçun turli buyruqlarni jamlaydi,\n"
+"masalan, APT işlatadigan proksi sozlamasi yoki oliş tizimi.\n"
+
+#: cmdline/apt-helper.cc
+msgid "download the given uri to the target-path"
+msgstr "berilgan uri ni maqsad-yölga yuklab oliş"
+
+#: cmdline/apt-helper.cc
+msgid "lookup a SRV record (e.g. _http._tcp.ftp.debian.org)"
+msgstr "SRV yozuvini qidiriş (masalan, _http._tcp.ftp.debian.org)"
+
+#: cmdline/apt-helper.cc
+msgid "concatenate files, with automatic decompression"
+msgstr "fayllarni avtomatik oçiş bilan birlaştiriş"
+
+#: cmdline/apt-helper.cc
+msgid "hash file"
+msgstr "fayl haşi"
+
+#: cmdline/apt-helper.cc
+msgid "detect proxy using apt.conf"
+msgstr "apt.conf yordamida proksini aniqlaş"
+
+#: cmdline/apt-helper.cc
+msgid "wait for system to be online"
+msgstr "tizim onlayn bölişini kutiş"
+
+#: cmdline/apt-helper.cc
+msgid "drop privileges before running given command"
+msgstr "berilgan buyruqni işga tuşirişdan oldin imtiyozlardan voz keçiş"
+
+#: cmdline/apt-helper.cc
+msgid "analyse a pattern"
+msgstr "namunani tahlil qiliş"
+
+#: cmdline/apt-internal-planner.cc
+msgid ""
+"Usage: apt-internal-planner\n"
+"\n"
+"apt-internal-planner is an interface to use the current internal\n"
+"installation planner for the APT family like an external one,\n"
+"for debugging or the like.\n"
+msgstr ""
+"Foydalaniş: apt-internal-planner\n"
+"\n"
+"apt-internal-planner joriy içki örnatiş rejalaştiruvçisini APT\n"
+"oilasi uçun taşqi rejalaştiruvçi kabi işlatiş interfeysi,\n"
+"nosozliklarni tuzatiş va şu kabilar uçun.\n"
+
+#: cmdline/apt-internal-solver.cc
+msgid ""
+"Usage: apt-internal-solver\n"
+"\n"
+"apt-internal-solver is an interface to use the current internal\n"
+"resolver for the APT family like an external one, for debugging or\n"
+"the like.\n"
+msgstr ""
+"Foydalaniş: apt-internal-solver\n"
+"\n"
+"apt-internal-solver joriy içki hal qiluvçini APT oilasi uçun\n"
+"taşqi hal qiluvçi kabi işlatiş interfeysi, nosozliklarni\n"
+"tuzatiş va şu kabilar uçun.\n"
+
+#: cmdline/apt-mark.cc
+#, c-format
+msgid "%s can not be marked as it is not installed.\n"
+msgstr "%s ni belgilab bölmaydi, çunki u örnatilmagan.\n"
+
+#: cmdline/apt-mark.cc
+#, c-format
+msgid "%s was already set to manually installed.\n"
+msgstr "%s allaqaçon qölda örnatilgan deb belgilangan.\n"
+
+#: cmdline/apt-mark.cc
+#, c-format
+msgid "%s was already set to automatically installed.\n"
+msgstr "%s allaqaçon avtomatik örnatilgan deb belgilangan.\n"
+
+#: cmdline/apt-mark.cc
+msgid "No changes necessary"
+msgstr "Özgariş kerak emas"
+
+#: cmdline/apt-mark.cc
+msgid "The following packages will be marked as automatically installed:"
+msgstr "Quyidagi paketlar avtomatik örnatilgan deb belgilanadi:"
+
+#: cmdline/apt-mark.cc
+#, c-format
+msgid "%s was already set on hold.\n"
+msgstr "%s allaqaçon uşlab turilgan.\n"
+
+#: cmdline/apt-mark.cc
+#, c-format
+msgid "%s was already not on hold.\n"
+msgstr "%s allaqaçon uşlab turilmagan.\n"
+
+#: cmdline/apt-mark.cc
+msgid "Executing dpkg failed. Are you root?"
+msgstr "dpkg ni işga tuşirib bölmadi. Siz rootmisiz?"
+
+#: cmdline/apt-mark.cc
+#, c-format
+msgid "%s set on hold.\n"
+msgstr "%s uşlab turilgan deb belgilandi.\n"
+
+#: cmdline/apt-mark.cc
+#, c-format
+msgid "Canceled hold on %s.\n"
+msgstr "%s ni uşlab turiş bekor qilindi.\n"
+
+#: cmdline/apt-mark.cc
+#, c-format
+msgid "Selected %s for purge.\n"
+msgstr "%s tozalab öçiriş uçun tanlandi.\n"
+
+#: cmdline/apt-mark.cc
+#, c-format
+msgid "Selected %s for removal.\n"
+msgstr "%s olib taşlaş uçun tanlandi.\n"
+
+#: cmdline/apt-mark.cc
+#, c-format
+msgid "Selected %s for installation.\n"
+msgstr "%s örnatiş uçun tanlandi.\n"
+
+#: cmdline/apt-mark.cc
+msgid ""
+"Usage: apt-mark [options] {auto|manual} pkg1 [pkg2 ...]\n"
+"\n"
+"apt-mark is a simple command line interface for marking packages\n"
+"as manually or automatically installed. It can also be used to\n"
+"manipulate the dpkg(1) selection states of packages, and to list\n"
+"all packages with or without a certain marking.\n"
+msgstr ""
+"Foydalaniş: apt-mark [options] {auto|manual} pkg1 [pkg2 ...]\n"
+"\n"
+"apt-mark paketlarni qölda yoki avtomatik örnatilgan deb belgilaş\n"
+"uçun oddiy buyruq qatori interfeysi. U şuningdek paketlarning dpkg(1)\n"
+"tanlov holatlarini boşqariş va maʼlum belgili yoki belgisiz barça\n"
+"paketlarni sanab ötiş uçun işlatilişi mumkin.\n"
+
+#: cmdline/apt-mark.cc
+msgid "Mark the given packages as automatically installed"
+msgstr "Berilgan paketlarni avtomatik örnatilgan deb belgilaş"
+
+#: cmdline/apt-mark.cc
+msgid "Mark the given packages as manually installed"
+msgstr "Berilgan paketlarni qölda örnatilgan deb belgilaş"
+
+#: cmdline/apt-mark.cc
+msgid "Mark all dependencies of meta packages as automatically installed."
+msgstr ""
+"Meta paketlarning barça boğliqliklarini avtomatik örnatilgan deb belgilaş."
+
+#: cmdline/apt-mark.cc
+msgid "Mark a package as held back"
+msgstr "Paketni uşlab turilgan deb belgilaş"
+
+#: cmdline/apt-mark.cc
+msgid "Unset a package set as held back"
+msgstr "Uşlab turilgan paket belgisini olib taşlaş"
+
+#: cmdline/apt-mark.cc
+msgid "Print the list of automatically installed packages"
+msgstr "Avtomatik örnatilgan paketlar röyxatini çiqariş"
+
+#: cmdline/apt-mark.cc
+msgid "Print the list of manually installed packages"
+msgstr "Qölda örnatilgan paketlar röyxatini çiqariş"
+
+#: cmdline/apt-mark.cc
+msgid "Print the list of packages on hold"
+msgstr "Uşlab turilgan paketlar röyxatini çiqariş"
+
+#: cmdline/apt-sortpkgs.cc
+msgid "Unknown package record!"
+msgstr "Nomaʼlum paket yozuvi!"
+
+#: cmdline/apt-sortpkgs.cc
+msgid ""
+"Usage: apt-sortpkgs [options] file1 [file2 ...]\n"
+"\n"
+"apt-sortpkgs is a simple tool to sort package information files.\n"
+"By default it sorts by binary package information, but the -s option\n"
+"can be used to switch to source package ordering instead.\n"
+msgstr ""
+"Foydalaniş: apt-sortpkgs [options] file1 [file2 ...]\n"
+"\n"
+"apt-sortpkgs paket maʼlumoti fayllarini saralaş uçun oddiy vosita.\n"
+"Sukut böyiça u ikkilik paket maʼlumoti böyiça saralaydi, lekin -s\n"
+"varianti bilan manba paketi tartibiga ötiş mumkin.\n"
+
+#: cmdline/apt.cc
+msgid ""
+"Usage: apt [options] command\n"
+"\n"
+"apt is a commandline package manager and provides commands for\n"
+"searching and managing as well as querying information about packages.\n"
+"It provides the same functionality as the specialized APT tools,\n"
+"like apt-get and apt-cache, but enables options more suitable for\n"
+"interactive use by default.\n"
+msgstr ""
+"Foydalaniş: apt [options] command\n"
+"\n"
+"apt buyruq qatori paket menejeri bölib, paketlarni qidiriş va boşqariş\n"
+"hamda ular haqida maʼlumot söraş uçun buyruqlarni taqdim etadi.\n"
+"U apt-get va apt-cache kabi maxsus APT vositalari bilan bir xil\n"
+"imkoniyatlarni beradi, lekin sukut böyiça interaktiv foydalanişga\n"
+"mosroq variantlarni yoqadi.\n"
+
+#. query
+#: cmdline/apt.cc
+msgid "list packages based on package names"
+msgstr "paketlarni nomlari böyiça sanab ötiş"
+
+#: cmdline/apt.cc
+msgid "search in package descriptions"
+msgstr "paket tavsiflarida qidiriş"
+
+#: cmdline/apt.cc
+msgid "show package details"
+msgstr "paket tafsilotlarini körsatiş"
+
+#. package stuff
+#: cmdline/apt.cc
+msgid "install packages"
+msgstr "paketlarni örnatiş"
+
+#: cmdline/apt.cc
+msgid "reinstall packages"
+msgstr "paketlarni qayta örnatiş"
+
+#: cmdline/apt.cc
+msgid "remove packages"
+msgstr "paketlarni olib taşlaş"
+
+#: cmdline/apt.cc
+msgid "automatically remove all unused packages"
+msgstr "barça işlatilmayotgan paketlarni avtomatik olib taşlaş"
+
+#. system wide stuff
+#: cmdline/apt.cc
+msgid "update list of available packages"
+msgstr "mavjud paketlar röyxatini yangilaş"
+
+#: cmdline/apt.cc
+msgid "upgrade the system by installing/upgrading packages"
+msgstr "paketlarni örnatiş/yangilaş orqali tizimni yangilaş"
+
+#: cmdline/apt.cc
+msgid "upgrade the system by removing/installing/upgrading packages"
+msgstr "paketlarni olib taşlaş/örnatiş/yangilaş orqali tizimni yangilaş"
+
+#. history stuff
+#: cmdline/apt.cc
+msgid "show list of history"
+msgstr "tarix röyxatini körsatiş"
+
+#: cmdline/apt.cc
+msgid "show info on specific transactions"
+msgstr "muayyan tranzaksiyalar haqida maʼlumot körsatiş"
+
+#: cmdline/apt.cc
+msgid "redo transactions"
+msgstr "tranzaksiyalarni qaytadan bajariş"
+
+#: cmdline/apt.cc
+msgid "undo transactions"
+msgstr "tranzaksiyalarni bekor qiliş"
+
+#: cmdline/apt.cc
+msgid "rollback transactions"
+msgstr "tranzaksiyalarni orqaga qaytariş"
+
+#. misc
+#: cmdline/apt.cc
+msgid "edit the source information file"
+msgstr "manba maʼlumoti faylini tahrirlaş"
+
+#: cmdline/apt.cc
+msgid "modernize .list files to .sources files"
+msgstr ".list fayllarini .sources fayllariga zamonaviylaştiriş"
+
+#: cmdline/apt.cc
+msgid "satisfy dependency strings"
+msgstr "boğliqlik qatorlarini qondiriş"
+
+#: cmdline/apt.cc
+msgid "produce a reason trace for the current state of the package"
+msgstr "paketning joriy holati uçun sabablar izini çiqariş"
+
+#: dselect/install
+msgid "Bad default setting!"
+msgstr "Standart sozlama notöğri!"
+
+#: dselect/install dselect/update
+msgid "Press [Enter] to continue."
+msgstr "Davom etiş uçun [Enter] ni bosing."
+
+#: dselect/install
+msgid "Do you want to erase any previously downloaded .deb files?"
+msgstr "Avval yuklab olingan .deb fayllarini öçirmoqçimisiz?"
+
+#: dselect/install
+msgid "Some errors occurred while unpacking. Packages that were installed"
+msgstr "Oçişda baʼzi xatolar yuz berdi. Örnatilgan paketlar"
+
+#: dselect/install
+msgid "will be configured. This may result in duplicate errors"
+msgstr "sozlanadi. Bu takroriy xatolarga"
+
+#: dselect/install
+msgid "or errors caused by missing dependencies. This is OK, only the errors"
+msgstr ""
+"yoki yetişmayotgan boğliqliklar sabab bölgan xatolarga olib kelişi mumkin. "
+"Bu normal, faqat"
+
+#: dselect/install
+msgid ""
+"above this message are important. Please fix them and run [I]nstall again"
+msgstr ""
+"şu xabardan yuqoridagi xatolar muhim. Ularni tuzating va [I]nstall ni qayta "
+"işga tuşiring"
+
+#: dselect/update
+msgid "Merging available information"
+msgstr "Mavjud maʼlumotlar birlaştirilmoqda"
+
+#: ftparchive/apt-ftparchive.cc
+msgid "Package extension list is too long"
+msgstr "Paket kengaytmalari röyxati juda uzun"
+
+#: ftparchive/apt-ftparchive.cc
+#, c-format
+msgid "Error processing directory %s"
+msgstr "%s jildini qayta işlaşda xato"
+
+#: ftparchive/apt-ftparchive.cc
+msgid "Source extension list is too long"
+msgstr "Manba kengaytmalari röyxati juda uzun"
+
+#: ftparchive/apt-ftparchive.cc
+msgid "Error writing header to contents file"
+msgstr "Mundarija fayliga sarlavha yozişda xato"
+
+#: ftparchive/apt-ftparchive.cc
+#, c-format
+msgid "Error processing contents %s"
+msgstr "%s mundarijasini qayta işlaşda xato"
+
+#: ftparchive/apt-ftparchive.cc
+msgid ""
+"Usage: apt-ftparchive [options] command\n"
+"Commands: packages binarypath [overridefile [pathprefix]]\n"
+"          sources srcpath [overridefile [pathprefix]]\n"
+"          contents path\n"
+"          release path\n"
+"          generate config [groups]\n"
+"          clean config\n"
+"\n"
+"apt-ftparchive generates index files for Debian archives. It supports\n"
+"many styles of generation from fully automated to functional replacements\n"
+"for dpkg-scanpackages and dpkg-scansources\n"
+"\n"
+"apt-ftparchive generates Package files from a tree of .debs. The\n"
+"Package file contains the contents of all the control fields from\n"
+"each package as well as the MD5 hash and filesize. An override file\n"
+"is supported to force the value of Priority and Section.\n"
+"\n"
+"Similarly apt-ftparchive generates Sources files from a tree of .dscs.\n"
+"The --source-override option can be used to specify a src override file\n"
+"\n"
+"The 'packages' and 'sources' command should be run in the root of the\n"
+"tree. BinaryPath should point to the base of the recursive search and \n"
+"override file should contain the override flags. Pathprefix is\n"
+"appended to the filename fields if present. Example usage from the \n"
+"Debian archive:\n"
+"   apt-ftparchive packages dists/potato/main/binary-i386/ > \\\n"
+"               dists/potato/main/binary-i386/Packages\n"
+"\n"
+"Options:\n"
+"  -h    This help text\n"
+"  --md5 Control MD5 generation\n"
+"  -s=?  Source override file\n"
+"  -q    Quiet\n"
+"  -d=?  Select the optional caching database\n"
+"  --no-delink Enable delinking debug mode\n"
+"  --contents  Control contents file generation\n"
+"  -c=?  Read this configuration file\n"
+"  -o=?  Set an arbitrary configuration option"
+msgstr ""
+"Foydalaniş: apt-ftparchive [options] command\n"
+"Buyruqlar: packages binarypath [overridefile [pathprefix]]\n"
+"          sources srcpath [overridefile [pathprefix]]\n"
+"          contents path\n"
+"          release path\n"
+"          generate config [groups]\n"
+"          clean config\n"
+"\n"
+"apt-ftparchive Debian arxivlari uçun indeks fayllarini yaratadi. U töliq\n"
+"avtomatikdan tortib dpkg-scanpackages va dpkg-scansources ning funksional\n"
+"örnini bosuvçilarigaça bölgan köplab yaratiş usullarini qöllaydi\n"
+"\n"
+"apt-ftparchive .deb lar daraxtidan Package fayllarini yaratadi.\n"
+"Package faylida har bir paketning barça boşqaruv maydonlari mazmuni,\n"
+"şuningdek MD5 haşi va fayl hajmi böladi. Priority va Section\n"
+"qiymatlarini majburlaş uçun override fayli qöllanadi.\n"
+"\n"
+"Xuddi şunday apt-ftparchive .dsc lar daraxtidan Sources fayllarini yaratadi.\n"
+"src override faylini körsatiş uçun --source-override variantidan foydalaniş mumkin\n"
+"\n"
+"'packages' va 'sources' buyruqlari daraxt ildizida işga tuşirilişi\n"
+"kerak. BinaryPath rekursiv qidiruv asosini körsatişi, override\n"
+"faylida esa override bayroqlari bölişi kerak. Pathprefix, agar\n"
+"berilgan bölsa, fayl nomi maydonlariga qöşiladi. Debian arxividan\n"
+"foydalaniş misoli:\n"
+"   apt-ftparchive packages dists/potato/main/binary-i386/ > \\\n"
+"               dists/potato/main/binary-i386/Packages\n"
+"\n"
+"Variantlar:\n"
+"  -h    Uşbu yordam matni\n"
+"  --md5 MD5 yaratişni boşqariş\n"
+"  -s=?  Manba override fayli\n"
+"  -q    Jim\n"
+"  -d=?  Ixtiyoriy keş maʼlumotlar bazasini tanlaş\n"
+"  --no-delink Delinking nosozlik rejimini yoqiş\n"
+"  --contents  Mundarija fayli yaratişni boşqariş\n"
+"  -c=?  Şu sozlama faylini öqiş\n"
+"  -o=?  Ixtiyoriy sozlama variantini örnatiş"
+
+#: ftparchive/apt-ftparchive.cc
+msgid "No selections matched"
+msgstr "Heç qanday tanlov mos kelmadi"
+
+#: ftparchive/apt-ftparchive.cc
+#, c-format
+msgid "Some files are missing in the package file group `%s'"
+msgstr "`%s' paket fayllari guruhida baʼzi fayllar yöq"
+
+#: ftparchive/cachedb.cc
+#, c-format
+msgid "DB was corrupted, file renamed to %s.old"
+msgstr "DB buzilgan edi, fayl %s.old deb qayta nomlandi"
+
+#: ftparchive/cachedb.cc
+#, c-format
+msgid "DB is old, attempting to upgrade %s"
+msgstr "DB eski, %s ni yangilaşga urinilmoqda"
+
+#: ftparchive/cachedb.cc
+msgid ""
+"DB format is invalid. If you upgraded from an older version of apt, please "
+"remove and re-create the database."
+msgstr ""
+"DB formati yaroqsiz. Agar apt ning eski versiyasidan yangilagan bölsangiz, "
+"maʼlumotlar bazasini öçirib, qayta yarating."
+
+#: ftparchive/cachedb.cc
+#, c-format
+msgid "Unable to open DB file %s: %s"
+msgstr "%s DB faylini oçib bölmadi: %s"
+
+#: ftparchive/cachedb.cc
+msgid "Failed to read .dsc"
+msgstr ".dsc ni öqib bölmadi"
+
+#: ftparchive/cachedb.cc
+msgid "Archive has no control record"
+msgstr "Arxivda boşqaruv yozuvi yöq"
+
+#: ftparchive/cachedb.cc
+msgid "Unable to get a cursor"
+msgstr "Kursor olib bölmadi"
+
+#: ftparchive/contents.cc
+msgid "realloc - Failed to allocate memory"
+msgstr "realloc - Xotira ajratib bölmadi"
+
+#: ftparchive/multicompress.cc
+#, c-format
+msgid "Unknown compression algorithm '%s'"
+msgstr "Nomaʼlum siqiş algoritmi '%s'"
+
+#: ftparchive/multicompress.cc
+#, c-format
+msgid "Compressed output %s needs a compression set"
+msgstr "%s siqilgan çiqişi uçun siqiş töplami kerak"
+
+#: ftparchive/multicompress.cc
+msgid "Failed to create IPC pipe to subprocess"
+msgstr "Quyi jarayonga IPC quvurini yaratib bölmadi"
+
+#: ftparchive/multicompress.cc
+msgid "Failed to fork"
+msgstr "fork bajarilmadi"
+
+#: ftparchive/multicompress.cc
+msgid "Compress child"
+msgstr "Siqiş quyi jarayoni"
+
+#: ftparchive/multicompress.cc
+#, c-format
+msgid "Internal error, failed to create %s"
+msgstr "Içki xato, %s ni yaratib bölmadi"
+
+#: ftparchive/multicompress.cc
+msgid "IO to subprocess/file failed"
+msgstr "Quyi jarayon/faylga IO bajarilmadi"
+
+#: ftparchive/multicompress.cc
+msgid "Failed to read while computing MD5"
+msgstr "MD5 hisoblaşda öqib bölmadi"
+
+#: ftparchive/multicompress.cc
+#, c-format
+msgid "Failed to rename %s to %s"
+msgstr "%s ni %s ga qayta nomlab bölmadi"
+
+#: ftparchive/override.cc
+#, c-format
+msgid "Unable to open %s"
+msgstr "%s ni oçib bölmadi"
+
+#. skip spaces
+#. find end of word
+#: ftparchive/override.cc
+#, c-format
+msgid "Malformed override %s line %llu (%s)"
+msgstr "%s override %llu-qatori notöğri tuzilgan (%s)"
+
+#: ftparchive/override.cc
+#, c-format
+msgid "Failed to read the override file %s"
+msgstr "%s override faylini öqib bölmadi"
+
+#: ftparchive/override.cc
+#, c-format
+msgid "Malformed override %s line %llu #1"
+msgstr "%s override %llu-qatori notöğri tuzilgan #1"
+
+#: ftparchive/override.cc
+#, c-format
+msgid "Malformed override %s line %llu #2"
+msgstr "%s override %llu-qatori notöğri tuzilgan #2"
+
+#: ftparchive/override.cc
+#, c-format
+msgid "Malformed override %s line %llu #3"
+msgstr "%s override %llu-qatori notöğri tuzilgan #3"
+
+#: ftparchive/writer.cc
+#, c-format
+msgid "W: Unable to read directory %s\n"
+msgstr "O: %s jildini öqib bölmadi\n"
+
+#: ftparchive/writer.cc
+#, c-format
+msgid "W: Unable to stat %s\n"
+msgstr "O: %s uçun stat bajarilmadi\n"
+
+#: ftparchive/writer.cc
+msgid "E: "
+msgstr "X: "
+
+#: ftparchive/writer.cc
+msgid "W: "
+msgstr "O: "
+
+#: ftparchive/writer.cc
+msgid "E: Errors apply to file "
+msgstr "X: Xatolar quyidagi faylga tegişli "
+
+#: ftparchive/writer.cc
+#, c-format
+msgid "Failed to resolve %s"
+msgstr "%s ni aniqlab bölmadi"
+
+#: ftparchive/writer.cc
+msgid "Tree walking failed"
+msgstr "Daraxt böylab yuriş bajarilmadi"
+
+#: ftparchive/writer.cc
+#, c-format
+msgid "Failed to open %s"
+msgstr "%s ni oçib bölmadi"
+
+#: ftparchive/writer.cc
+#, c-format
+msgid " DeLink %s [%s]\n"
+msgstr " DeLink %s [%s]\n"
+
+#: ftparchive/writer.cc
+#, c-format
+msgid "*** Failed to link %s to %s"
+msgstr "*** %s ni %s ga boğlab bölmadi"
+
+#: ftparchive/writer.cc
+#, c-format
+msgid " DeLink limit of %sB hit.\n"
+msgstr " %sB DeLink çegarasiga yetildi.\n"
+
+#: ftparchive/writer.cc
+msgid "Archive had no package field"
+msgstr "Arxivda package maydoni yöq edi"
+
+#: ftparchive/writer.cc
+#, c-format
+msgid "  %.*s has no override entry\n"
+msgstr "  %.*s uçun override yozuvi yöq\n"
+
+#: ftparchive/writer.cc
+#, c-format
+msgid "  %.*s maintainer is %.*s not %s\n"
+msgstr "  %.*s saqlovçisi %.*s, %s emas\n"
+
+#: ftparchive/writer.cc
+#, c-format
+msgid "  %.*s has no source override entry\n"
+msgstr "  %.*s uçun manba override yozuvi yöq\n"
+
+#: ftparchive/writer.cc
+#, c-format
+msgid "  %.*s has no binary override entry either\n"
+msgstr "  %.*s uçun ikkilik override yozuvi ham yöq\n"
+
+#: methods/basehttp.cc
+msgid "Waiting for headers"
+msgstr "Sarlavhalar kutilmoqda"
+
+#: methods/basehttp.cc
+msgid "The HTTP server sent an invalid reply header"
+msgstr "HTTP server yaroqsiz javob sarlavhasini yubordi"
+
+#: methods/basehttp.cc
+msgid "Bad header line"
+msgstr "Notöğri sarlavha qatori"
+
+#: methods/basehttp.cc
+msgid "The HTTP server sent an invalid Content-Length header"
+msgstr "HTTP server yaroqsiz Content-Length sarlavhasini yubordi"
+
+#: methods/basehttp.cc
+msgid "The HTTP server sent an invalid Content-Range header"
+msgstr "HTTP server yaroqsiz Content-Range sarlavhasini yubordi"
+
+#: methods/basehttp.cc
+msgid "This HTTP server has broken range support"
+msgstr "Bu HTTP serverning oraliq qöllovi buzilgan"
+
+#: methods/basehttp.cc
+msgid "Unknown date format"
+msgstr "Nomaʼlum sana formati"
+
+#: methods/basehttp.cc
+msgid "Bad header data"
+msgstr "Notöğri sarlavha maʼlumoti"
+
+#: methods/basehttp.cc
+msgid "Connection failed"
+msgstr "Ulaniş bajarilmadi"
+
+#: methods/basehttp.cc methods/http.cc
+#, c-format
+msgid "File has unexpected size (%llu != %llu). Mirror sync in progress?"
+msgstr "Fayl hajmi kutilmagan (%llu != %llu). Oyna sinxronlanayaptimi?"
+
+#: methods/basehttp.cc
+#, c-format
+msgid ""
+"Automatically disabled %s due to incorrect response from server/proxy. (man "
+"5 apt.conf)"
+msgstr ""
+"Server/proksidan notöğri javob kelgani sababli %s avtomatik öçirildi. (man 5"
+" apt.conf)"
+
+#: methods/basehttp.cc
+msgid "Internal error"
+msgstr "Içki xato"
+
+#: methods/cdrom.cc
+#, c-format
+msgid "Unable to read the cdrom database %s"
+msgstr "%s cdrom maʼlumotlar bazasini öqib bölmadi"
+
+#: methods/cdrom.cc
+msgid ""
+"Please use apt-cdrom to make this CD-ROM recognized by APT. apt-get update "
+"cannot be used to add new CD-ROMs"
+msgstr ""
+"Bu CD-ROM ni APT taniydigan qiliş uçun apt-cdrom dan foydalaning. Yangi CD-"
+"ROM qöşiş uçun apt-get update ni işlatib bölmaydi"
+
+#: methods/cdrom.cc
+msgid "Wrong CD-ROM"
+msgstr "Notöğri CD-ROM"
+
+#: methods/cdrom.cc
+#, c-format
+msgid "Unable to unmount the CD-ROM in %s, it may still be in use."
+msgstr "%s dagi CD-ROM ni uzib bölmadi, u hali işlatilayotgan bölişi mumkin."
+
+#: methods/cdrom.cc
+msgid "Disk not found."
+msgstr "Disk topilmadi."
+
+#: methods/cdrom.cc methods/file.cc
+msgid "File not found"
+msgstr "Fayl topilmadi"
+
+#. TRANSLATOR: %s is e.g. Tor's ".onion" which would likely fail or leak info
+#. (RFC7686)
+#: methods/connect.cc
+#, c-format
+msgid "Direct connection to %s domains is blocked by default."
+msgstr "%s domenlariga töğridan-töğri ulaniş sukut böyiça bloklangan."
+
+#: methods/connect.cc
+#, c-format
+msgid "[IP: %s %s]"
+msgstr "[IP: %s %s]"
+
+#: methods/connect.cc
+#, c-format
+msgid "Connected to %s (%s)"
+msgstr "%s (%s) ga ulandi"
+
+#: methods/connect.cc methods/http.cc
+#, c-format
+msgid "Connecting to %s (%s)"
+msgstr "%s (%s) ga ulanmoqda"
+
+#: methods/connect.cc
+#, c-format
+msgid "Could not create a socket for %s (f=%u t=%u p=%u)"
+msgstr "%s uçun soket yaratib bölmadi (f=%u t=%u p=%u)"
+
+#: methods/connect.cc
+#, c-format
+msgid "Cannot initiate the connection to %s:%s (%s)."
+msgstr "%s:%s ga ulanişni boşlab bölmadi (%s)."
+
+#: methods/connect.cc
+msgid "Failed"
+msgstr "Bajarilmadi"
+
+#: methods/connect.cc
+#, c-format
+msgid "Could not connect to %s:%s (%s)."
+msgstr "%s:%s ga ulanib bölmadi (%s)."
+
+#: methods/connect.cc
+#, c-format
+msgid "Could not connect to %s:%s (%s), connection timed out"
+msgstr "%s:%s ga ulanib bölmadi (%s), ulaniş vaqti tugadi"
+
+#: methods/connect.cc
+#, c-format
+msgid "Connecting to %s"
+msgstr "%s ga ulanmoqda"
+
+#: methods/connect.cc
+#, c-format
+msgid "Could not resolve '%s'"
+msgstr "'%s' ni aniqlab bölmadi"
+
+#: methods/connect.cc
+#, c-format
+msgid "Temporary failure resolving '%s'"
+msgstr "'%s' ni aniqlaşda vaqtinçalik xato"
+
+#: methods/connect.cc
+#, c-format
+msgid "System error resolving '%s:%s'"
+msgstr "'%s:%s' ni aniqlaşda tizim xatosi"
+
+#: methods/connect.cc
+#, c-format
+msgid "Something wicked happened resolving '%s:%s' (%i - %s)"
+msgstr "'%s:%s' ni aniqlaşda yomon narsa yuz berdi (%i - %s)"
+
+#: methods/connect.cc
+#, c-format
+msgid "Unable to connect to %s:%s:"
+msgstr "%s:%s ga ulanib bölmadi:"
+
+#: methods/copy.cc
+msgid "Failed to stat"
+msgstr "stat bajarilmadi"
+
+#: methods/file.cc
+msgid "Invalid URI, local URIS must not start with //"
+msgstr "Yaroqsiz URI, mahalliy URI lar // bilan boşlanmasligi kerak"
+
+#: methods/gpgv.cc
+#, c-format
+msgid "untrusted public key algorithm: %s"
+msgstr "işonçsiz oçiq kalit algoritmi: %s"
+
+#: methods/gpgv.cc
+#, c-format
+msgid "%s will be deprecated in a future release"
+msgstr "%s kelgusi relizda eskirgan deb belgilanadi"
+
+#. TRANSLATORS: %s is a single techy word like 'NODATA'
+#: methods/gpgv.cc
+#, c-format
+msgid ""
+"Signed file isn't valid, got '%s' (does the network require authentication?)"
+msgstr ""
+"Imzolangan fayl yaroqsiz, '%s' olindi (tarmoq autentifikatsiya talab "
+"qiladimi?)"
+
+#: methods/gpgv.cc
+msgid "At least one invalid signature was encountered."
+msgstr "Kamida bitta yaroqsiz imzo topildi."
+
+#: methods/gpgv.cc
+msgid ""
+"Internal error: Good signature, but could not determine key fingerprint?!"
+msgstr "Içki xato: Imzo yaxşi, lekin kalit barmoq izini aniqlab bölmadimi?!"
+
+#: methods/gpgv.cc
+msgid "Could not execute 'gpgv' to verify signature (is gnupg installed?)"
+msgstr ""
+"Imzoni tekşiriş uçun 'gpgv' ni işga tuşirib bölmadi (gnupg örnatilganmi?)"
+
+#: methods/gpgv.cc
+msgid "Unknown error executing gpgv"
+msgstr "gpgv ni işga tuşirişda nomaʼlum xato"
+
+#. TRANSLATORS: The second %s is the reason and is untranslated for repository
+#. owners.
+#: methods/gpgv.cc
+#, c-format
+msgid "Signature by key %s uses weak algorithm (%s)"
+msgstr "%s kalitining imzosi zaif algoritmdan foydalanadi (%s)"
+
+#: methods/gpgv.cc
+msgid "The following signatures were invalid:\n"
+msgstr "Quyidagi imzolar yaroqsiz edi:\n"
+
+#: methods/gpgv.cc
+msgid ""
+"The following signatures couldn't be verified because the public key is not "
+"available:\n"
+msgstr "Quyidagi imzolarni tekşirib bölmadi, çunki oçiq kalit mavjud emas:\n"
+
+#: methods/http.cc
+msgid "Error reading from server. Remote end closed connection"
+msgstr "Serverdan öqişda xato. Masofaviy tomon ulanişni yopdi"
+
+#: methods/http.cc
+msgid "Error reading from server"
+msgstr "Serverdan öqişda xato"
+
+#: methods/http.cc
+msgid "Error writing to file"
+msgstr "Faylga yozişda xato"
+
+#: methods/http.cc
+msgid "Select failed"
+msgstr "select bajarilmadi"
+
+#: methods/http.cc
+msgid "Connection timed out"
+msgstr "Ulaniş vaqti tugadi"
+
+#: methods/http.cc
+msgid "Problem hashing file"
+msgstr "Faylni haşlaşda muammo"
+
+#: methods/rred.cc
+msgid "Failed to set modification time"
+msgstr "Özgartiriş vaqtini örnatib bölmadi"
+
+#: methods/store.cc
+msgid "Empty files can't be valid archives"
+msgstr "Böş fayllar yaroqli arxiv böla olmaydi"

@@ -1,0 +1,2956 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+# Converted to the Uzbek new Latin alphabet (Ö Ğ Ş Ç) for AIOS.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/seahorse/issues/\n"
+"POT-Creation-Date: 2025-02-19 02:02+0000\n"
+"PO-Revision-Date: 2022-03-17 20:08+0500\n"
+"Last-Translator: Umidjon Almasov <umidjon@almasov.uz>\n"
+"Language-Team: Uzbek\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 2.3\n"
+
+#: common/add-keyserver-dialog.vala:48
+msgid "Custom"
+msgstr "Maxsus"
+
+#: common/catalog.vala:117
+#| msgid "Couldn’t delete"
+msgid "Couldn’t delete items"
+msgstr "Elementlarni öçirib bölmadi"
+
+#: common/catalog.vala:147 common/catalog.vala:179
+#| msgid "Couldn’t export key"
+msgid "Couldn’t export item"
+msgstr "Elementni eksport qilib bölmadi"
+
+#: common/datepicker.vala:52
+msgid "Enter the date directly"
+msgstr "Töğridan-töğri sanani kiritiş"
+
+#. The button with a popover
+#: common/datepicker.vala:58
+msgid "Select the date from a calendar"
+msgstr "Sanani taqvimdan tanlaş"
+
+#: common/delete-operation.vala:48
+#, c-format
+#| msgid "Are you sure you want to permanently delete %s?"
+msgid "Are you sure you want to permanently delete %u item?"
+msgid_plural "Are you sure you want to permanently delete %u items?"
+msgstr[0] "%u ta elementni butunlay öçirişga işonçingiz komilmi?"
+msgstr[1] "%u ta elementni butunlay öçirişga işonçingiz komilmi?"
+
+#: common/delete-operation.vala:56
+#, c-format
+#| msgid "Are you sure you want to permanently delete %s?"
+msgid "Are you sure you want to permanently delete “%s”?"
+msgstr "“%s”ni butunlay öçirişga işonçingiz komilmi?"
+
+#: common/delete-operation.vala:59
+#| msgid "I understand that all items will be permanently deleted."
+msgid "If you delete an item, it will be permanently lost"
+msgstr "Elementni öçirsangiz, u butunlay yöqoladi"
+
+#: common/delete-operation.vala:62 common/passphrase-prompt.ui:7
+#: common/seahorse-add-keyserver.ui:22 gkr/add-item-dialog.ui:27
+#: gkr/add-keyring-dialog.ui:27 libseahorse/seahorse-progress.ui:14
+#: pgp/seahorse-gpgme-add-subkey.ui:107 pgp/seahorse-gpgme-add-uid.ui:24
+#: pgp/seahorse-gpgme-expires-dialog.ui:16
+#: pgp/seahorse-gpgme-generate-dialog.ui:16 pgp/seahorse-gpgme-photos.c:216
+#: pgp/seahorse-gpgme-revoke-dialog.ui:23 pgp/seahorse-gpgme-sign-dialog.ui:23
+#: pgp/seahorse-keyserver-search.ui:19 pgp/seahorse-keyserver-sync.ui:17
+#: pkcs11/pkcs11-generate.ui:23 pkcs11/pkcs11-request-certificate-dialog.ui:13
+#: src/import-dialog.ui:17 ssh/generate-key-dialog.ui:27
+#: ssh/upload-remote-dialog.ui:33
+msgid "_Cancel"
+msgstr "_Bekor qiliş"
+
+#. Delete item
+#: common/delete-operation.vala:65 pgp/seahorse-pgp-uid-list-box-row.ui:14
+#: src/sidebar.vala:240 ssh/key-panel.ui:18
+msgid "_Delete"
+msgstr "_Öçiriş"
+
+#: common/interaction.vala:58
+#, c-format
+msgid "Enter PIN or password for: %s"
+msgstr "Quyidagi uçun PIN yoki parolni kiriting: %s"
+
+#: common/keyserver-dropdown.vala:65
+msgid "None: Don’t publish keys"
+msgstr "Yöq: kalitlarni naşr qilmang"
+
+#: common/passphrase-prompt.ui:8
+msgid "_Submit"
+msgstr "_Yuboriş"
+
+#: common/passphrase-prompt.ui:22
+msgid "Confirm:"
+msgstr "Tasdiqlaş:"
+
+#: common/passphrase-prompt.ui:41
+msgid "The passwords don't match"
+msgstr "Parollar mos kelmayapti"
+
+#: common/passphrase-prompt.vala:41
+#| msgid "Delete Password"
+msgid "Enter Password"
+msgstr "Parolni kiriting"
+
+#: common/passphrase-prompt.vala:42
+#| msgid "Telepathy password"
+msgid "Please enter your password"
+msgstr "Parolingizni kiriting"
+
+#. Make sure we don't timeout and quit
+#: common/passphrase-prompt.vala:63 ssh/seahorse-ssh-askpass.vala:82
+msgid "Password:"
+msgstr "Parol:"
+
+#: common/place.vala:40 gkr/gkr-backend.vala:39
+msgid "Passwords"
+msgstr "Parollar"
+
+#: common/place.vala:42
+msgid "Keys"
+msgstr "Kalitlar"
+
+#: common/place.vala:44 pkcs11/seahorse-pkcs11-backend.c:273
+msgid "Certificates"
+msgstr "Sertifikatlar"
+
+#: common/prefs-keyservers.vala:55
+#| msgid "Server"
+msgid "Server URL"
+msgstr "Server URL manzili"
+
+#: common/qr-code-dialog.ui:33
+msgid "QR Code"
+msgstr "QR kod"
+
+#: common/seahorse-add-keyserver.ui:30
+msgid "Add Key Server"
+msgstr "Kalit serverini qöşiş"
+
+#: common/seahorse-add-keyserver.ui:36
+msgid "_Save"
+msgstr "_Saqlaş"
+
+#: common/seahorse-add-keyserver.ui:53
+#| msgid "Key Server Type:"
+msgid "Key Server Type"
+msgstr "Kalit serveri turi"
+
+#: common/seahorse-add-keyserver.ui:64
+msgid "URL"
+msgstr "URL"
+
+#: common/seahorse-prefs-keyservers.ui:4 common/seahorse-prefs-keyservers.ui:7
+msgid "Keyservers"
+msgstr "Kalit serverlari"
+
+#: common/seahorse-prefs-keyservers.ui:14
+#| msgid "Add keyserver"
+msgid "Add Keyserver"
+msgstr "Kalit serveri qöşiş"
+
+#: common/seahorse-prefs-keyservers.ui:27
+msgid "Key Synchronization"
+msgstr "Kalitlarni sinxronlaştiriş"
+
+#: common/seahorse-prefs-keyservers.ui:35
+msgid "_Publish keys to:"
+msgstr "_Kalitlarni naşr qiliş:"
+
+#: common/seahorse-prefs-keyservers.ui:57
+msgid "Automatically retrieve keys from _key servers"
+msgstr "_Kalitlarni asosiy serverlardan avtomatik ravişda oliş"
+
+#: common/seahorse-prefs-keyservers.ui:68
+msgid "Automatically synchronize _modified keys with key servers"
+msgstr "Özgartirilgan kalitlarni kalit serverlari bilan avtomatik sinxronlaş"
+
+#: common/server-category.vala:63
+msgid "LDAP Key Server"
+msgstr "LDAP kalit serveri"
+
+#. WITH_LDAP
+#: common/server-category.vala:66
+msgid "HTTP Key Server"
+msgstr "HTTP kalit serveri"
+
+#: common/server-category.vala:67
+msgid "HTTPS Key Server"
+msgstr "HTTPS kalit serveri"
+
+#: common/util.vala:37
+msgid "_Close"
+msgstr "_Yopiş"
+
+#: common/validity.vala:36
+msgctxt "Validity"
+msgid "Unknown"
+msgstr "Nomaʼlum"
+
+#: common/validity.vala:38
+msgctxt "Validity"
+msgid "Never"
+msgstr "Heç qaçon"
+
+#: common/validity.vala:40
+msgctxt "Validity"
+msgid "Marginal"
+msgstr "Marginal"
+
+#: common/validity.vala:42
+msgctxt "Validity"
+msgid "Full"
+msgstr "Töliq"
+
+#: common/validity.vala:44
+msgctxt "Validity"
+msgid "Ultimate"
+msgstr "Yakuniy"
+
+#: common/validity.vala:46
+msgctxt "Validity"
+msgid "Disabled"
+msgstr "Öçirilgan"
+
+#: common/validity.vala:48
+msgctxt "Validity"
+msgid "Revoked"
+msgstr "Bekor qilingan"
+
+#: data/gtk/help-overlay.ui:7
+msgctxt "shortcut window"
+msgid "Overview"
+msgstr "Umumiy köriniş"
+
+#: data/gtk/help-overlay.ui:10
+msgctxt "shortcut window"
+msgid "Help"
+msgstr "Yordam"
+
+#: data/gtk/help-overlay.ui:17
+msgctxt "shortcut window"
+msgid "Open menu"
+msgstr "Menyuni oçiş"
+
+#: data/gtk/help-overlay.ui:23
+msgctxt "shortcut window"
+msgid "Create a new item"
+msgstr "Yangi element yaratiş"
+
+#: data/gtk/help-overlay.ui:29
+msgctxt "shortcut window"
+msgid "Import item from file"
+msgstr "Fayldan elementni import qiliş"
+
+#: data/gtk/help-overlay.ui:35
+msgctxt "shortcut window"
+msgid "Search"
+msgstr "Qidiriş"
+
+#: data/gtk/help-overlay.ui:41
+msgctxt "shortcut window"
+msgid "Shortcut list"
+msgstr "Yorliqlar röyxati"
+
+#: data/gtk/help-overlay.ui:47
+msgctxt "shortcut window"
+msgid "Quit"
+msgstr "Çiqiş"
+
+#: data/gtk/help-overlay.ui:54
+msgctxt "shortcut window"
+msgid "Navigation"
+msgstr "Navigatsiya"
+
+#: data/gtk/help-overlay.ui:58
+msgctxt "shortcut window"
+msgid "Select previous keyring"
+msgstr "Oldingi kalit halqasini tanlaş"
+
+#: data/gtk/help-overlay.ui:64
+msgctxt "shortcut window"
+msgid "Select next keyring"
+msgstr "Keyingi kalit halqasini tanlaş"
+
+#: data/gtk/help-overlay.ui:70
+msgctxt "shortcut window"
+msgid "Show sidebar (on small screens)"
+msgstr "Yon panelni körsatiş (kiçik ekranlarda)"
+
+#: data/gtk/help-overlay.ui:76
+msgctxt "shortcut window"
+msgid "Show keyring contents (on small screens)"
+msgstr "Kalit halqasining tarkibini körsatiş (kiçik ekranlarda)"
+
+#: data/org.gnome.Seahorse.desktop.in.in:3
+#: data/org.gnome.Seahorse.metainfo.xml.in.in:6 src/application.vala:93
+#: src/application.vala:156 src/seahorse-key-manager.ui:288
+#: src/seahorse-key-manager.ui:328
+msgid "Passwords and Keys"
+msgstr "Parollar va kalitlar"
+
+#: data/org.gnome.Seahorse.desktop.in.in:4
+#: data/org.gnome.Seahorse.metainfo.xml.in.in:7
+msgid "Manage your passwords and encryption keys"
+msgstr "Parollaringiz va şifrlaş kalitlaringizni boşqaring"
+
+#. Translators: Search terms to find this application. Do NOT translate or
+#. localize the semicolons! The list MUST also end with a semicolon!
+#: data/org.gnome.Seahorse.desktop.in.in:6
+#| msgid "keyring;encryption;security;sign;ssh;gpg;pgp;"
+msgid "keyring;encryption;security;sign;ssh;gpg;pgp;seahorse;"
+msgstr "kalitlar töplami;şifrlaş;xavfsizlik;imzo;sş;gpg;pgp;seahorse;"
+
+#: data/org.gnome.seahorse.gschema.xml:5
+msgid "Auto retrieve keys"
+msgstr "Kalitlarni avtomatik oliş"
+
+#: data/org.gnome.seahorse.gschema.xml:6
+msgid ""
+"Whether or not keys should be automatically retrieved from key servers."
+msgstr ""
+"Kalitlar asosiy serverlardan avtomatik ravişda olinişi kerakmi yoki yöqmi."
+
+#: data/org.gnome.seahorse.gschema.xml:10
+msgid "Auto publish keys"
+msgstr "Kalitlarni avtomatik naşr qiliş"
+
+#: data/org.gnome.seahorse.gschema.xml:11
+msgid "Whether or not modified keys should be automatically published."
+msgstr ""
+"Özgartirilgan kalitlar avtomatik ravişda çop etilişi kerakmi yoki yöqmi."
+
+#: data/org.gnome.seahorse.gschema.xml:15
+msgid "Publish keys to this key server"
+msgstr "Uşbu kalit serveriga kalitlarni naşr etiş"
+
+#: data/org.gnome.seahorse.gschema.xml:16
+msgid ""
+"The key server to publish PGP keys to. Or empty to suppress publishing of "
+"PGP keys."
+msgstr ""
+"PGP kalitlarini çop etiş uçun kalit serveri. Yoki PGP kalitlarini naşr "
+"qilişni bostiriş uçun böşatiş."
+
+#: data/org.gnome.seahorse.gschema.xml:20
+msgid "Last key server search pattern"
+msgstr "Oxirgi kalit serveri qidiruv namunasi"
+
+#: data/org.gnome.seahorse.gschema.xml:21
+msgid "The last search pattern searched for against a key server."
+msgstr "Kaliti serverga nisbatan oxirgi qidiruv namunasi."
+
+#: data/org.gnome.seahorse.gschema.xml:25
+msgid "Last key servers used"
+msgstr "Oxirgi foydalanilgan kalit serverlari"
+
+#: data/org.gnome.seahorse.gschema.xml:26
+msgid ""
+"The last key server a search was performed against or empty for all key "
+"servers."
+msgstr ""
+"Oxirgi kalit serveriga qarşi qidiruv amalga oşirildi yoki barça kalit "
+"serverlari uçun böşatiş."
+
+#: data/org.gnome.seahorse.manager.gschema.xml:5
+msgid "Show keyrings sidebar"
+msgstr "Kalit halqalari yon panelini körsatiş"
+
+#: data/org.gnome.seahorse.manager.gschema.xml:6
+msgid "Show keyrings sidebar in Seahorse."
+msgstr "Seahorseda kalit halqalari yon panelini körsatiş."
+
+#: data/org.gnome.seahorse.manager.gschema.xml:10
+msgid "Which items to show"
+msgstr "Qaysi elementlarni körsatiş kerak"
+
+#: data/org.gnome.seahorse.manager.gschema.xml:11
+msgid ""
+"Filter which items to show. If empty, show all items, if “personal” show "
+"personal keys, if “trusted” show trusted."
+msgstr ""
+"Qaysi elementlarni körsatişni filtrlaş. Agar böş bölsa, barça elementlarni "
+"körsatiş, agar ”şaxsiy” bölsa şaxsiy, agar ”işonçli” bölsa işonçli "
+"kalitlarni körsatiş."
+
+#: data/org.gnome.seahorse.manager.gschema.xml:16
+msgid "Width of the side pane"
+msgstr "Yon panelning kengligi"
+
+#: data/org.gnome.seahorse.manager.gschema.xml:17
+msgid "The default width of the side pane."
+msgstr "Yon panelning standart kengligi."
+
+#: data/org.gnome.seahorse.manager.gschema.xml:21
+msgid "The keyrings chosen"
+msgstr "Kalit halqalari tanlangan"
+
+#: data/org.gnome.seahorse.manager.gschema.xml:22
+msgid "The URIs of the keyrings chosen in the sidebar."
+msgstr "Yon panelda tanlangan kalit halqalarining URI-lari."
+
+#: data/org.gnome.seahorse.manager.gschema.xml:29
+msgid "The column to sort the Seahorse keys by"
+msgstr "Seahorse kalitlarini saralaş ustuni"
+
+#: data/org.gnome.seahorse.manager.gschema.xml:30
+msgid ""
+"Specify the column to sort the Seahorse key manager main window by. Columns "
+"are: “name”, “id”, “validity”, “expires”, “trust”, and “type”. Put a “-” in "
+"front of the column name to sort in descending order."
+msgstr ""
+"Seahorse kalit menejeri asosiy oynasini saralaş uçun ustunni belgilang. "
+"Ustunlar: \"nomi\", \"id\", \"yaroqlilik\", \"tugaş\", \"işonç\" va "
+"\"turi\". Kamayiş tartibida saralaş uçun ustun nomi oldiga “-” belgisini "
+"qöying."
+
+#: data/org.gnome.seahorse.manager.gschema.xml:34
+msgid "Show validity column"
+msgstr "Yaroqlilik ustunini körsatiş"
+
+#: data/org.gnome.seahorse.manager.gschema.xml:35
+#: data/org.gnome.seahorse.manager.gschema.xml:40
+#: data/org.gnome.seahorse.manager.gschema.xml:45
+#: data/org.gnome.seahorse.manager.gschema.xml:50
+msgid "No longer in use."
+msgstr "Endi işlatilmaydi."
+
+#: data/org.gnome.seahorse.manager.gschema.xml:39
+msgid "Show expiry column"
+msgstr "Tugaş ustunini körsatiş"
+
+#: data/org.gnome.seahorse.manager.gschema.xml:44
+msgid "Show trust column"
+msgstr "Işonç ustunini körsatiş"
+
+#: data/org.gnome.seahorse.manager.gschema.xml:49
+msgid "Show type column"
+msgstr "Turi ustunini körsatiş"
+
+#: data/org.gnome.Seahorse.metainfo.xml.in.in:9
+msgid ""
+"Passwords and Keys is a GNOME application for managing encryption keys."
+msgstr ""
+"Parollar va kalitlar şifrlaş kalitlarini boşqariş uçun GNOME ilovasidir."
+
+#: data/org.gnome.Seahorse.metainfo.xml.in.in:12
+msgid ""
+"With Passwords and Keys you can create and manage PGP keys, create and "
+"manage SSH keys, publish and retrieve keys from key servers, cache your "
+"passphrase so you don’t have to keep typing it and backup your keys and "
+"keyring."
+msgstr ""
+"Parollar va kalitlar yordamida siz PGP kalitlarini yaratişingiz va "
+"boşqarişingiz, SŞ kalitlarini yaratişingiz va boşqarişingiz, kalit "
+"serverlarida kalitlarni naşr qilişingiz va olişingiz, parol iboralaringizni "
+"keşlaşingiz, şuning uçun uni yozişda davom etmasligingiz va kalitlar va "
+"kalit halqalarni zaxiralaşingiz mumkin."
+
+#. developer_name tag deprecated with Appstream 1.0
+#: data/org.gnome.Seahorse.metainfo.xml.in.in:264 src/application.vala:159
+msgid "The GNOME Project"
+msgstr "GNOME loyihasi"
+
+#: data/org.gnome.seahorse.window.gschema.xml:5
+msgid "Width of the window"
+msgstr "Oyna kengligi"
+
+#: data/org.gnome.seahorse.window.gschema.xml:6
+msgid "Width (in pixels) of the window."
+msgstr "Oyna kengligi (piksellarda)."
+
+#: data/org.gnome.seahorse.window.gschema.xml:10
+msgid "Height of the window"
+msgstr "Oyna balandligi"
+
+#: data/org.gnome.seahorse.window.gschema.xml:11
+msgid "Height (in pixels) of the window."
+msgstr "Oyna balandligi (piksellarda)."
+
+#: gkr/add-item-dialog.ui:4
+msgid "Add Password"
+msgstr "Parol qöşiş"
+
+#: gkr/add-item-dialog.ui:35 gkr/add-keyring-dialog.ui:35
+#: pgp/seahorse-gpgme-add-uid.ui:38
+msgid "_Add"
+msgstr "_Qöşiş"
+
+#: gkr/add-item-dialog.ui:63
+#| msgid "_Keyring:"
+msgid "_Keyring"
+msgstr "_Kalitlar töplami"
+
+#: gkr/add-item-dialog.ui:72 pgp/seahorse-gpgme-revoke-dialog.ui:71
+#: ssh/generate-key-dialog.ui:71
+msgid "_Description"
+msgstr "_Tavsif"
+
+#: gkr/add-item-dialog.ui:79
+#| msgid "_Password:"
+msgid "_Password"
+msgstr "_Parol"
+
+#: gkr/add-item-dialog.vala:90 src/key-manager.vala:396
+msgid "Couldn’t unlock"
+msgstr "Qulfni oçib bölmadi"
+
+#: gkr/add-item-dialog.vala:115
+msgid "Couldn’t add item"
+msgstr "Element qöşib bölmadi"
+
+#: gkr/add-keyring-dialog.ui:4
+msgid "Add password keyring"
+msgstr "Parol kalit halqasini qöşiş"
+
+#: gkr/add-keyring-dialog.ui:62
+msgid ""
+"Please choose a name for the new keyring. You will be prompted for an unlock"
+" password."
+msgstr ""
+"Yangi kalit halqasi uçun nom tanlang. Sizdan qulfni oçiş paroli söraladi."
+
+#: gkr/add-keyring-dialog.ui:70
+msgid "New Keyring Name:"
+msgstr "Yangi kalit halqasi nomi:"
+
+#: gkr/add-keyring-dialog.vala:53
+msgid "Couldn’t add keyring"
+msgstr "Kalit halqasini qöşib bölmadi"
+
+#: gkr/gkr-backend.vala:43
+msgid "Stored personal passwords, credentials and secrets"
+msgstr "Saqlangan şaxsiy parollar, hisob maʼlumotlari va sirlar"
+
+#: gkr/gkr-item-info.vala:30
+msgid "Password or Secret"
+msgstr "Parol yoki sir"
+
+#: gkr/gkr-item-info.vala:118
+msgid "Network connection secret"
+msgstr "Tarmoqqa ulaniş siri"
+
+#: gkr/gkr-item-info.vala:127
+msgid "Wi-Fi password"
+msgstr "Wi-Fi paroli"
+
+#: gkr/gkr-item-info.vala:144
+msgid "Network password"
+msgstr "Tarmoq paroli"
+
+#: gkr/gkr-item-info.vala:253
+msgid "GNOME Web password"
+msgstr "GNOME veb paroli"
+
+#: gkr/gkr-item-info.vala:272
+msgid "Google Chrome password"
+msgstr "Google Chrome paroli"
+
+#: gkr/gkr-item-info.vala:305
+msgid "Instant messaging password"
+msgstr "Tezkor xabarlar uçun parol"
+
+#. Translators: This should be the same as the string in empathy
+#: gkr/gkr-item-info.vala:310
+msgid "IM account password for "
+msgstr "IM hisob paroli "
+
+#: gkr/gkr-item-info.vala:342
+msgid "Telepathy password"
+msgstr "Telepathy paroli"
+
+#: gkr/gkr-item-info.vala:377
+msgid "GNOME Online Accounts password"
+msgstr "GNOME onlayn hisoblari paroli"
+
+#: gkr/gkr-item-panel.ui:6
+#| msgid "_Delete SSH Key"
+msgid "_Delete Secret"
+msgstr "Sirni _öçiriş"
+
+#: gkr/gkr-item-panel.ui:13
+msgid "Item Properties"
+msgstr "Element xususiyatlari"
+
+#: gkr/gkr-item-panel.ui:30 pkcs11/pkcs11-private-key-widget.ui:16
+msgid "Description"
+msgstr "Tavsif"
+
+#: gkr/gkr-item-panel.ui:37 gkr/gkr-item-panel.vala:144
+#: src/seahorse-key-manager.ui:185
+msgid "Password"
+msgstr "Parol"
+
+#: gkr/gkr-item-panel.ui:43
+#| msgid "Copy public key to clipboard"
+msgid "Copy secret to clipboard"
+msgstr "Sirni buferga nusxalaş"
+
+#. To translators: This is the noun not the verb.
+#: gkr/gkr-item-panel.ui:55
+msgid "Use"
+msgstr "Foydalaniş"
+
+#: gkr/gkr-item-panel.ui:68 pgp/seahorse-pgp-subkey-list-box-row.ui:78
+msgid "Type"
+msgstr "Turi"
+
+#: gkr/gkr-item-panel.ui:81
+msgid "Server"
+msgstr "Server"
+
+#: gkr/gkr-item-panel.ui:94
+msgid "Login"
+msgstr "Kiriş"
+
+#: gkr/gkr-item-panel.ui:107 pgp/seahorse-pgp-subkey-list-box-row.ui:100
+msgid "Created"
+msgstr "Yaratilgan"
+
+#: gkr/gkr-item-panel.ui:115
+msgid "Modified"
+msgstr "Özgartirilgan"
+
+#: gkr/gkr-item-panel.ui:125
+msgid "Details"
+msgstr "Tafsilotlar"
+
+#: gkr/gkr-item-panel.vala:115
+msgid "Access a network share or resource"
+msgstr "Tarmoq uluşi yoki manbasiga kiriş"
+
+#: gkr/gkr-item-panel.vala:118
+msgid "Access a website"
+msgstr "Veb-saytga kiriş"
+
+#: gkr/gkr-item-panel.vala:121
+msgid "Unlocks a PGP key"
+msgstr "PGP kalitini qulfdan çiqaradi"
+
+#: gkr/gkr-item-panel.vala:124
+msgid "Unlocks a Secure Shell key"
+msgstr "Secure Shell kalitini qulfdan çiqaradi"
+
+#: gkr/gkr-item-panel.vala:127
+msgid "Saved password or login"
+msgstr "Saqlangan parol yoki login"
+
+#: gkr/gkr-item-panel.vala:139
+msgid "Network Credentials"
+msgstr "Tarmoq hisob maʼlumotlari"
+
+#: gkr/gkr-item-panel.vala:207
+msgid "Couldn’t change password."
+msgstr "Parolni özgartirib bölmadi."
+
+#: gkr/gkr-item-panel.vala:226
+msgid "Couldn’t set description."
+msgstr "Tavsifni örnatib bölmadi."
+
+#: gkr/gkr-item-panel.vala:242
+#| msgid "Copy public key to clipboard"
+msgid "Copied secret to clipboard"
+msgstr "Sir buferga nusxalandi"
+
+#: gkr/gkr-item-panel.vala:255
+#| msgid "Couldn’t delete user ID"
+msgid "Couldn’t delete secret"
+msgstr "Sirni öçirib bölmadi"
+
+#: gkr/gkr-item.vala:156
+msgid "Stored note"
+msgstr "Saqlangan eslatma"
+
+#: gkr/gkr-item.vala:158
+msgid "Keyring password"
+msgstr "Kalit halqasi paroli"
+
+#: gkr/gkr-item.vala:160
+msgid "Encryption key password"
+msgstr "Şifrlaş kaliti paroli"
+
+#: gkr/gkr-item.vala:162
+msgid "Key storage password"
+msgstr "Kalitni saqlaş paroli"
+
+#: gkr/gkr-item.vala:164
+msgid "Network Manager secret"
+msgstr "Tarmoq menejeri siri"
+
+#: gkr/gkr-keyring-delete-operation.vala:29
+#| msgid "I understand that this key will be permanently deleted."
+msgid "All items in the keyring will also be permanently deleted!"
+msgstr "Kalitlar töplamidagi barça elementlar ham butunlay öçiriladi!"
+
+#: gkr/gkr-keyring-panel.ui:6
+#| msgid "Set as default"
+msgid "Set As _Default"
+msgstr "_Asosiy qilib belgilaş"
+
+#: gkr/gkr-keyring-panel.ui:12
+#| msgid "Change _Password"
+msgid "_Change Password"
+msgstr "Parolni _özgartiriş"
+
+#: gkr/gkr-keyring-panel.ui:19
+#| msgid "Keyring properties"
+msgid "Keyring Properties"
+msgstr "Kalitlar töplami xususiyatlari"
+
+#: gkr/gkr-keyring-panel.ui:36 pkcs11/pkcs11-private-key-widget.ui:8
+#: pkcs11/pkcs11-token-panel.ui:20
+msgid "Name"
+msgstr "Nomi"
+
+#: gkr/gkr-keyring-panel.ui:44
+msgid "Created on"
+msgstr "Yaratilgan sanasi"
+
+#: gkr/gkr-keyring-panel.ui:55
+#| msgid "Keyring is locked"
+msgid "Keyring is unlocked"
+msgstr "Kalitlar töplami oçiq"
+
+#: gkr/gkr-keyring-panel.ui:56 src/seahorse-key-manager.ui:424
+msgid "Keyring is locked"
+msgstr "Kalit halqasi qulflangan"
+
+#: gkr/gkr-keyring-panel.vala:69
+msgid "Unknown date"
+msgstr "Nomaʼlum sana"
+
+#: gkr/gkr-keyring.vala:32
+msgid "A keyring that is automatically unlocked on login"
+msgstr "Tizimga kirişda avtomatik ravişda oçiladigan kalit halqasi"
+
+#: gkr/gkr-keyring.vala:33
+msgid "A keyring used to store passwords"
+msgstr "Parollarni saqlaş uçun işlatiladigan kalit halqasi"
+
+#: gkr/gkr-keyring.vala:202
+msgid "Couldn’t set default keyring"
+msgstr "Standart kalit halqasini örnatib bölmadi"
+
+#: gkr/gkr-keyring.vala:229 gkr/gkr-keyring.vala:234
+msgid "Couldn’t change keyring password"
+msgstr "Kalit halqasi parolini özgartirib bölmadi"
+
+#: gkr/gkr-keyring.vala:253
+msgid "_Set as default"
+msgstr "_Standart sifatida örnatiş"
+
+#: gkr/gkr-keyring.vala:254
+msgid "Change _Password"
+msgstr "_Parolni özgartiriş"
+
+#: pgp/seahorse-gpgme-add-subkey.c:245
+#, c-format
+msgid "Add subkey to %s"
+msgstr "%s ga kiçik kalit qöşiş"
+
+#: pgp/seahorse-gpgme-add-subkey.ui:17
+msgid "Key _Type"
+msgstr "Kalit _turi"
+
+#: pgp/seahorse-gpgme-add-subkey.ui:41
+#| msgid "Key Name"
+msgid "Key _Usage"
+msgstr "Kalitdan _foydalaniş"
+
+#: pgp/seahorse-gpgme-add-subkey.ui:64
+msgid "Key _Length"
+msgstr "Kalit _uzunligi"
+
+#: pgp/seahorse-gpgme-add-subkey.ui:81
+msgid "Expiration Date"
+msgstr "Tugaş muddati"
+
+#: pgp/seahorse-gpgme-add-subkey.ui:89
+msgid "Never E_xpires"
+msgstr "_Heç qaçon tugamaydi"
+
+#: pgp/seahorse-gpgme-add-subkey.ui:90
+msgid "If key never expires"
+msgstr "Agar kalit heç qaçon tugamasa"
+
+#: pgp/seahorse-gpgme-add-subkey.ui:112 ssh/generate-key-dialog.ui:35
+#| msgid "Generating key"
+msgid "_Generate"
+msgstr "_Yaratiş"
+
+#: pgp/seahorse-gpgme-add-subkey.ui:114
+msgid "Generate a new subkey"
+msgstr "Yangi kiçik kalit yaratiş"
+
+#: pgp/seahorse-gpgme-add-uid.c:61
+msgid "Couldn’t add user ID"
+msgstr "Foydalanuvçi identifikatorini qöşib bölmadi"
+
+#: pgp/seahorse-gpgme-add-uid.c:185
+#, c-format
+msgid "Add user ID to %s"
+msgstr "%s ga foydalanuvçi identifikatorini qöşiş"
+
+#: pgp/seahorse-gpgme-add-uid.ui:32
+msgid "Add User ID"
+msgstr "Foydalanuvçi identifikatorini qöşiş"
+
+#: pgp/seahorse-gpgme-add-uid.ui:40
+msgid "Create the new user ID"
+msgstr "Yangi foydalanuvçi identifikatorini yaratiş"
+
+#. Full name of the key, usually the name of the user.
+#: pgp/seahorse-gpgme-add-uid.ui:56 pgp/seahorse-gpgme-generate-dialog.ui:67
+msgid "Full _Name"
+msgstr "Töliq _nomi"
+
+#: pgp/seahorse-gpgme-add-uid.ui:58
+msgid "Must be at least 5 characters long"
+msgstr "Kamida 5 ta belgidan iborat bölişi kerak"
+
+#: pgp/seahorse-gpgme-add-uid.ui:64 pgp/seahorse-gpgme-generate-dialog.ui:80
+msgid "_Email Address"
+msgstr "_Elektron poçta manzili"
+
+#: pgp/seahorse-gpgme-add-uid.ui:66
+msgid "Optional email address"
+msgstr "Ixtiyoriy elektron poçta manzili"
+
+#: pgp/seahorse-gpgme-add-uid.ui:73
+msgid "Key Co_mment"
+msgstr "Kalit _izohi"
+
+#: pgp/seahorse-gpgme-add-uid.ui:75
+msgid "Optional comment describing key"
+msgstr "Kalitni tavsiflovçi ixtiyoriy izoh"
+
+#: pgp/seahorse-gpgme-expires-dialog.c:65
+msgid "Invalid expiry date"
+msgstr "Yaroqsiz tugaş sanasi"
+
+#: pgp/seahorse-gpgme-expires-dialog.c:66
+msgid "The expiry date must be in the future"
+msgstr "Tugaş sanasi kelajakda bölişi kerak"
+
+#: pgp/seahorse-gpgme-expires-dialog.c:79
+msgid "Couldn’t change expiry date"
+msgstr "Tugaş sanasini özgartirib bölmadi"
+
+#: pgp/seahorse-gpgme-expires-dialog.c:152
+#, c-format
+msgid "Expiry: %s"
+msgstr "Tugaş: %s"
+
+#: pgp/seahorse-gpgme-expires-dialog.ui:4
+#| msgid "Change expiry date"
+msgid "Change Expiry Date"
+msgstr "Amal qiliş muddatini özgartiriş"
+
+#: pgp/seahorse-gpgme-expires-dialog.ui:24
+msgid "C_hange"
+msgstr "_özgartiriş"
+
+#: pgp/seahorse-gpgme-expires-dialog.ui:50
+msgid "_Never expires"
+msgstr "_Heç qaçon tugamaydi"
+
+#: pgp/seahorse-gpgme-generate-dialog.c:98
+msgid "Couldn’t generate PGP key"
+msgstr "PGP kalitini yaratib bölmadi"
+
+#. Has line breaks because GtkLabel is completely broken WRT wrapping
+#: pgp/seahorse-gpgme-generate-dialog.c:146
+msgid ""
+"When creating a key we need to generate a lot of\n"
+"random data and we need you to help. It’s a good\n"
+"idea to perform some other action like typing on\n"
+"the keyboard, moving the mouse, using applications.\n"
+"This gives the system the random data that it needs."
+msgstr ""
+"Kalit yaratişda biz juda köp tasodifiy maʼlumotlarni\n"
+"yaratişimiz kerak va sizning yordamingiz kerak.\n"
+"Klaviaturada yoziş, siçqonçani siljitiş, ilovalardan\n"
+"foydalaniş kabi boşqa amallarni bajariş yaxşi fikr.\n"
+"Bu tizimga kerakli tasodifiy maʼlumotlarni beradi."
+
+#: pgp/seahorse-gpgme-generate-dialog.c:151 pkcs11/pkcs11-generate.vala:169
+msgid "Generating key"
+msgstr "Kalit yaratilmoqda"
+
+#: pgp/seahorse-gpgme-generate-dialog.c:237
+msgid "Passphrase for New PGP Key"
+msgstr "Yangi PGP kaliti uçun parol iborasi"
+
+#: pgp/seahorse-gpgme-generate-dialog.c:238
+msgid "Enter the passphrase for your new key twice."
+msgstr "Yangi kalitingiz uçun parol iborasini ikki marta kiriting."
+
+#: pgp/seahorse-gpgme-generate-dialog.ui:24
+msgid "New PGP key"
+msgstr "Yangi PGP kaliti"
+
+#: pgp/seahorse-gpgme-generate-dialog.ui:30 pkcs11/pkcs11-generate.ui:37
+#: pkcs11/pkcs11-request-certificate-dialog.ui:21
+msgid "C_reate"
+msgstr "_Yaratiş"
+
+#: pgp/seahorse-gpgme-generate-dialog.ui:33
+msgid "Generate a new key"
+msgstr "Yangi kalit yaratiş"
+
+#: pgp/seahorse-gpgme-generate-dialog.ui:60
+msgid "A PGP key allows you to encrypt email or files to other people."
+msgstr ""
+"PGP kaliti elektron poçta yoki fayllarni boşqa odamlarga şifrlaş imkonini "
+"beradi."
+
+#: pgp/seahorse-gpgme-generate-dialog.ui:73
+msgid "Name must be at least 5 characters long."
+msgstr "Nom kamida 5 ta belgidan iborat bölişi kerak."
+
+#: pgp/seahorse-gpgme-generate-dialog.ui:89 pkcs11/pkcs11-generate.ui:85
+#| msgid "_Advanced key options"
+msgid "Advanced key options"
+msgstr "Kalitning kengaytirilgan sozlamalari"
+
+#: pgp/seahorse-gpgme-generate-dialog.ui:92
+msgid "_Comment"
+msgstr "_Izoh"
+
+#: pgp/seahorse-gpgme-generate-dialog.ui:98 ssh/generate-key-dialog.ui:78
+msgid "Encryption _Type"
+msgstr "Şifrlaş _turi"
+
+#: pgp/seahorse-gpgme-generate-dialog.ui:122 ssh/generate-key-dialog.ui:102
+msgid "Key _Strength (bits)"
+msgstr "_Kalit kuçi (bit)"
+
+#: pgp/seahorse-gpgme-generate-dialog.ui:143
+msgid "Ne_ver Expires"
+msgstr "_Heç qaçon tugamaydi"
+
+#: pgp/seahorse-gpgme-generate-dialog.ui:156
+msgid "E_xpiration Date"
+msgstr "_Tugaş sanasi"
+
+#: pgp/seahorse-gpgme-key-export-operation.c:163
+msgid "Key Data"
+msgstr "Kalit maʼlumoti"
+
+#: pgp/seahorse-gpgme-key-export-operation.c:185
+#| msgid "Export _public key"
+msgid "Export GPGME key"
+msgstr "GPGME kalitini eksport qiliş"
+
+#: pgp/seahorse-gpgme-key-export-operation.c:186
+#: pkcs11/pkcs11-cert-key-pair-panel.ui:11 ssh/key-export-operation.vala:38
+msgid "Export"
+msgstr "Eksport qiliş"
+
+#: pgp/seahorse-gpgme-key-export-operation.c:194
+msgid "Armored PGP keys"
+msgstr "Zirhli PGP kalitlari"
+
+#: pgp/seahorse-gpgme-key-export-operation.c:198
+msgid "PGP keys"
+msgstr "PGP kalitlari"
+
+#: pgp/seahorse-gpgme-key-op.c:290
+msgid "Wrong password"
+msgstr "Notöğri parol"
+
+#: pgp/seahorse-gpgme-key-op.c:290
+msgid ""
+"This was the third time you entered a wrong password. Please try again."
+msgstr ""
+"Bu uçinçi marta notöğri parol kiritişingiz. Yana bir bor urinib köring."
+
+#: pgp/seahorse-gpgme-key-gen-type.c:36 pgp/seahorse-pgp-key-algorithm.c:32
+#: pkcs11/pkcs11-generate.vala:44 pkcs11/pkcs11-private-key.vala:75
+msgid "RSA"
+msgstr "RSA"
+
+#: pgp/seahorse-gpgme-key-gen-type.c:38
+msgid "RSA (sign only)"
+msgstr "RSA (faqat imzolaş)"
+
+#: pgp/seahorse-gpgme-key-gen-type.c:40
+msgid "RSA (encrypt only)"
+msgstr "RSA (faqat şifrlaş)"
+
+#: pgp/seahorse-gpgme-key-gen-type.c:42
+msgid "DSA (sign only)"
+msgstr "DSA (faqat imzolaş)"
+
+#: pgp/seahorse-gpgme-key-gen-type.c:44
+msgid "DSA ElGamal"
+msgstr "DSA ElGamal"
+
+#: pgp/seahorse-gpgme-key-gen-type.c:46
+msgid "ElGamal (encrypt only)"
+msgstr "ElGamal (faqat şifrlaş)"
+
+#: pgp/seahorse-gpgme-keyring-panel.ui:4
+#| msgid "_Keyring:"
+msgid "GPG Keyring"
+msgstr "GPG kalitlar töplami"
+
+#: pgp/seahorse-gpgme-keyring-panel.ui:20
+msgid "Home directory"
+msgstr "Uy jildi"
+
+#: pgp/seahorse-gpgme-keyring-panel.ui:28
+#: pkcs11/pkcs11-certificate-widget.ui:179
+msgid "Version"
+msgstr "Versiya"
+
+#: pgp/seahorse-gpgme-keyring.c:123
+#, c-format
+msgid "Wrong passphrase."
+msgstr "Notöğri parol iborasi."
+
+#: pgp/seahorse-gpgme-keyring.c:127
+#, c-format
+msgid "Enter new passphrase for “%s”"
+msgstr "“%s” uçun yangi parol iborasini kiritiş"
+
+#: pgp/seahorse-gpgme-keyring.c:129
+#, c-format
+msgid "Enter passphrase for “%s”"
+msgstr "“%s” uçun parol iborasini kiritiş"
+
+#: pgp/seahorse-gpgme-keyring.c:132 src/seahorse-change-passphrase.ui:28
+msgid "Enter new passphrase"
+msgstr "Yangi parol iborasini kiritiş"
+
+#: pgp/seahorse-gpgme-keyring.c:134
+msgid "Enter passphrase"
+msgstr "Parol iborasini kiritiş"
+
+#: pgp/seahorse-gpgme-keyring.c:137
+msgid "Passphrase"
+msgstr "Parol iborasi"
+
+#: pgp/seahorse-gpgme-keyring.c:323
+#, c-format
+msgid "Loaded %d key"
+msgid_plural "Loaded %d keys"
+msgstr[0] "%d kalit yuklandi"
+msgstr[1] "%d kalit yuklandi"
+
+#: pgp/seahorse-gpgme-keyring.c:672
+msgid ""
+"Invalid key data (missing UIDs). This may be due to a computer with a date "
+"set in the future or a missing self-signature."
+msgstr ""
+"Kalit maʼlumotlari yaroqsiz (UID yöq). Buning sababi kelajakda belgilangan "
+"sana bölgan kompyuter yoki öz imzosi yöqligi bölişi mumkin."
+
+#: pgp/seahorse-gpgme-keyring.c:817
+msgid "GnuPG keys"
+msgstr "GnuPG kalitlari"
+
+#: pgp/seahorse-gpgme-keyring.c:828
+msgid "GnuPG: default keyring directory"
+msgstr "GnuPG: standart kalit halqasi katalogi"
+
+#: pgp/seahorse-gpgme-photos.c:97
+#| msgid "Couldn’t add photo"
+msgid "Couldn’t add photo: invalid format"
+msgstr "Surat qöşib bölmadi: notöğri format"
+
+#: pgp/seahorse-gpgme-photos.c:100
+#| msgid "Couldn’t add photo"
+msgid "Couldn’t add photo: unknown reason"
+msgstr "Surat qöşib bölmadi: nomaʼlum sabab"
+
+#: pgp/seahorse-gpgme-photos.c:209
+msgid "The photo is too large"
+msgstr "Surat juda katta"
+
+#: pgp/seahorse-gpgme-photos.c:212
+#, c-format
+#| msgid ""
+#| "<big><b>The photo is too large</b></big>\n"
+#| "The recommended size for a photo on your key is %d × %d pixels."
+msgid "The recommended size for a photo on your key is %d × %d pixels"
+msgstr "Kalitingizdagi surat uçun tavsiya etilgan ölçam %d × %d piksel"
+
+#: pgp/seahorse-gpgme-photos.c:217
+msgid "_Don’t Resize"
+msgstr "Ölça_mi özgartirilmasin"
+
+#: pgp/seahorse-gpgme-photos.c:218
+msgid "_Resize"
+msgstr "_Ölçamini özgartiriş"
+
+#: pgp/seahorse-gpgme-photos.c:268
+msgid ""
+"This is not a image file, or an unrecognized kind of image file. Try to use "
+"a JPEG image."
+msgstr ""
+"Bu rasm fayli yoki maʼlum turdagi rasm fayli emas. JPEG rasmidan "
+"foydalanişga harakat qiling."
+
+#: pgp/seahorse-gpgme-photos.c:324
+msgid "Choose Photo to Add to Key"
+msgstr "Kalitga qöşiş uçun suratni tanlaş"
+
+#: pgp/seahorse-gpgme-photos.c:330
+msgid "All image files"
+msgstr "Barça rasm fayllari"
+
+#: pgp/seahorse-gpgme-photos.c:342
+msgid "All JPEG files"
+msgstr "Barça JPEG fayllari"
+
+#: pgp/seahorse-gpgme-photos.c:347 src/key-manager.vala:261
+msgid "All files"
+msgstr "Barça fayllar"
+
+#: pgp/seahorse-gpgme-revoke-dialog.c:80
+msgid "Couldn’t revoke subkey"
+msgstr "Kiçik kalitni bekor qilib bölmadi"
+
+#: pgp/seahorse-gpgme-revoke-dialog.c:91
+msgid "No reason"
+msgstr "Sabab yöq"
+
+#: pgp/seahorse-gpgme-revoke-dialog.c:93
+msgid "Compromised"
+msgstr "Obrösizlantirilgan"
+
+#: pgp/seahorse-gpgme-revoke-dialog.c:95
+msgid "Superseded"
+msgstr "Almaştirilgan"
+
+#: pgp/seahorse-gpgme-revoke-dialog.c:97
+msgid "Not Used"
+msgstr "Işlatilmaydi"
+
+#: pgp/seahorse-gpgme-revoke-dialog.c:111
+msgid "No reason for revoking key"
+msgstr "Kalitni bekor qiliş uçun sabab yöq"
+
+#: pgp/seahorse-gpgme-revoke-dialog.c:114
+msgid "Key has been compromised"
+msgstr "Kalit obrösizlantirilgan"
+
+#: pgp/seahorse-gpgme-revoke-dialog.c:117
+msgid "Key has been superseded"
+msgstr "Kalit almaştirilgan"
+
+#: pgp/seahorse-gpgme-revoke-dialog.c:120
+msgid "Key is no longer used"
+msgstr "Kalit endi işlatilmaydi"
+
+#: pgp/seahorse-gpgme-revoke-dialog.c:184
+#, c-format
+msgid "Revoke: %s"
+msgstr "Bekor qiliş: %s"
+
+#: pgp/seahorse-gpgme-revoke-dialog.ui:31
+#| msgid "Revoke key"
+msgid "Revoke Key"
+msgstr "Kalitni bekor qiliş"
+
+#: pgp/seahorse-gpgme-revoke-dialog.ui:37
+msgid "Re_voke"
+msgstr "_Bekor qiliş"
+
+#: pgp/seahorse-gpgme-revoke-dialog.ui:54
+#| msgid "_Reason:"
+msgid "_Reason"
+msgstr "_Sabab"
+
+#: pgp/seahorse-gpgme-revoke-dialog.ui:73
+msgid "Optional description of revocation"
+msgstr "Bekor qilişning ixtiyoriy tavsifi"
+
+#: pgp/seahorse-gpgme-sign-dialog.c:147
+#, c-format
+msgid ""
+"This key was already signed by\n"
+"“%s”"
+msgstr ""
+"Bu kalit allaqaçon “%s”\n"
+"tomonidan imzolangan"
+
+#: pgp/seahorse-gpgme-sign-dialog.c:151
+msgid "Couldn’t sign key"
+msgstr "Kalitni imzolab bölmadi"
+
+#. TODO: We should be giving an error message that allows them to
+#. generate or import a key
+#: pgp/seahorse-gpgme-sign-dialog.c:280
+msgid "No keys usable for signing"
+msgstr "Imzolaş uçun foydalaniş mumkin kalitlar yöq"
+
+#: pgp/seahorse-gpgme-sign-dialog.c:281
+msgid ""
+"You have no personal PGP keys that can be used to indicate your trust of "
+"this key."
+msgstr ""
+"Sizda uşbu kalitga işonçingizni bildiriş uçun işlatilişi mumkin bölgan "
+"şaxsiy PGP kalitlaringiz yöq."
+
+#: pgp/seahorse-gpgme-sign-dialog.ui:31
+msgid "Sign Key"
+msgstr "Kalitni imzolaş"
+
+#: pgp/seahorse-gpgme-sign-dialog.ui:37
+#: pgp/seahorse-pgp-uid-list-box-row.ui:10
+msgid "_Sign"
+msgstr "_Imzolaş"
+
+#: pgp/seahorse-gpgme-sign-dialog.ui:52
+msgid "By signing you indicate your trust that this key belongs to:"
+msgstr ""
+"Imzolaş orqali siz uşbu kalit quyidagilarga tegişli ekanligiga işonç "
+"bildirasiz:"
+
+#: pgp/seahorse-gpgme-sign-dialog.ui:56
+msgid "Key Name"
+msgstr "Kalit nomi"
+
+#: pgp/seahorse-gpgme-sign-dialog.ui:68
+msgid "How carefully have you checked this key?"
+msgstr "Uşbu kalitni qançalik ehtiyotkorlik bilan tekşirdingiz?"
+
+#: pgp/seahorse-gpgme-sign-dialog.ui:81
+msgid "_Not at all"
+msgstr "_Umuman yöq"
+
+#: pgp/seahorse-gpgme-sign-dialog.ui:89
+msgid "_Casually"
+msgstr "_Tasodifiy"
+
+#: pgp/seahorse-gpgme-sign-dialog.ui:97
+msgid "_Very Carefully"
+msgstr "_Juda ehtiyotkorlik bilan"
+
+#: pgp/seahorse-gpgme-sign-dialog.ui:112
+msgid ""
+"<i>Not at all:</i> means you believe the key is owned by the person who "
+"claims to own it, but you could not or did not verify this to be a fact."
+msgstr ""
+"<i>Umuman yöq:</i> degani, siz kalit unga egalik qiluvçi şaxsga tegişli "
+"ekanligiga işonasiz, lekin bu haqiqat ekanligini tasdiqlay olmadingiz yoki "
+"tasdiqlamadingiz."
+
+#: pgp/seahorse-gpgme-sign-dialog.ui:124
+msgid ""
+"<i>Casually:</i> means you have done a casual verification that the key is "
+"owned by the person who claims to own it. For example, you could read the "
+"key fingerprint to the owner over the phone."
+msgstr ""
+"<i>Tasodifiy:</i> siz kalitning unga egalik qiluvçi şaxsga tegişli "
+"ekanligini tasodifiy tasdiqlaganingizni bildiradi. Masalan, kalit barmoq "
+"izini telefon orqali egasiga öqib berişingiz mumkin."
+
+#: pgp/seahorse-gpgme-sign-dialog.ui:140
+msgid ""
+"<i>Very Carefully:</i> Select this only if you are absolutely sure that this"
+" key is genuine."
+msgstr ""
+"<i>Juda ehtiyotkorlik bilan:</i> kalitni haqiqiy ekanligiga işonçingiz komil"
+" bölsagina buni tanlang."
+
+#: pgp/seahorse-gpgme-sign-dialog.ui:151
+msgid ""
+"You could use a hard to forge photo identification (such as a passport) to "
+"personally check that the name on the key is correct. You should have also "
+"used email to check that the email address belongs to the owner."
+msgstr ""
+"Kalitdagi ismning töğriligini şaxsan tekşiriş uçun siz soxtalaştiriş qiyin "
+"bölgan fotosurat identifikatoridan (masalan, pasport) foydalanişingiz "
+"mumkin. Elektron poçta manzili egasiga tegişli ekanligini tekşiriş uçun siz "
+"elektron poçtadan ham foydalangan bölişingiz kerak."
+
+#: pgp/seahorse-gpgme-sign-dialog.ui:168
+#| msgid "How others will see this signature:"
+msgid "How others will see this signature"
+msgstr "Boşqalar bu imzoni qanday köradi"
+
+#: pgp/seahorse-gpgme-sign-dialog.ui:171
+msgid "_Others may not see this signature"
+msgstr "_Boşqalar bu imzoni körmasligi mumkin"
+
+#: pgp/seahorse-gpgme-sign-dialog.ui:173 pgp/seahorse-gpgme-sign-dialog.ui:176
+msgid ""
+"If signature is local to the key ring and won't be exported with the key"
+msgstr ""
+"Imzo kalitlar töplami uçun mahalliy bölsa va kalit bilan eksport qilinmasa"
+
+#: pgp/seahorse-gpgme-sign-dialog.ui:184
+msgid "I can _revoke this signature at a later date."
+msgstr "_Men bu imzoni keyinroq bekor qilişim mumkin."
+
+#: pgp/seahorse-gpgme-sign-dialog.ui:185 pgp/seahorse-gpgme-sign-dialog.ui:189
+msgid "If signature can be revoked"
+msgstr "Imzoni bekor qiliş mumkin bölsa"
+
+#: pgp/seahorse-gpgme-sign-dialog.ui:202
+#| msgid "Sign key as:"
+msgid "_Sign key as"
+msgstr "Kalitni quyidagi nomidan _imzolaş"
+
+#: pgp/seahorse-gpgme-subkey.c:91
+msgctxt "Algorithm"
+msgid "Unknown"
+msgstr "Nomaʼlum"
+
+#: pgp/seahorse-gpgme-subkey.c:93 pgp/seahorse-pgp-key-algorithm.c:36
+msgid "ElGamal"
+msgstr "ElGamal"
+
+#: pgp/seahorse-gpgme.c:69
+msgid "Decryption failed. You probably do not have the decryption key."
+msgstr "Şifrni oçiş amalga oşmadi. Ehtimol sizda şifrni oçiş kaliti yöq."
+
+#: pgp/seahorse-gpgme.c:73
+msgid "The operation was cancelled"
+msgstr "Amal bekor qilindi"
+
+#: pgp/seahorse-keyserver-search.c:113
+#, c-format
+msgid "Couldn’t import key: %s"
+msgstr "Kalitni import qilib bölmadi: %s"
+
+#: pgp/seahorse-keyserver-search.c:117
+msgid "Key import succeeded"
+msgstr "Kalit muvaffaqiyatli import qilindi"
+
+#: pgp/seahorse-keyserver-search.c:185
+msgid "Import"
+msgstr "Import qiliş"
+
+#: pgp/seahorse-keyserver-search.c:251
+msgid "The search for keys failed."
+msgstr "Kalitlarni qidiriş muvaffaqiyatsiz tugadi."
+
+#: pgp/seahorse-keyserver-search.ui:9
+msgid "Find Remote Keys"
+msgstr "Masofaviy kalitlarni topiş"
+
+#: pgp/seahorse-keyserver-search.ui:27
+msgid "_Search"
+msgstr "_Qidiriş"
+
+#: pgp/seahorse-keyserver-search.ui:58
+msgid ""
+"This will find keys for others on the Internet. These keys can then be "
+"imported into your local key ring."
+msgstr ""
+"Bu Internetda boşqalar uçun kalitlarni topadi. Keyin bu kalitlarni mahalliy "
+"kalit halqangizga import qiliş mumkin."
+
+#: pgp/seahorse-keyserver-search.ui:71
+#| msgctxt "shortcut window"
+#| msgid "Search"
+msgid "Search _terms"
+msgstr "Qidiruv _sözlari"
+
+#: pgp/seahorse-keyserver-search.ui:80
+#| msgid "Where to search:"
+msgid "Where to search"
+msgstr "Qayerdan qidiriş"
+
+#: pgp/seahorse-keyserver-search.ui:102
+#| msgid "Remote keys"
+msgid "Remote Keys"
+msgstr "Masofaviy kalitlar"
+
+#: pgp/seahorse-keyserver-search.ui:121
+msgid ""
+"Double click on a key to inspect it, or click the import button to import it"
+" into your local keyring."
+msgstr ""
+"Tekşiriş uçun kalitni ikki marta bosing yoki uni mahalliy kalit halqasiga "
+"import qiliş uçun import tugmasini bosing."
+
+#: pgp/seahorse-keyserver-sync.c:70
+msgid "Couldn’t publish keys to server"
+msgstr "Kalitlarni serverga naşr qilib bölmadi"
+
+#: pgp/seahorse-keyserver-sync.c:87
+#, c-format
+msgid "Couldn’t retrieve keys from server: %s"
+msgstr "Serverdan kalitlarni olib bölmadi: %s"
+
+#: pgp/seahorse-keyserver-sync.c:176
+msgid "Synchronizing keys…"
+msgstr "Kalitlar sinxronlanmoqda…"
+
+#: pgp/seahorse-keyserver-sync.c:246
+#, c-format
+msgid "<b>%d key is selected for synchronizing</b>"
+msgid_plural "<b>%d keys are selected for synchronizing</b>"
+msgstr[0] "<b>Sinxronlaş uçun %d kalit tanlandi</b>"
+msgstr[1] "<b>Sinxronlaş uçun %d kalit tanlandi</b>"
+
+#: pgp/seahorse-keyserver-sync.ui:4
+msgid "Sync Keys"
+msgstr "Kalitlarni sinxronlaş"
+
+#: pgp/seahorse-keyserver-sync.ui:25
+msgid "_Sync"
+msgstr "_Sinxronlaş"
+
+#: pgp/seahorse-keyserver-sync.ui:53
+msgid ""
+"This will publish the keys in your key ring so they’re available for others "
+"to use. You’ll also get any changes others have made since you received "
+"their keys."
+msgstr ""
+"Bu sizning kalit halqangizdagi kalitlarni naşr etadi, şunda ulardan boşqalar"
+" foydalanişi mumkin. Şuningdek, siz kalitlarni olganingizdan keyin boşqalar "
+"kiritgan özgarişlarni ham olasiz."
+
+#: pgp/seahorse-keyserver-sync.ui:62
+msgid ""
+"This will retrieve any changes others have made since you received their "
+"keys. No key server has been chosen for publishing, so your keys will not be"
+" made available to others."
+msgstr ""
+"Bu kalitlarni olganingizdan beri boşqalar kiritgan barça özgarişlarni oladi."
+" Naşr qiliş uçun kalit server tanlanmagan, şuning uçun kalitlaringiz "
+"boşqalarga taqdim etilmaydi."
+
+#: pgp/seahorse-keyserver-sync.ui:77
+msgid "_Key Servers"
+msgstr "_Kalit serverlari"
+
+#: pgp/seahorse-ldap-source.c:432
+#, c-format
+msgid "Couldn’t communicate with %s: %s"
+msgstr "%s bilan boğlanib bölmadi: %s"
+
+#: pgp/seahorse-ldap-source.c:590
+#, c-format
+msgid "Couldn’t resolve address %s"
+msgstr "%s manzilini hal qilib bölmadi"
+
+#: pgp/seahorse-ldap-source.c:647
+#, c-format
+msgid "Invalid URI: %s"
+msgstr "Yaroqsiz URI: %s"
+
+#: pgp/seahorse-pgp-backend.c:199
+msgid "PGP Keys"
+msgstr "PGP kalitlari"
+
+#: pgp/seahorse-pgp-backend.c:205
+msgid "PGP keys are for encrypting email or files"
+msgstr "PGP kalitlari elektron poçta yoki fayllarni şifrlaş uçun"
+
+#: pgp/seahorse-pgp-key-algorithm.c:34 pkcs11/pkcs11-private-key.vala:77
+msgid "DSA"
+msgstr "DSA"
+
+#: pgp/seahorse-pgp-key-algorithm.c:38
+msgid "ECC"
+msgstr "ECC"
+
+#: pgp/seahorse-pgp-key-algorithm.c:40 pkcs11/pkcs11-private-key.vala:81
+msgid "ECDSA"
+msgstr "ECDSA"
+
+#: pgp/seahorse-pgp-key-algorithm.c:42
+msgid "ECDH"
+msgstr "ECDH"
+
+#: pgp/seahorse-pgp-key-algorithm.c:44
+msgid "EdDSA"
+msgstr "EdDSA"
+
+#: pgp/seahorse-pgp-key-panel.c:117
+msgid "Error changing password"
+msgstr "Parolni özgartirişda xatolik yuz berdi"
+
+#. TRANSLATORS: (unknown) expiry date
+#: pgp/seahorse-pgp-key-panel.c:164
+msgid "(unknown)"
+msgstr "(nomaʼlum)"
+
+#: pgp/seahorse-pgp-key-panel.c:169
+#, c-format
+msgid "This key expired on %s"
+msgstr "Bu kalitning muddati %s da tugagan"
+
+#: pgp/seahorse-pgp-key-panel.c:222
+msgctxt "Expires"
+msgid "Never"
+msgstr "Heç qaçon"
+
+#: pgp/seahorse-pgp-key-panel.c:248 pgp/seahorse-pgp-key-panel.c:442
+msgid "Unable to change trust"
+msgstr "Işonçni özgartirib bölmadi"
+
+#: pgp/seahorse-pgp-key-panel.c:269 pgp/seahorse-pgp-key-panel.c:293
+#| msgid "Couldn’t export key"
+msgid "Couldn't export key"
+msgstr "Kalitni eksport qilib bölmadi"
+
+#: pgp/seahorse-pgp-key-panel.c:585
+#, c-format
+msgid "I believe “%s” is the owner of this key"
+msgstr "“%s” bu kalit egasi ekanligiga işonaman"
+
+#. Translators: the 1st part of the title is the owner's name
+#: pgp/seahorse-pgp-key-panel.c:705
+#, c-format
+msgid "%s — Public key"
+msgstr "%s — Oçiq kalit"
+
+#: pgp/seahorse-pgp-key-panel.c:706
+#, c-format
+msgid "%s — Private key"
+msgstr "%s — Şaxsiy kalit"
+
+#: pgp/seahorse-pgp-key-panel.ui:6
+msgid "Change _passphrase"
+msgstr "_Parol iborasini özgartiriş"
+
+#: pgp/seahorse-pgp-key-panel.ui:13
+msgid "Export _public key"
+msgstr "_Oçiq kalitni eksport qiliş"
+
+#: pgp/seahorse-pgp-key-panel.ui:18
+msgid "Export _secret key"
+msgstr "_Maxfiy kalitni eksport qiliş"
+
+#: pgp/seahorse-pgp-key-panel.ui:40
+msgid "The owner of the key revoked the key. It should no longer be used."
+msgstr "Kalit egasi kalitni bekor qildi. U endi işlatilmasligi kerak."
+
+#: pgp/seahorse-pgp-key-panel.ui:104
+msgid "Comment"
+msgstr "Izoh"
+
+#: pgp/seahorse-pgp-key-panel.ui:128
+msgid "Key ID"
+msgstr "Kalit identifikatori"
+
+#: pgp/seahorse-pgp-key-panel.ui:152
+#: pgp/seahorse-pgp-subkey-list-box-row.ui:55 ssh/key-panel.ui:76
+msgid "Fingerprint"
+msgstr "Barmoq izi"
+
+#: pgp/seahorse-pgp-key-panel.ui:181
+msgid "Expires"
+msgstr "Tugaydi"
+
+#: pgp/seahorse-pgp-key-panel.ui:237
+msgid "Trust"
+msgstr "Işoniş"
+
+#: pgp/seahorse-pgp-key-panel.ui:240
+msgid "Signature trust"
+msgstr "Imzo işonçliligi"
+
+#: pgp/seahorse-pgp-key-panel.ui:241
+msgid "I trust signatures from this key on other keys"
+msgstr "Men uşbu kalitdan boşqa kalitlardagi imzolarga işonaman"
+
+#: pgp/seahorse-pgp-key-panel.ui:247
+msgid "Sign key"
+msgstr "Kalitni imzolaş"
+
+#: pgp/seahorse-pgp-key-panel.ui:252
+msgid "_Sign key"
+msgstr "_Kalitni imzolaş"
+
+#: pgp/seahorse-pgp-key-panel.ui:262
+msgid "Revoke key signature"
+msgstr "Kalit imzosini bekor qiliş"
+
+#: pgp/seahorse-pgp-key-panel.ui:267
+msgid "_Revoke"
+msgstr "_Bekor qiliş"
+
+#: pgp/seahorse-pgp-key-panel.ui:276
+msgid "Owner trust"
+msgstr "Egasi işonçliligi"
+
+#: pgp/seahorse-pgp-key-panel.ui:277
+msgid "Give a trust level to the owner of this key"
+msgstr "Uşbu kalit egasiga işonç darajasini beriş"
+
+#: pgp/seahorse-pgp-key.c:226
+#, c-format
+msgid "(and %d other)"
+msgid_plural "(and %d others)"
+msgstr[0] "(va %d ta boşqa)"
+msgstr[1] "(va %d ta boşqa)"
+
+#: pgp/seahorse-pgp-key.c:263
+msgid "Personal PGP key"
+msgstr "Şaxsiy PGP kaliti"
+
+#: pgp/seahorse-pgp-key.c:265
+msgid "PGP key"
+msgstr "PGP kaliti"
+
+#: pgp/seahorse-pgp-photos-widget.c:86
+#| msgid "Couldn’t add photo"
+msgid "Couldn't add photo"
+msgstr "Surat qöşib bölmadi"
+
+#: pgp/seahorse-pgp-photos-widget.c:134
+msgid "Couldn’t change primary photo"
+msgstr "Asosiy suratni özgartirib bölmadi"
+
+#: pgp/seahorse-pgp-photos-widget.ui:38
+msgid "Add Picture"
+msgstr "Rasm qöşiş"
+
+#: pgp/seahorse-pgp-subkey-list-box-row.ui:6
+msgid "Change expiration date"
+msgstr "Tugaş sanasini özgartiriş"
+
+#: pgp/seahorse-pgp-subkey-list-box-row.ui:10
+msgid "Revoke"
+msgstr "Bekor qiliş"
+
+#. Translators: This text refers to deleting an item from its type's backing
+#. store
+#: pgp/seahorse-pgp-subkey-list-box-row.ui:14
+#: pkcs11/pkcs11-cert-key-pair-panel.ui:17
+#: src/seahorse-key-manager-widgets.ui:18
+msgid "Delete"
+msgstr "Öçiriş"
+
+#: pgp/seahorse-pgp-subkey-list-box-row.ui:32
+msgid "Usages"
+msgstr "Foydalanişlar"
+
+#: pgp/seahorse-pgp-subkey-list-box.c:194
+#| msgid "_Add subkey"
+msgid "Add subkey"
+msgstr "Qöşimça kalit qöşiş"
+
+#: pgp/seahorse-pgp-subkey-list-box.c:210
+msgid "Subkeys"
+msgstr "Kiçik kalitlar"
+
+#: pgp/seahorse-pgp-subkey-list-box.c:315
+#| msgid "Couldn’t delete subkey"
+msgid "Couldn't Delete Subkey"
+msgstr "Qöşimça kalitni öçirib bölmadi"
+
+#: pgp/seahorse-pgp-subkey-list-box.c:388
+msgid "Subkey was revoked"
+msgstr "Kiçik kalit bekor qilingan"
+
+#: pgp/seahorse-pgp-subkey-list-box.c:395
+msgid "Subkey has expired"
+msgstr "Kiçik kalit muddati tugadi"
+
+#: pgp/seahorse-pgp-subkey-list-box.c:398
+msgid "Subkey is disabled"
+msgstr "Kiçik kalit öçirilgan"
+
+#: pgp/seahorse-pgp-subkey-list-box.c:408
+#: pkcs11/pkcs11-certificate-widget.vala:85
+msgid "Never expires"
+msgstr "Heç qaçon tugamaydi"
+
+#. Translators: first part is the algorithm, second part is the length,
+#. * e.g. "RSA" (2048 bit)
+#: pgp/seahorse-pgp-subkey-list-box.c:431
+#, c-format
+msgid "%s (%d bit)"
+msgstr "%s (%d bit)"
+
+#: pgp/seahorse-pgp-subkey-list-box.c:438
+#: pkcs11/pkcs11-certificate-widget.vala:80
+#: pkcs11/pkcs11-certificate-widget.vala:293
+#: pkcs11/pkcs11-certificate-widget.vala:307
+#: pkcs11/pkcs11-certificate-widget.vala:317
+#: pkcs11/pkcs11-private-key-widget.vala:54 pkcs11/pkcs11-token-panel.vala:67
+msgid "Unknown"
+msgstr "Nomaʼlum"
+
+#: pgp/seahorse-pgp-subkey-usage.c:32
+#| msgid "Usages"
+msgid "All Usages"
+msgstr "Barça foydalanişlar"
+
+#: pgp/seahorse-pgp-subkey-usage.c:34
+#| msgid "Sign Key"
+msgid "Sign Only"
+msgstr "Faqat imzo"
+
+#: pgp/seahorse-pgp-subkey-usage.c:36
+#| msgid "Encrypt"
+msgid "Encrypt Only"
+msgstr "Faqat şifrlaş"
+
+#: pgp/seahorse-pgp-subkey.c:212
+msgid "Encrypt"
+msgstr "Şifrlaş"
+
+#: pgp/seahorse-pgp-subkey.c:212
+msgid "This subkey can be used for encryption"
+msgstr "Uşbu kiçik kalit şifrlaş uçun işlatilişi mumkin"
+
+#: pgp/seahorse-pgp-subkey.c:213
+msgid "Sign"
+msgstr "Imzolaş"
+
+#: pgp/seahorse-pgp-subkey.c:213
+msgid "This subkey can be used to create data signatures"
+msgstr ""
+"Uşbu kiçik kalit maʼlumotlar imzolarini yaratiş uçun işlatilişi mumkin"
+
+#: pgp/seahorse-pgp-subkey.c:214
+msgid "Certify"
+msgstr "Sertifikatlaş"
+
+#: pgp/seahorse-pgp-subkey.c:214
+msgid "This subkey can be used to create certificates"
+msgstr "Uşbu kiçik kalit sertifikatlar yaratiş uçun işlatilişi mumkin"
+
+#: pgp/seahorse-pgp-subkey.c:215
+msgid "Authenticate"
+msgstr "Autentifikatsiya"
+
+#: pgp/seahorse-pgp-subkey.c:215
+msgid "This subkey can be used for authentication"
+msgstr "Uşbu kiçik kalit autentifikatsiya qiliş uçun işlatilişi mumkin"
+
+#: pgp/seahorse-pgp-subkey.c:409
+msgid "Key"
+msgstr "Kalit"
+
+#: pgp/seahorse-pgp-subkey.c:414
+#, c-format
+msgid "Subkey %d of %s"
+msgstr "Kiçik kalit %d %s dan"
+
+#: pgp/seahorse-pgp-uid-list-box-row.ui:6
+msgid "Make _primary"
+msgstr "_Asosiy qiliş"
+
+#: pgp/seahorse-pgp-uid-list-box-row.ui:44
+msgid "Signatures"
+msgstr "Imzolar"
+
+#: pgp/seahorse-pgp-uid-list-box-row.ui:56
+#: pgp/seahorse-pgp-uid-list-box-row.ui:63
+msgid "Only display the signatures of people I trust"
+msgstr "Faqat men işonadigan odamlarning imzolarini körsatiş"
+
+#: pgp/seahorse-pgp-uid-list-box-row.ui:62
+msgid "Only trusted"
+msgstr "Faqat işonçli"
+
+#: pgp/seahorse-pgp-uid-list-box-row.ui:77
+msgid "No signatures available"
+msgstr "Imzolar mavjud emas"
+
+#: pgp/seahorse-pgp-uid-list-box.c:122
+msgid "Add user ID"
+msgstr "Foydalanuvçi identifikatorini qöşiş"
+
+#: pgp/seahorse-pgp-uid-list-box.c:138
+msgid "User IDs"
+msgstr "Foydalanuvçi identifikatorlari"
+
+#: pgp/seahorse-pgp-uid-list-box.c:338
+#| msgid "Couldn’t delete user ID"
+msgid "Couldn't Delete User ID"
+msgstr "Foydalanuvçi ID sini öçirib bölmadi"
+
+#: pgp/seahorse-pgp-uid-list-box.c:371
+msgid "Couldn’t change primary user ID"
+msgstr "Asosiy foydalanuvçi identifikatorini özgartirib bölmadi"
+
+#. Translators: (Unknown) signature name
+#: pgp/seahorse-pgp-uid-list-box.c:460
+msgid "(Unknown)"
+msgstr "(Nomaʼlum)"
+
+#: pgp/seahorse-transfer.c:241 pgp/seahorse-transfer.c:284
+msgid "Exporting data"
+msgstr "Maʼlumotlar eksport qilinmoqda"
+
+#: pgp/seahorse-transfer.c:241 pgp/seahorse-transfer.c:284
+msgid "Retrieving data"
+msgstr "Maʼlumotlar olinmoqda"
+
+#: pgp/seahorse-transfer.c:244 pgp/seahorse-transfer.c:287
+msgid "Importing data"
+msgstr "Maʼlumotlar import qilinmoqda"
+
+#: pgp/seahorse-transfer.c:244 pgp/seahorse-transfer.c:287
+msgid "Sending data"
+msgstr "Maʼlumotlar yuborilmoqda"
+
+#: pgp/seahorse-unknown.c:113
+msgid "Unavailable"
+msgstr "Mavjud emas"
+
+#: pkcs11/certificate-der-export-operation.vala:42
+#: ssh/key-export-operation.vala:37
+#| msgid "Secret SSH keys"
+msgid "Export SSH key"
+msgstr "SŞ kalitini eksport qiliş"
+
+#: pkcs11/certificate-der-export-operation.vala:47
+msgid "Certificates (DER encoded)"
+msgstr "Sertifikatlar (DER kodlangan)"
+
+#: pkcs11/certificate-der-export-operation.vala:69
+#: pkcs11/pkcs11-cert-key-pair-panel.vala:58
+#: pkcs11/pkcs11-cert-key-pair.vala:90 pkcs11/pkcs11-certificate.vala:52
+msgid "Certificate"
+msgstr "Sertifikat"
+
+#: pkcs11/pkcs11-cert-key-pair-panel.ui:6
+msgid "Request Certificate"
+msgstr "Sertifikat söraş"
+
+#: pkcs11/pkcs11-cert-key-pair-panel.vala:64
+#: pkcs11/pkcs11-cert-key-pair.vala:92 src/seahorse-key-manager.ui:219
+msgid "Private key"
+msgstr "Şaxsiy kalit"
+
+#: pkcs11/pkcs11-cert-key-pair-panel.vala:102
+#| msgid "Couldn’t export data"
+msgid "Couldn’t export certificate"
+msgstr "Sertifikatni eksport qilib bölmadi"
+
+#: pkcs11/pkcs11-cert-key-pair-panel.vala:118
+#| msgid "Couldn’t create certificate request"
+msgid "Couldn’t delete certificate / key pair"
+msgstr "Sertifikat / kalit juftini öçirib bölmadi"
+
+#: pkcs11/pkcs11-cert-key-pair.vala:85
+msgid "Personal certificate and key"
+msgstr "Şaxsiy sertifikat va kalit"
+
+#: pkcs11/pkcs11-cert-key-pair.vala:89
+msgid "Personal certificate"
+msgstr "Şaxsiy sertifikat"
+
+#: pkcs11/pkcs11-cert-key-pair.vala:182
+#| msgid "Unnamed private key"
+msgid "Unnamed Private Key"
+msgstr "Nomsiz şaxsiy kalit"
+
+#: pkcs11/pkcs11-cert-key-pair.vala:191
+#| msgid "Certificate"
+msgid "Unnamed Certificate"
+msgstr "Nomsiz sertifikat"
+
+#: pkcs11/pkcs11-cert-key-pair.vala:192
+#: pkcs11/pkcs11-certificate-widget.vala:80
+#, c-format
+msgid "Issued by: %s"
+msgstr "Bergan: %s"
+
+#: pkcs11/pkcs11-certificate-widget.ui:54
+msgid "Subject"
+msgstr "Subyekt"
+
+#: pkcs11/pkcs11-certificate-widget.ui:63
+msgid "Issuer"
+msgstr "Beruvçi"
+
+#: pkcs11/pkcs11-certificate-widget.ui:72
+msgid "Validity timespan"
+msgstr "Amal qiliş muddati"
+
+#: pkcs11/pkcs11-certificate-widget.ui:75
+msgid "Not valid before"
+msgstr "Şu vaqtdan oldin amal qilmaydi"
+
+#: pkcs11/pkcs11-certificate-widget.ui:83
+msgid "Not valid after"
+msgstr "Şu vaqtdan keyin amal qilmaydi"
+
+#: pkcs11/pkcs11-certificate-widget.ui:93
+#| msgid "Fingerprint"
+msgid "Fingerprints"
+msgstr "Barmoq izlari"
+
+#: pkcs11/pkcs11-certificate-widget.ui:96
+msgid "SHA-256"
+msgstr "SHA-256"
+
+#: pkcs11/pkcs11-certificate-widget.ui:105
+msgid "MD5"
+msgstr "MD5"
+
+#: pkcs11/pkcs11-certificate-widget.ui:116
+#| msgid "Public Key"
+msgid "Public key info"
+msgstr "Oçiq kalit maʼlumoti"
+
+#: pkcs11/pkcs11-certificate-widget.ui:119 ssh/key-panel.ui:49
+msgid "Algorithm"
+msgstr "Algoritm"
+
+#: pkcs11/pkcs11-certificate-widget.ui:127 ssh/key-panel.ui:58
+#| msgid "_Resize"
+msgid "Key size"
+msgstr "Kalit ölçami"
+
+#: pkcs11/pkcs11-certificate-widget.ui:135
+#| msgid "Algorithm"
+msgid "Algorithm Parameters"
+msgstr "Algoritm parametrlari"
+
+#: pkcs11/pkcs11-certificate-widget.ui:143
+#| msgid "Public Key"
+msgid "Public key"
+msgstr "Oçiq kalit"
+
+#: pkcs11/pkcs11-certificate-widget.ui:147 ssh/key-panel.ui:104
+msgid "Copy public key to clipboard"
+msgstr "Oçiq kalitni buferga nusxalaş"
+
+#: pkcs11/pkcs11-certificate-widget.ui:176
+msgid "Miscellaneous"
+msgstr "Turli"
+
+#: pkcs11/pkcs11-certificate-widget.ui:187
+msgid "Serial number"
+msgstr "Seriya raqami"
+
+#: pkcs11/pkcs11-certificate-widget.vala:40
+#| msgid "_Login name:"
+msgid "Common name"
+msgstr "Umumiy nom"
+
+#: pkcs11/pkcs11-certificate-widget.vala:41
+msgid "Organizational unit"
+msgstr "Taşkilot bölimi"
+
+#: pkcs11/pkcs11-certificate-widget.vala:42
+#| msgctxt "shortcut window"
+#| msgid "Navigation"
+msgid "Organization"
+msgstr "Taşkilot"
+
+#: pkcs11/pkcs11-certificate-widget.vala:43
+msgid "Country"
+msgstr "Mamlakat"
+
+#. Summary
+#: pkcs11/pkcs11-certificate-widget.vala:79
+#| msgid "Request Certificate"
+msgid "Nameless certificate"
+msgstr "Nomsiz sertifikat"
+
+#: pkcs11/pkcs11-certificate-widget.vala:83
+#, c-format
+#| msgid "Expires"
+msgid "Expires at %s"
+msgstr "Amal qiliş muddati %s da tugaydi"
+
+#: pkcs11/pkcs11-certificate-widget.vala:101
+#| msgid "Change expiry date"
+msgid "No expiry date"
+msgstr "Amal qiliş muddati yöq"
+
+#: pkcs11/pkcs11-certificate-widget.vala:105
+msgid "No issued date"
+msgstr "Berilgan sanasi yöq"
+
+#: pkcs11/pkcs11-certificate-widget.vala:131
+msgid "Critical Extension"
+msgstr "Muhim kengaytma"
+
+#: pkcs11/pkcs11-certificate-widget.vala:133
+msgid "Extension"
+msgstr "Kengaytma"
+
+#: pkcs11/pkcs11-certificate-widget.vala:167
+#| msgid "Certificate request"
+msgid "Certificate Authority"
+msgstr "Sertifikat markazi"
+
+#: pkcs11/pkcs11-certificate-widget.vala:168
+msgid "Yes"
+msgstr "Ha"
+
+#: pkcs11/pkcs11-certificate-widget.vala:168
+msgid "No"
+msgstr "Yöq"
+
+#: pkcs11/pkcs11-certificate-widget.vala:172
+msgid "Max Path Length"
+msgstr "Yölning eng katta uzunligi"
+
+#: pkcs11/pkcs11-certificate-widget.vala:174
+msgid "Unset"
+msgstr "Belgilanmagan"
+
+#: pkcs11/pkcs11-certificate-widget.vala:181
+#: pkcs11/pkcs11-certificate-widget.vala:188
+msgid "Purposes"
+msgstr "Maqsadlar"
+
+#: pkcs11/pkcs11-certificate-widget.vala:196
+msgid "Policy"
+msgstr "Siyosat"
+
+#: pkcs11/pkcs11-certificate-widget.vala:201
+msgid "Policy Qualifier"
+msgstr "Siyosat aniqlovçisi"
+
+#: pkcs11/pkcs11-certificate-widget.vala:210
+#: pkcs11/pkcs11-certificate-widget.vala:218
+msgid "Key Identifier"
+msgstr "Kalit identifikatori"
+
+#: pkcs11/pkcs11-certificate-widget.vala:227
+#, c-format
+#| msgid "Revoke: %s"
+msgid "Method: %s"
+msgstr "Usul: %s"
+
+#: pkcs11/pkcs11-certificate-widget.vala:254
+msgid "Distribution Point"
+msgstr "Tarqatiş nuqtasi"
+
+#: pkcs11/pkcs11-certificate-widget.vala:263
+msgid "Raw value"
+msgstr "Xom qiymat"
+
+#: pkcs11/pkcs11-certificate-widget.vala:332 ssh/key-panel.vala:207
+#| msgid "Copy public key to clipboard"
+msgid "Copied public key to clipboard"
+msgstr "Oçiq kalit buferga nusxalandi"
+
+#: pkcs11/pkcs11-generate.ui:31
+#| msgid "New private key"
+msgid "New Private Key"
+msgstr "Yangi şaxsiy kalit"
+
+#: pkcs11/pkcs11-generate.ui:52
+msgid "Create a new private key"
+msgstr "Yangi şaxsiy kalit yaratiş"
+
+#: pkcs11/pkcs11-generate.ui:55
+#| msgid "Label:"
+msgid "Label"
+msgstr "Yorliq"
+
+#: pkcs11/pkcs11-generate.ui:60 pkcs11/pkcs11-generate.ui:68
+#| msgid "Stored at:"
+msgid "Stored at"
+msgstr "Saqlangan joyi"
+
+#: pkcs11/pkcs11-generate.ui:72
+msgid "No writable tokens found"
+msgstr "Yoziş mumkin bölgan token topilmadi"
+
+#: pkcs11/pkcs11-generate.ui:88
+#| msgid "Key _Type"
+msgid "Key _type"
+msgstr "Kalit _turi"
+
+#: pkcs11/pkcs11-generate.ui:110
+#| msgid "Key _Type"
+msgid "Key _size"
+msgstr "Kalit _ölçami"
+
+#: pkcs11/pkcs11-generate.ui:111
+#| msgid "256 bits"
+msgid "In bits"
+msgstr "Bitda"
+
+#: pkcs11/pkcs11-generate.vala:182
+msgid "Couldn’t generate private key"
+msgstr "Şaxsiy kalitni yaratib bölmadi"
+
+#: pkcs11/pkcs11-private-key-widget.ui:26
+#| msgid "Key Name"
+msgid "Key Parameters"
+msgstr "Kalit parametrlari"
+
+#: pkcs11/pkcs11-private-key-widget.ui:29
+#| msgid "Key _Type"
+msgid "Key Type"
+msgstr "Kalit turi"
+
+#: pkcs11/pkcs11-private-key-widget.vala:37
+#| msgid "Private key"
+msgid "Private Key"
+msgstr "Şaxsiy kalit"
+
+#: pkcs11/pkcs11-private-key-widget.vala:49
+#| msgid "Unnamed"
+msgid "Unnamed key"
+msgstr "Nomsiz kalit"
+
+#: pkcs11/pkcs11-private-key.vala:79
+msgid "DH"
+msgstr "DH"
+
+#: pkcs11/pkcs11-request-certificate-dialog.ui:50
+#| msgid "Create a certificate request file."
+msgid "Create a certificate request file"
+msgstr "Sertifikat sörovi faylini yaratiş"
+
+#: pkcs11/pkcs11-request-certificate-dialog.ui:57
+#| msgid "Name (CN):"
+msgid "Name (CN)"
+msgstr "Nomi (CN)"
+
+#: pkcs11/pkcs11-request-certificate-dialog.ui:58
+#| msgid "The common name (CN) placed in the certificate request."
+msgid "The common name (CN) placed in the certificate request"
+msgstr "Sertifikat söroviga qöyiladigan umumiy nom (CN)"
+
+#: pkcs11/pkcs11-request-certificate-dialog.vala:66
+msgid "Couldn’t create certificate request"
+msgstr "Sertifikat sörovini yaratib bölmadi"
+
+#: pkcs11/pkcs11-request-certificate-dialog.vala:75
+msgid "Save certificate request"
+msgstr "Sertifikat sörovini saqlaş"
+
+#: pkcs11/pkcs11-request-certificate-dialog.vala:81
+msgid "Certificate request"
+msgstr "Sertifikat sörovi"
+
+#: pkcs11/pkcs11-request-certificate-dialog.vala:88
+msgid "PEM encoded request"
+msgstr "PEM kodlangan sörov"
+
+#. Set the initial filename
+#: pkcs11/pkcs11-request-certificate-dialog.vala:97
+#| msgid "Certificate request"
+msgid "Certificate Request"
+msgstr "Sertifikat sörovi"
+
+#: pkcs11/pkcs11-request-certificate-dialog.vala:118
+#: pkcs11/pkcs11-request-certificate-dialog.vala:122
+msgid "Couldn’t save certificate request"
+msgstr "Sertifikat sörovini saqlab bölmadi"
+
+#: pkcs11/pkcs11-token-panel.ui:4
+#| msgid "SSH Key Properties"
+msgid "PKCS#11 Token Properties"
+msgstr "PKCS#11 token xususiyatlari"
+
+#: pkcs11/pkcs11-token-panel.ui:28
+msgid "Manufacturer"
+msgstr "Işlab çiqaruvçi"
+
+#: pkcs11/pkcs11-token-panel.ui:36
+msgid "Model"
+msgstr "Model"
+
+#: pkcs11/pkcs11-token-panel.ui:44
+msgid "Serial Number"
+msgstr "Seriya raqami"
+
+#: pkcs11/pkcs11-token-panel.ui:52
+msgid "Hardware Version"
+msgstr "Apparat versiyasi"
+
+#: pkcs11/pkcs11-token-panel.ui:60
+msgid "Firmware Version"
+msgstr "Proşivka versiyasi"
+
+#: pkcs11/pkcs11-token.vala:74
+msgctxt "Label"
+msgid "Unknown"
+msgstr "Nomaʼlum"
+
+#: pkcs11/seahorse-pkcs11-backend.c:279
+msgid "X.509 certificates and related keys"
+msgstr "X.509 sertifikatlari va tegişli kalitlar"
+
+#: src/application.vala:57
+msgid "Version of this application"
+msgstr "Uşbu ilovaning versiyasi"
+
+#: src/import-dialog.ui:4 src/import-dialog.vala:52
+#| msgid "Importing data"
+msgid "Import Data"
+msgstr "Maʼlumotlarni import qiliş"
+
+#: src/import-dialog.ui:25
+#| msgid "_Import"
+msgid "_Import All"
+msgstr "_Hammasini import qiliş"
+
+#: src/import-dialog.vala:129
+msgid "A password is needed to read the input file"
+msgstr "Kiruvçi faylni öqiş uçun parol kerak"
+
+#: src/import-dialog.vala:133
+#| msgid "Change password"
+msgid "Enter password"
+msgstr "Parolni kiriting"
+
+#: src/import-dialog.vala:167
+#, c-format
+#| msgid "Import failed"
+msgid "Import failed: %s"
+msgstr "Import bajarilmadi: %s"
+
+#: src/key-manager.vala:217
+#| msgid "Couldn’t delete"
+msgid "Couldn't open file"
+msgstr "Faylni oçib bölmadi"
+
+#. The prompt
+#: src/key-manager.vala:223 ssh/operation.vala:226
+msgid "Import Key"
+msgstr "Kalitni import qiliş"
+
+#: src/key-manager.vala:228
+msgid "All key files"
+msgstr "Barça kalit fayllari"
+
+#: src/key-manager.vala:294
+msgid "Dropped text"
+msgstr "Qoldirilgan matn"
+
+#: src/key-manager.vala:316
+msgid "Clipboard text"
+msgstr "Bufer matni"
+
+#: src/key-manager.vala:377
+msgid "Couldn’t lock"
+msgstr "Qulflab bölmadi"
+
+#: src/key-manager.vala:418
+#, c-format
+#| msgid "Couldn’t delete"
+msgid "Couldn’t delete '%s'"
+msgstr "'%s' ni öçirib bölmadi"
+
+#: src/prefs-dialog.vala:26
+msgid "Preferences"
+msgstr "Parametrlar"
+
+#: src/seahorse-change-passphrase.ui:8
+msgid "Change Passphrase"
+msgstr "Parol iborasini özgartiriş"
+
+#: src/seahorse-change-passphrase.ui:43
+msgid "New _Passphrase:"
+msgstr "Yangi _parol iborasi:"
+
+#: src/seahorse-change-passphrase.ui:56
+msgid "Confirm new passphrase"
+msgstr "Yangi parol iborasini tasdiqlaş"
+
+#: src/seahorse-change-passphrase.ui:73
+msgid "Con_firm Passphrase:"
+msgstr "Parolni _tasdiqlaş:"
+
+#. Translators: This is only relevant for "Password" items
+#: src/seahorse-key-manager-widgets.ui:7
+msgid "Copy secret"
+msgstr "Sirni nusxalaş"
+
+#: src/seahorse-key-manager-widgets.ui:12
+msgid "Export…"
+msgstr "Eksport qiliş…"
+
+#: src/seahorse-key-manager-widgets.ui:25
+msgid "Properties"
+msgstr "Xususiyatlar"
+
+#: src/seahorse-key-manager-widgets.ui:29
+msgid "Configure Key for Secure Shell…"
+msgstr "Secure Shell uçun kalitni sozlaş…"
+
+#: src/seahorse-key-manager.ui:6
+msgid "_Find remote keys…"
+msgstr "_Masofaviy kalitlarni topiş…"
+
+#: src/seahorse-key-manager.ui:11
+msgid "_Sync and publish keys…"
+msgstr "_Kalitlarni sinxronlaş va naşr qiliş…"
+
+#: src/seahorse-key-manager.ui:18
+msgid "_Preferences"
+msgstr "_Parametrlar"
+
+#: src/seahorse-key-manager.ui:23
+msgid "_Help"
+msgstr "_Yordam"
+
+#: src/seahorse-key-manager.ui:27
+msgid "_Keyboard Shortcuts"
+msgstr "_Klaviatura yorliqlari"
+
+#: src/seahorse-key-manager.ui:31
+msgid "_About Passwords and Keys"
+msgstr "Parollar va kalitlar _haqida"
+
+#: src/seahorse-key-manager.ui:39
+msgid "Filter items:"
+msgstr "Elementlarni filtrlaş:"
+
+#: src/seahorse-key-manager.ui:41
+msgid "Show p_ersonal"
+msgstr "_Şaxsiy körsatiş"
+
+#: src/seahorse-key-manager.ui:46
+msgid "Show _trusted"
+msgstr "_Işonçli körsatiş"
+
+#: src/seahorse-key-manager.ui:51
+msgid "Show an_y"
+msgstr "_Har qanday körsatiş"
+
+#: src/seahorse-key-manager.ui:83
+msgid "Secure Shell key"
+msgstr "Secure Shell kaliti"
+
+#: src/seahorse-key-manager.ui:89
+msgid "Used to access other computers"
+msgstr "Boşqa kompyuterlarga kiriş uçun foydalaniladi"
+
+#: src/seahorse-key-manager.ui:117
+msgid "GPG key"
+msgstr "GPG kaliti"
+
+#: src/seahorse-key-manager.ui:123
+msgid "Used to encrypt emails and files"
+msgstr "Elektron poçta xabarlari va fayllarni şifrlaş uçun foydalaniladi"
+
+#: src/seahorse-key-manager.ui:151
+msgid "Password keyring"
+msgstr "Parol kalit halqasi"
+
+#: src/seahorse-key-manager.ui:157
+msgid "Used to store application and network passwords"
+msgstr "Ilova va tarmoq parollarini saqlaş uçun foydalaniladi"
+
+#: src/seahorse-key-manager.ui:191
+msgid "Safely store a password or secret"
+msgstr "Parol yoki sirni xavfsiz saqlaş"
+
+#: src/seahorse-key-manager.ui:225
+msgid "Used to request a certificate"
+msgstr "Sertifikat söraş uçun foydalaniladi"
+
+#: src/seahorse-key-manager.ui:250
+msgid "Import from file…"
+msgstr "Fayldan import qiliş…"
+
+#: src/seahorse-key-manager.ui:297
+msgid "Add a new key or item"
+msgstr "Yangi kalit yoki element qöşiş"
+
+#: src/seahorse-key-manager.ui:307
+msgid "Main Menu"
+msgstr "Asosiy menyu"
+
+#: src/seahorse-key-manager.ui:341
+msgid "Search for a key or password"
+msgstr "Kalit yoki parolni qidiriş"
+
+#: src/seahorse-key-manager.ui:354
+msgid "Filter"
+msgstr "Filtrlaş"
+
+#: src/seahorse-key-manager.ui:407
+msgid "This collection seems to be empty"
+msgstr "Bu töplam böş körinadi"
+
+#: src/seahorse-key-manager.ui:412
+#| msgid "Add a new key or item"
+msgid "Add new items"
+msgstr "Yangi elementlar qöşiş"
+
+#: src/seahorse-key-manager.ui:428
+msgid "Unlock"
+msgstr "Qulfdan oçiş"
+
+#: src/sidebar.vala:201
+#, c-format
+msgid "Unlock collection %s"
+msgstr "%s töplami qulfini oçiş"
+
+#: src/sidebar.vala:206
+#, c-format
+#| msgid "Network connection secret"
+msgid "Lock collection %s"
+msgstr "%s töplamini qulflaş"
+
+#: src/sidebar.vala:232
+msgid "_Lock"
+msgstr "_Qulflaş"
+
+#: src/sidebar.vala:235
+msgid "_Unlock"
+msgstr "_Qulfni oçiş"
+
+#. Properties item
+#: src/sidebar.vala:244
+msgid "_Properties"
+msgstr "_Xususiyatlar"
+
+#: ssh/backend.vala:27
+msgid "Secure Shell"
+msgstr "Secure Shell"
+
+#: ssh/backend.vala:28
+msgid "Keys used to connect securely to other computers"
+msgstr "Boşqa kompyuterlarga xavfsiz ulaniş uçun işlatiladigan kalitlar"
+
+#: ssh/generate-key-dialog.ui:4
+msgid "New Secure Shell Key"
+msgstr "Yangi Secure Shell kaliti"
+
+#: ssh/generate-key-dialog.ui:63
+msgid "A Secure Shell (SSH) key lets you connect securely to other computers."
+msgstr ""
+"Secure Shell (SŞ) kaliti boşqa kompyuterlarga xavfsiz ulaniş imkonini "
+"beradi."
+
+#: ssh/generate-key-dialog.ui:73
+msgid "Your email address, or a reminder of what this key is for."
+msgstr ""
+"Sizning elektron poçta manzilingiz yoki bu kalit nima uçun ekanligini "
+"eslatuvçi."
+
+#: ssh/generate-key-dialog.ui:111
+msgid ""
+"If there is a computer you want to use this key with, you can set up that "
+"computer to recognize your new key."
+msgstr ""
+"Agar siz uşbu kalitdan foydalanmoqçi bölgan kompyuteringiz bölsa, uşbu "
+"kompyuterni yangi kalitni tanib oliş uçun sozlaşingiz mumkin."
+
+#: ssh/generate-key-dialog.vala:106
+msgid "Creating Secure Shell Key"
+msgstr "Secure Shell kaliti yaratilmoqda"
+
+#: ssh/generate-key-dialog.vala:115
+msgid "Couldn’t load newly generated Secure Shell key"
+msgstr "Yangi yaratilgan Secure Shell kalitini yuklab bölmadi"
+
+#: ssh/generate-key-dialog.vala:118
+msgid "Couldn’t generate Secure Shell key"
+msgstr "Secure Shell kalitini yaratib bölmadi"
+
+#: ssh/key-export-operation.vala:44
+msgid "Secret SSH keys"
+msgstr "Maxfiy SŞ kalitlari"
+
+#: ssh/key-export-operation.vala:48
+msgid "Public SSH keys"
+msgstr "Oçiq SŞ kalitlari"
+
+#: ssh/key-export-operation.vala:107
+msgid "No public key file is available for this key."
+msgstr "Uşbu kalit uçun oçiq kalit fayli mavjud emas."
+
+#: ssh/key-export-operation.vala:127
+msgid "No private key file is available for this key."
+msgstr "Uşbu kalit uçun şaxsiy kalit fayli mavjud emas."
+
+#: ssh/key-length-chooser.vala:91
+msgid "1024 bits"
+msgstr "1024 bit"
+
+#: ssh/key-length-chooser.vala:95
+msgid "256 bits"
+msgstr "256 bit"
+
+#: ssh/key-length-chooser.vala:99
+msgid "Unknown key type!"
+msgstr "Nomaʼlum kalit turi!"
+
+#: ssh/key-panel.ui:6
+msgid "Change _Passphrase"
+msgstr "_Parol iborasini özgartiriş"
+
+#: ssh/key-panel.ui:11
+msgid "_Export"
+msgstr "_Eksport qiliş"
+
+#: ssh/key-panel.ui:25
+msgid "SSH Key"
+msgstr "SŞ kaliti"
+
+#. Name of key, often a persons name
+#: ssh/key-panel.ui:43
+msgctxt "name-of-ssh-key"
+msgid "Name"
+msgstr "Nomi"
+
+#: ssh/key-panel.ui:67
+msgid "Location"
+msgstr "Joylaşuv"
+
+#: ssh/key-panel.ui:89
+msgid "Public Key"
+msgstr "Oçiq kalit"
+
+#: ssh/key-panel.ui:93
+#| msgid "Generate a new subkey"
+msgid "Generate QR code public key"
+msgstr "Oçiq kalit QR kodini yaratiş"
+
+#: ssh/key-panel.ui:133
+#| msgid "Remote access"
+msgid "Remote Access"
+msgstr "Masofaviy kiriş"
+
+#: ssh/key-panel.ui:136
+msgid "This Computer"
+msgstr "Bu kompyuter"
+
+#: ssh/key-panel.ui:137
+msgid "Allow access remotely with this key"
+msgstr "Bu kalit bilan masofadan kirişga ruxsat beriş"
+
+#: ssh/key-panel.ui:143
+#| msgid "Remote access"
+msgid "Remote Machine"
+msgstr "Masofaviy maşina"
+
+#: ssh/key-panel.ui:144
+msgid "Set up remote machine access with this key"
+msgstr "Bu kalit bilan masofaviy maşinaga kirişni sozlaş"
+
+#: ssh/key-panel.ui:147
+#| msgid "Confirm:"
+msgid "Configure"
+msgstr "Sozlaş"
+
+#: ssh/key-panel.ui:159
+#| msgid "_Delete SSH Key"
+msgid "Delete Key"
+msgstr "Kalitni öçiriş"
+
+#: ssh/key-panel.vala:88
+msgid "Unknown type"
+msgstr "Nomaʼlum turi"
+
+#: ssh/key-panel.vala:111
+msgid "Couldn’t rename key."
+msgstr "Kalit nomini özgartirib bölmadi."
+
+#: ssh/key-panel.vala:133
+msgid "Couldn’t change authorization for key."
+msgstr "Kalit uçun avtorizatsiyani özgartirib bölmadi."
+
+#: ssh/key-panel.vala:146
+msgid "Couldn’t change passphrase for key."
+msgstr "Kalit uçun parol iborasini özgartirib bölmadi."
+
+#: ssh/key-panel.vala:154
+msgid "Remote Access successfully configured"
+msgstr "Masofaviy kiriş muvaffaqiyatli sozlandi"
+
+#: ssh/key-panel.vala:157
+#| msgid "Error deleting the password."
+msgid "Error setting up remote access"
+msgstr "Masofaviy kirişni sozlaşda xato"
+
+#: ssh/key-panel.vala:173
+#| msgid "Couldn’t delete subkey"
+msgid "Couldn’t delete key"
+msgstr "Kalitni öçirib bölmadi"
+
+#: ssh/key-panel.vala:201
+msgid "Couldn’t export key"
+msgstr "Kalitni eksport qilib bölmadi"
+
+#: ssh/key.vala:52
+msgid "Secure Shell Key"
+msgstr "Secure Shell kaliti"
+
+#: ssh/key.vala:64
+msgid "Personal SSH key"
+msgstr "Şaxsiy SŞ kaliti"
+
+#: ssh/key.vala:65
+msgid "SSH key"
+msgstr "SŞ kaliti"
+
+#: ssh/operation.vala:122
+msgid "Remote Host Password"
+msgstr "Masofaviy host paroli"
+
+#: ssh/operation.vala:161
+msgid "Enter Key Passphrase"
+msgstr "Kalit parol iborasini kiritiş"
+
+#: ssh/operation.vala:190
+msgid "Passphrase for New Secure Shell Key"
+msgstr "Yangi Secure Shell kaliti uçun parol iborasi"
+
+#. No filename specified, make one up
+#. Add the comment to the output
+#: ssh/operation.vala:223
+#, c-format
+msgid "Importing key: %s"
+msgstr "Kalit import qilinmoqda: %s"
+
+#: ssh/operation.vala:223
+msgid "Importing key. Enter passphrase"
+msgstr "Kalit import qilinmoqda. Parol iborasini kiriting"
+
+#: ssh/seahorse-ssh-askpass.vala:46 ssh/seahorse-ssh-askpass.vala:53
+msgid "Enter your Secure Shell passphrase:"
+msgstr "Secure Shell parol iborasini kiriting:"
+
+#: ssh/seahorse-ssh-askpass.vala:64
+msgid "Old Key Passphrase"
+msgstr "Eski kalit parol iborasi"
+
+#: ssh/seahorse-ssh-askpass.vala:65
+#, c-format
+msgid "Enter the old passphrase for: %s"
+msgstr "Quyidagi uçun eski parol iborasini kiriting: %s"
+
+#: ssh/seahorse-ssh-askpass.vala:69 ssh/seahorse-ssh-askpass.vala:74
+msgid "New Key Passphrase"
+msgstr "Yangi kalit parol iborasi"
+
+#: ssh/seahorse-ssh-askpass.vala:70
+#, c-format
+msgid "Enter the new passphrase for: %s"
+msgstr "Quyidagi uçun yangi parol iborasini kiriting: %s"
+
+#: ssh/seahorse-ssh-askpass.vala:75
+#, c-format
+msgid "Enter the new passphrase again: %s"
+msgstr "Yangi parol iborasini qayta kiriting: %s"
+
+#: ssh/source.vala:46
+msgid "OpenSSH keys"
+msgstr "OpenSŞ kalitlari"
+
+#: ssh/source.vala:51
+#, c-format
+msgid "OpenSSH: %s"
+msgstr "OpenSŞ: %s"
+
+#: ssh/source.vala:55
+#, c-format
+msgid "openssh://%s"
+msgstr "opensş://%s"
+
+#: ssh/upload-remote-dialog.ui:23
+msgid "Configure Remote"
+msgstr "Masofaviyni sozlaş"
+
+#: ssh/upload-remote-dialog.ui:41
+#| msgid "Set Up"
+msgid "_Set Up"
+msgstr "_Sozlaş"
+
+#: ssh/upload-remote-dialog.ui:68
+msgid ""
+"To use your Secure Shell key with another computer that uses SSH, you must "
+"already have a login account on that computer."
+msgstr ""
+"Secure Shell kalitingizni SŞ işlatadigan boşqa kompyuter bilan işlatiş uçun "
+"sizda öşa kompyuterda allaqaçon login hisobi bölişi kerak."
+
+#: ssh/upload-remote-dialog.ui:77
+#| msgid "_Server address:"
+msgid "_Server address"
+msgstr "_Server manzili"
+
+#: ssh/upload-remote-dialog.ui:78
+msgid "The host name or address of the server."
+msgstr "Xost nomi yoki server manzili."
+
+#: ssh/upload-remote-dialog.ui:85
+#| msgid "_Login name:"
+msgid "_Login name"
+msgstr "_Kiriş nomi"
+
+#: ssh/upload-remote-dialog.ui:87
+#| msgid "The host name or address of the server."
+msgid "The login name on the server"
+msgstr "Serverdagi kiriş nomi"
+
+#: ssh/upload-remote-dialog.ui:106
+#| msgid "Confirm:"
+msgid "Configuring"
+msgstr "Sozlanmoqda"
+
+#: ssh/upload-remote-dialog.ui:118
+msgid "Configuring Secure Shell Keys…"
+msgstr "Secure Shell kalitlari sozlanmoqda…"
+
+#~ msgid "Cancel"
+#~ msgstr "Bekor qiliş"
+
+#~ msgid "Save"
+#~ msgstr "Saqlaş"
+
+#~ msgid "Cannot delete"
+#~ msgstr "Öçirib bölmadi"
+
+#~ msgid "Couldn’t export keys"
+#~ msgstr "Kalitlarni eksport qilib bölmadi"
+
+#~ msgid "_OK"
+#~ msgstr "_OK"
+
+#~ msgid "initial temporary item"
+#~ msgstr "dastlabki vaqtinçalik element"
+
+#~ msgid "Host:"
+#~ msgstr "Xost:"
+
+#~ msgid ":"
+#~ msgstr ":"
+
+#~ msgid "The port to access the server on."
+#~ msgstr "Serverga kiriş uçun port."
+
+#~ msgid "Save changes for this item?"
+#~ msgstr "Uşbu element uçun özgarişlar saqlansinmi?"
+
+#, c-format
+#~ msgid "Are you sure you want to delete the password “%s”?"
+#~ msgstr "“%s” parolini öçirişga işonçingiz komilmi?"
+
+#, c-format
+#~ msgid "Are you sure you want to delete %d password?"
+#~ msgid_plural "Are you sure you want to delete %d passwords?"
+#~ msgstr[0] "%d parol öçirişga işonçingiz komilmi?"
+#~ msgstr[1] "%d parol öçirişga işonçingiz komilmi?"
+
+#, c-format
+#~ msgid "Are you sure you want to delete the password keyring “%s”?"
+#~ msgstr "“%s” parol kalit halqasini öçirişga işonçingiz komilmi?"
+
+#~ msgid "Show/Hide password"
+#~ msgstr "Parolni körsatiş/yaşiriş"
+
+#~ msgid "_Description:"
+#~ msgstr "_Tavsif:"
+
+#~ msgid "Add"
+#~ msgstr "Qöşiş"
+
+#~ msgid "Copy"
+#~ msgstr "Nusxalaş"
+
+#~ msgid "Length of Key"
+#~ msgstr "Kalit uzunligi"
+
+#~ msgid "Multiple Keys"
+#~ msgstr "Bir neçta kalitlar"
+
+#, c-format
+#~ msgid "Are you sure you want to permanently delete %d keys?"
+#~ msgid_plural "Are you sure you want to permanently delete %d keys?"
+#~ msgstr[0] "%d ta kalit butunlay öçirişga işonçingiz komilmi?"
+#~ msgstr[1] "%d ta kalit butunlay öçirişga işonçingiz komilmi?"
+
+#~ msgid "_Open"
+#~ msgstr "_Oçiş"
+
+#~ msgid "Couldn’t prepare photo"
+#~ msgstr "Suratni tayyorlab bölmadi"
+
+#~ msgid "The file could not be loaded. It may be in an invalid format."
+#~ msgstr "Faylni yuklab bölmadi. U notöğri formatda bölişi mumkin."
+
+#~ msgid "Are you sure you want to remove the current photo from your key?"
+#~ msgstr "Joriy suratni kalitingizdan olib taşlaşga işonçingiz komilmi?"
+
+#~ msgid "Couldn’t delete photo"
+#~ msgstr "Suratni öçirib bölmadi"
+
+#~ msgid "Reason for revoking the key"
+#~ msgstr "Kalitni bekor qiliş sababi"
+
+#~ msgid "I understand that this secret key will be permanently deleted."
+#~ msgstr "Uşbu maxfiy kalit butunlay öçirib taşlanişini tuşunaman."
+
+#~ msgid "_Signer:"
+#~ msgstr "_ Imzolovçi:"
+
+#, c-format
+#~ msgid "Search was not specific enough. Server “%s” found too many keys."
+#~ msgstr "Qidiruv yetarliça aniq emas edi. “%s” serveri juda köp kalit topdi."
+
+#, c-format
+#~ msgid "Couldn’t communicate with server “%s”: %s"
+#~ msgstr "“%s” serveri bilan boğlanib bölmadi: %s"
+
+#~ msgid "Can’t import key"
+#~ msgstr "Kalitni import qilib bölmadi"
+
+#, c-format
+#~ msgid "Remote keys containing “%s”"
+#~ msgstr "“%s”ni öz içiga olgan masofaviy kalitlar"
+
+#~ msgid "_Search for keys containing: "
+#~ msgstr "_öz içiga olgan kalitlarni qidiriş: "
+
+#, c-format
+#~ msgid "Connecting to: %s"
+#~ msgstr "Quyidagiga ulanmoqda: %s"
+
+#, c-format
+#~ msgid "Resolving server address: %s"
+#~ msgstr "Server manzili hal qilinmoqda: %s"
+
+#, c-format
+#~ msgid "I no longer trust that “%s” owns this key"
+#~ msgstr "“%s” bu kalit egasi ekanligiga endi işonmayman"
+
+#~ msgid "Add a photo to this key"
+#~ msgstr "Uşbu kalitga surat qöşiş"
+
+#~ msgid "Remove this photo from this key"
+#~ msgstr "Uşbu suratni uşbu kalitdan olib taşlaş"
+
+#~ msgid "Make this photo the primary photo"
+#~ msgstr "Bu suratni asosiy suratga aylantiriş"
+
+#~ msgid "Go to previous photo"
+#~ msgstr "Oldingi suratga ötiş"
+
+#~ msgid "Go to next photo"
+#~ msgstr "Keyingi suratga ötiş"
+
+#~ msgid "Your trust of this key"
+#~ msgstr "Uşbu kalitga işonçingiz"
+
+#~ msgid "Override owner trust"
+#~ msgstr "Egasining işonçini rad etiş"
+
+#~ msgctxt "Validity"
+#~ msgid "Marginally"
+#~ msgstr "Kam"
+
+#~ msgctxt "Validity"
+#~ msgid "Fully"
+#~ msgstr "Töliq"
+
+#~ msgctxt "Validity"
+#~ msgid "Ultimately"
+#~ msgstr "Maksimal"
+
+#, c-format
+#~ msgid "Are you sure you want to permanently delete subkey %s?"
+#~ msgstr "%s kiçik kalitini butunlay öçirişga işonçingiz komilmi?"
+
+#~ msgid "Revoke subkey"
+#~ msgstr "Kiçik kalitni bekor qiliş"
+
+#~ msgid "Delete subkey"
+#~ msgstr "Kiçik kalitni öçiriş"
+
+#, c-format
+#~ msgid "Are you sure you want to permanently delete the “%s” user ID?"
+#~ msgstr ""
+#~ "“%s” foydalanuvçi identifikatorini butunlay öçirişga işonçingiz komilmi?"
+
+#, c-format
+#~ msgid "Are you sure you want to permanently delete %d certificate?"
+#~ msgid_plural "Are you sure you want to permanently delete %d certificates?"
+#~ msgstr[0] "%d sertifikat butunlay öçirişga işonçingiz komilmi?"
+#~ msgstr[1] "%d sertifikat butunlay öçirişga işonçingiz komilmi?"
+
+#~ msgid "Failed to export certificate"
+#~ msgstr "Sertifikat eksport qilinmadi"
+
+#~ msgid "Create"
+#~ msgstr "Yaratiş"
+
+#~ msgid "Key _Type:"
+#~ msgstr "Kalit _turi:"
+
+#~ msgid "Key _Strength (bits):"
+#~ msgstr "_Kalit kuçi (bit):"
+
+#~ msgid "Delete this certificate or key"
+#~ msgstr "Uşbu sertifikat yoki kalitni öçiriş"
+
+#~ msgid "Export the certificate"
+#~ msgstr "Sertifikatni eksport qiliş"
+
+#~ msgid "Create a certificate request file for this key"
+#~ msgstr "Uşbu kalit uçun sertifikat sörov faylini yaratiş"
+
+#~ msgid "Contributions:"
+#~ msgstr "Hissalar:"
+
+#~ msgid "translator-credits"
+#~ msgstr "Umidjon Almasov <umidjon@almasov.uz>, 2022"
+
+#~ msgid "Seahorse Project Homepage"
+#~ msgstr "Seahorse loyihasining boş sahifasi"
+
+#~ msgid "Data to be imported"
+#~ msgstr "Import qilinadigan maʼlumotlar"
+
+#~ msgid "Couldn’t unlock keyring"
+#~ msgstr "Kalit halqasi qulfini oçib bölmadi"
+
+#~ msgid "Back"
+#~ msgstr "Orqaga"
+
+#, c-format
+#~ msgid "Are you sure you want to delete the secure shell key “%s”?"
+#~ msgstr "“%s” secure şell kalitini öçirişga işonçingiz komilmi?"
+
+#, c-format
+#~ msgid "Are you sure you want to delete %u secure shell key?"
+#~ msgid_plural "Are you sure you want to delete %u secure shell keys?"
+#~ msgstr[0] "%u secure şell kalitini öçirişga işonçingiz komilmi?"
+#~ msgstr[1] "%u secure şell kalitlarini öçirişga işonçingiz komilmi?"
+
+#~ msgid "Error deleting the SSH key."
+#~ msgstr "SŞ kalitini öçirişda xatolik yuz berdi."
+
+#~ msgid "(Unreadable Secure Shell Key)"
+#~ msgstr "(öqib bölmaydigan Secure Shell kaliti)"
+
+#~ msgid "ED25519"
+#~ msgstr "ED25519"
+
+#~ msgid "_Just Create Key"
+#~ msgstr "_Şunçaki kalit yaratiş"
+
+#~ msgid "_Create and Set Up"
+#~ msgstr "_Yaratiş va sozlaş"
+
+#~ msgid "Key Length"
+#~ msgstr "Kalit uzunligi"
+
+#~ msgid "Allows accessing this computer remotely"
+#~ msgstr "Bu kompyuterga masofadan kiriş imkonini beradi"
+
+#~ msgid "Set Up Computer for SSH Connection"
+#~ msgstr "SŞ ulanişi uçun kompyuterni sozlaş"
+
+#~ msgid "eg: fileserver.example.com:port"
+#~ msgstr "masalan: fileserver.example.com:port"
+
+#~ msgid "Couldn’t configure Secure Shell keys on remote computer."
+#~ msgstr "Masofaviy kompyuterda Secure Shell kalitlarini sozlab bölmadi."

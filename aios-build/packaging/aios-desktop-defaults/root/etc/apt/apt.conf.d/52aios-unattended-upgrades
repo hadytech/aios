@@ -1,0 +1,17 @@
+// AIOS: security fixes install by themselves, within the hour Debian publishes them, like
+// macOS Rapid Security Responses. That covers Debian's security archive and the newest
+// kernel (with its firmware and drivers) from backports, which only the kernel packages are
+// pinned to. Everything else (point releases, AIOS updates) comes as one system update in
+// Software, installed at restart. No automatic reboot; AIOS asks for a restart when needed.
+Unattended-Upgrade::Origins-Pattern {
+        "origin=Debian,codename=${distro_codename}-security,label=Debian-Security";
+        "origin=Debian Backports,codename=${distro_codename}-backports,label=Debian Backports";
+        "origin=AIOS,codename=${distro_codename}-security";
+};
+Unattended-Upgrade::Automatic-Reboot "false";
+Unattended-Upgrade::Remove-Unused-Kernel-Packages "true";
+Unattended-Upgrade::Remove-Unused-Dependencies "true";
+Unattended-Upgrade::OnlyOnACPower "false";
+Unattended-Upgrade::Skip-Updates-On-Metered-Connections "true";
+// keep AIOS's own settings when a Debian package brings a new version of a config file
+Dpkg::Options { "--force-confdef"; "--force-confold"; };

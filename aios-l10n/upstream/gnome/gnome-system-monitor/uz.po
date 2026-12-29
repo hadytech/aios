@@ -1,0 +1,78 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-system-monitor main\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-system-monitor/issues\n"
+"POT-Creation-Date: 2025-03-23 17:50+0000\n"
+"PO-Revision-Date: 2025-03-31 11:26+0500\n"
+"Last-Translator: \n"
+"Language-Team: Uzbek (Latin) <uz@li.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: AIOS translation (AI-made, review by a native speaker before submitting)\n"
+
+#: data/memmaps.ui:313
+msgid "Private Dirty"
+msgstr "Shaxsiy iflos"
+
+#: data/memmaps.ui:350
+msgid "Shared Clean"
+msgstr "Umumiy toza"
+
+#: data/memmaps.ui:387
+msgid "Shared Dirty"
+msgstr "Umumiy iflos"
+
+#: data/memmaps.ui:462
+msgid "Inode"
+msgstr "Inode"
+
+#: data/menus.ui:39
+msgid "Ac_tive Processes"
+msgstr "_Faol jarayonlar"
+
+#: data/menus.ui:44
+msgid "All Pro_cesses"
+msgstr "Barcha _jarayonlar"
+
+#: data/menus.ui:94
+msgid "_Memory Maps"
+msgstr "_Xotira xaritalari"
+
+#: data/menus.ui:127
+msgid "Ve_ry Low"
+msgstr "J_uda past"
+
+#: data/menus.ui:134
+msgid "Cus_tom"
+msgstr "_Maxsus"
+
+#: data/menus.ui:141
+msgid "Set _Affinity…"
+msgstr "_Bogʻlanish…"
+
+#: data/menus.ui:151 src/procproperties.cpp:217
+msgid "_Resume"
+msgstr "_Davom ettirish"
+
+#: data/openfiles.ui:46
+msgctxt ""
+"FD here means File Descriptor. Use a short translation if possible, and at "
+"most 2-3 characters"
+msgid "FD"
+msgstr "FD"
+
+#: data/preferences.ui:43
+msgid "Draw Charts as S_mooth Graphs"
+msgstr "Diagrammalarni _silliq grafik sifatida chizish"
+
+#: data/procproperties.ui:152 src/proctable.cpp:343
+msgid "Shared Memory"
+msgstr "Umumiy xotira"
+
+#: data/setaffinity.ui:15
+msgid "Set Affinity"
+msgstr "Bogʻlanishni belgilash"

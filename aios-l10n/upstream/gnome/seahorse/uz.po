@@ -1,0 +1,912 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/seahorse/issues/\n"
+"POT-Creation-Date: 2025-02-19 02:02+0000\n"
+"PO-Revision-Date: 2022-03-17 20:08+0500\n"
+"Last-Translator: Umidjon Almasov <umidjon@almasov.uz>\n"
+"Language-Team: Uzbek\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: AIOS translation (AI-made, review by a native speaker before submitting)\n"
+
+#: common/catalog.vala:117
+msgid "Couldn’t delete items"
+msgstr "Elementlarni oʻchirib boʻlmadi"
+
+#: common/catalog.vala:147 common/catalog.vala:179
+msgid "Couldn’t export item"
+msgstr "Elementni eksport qilib boʻlmadi"
+
+#: common/delete-operation.vala:48
+#, c-format
+msgid "Are you sure you want to permanently delete %u item?"
+msgid_plural "Are you sure you want to permanently delete %u items?"
+msgstr[0] "%u ta elementni butunlay oʻchirishga ishonchingiz komilmi?"
+msgstr[1] "%u ta elementni butunlay oʻchirishga ishonchingiz komilmi?"
+
+#: common/delete-operation.vala:56
+#, c-format
+msgid "Are you sure you want to permanently delete “%s”?"
+msgstr "“%s”ni butunlay oʻchirishga ishonchingiz komilmi?"
+
+#: common/delete-operation.vala:59
+msgid "If you delete an item, it will be permanently lost"
+msgstr "Elementni oʻchirsangiz, u butunlay yoʻqoladi"
+
+#: common/passphrase-prompt.ui:8
+msgid "_Submit"
+msgstr "_Yuborish"
+
+#: common/passphrase-prompt.ui:41
+msgid "The passwords don't match"
+msgstr "Parollar mos kelmayapti"
+
+#: common/passphrase-prompt.vala:41
+msgid "Enter Password"
+msgstr "Parolni kiriting"
+
+#: common/passphrase-prompt.vala:42
+msgid "Please enter your password"
+msgstr "Parolingizni kiriting"
+
+#: common/prefs-keyservers.vala:55
+msgid "Server URL"
+msgstr "Server URL manzili"
+
+#: common/qr-code-dialog.ui:33
+msgid "QR Code"
+msgstr "QR kod"
+
+#: common/seahorse-add-keyserver.ui:53
+msgid "Key Server Type"
+msgstr "Kalit serveri turi"
+
+#: common/seahorse-add-keyserver.ui:64
+msgid "URL"
+msgstr "URL"
+
+#: common/seahorse-prefs-keyservers.ui:14
+msgid "Add Keyserver"
+msgstr "Kalit serveri qoʻshish"
+
+#: common/util.vala:37
+msgid "_Close"
+msgstr "_Yopish"
+
+#: data/org.gnome.Seahorse.desktop.in.in:6
+msgid "keyring;encryption;security;sign;ssh;gpg;pgp;seahorse;"
+msgstr "kalitlar toʻplami;shifrlash;xavfsizlik;imzo;ssh;gpg;pgp;seahorse;"
+
+#: gkr/add-item-dialog.ui:35 gkr/add-keyring-dialog.ui:35
+#: pgp/seahorse-gpgme-add-uid.ui:38
+msgid "_Add"
+msgstr "_Qoʻshish"
+
+#: gkr/add-item-dialog.ui:63
+msgid "_Keyring"
+msgstr "_Kalitlar toʻplami"
+
+#: gkr/add-item-dialog.ui:79
+msgid "_Password"
+msgstr "_Parol"
+
+#: gkr/gkr-item-panel.ui:6
+msgid "_Delete Secret"
+msgstr "Sirni _oʻchirish"
+
+#: gkr/gkr-item-panel.ui:43
+msgid "Copy secret to clipboard"
+msgstr "Sirni buferga nusxalash"
+
+#: gkr/gkr-item-panel.ui:115
+msgid "Modified"
+msgstr "Oʻzgartirilgan"
+
+#: gkr/gkr-item-panel.vala:242
+msgid "Copied secret to clipboard"
+msgstr "Sir buferga nusxalandi"
+
+#: gkr/gkr-item-panel.vala:255
+msgid "Couldn’t delete secret"
+msgstr "Sirni oʻchirib boʻlmadi"
+
+#: gkr/gkr-keyring-delete-operation.vala:29
+msgid "All items in the keyring will also be permanently deleted!"
+msgstr "Kalitlar toʻplamidagi barcha elementlar ham butunlay oʻchiriladi!"
+
+#: gkr/gkr-keyring-panel.ui:6
+msgid "Set As _Default"
+msgstr "_Asosiy qilib belgilash"
+
+#: gkr/gkr-keyring-panel.ui:12
+msgid "_Change Password"
+msgstr "Parolni _oʻzgartirish"
+
+#: gkr/gkr-keyring-panel.ui:19
+msgid "Keyring Properties"
+msgstr "Kalitlar toʻplami xususiyatlari"
+
+#: gkr/gkr-keyring-panel.ui:55
+msgid "Keyring is unlocked"
+msgstr "Kalitlar toʻplami ochiq"
+
+#: pgp/seahorse-gpgme-add-subkey.ui:41
+msgid "Key _Usage"
+msgstr "Kalitdan _foydalanish"
+
+#: pgp/seahorse-gpgme-add-subkey.ui:112 ssh/generate-key-dialog.ui:35
+msgid "_Generate"
+msgstr "_Yaratish"
+
+#: pgp/seahorse-gpgme-expires-dialog.ui:4
+msgid "Change Expiry Date"
+msgstr "Amal qilish muddatini oʻzgartirish"
+
+#: pgp/seahorse-gpgme-generate-dialog.ui:89 pkcs11/pkcs11-generate.ui:85
+msgid "Advanced key options"
+msgstr "Kalitning kengaytirilgan sozlamalari"
+
+#: pgp/seahorse-gpgme-key-export-operation.c:185
+msgid "Export GPGME key"
+msgstr "GPGME kalitini eksport qilish"
+
+#: pgp/seahorse-gpgme-keyring-panel.ui:4
+msgid "GPG Keyring"
+msgstr "GPG kalitlar toʻplami"
+
+#: pgp/seahorse-gpgme-keyring-panel.ui:20
+msgid "Home directory"
+msgstr "Uy jildi"
+
+#: pgp/seahorse-gpgme-keyring-panel.ui:28
+#: pkcs11/pkcs11-certificate-widget.ui:179
+msgid "Version"
+msgstr "Versiya"
+
+#: pgp/seahorse-gpgme-photos.c:97
+msgid "Couldn’t add photo: invalid format"
+msgstr "Surat qoʻshib boʻlmadi: notoʻgʻri format"
+
+#: pgp/seahorse-gpgme-photos.c:100
+msgid "Couldn’t add photo: unknown reason"
+msgstr "Surat qoʻshib boʻlmadi: nomaʼlum sabab"
+
+#: pgp/seahorse-gpgme-photos.c:209
+msgid "The photo is too large"
+msgstr "Surat juda katta"
+
+#: pgp/seahorse-gpgme-photos.c:212
+#, c-format
+msgid "The recommended size for a photo on your key is %d × %d pixels"
+msgstr "Kalitingizdagi surat uchun tavsiya etilgan oʻlcham %d × %d piksel"
+
+#: pgp/seahorse-gpgme-revoke-dialog.ui:31
+msgid "Revoke Key"
+msgstr "Kalitni bekor qilish"
+
+#: pgp/seahorse-gpgme-revoke-dialog.ui:54
+msgid "_Reason"
+msgstr "_Sabab"
+
+#: pgp/seahorse-gpgme-sign-dialog.ui:168
+msgid "How others will see this signature"
+msgstr "Boshqalar bu imzoni qanday koʻradi"
+
+#: pgp/seahorse-gpgme-sign-dialog.ui:173 pgp/seahorse-gpgme-sign-dialog.ui:176
+msgid ""
+"If signature is local to the key ring and won't be exported with the key"
+msgstr ""
+"Imzo kalitlar toʻplami uchun mahalliy boʻlsa va kalit bilan eksport "
+"qilinmasa"
+
+#: pgp/seahorse-gpgme-sign-dialog.ui:185 pgp/seahorse-gpgme-sign-dialog.ui:189
+msgid "If signature can be revoked"
+msgstr "Imzoni bekor qilish mumkin boʻlsa"
+
+#: pgp/seahorse-gpgme-sign-dialog.ui:202
+msgid "_Sign key as"
+msgstr "Kalitni quyidagi nomidan _imzolash"
+
+#: pgp/seahorse-keyserver-search.ui:71
+msgid "Search _terms"
+msgstr "Qidiruv _soʻzlari"
+
+#: pgp/seahorse-keyserver-search.ui:80
+msgid "Where to search"
+msgstr "Qayerdan qidirish"
+
+#: pgp/seahorse-keyserver-search.ui:102
+msgid "Remote Keys"
+msgstr "Masofaviy kalitlar"
+
+#: pgp/seahorse-pgp-key-algorithm.c:38
+msgid "ECC"
+msgstr "ECC"
+
+#: pgp/seahorse-pgp-key-algorithm.c:42
+msgid "ECDH"
+msgstr "ECDH"
+
+#: pgp/seahorse-pgp-key-algorithm.c:44
+msgid "EdDSA"
+msgstr "EdDSA"
+
+#: pgp/seahorse-pgp-key-panel.c:269 pgp/seahorse-pgp-key-panel.c:293
+msgid "Couldn't export key"
+msgstr "Kalitni eksport qilib boʻlmadi"
+
+#: pgp/seahorse-pgp-photos-widget.c:86
+msgid "Couldn't add photo"
+msgstr "Surat qoʻshib boʻlmadi"
+
+#: pgp/seahorse-pgp-photos-widget.ui:38
+msgid "Add Picture"
+msgstr "Rasm qoʻshish"
+
+#: pgp/seahorse-pgp-subkey-list-box.c:194
+msgid "Add subkey"
+msgstr "Qoʻshimcha kalit qoʻshish"
+
+#: pgp/seahorse-pgp-subkey-list-box.c:315
+msgid "Couldn't Delete Subkey"
+msgstr "Qoʻshimcha kalitni oʻchirib boʻlmadi"
+
+#: pgp/seahorse-pgp-subkey-usage.c:32
+msgid "All Usages"
+msgstr "Barcha foydalanishlar"
+
+#: pgp/seahorse-pgp-subkey-usage.c:34
+msgid "Sign Only"
+msgstr "Faqat imzo"
+
+#: pgp/seahorse-pgp-subkey-usage.c:36
+msgid "Encrypt Only"
+msgstr "Faqat shifrlash"
+
+#: pgp/seahorse-pgp-uid-list-box.c:338
+msgid "Couldn't Delete User ID"
+msgstr "Foydalanuvchi ID sini oʻchirib boʻlmadi"
+
+#: pkcs11/certificate-der-export-operation.vala:42
+#: ssh/key-export-operation.vala:37
+msgid "Export SSH key"
+msgstr "SSH kalitini eksport qilish"
+
+#: pkcs11/pkcs11-cert-key-pair-panel.vala:102
+msgid "Couldn’t export certificate"
+msgstr "Sertifikatni eksport qilib boʻlmadi"
+
+#: pkcs11/pkcs11-cert-key-pair-panel.vala:118
+msgid "Couldn’t delete certificate / key pair"
+msgstr "Sertifikat / kalit juftini oʻchirib boʻlmadi"
+
+#: pkcs11/pkcs11-cert-key-pair.vala:182
+msgid "Unnamed Private Key"
+msgstr "Nomsiz shaxsiy kalit"
+
+#: pkcs11/pkcs11-cert-key-pair.vala:191
+msgid "Unnamed Certificate"
+msgstr "Nomsiz sertifikat"
+
+#: pkcs11/pkcs11-cert-key-pair.vala:192
+#: pkcs11/pkcs11-certificate-widget.vala:80
+#, c-format
+msgid "Issued by: %s"
+msgstr "Bergan: %s"
+
+#: pkcs11/pkcs11-certificate-widget.ui:54
+msgid "Subject"
+msgstr "Subyekt"
+
+#: pkcs11/pkcs11-certificate-widget.ui:63
+msgid "Issuer"
+msgstr "Beruvchi"
+
+#: pkcs11/pkcs11-certificate-widget.ui:72
+msgid "Validity timespan"
+msgstr "Amal qilish muddati"
+
+#: pkcs11/pkcs11-certificate-widget.ui:75
+msgid "Not valid before"
+msgstr "Shu vaqtdan oldin amal qilmaydi"
+
+#: pkcs11/pkcs11-certificate-widget.ui:83
+msgid "Not valid after"
+msgstr "Shu vaqtdan keyin amal qilmaydi"
+
+#: pkcs11/pkcs11-certificate-widget.ui:93
+msgid "Fingerprints"
+msgstr "Barmoq izlari"
+
+#: pkcs11/pkcs11-certificate-widget.ui:96
+msgid "SHA-256"
+msgstr "SHA-256"
+
+#: pkcs11/pkcs11-certificate-widget.ui:105
+msgid "MD5"
+msgstr "MD5"
+
+#: pkcs11/pkcs11-certificate-widget.ui:116
+msgid "Public key info"
+msgstr "Ochiq kalit maʼlumoti"
+
+#: pkcs11/pkcs11-certificate-widget.ui:127 ssh/key-panel.ui:58
+msgid "Key size"
+msgstr "Kalit oʻlchami"
+
+#: pkcs11/pkcs11-certificate-widget.ui:135
+msgid "Algorithm Parameters"
+msgstr "Algoritm parametrlari"
+
+#: pkcs11/pkcs11-certificate-widget.ui:143
+msgid "Public key"
+msgstr "Ochiq kalit"
+
+#: pkcs11/pkcs11-certificate-widget.ui:176
+msgid "Miscellaneous"
+msgstr "Turli"
+
+#: pkcs11/pkcs11-certificate-widget.ui:187
+msgid "Serial number"
+msgstr "Seriya raqami"
+
+#: pkcs11/pkcs11-certificate-widget.vala:40
+msgid "Common name"
+msgstr "Umumiy nom"
+
+#: pkcs11/pkcs11-certificate-widget.vala:41
+msgid "Organizational unit"
+msgstr "Tashkilot boʻlimi"
+
+#: pkcs11/pkcs11-certificate-widget.vala:42
+msgid "Organization"
+msgstr "Tashkilot"
+
+#: pkcs11/pkcs11-certificate-widget.vala:43
+msgid "Country"
+msgstr "Mamlakat"
+
+#: pkcs11/pkcs11-certificate-widget.vala:79
+msgid "Nameless certificate"
+msgstr "Nomsiz sertifikat"
+
+#: pkcs11/pkcs11-certificate-widget.vala:83
+#, c-format
+msgid "Expires at %s"
+msgstr "Amal qilish muddati %s da tugaydi"
+
+#: pkcs11/pkcs11-certificate-widget.vala:101
+msgid "No expiry date"
+msgstr "Amal qilish muddati yoʻq"
+
+#: pkcs11/pkcs11-certificate-widget.vala:105
+msgid "No issued date"
+msgstr "Berilgan sanasi yoʻq"
+
+#: pkcs11/pkcs11-certificate-widget.vala:131
+msgid "Critical Extension"
+msgstr "Muhim kengaytma"
+
+#: pkcs11/pkcs11-certificate-widget.vala:133
+msgid "Extension"
+msgstr "Kengaytma"
+
+#: pkcs11/pkcs11-certificate-widget.vala:167
+msgid "Certificate Authority"
+msgstr "Sertifikat markazi"
+
+#: pkcs11/pkcs11-certificate-widget.vala:168
+msgid "Yes"
+msgstr "Ha"
+
+#: pkcs11/pkcs11-certificate-widget.vala:168
+msgid "No"
+msgstr "Yoʻq"
+
+#: pkcs11/pkcs11-certificate-widget.vala:172
+msgid "Max Path Length"
+msgstr "Yoʻlning eng katta uzunligi"
+
+#: pkcs11/pkcs11-certificate-widget.vala:174
+msgid "Unset"
+msgstr "Belgilanmagan"
+
+#: pkcs11/pkcs11-certificate-widget.vala:181
+#: pkcs11/pkcs11-certificate-widget.vala:188
+msgid "Purposes"
+msgstr "Maqsadlar"
+
+#: pkcs11/pkcs11-certificate-widget.vala:196
+msgid "Policy"
+msgstr "Siyosat"
+
+#: pkcs11/pkcs11-certificate-widget.vala:201
+msgid "Policy Qualifier"
+msgstr "Siyosat aniqlovchisi"
+
+#: pkcs11/pkcs11-certificate-widget.vala:210
+#: pkcs11/pkcs11-certificate-widget.vala:218
+msgid "Key Identifier"
+msgstr "Kalit identifikatori"
+
+#: pkcs11/pkcs11-certificate-widget.vala:227
+#, c-format
+msgid "Method: %s"
+msgstr "Usul: %s"
+
+#: pkcs11/pkcs11-certificate-widget.vala:254
+msgid "Distribution Point"
+msgstr "Tarqatish nuqtasi"
+
+#: pkcs11/pkcs11-certificate-widget.vala:263
+msgid "Raw value"
+msgstr "Xom qiymat"
+
+#: pkcs11/pkcs11-certificate-widget.vala:332 ssh/key-panel.vala:207
+msgid "Copied public key to clipboard"
+msgstr "Ochiq kalit buferga nusxalandi"
+
+#: pkcs11/pkcs11-generate.ui:31
+msgid "New Private Key"
+msgstr "Yangi shaxsiy kalit"
+
+#: pkcs11/pkcs11-generate.ui:55
+msgid "Label"
+msgstr "Yorliq"
+
+#: pkcs11/pkcs11-generate.ui:60 pkcs11/pkcs11-generate.ui:68
+msgid "Stored at"
+msgstr "Saqlangan joyi"
+
+#: pkcs11/pkcs11-generate.ui:72
+msgid "No writable tokens found"
+msgstr "Yozish mumkin boʻlgan token topilmadi"
+
+#: pkcs11/pkcs11-generate.ui:88
+msgid "Key _type"
+msgstr "Kalit _turi"
+
+#: pkcs11/pkcs11-generate.ui:110
+msgid "Key _size"
+msgstr "Kalit _oʻlchami"
+
+#: pkcs11/pkcs11-generate.ui:111
+msgid "In bits"
+msgstr "Bitda"
+
+#: pkcs11/pkcs11-private-key-widget.ui:26
+msgid "Key Parameters"
+msgstr "Kalit parametrlari"
+
+#: pkcs11/pkcs11-private-key-widget.ui:29
+msgid "Key Type"
+msgstr "Kalit turi"
+
+#: pkcs11/pkcs11-private-key-widget.vala:37
+msgid "Private Key"
+msgstr "Shaxsiy kalit"
+
+#: pkcs11/pkcs11-private-key-widget.vala:49
+msgid "Unnamed key"
+msgstr "Nomsiz kalit"
+
+#: pkcs11/pkcs11-private-key.vala:79
+msgid "DH"
+msgstr "DH"
+
+#: pkcs11/pkcs11-request-certificate-dialog.ui:50
+msgid "Create a certificate request file"
+msgstr "Sertifikat soʻrovi faylini yaratish"
+
+#: pkcs11/pkcs11-request-certificate-dialog.ui:57
+msgid "Name (CN)"
+msgstr "Nomi (CN)"
+
+#: pkcs11/pkcs11-request-certificate-dialog.ui:58
+msgid "The common name (CN) placed in the certificate request"
+msgstr "Sertifikat soʻroviga qoʻyiladigan umumiy nom (CN)"
+
+#: pkcs11/pkcs11-request-certificate-dialog.vala:97
+msgid "Certificate Request"
+msgstr "Sertifikat soʻrovi"
+
+#: pkcs11/pkcs11-token-panel.ui:4
+msgid "PKCS#11 Token Properties"
+msgstr "PKCS#11 token xususiyatlari"
+
+#: pkcs11/pkcs11-token-panel.ui:28
+msgid "Manufacturer"
+msgstr "Ishlab chiqaruvchi"
+
+#: pkcs11/pkcs11-token-panel.ui:36
+msgid "Model"
+msgstr "Model"
+
+#: pkcs11/pkcs11-token-panel.ui:44
+msgid "Serial Number"
+msgstr "Seriya raqami"
+
+#: pkcs11/pkcs11-token-panel.ui:52
+msgid "Hardware Version"
+msgstr "Apparat versiyasi"
+
+#: pkcs11/pkcs11-token-panel.ui:60
+msgid "Firmware Version"
+msgstr "Proshivka versiyasi"
+
+#: src/import-dialog.ui:4 src/import-dialog.vala:52
+msgid "Import Data"
+msgstr "Maʼlumotlarni import qilish"
+
+#: src/import-dialog.ui:25
+msgid "_Import All"
+msgstr "_Hammasini import qilish"
+
+#: src/import-dialog.vala:129
+msgid "A password is needed to read the input file"
+msgstr "Kiruvchi faylni oʻqish uchun parol kerak"
+
+#: src/import-dialog.vala:133
+msgid "Enter password"
+msgstr "Parolni kiriting"
+
+#: src/import-dialog.vala:167
+#, c-format
+msgid "Import failed: %s"
+msgstr "Import bajarilmadi: %s"
+
+#: src/key-manager.vala:217
+msgid "Couldn't open file"
+msgstr "Faylni ochib boʻlmadi"
+
+#: src/key-manager.vala:418
+#, c-format
+msgid "Couldn’t delete '%s'"
+msgstr "'%s' ni oʻchirib boʻlmadi"
+
+#: src/seahorse-key-manager.ui:307
+msgid "Main Menu"
+msgstr "Asosiy menyu"
+
+#: src/seahorse-key-manager.ui:412
+msgid "Add new items"
+msgstr "Yangi elementlar qoʻshish"
+
+#: src/sidebar.vala:201
+#, c-format
+msgid "Unlock collection %s"
+msgstr "%s toʻplami qulfini ochish"
+
+#: src/sidebar.vala:206
+#, c-format
+msgid "Lock collection %s"
+msgstr "%s toʻplamini qulflash"
+
+#: ssh/key-panel.ui:93
+msgid "Generate QR code public key"
+msgstr "Ochiq kalit QR kodini yaratish"
+
+#: ssh/key-panel.ui:133
+msgid "Remote Access"
+msgstr "Masofaviy kirish"
+
+#: ssh/key-panel.ui:136
+msgid "This Computer"
+msgstr "Bu kompyuter"
+
+#: ssh/key-panel.ui:137
+msgid "Allow access remotely with this key"
+msgstr "Bu kalit bilan masofadan kirishga ruxsat berish"
+
+#: ssh/key-panel.ui:143
+msgid "Remote Machine"
+msgstr "Masofaviy mashina"
+
+#: ssh/key-panel.ui:144
+msgid "Set up remote machine access with this key"
+msgstr "Bu kalit bilan masofaviy mashinaga kirishni sozlash"
+
+#: ssh/key-panel.ui:147
+msgid "Configure"
+msgstr "Sozlash"
+
+#: ssh/key-panel.ui:159
+msgid "Delete Key"
+msgstr "Kalitni oʻchirish"
+
+#: ssh/key-panel.vala:154
+msgid "Remote Access successfully configured"
+msgstr "Masofaviy kirish muvaffaqiyatli sozlandi"
+
+#: ssh/key-panel.vala:157
+msgid "Error setting up remote access"
+msgstr "Masofaviy kirishni sozlashda xato"
+
+#: ssh/key-panel.vala:173
+msgid "Couldn’t delete key"
+msgstr "Kalitni oʻchirib boʻlmadi"
+
+#: ssh/upload-remote-dialog.ui:23
+msgid "Configure Remote"
+msgstr "Masofaviyni sozlash"
+
+#: ssh/upload-remote-dialog.ui:41
+msgid "_Set Up"
+msgstr "_Sozlash"
+
+#: ssh/upload-remote-dialog.ui:77
+msgid "_Server address"
+msgstr "_Server manzili"
+
+#: ssh/upload-remote-dialog.ui:85
+msgid "_Login name"
+msgstr "_Kirish nomi"
+
+#: ssh/upload-remote-dialog.ui:87
+msgid "The login name on the server"
+msgstr "Serverdagi kirish nomi"
+
+#: ssh/upload-remote-dialog.ui:106
+msgid "Configuring"
+msgstr "Sozlanmoqda"
+
+msgid "Cancel"
+msgstr "Bekor qilish"
+
+msgid "Save"
+msgstr "Saqlash"
+
+msgid "Cannot delete"
+msgstr "Oʻchirib boʻlmadi"
+
+msgid "Couldn’t export keys"
+msgstr "Kalitlarni eksport qilib boʻlmadi"
+
+msgid "_OK"
+msgstr "_OK"
+
+msgid "initial temporary item"
+msgstr "dastlabki vaqtinchalik element"
+
+msgid "Host:"
+msgstr "Xost:"
+
+msgid ":"
+msgstr ":"
+
+msgid "The port to access the server on."
+msgstr "Serverga kirish uchun port."
+
+msgid "Save changes for this item?"
+msgstr "Ushbu element uchun oʻzgarishlar saqlansinmi?"
+
+#, c-format
+msgid "Are you sure you want to delete the password “%s”?"
+msgstr "“%s” parolini oʻchirishga ishonchingiz komilmi?"
+
+#, c-format
+msgid "Are you sure you want to delete %d password?"
+msgid_plural "Are you sure you want to delete %d passwords?"
+msgstr[0] "%d parol oʻchirishga ishonchingiz komilmi?"
+msgstr[1] "%d parol oʻchirishga ishonchingiz komilmi?"
+
+#, c-format
+msgid "Are you sure you want to delete the password keyring “%s”?"
+msgstr "“%s” parol kalit halqasini oʻchirishga ishonchingiz komilmi?"
+
+msgid "Show/Hide password"
+msgstr "Parolni koʻrsatish/yashirish"
+
+msgid "_Description:"
+msgstr "_Tavsif:"
+
+msgid "Add"
+msgstr "Qoʻshish"
+
+msgid "Copy"
+msgstr "Nusxalash"
+
+msgid "Length of Key"
+msgstr "Kalit uzunligi"
+
+msgid "Multiple Keys"
+msgstr "Bir nechta kalitlar"
+
+#, c-format
+msgid "Are you sure you want to permanently delete %d keys?"
+msgid_plural "Are you sure you want to permanently delete %d keys?"
+msgstr[0] "%d ta kalit butunlay oʻchirishga ishonchingiz komilmi?"
+msgstr[1] "%d ta kalit butunlay oʻchirishga ishonchingiz komilmi?"
+
+msgid "_Open"
+msgstr "_Ochish"
+
+msgid "Couldn’t prepare photo"
+msgstr "Suratni tayyorlab boʻlmadi"
+
+msgid "The file could not be loaded. It may be in an invalid format."
+msgstr "Faylni yuklab boʻlmadi. U notoʻgʻri formatda boʻlishi mumkin."
+
+msgid "Are you sure you want to remove the current photo from your key?"
+msgstr "Joriy suratni kalitingizdan olib tashlashga ishonchingiz komilmi?"
+
+msgid "Couldn’t delete photo"
+msgstr "Suratni oʻchirib boʻlmadi"
+
+msgid "Reason for revoking the key"
+msgstr "Kalitni bekor qilish sababi"
+
+msgid "I understand that this secret key will be permanently deleted."
+msgstr "Ushbu maxfiy kalit butunlay oʻchirib tashlanishini tushunaman."
+
+msgid "_Signer:"
+msgstr "_ Imzolovchi:"
+
+#, c-format
+msgid "Search was not specific enough. Server “%s” found too many keys."
+msgstr "Qidiruv yetarlicha aniq emas edi. “%s” serveri juda koʻp kalit topdi."
+
+#, c-format
+msgid "Couldn’t communicate with server “%s”: %s"
+msgstr "“%s” serveri bilan bogʻlanib boʻlmadi: %s"
+
+msgid "Can’t import key"
+msgstr "Kalitni import qilib boʻlmadi"
+
+#, c-format
+msgid "Remote keys containing “%s”"
+msgstr "“%s”ni oʻz ichiga olgan masofaviy kalitlar"
+
+msgid "_Search for keys containing: "
+msgstr "_oʻz ichiga olgan kalitlarni qidirish: "
+
+#, c-format
+msgid "Connecting to: %s"
+msgstr "Quyidagiga ulanmoqda: %s"
+
+#, c-format
+msgid "Resolving server address: %s"
+msgstr "Server manzili hal qilinmoqda: %s"
+
+#, c-format
+msgid "I no longer trust that “%s” owns this key"
+msgstr "“%s” bu kalit egasi ekanligiga endi ishonmayman"
+
+msgid "Add a photo to this key"
+msgstr "Ushbu kalitga surat qoʻshish"
+
+msgid "Remove this photo from this key"
+msgstr "Ushbu suratni ushbu kalitdan olib tashlash"
+
+msgid "Make this photo the primary photo"
+msgstr "Bu suratni asosiy suratga aylantirish"
+
+msgid "Go to previous photo"
+msgstr "Oldingi suratga oʻtish"
+
+msgid "Go to next photo"
+msgstr "Keyingi suratga oʻtish"
+
+msgid "Your trust of this key"
+msgstr "Ushbu kalitga ishonchingiz"
+
+msgid "Override owner trust"
+msgstr "Egasining ishonchini rad etish"
+
+msgctxt "Validity"
+msgid "Marginally"
+msgstr "Kam"
+
+msgctxt "Validity"
+msgid "Fully"
+msgstr "Toʻliq"
+
+msgctxt "Validity"
+msgid "Ultimately"
+msgstr "Maksimal"
+
+#, c-format
+msgid "Are you sure you want to permanently delete subkey %s?"
+msgstr "%s kichik kalitini butunlay oʻchirishga ishonchingiz komilmi?"
+
+msgid "Revoke subkey"
+msgstr "Kichik kalitni bekor qilish"
+
+msgid "Delete subkey"
+msgstr "Kichik kalitni oʻchirish"
+
+#, c-format
+msgid "Are you sure you want to permanently delete the “%s” user ID?"
+msgstr ""
+"“%s” foydalanuvchi identifikatorini butunlay oʻchirishga ishonchingiz "
+"komilmi?"
+
+#, c-format
+msgid "Are you sure you want to permanently delete %d certificate?"
+msgid_plural "Are you sure you want to permanently delete %d certificates?"
+msgstr[0] "%d sertifikat butunlay oʻchirishga ishonchingiz komilmi?"
+msgstr[1] "%d sertifikat butunlay oʻchirishga ishonchingiz komilmi?"
+
+msgid "Failed to export certificate"
+msgstr "Sertifikat eksport qilinmadi"
+
+msgid "Create"
+msgstr "Yaratish"
+
+msgid "Key _Type:"
+msgstr "Kalit _turi:"
+
+msgid "Key _Strength (bits):"
+msgstr "_Kalit kuchi (bit):"
+
+msgid "Delete this certificate or key"
+msgstr "Ushbu sertifikat yoki kalitni oʻchirish"
+
+msgid "Export the certificate"
+msgstr "Sertifikatni eksport qilish"
+
+msgid "Create a certificate request file for this key"
+msgstr "Ushbu kalit uchun sertifikat soʻrov faylini yaratish"
+
+msgid "Contributions:"
+msgstr "Hissalar:"
+
+msgid "translator-credits"
+msgstr "Umidjon Almasov <umidjon@almasov.uz>, 2022"
+
+msgid "Seahorse Project Homepage"
+msgstr "Seahorse loyihasining bosh sahifasi"
+
+msgid "Data to be imported"
+msgstr "Import qilinadigan maʼlumotlar"
+
+msgid "Couldn’t unlock keyring"
+msgstr "Kalit halqasi qulfini ochib boʻlmadi"
+
+msgid "Back"
+msgstr "Orqaga"
+
+#, c-format
+msgid "Are you sure you want to delete the secure shell key “%s”?"
+msgstr "“%s” secure shell kalitini oʻchirishga ishonchingiz komilmi?"
+
+#, c-format
+msgid "Are you sure you want to delete %u secure shell key?"
+msgid_plural "Are you sure you want to delete %u secure shell keys?"
+msgstr[0] "%u secure shell kalitini oʻchirishga ishonchingiz komilmi?"
+msgstr[1] "%u secure shell kalitlarini oʻchirishga ishonchingiz komilmi?"
+
+msgid "Error deleting the SSH key."
+msgstr "SSH kalitini oʻchirishda xatolik yuz berdi."
+
+msgid "(Unreadable Secure Shell Key)"
+msgstr "(oʻqib boʻlmaydigan Secure Shell kaliti)"
+
+msgid "ED25519"
+msgstr "ED25519"
+
+msgid "_Just Create Key"
+msgstr "_Shunchaki kalit yaratish"
+
+msgid "_Create and Set Up"
+msgstr "_Yaratish va sozlash"
+
+msgid "Key Length"
+msgstr "Kalit uzunligi"
+
+msgid "Allows accessing this computer remotely"
+msgstr "Bu kompyuterga masofadan kirish imkonini beradi"
+
+msgid "Set Up Computer for SSH Connection"
+msgstr "SSH ulanishi uchun kompyuterni sozlash"
+
+msgid "eg: fileserver.example.com:port"
+msgstr "masalan: fileserver.example.com:port"
+
+msgid "Couldn’t configure Secure Shell keys on remote computer."
+msgstr "Masofaviy kompyuterda Secure Shell kalitlarini sozlab boʻlmadi."

@@ -1,0 +1,510 @@
+{
+"0": [
+"Möhüm",
+"Muhim"
+],
+"1": [
+"Duýduryşlar",
+"Ogohlantırışla"
+],
+"2": [
+"Ýyldyzly",
+"Yulduzçalı"
+],
+"3": [
+"Ählisi",
+"Hämmäsi"
+],
+"4": [
+"Programmalar",
+"Ilavala"
+],
+"5": [
+"Ulgam",
+"Tizim"
+],
+"6": [
+"Howpsuzlyk",
+"Xavfsizlik"
+],
+"7": [
+"Enjamlar",
+"Qurılmala"
+],
+"8": [
+"Täzelenmeler",
+"Yangılanışla"
+],
+"9": [
+"Ulanyş",
+"Işlätiliş"
+],
+"10": [
+"_Täze penjire",
+"_Yangı ayna"
+],
+"11": [
+"_Klawiatura gysga ýollary",
+"_Tez tugmala"
+],
+"12": [
+"_Kömek",
+"_Yardam"
+],
+"13": [
+"Žurnallar _hakynda",
+"Jurnalla _haqıda"
+],
+"14": [
+"Esasy menýu",
+"Asosiy menyu"
+],
+"15": [
+"Žurnallary faýla eksport et",
+"Jurnallanı faylgä eksport qılış"
+],
+"16": [
+"Žurnallaryny görmek üçin ýüklenişi saýlaň",
+"Jurnalların köriş üçün yüklänişni saylang"
+],
+"17": [
+"Häzirki toparyň ähli žurnallarynda gözle",
+"Joriy turkumnıng bütün jurnallarıda qıdırış"
+],
+"18": [
+"Iberiji",
+"Yuboruvçı"
+],
+"19": [
+"Wagt",
+"Vaqt"
+],
+"20": [
+"Habar",
+"Xabar"
+],
+"21": [
+"Audit sessiýasy",
+"Audit sessiyası"
+],
+"22": [
+"Ýadro enjamy",
+"Yadro qurılması"
+],
+"23": [
+"Ileri tutulyşy",
+"Ustuvorlıq"
+],
+"24": [
+"Temasy",
+"Mavzusı"
+],
+"25": [
+"Kesgitleýji",
+"Belgiläguvçı"
+],
+"26": [
+"Goldaw",
+"Qollav"
+],
+"27": [
+"Resminamalar",
+"Hujjatla"
+],
+"28": [
+"Žurnallarda gözle",
+"Jurnallarda qıdırış"
+],
+"29": [
+"Žurnal meýdançasyny we wagt aralygy süzgüç opsiýalaryny saýlaň",
+"Jurnal maydanını va vaqt oralığı süzgiç variantların saylang"
+],
+"30": [
+"Žurnallary süzmek üçin žurnal meýdançasyny saýlaň",
+"Jurnallanı süziş üçün jurnal maydanını saylang"
+],
+"31": [
+"Ähli elýeterli meýdançalar",
+"Bütün mavjud maydanla"
+],
+"32": [
+"Parametrler",
+"Parametrla"
+],
+"33": [
+"Näme",
+"Nemä"
+],
+"34": [
+"Žurnal meýdançasyny saýla…",
+"Jurnal maydanını saylaş…"
+],
+"35": [
+"Haçan",
+"Qaçan"
+],
+"36": [
+"Žurnallary görkez…",
+"Jurnallanı körsätiş…"
+],
+"37": [
+"Görkeziljek žurnal ýazgylarynyň wagt aralygyny saýlaň",
+"Körsätiladigän jurnal yazuvlarınıng vaqt oralığını saylang"
+],
+"38": [
+"Häzirki ýükleniş",
+"Joriy yükläniş"
+],
+"39": [
+"Gözleg görnüşi",
+"Qıdırış turi"
+],
+"40": [
+"Bölek setir",
+"Qism satr"
+],
+"41": [
+"Setiriň islendik ýerinde gabat gelýär",
+"Satrnıng istälgän jayıda mos keladir"
+],
+"42": [
+"Takyk",
+"Aniq"
+],
+"43": [
+"Diňe doly setir gabat gelýär",
+"Tek toliq satr mos keladir"
+],
+"44": [
+"Yza",
+"Arqağa"
+],
+"45": [
+"Žurnallary şu wagtdan görkez…",
+"Jurnallanı şu vaqtdan körsätiş…"
+],
+"46": [
+"Başlangyç senäni saýlaň",
+"Başlanğıç sananı saylang"
+],
+"47": [
+"Başlangyç senäni saýla…",
+"Başlanğıç sananı saylaş…"
+],
+"48": [
+"22 ýanwar 2016 ýa-da 22.01.2016",
+"22 yanvar 2016 yaki 22.01.2016"
+],
+"49": [
+"Başlangyç wagty saýlaň",
+"Başlanğıç vaqtnı saylang"
+],
+"50": [
+"Başlangyç wagty saýla…",
+"Başlanğıç vaqtnı saylaş…"
+],
+"51": [
+"Sag",
+"Saat"
+],
+"52": [
+"Min",
+"Daq"
+],
+"53": [
+"Sek",
+"Son"
+],
+"54": [
+"G.Ö./G.S.",
+"T.A./T.S."
+],
+"55": [
+"Çenli…",
+"Gäçä…"
+],
+"56": [
+"Gutaryş senesini saýlaň",
+"Tugaş sanasını saylang"
+],
+"57": [
+"Gutaryş senesini saýla…",
+"Tugaş sanasını saylaş…"
+],
+"58": [
+"Gutaryş wagtyny saýlaň",
+"Tugaş vaqtını saylang"
+],
+"59": [
+"Gutaryş wagtyny saýla…",
+"Tugaş vaqtını saylaş…"
+],
+"60": [
+"PID",
+"PID"
+],
+"61": [
+"UID",
+"UID"
+],
+"62": [
+"GID",
+"GID"
+],
+"63": [
+"Prosesiň ady",
+"Jarayan atı"
+],
+"64": [
+"Systemd bölümi",
+"Systemd birligi"
+],
+"65": [
+"Ýerine ýetiriji faýlyň ýoly",
+"Bajarıluvçı fayl yolı"
+],
+"66": [
+"Öňki ýükleniş",
+"Aldıngı yükläniş"
+],
+"67": [
+"Şu gün",
+"Bugün"
+],
+"68": [
+"Düýn",
+"Kecä"
+],
+"69": [
+"Soňky 3 gün",
+"Songgı 3 kün"
+],
+"70": [
+"Tutuş žurnal",
+"Butun jurnal"
+],
+"71": [
+"Ýörite aralyk belle…",
+"Xos oraliq belgiläş…"
+],
+"72": [
+"Kömek",
+"Yardam"
+],
+"73": [
+"Äsgerme",
+"Etibarsız qoldırış"
+],
+"74": [
+"Umumy",
+"Umumiy"
+],
+"75": [
+"Täze penjire aç",
+"Yangı ayna açış"
+],
+"76": [
+"Penjiräni ýap",
+"Aynanı yapış"
+],
+"77": [
+"Kömegi görkez",
+"Yardamnı görsätiş"
+],
+"78": [
+"Klawiatura gysga ýollary",
+"Tez tugmala"
+],
+"79": [
+"Programma",
+"Ilava"
+],
+"80": [
+"Tap",
+"Tapış"
+],
+"81": [
+"Žurnallary faýla eksport et",
+"Jurnallanı faylgä eksport qılış"
+],
+"82": [
+"Žurnallar",
+"Jurnalla"
+],
+"83": [
+"Ulgamyň jikme-jik waka žurnallaryny gör",
+"Tizimnıng batafsil hodisa jurnallarını köriş"
+],
+"84": [
+"Žurnallar systemd žurnalyndaky wakalary görkezýär we olary enjamlar, programmalar ýaly toparlara bölýär.",
+"Jurnalla systemd jurnalıdagı hodisalanı körsätädir va ulanı qurılmala, ilavala kibi turkumlarğa ajratadır."
+],
+"85": [
+"Žurnallar bilen gözleg sözüni ýazyp žurnallarda gözläp, her waka basyp, onuň jikme-jik maglumatyny görüp bilersiňiz.",
+"Jurnalla bilän qıdırış sözini yazıp jurnallarda qıdıra va har bir hodisanı basıp, uning batafsil maʼlumatını körä alasız."
+],
+"86": [
+"GNOME taslamasy",
+"GNOME loyihası"
+],
+"87": [
+"Žurnal görüji",
+"Jurnal körüvçi"
+],
+"88": [
+"žurnal;journal;sazlamak;ýalňyşlyk;",
+"jurnal;journal;sozlaş;xata;"
+],
+"89": [
+"Duýduryşy äsgerme",
+"Ogohlantırışnı etibarsız qoldırış"
+],
+"90": [
+"Žurnallary görmek üçin ýeterlik rugsadyňyzyň ýokdugy baradaky duýduryşy äsgermelimi. Äsgerilse, duýduryş indi görkezilmez.",
+"Jurnallanı köriş üçün ruxsatıngız yetärli emasligi haqıdagı ogohlantırışnı etibarsız qoldırışmı. Qoldırılsa, ogohlantırış endi körinmäydir."
+],
+"91": [
+"Waka görnüşi sanawynda setirleri nähili tertiplemeli",
+"Hodisa ruyxatıda satrlanı qanday tartiblaş"
+],
+"92": [
+"Saýlanan görnüş üçin setirleri artýan ýa-da kemelýän tertipde tertiple",
+"Saylanğan tur üçün satrlanı ösüvçi yaki kamayuvçı tartibdä tartiblaş"
+],
+"93": [
+"Kömegi açyp bolmady",
+"Yardamnı açıp bolmadı"
+],
+"94": [
+"Berlen kömek URI-sini açyp bolmady: %s",
+"Berilgän yardam URI sini açıp bolmadı: %s"
+],
+"95": [
+"_Ýap",
+"_Yapış"
+],
+"96": [
+"AIOS terjime topary",
+"AIOS tarjima jamaası"
+],
+"97": [
+"Wersiýa maglumatyny görkez we çyk",
+"Versiya maʼlumatını görsätip çıqış"
+],
+"98": [
+"Ýükleniş",
+"Yükläniş"
+],
+"99": [
+"Netije ýok",
+"Natija yoq"
+],
+"100": [
+"Başga",
+"Başqa"
+],
+"101": [
+"%s-dan",
+"%s dan"
+],
+"102": [
+"%s çenli",
+"%s gäçä"
+],
+"103": [
+"%e %B %Y",
+"%e %B %Y"
+],
+"104": [
+"G.Ö.",
+"T.A."
+],
+"105": [
+"G.S.",
+"T.S."
+],
+"106": [
+"%I:%M:%S %p",
+"%I:%M:%S %p"
+],
+"107": [
+"%T",
+"%T"
+],
+"108": [
+"%l:%M:%S %p",
+"%l:%M:%S %p"
+],
+"109": [
+"%l:%M %p",
+"%l:%M %p"
+],
+"110": [
+"%b %e %l:%M:%S %p",
+"%b %e %l:%M:%S %p"
+],
+"111": [
+"%b %e %l:%M %p",
+"%b %e %l:%M %p"
+],
+"112": [
+"%b %e %Y %l:%M:%S %p",
+"%b %e %Y %l:%M:%S %p"
+],
+"113": [
+"%b %e %Y %l:%M %p",
+"%b %e %Y %l:%M %p"
+],
+"114": [
+"%H:%M:%S",
+"%H:%M:%S"
+],
+"115": [
+"%H:%M",
+"%H:%M"
+],
+"116": [
+"%e %b %H:%M:%S",
+"%e %b %H:%M:%S"
+],
+"117": [
+"%e %b %H:%M",
+"%e %b %H:%M"
+],
+"118": [
+"%e %b %Y %H:%M:%S",
+"%e %b %Y %H:%M:%S"
+],
+"119": [
+"%e %b %Y %H:%M",
+"%e %b %Y %H:%M"
+],
+"120": [
+"%s – %s",
+"%s – %s"
+],
+"121": [
+"Eksport şowsuz boldy",
+"Eksport bajarılmadı"
+],
+"122": [
+"Žurnal habarlaryny faýla eksport edip bolmaýar",
+"Jurnal xabarlarını faylgä eksport qılıp bolmaydır"
+],
+"123": [
+"žurnal habarlary",
+"jurnal xabarları"
+],
+"124": [
+"Ulgam žurnallaryny okap bolmaýar",
+"Tizim jurnallarını oqıp bolmaydır"
+],
+"125": [
+"Ulanyjy žurnallaryny okap bolmaýar",
+"Faydalanuvçı jurnallarını oqıp bolmaydır"
+],
+"126": [
+"Žurnal ýok",
+"Jurnal yoq"
+]
+}

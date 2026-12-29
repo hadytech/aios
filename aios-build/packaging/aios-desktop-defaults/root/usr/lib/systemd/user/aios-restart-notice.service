@@ -1,0 +1,6 @@
+[Unit]
+Description=AIOS: ask for a restart to finish a security update
+
+[Service]
+Type=oneshot
+ExecStart=/usr/libexec/aios/restart-notice

@@ -1,0 +1,1226 @@
+# Turkmen translation for systemd, made for AIOS.
+# This file is distributed under the same license as the systemd package.
+# Draft: machine-assisted by Claude, needs review by native speakers.
+msgid ""
+msgstr ""
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-11-28 18:16+0900\n"
+"PO-Revision-Date: 2026-12-29 07:42+0000\n"
+"Last-Translator: AIOS translation team\n"
+"Language-Team: AIOS Türkmen dili\n"
+"Language: tk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: AIOS build_po.py\n"
+
+#: src/core/org.freedesktop.systemd1.policy.in:22
+msgid "Send passphrase back to system"
+msgstr "Gizlin sözlemi ulgama yzyna ibermek"
+
+#: src/core/org.freedesktop.systemd1.policy.in:23
+msgid ""
+"Authentication is required to send the entered passphrase back to the "
+"system."
+msgstr "Gizlin sözlemi ulgama yzyna ibermek üçin tanamak gerek."
+
+#: src/core/org.freedesktop.systemd1.policy.in:33
+msgid "Manage system services or other units"
+msgstr "Ulgam hyzmatlaryny ýa-da beýleki bölümleri dolandyrmak"
+
+#: src/core/org.freedesktop.systemd1.policy.in:34
+msgid "Authentication is required to manage system services or other units."
+msgstr ""
+"Ulgam hyzmatlaryny ýa-da beýleki bölümleri dolandyrmak üçin tanamak gerek."
+
+#: src/core/org.freedesktop.systemd1.policy.in:43
+msgid "Manage system service or unit files"
+msgstr "Ulgam hyzmat ýa-da bölüm faýllaryny dolandyrmak"
+
+#: src/core/org.freedesktop.systemd1.policy.in:44
+msgid "Authentication is required to manage system service or unit files."
+msgstr "Ulgam hyzmat ýa-da bölüm faýllaryny dolandyrmak üçin tanamak gerek."
+
+#: src/core/org.freedesktop.systemd1.policy.in:54
+msgid "Set or unset system and service manager environment variables"
+msgstr ""
+"Ulgam we hyzmat dolandyryjysynyň gurşaw üýtgeýänlerini bellemek ýa-da "
+"aýyrmak"
+
+#: src/core/org.freedesktop.systemd1.policy.in:55
+msgid ""
+"Authentication is required to set or unset system and service manager "
+"environment variables."
+msgstr ""
+"Ulgam we hyzmat dolandyryjysynyň gurşaw üýtgeýänlerini bellemek ýa-da "
+"aýyrmak üçin tanamak gerek."
+
+#: src/core/org.freedesktop.systemd1.policy.in:64
+msgid "Reload the systemd state"
+msgstr "Systemd ýagdaýyny täzeden ýüklemek"
+
+#: src/core/org.freedesktop.systemd1.policy.in:65
+msgid "Authentication is required to reload the systemd state."
+msgstr "Systemd ýagdaýyny täzeden ýüklemek üçin tanamak gerek."
+
+#: src/core/org.freedesktop.systemd1.policy.in:74
+msgid "Dump the systemd state without rate limits"
+msgstr "Systemd ýagdaýyny tizlik çäklendirmelersiz çykarmak"
+
+#: src/core/org.freedesktop.systemd1.policy.in:75
+msgid ""
+"Authentication is required to dump the systemd state without rate limits."
+msgstr ""
+"Systemd ýagdaýyny tizlik çäklendirmelersiz çykarmak üçin tanamak gerek."
+
+#: src/home/org.freedesktop.home1.policy:13
+msgid "Create a home area"
+msgstr "Öý meýdanyny döretmek"
+
+#: src/home/org.freedesktop.home1.policy:14
+msgid "Authentication is required to create a user's home area."
+msgstr "Öý meýdanyny döretmek üçin tanamak gerek."
+
+#: src/home/org.freedesktop.home1.policy:23
+msgid "Remove a home area"
+msgstr "Öý meýdanyny pozmak"
+
+#: src/home/org.freedesktop.home1.policy:24
+msgid "Authentication is required to remove a user's home area."
+msgstr "Öý meýdanyny pozmak üçin tanamak gerek."
+
+#: src/home/org.freedesktop.home1.policy:33
+msgid "Check credentials of a home area"
+msgstr "Öý meýdanynyň hasap maglumatlaryny barlamak"
+
+#: src/home/org.freedesktop.home1.policy:34
+msgid ""
+"Authentication is required to check credentials against a user's home area."
+msgstr "Öý meýdanynyň hasap maglumatlaryny barlamak üçin tanamak gerek."
+
+#: src/home/org.freedesktop.home1.policy:43
+msgid "Update a home area"
+msgstr "Öý meýdanyny täzelemek"
+
+#: src/home/org.freedesktop.home1.policy:44
+msgid "Authentication is required to update a user's home area."
+msgstr "Öý meýdanyny täzelemek üçin tanamak gerek."
+
+#: src/home/org.freedesktop.home1.policy:53
+msgid "Update your home area"
+msgstr "Öý meýdanyňyzy täzelemek"
+
+#: src/home/org.freedesktop.home1.policy:54
+msgid "Authentication is required to update your home area."
+msgstr "Öý meýdanyňyzy täzelemek üçin tanamak gerek."
+
+#: src/home/org.freedesktop.home1.policy:63
+msgid "Resize a home area"
+msgstr "Öý meýdanynyň ölçegini üýtgetmek"
+
+#: src/home/org.freedesktop.home1.policy:64
+msgid "Authentication is required to resize a user's home area."
+msgstr "Öý meýdanynyň ölçegini üýtgetmek üçin tanamak gerek."
+
+#: src/home/org.freedesktop.home1.policy:73
+msgid "Change password of a home area"
+msgstr "Öý meýdanynyň açar sözüni üýtgetmek"
+
+#: src/home/org.freedesktop.home1.policy:74
+msgid ""
+"Authentication is required to change the password of a user's home area."
+msgstr "Öý meýdanynyň açar sözüni üýtgetmek üçin tanamak gerek."
+
+#: src/home/org.freedesktop.home1.policy:83
+msgid "Activate a home area"
+msgstr "Öý meýdanyny işjeňleşdirmek"
+
+#: src/home/org.freedesktop.home1.policy:84
+msgid "Authentication is required to activate a user's home area."
+msgstr "Öý meýdanyny işjeňleşdirmek üçin tanamak gerek."
+
+#: src/home/pam_systemd_home.c:293
+#, c-format
+msgid ""
+"Home of user %s is currently absent, please plug in the necessary storage "
+"device or backing file system."
+msgstr ""
+"%s ulanyjysynyň öý meýdany häzir ýok, gerekli ammar enjamyny ýa-da faýl "
+"ulgamyny birikdiriň."
+
+#: src/home/pam_systemd_home.c:298
+#, c-format
+msgid "Too frequent login attempts for user %s, try again later."
+msgstr "%s ulanyjysy gaty ýygy girmäge synanyşýar, soňrak synanyşyň."
+
+#: src/home/pam_systemd_home.c:310
+msgid "Password: "
+msgstr "Açar söz: "
+
+#: src/home/pam_systemd_home.c:312
+#, c-format
+msgid "Password incorrect or not sufficient for authentication of user %s."
+msgstr "Açar söz nädogry ýa-da %s ulanyjysyny tanamak üçin ýeterlik däl."
+
+#: src/home/pam_systemd_home.c:313
+msgid "Sorry, try again: "
+msgstr "Bagyşlaň, täzeden synanyşyň: "
+
+#: src/home/pam_systemd_home.c:335
+msgid "Recovery key: "
+msgstr "Dikeltmek açary: "
+
+#: src/home/pam_systemd_home.c:337
+#, c-format
+msgid ""
+"Password/recovery key incorrect or not sufficient for authentication of user"
+" %s."
+msgstr ""
+"Açar söz/dikeltmek açary nädogry ýa-da %s ulanyjysyny tanamak üçin ýeterlik "
+"däl."
+
+#: src/home/pam_systemd_home.c:338
+msgid "Sorry, reenter recovery key: "
+msgstr "Bagyşlaň, dikeltmek açaryny täzeden giriziň: "
+
+#: src/home/pam_systemd_home.c:358
+#, c-format
+msgid "Security token of user %s not inserted."
+msgstr "%s ulanyjysynyň howpsuzlyk tokeni salynmadyk."
+
+#: src/home/pam_systemd_home.c:359 src/home/pam_systemd_home.c:362
+msgid "Try again with password: "
+msgstr "Açar söz bilen täzeden synanyşyň: "
+
+#: src/home/pam_systemd_home.c:361
+#, c-format
+msgid ""
+"Password incorrect or not sufficient, and configured security token of user "
+"%s not inserted."
+msgstr ""
+"Açar söz nädogry ýa-da ýeterlik däl, %s ulanyjysynyň sazlanan howpsuzlyk "
+"tokeni salynmadyk."
+
+#: src/home/pam_systemd_home.c:381
+msgid "Security token PIN: "
+msgstr "Howpsuzlyk tokeniniň PIN kody: "
+
+#: src/home/pam_systemd_home.c:398
+#, c-format
+msgid "Please authenticate physically on security token of user %s."
+msgstr "%s ulanyjysynyň howpsuzlyk tokeninde fiziki taýdan tanalyň."
+
+#: src/home/pam_systemd_home.c:409
+#, c-format
+msgid "Please confirm presence on security token of user %s."
+msgstr "%s ulanyjysynyň howpsuzlyk tokeninde bardygyňyzy tassyklaň."
+
+#: src/home/pam_systemd_home.c:420
+#, c-format
+msgid "Please verify user on security token of user %s."
+msgstr "%s ulanyjysynyň howpsuzlyk tokeninde ulanyjyny tassyklaň."
+
+#: src/home/pam_systemd_home.c:429
+msgid ""
+"Security token PIN is locked, please unlock it first. (Hint: Removal and re-"
+"insertion might suffice.)"
+msgstr ""
+"Howpsuzlyk tokeniniň PIN kody gulply, ilki ony açyň. (Maslahat: çykaryp "
+"täzeden salmak ýeterlik bolup biler.)"
+
+#: src/home/pam_systemd_home.c:437
+#, c-format
+msgid "Security token PIN incorrect for user %s."
+msgstr "%s ulanyjysy üçin howpsuzlyk tokeniniň PIN kody nädogry."
+
+#: src/home/pam_systemd_home.c:438 src/home/pam_systemd_home.c:457
+#: src/home/pam_systemd_home.c:476
+msgid "Sorry, retry security token PIN: "
+msgstr "Bagyşlaň, howpsuzlyk tokeniniň PIN koduny täzeden giriziň: "
+
+#: src/home/pam_systemd_home.c:456
+#, c-format
+msgid "Security token PIN of user %s incorrect (only a few tries left!)"
+msgstr ""
+"%s ulanyjysynyň howpsuzlyk tokeniniň PIN kody nädogry (az synanyşyk galdy!)"
+
+#: src/home/pam_systemd_home.c:475
+#, c-format
+msgid "Security token PIN of user %s incorrect (only one try left!)"
+msgstr ""
+"%s ulanyjysynyň howpsuzlyk tokeniniň PIN kody nädogry (diňe bir synanyşyk "
+"galdy!)"
+
+#: src/home/pam_systemd_home.c:643
+#, c-format
+msgid "Home of user %s is currently not active, please log in locally first."
+msgstr "%s ulanyjysynyň öý meýdany häzir işjeň däl, ilki ýerli ulgama giriň."
+
+#: src/home/pam_systemd_home.c:645
+#, c-format
+msgid "Home of user %s is currently locked, please unlock locally first."
+msgstr "%s ulanyjysynyň öý meýdany häzir gulply, ilki ýerli açyň."
+
+#: src/home/pam_systemd_home.c:677
+#, c-format
+msgid "Too many unsuccessful login attempts for user %s, refusing."
+msgstr "%s ulanyjysy üçin şowsuz giriş synanyşyklary gaty köp, ret edildi."
+
+#: src/home/pam_systemd_home.c:964
+msgid "User record is blocked, prohibiting access."
+msgstr "Ulanyjy ýazgysy petiklenen, giriş gadagan."
+
+#: src/home/pam_systemd_home.c:968
+msgid "User record is not valid yet, prohibiting access."
+msgstr "Ulanyjy ýazgysy heniz hereket etmeýär, giriş gadagan."
+
+#: src/home/pam_systemd_home.c:972
+msgid "User record is not valid anymore, prohibiting access."
+msgstr "Ulanyjy ýazgysy indi hereket etmeýär, giriş gadagan."
+
+#: src/home/pam_systemd_home.c:977 src/home/pam_systemd_home.c:1028
+msgid "User record not valid, prohibiting access."
+msgstr "Ulanyjy ýazgysy nädogry, giriş gadagan."
+
+#: src/home/pam_systemd_home.c:989
+#, c-format
+msgid "Too many logins, try again in %s."
+msgstr "Girişler gaty köp, %s soňra synanyşyň."
+
+#: src/home/pam_systemd_home.c:1000
+msgid "Password change required."
+msgstr "Açar sözi üýtgetmek gerek."
+
+#: src/home/pam_systemd_home.c:1004
+msgid "Password expired, change required."
+msgstr "Açar sözüň möhleti gutardy, üýtgetmek gerek."
+
+#: src/home/pam_systemd_home.c:1010
+msgid "Password is expired, but can't change, refusing login."
+msgstr "Açar sözüň möhleti gutardy, ýöne üýtgedip bolmaýar, giriş ret edildi."
+
+#: src/home/pam_systemd_home.c:1014
+msgid "Password will expire soon, please change."
+msgstr "Açar sözüň möhleti ýakyn wagtda gutarýar, üýtgediň."
+
+#: src/hostname/org.freedesktop.hostname1.policy:20
+msgid "Set hostname"
+msgstr "Host adyny bellemek"
+
+#: src/hostname/org.freedesktop.hostname1.policy:21
+msgid "Authentication is required to set the local hostname."
+msgstr "Host adyny bellemek üçin tanamak gerek."
+
+#: src/hostname/org.freedesktop.hostname1.policy:30
+msgid "Set static hostname"
+msgstr "Statik host adyny bellemek"
+
+#: src/hostname/org.freedesktop.hostname1.policy:31
+msgid ""
+"Authentication is required to set the statically configured local hostname, "
+"as well as the pretty hostname."
+msgstr "Statik host adyny bellemek üçin tanamak gerek."
+
+#: src/hostname/org.freedesktop.hostname1.policy:41
+msgid "Set machine information"
+msgstr "Kompýuter maglumatlaryny bellemek"
+
+#: src/hostname/org.freedesktop.hostname1.policy:42
+msgid "Authentication is required to set local machine information."
+msgstr "Kompýuter maglumatlaryny bellemek üçin tanamak gerek."
+
+#: src/hostname/org.freedesktop.hostname1.policy:51
+msgid "Get product UUID"
+msgstr "Önümiň UUID-sini almak"
+
+#: src/hostname/org.freedesktop.hostname1.policy:52
+msgid "Authentication is required to get product UUID."
+msgstr "Önümiň UUID-sini almak üçin tanamak gerek."
+
+#: src/hostname/org.freedesktop.hostname1.policy:61
+msgid "Get hardware serial number"
+msgstr "Enjamyň tertip belgisini almak"
+
+#: src/hostname/org.freedesktop.hostname1.policy:62
+msgid "Authentication is required to get hardware serial number."
+msgstr "Enjamyň tertip belgisini almak üçin tanamak gerek."
+
+#: src/hostname/org.freedesktop.hostname1.policy:71
+msgid "Get system description"
+msgstr "Ulgamyň beýanyny almak"
+
+#: src/hostname/org.freedesktop.hostname1.policy:72
+msgid "Authentication is required to get system description."
+msgstr "Ulgamyň beýanyny almak üçin tanamak gerek."
+
+#: src/import/org.freedesktop.import1.policy:22
+msgid "Import a disk image"
+msgstr "Disk şekilini import etmek"
+
+#: src/import/org.freedesktop.import1.policy:23
+msgid "Authentication is required to import an image."
+msgstr "Disk şekilini import etmek üçin tanamak gerek."
+
+#: src/import/org.freedesktop.import1.policy:32
+msgid "Export a disk image"
+msgstr "Disk şekilini eksport etmek"
+
+#: src/import/org.freedesktop.import1.policy:33
+msgid "Authentication is required to export disk image."
+msgstr "Disk şekilini eksport etmek üçin tanamak gerek."
+
+#: src/import/org.freedesktop.import1.policy:42
+msgid "Download a disk image"
+msgstr "Disk şekilini ýüklemek"
+
+#: src/import/org.freedesktop.import1.policy:43
+msgid "Authentication is required to download a disk image."
+msgstr "Disk şekilini ýüklemek üçin tanamak gerek."
+
+#: src/import/org.freedesktop.import1.policy:52
+msgid "Cancel transfer of a disk image"
+msgstr "Disk şekiliniň geçirilişini ýatyrmak"
+
+#: src/import/org.freedesktop.import1.policy:53
+msgid ""
+"Authentication is required to cancel the ongoing transfer of a disk image."
+msgstr "Disk şekiliniň geçirilişini ýatyrmak üçin tanamak gerek."
+
+#: src/locale/org.freedesktop.locale1.policy:22
+msgid "Set system locale"
+msgstr "Ulgamyň dilini bellemek"
+
+#: src/locale/org.freedesktop.locale1.policy:23
+msgid "Authentication is required to set the system locale."
+msgstr "Ulgamyň dilini bellemek üçin tanamak gerek."
+
+#: src/locale/org.freedesktop.locale1.policy:33
+msgid "Set system keyboard settings"
+msgstr "Ulgamyň klawiatura sazlamalaryny bellemek"
+
+#: src/locale/org.freedesktop.locale1.policy:34
+msgid "Authentication is required to set the system keyboard settings."
+msgstr "Ulgamyň klawiatura sazlamalaryny bellemek üçin tanamak gerek."
+
+#: src/login/org.freedesktop.login1.policy:22
+msgid "Allow applications to inhibit system shutdown"
+msgstr "Programmalara ulgamyň öçmegini saklamaga rugsat bermek"
+
+#: src/login/org.freedesktop.login1.policy:23
+msgid ""
+"Authentication is required for an application to inhibit system shutdown."
+msgstr ""
+"Programmalara ulgamyň öçmegini saklamaga rugsat bermek üçin tanamak gerek."
+
+#: src/login/org.freedesktop.login1.policy:33
+msgid "Allow applications to delay system shutdown"
+msgstr "Programmalara ulgamyň öçmegini gijikdirmäge rugsat bermek"
+
+#: src/login/org.freedesktop.login1.policy:34
+msgid ""
+"Authentication is required for an application to delay system shutdown."
+msgstr ""
+"Programmalara ulgamyň öçmegini gijikdirmäge rugsat bermek üçin tanamak "
+"gerek."
+
+#: src/login/org.freedesktop.login1.policy:44
+msgid "Allow applications to inhibit system sleep"
+msgstr "Programmalara ulgamyň uky tertibini saklamaga rugsat bermek"
+
+#: src/login/org.freedesktop.login1.policy:45
+msgid "Authentication is required for an application to inhibit system sleep."
+msgstr ""
+"Programmalara ulgamyň uky tertibini saklamaga rugsat bermek üçin tanamak "
+"gerek."
+
+#: src/login/org.freedesktop.login1.policy:55
+msgid "Allow applications to delay system sleep"
+msgstr "Programmalara ulgamyň uky tertibini gijikdirmäge rugsat bermek"
+
+#: src/login/org.freedesktop.login1.policy:56
+msgid "Authentication is required for an application to delay system sleep."
+msgstr ""
+"Programmalara ulgamyň uky tertibini gijikdirmäge rugsat bermek üçin tanamak "
+"gerek."
+
+#: src/login/org.freedesktop.login1.policy:65
+msgid "Allow applications to inhibit automatic system suspend"
+msgstr "Programmalara awtomatik uky tertibini saklamaga rugsat bermek"
+
+#: src/login/org.freedesktop.login1.policy:66
+msgid ""
+"Authentication is required for an application to inhibit automatic system "
+"suspend."
+msgstr ""
+"Programmalara awtomatik uky tertibini saklamaga rugsat bermek üçin tanamak "
+"gerek."
+
+#: src/login/org.freedesktop.login1.policy:75
+msgid "Allow applications to inhibit system handling of the power key"
+msgstr ""
+"Programmalara güýç düwmesiniň ulgam tarapyndan dolandyrylmagyny saklamaga "
+"rugsat bermek"
+
+#: src/login/org.freedesktop.login1.policy:76
+msgid ""
+"Authentication is required for an application to inhibit system handling of "
+"the power key."
+msgstr ""
+"Programmalara güýç düwmesiniň ulgam tarapyndan dolandyrylmagyny saklamaga "
+"rugsat bermek üçin tanamak gerek."
+
+#: src/login/org.freedesktop.login1.policy:86
+msgid "Allow applications to inhibit system handling of the suspend key"
+msgstr ""
+"Programmalara uky düwmesiniň ulgam tarapyndan dolandyrylmagyny saklamaga "
+"rugsat bermek"
+
+#: src/login/org.freedesktop.login1.policy:87
+msgid ""
+"Authentication is required for an application to inhibit system handling of "
+"the suspend key."
+msgstr ""
+"Programmalara uky düwmesiniň ulgam tarapyndan dolandyrylmagyny saklamaga "
+"rugsat bermek üçin tanamak gerek."
+
+#: src/login/org.freedesktop.login1.policy:97
+msgid "Allow applications to inhibit system handling of the hibernate key"
+msgstr ""
+"Programmalara gibernasiýa düwmesiniň ulgam tarapyndan dolandyrylmagyny "
+"saklamaga rugsat bermek"
+
+#: src/login/org.freedesktop.login1.policy:98
+msgid ""
+"Authentication is required for an application to inhibit system handling of "
+"the hibernate key."
+msgstr ""
+"Programmalara gibernasiýa düwmesiniň ulgam tarapyndan dolandyrylmagyny "
+"saklamaga rugsat bermek üçin tanamak gerek."
+
+#: src/login/org.freedesktop.login1.policy:107
+msgid "Allow applications to inhibit system handling of the lid switch"
+msgstr ""
+"Programmalara gapagyň ýapylmagynyň ulgam tarapyndan dolandyrylmagyny "
+"saklamaga rugsat bermek"
+
+#: src/login/org.freedesktop.login1.policy:108
+msgid ""
+"Authentication is required for an application to inhibit system handling of "
+"the lid switch."
+msgstr ""
+"Programmalara gapagyň ýapylmagynyň ulgam tarapyndan dolandyrylmagyny "
+"saklamaga rugsat bermek üçin tanamak gerek."
+
+#: src/login/org.freedesktop.login1.policy:117
+msgid "Allow applications to inhibit system handling of the reboot key"
+msgstr ""
+"Programmalara täzeden başlatmak düwmesiniň ulgam tarapyndan dolandyrylmagyny"
+" saklamaga rugsat bermek"
+
+#: src/login/org.freedesktop.login1.policy:118
+msgid ""
+"Authentication is required for an application to inhibit system handling of "
+"the reboot key."
+msgstr ""
+"Programmalara täzeden başlatmak düwmesiniň ulgam tarapyndan dolandyrylmagyny"
+" saklamaga rugsat bermek üçin tanamak gerek."
+
+#: src/login/org.freedesktop.login1.policy:128
+msgid "Allow non-logged-in user to run programs"
+msgstr "Ulgama girmedik ulanyja programmalary işletmäge rugsat bermek"
+
+#: src/login/org.freedesktop.login1.policy:129
+msgid "Explicit request is required to run programs as a non-logged-in user."
+msgstr ""
+"Programmalary ulgama girmedik ulanyjy hökmünde işletmek üçin anyk sorag "
+"gerek."
+
+#: src/login/org.freedesktop.login1.policy:138
+msgid "Allow non-logged-in users to run programs"
+msgstr "Ulgama girmedik ulanyjylara programmalary işletmäge rugsat bermek"
+
+#: src/login/org.freedesktop.login1.policy:139
+msgid "Authentication is required to run programs as a non-logged-in user."
+msgstr ""
+"Ulgama girmedik ulanyjylara programmalary işletmäge rugsat bermek üçin "
+"tanamak gerek."
+
+#: src/login/org.freedesktop.login1.policy:148
+msgid "Allow attaching devices to seats"
+msgstr "Enjamlary oturgyçlara birikdirmäge rugsat bermek"
+
+#: src/login/org.freedesktop.login1.policy:149
+msgid "Authentication is required to attach a device to a seat."
+msgstr "Enjamlary oturgyçlara birikdirmäge rugsat bermek üçin tanamak gerek."
+
+#: src/login/org.freedesktop.login1.policy:159
+msgid "Flush device to seat attachments"
+msgstr "Enjamlaryň oturgyçlara birikmesini täzeden düzmek"
+
+#: src/login/org.freedesktop.login1.policy:160
+msgid "Authentication is required to reset how devices are attached to seats."
+msgstr "Enjamlaryň oturgyçlara birikmesini täzeden düzmek üçin tanamak gerek."
+
+#: src/login/org.freedesktop.login1.policy:169
+msgid "Power off the system"
+msgstr "Ulgamy öçürmek"
+
+#: src/login/org.freedesktop.login1.policy:170
+msgid "Authentication is required to power off the system."
+msgstr "Ulgamy öçürmek üçin tanamak gerek."
+
+#: src/login/org.freedesktop.login1.policy:180
+msgid "Power off the system while other users are logged in"
+msgstr "Beýleki ulanyjylar ulgamda wagty ulgamy öçürmek"
+
+#: src/login/org.freedesktop.login1.policy:181
+msgid ""
+"Authentication is required to power off the system while other users are "
+"logged in."
+msgstr "Beýleki ulanyjylar ulgamda wagty ulgamy öçürmek üçin tanamak gerek."
+
+#: src/login/org.freedesktop.login1.policy:191
+msgid "Power off the system while an application is inhibiting this"
+msgstr "Programma saklaýan wagty ulgamy öçürmek"
+
+#: src/login/org.freedesktop.login1.policy:192
+msgid ""
+"Authentication is required to power off the system while an application is "
+"inhibiting this."
+msgstr "Programma saklaýan wagty ulgamy öçürmek üçin tanamak gerek."
+
+#: src/login/org.freedesktop.login1.policy:202
+msgid "Reboot the system"
+msgstr "Ulgamy täzeden başlatmak"
+
+#: src/login/org.freedesktop.login1.policy:203
+msgid "Authentication is required to reboot the system."
+msgstr "Ulgamy täzeden başlatmak üçin tanamak gerek."
+
+#: src/login/org.freedesktop.login1.policy:213
+msgid "Reboot the system while other users are logged in"
+msgstr "Beýleki ulanyjylar ulgamda wagty ulgamy täzeden başlatmak"
+
+#: src/login/org.freedesktop.login1.policy:214
+msgid ""
+"Authentication is required to reboot the system while other users are logged"
+" in."
+msgstr ""
+"Beýleki ulanyjylar ulgamda wagty ulgamy täzeden başlatmak üçin tanamak "
+"gerek."
+
+#: src/login/org.freedesktop.login1.policy:224
+msgid "Reboot the system while an application is inhibiting this"
+msgstr "Programma saklaýan wagty ulgamy täzeden başlatmak"
+
+#: src/login/org.freedesktop.login1.policy:225
+msgid ""
+"Authentication is required to reboot the system while an application is "
+"inhibiting this."
+msgstr "Programma saklaýan wagty ulgamy täzeden başlatmak üçin tanamak gerek."
+
+#: src/login/org.freedesktop.login1.policy:235
+msgid "Halt the system"
+msgstr "Ulgamy saklamak"
+
+#: src/login/org.freedesktop.login1.policy:236
+msgid "Authentication is required to halt the system."
+msgstr "Ulgamy saklamak üçin tanamak gerek."
+
+#: src/login/org.freedesktop.login1.policy:246
+msgid "Halt the system while other users are logged in"
+msgstr "Beýleki ulanyjylar ulgamda wagty ulgamy saklamak"
+
+#: src/login/org.freedesktop.login1.policy:247
+msgid ""
+"Authentication is required to halt the system while other users are logged "
+"in."
+msgstr "Beýleki ulanyjylar ulgamda wagty ulgamy saklamak üçin tanamak gerek."
+
+#: src/login/org.freedesktop.login1.policy:257
+msgid "Halt the system while an application is inhibiting this"
+msgstr "Programma saklaýan wagty ulgamy saklamak"
+
+#: src/login/org.freedesktop.login1.policy:258
+msgid ""
+"Authentication is required to halt the system while an application is "
+"inhibiting this."
+msgstr "Programma saklaýan wagty ulgamy saklamak üçin tanamak gerek."
+
+#: src/login/org.freedesktop.login1.policy:268
+msgid "Suspend the system"
+msgstr "Ulgamy uky tertibine geçirmek"
+
+#: src/login/org.freedesktop.login1.policy:269
+msgid "Authentication is required to suspend the system."
+msgstr "Ulgamy uky tertibine geçirmek üçin tanamak gerek."
+
+#: src/login/org.freedesktop.login1.policy:278
+msgid "Suspend the system while other users are logged in"
+msgstr "Beýleki ulanyjylar ulgamda wagty ulgamy uky tertibine geçirmek"
+
+#: src/login/org.freedesktop.login1.policy:279
+msgid ""
+"Authentication is required to suspend the system while other users are "
+"logged in."
+msgstr ""
+"Beýleki ulanyjylar ulgamda wagty ulgamy uky tertibine geçirmek üçin tanamak "
+"gerek."
+
+#: src/login/org.freedesktop.login1.policy:289
+msgid "Suspend the system while an application is inhibiting this"
+msgstr "Programma saklaýan wagty ulgamy uky tertibine geçirmek"
+
+#: src/login/org.freedesktop.login1.policy:290
+msgid ""
+"Authentication is required to suspend the system while an application is "
+"inhibiting this."
+msgstr ""
+"Programma saklaýan wagty ulgamy uky tertibine geçirmek üçin tanamak gerek."
+
+#: src/login/org.freedesktop.login1.policy:300
+msgid "Hibernate the system"
+msgstr "Ulgamy gibernasiýa geçirmek"
+
+#: src/login/org.freedesktop.login1.policy:301
+msgid "Authentication is required to hibernate the system."
+msgstr "Ulgamy gibernasiýa geçirmek üçin tanamak gerek."
+
+#: src/login/org.freedesktop.login1.policy:310
+msgid "Hibernate the system while other users are logged in"
+msgstr "Beýleki ulanyjylar ulgamda wagty ulgamy gibernasiýa geçirmek"
+
+#: src/login/org.freedesktop.login1.policy:311
+msgid ""
+"Authentication is required to hibernate the system while other users are "
+"logged in."
+msgstr ""
+"Beýleki ulanyjylar ulgamda wagty ulgamy gibernasiýa geçirmek üçin tanamak "
+"gerek."
+
+#: src/login/org.freedesktop.login1.policy:321
+msgid "Hibernate the system while an application is inhibiting this"
+msgstr "Programma saklaýan wagty ulgamy gibernasiýa geçirmek"
+
+#: src/login/org.freedesktop.login1.policy:322
+msgid ""
+"Authentication is required to hibernate the system while an application is "
+"inhibiting this."
+msgstr ""
+"Programma saklaýan wagty ulgamy gibernasiýa geçirmek üçin tanamak gerek."
+
+#: src/login/org.freedesktop.login1.policy:332
+msgid "Manage active sessions, users and seats"
+msgstr "Işjeň sessiýalary, ulanyjylary we oturgyçlary dolandyrmak"
+
+#: src/login/org.freedesktop.login1.policy:333
+msgid "Authentication is required to manage active sessions, users and seats."
+msgstr ""
+"Işjeň sessiýalary, ulanyjylary we oturgyçlary dolandyrmak üçin tanamak "
+"gerek."
+
+#: src/login/org.freedesktop.login1.policy:342
+msgid "Lock or unlock active sessions"
+msgstr "Işjeň sessiýalary gulplamak ýa-da açmak"
+
+#: src/login/org.freedesktop.login1.policy:343
+msgid "Authentication is required to lock or unlock active sessions."
+msgstr "Işjeň sessiýalary gulplamak ýa-da açmak üçin tanamak gerek."
+
+#: src/login/org.freedesktop.login1.policy:352
+msgid "Set the reboot \"reason\" in the kernel"
+msgstr "Ýadroda täzeden başlatmagyň \"sebäbini\" bellemek"
+
+#: src/login/org.freedesktop.login1.policy:353
+msgid "Authentication is required to set the reboot \"reason\" in the kernel."
+msgstr "Ýadroda täzeden başlatmagyň \"sebäbini\" bellemek üçin tanamak gerek."
+
+#: src/login/org.freedesktop.login1.policy:363
+msgid "Indicate to the firmware to boot to setup interface"
+msgstr "Mikroprogramma sazlama interfeýsine ýüklenmegi görkezmek"
+
+#: src/login/org.freedesktop.login1.policy:364
+msgid ""
+"Authentication is required to indicate to the firmware to boot to setup "
+"interface."
+msgstr ""
+"Mikroprogramma sazlama interfeýsine ýüklenmegi görkezmek üçin tanamak gerek."
+
+#: src/login/org.freedesktop.login1.policy:374
+msgid "Indicate to the boot loader to boot to the boot loader menu"
+msgstr "Ýükleýjä ýükleýji menýusyna ýüklenmegi görkezmek"
+
+#: src/login/org.freedesktop.login1.policy:375
+msgid ""
+"Authentication is required to indicate to the boot loader to boot to the "
+"boot loader menu."
+msgstr "Ýükleýjä ýükleýji menýusyna ýüklenmegi görkezmek üçin tanamak gerek."
+
+#: src/login/org.freedesktop.login1.policy:385
+msgid "Indicate to the boot loader to boot a specific entry"
+msgstr "Ýükleýjä belli bir ýazgyny ýüklemegi görkezmek"
+
+#: src/login/org.freedesktop.login1.policy:386
+msgid ""
+"Authentication is required to indicate to the boot loader to boot into a "
+"specific boot loader entry."
+msgstr "Ýükleýjä belli bir ýazgyny ýüklemegi görkezmek üçin tanamak gerek."
+
+#: src/login/org.freedesktop.login1.policy:396
+msgid "Set a wall message"
+msgstr "Umumy habary (wall) bellemek"
+
+#: src/login/org.freedesktop.login1.policy:397
+msgid "Authentication is required to set a wall message."
+msgstr "Umumy habary (wall) bellemek üçin tanamak gerek."
+
+#: src/login/org.freedesktop.login1.policy:406
+msgid "Change Session"
+msgstr "Sessiýany çalyşmak"
+
+#: src/login/org.freedesktop.login1.policy:407
+msgid "Authentication is required to change the virtual terminal."
+msgstr "Sessiýany çalyşmak üçin tanamak gerek."
+
+#: src/machine/org.freedesktop.machine1.policy:22
+msgid "Log into a local container"
+msgstr "Ýerli konteýnere girmek"
+
+#: src/machine/org.freedesktop.machine1.policy:23
+msgid "Authentication is required to log into a local container."
+msgstr "Ýerli konteýnere girmek üçin tanamak gerek."
+
+#: src/machine/org.freedesktop.machine1.policy:32
+msgid "Log into the local host"
+msgstr "Ýerli hosta girmek"
+
+#: src/machine/org.freedesktop.machine1.policy:33
+msgid "Authentication is required to log into the local host."
+msgstr "Ýerli hosta girmek üçin tanamak gerek."
+
+#: src/machine/org.freedesktop.machine1.policy:42
+msgid "Acquire a shell in a local container"
+msgstr "Ýerli konteýnerde shell almak"
+
+#: src/machine/org.freedesktop.machine1.policy:43
+msgid "Authentication is required to acquire a shell in a local container."
+msgstr "Ýerli konteýnerde shell almak üçin tanamak gerek."
+
+#: src/machine/org.freedesktop.machine1.policy:53
+msgid "Acquire a shell on the local host"
+msgstr "Ýerli hostda shell almak"
+
+#: src/machine/org.freedesktop.machine1.policy:54
+msgid "Authentication is required to acquire a shell on the local host."
+msgstr "Ýerli hostda shell almak üçin tanamak gerek."
+
+#: src/machine/org.freedesktop.machine1.policy:64
+msgid "Acquire a pseudo TTY in a local container"
+msgstr "Ýerli konteýnerde psewdo TTY almak"
+
+#: src/machine/org.freedesktop.machine1.policy:65
+msgid ""
+"Authentication is required to acquire a pseudo TTY in a local container."
+msgstr "Ýerli konteýnerde psewdo TTY almak üçin tanamak gerek."
+
+#: src/machine/org.freedesktop.machine1.policy:74
+msgid "Acquire a pseudo TTY on the local host"
+msgstr "Ýerli hostda psewdo TTY almak"
+
+#: src/machine/org.freedesktop.machine1.policy:75
+msgid "Authentication is required to acquire a pseudo TTY on the local host."
+msgstr "Ýerli hostda psewdo TTY almak üçin tanamak gerek."
+
+#: src/machine/org.freedesktop.machine1.policy:84
+msgid "Manage local virtual machines and containers"
+msgstr "Ýerli wirtual maşynlary we konteýnerleri dolandyrmak"
+
+#: src/machine/org.freedesktop.machine1.policy:85
+msgid ""
+"Authentication is required to manage local virtual machines and containers."
+msgstr ""
+"Ýerli wirtual maşynlary we konteýnerleri dolandyrmak üçin tanamak gerek."
+
+#: src/machine/org.freedesktop.machine1.policy:95
+msgid "Create a local virtual machine or container"
+msgstr "Ýerli wirtual maşyn ýa-da konteýner döretmek"
+
+#: src/machine/org.freedesktop.machine1.policy:96
+msgid ""
+"Authentication is required to create a local virtual machine or container."
+msgstr "Ýerli wirtual maşyn ýa-da konteýner döretmek üçin tanamak gerek."
+
+#: src/machine/org.freedesktop.machine1.policy:106
+msgid "Manage local virtual machine and container images"
+msgstr "Ýerli wirtual maşyn we konteýner şekillerini dolandyrmak"
+
+#: src/machine/org.freedesktop.machine1.policy:107
+msgid ""
+"Authentication is required to manage local virtual machine and container "
+"images."
+msgstr ""
+"Ýerli wirtual maşyn we konteýner şekillerini dolandyrmak üçin tanamak gerek."
+
+#: src/network/org.freedesktop.network1.policy:22
+msgid "Set NTP servers"
+msgstr "NTP serwerlerini bellemek"
+
+#: src/network/org.freedesktop.network1.policy:23
+msgid "Authentication is required to set NTP servers."
+msgstr "NTP serwerlerini bellemek üçin tanamak gerek."
+
+#: src/network/org.freedesktop.network1.policy:33
+#: src/resolve/org.freedesktop.resolve1.policy:44
+msgid "Set DNS servers"
+msgstr "DNS serwerlerini bellemek"
+
+#: src/network/org.freedesktop.network1.policy:34
+#: src/resolve/org.freedesktop.resolve1.policy:45
+msgid "Authentication is required to set DNS servers."
+msgstr "DNS serwerlerini bellemek üçin tanamak gerek."
+
+#: src/network/org.freedesktop.network1.policy:44
+#: src/resolve/org.freedesktop.resolve1.policy:55
+msgid "Set domains"
+msgstr "Domenleri bellemek"
+
+#: src/network/org.freedesktop.network1.policy:45
+#: src/resolve/org.freedesktop.resolve1.policy:56
+msgid "Authentication is required to set domains."
+msgstr "Domenleri bellemek üçin tanamak gerek."
+
+#: src/network/org.freedesktop.network1.policy:55
+#: src/resolve/org.freedesktop.resolve1.policy:66
+msgid "Set default route"
+msgstr "Deslapky marşruty bellemek"
+
+#: src/network/org.freedesktop.network1.policy:56
+#: src/resolve/org.freedesktop.resolve1.policy:67
+msgid "Authentication is required to set default route."
+msgstr "Deslapky marşruty bellemek üçin tanamak gerek."
+
+#: src/network/org.freedesktop.network1.policy:66
+#: src/resolve/org.freedesktop.resolve1.policy:77
+msgid "Enable/disable LLMNR"
+msgstr "LLMNR-i açmak/öçürmek"
+
+#: src/network/org.freedesktop.network1.policy:67
+#: src/resolve/org.freedesktop.resolve1.policy:78
+msgid "Authentication is required to enable or disable LLMNR."
+msgstr "LLMNR-i açmak/öçürmek üçin tanamak gerek."
+
+#: src/network/org.freedesktop.network1.policy:77
+#: src/resolve/org.freedesktop.resolve1.policy:88
+msgid "Enable/disable multicast DNS"
+msgstr "Multicast DNS-i açmak/öçürmek"
+
+#: src/network/org.freedesktop.network1.policy:78
+#: src/resolve/org.freedesktop.resolve1.policy:89
+msgid "Authentication is required to enable or disable multicast DNS."
+msgstr "Multicast DNS-i açmak/öçürmek üçin tanamak gerek."
+
+#: src/network/org.freedesktop.network1.policy:88
+#: src/resolve/org.freedesktop.resolve1.policy:99
+msgid "Enable/disable DNS over TLS"
+msgstr "TLS arkaly DNS-i açmak/öçürmek"
+
+#: src/network/org.freedesktop.network1.policy:89
+#: src/resolve/org.freedesktop.resolve1.policy:100
+msgid "Authentication is required to enable or disable DNS over TLS."
+msgstr "TLS arkaly DNS-i açmak/öçürmek üçin tanamak gerek."
+
+#: src/network/org.freedesktop.network1.policy:99
+#: src/resolve/org.freedesktop.resolve1.policy:110
+msgid "Enable/disable DNSSEC"
+msgstr "DNSSEC-i açmak/öçürmek"
+
+#: src/network/org.freedesktop.network1.policy:100
+#: src/resolve/org.freedesktop.resolve1.policy:111
+msgid "Authentication is required to enable or disable DNSSEC."
+msgstr "DNSSEC-i açmak/öçürmek üçin tanamak gerek."
+
+#: src/network/org.freedesktop.network1.policy:110
+#: src/resolve/org.freedesktop.resolve1.policy:121
+msgid "Set DNSSEC Negative Trust Anchors"
+msgstr "DNSSEC otrisatel ynam labyrlaryny bellemek"
+
+#: src/network/org.freedesktop.network1.policy:111
+#: src/resolve/org.freedesktop.resolve1.policy:122
+msgid "Authentication is required to set DNSSEC Negative Trust Anchors."
+msgstr "DNSSEC otrisatel ynam labyrlaryny bellemek üçin tanamak gerek."
+
+#: src/network/org.freedesktop.network1.policy:121
+msgid "Revert NTP settings"
+msgstr "NTP sazlamalaryny yzyna getirmek"
+
+#: src/network/org.freedesktop.network1.policy:122
+msgid "Authentication is required to reset NTP settings."
+msgstr "NTP sazlamalaryny yzyna getirmek üçin tanamak gerek."
+
+#: src/network/org.freedesktop.network1.policy:132
+msgid "Revert DNS settings"
+msgstr "DNS sazlamalaryny yzyna getirmek"
+
+#: src/network/org.freedesktop.network1.policy:133
+msgid "Authentication is required to reset DNS settings."
+msgstr "DNS sazlamalaryny yzyna getirmek üçin tanamak gerek."
+
+#: src/network/org.freedesktop.network1.policy:143
+msgid "DHCP server sends force renew message"
+msgstr "DHCP serweriniň mejbury täzeleme habaryny ibermek"
+
+#: src/network/org.freedesktop.network1.policy:144
+msgid "Authentication is required to send force renew message."
+msgstr "DHCP serweriniň mejbury täzeleme habaryny ibermek üçin tanamak gerek."
+
+#: src/network/org.freedesktop.network1.policy:154
+msgid "Renew dynamic addresses"
+msgstr "Dinamiki salgylary täzelemek"
+
+#: src/network/org.freedesktop.network1.policy:155
+msgid "Authentication is required to renew dynamic addresses."
+msgstr "Dinamiki salgylary täzelemek üçin tanamak gerek."
+
+#: src/network/org.freedesktop.network1.policy:165
+msgid "Reload network settings"
+msgstr "Tor sazlamalaryny täzeden ýüklemek"
+
+#: src/network/org.freedesktop.network1.policy:166
+msgid "Authentication is required to reload network settings."
+msgstr "Tor sazlamalaryny täzeden ýüklemek üçin tanamak gerek."
+
+#: src/network/org.freedesktop.network1.policy:176
+msgid "Reconfigure network interface"
+msgstr "Tor interfeýsini täzeden sazlamak"
+
+#: src/network/org.freedesktop.network1.policy:177
+msgid "Authentication is required to reconfigure network interface."
+msgstr "Tor interfeýsini täzeden sazlamak üçin tanamak gerek."
+
+#: src/network/org.freedesktop.network1.policy:187
+msgid "Specify whether persistent storage for systemd-networkd is available"
+msgstr "Systemd-networkd üçin hemişelik ammaryň bardygyny görkezmek"
+
+#: src/network/org.freedesktop.network1.policy:188
+msgid ""
+"Authentication is required to specify whether persistent storage for "
+"systemd-networkd is available."
+msgstr ""
+"Systemd-networkd üçin hemişelik ammaryň bardygyny görkezmek üçin tanamak "
+"gerek."
+
+#: src/portable/org.freedesktop.portable1.policy:13
+msgid "Inspect a portable service image"
+msgstr "Göçme hyzmat şekilini gözden geçirmek"
+
+#: src/portable/org.freedesktop.portable1.policy:14
+msgid "Authentication is required to inspect a portable service image."
+msgstr "Göçme hyzmat şekilini gözden geçirmek üçin tanamak gerek."
+
+#: src/portable/org.freedesktop.portable1.policy:23
+msgid "Attach or detach a portable service image"
+msgstr "Göçme hyzmat şekilini birikdirmek ýa-da aýyrmak"
+
+#: src/portable/org.freedesktop.portable1.policy:24
+msgid ""
+"Authentication is required to attach or detach a portable service image."
+msgstr "Göçme hyzmat şekilini birikdirmek ýa-da aýyrmak üçin tanamak gerek."
+
+#: src/portable/org.freedesktop.portable1.policy:34
+msgid "Delete or modify portable service image"
+msgstr "Göçme hyzmat şekilini pozmak ýa-da üýtgetmek"
+
+#: src/portable/org.freedesktop.portable1.policy:35
+msgid ""
+"Authentication is required to delete or modify a portable service image."
+msgstr "Göçme hyzmat şekilini pozmak ýa-da üýtgetmek üçin tanamak gerek."
+
+#: src/resolve/org.freedesktop.resolve1.policy:22
+msgid "Register a DNS-SD service"
+msgstr "DNS-SD hyzmatyny hasaba almak"
+
+#: src/resolve/org.freedesktop.resolve1.policy:23
+msgid "Authentication is required to register a DNS-SD service."
+msgstr "DNS-SD hyzmatyny hasaba almak üçin tanamak gerek."
+
+#: src/resolve/org.freedesktop.resolve1.policy:33
+msgid "Unregister a DNS-SD service"
+msgstr "DNS-SD hyzmatyny hasapdan çykarmak"
+
+#: src/resolve/org.freedesktop.resolve1.policy:34
+msgid "Authentication is required to unregister a DNS-SD service."
+msgstr "DNS-SD hyzmatyny hasapdan çykarmak üçin tanamak gerek."
+
+#: src/resolve/org.freedesktop.resolve1.policy:132
+msgid "Revert name resolution settings"
+msgstr "At çözmek sazlamalaryny yzyna getirmek"
+
+#: src/resolve/org.freedesktop.resolve1.policy:133
+msgid "Authentication is required to reset name resolution settings."
+msgstr "At çözmek sazlamalaryny yzyna getirmek üçin tanamak gerek."
+
+#: src/resolve/org.freedesktop.resolve1.policy:143
+msgid "Subscribe query results"
+msgstr "Sorag netijelerine ýazylmak"
+
+#: src/resolve/org.freedesktop.resolve1.policy:144
+msgid "Authentication is required to subscribe query results."
+msgstr "Sorag netijelerine ýazylmak üçin tanamak gerek."
+
+#: src/resolve/org.freedesktop.resolve1.policy:154
+msgid "Dump cache"
+msgstr "Keşi çykarmak"
+
+#: src/resolve/org.freedesktop.resolve1.policy:155
+msgid "Authentication is required to dump cache."
+msgstr "Keşi çykarmak üçin tanamak gerek."
+
+#: src/resolve/org.freedesktop.resolve1.policy:165
+msgid "Dump server state"
+msgstr "Serwer ýagdaýyny çykarmak"
+
+#: src/resolve/org.freedesktop.resolve1.policy:166
+msgid "Authentication is required to dump server state."
+msgstr "Serwer ýagdaýyny çykarmak üçin tanamak gerek."
+
+#: src/resolve/org.freedesktop.resolve1.policy:176
+msgid "Dump statistics"
+msgstr "Statistikany çykarmak"
+
+#: src/resolve/org.freedesktop.resolve1.policy:177
+msgid "Authentication is required to dump statistics."
+msgstr "Statistikany çykarmak üçin tanamak gerek."
+
+#: src/resolve/org.freedesktop.resolve1.policy:187
+msgid "Reset statistics"
+msgstr "Statistikany başlangyç ýagdaýa getirmek"
+
+#: src/resolve/org.freedesktop.resolve1.policy:188
+msgid "Authentication is required to reset statistics."
+msgstr "Statistikany başlangyç ýagdaýa getirmek üçin tanamak gerek."
+
+#: src/sysupdate/org.freedesktop.sysupdate1.policy:35
+msgid "Check for system updates"
+msgstr "Ulgam täzelenmelerini barlamak"
+
+#: src/sysupdate/org.freedesktop.sysupdate1.policy:36
+msgid "Authentication is required to check for system updates."
+msgstr "Ulgam täzelenmelerini barlamak üçin tanamak gerek."
+
+#: src/sysupdate/org.freedesktop.sysupdate1.policy:45
+msgid "Install system updates"
+msgstr "Ulgam täzelenmelerini gurnamak"
+
+#: src/sysupdate/org.freedesktop.sysupdate1.policy:46
+msgid "Authentication is required to install system updates."
+msgstr "Ulgam täzelenmelerini gurnamak üçin tanamak gerek."
+
+#: src/sysupdate/org.freedesktop.sysupdate1.policy:55
+msgid "Install specific system version"
+msgstr "Ulgamyň belli bir wersiýasyny gurnamak"
+
+#: src/sysupdate/org.freedesktop.sysupdate1.policy:56
+msgid ""
+"Authentication is required to update the system to a specific (possibly old)"
+" version."
+msgstr "Ulgamyň belli bir wersiýasyny gurnamak üçin tanamak gerek."
+
+#: src/sysupdate/org.freedesktop.sysupdate1.policy:65
+msgid "Cleanup old system updates"
+msgstr "Köne ulgam täzelenmelerini arassalamak"
+
+#: src/sysupdate/org.freedesktop.sysupdate1.policy:66
+msgid "Authentication is required to cleanup old system updates."
+msgstr "Köne ulgam täzelenmelerini arassalamak üçin tanamak gerek."
+
+#: src/sysupdate/org.freedesktop.sysupdate1.policy:75
+msgid "Manage optional features"
+msgstr "Islege bagly mümkinçilikleri dolandyrmak"
+
+#: src/sysupdate/org.freedesktop.sysupdate1.policy:76
+msgid "Authentication is required to manage optional features."
+msgstr "Islege bagly mümkinçilikleri dolandyrmak üçin tanamak gerek."
+
+#: src/timedate/org.freedesktop.timedate1.policy:22
+msgid "Set system time"
+msgstr "Ulgam wagtyny bellemek"
+
+#: src/timedate/org.freedesktop.timedate1.policy:23
+msgid "Authentication is required to set the system time."
+msgstr "Ulgam wagtyny bellemek üçin tanamak gerek."
+
+#: src/timedate/org.freedesktop.timedate1.policy:33
+msgid "Set system timezone"
+msgstr "Ulgamyň sagat guşagyny bellemek"
+
+#: src/timedate/org.freedesktop.timedate1.policy:34
+msgid "Authentication is required to set the system timezone."
+msgstr "Ulgamyň sagat guşagyny bellemek üçin tanamak gerek."
+
+#: src/timedate/org.freedesktop.timedate1.policy:43
+msgid "Set RTC to local timezone or UTC"
+msgstr "RTC-ni ýerli wagta ýa-da UTC-a bellemek"
+
+#: src/timedate/org.freedesktop.timedate1.policy:44
+msgid ""
+"Authentication is required to control whether the RTC stores the local or "
+"UTC time."
+msgstr "RTC-ni ýerli wagta ýa-da UTC-a bellemek üçin tanamak gerek."
+
+#: src/timedate/org.freedesktop.timedate1.policy:53
+msgid "Turn network time synchronization on or off"
+msgstr "Tor arkaly wagt sinhronlamagy açmak ýa-da öçürmek"
+
+#: src/timedate/org.freedesktop.timedate1.policy:54
+msgid ""
+"Authentication is required to control whether network time synchronization "
+"shall be enabled."
+msgstr "Tor arkaly wagt sinhronlamagy açmak ýa-da öçürmek üçin tanamak gerek."
+
+#: src/core/dbus-unit.c:370
+msgid "Authentication is required to start '$(unit)'."
+msgstr "'$(unit)' işletmek üçin tanamak gerek."
+
+#: src/core/dbus-unit.c:371
+msgid "Authentication is required to stop '$(unit)'."
+msgstr "'$(unit)' saklamak üçin tanamak gerek."
+
+#: src/core/dbus-unit.c:372
+msgid "Authentication is required to reload '$(unit)'."
+msgstr "'$(unit)' täzeden ýüklemek üçin tanamak gerek."
+
+#: src/core/dbus-unit.c:373 src/core/dbus-unit.c:374
+msgid "Authentication is required to restart '$(unit)'."
+msgstr "'$(unit)' täzeden başlatmak üçin tanamak gerek."
+
+#: src/core/dbus-unit.c:566
+msgid ""
+"Authentication is required to send a UNIX signal to the processes of "
+"'$(unit)'."
+msgstr "'$(unit)' prosesslerine UNIX signalyny ibermek üçin tanamak gerek."
+
+#: src/core/dbus-unit.c:594
+msgid "Authentication is required to reset the \"failed\" state of '$(unit)'."
+msgstr ""
+"'$(unit)' \"failed\" ýagdaýyny başlangyç ýagdaýa getirmek üçin tanamak "
+"gerek."
+
+#: src/core/dbus-unit.c:624
+msgid "Authentication is required to set properties on '$(unit)'."
+msgstr "'$(unit)' häsiýetlerini bellemek üçin tanamak gerek."
+
+#: src/core/dbus-unit.c:721
+msgid ""
+"Authentication is required to delete files and directories associated with "
+"'$(unit)'."
+msgstr ""
+"'$(unit)' bilen baglanyşykly faýllary we bukjalary pozmak üçin tanamak "
+"gerek."
+
+#: src/core/dbus-unit.c:758
+msgid ""
+"Authentication is required to freeze or thaw the processes of '$(unit)' "
+"unit."
+msgstr ""
+"'$(unit)' bölüminiň proseslerini doňdurmak ýa-da eretmek üçin tanamak gerek."

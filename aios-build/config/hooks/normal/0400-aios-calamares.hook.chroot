@@ -1,0 +1,32 @@
+#!/bin/sh
+# Point Debian's tested Calamares setup at AIOS: our branding, module settings and finishing step.
+set -e
+CAL=/etc/calamares
+[ -d "$CAL" ] || { echo "calamares-settings-debian missing"; exit 1; }
+mkdir -p "$CAL/modules"
+cp /usr/share/aios/calamares/modules/*.conf "$CAL/modules/"
+mv "$CAL/modules/shellprocess_aios.conf" "$CAL/modules/shellprocess-aios.conf"
+S="$CAL/settings.conf"
+sed -i 's/^branding:.*/branding: aios/' "$S"
+# EFI boot entry and fallback path named AIOS
+[ -f "$CAL/modules/bootloader.conf" ] && sed -i 's/^efiBootloaderId:.*/efiBootloaderId: "aios"/' "$CAL/modules/bootloader.conf"
+# Declare our shellprocess instance and run it just before unmounting
+if ! grep -q 'shellprocess-aios' "$S"; then
+  python3 - "$S" <<'PY'
+import sys,re
+p=sys.argv[1]; s=open(p).read()
+m=re.search(r'^instances:\s*\n([ \t]*)-', s, re.M)
+ind = m.group(1) if m else ''
+inst = f"{ind}- id: aios\n{ind}  module: shellprocess\n{ind}  config: shellprocess-aios.conf\n"
+if m:
+    s = s[:m.start(1)] + inst + s[m.start(1):]
+else:
+    s = 'instances:\n'+inst+'\n'+s
+s = re.sub(r'^(\s*)- umount\s*$', r'\1- shellprocess@aios\n\1- umount', s, count=1, flags=re.M)
+open(p,'w').write(s)
+PY
+fi
+grep -q 'shellprocess@aios' "$S" || { echo "could not add shellprocess@aios to $S"; exit 1; }
+chmod 755 /usr/libexec/aios/postinstall
+# Debian's English launcher is replaced by the Khorezmian one
+rm -f /usr/share/applications/install-debian.desktop /etc/skel/Desktop/install-debian.desktop

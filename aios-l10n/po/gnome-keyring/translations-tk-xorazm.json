@@ -1,0 +1,398 @@
+{
+"0": [
+"Atsyz",
+"Atsız"
+],
+"1": [
+"“%s” açar halkasynyň köne açar sözüni giriziň",
+"“%s” kalit halqasınıng eski parolını kiritıng"
+],
+"2": [
+"Bir programma “%s” açar halkasynyň açar sözüni üýtgetmekçi. Onuň köne açar sözüni giriziň.",
+"Bir ilava “%s” kalit halqası parolını özgärtmäkçi. Uning eski parolını kiritıng."
+],
+"3": [
+"Dowam et",
+"Davam ättiriş"
+],
+"4": [
+"“%s” açar halkasy üçin täze açar söz saýlaň",
+"“%s” kalit halqası üçün yangı parol saylang"
+],
+"5": [
+"Bir programma “%s” açar halkasynyň açar sözüni üýtgetmekçi. Onuň üçin ulanmak isleýän täze açar sözüňizi saýlaň.",
+"Bir ilava “%s” kalit halqası parolını özgärtmäkçi. Unıng üçün işlätmäkçi bolğan yangı parolıngıznı saylang."
+],
+"6": [
+"Açar sözler şifrlenmezden saklansynmy?",
+"Parolla şifrlänmäy saqlansınmı?"
+],
+"7": [
+"Boş açar söz saýlasaňyz, saklanan açar sözleriňiz howpsuz şifrlenmez. Faýllaryňyza girip bilýän islendik adam olary görüp biler.",
+"Boş parol saylasangız, saqlanğan parollarıngız xavfsiz şifrlänmäydir. Fayllarıngızğa kirä aladığan istälgän odam ulanı körä aladır."
+],
+"8": [
+"Öňki açar söz nädogry",
+"Eski parol notoğrı"
+],
+"9": [
+"Açar halkasynyň açar sözüni üýtget",
+"Kalit halqası parolını özgärtiş"
+],
+"10": [
+"Bir programma “%s” atly täze açar halkasyny döretmekçi. Onuň üçin ulanmak isleýän açar sözüňizi saýlaň.",
+"Bir ilava “%s” atlı yangı kalit halqası yaratmaqçı. Unıng üçün işlätmäkçi bolğan parolıngıznı saylang."
+],
+"11": [
+"Täze açar halkasy üçin açar söz saýlaň",
+"Yangı kalit halqası üçün parol saylang"
+],
+"12": [
+"Täze açar halkasynyň açar sözi",
+"Yangı kalit halqası paroli"
+],
+"13": [
+"%s üçin programma açary",
+"%s üçün ilava kalitı"
+],
+"14": [
+"Sertifikat we açar ammary",
+"Sertifikat va kalit omborı"
+],
+"15": [
+"GNOME açar halkasy: PKCS#11 bölegi",
+"GNOME kalit halqası: PKCS#11 qismi"
+],
+"16": [
+"Gizlinlikleri saklamak hyzmaty",
+"Sirla saqlaş xizmatı"
+],
+"17": [
+"GNOME açar halkasy: gizlinlik hyzmaty",
+"GNOME kalit halqası: sirla xizmatı"
+],
+"18": [
+"SSH açar agenti",
+"SSH kalit agenti"
+],
+"19": [
+"GNOME açar halkasy: SSH agenti",
+"GNOME kalit halqası: SSH agenti"
+],
+"20": [
+"Giriş",
+"Kiriş"
+],
+"21": [
+"Şunuň gulpuny açmak üçin açar söz: %s",
+"Şunıng qulfını açış paroli: %s"
+],
+"22": [
+"Hususy açaryň gulpuny aç",
+"Xususiy kalit qulfını açış"
+],
+"23": [
+"Hususy açaryň gulpuny açmak üçin açar söz giriziň",
+"Xususiy kalit qulfını açış üçün parol kiritıng"
+],
+"24": [
+"Bir programma “%s” hususy açaryna girmekçi, ýöne ol gulply",
+"Bir ilava “%s” xususiy kalitıgä kirmäkçi, lekin u qulflanğan"
+],
+"25": [
+"Ulgama girenimde bu açaryň gulpuny hemişe awtomatik aç",
+"Tizimgä kirgänimdä bu kalit qulfını har dayım avtomatik açış"
+],
+"26": [
+"Gulpy aç",
+"Qulfnı açış"
+],
+"27": [
+"Gulpy açmak üçin açar söz nädogry",
+"Qulf açış paroli notoğrı"
+],
+"28": [
+"`%s' wagtlaýyn faýlyny döredip bolmady: %s\n",
+"`%s' vaqtinçä faylını yaratıp bolmadı: %s\n"
+],
+"29": [
+"`%s' faýlyna ýazmakda ýalňyşlyk: %s\n",
+"`%s' faylıgä yazışda xata: %s\n"
+],
+"30": [
+"`%s' döredip bolmaýar: %s\n",
+"`%s' nı yaratıp bolmaydır: %s\n"
+],
+"31": [
+"köne gulp faýly aýrylýar (%d tarapyndan döredilen)\n",
+"eski qulf faylı alınadır (%d yaratğan)\n"
+],
+"32": [
+"gulpa garaşylýar (%d%s tarapyndan tutulýar) %s...\n",
+"qulfqa kutiladır (%d%s tutıp turıptı) %s...\n"
+],
+"33": [
+"(özara petiklenme?) ",
+"(özara tıqılış?) "
+],
+"34": [
+"`%s' gulpy döredilmedi: %s\n",
+"`%s' qulfı yaratılmadı: %s\n"
+],
+"35": [
+"%s gulpuna garaşylýar...\n",
+"%s qulfıgä kutiladır...\n"
+],
+"36": [
+"Domen bölegi",
+"Domen qismi"
+],
+"37": [
+"Ulanyjy ID-si",
+"Faydalanuvçı ID si"
+],
+"38": [
+"E-poçta salgysy",
+"E-poçta manzili"
+],
+"39": [
+"Doglan senesi",
+"Tuğılğan sana"
+],
+"40": [
+"Doglan ýeri",
+"Tuğılğan jay"
+],
+"41": [
+"Jynsy",
+"Jinsi"
+],
+"42": [
+"Raýatlyk ýurdy",
+"Fuqarolik mämläkäti"
+],
+"43": [
+"Ýaşaýan ýurdy",
+"Yaşaydığan mämläkäti"
+],
+"44": [
+"Umumy at",
+"Umumiy at"
+],
+"45": [
+"Familiýasy",
+"Familiyası"
+],
+"46": [
+"Tertip belgisi",
+"Seriya raqamı"
+],
+"47": [
+"Ýurt",
+"Mämläkät"
+],
+"48": [
+"Ýerleşýän ýeri",
+"Jaylaşqan jayı"
+],
+"49": [
+"Welaýat",
+"Viloyat"
+],
+"50": [
+"Köçe",
+"Köçä"
+],
+"51": [
+"Gurama",
+"Taşkilot"
+],
+"52": [
+"Gurama bölümi",
+"Taşkilot bölimi"
+],
+"53": [
+"Wezipesi",
+"Lavozımı"
+],
+"54": [
+"Telefon belgisi",
+"Telefon raqamı"
+],
+"55": [
+"Ady",
+"Atı"
+],
+"56": [
+"Baş harplary",
+"Baş harfları"
+],
+"57": [
+"Nesil kesgitleýjisi",
+"Avlod aniqlavçısı"
+],
+"58": [
+"DN kesgitleýjisi",
+"DN aniqlavçısı"
+],
+"59": [
+"Lakam",
+"Taxallus"
+],
+"60": [
+"RSA",
+"RSA"
+],
+"61": [
+"RSA bilen MD2",
+"RSA bilän MD2"
+],
+"62": [
+"RSA bilen MD5",
+"RSA bilän MD5"
+],
+"63": [
+"RSA bilen SHA1",
+"RSA bilän SHA1"
+],
+"64": [
+"DSA",
+"DSA"
+],
+"65": [
+"DSA bilen SHA1",
+"DSA bilän SHA1"
+],
+"66": [
+"Serweri tanamak",
+"Server autentifikatsiyası"
+],
+"67": [
+"Müşderini tanamak",
+"Mijoz autentifikatsiyası"
+],
+"68": [
+"Koda gol çekmek",
+"Kodnı imzolaş"
+],
+"69": [
+"E-poçtany goramak",
+"E-poçtanı himoyalaş"
+],
+"70": [
+"Wagt belgisini goýmak",
+"Vaqt belgisini qoyış"
+],
+"71": [
+"Atsyz sertifikat",
+"Atsız sertifikat"
+],
+"72": [
+"Açyk SSH açaryny derňäp bolmady",
+"Oçıq SSH kalitını tahlil qılıp bolmadı"
+],
+"73": [
+"Giriş açar halkasynyň gulpuny aç",
+"Kiriş kalit halqası qulfını açış"
+],
+"74": [
+"Tanamak gerek",
+"Autentifikatsiya gäräk"
+],
+"75": [
+"Kompýuteriňize girmek üçin ulanýan açar sözüňiz giriş açar halkaňyzyňky bilen indi gabat gelmeýär.",
+"Kompyuteringizgä kiriş üçün işlätädigän parolıngız endi kiriş kalit halqangıznıng paroli bilän mos kelmäydir."
+],
+"76": [
+"Kompýuteriňize gireniňizde giriş açar halkasynyň gulpy açylmady.",
+"Kompyuteringizgä kirgänıngızdä kiriş kalit halqası qulfı açılmadı."
+],
+"77": [
+"Açar halkasynyň gulpuny aç",
+"Kalit halqası qulfını açış"
+],
+"78": [
+"Bir programma “%s” açar halkasyna girmekçi, ýöne ol gulply",
+"Bir ilava “%s” kalit halqasıgä kirmäkçi, lekin u qulflanğan"
+],
+"79": [
+"Ulgama girenimde bu açar halkasynyň gulpuny hemişe awtomatik aç",
+"Tizimgä kirgänimdä bu kalit halqası qulfını har dayım avtomatik açış"
+],
+"80": [
+"Sertifikatyň gulpuny aç",
+"Sertifikat qulfını açış"
+],
+"81": [
+"Açyk açaryň gulpuny aç",
+"Oçıq kalit qulfını açış"
+],
+"82": [
+"Ulgama girenimde bu sertifikatyň gulpuny hemişe awtomatik aç",
+"Tizimgä kirgänimdä bu sertifikat qulfını har dayım avtomatik açış"
+],
+"83": [
+"Ulgama girenimde hemişe awtomatik aç",
+"Tizimgä kirgänimdä har dayım avtomatik açış"
+],
+"84": [
+"Bir programma “%s” sertifikatyna girmekçi, ýöne ol gulply",
+"Bir ilava “%s” sertifikatıgä kirmäkçi, lekin u qulflanğan"
+],
+"85": [
+"Bir programma “%s” açyk açaryna girmekçi, ýöne ol gulply",
+"Bir ilava “%s” oçıq kalitıgä kirmäkçi, lekin u qulflanğan"
+],
+"86": [
+"Bir programma “%s” girmekçi, ýöne ol gulply",
+"Bir ilava “%s” gä kirmäkçi, lekin u qulflanğan"
+],
+"87": [
+"Sertifikat/açar ammarynyň gulpuny aç",
+"Sertifikat/kalit omborı qulfını açış"
+],
+"88": [
+"Bir programma “%s” sertifikat/açar ammaryna girmekçi, ýöne ol gulply",
+"Bir ilava “%s” sertifikat/kalit omborıgä kirmäkçi, lekin u qulflanğan"
+],
+"89": [
+"Täze açar söz gerek",
+"Yangı parol gäräk"
+],
+"90": [
+"Täze açar söz gerek",
+"Yangı parol gäräk"
+],
+"91": [
+"“%s” sertifikatlary ýa-da açarlary saklamaga taýýarlamak üçin açar söz gerek",
+"“%s” nı sertifikat yaki kalitla saqlaşqa tayyarlaş üçün parol gäräk"
+],
+"92": [
+"Açar sözi üýtget",
+"Parolnı özgärtiş"
+],
+"93": [
+"“%s” açar sözüni üýtgetmek üçin öňki açar söz gerek",
+"“%s” parolını özgärtiş üçün eski parol gäräk"
+],
+"94": [
+"Açar sözi üýtget",
+"Parolnı özgärtiş"
+],
+"95": [
+"“%s” üçin täze açar söz ýazyň",
+"“%s” üçün yangı parol yazıng"
+],
+"96": [
+"ulanylyşy: gnome-keyring buýruk [opsiýalar]\n",
+"işlätiliş: gnome-keyring buyruq [variantla]\n"
+],
+"97": [
+"buýruklar: ",
+"buyruqla: "
+],
+"98": [
+"          ",
+"          "
+]
+}

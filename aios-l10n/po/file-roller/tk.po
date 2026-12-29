@@ -1,0 +1,1430 @@
+# Turkmen translation for file-roller, made for AIOS.
+# This file is distributed under the same license as the file-roller package.
+# Draft: machine-assisted by Claude, needs review by native speakers.
+msgid ""
+msgstr ""
+"Project-Id-Version: file-roller\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/file-roller/issues/\n"
+"POT-Creation-Date: 2026-11-19 08:26+0000\n"
+"PO-Revision-Date: 2026-12-29 07:02+0000\n"
+"Last-Translator: AIOS translation team\n"
+"Language-Team: AIOS Türkmen dili\n"
+"Language: tk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: AIOS build_po.py\n"
+
+#: data/org.gnome.FileRoller.desktop.in.in:2
+#: data/org.gnome.FileRoller.metainfo.xml.in:9 src/fr-application-menu.c:132
+#: src/fr-application.c:470 src/fr-window.c:1867 src/fr-window.c:4625
+msgid "File Roller"
+msgstr "File Roller"
+
+#: data/org.gnome.FileRoller.desktop.in.in:3
+msgid "Archive Manager"
+msgstr "Arhiw dolandyryjy"
+
+#: data/org.gnome.FileRoller.desktop.in.in:4
+msgid "Create and modify an archive"
+msgstr "Arhiw döret we üýtget"
+
+#. Translators: Search terms to find this application. Do NOT translate or
+#. localize the semicolons! The list MUST also end with a semicolon!
+#: data/org.gnome.FileRoller.desktop.in.in:6
+msgid "zip;tar;extract;unpack;"
+msgstr "zip;tar;çykar;açmak;"
+
+#: data/org.gnome.FileRoller.gschema.xml:58
+msgid "How to sort files"
+msgstr "Faýllary nädip tertiplemeli"
+
+#: data/org.gnome.FileRoller.gschema.xml:59
+msgid ""
+"What criteria must be used to arrange files. Possible values: name, size, "
+"type, time, path."
+msgstr ""
+"Faýllary tertiplemek üçin haýsy ölçeg ulanylmaly. Mümkin bahalar: name, "
+"size, type, time, path."
+
+#: data/org.gnome.FileRoller.gschema.xml:63
+msgid "Sort type"
+msgstr "Tertipleme görnüşi"
+
+#: data/org.gnome.FileRoller.gschema.xml:64
+msgid ""
+"Whether to sort in ascending or descending direction. Possible values: "
+"ascending, descending."
+msgstr ""
+"Artýan ýa-da kemelýän tertipde tertiplemelidigi. Mümkin bahalar: ascending, "
+"descending."
+
+#: data/org.gnome.FileRoller.gschema.xml:68
+msgid "List Mode"
+msgstr "Sanaw tertibi"
+
+#: data/org.gnome.FileRoller.gschema.xml:69
+msgid ""
+"Use “all-files” to view all the files in the archive in a single list, use "
+"“as-folder” to navigate the archive as a folder."
+msgstr ""
+"Arhiwdäki ähli faýllary bir sanawda görmek üçin “all-files”, arhiwde bukja "
+"ýaly gezmek üçin “as-folder” ulanyň."
+
+#: data/org.gnome.FileRoller.gschema.xml:73
+msgid "Display type"
+msgstr "Görnüşi görkez"
+
+#: data/org.gnome.FileRoller.gschema.xml:74
+msgid "Display the type column in the main window."
+msgstr "Esasy penjirede görnüş sütünini görkez."
+
+#: data/org.gnome.FileRoller.gschema.xml:78
+msgid "Display size"
+msgstr "Ölçegi görkez"
+
+#: data/org.gnome.FileRoller.gschema.xml:79
+msgid "Display the size column in the main window."
+msgstr "Esasy penjirede ölçeg sütünini görkez."
+
+#: data/org.gnome.FileRoller.gschema.xml:83
+msgid "Display time"
+msgstr "Wagty görkez"
+
+#: data/org.gnome.FileRoller.gschema.xml:84
+msgid "Display the time column in the main window."
+msgstr "Esasy penjirede wagt sütünini görkez."
+
+#: data/org.gnome.FileRoller.gschema.xml:88
+msgid "Display path"
+msgstr "Ýoly görkez"
+
+#: data/org.gnome.FileRoller.gschema.xml:89
+msgid "Display the path column in the main window."
+msgstr "Esasy penjirede ýol sütünini görkez."
+
+#: data/org.gnome.FileRoller.gschema.xml:93
+msgid "Name column width"
+msgstr "At sütüniniň giňligi"
+
+#: data/org.gnome.FileRoller.gschema.xml:94
+msgid "The default width of the name column in the file list."
+msgstr "Faýl sanawyndaky at sütüniniň deslapky giňligi."
+
+#: data/org.gnome.FileRoller.gschema.xml:110
+msgid "View the sidebar"
+msgstr "Gapdal paneli gör"
+
+#: data/org.gnome.FileRoller.gschema.xml:111
+msgid "Whether to display the sidebar."
+msgstr "Gapdal paneliň görkezilmelidigi."
+
+#: data/org.gnome.FileRoller.gschema.xml:136
+msgid "Editors"
+msgstr "Redaktorlar"
+
+#: data/org.gnome.FileRoller.gschema.xml:137
+msgid ""
+"List of applications entered in the “Open File” dialog and not associated "
+"with the file type."
+msgstr ""
+"“Faýly aç” penjiresinde girizilen we faýl görnüşi bilen baglanyşdyrylmadyk "
+"programmalaryň sanawy."
+
+#: data/org.gnome.FileRoller.gschema.xml:141
+msgid "Compression level"
+msgstr "Gysyş derejesi"
+
+#: data/org.gnome.FileRoller.gschema.xml:142
+msgid ""
+"Compression level used when adding files to an archive. Possible values: "
+"very-fast, fast, normal, maximum."
+msgstr ""
+"Arhiwe faýl goşulanda ulanylýan gysyş derejesi. Mümkin bahalar: very-fast, "
+"fast, normal, maximum."
+
+#: data/org.gnome.FileRoller.gschema.xml:146
+#: data/org.gnome.FileRoller.gschema.xml:184
+msgid "Encrypt the archive header"
+msgstr "Arhiwiň sözbaşysyny şifrle"
+
+#: data/org.gnome.FileRoller.gschema.xml:147
+#: data/org.gnome.FileRoller.gschema.xml:185
+msgid ""
+"Whether to encrypt the archive header. If the header is encrypted the "
+"password will be required to list the archive content as well."
+msgstr ""
+"Arhiwiň sözbaşysyny şifrlemelidigi. Sözbaşy şifrlenen bolsa, arhiwiň "
+"mazmunyny sanamak üçin hem açar söz gerek bolar."
+
+#: data/org.gnome.FileRoller.gschema.xml:161
+msgid "Do not overwrite newer files"
+msgstr "Täze faýllaryň üstünden ýazma"
+
+#: data/org.gnome.FileRoller.gschema.xml:165
+msgid "Recreate the folders stored in the archive"
+msgstr "Arhiwde saklanan bukjalary täzeden döret"
+
+#: data/org.gnome.FileRoller.gschema.xml:189
+msgid "Show/hide the extra options"
+msgstr "Goşmaça opsiýalary görkez/gizle"
+
+#: data/org.gnome.FileRoller.gschema.xml:190
+msgid "Whether to show other options. If set the extra options will be shown."
+msgstr ""
+"Beýleki opsiýalaryň görkezilmelidigi. Bellenen bolsa, goşmaça opsiýalar "
+"görkeziler."
+
+#: data/org.gnome.FileRoller.gschema.xml:194
+#: data/org.gnome.FileRoller.gschema.xml:204
+msgid "Default volume size"
+msgstr "Tomuň deslapky ölçegi"
+
+#: data/org.gnome.FileRoller.gschema.xml:195
+msgid ""
+"The default size for volumes. DEPRECATED: This key is deprecated and "
+"ignored. Use split-volume-size instead."
+msgstr ""
+"Tomlar üçin deslapky ölçeg. KÖNELEN: Bu açar könelen we hasaba alynmaýar. "
+"Onuň deregine split-volume-size ulanyň."
+
+#: data/org.gnome.FileRoller.gschema.xml:205
+msgid "The default size for volumes."
+msgstr "Tomlar üçin deslapky ölçeg."
+
+#: data/org.gnome.FileRoller.metainfo.xml.in:10
+msgid "Open, modify and create compressed archive files"
+msgstr "Gysylan arhiw faýllaryny aç, üýtget we döret"
+
+#: data/org.gnome.FileRoller.metainfo.xml.in:12
+msgid ""
+"File Roller is a GNOME application for opening, creating, and modifying "
+"archive and compressed archive files."
+msgstr ""
+"File Roller arhiw we gysylan arhiw faýllaryny açmak, döretmek we üýtgetmek "
+"üçin GNOME programmasydyr."
+
+#: data/org.gnome.FileRoller.metainfo.xml.in:16
+msgid ""
+"File Roller supports a wide range of different archive files, including:"
+msgstr "File Roller köp dürli arhiw faýllaryny goldaýar, şol sanda:"
+
+#: data/org.gnome.FileRoller.metainfo.xml.in:20
+msgid "gzip archives (.tar.gz, .tgz)"
+msgstr "gzip arhiwleri (.tar.gz, .tgz)"
+
+#: data/org.gnome.FileRoller.metainfo.xml.in:21
+msgid "bzip archives (.tar.bz, .tbz)"
+msgstr "bzip arhiwleri (.tar.bz, .tbz)"
+
+#: data/org.gnome.FileRoller.metainfo.xml.in:22
+msgid "zip archives (.zip)"
+msgstr "zip arhiwleri (.zip)"
+
+#: data/org.gnome.FileRoller.metainfo.xml.in:23
+msgid "xz archives (.tar.xz)"
+msgstr "xz arhiwleri (.tar.xz)"
+
+#: data/org.gnome.FileRoller.metainfo.xml.in:36
+msgid "File Roller's main interface"
+msgstr "File Roller-iň esasy interfeýsi"
+
+#: nautilus/nautilus-fileroller.c:258
+msgid "Extract Here"
+msgstr "Şu ýere çykar"
+
+#. Translators: the current position is the current folder
+#: nautilus/nautilus-fileroller.c:260
+msgid "Extract the selected archive to the current position"
+msgstr "Saýlanan arhiwi häzirki ýere çykar"
+
+#: nautilus/nautilus-fileroller.c:277
+msgid "Extract To…"
+msgstr "Şu ýere çykar…"
+
+#: nautilus/nautilus-fileroller.c:278
+msgid "Extract the selected archive"
+msgstr "Saýlanan arhiwi çykar"
+
+#: src/dlg-add.c:102
+msgid "Could not add the files to the archive"
+msgstr "Faýllary arhiwe goşup bolmady"
+
+#: src/dlg-add.c:103
+#, c-format
+msgid "You don’t have the right permissions to read files from folder “%s”"
+msgstr "“%s” bukjasyndan faýl okamaga dogry rugsatlaryňyz ýok"
+
+#: src/dlg-add.c:186
+msgctxt "Window title"
+msgid "Add"
+msgstr "Goş"
+
+#: src/dlg-add.c:747
+msgctxt "Window title"
+msgid "Options"
+msgstr "Opsiýalar"
+
+#: src/dlg-add.c:758
+msgid "_Apply"
+msgstr "_Ulan"
+
+#: src/dlg-add.c:881
+msgctxt "Window title"
+msgid "Save Options"
+msgstr "Opsiýalary sakla"
+
+#: src/dlg-add.c:882
+msgid "_Options Name:"
+msgstr "_Opsiýalaryň ady:"
+
+#: src/dlg-ask-password.c:114
+msgctxt "Window title"
+msgid "Password"
+msgstr "Açar söz"
+
+#: src/dlg-ask-password.c:120
+msgid "_OK"
+msgstr "_Bolýar"
+
+#. Translators: %s is a filename
+#: src/dlg-ask-password.c:143
+#, c-format
+msgid "Password required for “%s”"
+msgstr "“%s” üçin açar söz gerek"
+
+#: src/dlg-ask-password.c:152
+msgid "Wrong password."
+msgstr "Nädogry açar söz."
+
+#: src/dlg-batch-add.c:109 src/fr-application.c:246 src/fr-application.c:284
+#: src/fr-application.c:580
+msgid "Compress"
+msgstr "Gys"
+
+#: src/dlg-delete.c:124 src/ui/menus.ui:44 src/ui/menus.ui:80
+#: src/ui/menus.ui:116
+msgid "Delete"
+msgstr "Poz"
+
+#: src/dlg-delete.c:130
+msgid "_Delete"
+msgstr "_Poz"
+
+#: src/dlg-extract.c:92 src/fr-window.c:6021
+#, c-format
+msgid ""
+"Destination folder “%s” does not exist.\n"
+"\n"
+"Do you want to create it?"
+msgstr ""
+"“%s” barmaly bukja ýok.\n"
+"\n"
+"Ony döretmek isleýärsiňizmi?"
+
+#: src/dlg-extract.c:99 src/fr-window.c:6028
+msgid "Create _Folder"
+msgstr "_Bukja döret"
+
+#: src/dlg-extract.c:139 src/dlg-extract.c:171 src/dlg-extract.c:200
+#: src/fr-window.c:5924 src/fr-window.c:5929 src/fr-window.c:6051
+#: src/fr-window.c:6069 src/fr-window.c:6074
+msgid "Extraction not performed"
+msgstr "Çykarmak ýerine ýetirilmedi"
+
+#: src/dlg-extract.c:140 src/fr-window.c:6046
+#, c-format
+msgid "Could not create the destination folder: %s."
+msgstr "Barmaly bukjany döredip bolmady: %s."
+
+#: src/dlg-extract.c:201
+#, c-format
+msgid ""
+"You don’t have the right permissions to extract archives in the folder “%s”"
+msgstr "“%s” bukjasynda arhiwleri çykarmaga dogry rugsatlaryňyz ýok"
+
+#: src/dlg-extract.c:324 src/fr-application.c:320 src/fr-application.c:346
+#: src/fr-application.c:603
+msgctxt "Window title"
+msgid "Extract"
+msgstr "Çykar"
+
+#: src/dlg-open-with.c:53 src/fr-new-archive-dialog.c:294 src/fr-window.c:7998
+#: src/fr-window.c:8160 src/fr-window.c:8194 src/fr-window.c:8509
+msgid "Could not perform the operation"
+msgstr "Amaly ýerine ýetirip bolmady"
+
+#: src/dlg-package-installer.c:107 src/dlg-package-installer.c:210
+msgid "There was an internal error trying to search for applications:"
+msgstr "Programmalary gözlemäge synanyşylanda içki ýalňyşlyk ýüze çykdy:"
+
+#: src/dlg-package-installer.c:265 src/dlg-package-installer.c:284
+#: src/dlg-package-installer.c:293 src/dlg-package-installer.c:322
+#: src/fr-archive.c:744 src/fr-archive.c:772 src/fr-new-archive-dialog.c:237
+#: src/fr-new-archive-dialog.c:759 src/fr-window.c:3584 src/fr-window.c:6789
+#: src/fr-window.c:7155 src/fr-window.c:8734
+msgid "Archive type not supported."
+msgstr "Arhiw görnüşi goldanmaýar."
+
+#: src/dlg-package-installer.c:305
+#, c-format
+msgid ""
+"There is no command installed for %s files.\n"
+"Do you want to search for a command to open this file?"
+msgstr ""
+"%s faýllary üçin gurnalan buýruk ýok.\n"
+"Bu faýly açmak üçin buýruk gözlemek isleýärsiňizmi?"
+
+#: src/dlg-package-installer.c:309
+msgid "Could not open this file type"
+msgstr "Bu faýl görnüşini açyp bolmady"
+
+#: src/dlg-package-installer.c:312
+msgid "_Search Command"
+msgstr "Buýrugy _gözle"
+
+#: src/dlg-password.c:88 src/ui/new-archive-dialog.ui:82
+msgid "Password"
+msgstr "Açar söz"
+
+#: src/dlg-password.c:100
+#, c-format
+msgid "Enter a password for “%s”"
+msgstr "“%s” üçin açar söz giriziň"
+
+#: src/dlg-prop.c:70
+msgid "Properties"
+msgstr "Häsiýetler"
+
+#: src/dlg-prop.c:119 src/fr-window.c:1478 src/fr-window.c:1506
+msgid "%d %B %Y, %H:%M"
+msgstr "%d %B %Y, %H:%M"
+
+#: src/dlg-update.c:169
+#, c-format
+msgid "Update the file “%s” in the archive “%s”?"
+msgstr "“%2$s” arhiwindäki “%1$s” faýly täzelensinmi?"
+
+#. secondary text
+#: src/dlg-update.c:181 src/dlg-update.c:207
+#, c-format
+msgid ""
+"The file has been modified with an external application. If you don’t update"
+" the file in the archive, all of your changes will be lost."
+msgid_plural ""
+"%d files have been modified with an external application. If you don’t "
+"update the files in the archive, all of your changes will be lost."
+msgstr[0] ""
+"%d faýl daşky programma bilen üýtgedildi. Arhiwdäki faýllary täzelemeseňiz, "
+"ähli üýtgeşmeleriňiz ýiter."
+
+#: src/dlg-update.c:197
+#, c-format
+msgid "Update the files in the archive “%s”?"
+msgstr "“%s” arhiwindäki faýllar täzelensinmi?"
+
+#: src/dlg-update.c:312 src/dlg-update.c:326
+msgid "_Update"
+msgstr "_Täzele"
+
+#: src/dlg-update.c:316
+msgctxt "Window title"
+msgid "Update"
+msgstr "Täzele"
+
+#: src/fr-application-menu.c:135
+msgid "Copyright © 2001–2023 Free Software Foundation, Inc."
+msgstr "Awtorlyk hukugy © 2001–2023 Free Software Foundation, Inc."
+
+#: src/fr-application-menu.c:136
+msgid "An archive manager for GNOME."
+msgstr "GNOME üçin arhiw dolandyryjy."
+
+#: src/fr-application-menu.c:142
+msgid "translator-credits"
+msgstr "AIOS terjime topary"
+
+#: src/fr-application.c:56
+msgid "Add files to the specified archive and quit the program"
+msgstr "Faýllary görkezilen arhiwe goş we programmadan çyk"
+
+#: src/fr-application.c:57
+msgid "ARCHIVE"
+msgstr "ARCHIVE"
+
+#: src/fr-application.c:60
+msgid "Add files asking the name of the archive and quit the program"
+msgstr "Arhiwiň adyny sorap faýllary goş we programmadan çyk"
+
+#: src/fr-application.c:64
+msgid "Extract archives to the specified folder and quit the program"
+msgstr "Arhiwleri görkezilen bukja çykar we programmadan çyk"
+
+#: src/fr-application.c:65 src/fr-application.c:77
+msgid "FOLDER"
+msgstr "FOLDER"
+
+#: src/fr-application.c:68
+msgid "Extract archives asking the destination folder and quit the program"
+msgstr "Barmaly bukjany sorap arhiwleri çykar we programmadan çyk"
+
+#: src/fr-application.c:72
+msgid ""
+"Extract the contents of the archives in the archive folder and quit the "
+"program"
+msgstr "Arhiwleriň mazmunyny arhiw bukjasyna çykar we programmadan çyk"
+
+#: src/fr-application.c:76
+msgid "Default folder to use for the “--add” and “--extract” commands"
+msgstr "“--add” we “--extract” buýruklary üçin ulanyljak deslapky bukja"
+
+#: src/fr-application.c:80
+msgid "Create destination folder without asking confirmation"
+msgstr "Barmaly bukjany tassyklama soramazdan döret"
+
+#: src/fr-application.c:84
+msgid "Use the notification system to notify the operation completion"
+msgstr "Amalyň tamamlanandygyny habar bermek üçin bildiriş ulgamyny ulan"
+
+#: src/fr-application.c:87
+msgid "Start as a service"
+msgstr "Hyzmat hökmünde başla"
+
+#: src/fr-application.c:90
+msgid "Show version"
+msgstr "Wersiýany görkez"
+
+#: src/fr-application.c:489
+msgid "— Create and modify an archive"
+msgstr "— Arhiw döret we üýtget"
+
+#: src/fr-archive.c:1882
+msgid "You don’t have the right permissions."
+msgstr "Dogry rugsatlaryňyz ýok."
+
+#: src/fr-archive.c:1882
+msgid "This archive type cannot be modified"
+msgstr "Bu arhiw görnüşini üýtgedip bolmaýar"
+
+#: src/fr-archive.c:1896 src/fr-new-archive-dialog.c:885
+msgid "You can’t add an archive to itself."
+msgstr "Arhiwi özüne goşup bilmersiňiz."
+
+#. Translators: %s is a filename.
+#: src/fr-command-7z.c:299 src/fr-command-rar.c:542 src/fr-command-tar.c:327
+#, c-format
+msgid "Adding “%s”"
+msgstr "“%s” goşulýar"
+
+#. Translators: %s is a filename.
+#: src/fr-command-7z.c:453 src/fr-command-rar.c:674 src/fr-command-tar.c:448
+#, c-format
+msgid "Extracting “%s”"
+msgstr "“%s” çykarylýar"
+
+#. Translators: %s is a filename.
+#: src/fr-command-rar.c:623 src/fr-command-tar.c:393
+#, c-format
+msgid "Removing “%s”"
+msgstr "“%s” aýrylýar"
+
+#: src/fr-command-rar.c:816
+#, c-format
+msgid "Could not find the volume: %s"
+msgstr "Tomy tapyp bolmady: %s"
+
+#: src/fr-command-tar.c:403
+msgid "Deleting files from archive"
+msgstr "Faýllar arhiwden pozulýar"
+
+#: src/fr-command-tar.c:508
+msgid "Recompressing archive"
+msgstr "Arhiw täzeden gysylýar"
+
+#: src/fr-command-tar.c:847
+msgid "Decompressing archive"
+msgstr "Arhiw açylýar"
+
+#: src/fr-command.c:605
+#, c-format
+msgid "Archive not found"
+msgstr "Arhiw tapylmady"
+
+#: src/fr-file-selector-dialog.c:611 src/fr-file-selector-dialog.c:624
+msgid "Could not create the folder"
+msgstr "Bukjany döredip bolmady"
+
+#: src/fr-file-selector-dialog.c:649
+msgctxt "Window title"
+msgid "New Folder"
+msgstr "Täze bukja"
+
+#: src/fr-file-selector-dialog.c:650
+msgid "_Name:"
+msgstr "_Ady:"
+
+#: src/fr-file-selector-dialog.c:669
+msgid "Could not load the location"
+msgstr "Ýeri ýükläp bolmady"
+
+#: src/fr-file-selector-dialog.c:922
+msgid "New Folder"
+msgstr "Täze bukja"
+
+#: src/fr-location-bar.c:210
+msgid "Previous visited location"
+msgstr "Öňki baryp görlen ýer"
+
+#: src/fr-location-bar.c:218
+msgid "Next visited location"
+msgstr "Indiki baryp görlen ýer"
+
+#: src/fr-location-bar.c:226
+msgid "Parent location"
+msgstr "Ene ýer"
+
+#. Translators: after the colon there is a folder name.
+#: src/fr-location-bar.c:236 src/fr-window.c:4988
+msgid "_Location:"
+msgstr "_Ýeri:"
+
+#: src/fr-new-archive-dialog.c:340 src/fr-new-archive-dialog.c:392
+msgctxt "Window title"
+msgid "New Archive"
+msgstr "Täze arhiw"
+
+#: src/fr-new-archive-dialog.c:712
+msgid "Could not delete the old archive."
+msgstr "Köne arhiwi pozup bolmady."
+
+#: src/fr-new-archive-dialog.c:785 src/fr-new-archive-dialog.c:801
+#: src/fr-new-archive-dialog.c:841 src/fr-new-archive-dialog.c:860
+#: src/fr-new-archive-dialog.c:883 src/fr-window.c:2746
+msgid "Could not create the archive"
+msgstr "Arhiwi döredip bolmady"
+
+#: src/fr-new-archive-dialog.c:787
+msgid "You have to specify an archive name."
+msgstr "Arhiwiň adyny görkezmeli."
+
+#: src/fr-new-archive-dialog.c:843
+msgid "You don’t have permission to create an archive in this folder"
+msgstr "Bu bukjada arhiw döretmäge rugsadyňyz ýok"
+
+#. Translators: the name references to a filename.  This message can appear
+#. when renaming a file.
+#: src/fr-new-archive-dialog.c:862 src/glib-utils.c:980
+msgid "New name is the same as old one, please type other name."
+msgstr "Täze at köne at bilen birmeňzeş, başga at ýazyň."
+
+#: src/fr-new-archive-dialog.c:911
+#, c-format
+msgid "A file named “%s” already exists.  Do you want to replace it?"
+msgstr "“%s” atly faýl eýýäm bar.  Ony çalyşmak isleýärsiňizmi?"
+
+#: src/fr-new-archive-dialog.c:912
+#, c-format
+msgid ""
+"The file already exists in “%s”.  Replacing it will overwrite its contents."
+msgstr "Faýl “%s” içinde eýýäm bar.  Ony çalyşmak mazmunynyň üstünden ýazar."
+
+#: src/fr-new-archive-dialog.c:919 src/fr-window.c:5843
+msgid "_Replace"
+msgstr "_Çalyş"
+
+#. Translators: this is the name of the home directory.
+#: src/fr-places-sidebar.c:497 src/fr-window.c:4982
+msgid "Home"
+msgstr "Öý"
+
+#: src/fr-window-actions-callbacks.c:331
+msgctxt "Window title"
+msgid "Open"
+msgstr "Aç"
+
+#: src/fr-window-actions-callbacks.c:343
+msgid "All archives"
+msgstr "Ähli arhiwler"
+
+#: src/fr-window-actions-callbacks.c:350
+msgid "All files"
+msgstr "Ähli faýllar"
+
+#: src/fr-window.c:1107
+msgid "Operation completed"
+msgstr "Amal tamamlandy"
+
+#: src/fr-window.c:1486
+msgid "Folder"
+msgstr "Bukja"
+
+#: src/fr-window.c:1874
+msgid "[read only]"
+msgstr "[diňe okamak]"
+
+#. Translators: %s is a filename
+#: src/fr-window.c:2048 src/fr-window.c:2086
+#, c-format
+msgid "Creating “%s”"
+msgstr "“%s” döredilýär"
+
+#. Translators: %s is a filename
+#: src/fr-window.c:2052
+#, c-format
+msgid "Loading “%s”"
+msgstr "“%s” ýüklenýär"
+
+#. Translators: %s is a filename
+#: src/fr-window.c:2056
+#, c-format
+msgid "Reading “%s”"
+msgstr "“%s” okalýar"
+
+#. Translators: %s is a filename
+#: src/fr-window.c:2060
+#, c-format
+msgid "Deleting the files from “%s”"
+msgstr "“%s” içindäki faýllar pozulýar"
+
+#. Translators: %s is a filename
+#: src/fr-window.c:2064
+#, c-format
+msgid "Testing “%s”"
+msgstr "“%s” synagdan geçirilýär"
+
+#: src/fr-window.c:2067
+msgid "Getting the file list"
+msgstr "Faýl sanawy alynýar"
+
+#. Translators: %s is a filename
+#: src/fr-window.c:2071
+#, c-format
+msgid "Copying the files to add to “%s”"
+msgstr "“%s” goşmak üçin faýllar göçürilýär"
+
+#. Translators: %s is a filename
+#: src/fr-window.c:2075
+#, c-format
+msgid "Adding the files to “%s”"
+msgstr "Faýllar “%s” goşulýar"
+
+#. Translators: %s is a filename
+#: src/fr-window.c:2079
+#, c-format
+msgid "Extracting the files from “%s”"
+msgstr "Faýllar “%s” içinden çykarylýar"
+
+#: src/fr-window.c:2082
+msgid "Copying the extracted files to the destination"
+msgstr "Çykarylan faýllar barmaly ýere göçürilýär"
+
+#. Translators: %s is a filename
+#: src/fr-window.c:2091
+#, c-format
+msgid "Saving “%s”"
+msgstr "“%s” saklanýar"
+
+#. Translators: %s is a filename
+#: src/fr-window.c:2098
+#, c-format
+msgid "Renaming the files in “%s”"
+msgstr "“%s” içindäki faýllaryň ady üýtgedilýär"
+
+#. Translators: %s is a filename
+#: src/fr-window.c:2102
+#, c-format
+msgid "Updating the files in “%s”"
+msgstr "“%s” içindäki faýllar täzelenýär"
+
+#: src/fr-window.c:2397
+#, c-format
+msgid "%d file remaining"
+msgid_plural "%'d files remaining"
+msgstr[0] "%'d faýl galdy"
+
+#: src/fr-window.c:2401 src/fr-window.c:3043
+msgid "Please wait…"
+msgstr "Garaşyň…"
+
+#: src/fr-window.c:2511
+msgid "Extraction completed successfully"
+msgstr "Çykarmak üstünlikli tamamlandy"
+
+#: src/fr-window.c:2514
+msgid "_Show the Files"
+msgstr "Faýllary _görkez"
+
+#. Translators: %s is a filename
+#: src/fr-window.c:2532 src/fr-window.c:5342
+#, c-format
+msgid "“%s” created successfully"
+msgstr "“%s” üstünlikli döredildi"
+
+#: src/fr-window.c:2539
+msgid "_Open the Archive"
+msgstr "Arhiwi _aç"
+
+#: src/fr-window.c:2629 src/fr-window.c:2803
+msgid "Command exited abnormally."
+msgstr "Buýruk adaty däl tamamlandy."
+
+#: src/fr-window.c:2751
+msgid "An error occurred while extracting files."
+msgstr "Faýllar çykarylanda ýalňyşlyk ýüze çykdy."
+
+#: src/fr-window.c:2757 src/gtk-utils.c:717
+#, c-format
+msgid "Could not open “%s”"
+msgstr "“%s” açyp bolmady"
+
+#: src/fr-window.c:2762
+msgid "An error occurred while loading the archive."
+msgstr "Arhiw ýüklenende ýalňyşlyk ýüze çykdy."
+
+#: src/fr-window.c:2766
+msgid "An error occurred while deleting files from the archive."
+msgstr "Faýllar arhiwden pozulanda ýalňyşlyk ýüze çykdy."
+
+#: src/fr-window.c:2772
+msgid "An error occurred while adding files to the archive."
+msgstr "Faýllar arhiwe goşulanda ýalňyşlyk ýüze çykdy."
+
+#: src/fr-window.c:2776
+msgid "An error occurred while testing archive."
+msgstr "Arhiw synagdan geçirilende ýalňyşlyk ýüze çykdy."
+
+#: src/fr-window.c:2781
+msgid "An error occurred while saving the archive."
+msgstr "Arhiw saklananda ýalňyşlyk ýüze çykdy."
+
+#: src/fr-window.c:2785
+msgid "An error occurred while renaming the files."
+msgstr "Faýllaryň ady üýtgedilende ýalňyşlyk ýüze çykdy."
+
+#: src/fr-window.c:2789
+msgid "An error occurred while updating the files."
+msgstr "Faýllar täzelenende ýalňyşlyk ýüze çykdy."
+
+#: src/fr-window.c:2793
+msgid "An error occurred."
+msgstr "Ýalňyşlyk ýüze çykdy."
+
+#: src/fr-window.c:2799
+msgid "Command not found."
+msgstr "Buýruk tapylmady."
+
+#: src/fr-window.c:2977
+msgid "Test Result"
+msgstr "Synagyň netijesi"
+
+#: src/fr-window.c:3735 src/fr-window.c:4877 src/fr-window.c:6588
+msgid "New Archive"
+msgstr "Täze arhiw"
+
+#: src/fr-window.c:3773
+msgid ""
+"Do you want to add this file to the current archive or open it as a new "
+"archive?"
+msgstr ""
+"Bu faýly häzirki arhiwe goşmak ýa-da täze arhiw hökmünde açmak "
+"isleýärsiňizmi?"
+
+#: src/fr-window.c:3797
+msgid "Do you want to create a new archive with these files?"
+msgstr "Bu faýllar bilen täze arhiw döretmek isleýärsiňizmi?"
+
+#: src/fr-window.c:3800
+msgid "Create _Archive"
+msgstr "Arhiw _döret"
+
+#: src/fr-window.c:4072
+msgid "Folders"
+msgstr "Bukjalar"
+
+#: src/fr-window.c:4122 src/ui/file-selector.ui:116
+msgctxt "File"
+msgid "Size"
+msgstr "Ölçegi"
+
+#: src/fr-window.c:4123
+msgctxt "File"
+msgid "Type"
+msgstr "Görnüşi"
+
+#: src/fr-window.c:4124 src/ui/file-selector.ui:135
+msgctxt "File"
+msgid "Modified"
+msgstr "Üýtgedilen"
+
+#: src/fr-window.c:4125
+msgctxt "File"
+msgid "Location"
+msgstr "Ýeri"
+
+#: src/fr-window.c:4134 src/ui/file-selector.ui:80
+msgctxt "File"
+msgid "Name"
+msgstr "Ady"
+
+#: src/fr-window.c:4866
+msgid "No Archive Opened"
+msgstr "Arhiw açylmady"
+
+#: src/fr-window.c:4867
+msgid "Open an archive or create a new one."
+msgstr "Arhiw açyň ýa-da täzesini dörediň."
+
+#: src/fr-window.c:4872 src/fr-window.c:5347 src/ui/menus.ui:7
+#: src/ui/menus.ui:52 src/ui/menus.ui:88
+msgctxt "Action"
+msgid "Open"
+msgstr "Aç"
+
+#: src/fr-window.c:4927
+msgctxt "Action"
+msgid "_Extract…"
+msgstr "_Çykar…"
+
+#: src/fr-window.c:4932
+msgid "Extract Files"
+msgstr "Faýllary çykar"
+
+#: src/fr-window.c:4936
+msgctxt "Action"
+msgid "Add Files"
+msgstr "Faýl goş"
+
+#: src/fr-window.c:4953
+msgid "Main Menu"
+msgstr "Esasy menýu"
+
+#: src/fr-window.c:4961
+msgid "Search"
+msgstr "Gözleg"
+
+#: src/fr-window.c:4976
+msgid "Back"
+msgstr "Yza"
+
+#: src/fr-window.c:4978
+msgid "Forward"
+msgstr "Öňe"
+
+#: src/fr-window.c:4980
+msgid "Up"
+msgstr "Ýokary"
+
+#: src/fr-window.c:5831
+#, c-format
+msgid "Replace file “%s”?"
+msgstr "“%s” faýly çalşylsynmy?"
+
+#: src/fr-window.c:5834
+#, c-format
+msgid "Another file with the same name already exists in “%s”."
+msgstr "“%s” içinde şol bir atly başga faýl eýýäm bar."
+
+#: src/fr-window.c:5840
+msgid "Replace _All"
+msgstr "_Hemmesini çalyş"
+
+#: src/fr-window.c:5841
+msgid "Replace _Nothing"
+msgstr "_Hiç birini çalyşma"
+
+#: src/fr-window.c:5842
+msgid "_Skip"
+msgstr "_Geç"
+
+#: src/fr-window.c:6781 src/fr-window.c:7147
+#, c-format
+msgid "Could not save the archive “%s”"
+msgstr "“%s” arhiwini saklap bolmady"
+
+#: src/fr-window.c:6913
+msgid "Save"
+msgstr "Sakla"
+
+#: src/fr-window.c:7240
+msgid "Last Output"
+msgstr "Soňky çykyş"
+
+#: src/fr-window.c:7475
+#, c-format
+msgid ""
+"A folder named “%s” already exists.\n"
+"\n"
+"%s"
+msgstr ""
+"“%s” atly bukja eýýäm bar.\n"
+"\n"
+"%s"
+
+#: src/fr-window.c:7475 src/fr-window.c:7477
+msgid "Please use a different name."
+msgstr "Başga at ulanyň."
+
+#: src/fr-window.c:7477
+#, c-format
+msgid ""
+"A file named “%s” already exists.\n"
+"\n"
+"%s"
+msgstr ""
+"“%s” atly faýl eýýäm bar.\n"
+"\n"
+"%s"
+
+#: src/fr-window.c:7549 src/fr-window.c:7564
+msgid "Could not rename the folder"
+msgstr "Bukjanyň adyny üýtgedip bolmady"
+
+#: src/fr-window.c:7549 src/fr-window.c:7564
+msgid "Could not rename the file"
+msgstr "Faýlyň adyny üýtgedip bolmady"
+
+#: src/fr-window.c:7652
+msgid "Rename"
+msgstr "Adyny üýtget"
+
+#: src/fr-window.c:7653
+msgid "_New folder name:"
+msgstr "_Täze bukja ady:"
+
+#: src/fr-window.c:7653
+msgid "_New file name:"
+msgstr "_Täze faýl ady:"
+
+#: src/fr-window.c:7657
+msgid "_Rename"
+msgstr "_Adyny üýtget"
+
+#: src/fr-window.c:8000
+msgid "Source and destination are the same."
+msgstr "Çeşme we barmaly ýer birmeňzeş."
+
+#. Translators: %s are archive filenames
+#: src/fr-window.c:8049
+#, c-format
+msgid "Moving the files from “%s” to “%s”"
+msgstr "Faýllar “%s”-dan “%s”-a geçirilýär"
+
+#. Translators: %s are archive filenames
+#: src/fr-window.c:8052
+#, c-format
+msgid "Copying the files from “%s” to “%s”"
+msgstr "Faýllar “%s”-dan “%s”-a göçürilýär"
+
+#: src/fr-window.c:8130
+msgid "Paste Selection"
+msgstr "Saýlawy goý"
+
+#: src/fr-window.c:8131
+msgid "_Destination folder:"
+msgstr "_Barmaly bukja:"
+
+#: src/fr-window.c:8135
+msgid "_Paste"
+msgstr "_Goý"
+
+#. Translators: the name references to a filename.  This message can appear
+#. when renaming a file.
+#: src/glib-utils.c:975
+msgid "New name is void, please type a name."
+msgstr "Täze at boş, at ýazyň."
+
+#. Translators: the %s references to a filename.  This message can appear when
+#. renaming a file.
+#: src/glib-utils.c:985
+#, c-format
+msgid ""
+"Name “%s” is not valid because it contains at least one of the following "
+"characters: %s, please type other name."
+msgstr ""
+"“%s” ady nädogry, sebäbi onda aşakdaky nyşanlaryň iň bolmanda biri bar: %s, "
+"başga at ýazyň."
+
+#: src/gtk-utils.c:211
+msgid "C_ommand Line Output:"
+msgstr "_Buýruk setiriniň çykyşy:"
+
+#: src/gtk-utils.c:366
+msgid "Change password visibility"
+msgstr "Açar söz görünişini çalyş"
+
+#: src/gtk-utils.h:29
+msgid "_Add"
+msgstr "_Goş"
+
+#: src/gtk-utils.h:30
+msgid "_Cancel"
+msgstr "_Ýatyr"
+
+#: src/gtk-utils.h:31
+msgid "_Close"
+msgstr "_Ýap"
+
+#: src/gtk-utils.h:32
+msgid "C_reate"
+msgstr "_Döret"
+
+#: src/gtk-utils.h:33
+msgid "_Extract"
+msgstr "_Çykar"
+
+#: src/gtk-utils.h:34
+msgid "_Open"
+msgstr "_Aç"
+
+#: src/gtk-utils.h:35
+msgid "_Save"
+msgstr "_Sakla"
+
+#: src/ui/add-dialog-options.ui:7
+msgid "Load Options"
+msgstr "Opsiýalary ýükle"
+
+#: src/ui/add-dialog-options.ui:11
+msgid "Save Options"
+msgstr "Opsiýalary sakla"
+
+#: src/ui/add-dialog-options.ui:15
+msgid "Reset Options"
+msgstr "Opsiýalary başlangyç ýagdaýa getir"
+
+#: src/ui/add-dialog-options.ui:38
+msgid "Include _files:"
+msgstr "_Faýllary goş:"
+
+#: src/ui/add-dialog-options.ui:50
+msgid "E_xclude files:"
+msgstr "Faýllary _aýyr:"
+
+#: src/ui/add-dialog-options.ui:62
+msgid "_Exclude folders:"
+msgstr "Bukjalary _aýyr:"
+
+#: src/ui/add-dialog-options.ui:110
+msgid "Add only if _newer"
+msgstr "Diňe _täze bolsa goş"
+
+#: src/ui/add-dialog-options.ui:117
+msgid "_Follow symbolic links"
+msgstr "Simwoliki salgylanmalara _eýer"
+
+#: src/ui/ask-password.ui:29
+msgid "_Password:"
+msgstr "_Açar söz:"
+
+#: src/ui/delete.ui:12 src/ui/extract-dialog-options.ui:16
+msgid "_All files"
+msgstr "_Ähli faýllar"
+
+#: src/ui/delete.ui:20 src/ui/extract-dialog-options.ui:23
+msgid "_Selected files"
+msgstr "_Saýlanan faýllar"
+
+#: src/ui/delete.ui:31 src/ui/extract-dialog-options.ui:34
+msgid "_Files:"
+msgstr "_Faýllar:"
+
+#: src/ui/extract-dialog-options.ui:58
+msgid "_Keep directory structure"
+msgstr "Bukja gurluşyny _sakla"
+
+#: src/ui/extract-dialog-options.ui:65
+msgid "Do not _overwrite newer files"
+msgstr "Täze faýllaryň üstünden _ýazma"
+
+#: src/ui/file-selector.ui:7
+msgid "_Select All"
+msgstr "_Hemmesini saýla"
+
+#: src/ui/file-selector.ui:11
+msgid "Dese_lect All"
+msgstr "Saýlawy _aýyr"
+
+#: src/ui/file-selector.ui:17
+msgid "Show Hidden Files"
+msgstr "Gizlin faýllary görkez"
+
+#: src/ui/gears-menu.ui:8
+msgid "_New Archive…"
+msgstr "_Täze arhiw…"
+
+#: src/ui/gears-menu.ui:12
+msgid "_Open…"
+msgstr "_Aç…"
+
+#: src/ui/gears-menu.ui:17
+msgid "_Save As…"
+msgstr "Başga at bilen _sakla…"
+
+#: src/ui/gears-menu.ui:21
+msgid "Pass_word…"
+msgstr "Açar _söz…"
+
+#: src/ui/gears-menu.ui:25
+msgid "_Test Integrity"
+msgstr "Bitewiligi _synag et"
+
+#: src/ui/gears-menu.ui:29
+msgid "_Properties"
+msgstr "_Häsiýetler"
+
+#: src/ui/gears-menu.ui:35
+msgid "View All _Files"
+msgstr "Ähli _faýllary gör"
+
+#: src/ui/gears-menu.ui:40
+msgid "View as a F_older"
+msgstr "_Bukja hökmünde gör"
+
+#: src/ui/gears-menu.ui:46
+msgid "Side_bar"
+msgstr "Gapdal _panel"
+
+#: src/ui/gears-menu.ui:53
+msgid "_Keyboard Shortcuts"
+msgstr "_Klawiatura gysga ýollary"
+
+#: src/ui/gears-menu.ui:57
+msgid "_Help"
+msgstr "_Kömek"
+
+#: src/ui/gears-menu.ui:61
+msgid "_About File Roller"
+msgstr "File Roller _hakynda"
+
+#: src/ui/help-overlay.ui:12
+msgctxt "shortcut window"
+msgid "General"
+msgstr "Umumy"
+
+#: src/ui/help-overlay.ui:16
+msgctxt "shortcut window"
+msgid "Show help"
+msgstr "Kömegi görkez"
+
+#: src/ui/help-overlay.ui:22
+msgctxt "shortcut window"
+msgid "Keyboard shortcuts"
+msgstr "Klawiatura gysga ýollary"
+
+#: src/ui/help-overlay.ui:28
+msgctxt "shortcut window"
+msgid "Close window"
+msgstr "Penjiräni ýap"
+
+#: src/ui/help-overlay.ui:34
+msgctxt "shortcut window"
+msgid "Quit"
+msgstr "Çyk"
+
+#: src/ui/help-overlay.ui:41
+msgctxt "shortcut window"
+msgid "Archive"
+msgstr "Arhiw"
+
+#: src/ui/help-overlay.ui:45
+msgctxt "shortcut window"
+msgid "Create new archive"
+msgstr "Täze arhiw döret"
+
+#: src/ui/help-overlay.ui:51
+msgctxt "shortcut window"
+msgid "Open an archive"
+msgstr "Arhiw aç"
+
+#: src/ui/help-overlay.ui:57
+msgctxt "shortcut window"
+msgid "Extract files from the archive"
+msgstr "Arhiwden faýllary çykar"
+
+#: src/ui/help-overlay.ui:63
+msgctxt "shortcut window"
+msgid "Add files to the archive"
+msgstr "Arhiwe faýl goş"
+
+#: src/ui/help-overlay.ui:69
+msgctxt "shortcut window"
+msgid "Save with another name"
+msgstr "Başga at bilen sakla"
+
+#: src/ui/help-overlay.ui:75
+msgctxt "shortcut window"
+msgid "View archive properties"
+msgstr "Arhiwiň häsiýetlerini gör"
+
+#: src/ui/help-overlay.ui:81
+msgctxt "shortcut window"
+msgid "Rename file or folder in an archive"
+msgstr "Arhiwdäki faýlyň ýa-da bukjanyň adyny üýtget"
+
+#: src/ui/help-overlay.ui:88
+msgctxt "shortcut window"
+msgid "View"
+msgstr "Görnüş"
+
+#: src/ui/help-overlay.ui:92
+msgctxt "shortcut window"
+msgid "Display the tree view of the folders in the side pane"
+msgstr "Gapdal panelde bukjalaryň agaç görnüşini görkez"
+
+#: src/ui/help-overlay.ui:98
+msgctxt "shortcut window"
+msgid "View the content of an archive as a list of files"
+msgstr "Arhiwiň mazmunyny faýllaryň sanawy hökmünde gör"
+
+#: src/ui/help-overlay.ui:104
+msgctxt "shortcut window"
+msgid "View the content of an archive as a folder structure"
+msgstr "Arhiwiň mazmunyny bukja gurluşy hökmünde gör"
+
+#: src/ui/help-overlay.ui:110
+msgctxt "shortcut window"
+msgid "Refresh"
+msgstr "Täzele"
+
+#: src/ui/help-overlay.ui:116
+msgctxt "shortcut window"
+msgid "Focus the location"
+msgstr "Ýere fokus ber"
+
+#: src/ui/help-overlay.ui:123
+msgctxt "shortcut window"
+msgid "Common"
+msgstr "Umumy"
+
+#: src/ui/help-overlay.ui:127
+msgctxt "shortcut window"
+msgid "Find"
+msgstr "Tap"
+
+#: src/ui/help-overlay.ui:133
+msgctxt "shortcut window"
+msgid "Select all"
+msgstr "Hemmesini saýla"
+
+#: src/ui/help-overlay.ui:139
+msgctxt "shortcut window"
+msgid "Deselect all"
+msgstr "Saýlawy aýyr"
+
+#: src/ui/help-overlay.ui:145
+msgctxt "shortcut window"
+msgid "Delete files or folders from an archive"
+msgstr "Arhiwden faýllary ýa-da bukjalary poz"
+
+#: src/ui/help-overlay.ui:151
+msgctxt "shortcut window"
+msgid "Stop the operation"
+msgstr "Amaly togtat"
+
+#: src/ui/menus.ui:11
+msgid "_Open With…"
+msgstr "Şunuň bilen _aç…"
+
+#: src/ui/menus.ui:15
+msgid "Open _Item Location"
+msgstr "Elementiň _ýerini aç"
+
+#: src/ui/menus.ui:22 src/ui/menus.ui:58 src/ui/menus.ui:94
+msgid "_Extract…"
+msgstr "_Çykar…"
+
+#: src/ui/menus.ui:28 src/ui/menus.ui:64 src/ui/menus.ui:100
+msgid "Cut"
+msgstr "Kes"
+
+#: src/ui/menus.ui:32 src/ui/menus.ui:68 src/ui/menus.ui:104
+msgid "Copy"
+msgstr "Göçür"
+
+#: src/ui/menus.ui:36 src/ui/menus.ui:72 src/ui/menus.ui:108
+msgid "Paste"
+msgstr "Goý"
+
+#: src/ui/menus.ui:40 src/ui/menus.ui:76 src/ui/menus.ui:112
+msgid "_Rename…"
+msgstr "Adyny _üýtget…"
+
+#: src/ui/new-archive-dialog.ui:15
+msgid "File"
+msgstr "Faýl"
+
+#: src/ui/new-archive-dialog.ui:31
+msgid "Extension"
+msgstr "Giňeltme"
+
+#: src/ui/new-archive-dialog.ui:40 src/ui/properties.ui:52
+msgid "Location"
+msgstr "Ýeri"
+
+#: src/ui/new-archive-dialog.ui:78
+msgid "Encrypt"
+msgstr "Şifrle"
+
+#: src/ui/new-archive-dialog.ui:79
+msgid "Ask a password to extract the files"
+msgstr "Faýllary çykarmak üçin açar söz sora"
+
+#: src/ui/new-archive-dialog.ui:87
+msgid "Encrypt File List"
+msgstr "Faýl sanawyny şifrle"
+
+#: src/ui/new-archive-dialog.ui:88
+msgid "Ask the password to see the file list"
+msgstr "Faýl sanawyny görmek üçin açar söz sora"
+
+#: src/ui/new-archive-dialog.ui:108
+msgid "Split in Volumes"
+msgstr "Tomlara böl"
+
+#: src/ui/new-archive-dialog.ui:109
+msgid "Split the archive in smaller files"
+msgstr "Arhiwi has kiçi faýllara böl"
+
+#. File size
+#: src/ui/new-archive-dialog.ui:112
+msgid "Size"
+msgstr "Ölçegi"
+
+#. Short for Megabytes
+#: src/ui/new-archive-dialog.ui:130
+msgid "MB"
+msgstr "MB"
+
+#: src/ui/password.ui:30
+msgid "_Encrypt the file list"
+msgstr "Faýl sanawyny _şifrle"
+
+#: src/ui/properties.ui:98
+msgid "Last Modified"
+msgstr "Soňky üýtgedilen"
+
+#: src/ui/properties.ui:126
+msgid "Type"
+msgstr "Görnüşi"
+
+#: src/ui/properties.ui:158
+msgid "Compressed Size"
+msgstr "Gysylan ölçegi"
+
+#: src/ui/properties.ui:186
+msgid "Uncompressed Size"
+msgstr "Gysylmadyk ölçegi"
+
+#: src/ui/properties.ui:214
+msgid "Compression Ratio"
+msgstr "Gysyş derejesi"
+
+#: src/ui/properties.ui:242
+msgctxt "properties dialog"
+msgid "Number of Files"
+msgstr "Faýllaryň sany"
+
+#: src/ui/update.ui:33
+msgid "S_elect the files you want to update:"
+msgstr "Täzelemek isleýän faýllaryňyzy _saýlaň:"

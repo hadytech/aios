@@ -1,0 +1,36 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-clocks master\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-clocks/issues/\n"
+"POT-Creation-Date: 2025-03-26 14:06+0000\n"
+"PO-Revision-Date: 2025-03-31 11:31+0500\n"
+"Last-Translator: \n"
+"Language-Team: Uzbek (Latin) <uz@li.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: AIOS translation (AI-made, review by a native speaker before submitting)\n"
+
+#: data/ui/alarm-face.ui:14
+msgid "Add A_larm…"
+msgstr "Signal _qoʻshish…"
+
+#: data/ui/alarm-setup-dialog.ui:138
+msgid "R_emove Alarm"
+msgstr "Signalni _olib tashlash"
+
+#: data/ui/stopwatch-face.ui:100 data/ui/timer-face.ui:27
+#: src/stopwatch-face.vala:202
+msgid "St_art"
+msgstr "_Boshlash"
+
+#: data/ui/window.ui:55
+msgid "Ala_rms"
+msgstr "_Signallar"
+
+#: src/stopwatch-face.vala:181
+msgid "R_esume"
+msgstr "_Davom ettirish"

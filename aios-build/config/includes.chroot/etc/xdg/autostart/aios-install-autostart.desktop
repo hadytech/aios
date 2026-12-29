@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=AIOS'ni ornatış
+Exec=sh -c 'grep -qw aios.install /proc/cmdline && exec install-debian'
+OnlyShowIn=GNOME;
+NoDisplay=true
+X-GNOME-Autostart-enabled=true

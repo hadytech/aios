@@ -1,0 +1,5 @@
+# Newest stable kernel from backports, with its firmware, microcode and the NVIDIA driver built
+# for it. aios-release-upgrade rewrites the code name when AIOS moves to the next Debian release.
+Package: linux-image-* linux-headers-* linux-kbuild-* linux-base firmware-* intel-microcode amd64-microcode nvidia-* libnvidia-* *-dkms dkms
+Pin: release n=trixie-backports
+Pin-Priority: 990

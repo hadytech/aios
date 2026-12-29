@@ -1,0 +1,98 @@
+#!/usr/bin/python3
+"""AIOS USB agent (runs in the owner's session).
+
+USBGuard blocks every USB device it doesn't know. When one is plugged in while the screen is
+unlocked, this asks: allow it or not. An allowed device is remembered, so it works everywhere
+from then on, the lock screen included. While the screen is locked nothing is asked and
+unknown devices stay blocked (BadUSB, "USB Rubber Ducky"); they are offered after unlocking.
+A device that says it is a keyboard but also has storage gets a warning: that is how a
+keystroke-injection stick usually looks.
+"""
+import gettext, sys
+import gi
+gi.require_version("Gio", "2.0")
+from gi.repository import Gio, GLib
+
+gettext.textdomain("aios")
+_ = gettext.gettext
+INSERT, BLOCK, ALLOW = 1, 1, 0
+KIND = {"03": "input", "08": "storage", "0e": "camera", "01": "audio", "02": "network", "e0": "wireless", "07": "printer", "06": "camera"}
+
+
+class Agent:
+    def __init__(self):
+        self.sys = Gio.bus_get_sync(Gio.BusType.SYSTEM, None)
+        self.ses = Gio.bus_get_sync(Gio.BusType.SESSION, None)
+        self.waiting = {}      # notification id -> device id
+        self.while_locked = {}  # device id -> description
+        self.sys.signal_subscribe("org.usbguard1", "org.usbguard.Devices1", "DevicePresenceChanged",
+                                  "/org/usbguard1/Devices", None, Gio.DBusSignalFlags.NONE, self.on_device)
+        self.ses.signal_subscribe("org.freedesktop.Notifications", "org.freedesktop.Notifications", "ActionInvoked",
+                                  "/org/freedesktop/Notifications", None, Gio.DBusSignalFlags.NONE, self.on_action)
+        self.ses.signal_subscribe("org.gnome.ScreenSaver", "org.gnome.ScreenSaver", "ActiveChanged",
+                                  "/org/gnome/ScreenSaver", None, Gio.DBusSignalFlags.NONE, self.on_lock)
+
+    def locked(self):
+        try:
+            return self.ses.call_sync("org.gnome.ScreenSaver", "/org/gnome/ScreenSaver", "org.gnome.ScreenSaver",
+                                      "GetActive", None, GLib.VariantType("(b)"), Gio.DBusCallFlags.NONE, 2000, None).unpack()[0]
+        except GLib.Error:
+            return True
+
+    @staticmethod
+    def describe(attrs):
+        name = attrs.get("name") or attrs.get("id", "USB")
+        ifs = attrs.get("with-interface", "").replace("{", " ").replace("}", " ").split()
+        kinds = sorted({KIND.get(i[:2], "other") for i in ifs if ":" in i}) or ["other"]
+        return name, kinds
+
+    def on_device(self, conn, sender, path, iface, signal, params):
+        dev_id, event, target, rule, attrs = params.unpack()
+        if event != INSERT or target != BLOCK:
+            return
+        name, kinds = self.describe(attrs)
+        if self.locked():
+            self.while_locked[dev_id] = (name, kinds)
+            return
+        self.ask(dev_id, name, kinds)
+
+    def on_lock(self, conn, sender, path, iface, signal, params):
+        if params.unpack()[0]:
+            return
+        for dev_id, (name, kinds) in list(self.while_locked.items()):
+            self.ask(dev_id, name, kinds, while_locked=True)
+        self.while_locked.clear()
+
+    def ask(self, dev_id, name, kinds, while_locked=False):
+        title = _("Allow this USB device?") if not while_locked else _("A USB device was plugged in while the screen was locked")
+        body = _("%s is blocked until you allow it.") % name
+        if "input" in kinds and len(kinds) > 1:
+            body += " " + _("It says it is a keyboard or mouse and also something else. If you plugged in a flash drive, do not allow it.")
+        elif "input" in kinds:
+            body += " " + _("It is a keyboard or mouse. Allow it only if you plugged it in yourself.")
+        actions = ["allow", _("Allow"), "deny", _("Keep blocked")]
+        try:
+            nid = self.ses.call_sync("org.freedesktop.Notifications", "/org/freedesktop/Notifications",
+                                     "org.freedesktop.Notifications", "Notify",
+                                     GLib.Variant("(susssasa{sv}i)", ("AIOS", 0, "media-removable-symbolic", title, body, actions,
+                                                                     {"urgency": GLib.Variant("y", 2), "resident": GLib.Variant("b", True)}, 0)),
+                                     GLib.VariantType("(u)"), Gio.DBusCallFlags.NONE, 3000, None).unpack()[0]
+            self.waiting[nid] = dev_id
+        except GLib.Error as e:
+            print("notify failed:", e.message, file=sys.stderr)
+
+    def on_action(self, conn, sender, path, iface, signal, params):
+        nid, action = params.unpack()
+        dev_id = self.waiting.pop(nid, None)
+        if dev_id is None or action != "allow" or self.locked():
+            return
+        try:   # permanent: the device is remembered by its serial and port, so it works on the lock screen too
+            self.sys.call_sync("org.usbguard1", "/org/usbguard1/Devices", "org.usbguard.Devices1", "applyDevicePolicy",
+                               GLib.Variant("(uub)", (dev_id, ALLOW, True)), None, Gio.DBusCallFlags.NONE, 5000, None)
+        except GLib.Error as e:
+            print("allow failed:", e.message, file=sys.stderr)
+
+
+if __name__ == "__main__":
+    Agent()
+    GLib.MainLoop().run()

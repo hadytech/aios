@@ -1,0 +1,9 @@
+#!/bin/sh
+# Trust the devices connected the first time USB blocking starts (the computer's own keyboard,
+# touchpad, camera and whatever the owner has plugged in at install).
+R=/etc/usbguard/rules.conf
+if [ ! -s "$R" ] || ! grep -q '^allow' "$R"; then
+  usbguard generate-policy --no-hashes > "$R.new" 2>/dev/null && [ -s "$R.new" ] && mv "$R.new" "$R" && chmod 600 "$R"
+  rm -f "$R.new"
+fi
+exit 0

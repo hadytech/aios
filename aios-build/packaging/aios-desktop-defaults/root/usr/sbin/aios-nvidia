@@ -1,0 +1,21 @@
+#!/bin/sh
+# Install the NVIDIA driver (non-free) and, with Secure Boot on, enrol the DKMS signing key.
+# Messages are Khorezmian; commands stay English.
+set -e
+[ "$(id -u)" -eq 0 ] || { echo "Bu buyruq root huquqı bilän işläydir: sudo aios-nvidia"; exit 1; }
+if ! lspci -nn | grep -qi 'nvidia'; then
+  echo "Bu kompyuterdä NVIDIA grafika kartası tapılmadı."; exit 0
+fi
+echo "NVIDIA drayveri ornatılmaqta…"
+apt-get update
+apt-get install -y linux-headers-amd64 nvidia-kernel-dkms nvidia-driver firmware-misc-nonfree
+apt-get install -y firmware-nvidia-gsp 2>/dev/null || true
+if mokutil --sb-state 2>/dev/null | grep -qi 'enabled'; then
+  echo
+  echo "Secure Boot yaqıq. Drayver işläşi üçün DKMS açarını tanıtış gäräk."
+  echo "Hazır bir martalıq parol soraladır. Qayta başlağanda kök ekranda"
+  echo "«Enroll MOK» → «Continue» → «Yes» ni saylang va şu parolnı kiriting."
+  mokutil --import /var/lib/dkms/mok.pub
+fi
+echo
+echo "Tayyar. Kompyuterni qayta başlang."

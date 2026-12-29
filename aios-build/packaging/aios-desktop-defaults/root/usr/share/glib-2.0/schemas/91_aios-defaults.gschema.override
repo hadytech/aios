@@ -1,0 +1,35 @@
+# AIOS desktop defaults: keyboard, privacy, security, updates.
+[org.gnome.desktop.input-sources]
+sources=[('xkb', 'uz+aios'), ('xkb', 'tm')]
+
+[org.gnome.system.location]
+enabled=false
+
+[org.gnome.desktop.privacy]
+report-technical-problems=false
+send-software-usage-stats=false
+remove-old-temp-files=true
+remove-old-trash-files=true
+old-files-age=uint32 30
+
+[org.gnome.desktop.notifications]
+show-in-lock-screen=false
+
+[org.gnome.desktop.media-handling]
+autorun-never=true
+
+[org.gnome.desktop.screensaver]
+lock-enabled=true
+
+[org.gnome.desktop.session]
+idle-delay=uint32 300
+
+[org.gnome.software]
+download-updates=true
+allow-updates=true
+
+[org.gnome.desktop.peripherals.touchpad]
+tap-to-click=true
+
+[org.gnome.mutter]
+experimental-features=['scale-monitor-framebuffer']

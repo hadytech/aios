@@ -1,0 +1,22 @@
+# AIOS desktop defaults: wallpaper and accent colour.
+# Installed to /usr/share/glib-2.0/schemas/, then: glib-compile-schemas /usr/share/glib-2.0/schemas
+[org.gnome.desktop.background]
+picture-uri='file:///usr/share/backgrounds/aios/02-ichan-qala-devori.jpg'
+picture-uri-dark='file:///usr/share/backgrounds/aios/05-qizilqum-tun.jpg'
+picture-options='zoom'
+primary-color='#08112a'
+
+[org.gnome.desktop.screensaver]
+picture-uri='file:///usr/share/backgrounds/aios/aios-naqsh-dark.png'
+picture-options='zoom'
+primary-color='#08112a'
+
+[org.gnome.desktop.interface]
+accent-color='teal'
+color-scheme='prefer-dark'
+# AIOS type: IBM Plex (interface, reading, terminal)
+font-name='IBM Plex Sans 11'
+document-font-name='IBM Plex Serif 11'
+monospace-font-name='IBM Plex Mono 11'
+font-antialiasing='rgba'
+font-hinting='slight'

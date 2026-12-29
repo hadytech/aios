@@ -1,0 +1,542 @@
+{
+"0": [
+"Dastlabki sazlama",
+"Ilkinji sazlama"
+],
+"1": [
+"_Indiki",
+"_Keyingisi"
+],
+"2": [
+"_Kabul et",
+"_Qabul qılış"
+],
+"3": [
+"_Geç",
+"_Ötkäzip yiberiş"
+],
+"4": [
+"_Öňki",
+"_Aldınğı"
+],
+"5": [
+"_Ýatyr",
+"_Bekar qılış"
+],
+"6": [
+"Bar bolan ulanyjy tertibini mejbury ulan",
+"Bar faydalanuvçı rejimini mäjbur qılış"
+],
+"7": [
+"— GNOME ilkinji sazlamasy",
+"— GNOME ilkinji sazlaması"
+],
+"8": [
+"Hasaby keşläp bolmady",
+"Hisobnı keşläp bolmadı"
+],
+"9": [
+"Hasaby hasaba alyp bolmady",
+"Hisobnı ruyxattan ötkäzip bolmadı"
+],
+"10": [
+"Bu domen bilen tanamagyň goldanýan usuly ýok",
+"Bu domen bilän autentifikatsiyanıng qollanadığan usulı yoq"
+],
+"11": [
+"Domene goşulyp bolmady",
+"Domengä qoşılıp bolmadı"
+],
+"12": [
+"Domene girip bolmady",
+"Domengä kirip bolmadı"
+],
+"13": [
+"Kärhana girişi",
+"Korxona kirişi"
+],
+"14": [
+"Kärhana girişi merkezden dolandyrylýan bar bolan ulanyjy hasabyny bu enjamda ulanmaga mümkinçilik berýär. Bu hasap bilen internetdäki kompaniýa çeşmelerine hem girip bilersiňiz.",
+"Korxona kirişi märkäzdän başqarıladığan bar faydalanuvçı hisobını bu qurılmada işlätiş imkanını berädir. Bu hisob bilän internettägi kompaniya resurslarıgä häm kirä alasız."
+],
+"15": [
+"_Domen",
+"_Domen"
+],
+"16": [
+"_Ulanyjy ady",
+"_Faydalanuvçı atı"
+],
+"17": [
+"_Açarsöz",
+"_Parol"
+],
+"18": [
+"Kärhana domeni ýa-da realm ady",
+"Korxona domeni yaki realm atı"
+],
+"19": [
+"Domen administratorynyň girişi",
+"Domen administratorı kirişi"
+],
+"20": [
+"Kärhana girişlerini ulanmak üçin bu kompýuter domene ýazylmaly. Tor administratoryňyz domen açarsözüni şu ýere girizsin we kompýuteriňiz üçin gaýtalanmaýan at saýlaň.",
+"Korxona kirişlärini işlätiş üçün bu kompyuter domengä yazılğan bolışı gäräk. Tarmaq administratorınggız domen parolını şu yerä kiritsin va kompyuteringgiz üçün yağana at saylang."
+],
+"21": [
+"_Kompýuter",
+"_Kompyuter"
+],
+"22": [
+"Administrator _ady",
+"Administrator _atı"
+],
+"23": [
+"Administrator açarsözi",
+"Administrator parolı"
+],
+"24": [
+"_Dowam et",
+"_Davam etiş"
+],
+"25": [
+"Sazlamany tamamlamak üçin birnäçe maglumat gerek.",
+"Sazlamanı tügätiş üçün bir neçä maʼlumat gäräk."
+],
+"26": [
+"Administrator",
+"Administrator"
+],
+"27": [
+"'%s' ulanyjysyny döredip bolmady: ",
+"'%s' faydalanuvçısını yaratıp bolmadı: "
+],
+"28": [
+"Awatary üýtget",
+"Avatarnı özgärtiş"
+],
+"29": [
+"Awatary aýyr",
+"Avatarnı alıp taşlaş"
+],
+"30": [
+"Siz barada",
+"Siz haqıda"
+],
+"31": [
+"At we ulanyjy adyny giriziň. Surat hem saýlap bilersiňiz.",
+"At va faydalanuvçı atını kiriting. Surat häm saylay alasız."
+],
+"32": [
+"_Doly ady",
+"_Tolıq atı"
+],
+"33": [
+"Bu ulanyjy üçin _ene-atanyň gözegçiligini sazla",
+"Bu faydalanuvçı üçün _ata-ana nazaratını sazlaş"
+],
+"34": [
+"Öz açarsözüni bellemeli ene-ata ýa-da gözegçi üçin.",
+"Öz parolını qoyuşı gäräk bolğan ata-ana yaki nazaratçı üçün."
+],
+"35": [
+"_Kärhana girişi",
+"_Korxona kirişi"
+],
+"36": [
+"Kärhana girişini sazlamak üçin internete birigiň.",
+"Korxona kirişini sazlaş üçün internetgä ulanıng."
+],
+"37": [
+"Bu görnüşli domene awtomatik goşulyp bolmaýar",
+"Bu turdağı domengä avtomatik qoşılıp bolmaydır"
+],
+"38": [
+"Şeýle domen ýa-da realm tapylmady",
+"Bunday domen yaki realm tapılmadı"
+],
+"39": [
+"%2$s domeninde %1$s hökmünde girip bolmaýar",
+"%2$s domenidä %1$s sıfatıda kirip bolmaydır"
+],
+"40": [
+"Açarsöz nädogry, täzeden synanyşyň",
+"Parol notoğrı, qaytadan sınap köring"
+],
+"41": [
+"%s domenine birigip bolmady: %s",
+"%s domenigä ulanıp bolmadı: %s"
+],
+"42": [
+"Bagyşlaň, bu ulanyjy ady elýeterli däl. Başgasyny synap görüň.",
+"Keçirasız, bu faydalanuvçı atı band. Başqasını sınap köring."
+],
+"43": [
+"Ulanyjy ady gaty uzyn.",
+"Faydalanuvçı atı juda uzun."
+],
+"44": [
+"Ulanyjy ady a-z aralygyndaky kiçi harp bilen başlanmaly.",
+"Faydalanuvçı atı a-z aralığıdağı kiçik harf bilän başlanışı gäräk."
+],
+"45": [
+"Bu ulanyjy ady elýeterli däl. Başgasyny synap görüň.",
+"Bu faydalanuvçı atı band. Başqasını sınap köring."
+],
+"46": [
+"Ulanyjy ady diňe a-z aralygyndaky kiçi harplardan, sanlardan we şu belgilerden ybarat bolmaly: - _",
+"Faydalanuvçı atı tek a-z aralığıdağı kiçik harfladan, raqamladan va şu belgilädän ibarat bolışı gäräk: - _"
+],
+"47": [
+"Bu öý bukjaňyzyň adyna ulanylar we soň üýtgedip bolmaýar.",
+"Bu uy papkanggıznıng atı üçün işlätilädir va song özgärtip bolmaydır."
+],
+"48": [
+"Öňünden gör",
+"Aldınnan köriş"
+],
+"49": [
+"Ýene…",
+"Yänä…"
+],
+"50": [
+"Giriş usuly tapylmady",
+"Kiritiş usulı tapılmadı"
+],
+"51": [
+"Ýazmak",
+"Yazış"
+],
+"52": [
+"Klawiatura ýerleşişini ýa-da giriş usulyny saýlaň.",
+"Klaviatura tartibini yaki kiritiş usulını saylang."
+],
+"53": [
+"Klawiaturalary we giriş usullaryny gözle",
+"Klaviaturala va kiritiş usulların izläş"
+],
+"54": [
+"Dil tapylmady",
+"Til tapılmadı"
+],
+"55": [
+"Hoş geldiňiz",
+"Xoş keldinggiz"
+],
+"56": [
+"Hoş geldiňiz!",
+"Xoş keldinggiz!"
+],
+"57": [
+"Başga…",
+"Başqa…"
+],
+"58": [
+"Simsiz tor öçürilen",
+"Simsiz tarmaq öçirilgän"
+],
+"59": [
+"Elýeterli simsiz torlar barlanýar",
+"Bar simsiz tarmaqla tekşirilmäqdä"
+],
+"60": [
+"Tor",
+"Tarmaq"
+],
+"61": [
+"Wi-Fi",
+"Wi-Fi"
+],
+"62": [
+"Internete birikmek täze programmalary, maglumatlary we beýleki täzelenmeleri almaga kömek edýär. Wagty we ýerleşýän ýeriňizi awtomatik bellemäge hem kömek edýär.",
+"Internetgä ulanış yangı ilovalanı, maʼlumatlanı va başqa yangılanışlanı alışqa yardam berädir. Vaqt va jaylaşuvınggıznı avtomatik belgiläşgä häm yardam berädir."
+],
+"63": [
+"Simsiz tor ýok",
+"Simsiz tarmaq yoq"
+],
+"64": [
+"Aç",
+"Yaqış"
+],
+"65": [
+"%s üçin ene-atanyň gözegçiligi",
+"%s üçün ata-ana nazaratı"
+],
+"66": [
+"Bu ulanyjynyň näme işledip ýa-da gurnap biljekdigine çäklendirme goýuň.",
+"Bu faydalanuvçı neni işlätä yaki ornata alışına çeklov qoyıng."
+],
+"67": [
+"Ene-atanyň gözegçiligi",
+"Ata-ana nazaratı"
+],
+"68": [
+"%s üçin açarsöz belläň",
+"%s üçün parol qoyıng"
+],
+"69": [
+"Açarsözüňizi ýitirmezlige seresap boluň.",
+"Parolınggıznı yoqatmasliqqa ehtiyat bolıng."
+],
+"70": [
+"Ene-ata açarsözüni belläň",
+"Ata-ana parolını qoyıng"
+],
+"71": [
+"Bu açarsöz %s üçin ene-atanyň gözegçiligine girişi dolandyrar.",
+"Bu parol %s üçün ata-ana nazaratıgä kirişni başqarädir."
+],
+"72": [
+"Açarsözler gabat gelmeýär.",
+"Parolla bir xil emas."
+],
+"73": [
+"Açarsöz",
+"Parol"
+],
+"74": [
+"Açarsözi _tassykla",
+"Parolnı _tasdiqlaş"
+],
+"75": [
+"Açarsöz _ýatlatmasy",
+"Parol _eslätmäsi"
+],
+"76": [
+"Açarsözüňizi ýatdan çykarsaňyz, açarsöz ýatlatmasy görkeziler.",
+"Parolınggıznı unutsanggız, parol eslätmäsi körsätilädir."
+],
+"77": [
+"Täze açarsöz köne açarsözden tapawutly bolmaly.",
+"Yangı parol eski paroldan farq qılışı gäräk."
+],
+"78": [
+"Bu açarsöz soňky açarsözüňize gaty meňzeýär. Käbir harplary we sanlary üýtgedip görüň.",
+"Bu parol songğı parolınggızgä juda oxşaydır. Bäzi harf va raqamlanı özgärtip köring."
+],
+"79": [
+"Bu açarsöz soňky açarsözüňize gaty meňzeýär. Açarsözi has köp üýtgedip görüň.",
+"Bu parol songğı parolınggızgä juda oxşaydır. Parolnı köpräk özgärtip köring."
+],
+"80": [
+"Bu gowşak açarsöz. Ulanyjy adyňyz bolmadyk açarsöz has berk bolar.",
+"Bu zäif parol. Faydalanuvçı atınggız bolmağan parol mustahkamraq boladır."
+],
+"81": [
+"Bu gowşak açarsöz. Açarsözde adyňyzy ulanmazlyga çalşyň.",
+"Bu zäif parol. Parolda atınggıznı işlätmäsliqqä tırışıng."
+],
+"82": [
+"Bu gowşak açarsöz. Açarsözdäki käbir sözlerden gaça duruň.",
+"Bu zäif parol. Paroldağı bäzi sözlädän qaçıng."
+],
+"83": [
+"Bu gowşak açarsöz. Umumy sözlerden gaça duruň.",
+"Bu zäif parol. Umumiy sözlädän qaçıng."
+],
+"84": [
+"Bu gowşak açarsöz. Bar bolan sözleriň tertibini çalyşmakdan gaça duruň.",
+"Bu zäif parol. Bar sözläning tartibini almaştırışdan qaçıng."
+],
+"85": [
+"Bu gowşak açarsöz. Has köp san ulanyň.",
+"Bu zäif parol. Köpräk raqam işläting."
+],
+"86": [
+"Bu gowşak açarsöz. Has köp baş harp ulanyň.",
+"Bu zäif parol. Köpräk baş harf işläting."
+],
+"87": [
+"Bu gowşak açarsöz. Has köp kiçi harp ulanyň.",
+"Bu zäif parol. Köpräk kiçik harf işläting."
+],
+"88": [
+"Bu gowşak açarsöz. Dyngy belgileri ýaly has köp ýörite belgi ulanyň.",
+"Bu zäif parol. Tınış belgiläri kibi köpräk maxsus belgi işläting."
+],
+"89": [
+"Bu gowşak açarsöz. Harplaryň, sanlaryň we dyngy belgileriniň garyndysyny ulanyň.",
+"Bu zäif parol. Harf, raqam va tınış belgiläri aralaşmasını işläting."
+],
+"90": [
+"Bu gowşak açarsöz. Şol bir belgini gaýtalamakdan gaça duruň.",
+"Bu zäif parol. Bir xil belgini takrarlaşdan qaçıng."
+],
+"91": [
+"Bu gowşak açarsöz. Şol bir görnüşli belgileri gaýtalamakdan gaça duruň: harplary, sanlary we dyngy belgilerini garyşdyrmaly.",
+"Bu zäif parol. Bir xil turdağı belgiläni takrarlaşdan qaçıng: harf, raqam va tınış belgilärini aralaştırış gäräk."
+],
+"92": [
+"Bu gowşak açarsöz. 1234 ýa-da abcd ýaly yzygiderliklerden gaça duruň.",
+"Bu zäif parol. 1234 yaki abcd kibi ketmä-ketliklädän qaçıng."
+],
+"93": [
+"Bu gowşak açarsöz. Has köp harp, san we dyngy belgisini goşuň.",
+"Bu zäif parol. Köpräk harf, raqam va tınış belgisi qoşıng."
+],
+"94": [
+"Baş we kiçi harplary garyşdyryň we bir-iki san ulanyň.",
+"Baş va kiçik harflanı aralaştırıng va bir-ikki raqam işläting."
+],
+"95": [
+"Has köp harp, san we dyngy belgisini goşmak açarsözi berkleşdirer.",
+"Köpräk harf, raqam va tınış belgisi qoşış parolnı mustahkamlaydır."
+],
+"96": [
+"Şahsy maglumat saklamaýan tehniki hasabatlary iberýär. Maglumatlary %1$s ýygnaýar (<a href='%2$s'>gizlinlik syýasaty</a>).",
+"Şaxsiy maʼlumat saqlamaydığan texnik hisobatlanı yiberädir. Maʼlumatlanı %1$s yığadır (<a href='%2$s'>maxfiylik siyasatı</a>)."
+],
+"97": [
+"Şahsy maglumat saklamaýan tehniki hasabatlary iberýär. Maglumatlary %s ýygnaýar.",
+"Şaxsiy maʼlumat saqlamaydığan texnik hisobatlanı yiberädir. Maʼlumatlanı %s yığadır."
+],
+"98": [
+"Programmalara geografik ýerleşýän ýeriňizi kesgitlemäge rugsat berýär.",
+"Ilovalarğa geografik jaylaşuvınggıznı anıqlaşqa ruxsat berädir."
+],
+"99": [
+"Gizlinlik",
+"Maxfiylik"
+],
+"100": [
+"Ýerleşiş hyzmatlary",
+"Jaylaşuv xızmatları"
+],
+"101": [
+"Meseleler barada awtomatik habar bermek",
+"Muammola haqıda avtomatik xabar beriş"
+],
+"102": [
+"Gizlinlik sazlamalaryny islän wagtyňyz Sazlamalar programmasyndan üýtgedip bilersiňiz.",
+"Maxfiylik sazlamaların här qanday vaqtda Sazlamala ilovasıdan özgärtä alasız."
+],
+"103": [
+"Üçünji tarap ammarlary",
+"Üçünçi taraf omborları"
+],
+"104": [
+"Üçünji tarap ammarlary saýlanan <a href='%s'>daşky çeşmelerden</a> goşmaça programmalara, şol sanda meşhur programmalara we käbir enjamlar üçin möhüm draýwerlere girişi üpjün edýär. Käbir eýeçilikli programmalar hem bar.",
+"Üçünçi taraf omborları saylanğan <a href='%s'>taşqı manbaladan</a> qoşımça dasturlagä, jumladan maşhur ilovalagä va bäzi qurılmala üçün muhim drayverlägä kirişni taʼminlädir. Bäzi xususiy dasturla häm bar."
+],
+"105": [
+"Üçünji tarap ammarlary saýlanan daşky çeşmelerden goşmaça programmalara, şol sanda meşhur programmalara we käbir enjamlar üçin möhüm draýwerlere girişi üpjün edýär. Käbir eýeçilikli programmalar hem bar.",
+"Üçünçi taraf omborları saylanğan taşqı manbaladan qoşımça dasturlagä, jumladan maşhur ilovalagä va bäzi qurılmala üçün muhim drayverlägä kirişni taʼminlädir. Bäzi xususiy dasturla häm bar."
+],
+"106": [
+"Üçünji tarap ammarlaryny _öçür",
+"Üçünçi taraf omborların _öçiriş"
+],
+"107": [
+"Üçünji tarap ammarlaryny _aç",
+"Üçünçi taraf omborların _yaqış"
+],
+"108": [
+"Sazlama şowsuz boldy",
+"Sazlama bolmadı"
+],
+"109": [
+"Ýap",
+"Yapış"
+],
+"110": [
+"%s ulanyp _başla",
+"%s işlätişni _başlaş"
+],
+"111": [
+"%s ulanmaga taýýar.",
+"%s işlätişgä tayyar."
+],
+"112": [
+"Sazlama tamamlandy",
+"Sazlama tügädi"
+],
+"113": [
+"Hemmesi taýýar!",
+"Hämmäsi tayyar!"
+],
+"114": [
+"Şäherleri gözle",
+"Şäharläni izläş"
+],
+"115": [
+"%s, %s",
+"%s, %s"
+],
+"116": [
+"%s, %s",
+"%s, %s"
+],
+"117": [
+"UTC%:::z",
+"UTC%:::z"
+],
+"118": [
+"%l:%M %p",
+"%l:%M %p"
+],
+"119": [
+"%R",
+"%R"
+],
+"120": [
+"%s (%s)",
+"%s (%s)"
+],
+"121": [
+"Sagat guşagy",
+"Vaqt zonası"
+],
+"122": [
+"Ýerleşýän ýeriňiz tapylsa, sagat guşagy awtomatik bellener. Ony özüňiz bellemek üçin şäher hem gözläp bilersiňiz.",
+"Jaylaşuvınggız tapılsa, vaqt zonası avtomatik qoyuladır. Unı özinggiz qoyuş üçün şähar häm izläy alasız."
+],
+"123": [
+"Golaýdaky şäheri gözläň",
+"Yaqındağı şäharnı izläng"
+],
+"124": [
+"%s  hoş geldiňiz!",
+"%s  gä xoş keldinggiz!"
+],
+"125": [
+"Sazlama",
+"Sazlama"
+],
+"126": [
+"Sazlama size hasap döretmekde we käbir aýratynlyklary açmakda ýol görkezer. Gysga wagtda işe başlarsyňyz.",
+"Sazlama sizgä hisob yaratış va bäzi funksiyalanı yaqışta yol körsätädir. Qısqa vaqtda işgä başlaysız."
+],
+"127": [
+"Sazlamany _başla",
+"Sazlamanı _başlaş"
+],
+"128": [
+"Göni ulanyjy tertibini mejbury ulan",
+"Jonlı faydalanuvçı rejimini mäjbur qılış"
+],
+"129": [
+"OEM tertibini mejbury ulan",
+"OEM rejimini mäjbur qılış"
+],
+"130": [
+"Synap görmek ýa-da gurnamak?",
+"Sınap köriş yaki ornatış?"
+],
+"131": [
+"${NAME}-yň wagtlaýyn görnüşini kompýuterde üýtgeşme etmezden synap görüp bilersiňiz. Soňra gurnamak isleseňiz, gurnaýjyny Işjeňlikler görnüşinden açyň.\n\n        Ýa-da gurnaýjyny açmak üçin gurnamagy saýlaň.",
+"${NAME} nıng vaqtinçä versiyasını kompyutergä özgäriş kiritmäy sınap körä alasız. Song ornatışnı xahlasanggız, ornatuvçını Faaliyatla körinişidän işgä tüşüring.\n\n        Yaki ornatuvçını işgä tüşürüş üçün ornatışnı saylang."
+],
+"132": [
+"Diske gurna…",
+"Diskgä ornatış…"
+],
+"133": [
+"${NAME} synap gör",
+"${NAME} nı sınap köriş"
+],
+"134": [
+"${PRETTY_NAME} gurna",
+"${PRETTY_NAME} nı ornatış"
+]
+}

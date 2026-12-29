@@ -1,0 +1,1710 @@
+{
+"0": [
+"%i%%",
+"%i%%"
+],
+"1": [
+"Ulgam täzelenmesi gurnalýar",
+"Tizim yangılanışı ornatılış"
+],
+"2": [
+"Täzelenmeler gurnalýar",
+"Yangılanışla ornatılış"
+],
+"3": [
+"Täzelenmeler gurnalandan soň öçürilýär…",
+"Yangılanışla ornatılğandan song öçüriliş…"
+],
+"4": [
+"Täzelenmeler gurnalandan soň täzeden başladylýar…",
+"Yangılanışla ornatılğandan song qayta işgä tüşiriliş…"
+],
+"5": [
+"Täzelenmeler gurnalýar; bu biraz wagt alyp biler...",
+"Yangılanışla ornatılış; bu biraz vaqt alışı mumkin..."
+],
+"6": [
+"Operasiýa ulgamynyň täzelenmesi gurnalýar; bu biraz wagt alyp biler...",
+"Operatsion tizim yangılanışı ornatılış; bu biraz vaqt alışı mumkin..."
+],
+"7": [
+"Hyzmat geleşigiň ortasynda işden çykdy!",
+"Xizmat tranzaksiya ortasıda işdän çıqdı!"
+],
+"8": [
+"Diňe paketleri ýükle, hiç zady üýtgetme",
+"Tek paketlanı yükläp alış, heç narsanı özgärtmäş"
+],
+"9": [
+"Hemmesini ýükle we ulgam täzeden başlanda oflaýn ulanmagy meýilleşdir",
+"Hämmäsini yükläp alış va tizim qayta işgä tüşkändä oflayn qollaşnı rejalaştırış"
+],
+"10": [
+"Paketleri köne wersiýa gaýtarmaga rugsat ber",
+"Paketlanı eski versiyağa qaytarışqa ruxsat beriş"
+],
+"11": [
+"Paketleri täzeden gurnamaga rugsat ber",
+"Paketlanı qayta ornatışqa ruxsat beriş"
+],
+"12": [
+"Ynamsyz paketleri gurnamaga rugsat ber",
+"Işonçsız paketlanı ornatışqa ruxsat beriş"
+],
+"13": [
+"Ulanylmaýan baglylyklary awtomatik aýyrma",
+"Işlätilmägän bağlılıqlanı avtomatik almaş"
+],
+"14": [
+"Paketleri aýranyňda galyndy maglumatlary (sazlama faýllary, maglumatlar bazalary we ş.m.) hem aýyr",
+"Paketlanı alğanda qoldıq maʼlumatlanı (sazlama fayllari, maʼlumatla bazaları va h.k.) ham alış"
+],
+"15": [
+"Metamaglumat keşiniň iň uly ýaşy, sekuntda (deslapky: 3 gün)",
+"Metamaʼlumat keşinıng maksimal yaşı, soniyadä (dastlabki: 3 kün)"
+],
+"16": [
+"SECONDS",
+"SECONDS"
+],
+"17": [
+"Üýtgeşmeleri tamamlamak üçin ulgamy täzeden başlatmak gerek.",
+"Özgärişlänı tugalaş üçün tizimni qayta işgä tüşiriş gäräk."
+],
+"18": [
+"Üýtgeşmeleri tamamlamak üçin ulgamdan çykyp, täzeden girmeli.",
+"Özgärişlänı tugalaş üçün tizimdän çıqıp, qayta kirişingiz kerak."
+],
+"19": [
+"Üýtgeşmeleri tamamlamak üçin täsir edilen programmalary täzeden başlatmak gerek.",
+"Özgärişlänı tugalaş üçün täʼsirlängän ilavalanı qayta işgä tüşiriş gäräk."
+],
+"20": [
+"Paket metamaglumat keşini täzele.",
+"Paket metamaʼlumat keşini yangılaş."
+],
+"21": [
+"Paket metamaglumatlary täzelendi",
+"Paket metamaʼlumatları yangılandı"
+],
+"22": [
+"Bir ýa-da birnäçe paketi ýa-da ýerli paket faýlyny gurna.",
+"Bir yaki bir neçä paket yaki mahalliy paket faylını ornatış."
+],
+"23": [
+"Elýeterli paket tapylmady: %s",
+"Mavjud paket tapılmadı: %s"
+],
+"24": [
+"Saýlanan paket eýýäm gurnalan.",
+"Saylanğan paket allaqaçan ornatılğan."
+],
+"25": [
+"Paket tapylmady: %s",
+"Paket tapılmadı: %s"
+],
+"26": [
+"Ulgamdan bir ýa-da birnäçe paketi aýyr.",
+"Tizimdän bir yaki bir neçä paketnı alış."
+],
+"27": [
+"Gurnalan paketler tapylmady: %s",
+"Ornatılğan paketla tapılmadı: %s"
+],
+"28": [
+"Paketleri gurnaman görkezilen bukja ýükle.",
+"Paketlanı ornatmay körsätilgän papkağa yükläp alış."
+],
+"29": [
+"Paketler tapylmady: %s",
+"Paketla tapılmadı: %s"
+],
+"30": [
+"Bukja ýok: %s",
+"Papka yoq: %s"
+],
+"31": [
+"Ähli paketleri ýa-da belli paketleri iň soňky wersiýalaryna täzele.",
+"Bütün paketlanı yaki maʼlum paketlanı eng songgı versiyalarıgä yangılaş."
+],
+"32": [
+"Täzelenjek paketler tapylmady: %s",
+"Yangılanatuğan paketla tapılmadı: %s"
+],
+"33": [
+"Täzelenmeleri alyp bolmady: %s",
+"Yangılanışlanı alıp bolmadı: %s"
+],
+"34": [
+"Hiç bir paket täzelenmegi talap etmeýär",
+"Heç bir paket yangılanışnı talab qılmaydır"
+],
+"35": [
+"Oflaýn täzelenme meýilleşdirilmedi.",
+"Oflayn yangılanış rejalaştırılmağan."
+],
+"36": [
+"Oflaýn täzelenmäni işledip bolmady: %s",
+"Oflayn yangılanışnı işgä tüşirip bolmadı: %s"
+],
+"37": [
+"Oflaýn täzelenme işledildi. Ol indiki ýüklenişde ulanylar.",
+"Oflayn yangılanış işgä tüşirildi. U keyingi yüklänişdä qollanadır."
+],
+"38": [
+"Oflaýn täzelenme meýilleşdirildi, ýöne indiki ýüklenişde ulanylmaz. Muny üýtgetmek üçin 'offline-update trigger' işlediň.",
+"Oflayn yangılanış rejalaştırılğan, lekin keyingi yüklänişdä qollanmaydır. Bunı özgärtiş üçün 'offline-update trigger' nı işgä tüşiring."
+],
+"39": [
+"Oflaýn täzelenme meýilleşdirildi. Ony ulanmak üçin täzelenmeleri gurnamak opsiýasy bilen öçüriň ýa-da täzeden başladyň, meselem 'systemctl reboot --apply-offline-update' bilen.",
+"Oflayn yangılanış rejalaştırıldı. Unı qollaş üçün yangılanışlanı ornatış variantı bilän öçürıng yaki qayta işgä tüşiring, masalan 'systemctl reboot --apply-offline-update' bilän."
+],
+"40": [
+"Operasiýa ulgamyny berlen täzelenme ID-li çykaryşa täzele.\nElýeterli täzelenme ID-leri `list-os-upgrades' bilen görkezilýär.\nBu buýruk häzirki çykaryşdaky paketleri täzelemeýär, munuň üçin `update' ulanyň.",
+"Operatsion tizimni berilgän yangılanış ID li relizgä yangılaş.\nMavjud yangılanış ID läri `list-os-upgrades' bilän körsätiladir.\nBu buyruq joriy relizdägi paketlanı yangılamaydır, buning üçün `update' nı işläting."
+],
+"41": [
+"%s we %s opsiýalaryny bile ulanyp bolmaýar.",
+"%s va %s variantların birgä işlätip bolmaydır."
+],
+"42": [
+"Oflaýn täzelenme ýagdaýyny okap bolmady: %s",
+"Oflayn yangılanış holatını oqıp bolmadı: %s"
+],
+"43": [
+"Oflaýn täzelenme işledildi. Täzelenmeden soňky hereket: %s",
+"Oflayn yangılanış işgä tüşirilgän. Yangılanışdan songgı amal: %s"
+],
+"44": [
+"Oflaýn täzelenme meýilleşdirildi. Ol isleg boýunça, ulgam öçürilende ýa-da täzeden başladylanda ulanylar.",
+"Oflayn yangılanış rejalaştırılğan. U soraw boyıça, tizim öçürilgändä yaki qayta işgä tüşirilgändä qollanadır."
+],
+"45": [
+"Oflaýn täzelenme meýilleşdirildi, ýöne işledilmedi.",
+"Oflayn yangılanış rejalaştırılğan, lekin işgä tüşirilmägän."
+],
+"46": [
+"Meýilleşdirilen paketler:",
+"Rejalaştırılğan paketla:"
+],
+"47": [
+"Meýilleşdirilen ulgam täzelenmesi: %s",
+"Rejalaştırılğan tizim yangılanışı: %s"
+],
+"48": [
+"Soňky oflaýn täzelenmäniň netijeleri ýok.",
+"Songgı oflayn yangılanış natijaları yoq."
+],
+"49": [
+"Soňky oflaýn täzelenme şowsuz: %s: %s",
+"Songgı oflayn yangılanış bajarılmadı: %s: %s"
+],
+"50": [
+"Soňky oflaýn täzelenme üstünlikli tamamlandy",
+"Songgı oflayn yangılanış muvaffaqiyatlı tugadı"
+],
+"51": [
+"Täzelendi: %s",
+"Yangılandı: %s"
+],
+"52": [
+"Oflaýn ulgam täzelenmelerini işlet we dolandyr.\n\nŞu soraglaryň birini saýlap bilersiňiz:\n  prepare - ähli täzelenmeleri ýükle we oflaýn täzelenme hökmünde meýilleşdir (deslapky)\n  trigger - indiki ýüklenişde meýilleşdirilen oflaýn täzelenmäni ulan\n  cancel  - meýilleşdirilen oflaýn täzelenmäni ýatyr\n  status  - meýilleşdirilen ýa-da tamamlanan oflaýn täzelenmäniň ýagdaýyny görkez",
+"Oflayn tizim yangılanışların işgä tüşiriş va başqarış.\n\nQuyidagi sorawladan birini saylay alasız:\n  prepare - bütün yangılanışlanı yükläp alış va oflayn yangılanış sifatıda rejalaştırış (dastlabki)\n  trigger - keyingi yüklänişdä rejalaştırılğan oflayn yangılanışnı qollaş\n  cancel  - rejalaştırılğan oflayn yangılanışnı bekar qılış\n  status  - rejalaştırılğan yaki tugalanğan oflayn yangılanış holatını körsätiş"
+],
+"53": [
+"Oflaýn täzelenmäni ýatyryp bolmady: %s",
+"Oflayn yangılanışnı bekar qılıp bolmadı: %s"
+],
+"54": [
+"Oflaýn täzelenme ýatyryldy",
+"Oflayn yangılanış bekar qılındı"
+],
+"55": [
+"Näbelli offline-update soragy: %s",
+"Nomaʼlum offline-update sorawı: %s"
+],
+"56": [
+"Paketleri barlamak üçin berlen ID-li gol açaryna ynan.",
+"Paketlanı tekşiriş üçün berilgän ID li imzo kalitıgä işoniş."
+],
+"57": [
+"Paket dolandyryş ulgamyny bejermäge synanyş.",
+"Paket başqaruv tizimini tüzätişgä uruşış."
+],
+"58": [
+"Ulgam üstünlikli bejerildi",
+"Tizim muvaffaqiyatlı tüzätildi"
+],
+"59": [
+"Ähli ulanyjylaryň nobatdaky paket dolandyryş işlerini ýatyr we işleýän işler gutaranda hyzmaty sakla.",
+"Bütün faydalanuvçılanıng navbatdagı paket başqaruv vazifaların bekar qılış va işläyatqan vazifala tugağanda xizmatnı toxtatış."
+],
+"60": [
+"Hyzmaty boşadyp bolmady: %s",
+"Xizmatnı boşatıp bolmadı: %s"
+],
+"61": [
+"Paket metamaglumatlaryny täzele",
+"Paket metamaʼlumatların yangılaş"
+],
+"62": [
+"Paketleri gurna",
+"Paketlanı ornatış"
+],
+"63": [
+"Paketleri aýyr",
+"Paketlanı alış"
+],
+"64": [
+"Paketleri täzele",
+"Paketlanı yangılaş"
+],
+"65": [
+"Operasiýa ulgamyny täze çykaryşa täzele",
+"Operatsion tizimni yangı relizgä yangılaş"
+],
+"66": [
+"Paketleri ýükle",
+"Paketlanı yükläp alış"
+],
+"67": [
+"Oflaýn ulgam täzelenmelerini dolandyr",
+"Oflayn tizim yangılanışların başqarış"
+],
+"68": [
+"Paket gol açaryna ynan",
+"Paket imzo kalitıgä işoniş"
+],
+"69": [
+"Paket ulgamyny bejer",
+"Paket tizimini tüzätiş"
+],
+"70": [
+"Garaşylýan ähli işleri sakla we hyzmatdan çyk",
+"Kutilädigän bütün vazifalanı toxtatış va xizmatdan çıqış"
+],
+"71": [
+"Hyzmat ýagdaýyny alyp bolmady",
+"Xizmat holatını alıp bolmadı"
+],
+"72": [
+"Häsiýetleri alyp bolmady",
+"Xususiyatlanı alıp bolmadı"
+],
+"73": [
+"PackageKit D-Bus wakalaryny yzarla",
+"PackageKit D-Bus hodisaların kuzatış"
+],
+"74": [
+"PackageKit şina wakalaryny yzarla",
+"PackageKit şina hodisaların kuzatış"
+],
+"75": [
+"Elýeterli OU täzelenmesi ýok.",
+"Mavjud OT yangılanışı yoq."
+],
+"76": [
+"PackageKit backend maglumatyny görkez.",
+"PackageKit backend maʼlumatını körsätiş."
+],
+"77": [
+"Backend: %s",
+"Backend: %s"
+],
+"78": [
+"Beýany: %s",
+"Tavsif: %s"
+],
+"79": [
+"Awtory: %s",
+"Muallif: %s"
+],
+"80": [
+"Rollar: %s",
+"Rolla: %s"
+],
+"81": [
+"Her geleşigiň ähli jikme-jikliklerini görkez",
+"Har bir tranzaksiyanıng bütün tafsilatların körsätiş"
+],
+"82": [
+"Soňky paket dolandyryş geleşiklerini görkez.",
+"Songgı paket başqaruv tranzaksiyaların körsätiş."
+],
+"83": [
+"Berlen nusgalara gabat gelýän paketleri gözle. TERTIP görkezilmese, \n'details' gözlegi geçirilýär.\nMümkin bolan gözleg TERTIPleri:\n  name    - paket ady boýunça gözle\n  details - paket jikme-jiklikleri boýunça gözle (deslapky)\n  file    - faýl ady boýunça gözle\n  group   - paket topary boýunça gözle",
+"Berilgän nusxalarğa mos paketlanı qıdırış. REJIM körsätilmäsä, \n'details' qıdırışı bajarıladır.\nMumkin bolğan qıdırış REJIMläri:\n  name    - paket atı boyıça qıdırış\n  details - paket tafsilatları boyıça qıdırış (dastlabki)\n  file    - fayl atı boyıça qıdırış\n  group   - paket guruhı boyıça qıdırış"
+],
+"84": [
+"Gözleg nusgasy görkezilmedi",
+"Qıdırış nusxası körsätilmägän"
+],
+"85": [
+"Ähli paketleri ýa-da nusga gabat gelýänleri sanawla.",
+"Bütün paketla yaki nusxağa mos paketla ruyxatı."
+],
+"86": [
+"Bir ýa-da birnäçe paket barada maglumat görkez.",
+"Bir yaki bir neçä paket haqıda maʼlumat körsätiş."
+],
+"87": [
+"Baglylyklary gaýtalanýan görnüşde barla",
+"Bağlılıqlanı içmä-iç tekşiriş"
+],
+"88": [
+"Bir ýa-da birnäçe paketiň baglylyklaryny görkez.",
+"Bir yaki bir neçä paket bağlılıqların körsätiş."
+],
+"89": [
+"Paketleri kesgitläp bolmady: %s",
+"Paketlanı aniqlap bolmadı: %s"
+],
+"90": [
+"Görkezilen mümkinçiligi haýsy paketleriň üpjün edýändigini görkez.",
+"Körsätilgän imkaniyatnı qaysı paketla taʼminläyatqanını körsätiş."
+],
+"91": [
+"Bir ýa-da birnäçe paketdäki ähli faýllary sanawla.",
+"Bir yaki bir neçä paketdägi bütün faylla ruyxatı."
+],
+"92": [
+"Häzir elýeterli ähli paket täzelenmelerini sanawla.",
+"Häzir mavjud bütün paket yangılanışları ruyxatı."
+],
+"93": [
+"Görkezilen paket täzelenmesi barada jikme-jik maglumat görkez.",
+"Körsätilgän paket yangılanışı haqıda batafsil maʼlumat körsätiş."
+],
+"94": [
+"Paket atlaryny paket ID-lerine öwür.",
+"Paket atların paket ID lärigä aylantırış."
+],
+"95": [
+"Görkezilen paketleri haýsy paketleriň talap edýändigini görkez.",
+"Körsätilgän paketlanı qaysı paketla talab qılatuğanını körsätiş."
+],
+"96": [
+"Paketleri tertiplemek üçin ähli elýeterli süzgüçleri we toparlary sanawla.",
+"Paketlanı tartiblaş üçün bütün mavjud süzgiç va guruhla ruyxatı."
+],
+"97": [
+"Süzgüçler:",
+"Süzgiçlä:"
+],
+"98": [
+"Toparlar:",
+"Guruhla:"
+],
+"99": [
+"Bu ulgamyň täzelenip bilýän operasiýa ulgamy çykaryşlaryny sanawla.",
+"Bu tizim yangılanışı mumkin bolğan operatsion tizim relizläri ruyxatı."
+],
+"100": [
+"Bu hereket soňky gezek ýerine ýetirilenden bäri geçen wagty alyp bolmady",
+"Bu amal songgı märtä bajarılğandan beri ötgän vaqtnı alıp bolmadı"
+],
+"101": [
+"Geçen wagt",
+"Ötgän vaqt"
+],
+"102": [
+"Görkezilen soňky hereketden bäri geçen wagty sekuntda al.",
+"Körsätilgän songgı amaldan beri ötgän vaqtnı soniyadä alış."
+],
+"103": [
+"Hereket gerek, meselem 'update-packages'",
+"Amal gäräk, masalan 'update-packages'"
+],
+"104": [
+"Dogry rol gerek",
+"Toğrı rol gäräk"
+],
+"105": [
+"Backend maglumatyny görkez",
+"Backend maʼlumatını körsätiş"
+],
+"106": [
+"Geleşikler taryhyny görkez",
+"Tranzaksiyala tarixini körsätiş"
+],
+"107": [
+"Paketleri gözle",
+"Paketlanı qıdırış"
+],
+"108": [
+"Paketleri sanawla",
+"Paketla ruyxatı"
+],
+"109": [
+"Paket maglumatyny görkez",
+"Paket maʼlumatını körsätiş"
+],
+"110": [
+"Görkezilen paket(ler)iň baglylyklaryny sanawla",
+"Körsätilgän paket(la) bağlılıqları ruyxatı"
+],
+"111": [
+"Görkezilen paket(ler)i talap edýän beýleki paketleri sanawla",
+"Körsätilgän paket(la)nı talab qıladığan başqa paketla ruyxatı"
+],
+"112": [
+"Mümkinçiligi üpjün edýän paketleri sanawla",
+"Imkaniyatnı taʼminläydigän paketla ruyxatı"
+],
+"113": [
+"Paketdäki faýllary görkez",
+"Paketdägi fayllanı körsätiş"
+],
+"114": [
+"Elýeterli täzelenmeleri al",
+"Mavjud yangılanışlanı alış"
+],
+"115": [
+"Täzelenme jikme-jikliklerini al",
+"Yangılanış tafsilatların alış"
+],
+"116": [
+"Paket atlaryny kesgitle",
+"Paket atların aniqlaş"
+],
+"117": [
+"Elýeterli süzgüçleri we toparlary sanawla",
+"Mavjud süzgiç va guruhla ruyxatı"
+],
+"118": [
+"Elýeterli operasiýa ulgamy täzelenmelerini sanawla",
+"Mavjud operatsion tizim yangılanışları ruyxatı"
+],
+"119": [
+"Soňky hereketden bäri geçen wagty al",
+"Songgı amaldan beri ötgän vaqtnı alış"
+],
+"120": [
+"Ähli sazlanan paket ammarlaryny sanawla.",
+"Bütün sazlanğan paket omborları ruyxatı."
+],
+"121": [
+"Görkezilen ammary aç.",
+"Körsätilgän omborni yaqış."
+],
+"122": [
+"'%s' ammary açyldy",
+"'%s' omborı yaqıldı"
+],
+"123": [
+"Görkezilen ammary öçür.",
+"Körsätilgän omborni öçüriş."
+],
+"124": [
+"'%s' ammary öçürildi",
+"'%s' omborı öçürildi"
+],
+"125": [
+"Ýetim paketleri awtomatik aýyr",
+"Yetim paketlanı avtomatik alış"
+],
+"126": [
+"Görkezilen ammary aýyr.",
+"Körsätilgän omborni alış."
+],
+"127": [
+"'%s' ammary aýryldy",
+"'%s' omborı alındı"
+],
+"128": [
+"Ammarlary sanawla",
+"Omborla ruyxatı"
+],
+"129": [
+"Ammary aç",
+"Omborni yaqış"
+],
+"130": [
+"Ammary öçür",
+"Omborni öçüriş"
+],
+"131": [
+"Ammary aýyr",
+"Omborni alış"
+],
+"132": [
+"PackageKit hyzmatyna birikdirilmedik",
+"PackageKit xizmatıgä ulanmağan"
+],
+"133": [
+"%u sekunt",
+"%u soniya"
+],
+"134": [
+"%u min %u sek",
+"%u daq %u son"
+],
+"135": [
+"%u min",
+"%u daq"
+],
+"136": [
+"%u sag %u min",
+"%u s %u daq"
+],
+"137": [
+"%u sag",
+"%u s"
+],
+"138": [
+"%u gün %u sag",
+"%u kün %u s"
+],
+"139": [
+"%u gün",
+"%u kün"
+],
+"140": [
+"Ýalňyşlyk",
+"Xata"
+],
+"141": [
+"Duýduryş:",
+"Ogohlantırış:"
+],
+"142": [
+"Lakam: %s",
+"Taxallus: %s"
+],
+"143": [
+"Opsiýalary derňäp bolmady: %s",
+"Variantlanı tahlil qılıp bolmadı: %s"
+],
+"144": [
+"Ulanylyşy: %s %s %s",
+"Işlätiliş: %s %s %s"
+],
+"145": [
+"ýokary",
+"yuqarı"
+],
+"146": [
+"möhüm",
+"jiddiy"
+],
+"147": [
+"Paket:",
+"Paket:"
+],
+"148": [
+"Wersiýa:",
+"Versiya:"
+],
+"149": [
+"Gysgaça:",
+"Qısqaçä:"
+],
+"150": [
+"Beýany:",
+"Tavsif:"
+],
+"151": [
+"Ygtyýarnama:",
+"Litsenziya:"
+],
+"152": [
+"URL:",
+"URL:"
+],
+"153": [
+"Topar:",
+"Guruh:"
+],
+"154": [
+"Gurnalan ölçegi:",
+"Ornatılğan ölçämi:"
+],
+"155": [
+"Ýükleme ölçegi:",
+"Yükläp alış ölçämi:"
+],
+"156": [
+"Täzelenme jikme-jiklikleri:",
+"Yangılanış tafsilatları:"
+],
+"157": [
+"Täzelenmeler:",
+"Yangılanışla:"
+],
+"158": [
+"Könelişdirýär:",
+"Eskirtädir:"
+],
+"159": [
+"Meseleler:",
+"Muammola:"
+],
+"160": [
+"CVE-ler:",
+"CVE la:"
+],
+"161": [
+"Maslahatnama:",
+"Tavsiyanoma:"
+],
+"162": [
+"Salgylanmalar:",
+"Havolala:"
+],
+"163": [
+"Täzeden başlatmak:",
+"Qayta işgä tüşiriş:"
+],
+"164": [
+"Täzelenme teksti:",
+"Yangılanış matnı:"
+],
+"165": [
+"Üýtgeşmeler:",
+"Özgärişlä:"
+],
+"166": [
+"Ýagdaý:",
+"Holat:"
+],
+"167": [
+"Çykarylan:",
+"Çıqarılğan:"
+],
+"168": [
+"Täzelenme:",
+"Yangılanış:"
+],
+"169": [
+"Ady:",
+"Atı:"
+],
+"170": [
+"Operasiýa ulgamy:",
+"Operatsion tizim:"
+],
+"171": [
+"Görnüşi:",
+"Turi:"
+],
+"172": [
+"Ýükleme ölçegi:",
+"Yükläp alış ölçämi:"
+],
+"173": [
+"açyk",
+"yaqıq"
+],
+"174": [
+"öçük",
+"öçüq"
+],
+"175": [
+"Geleşik:",
+"Tranzaksiya:"
+],
+"176": [
+"Ulgam wagty:",
+"Tizim vaqtı:"
+],
+"177": [
+"Üstünlikli:",
+"Muvaffaqiyatlı:"
+],
+"178": [
+"Hawa",
+"Hä"
+],
+"179": [
+"Ýok",
+"Yoq"
+],
+"180": [
+"Rol:",
+"Rol:"
+],
+"181": [
+"Dowamlylygy:",
+"Davomiyligi:"
+],
+"182": [
+"Buýruk setiri:",
+"Buyruq qatorı:"
+],
+"183": [
+"Ulanyjy ID-si:",
+"Faydalanuvçı ID si:"
+],
+"184": [
+"Ulanyjy ady:",
+"Faydalanuvçı atı:"
+],
+"185": [
+"Hakyky ady:",
+"Haqiqiy atı:"
+],
+"186": [
+"Täsir edilen paketler:",
+"Täʼsirlängän paketla:"
+],
+"187": [
+"Sene",
+"Sana"
+],
+"188": [
+"Hereket",
+"Amal"
+],
+"189": [
+"Paketler",
+"Paketla"
+],
+"190": [
+"Dowamlylygy",
+"Davomiyligi"
+],
+"191": [
+"Ulanyjy",
+"Faydalanuvçı"
+],
+"192": [
+"Birnäçe paket gabat gelýär:",
+"Bir neçä paket mos keladir:"
+],
+"193": [
+"Dogry paketi saýlaň: ",
+"Toğrı paketnı saylang: "
+],
+"194": [
+"pkcli wersiýasyny görkez",
+"pkcli versiyasını körsätiş"
+],
+"195": [
+"Kömegi görkez",
+"Yardamnı körsätiş"
+],
+"196": [
+"Diňe az çykyş",
+"Tek az çıqış"
+],
+"197": [
+"Has jikme-jik çykyş",
+"Batafsilraq çıqış"
+],
+"198": [
+"JSON formatynda çykyş",
+"JSON formatıda çıqış"
+],
+"199": [
+"Reňkli çykyşy öçür",
+"Rangli çıqışnı öçüriş"
+],
+"200": [
+"Ähli soraglara 'hawa' diýip jogap ber",
+"Bütün savallarğa 'hä' dep javab beriş"
+],
+"201": [
+"FILTER",
+"FILTER"
+],
+"202": [
+"Paketleri süz (gurnalan, elýeterli we ş.m.)",
+"Paketlanı süziş (ornatılğan, mavjud va h.k.)"
+],
+"203": [
+"Buýrugy boş tor giňligini ulanyp we az güýç sarp edip ýerine ýetir",
+"Buyruqnı boş tarmaq kengligini işlätip va kamraq quvvat sarflap bajarış"
+],
+"204": [
+"Buýruk görkezilmedi. Ulanylyşy barada maglumat üçin --help ulanyň.",
+"Buyruq körsätilmägän. Işlätiliş haqıda maʼlumat üçün --help nı işläting."
+],
+"205": [
+"Näbelli buýruk: %s",
+"Nomaʼlum buyruq: %s"
+],
+"206": [
+"PackageKit-a birikip bolmady: %s",
+"PackageKit gä ulanıp bolmadı: %s"
+],
+"207": [
+"Wersiýa: %s",
+"Versiya: %s"
+],
+"208": [
+"Elýeterli buýruklar:",
+"Mavjud buyruqla:"
+],
+"209": [
+"Buýruga degişli kömek üçin 'pkgcli BUÝRUK --help' ulanyň.",
+"Buyruqqa tegişli yardam üçün 'pkgcli BUYRUQ --help' nı işläting."
+],
+"210": [
+"Görkezilen süzgüç nädogry",
+"Körsätilgän süzgiç notoğrı"
+],
+"211": [
+"Programma ammarlary baradaky maglumatlar ýüklenýär.",
+"Dastur omborları haqıdagı maʼlumatla yüklänış."
+],
+"212": [
+"Faýl sanawlary ýüklenýär (bu biraz wagt alyp biler).",
+"Faylla ruyxatları yüklänış (bu biraz vaqt alışı mumkin)."
+],
+"213": [
+"Paket dolandyryjysynyň gulpuna garaşylýar.",
+"Paket başqaruvçısı qulfıgä kutiladır."
+],
+"214": [
+"Paketleriň sanawy ýüklenýär.",
+"Paketla ruyxatı yüklänış."
+],
+"215": [
+"Faýly gözläp bolmady",
+"Faylnı qıdırıp bolmadı"
+],
+"216": [
+"Faýllaryň sanawyny alyp bolmady",
+"Faylla ruyxatını alıp bolmadı"
+],
+"217": [
+"Işledip bolmady:",
+"Işgä tüşirip bolmadı:"
+],
+"218": [
+"Paketleri gurnap bolmady",
+"Paketlanı ornatıp bolmadı"
+],
+"219": [
+"Geleşik şowsuz boldy",
+"Tranzaksiya bajarılmadı"
+],
+"220": [
+"buýruk tapylmady",
+"buyruq tapılmadı"
+],
+"221": [
+"Meňzeş buýruk:",
+"Oxşaş buyruq:"
+],
+"222": [
+"Meňzeş buýrugy işlet:",
+"Oxşaş buyruqnı işgä tüşiriş:"
+],
+"223": [
+"Meňzeş buýruklar:",
+"Oxşaş buyruqla:"
+],
+"224": [
+"Işletjek buýrugyňyzy saýlaň",
+"Işgä tüşirilatuğan buyruqnı saylang"
+],
+"225": [
+"Bu faýly üpjün edýän paket:",
+"Bu faylnı taʼminläydigän paket:"
+],
+"226": [
+"'%2$s' buýrugyny üpjün etmek üçin '%1$s' paketi gurnalsynmy?",
+"'%2$s' buyruğını taʼminläş üçün '%1$s' paketi ornatılsınmı?"
+],
+"227": [
+"Bu faýly üpjün edýän paketler:",
+"Bu faylnı taʼminläydigän paketla:"
+],
+"228": [
+"Laýyk paketler:",
+"Mos paketla:"
+],
+"229": [
+"Gurnaljak paketi saýlaň",
+"Ornatılatuğan paketnı saylang"
+],
+"230": [
+"Ulanyjy saýlawy ýatyrdy",
+"Faydalanuvçı saylawnı bekar qıldı"
+],
+"231": [
+"Ähli programma işlerini sakla we çyk",
+"Bütün dastur vazifaların toxtatış va çıqış"
+],
+"233": [
+"Gol çekilen paketi gurnamak",
+"Imzolanğan paketnı ornatış"
+],
+"235": [
+"Ynamsyz paketi gurnamak",
+"Işonçsız paketnı ornatış"
+],
+"237": [
+"Ýerli paket faýlyny gurnamak",
+"Mahalliy paket faylını ornatış"
+],
+"239": [
+"Ynamsyz ýerli paket faýlyny gurnamak",
+"Işonçsız mahalliy paket faylını ornatış"
+],
+"241": [
+"Gurnalan paketi täzeden gurnamak",
+"Ornatılğan paketnı qayta ornatış"
+],
+"243": [
+"Gurnalan paketiň köne wersiýasyny gurnamak",
+"Ornatılğan paketnıng eski versiyasını ornatış"
+],
+"245": [
+"Programma gol çekmek üçin ulanylýan açara ynanmak",
+"Dasturnı imzolaş üçün işlätiladigän kalitqa işoniş"
+],
+"247": [
+"EULA-ny kabul etmek",
+"EULA nı qabul qılış"
+],
+"249": [
+"Paketi aýyrmak",
+"Paketnı alış"
+],
+"251": [
+"Programmany täzelemek",
+"Dasturnı yangılaş"
+],
+"253": [
+"Programma ammarynyň parametrlerini üýtgetmek",
+"Dastur omborı parametrlärini özgärtiş"
+],
+"255": [
+"Ulgam ammarlaryny täzelemek",
+"Tizim omborların yangılaş"
+],
+"257": [
+"Tor proksisini bellemek",
+"Tarmaq proksisini qoyış"
+],
+"259": [
+"Operasiýa ulgamyny täzelemek",
+"Operatsion tizimni yangılaş"
+],
+"261": [
+"Ulgamy bejermek",
+"Tizimni tüzätiş"
+],
+"263": [
+"Oflaýn täzelenmeleri meýilleşdirmek ýa-da ýatyrmak",
+"Oflayn yangılanışlanı rejalaştırış yaki bekar qılış"
+],
+"265": [
+"Operasiýa ulgamynyň oflaýn täzelenmesini meýilleşdirmek ýa-da ýatyrmak",
+"Operatsion tizimnıng oflayn yangılanışını rejalaştırış yaki bekar qılış"
+],
+"267": [
+"Oflaýn täzelenmeleriň netijelerini arassalamak",
+"Oflayn yangılanışla natijaların tazalaş"
+],
+"232": [
+"Ähli ulanyjylaryň garaşylýan paket dolandyryş işlerini saklamak we dolandyryş hyzmatyndan çykmak üçin tanamak gerek",
+"Bütün faydalanuvçılanıng kutilädigän paket başqaruv vazifaların toxtatış va başqaruv xizmatıdan çıqış üçün autentifikatsiya gäräk"
+],
+"234": [
+"Programma gurnamak üçin tanamak gerek",
+"Dastur ornatış üçün autentifikatsiya gäräk"
+],
+"236": [
+"Ynamsyz programma gurnamak üçin tanamak gerek",
+"Işonçsız dastur ornatış üçün autentifikatsiya gäräk"
+],
+"238": [
+"Ýerli paket faýlyny gurnamak üçin tanamak gerek",
+"Mahalliy paket faylını ornatış üçün autentifikatsiya gäräk"
+],
+"240": [
+"Ynamsyz ýerli paket faýlyny gurnamak üçin tanamak gerek",
+"Işonçsız mahalliy paket faylını ornatış üçün autentifikatsiya gäräk"
+],
+"242": [
+"Programmany täzeden gurnamak üçin tanamak gerek",
+"Dasturnı qayta ornatış üçün autentifikatsiya gäräk"
+],
+"244": [
+"Programmany köne wersiýa gaýtarmak üçin tanamak gerek",
+"Dasturnı eski versiyağa qaytarış üçün autentifikatsiya gäräk"
+],
+"246": [
+"Programma gol çekmek üçin ulanylýan açary ynamly hasaplamak üçin tanamak gerek",
+"Dasturnı imzolaş üçün işlätiladigän kalitnı işonçlı dep hisoblaş üçün autentifikatsiya gäräk"
+],
+"248": [
+"EULA-ny kabul etmek üçin tanamak gerek",
+"EULA nı qabul qılış üçün autentifikatsiya gäräk"
+],
+"250": [
+"Programmany aýyrmak üçin tanamak gerek",
+"Dasturnı alış üçün autentifikatsiya gäräk"
+],
+"252": [
+"Programmany täzelemek üçin tanamak gerek",
+"Dasturnı yangılaş üçün autentifikatsiya gäräk"
+],
+"254": [
+"Programma ammarynyň parametrlerini üýtgetmek üçin tanamak gerek",
+"Dastur omborı parametrlärini özgärtiş üçün autentifikatsiya gäräk"
+],
+"256": [
+"Ulgam ammarlaryny täzelemek üçin tanamak gerek",
+"Tizim omborların yangılaş üçün autentifikatsiya gäräk"
+],
+"258": [
+"Programma ýüklemek üçin ulanylýan tor proksisini bellemek üçin tanamak gerek",
+"Dastur yükläp alış üçün işlätiladigän tarmaq proksisini qoyış üçün autentifikatsiya gäräk"
+],
+"260": [
+"Operasiýa ulgamyny täzelemek üçin tanamak gerek",
+"Operatsion tizimni yangılaş üçün autentifikatsiya gäräk"
+],
+"262": [
+"Gurnalan programmalary bejermek üçin tanamak gerek",
+"Ornatılğan dasturlanı tüzätiş üçün autentifikatsiya gäräk"
+],
+"264": [
+"Oflaýn täzelenmeleri meýilleşdirmek ýa-da ýatyrmak üçin tanamak gerek",
+"Oflayn yangılanışlanı rejalaştırış yaki bekar qılış üçün autentifikatsiya gäräk"
+],
+"266": [
+"Operasiýa ulgamynyň oflaýn täzelenmesini meýilleşdirmek ýa-da ýatyrmak üçin tanamak gerek",
+"Operatsion tizimnıng oflayn yangılanışını rejalaştırış yaki bekar qılış üçün autentifikatsiya gäräk"
+],
+"268": [
+"Oflaýn täzelenmeleriň netijelerini arassalamak üçin tanamak gerek",
+"Oflayn yangılanışla natijaların tazalaş üçün autentifikatsiya gäräk"
+],
+"269": [
+"1-den %i-a çenli san giriziň: ",
+"1 dan %i gäçä raqam kiritıng: "
+],
+"270": [
+"[Ý/h]",
+"[Y/h]"
+],
+"271": [
+"[H/ý]",
+"[H/y]"
+],
+"272": [
+"h",
+"h"
+],
+"273": [
+"hawa",
+"hä"
+],
+"274": [
+"ý",
+"y"
+],
+"275": [
+"ýok",
+"yoq"
+],
+"276": [
+"Näbelli ýagdaý",
+"Nomaʼlum holat"
+],
+"277": [
+"Başlanýar",
+"Başlanış"
+],
+"278": [
+"Nobatda garaşýar",
+"Navbatda kutädir"
+],
+"279": [
+"Işleýär",
+"Işläydir"
+],
+"280": [
+"Soralýar",
+"Soralış"
+],
+"281": [
+"Maglumat alynýar",
+"Maʼlumat alınış"
+],
+"282": [
+"Paketler aýrylýar",
+"Paketla alınış"
+],
+"283": [
+"Paketler ýüklenýär",
+"Paketla yüklänış"
+],
+"284": [
+"Paketler gurnalýar",
+"Paketla ornatılış"
+],
+"285": [
+"Programmalaryň sanawy täzelenýär",
+"Dasturla ruyxatı yangılanış"
+],
+"286": [
+"Täzelenmeler gurnalýar",
+"Yangılanışla ornatılış"
+],
+"287": [
+"Paketler arassalanýar",
+"Paketla tazalanış"
+],
+"288": [
+"Paketler könelişdirilýär",
+"Paketla eskirtiliş"
+],
+"289": [
+"Baglylyklar kesgitlenýär",
+"Bağlılıqla aniqlanış"
+],
+"290": [
+"Gollar barlanýar",
+"Imzola tekşiriliş"
+],
+"291": [
+"Üýtgeşmeler synagdan geçirilýär",
+"Özgärişlä sınavdan ötkäziliş"
+],
+"292": [
+"Üýtgeşmeler ulanylýar",
+"Özgärişlä qollanış"
+],
+"293": [
+"Maglumatlar soralýar",
+"Maʼlumatla soralış"
+],
+"294": [
+"Tamamlandy",
+"Tugadı"
+],
+"295": [
+"Ýatyrylýar",
+"Bekar qılınış"
+],
+"296": [
+"Ammar maglumatlary ýüklenýär",
+"Ombor maʼlumatları yüklänış"
+],
+"297": [
+"Paketleriň sanawy ýüklenýär",
+"Paketla ruyxatı yüklänış"
+],
+"298": [
+"Faýl sanawlary ýüklenýär",
+"Faylla ruyxatları yüklänış"
+],
+"299": [
+"Üýtgeşme sanawlary ýüklenýär",
+"Özgärişlä ruyxatları yüklänış"
+],
+"300": [
+"Täzelenme maglumatlary ýüklenýär",
+"Yangılanış maʼlumatları yüklänış"
+],
+"301": [
+"Faýllar täzeden paketlenýär",
+"Faylla qayta paketlänış"
+],
+"302": [
+"Keş ýüklenýär",
+"Keş yüklänış"
+],
+"303": [
+"Paket dolandyryjysynyň gulpuna garaşylýar",
+"Paket başqaruvçısı qulfıgä kutiladır"
+],
+"304": [
+"Tanamaga garaşylýar",
+"Autentifikatsiyağa kutiladır"
+],
+"305": [
+"Faýllar göçürilýär",
+"Faylla nusxalanış"
+],
+"306": [
+"Hook-lar işledilýär",
+"Hookla işgä tüşiriliş"
+],
+"307": [
+"Ähli faýllar üçin sazlaýyş maglumatyny görkez",
+"Bütün faylla üçün sozlaş maʼlumatını körsätiş"
+],
+"308": [
+"Sazlaýyş opsiýalary",
+"Sozlaş variantları"
+],
+"309": [
+"Sazlaýyş opsiýalaryny görkez",
+"Sozlaş variantların körsätiş"
+],
+"310": [
+"Petiklenen",
+"Bloklanğan"
+],
+"311": [
+"Gurnalan",
+"Ornatılğan"
+],
+"312": [
+"Elýeterli",
+"Mavjud"
+],
+"313": [
+"Gurnamak",
+"Ornatış"
+],
+"314": [
+"Aýyrmak",
+"Alış"
+],
+"315": [
+"Täzeden gurnamak",
+"Qayta ornatış"
+],
+"316": [
+"Könelişen",
+"Eskirgän"
+],
+"317": [
+"Köne wersiýa gaýtarmak",
+"Eski versiyağa qaytarış"
+],
+"318": [
+"Täzelemek",
+"Yangılaş"
+],
+"319": [
+"Howpsuzlyk täzelenmesi",
+"Xavfsizlik yangılanışı"
+],
+"320": [
+"Gowulandyryş täzelenmesi",
+"Yaxşılaş yangılanışı"
+],
+"321": [
+"Ýüklenýär",
+"Yüklänış"
+],
+"322": [
+"Täzelenýär",
+"Yangılanış"
+],
+"323": [
+"Gurnalýar",
+"Ornatılış"
+],
+"324": [
+"Aýrylýar",
+"Alınış"
+],
+"325": [
+"Arassalanýar",
+"Tazalanış"
+],
+"326": [
+"Könelişdirilýär",
+"Eskirtiliş"
+],
+"327": [
+"Täzeden gurnalýar",
+"Qayta ornatılış"
+],
+"328": [
+"Ýüklendi",
+"Yükländi"
+],
+"329": [
+"Täzelendi",
+"Yangılandı"
+],
+"330": [
+"Aýryldy",
+"Alındı"
+],
+"331": [
+"Arassalandy",
+"Tazalandı"
+],
+"332": [
+"Könelişdirildi",
+"Eskirtildi"
+],
+"333": [
+"Täzeden gurnaldy",
+"Qayta ornatıldı"
+],
+"334": [
+"Näbelli rol görnüşi",
+"Nomaʼlum rol turi"
+],
+"335": [
+"Baglylyklar alynýar",
+"Bağlılıqla alınış"
+],
+"336": [
+"Täzelenme jikme-jiklikleri alynýar",
+"Yangılanış tafsilatları alınış"
+],
+"337": [
+"Jikme-jiklikler alynýar",
+"Tafsilatla alınış"
+],
+"338": [
+"Bagly paketler alynýar",
+"Bağlı paketla alınış"
+],
+"339": [
+"Täzelenmeler alynýar",
+"Yangılanışla alınış"
+],
+"340": [
+"Jikme-jiklikler boýunça gözlenýär",
+"Tafsilatla boyıça qıdırılış"
+],
+"341": [
+"Faýl boýunça gözlenýär",
+"Fayl boyıça qıdırılış"
+],
+"342": [
+"Toparlar gözlenýär",
+"Guruhla qıdırılış"
+],
+"343": [
+"At boýunça gözlenýär",
+"At boyıça qıdırılış"
+],
+"344": [
+"Faýllar gurnalýar",
+"Faylla ornatılış"
+],
+"345": [
+"Keş täzelenýär",
+"Keş yangılanış"
+],
+"346": [
+"Paketler täzelenýär",
+"Paketla yangılanış"
+],
+"347": [
+"Ýatyrylýar",
+"Bekar qılınış"
+],
+"348": [
+"Ammarlar alynýar",
+"Omborla alınış"
+],
+"349": [
+"Ammar üýtgedilýär",
+"Ombor özgärtiliş"
+],
+"350": [
+"Maglumatlar bellenýär",
+"Maʼlumatla qoyılış"
+],
+"351": [
+"Ammar aýrylýar",
+"Ombor alınış"
+],
+"352": [
+"Kesgitlenýär",
+"Aniqlanış"
+],
+"353": [
+"Faýl sanawy alynýar",
+"Faylla ruyxatı alınış"
+],
+"354": [
+"Üpjün edijiler alynýar",
+"Taʼminläguvçila alınış"
+],
+"355": [
+"Gol açaryna ynanylýar",
+"Imzo kalitıgä işonılış"
+],
+"356": [
+"Paketler alynýar",
+"Paketla alınış"
+],
+"357": [
+"EULA kabul edilýär",
+"EULA qabul qılınış"
+],
+"358": [
+"Ulgam täzelenmeleri alynýar",
+"Tizim yangılanışları alınış"
+],
+"359": [
+"Geleşikler taryhy alynýar",
+"Tranzaksiyala tarixi alınış"
+],
+"360": [
+"Ulgam täzelenýär",
+"Tizim yangılanış"
+],
+"361": [
+"Ulgam bejerilýär",
+"Tizim tüzätiliş"
+],
+"362": [
+"Gol çekilmedik programmalary gurnamaga rugsat berýärsiňizmi?",
+"Imzolanmağan dasturlanı ornatışqa ruxsat beräsizmi?"
+],
+"363": [
+"Gol çekilmedik programma gurnalmaz.",
+"Imzolanmağan dastur ornatılmaydır."
+],
+"364": [
+"Programma çeşmesiniň goly gerek",
+"Dastur manbası imzosı gäräk"
+],
+"365": [
+"Paket",
+"Paket"
+],
+"366": [
+"Programma çeşmesiniň ID-si",
+"Dastur manbası ID si"
+],
+"367": [
+"Açaryň URL-i",
+"Kalit URL i"
+],
+"368": [
+"Açaryň ulanyjysy",
+"Kalit faydalanuvçısı"
+],
+"369": [
+"Açaryň ID-si",
+"Kalit ID si"
+],
+"370": [
+"Açaryň barmak yzy",
+"Kalit barmaq izi"
+],
+"371": [
+"Açaryň wagt belgisi",
+"Kalit vaqt belgisi"
+],
+"372": [
+"Bu goly kabul edýärsiňizmi?",
+"Bu imzonı qabul qılasızmı?"
+],
+"373": [
+"Gol kabul edilmedi.",
+"Imzo qabul qılınmadı."
+],
+"374": [
+"Soňky ulanyjynyň ygtyýarnama şertnamasy gerek",
+"Ahırgı faydalanuvçı litsenziya şartnaması gäräk"
+],
+"375": [
+"Öndüriji",
+"Işlab çıqaruvçı"
+],
+"376": [
+"Şertnama",
+"Şartnama"
+],
+"377": [
+"Bu şertnamany kabul edýärsiňizmi?",
+"Bu şartnamanı qabul qılasızmı?"
+],
+"378": [
+"Şertnama kabul edilmedi.",
+"Şartnama qabul qılınmadı."
+],
+"379": [
+"Aşakdaky paketler sazlama faýllary we maglumatlary bilen bilelikde aýrylmaly:",
+"Quyidagi paketla sazlama fayllari va maʼlumatları bilän birgä alınışı kerak:"
+],
+"380": [
+"Aşakdaky paketler aýrylmaly:",
+"Quyidagi paketla alınışı kerak:"
+],
+"381": [
+"Aşakdaky paketler gurnalmaly:",
+"Quyidagi paketla ornatılışı kerak:"
+],
+"382": [
+"Aşakdaky paketler täzelenmeli:",
+"Quyidagi paketla yangılanışı kerak:"
+],
+"383": [
+"Aşakdaky paketler täzeden gurnalmaly:",
+"Quyidagi paketla qayta ornatılışı kerak:"
+],
+"384": [
+"Aşakdaky paketler köne wersiýa gaýtarylmaly:",
+"Quyidagi paketla eski versiyağa qaytarılışı kerak:"
+],
+"385": [
+"Aşakdaky paketler sazlama faýllary we maglumatlary bilen bilelikde könelişdirilmeli:",
+"Quyidagi paketla sazlama fayllari va maʼlumatları bilän birgä eskirtilişi kerak:"
+],
+"386": [
+"Aşakdaky paketler könelişdirilmeli:",
+"Quyidagi paketla eskirtilişi kerak:"
+],
+"387": [
+"Aşakdaky paketler ynamsyz:",
+"Quyidagi paketla işonçsız:"
+],
+"388": [
+"%u gurnalar",
+"%u ornatıladır"
+],
+"389": [
+"%u täzelener",
+"%u yangılanadır"
+],
+"390": [
+"%u aýrylar",
+"%u alınadır"
+],
+"391": [
+"%u köne wersiýa gaýtarylar",
+"%u eski versiyağa qaytarıladır"
+],
+"392": [
+"%u täzeden gurnalar",
+"%u qayta ornatıladır"
+],
+"393": [
+", ",
+", "
+],
+"394": [
+"Üýtgeşmeler bilen dowam edilsinmi?",
+"Özgärişlä bilän davam ättirilsinmi?"
+],
+"395": [
+"Geleşik dowam etmedi.",
+"Tranzaksiya davam ätmädi."
+],
+"396": [
+"%s üçin lakam",
+"%s gä taxallus"
+],
+"397": [
+"Buýruk tapylmady, dogry buýruklar:",
+"Buyruq tapılmadı, toğrı buyruqla:"
+],
+"398": [
+"Ulanyljak paketleme backend-i, meselem dummy",
+"Işlätiladigän paketläş backendi, masalan dummy"
+],
+"399": [
+"FILE",
+"FILE"
+],
+"400": [
+"Deslapky ýerine şu sazlama faýlyny ulan",
+"Dastlabki orniga şu sazlama faylını işlätiş"
+],
+"401": [
+"Keşi täzele",
+"Keşni yangılaş"
+],
+"402": [
+"Keşi täzele (mejbury)",
+"Keşni yangılaş (majburiy)"
+],
+"403": [
+"Atlar boýunça gözle",
+"Atla boyıça qıdırış"
+],
+"404": [
+"Jikme-jiklikler boýunça gözle",
+"Tafsilatla boyıça qıdırış"
+],
+"405": [
+"Faýllar boýunça gözle",
+"Faylla boyıça qıdırış"
+],
+"406": [
+"Paketi gurna",
+"Paketnı ornatış"
+],
+"407": [
+"Ammar opsiýalaryny belle",
+"Ombor variantların qoyış"
+],
+"408": [
+"PackageKit",
+"PackageKit"
+],
+"409": [
+"Argumentleri derňäp bolmady",
+"Argumentlanı tahlil qılıp bolmadı"
+],
+"410": [
+"Sazlama faýlyny ýükläp bolmady",
+"Sazlama faylını yüklap bolmadı"
+],
+"411": [
+"Backend-i ýükläp bolmady",
+"Backendnı yüklap bolmadı"
+],
+"412": [
+"Backend-i ýatdan çykaryp bolmady",
+"Backendnı xotiradan çıqarıp bolmadı"
+],
+"413": [
+"Boş durmak taýmerini öçür",
+"Boş turış taymerini öçüriş"
+],
+"414": [
+"Wersiýany görkez we çyk",
+"Versiyanı görsätip çıqış"
+],
+"415": [
+"Gysga gijikmeden soň çyk",
+"Qısqa keçikişdän song çıqış"
+],
+"416": [
+"Hereketlendiriji ýüklenenden soň çyk",
+"Dvigatel yüklängändän song çıqış"
+],
+"417": [
+"Başlanda gurşawy arassalama",
+"Işgä tüşkändä muhitnı tazalamaş"
+],
+"418": [
+"PackageKit hyzmaty",
+"PackageKit xizmatı"
+],
+"419": [
+"Sazlama faýlyny ýükläp bolmady: %s",
+"Sazlama faylını yüklap bolmadı: %s"
+],
+"420": [
+"auto kesgitläp bolmady: %s",
+"auto nı aniqlap bolmadı: %s"
+],
+"421": [
+"Backend-i ýükläp bolmady: %s",
+"Backendnı yüklap bolmadı: %s"
+],
+"422": [
+"Programma ynamly çeşmeden däl.",
+"Dastur işonçlı manbadan emas."
+],
+"423": [
+"Howpsuzdygyna ynanmasaňyz, bu paketi täzelemäň.",
+"Xavfsiz ekänigä işonçıngız komil bolmasa, bu paketnı yangılamang."
+],
+"424": [
+"Howpsuzdygyna ynanmasaňyz, bu paketleri täzelemäň.",
+"Xavfsiz ekänigä işonçıngız komil bolmasa, bu paketlanı yangılamang."
+],
+"425": [
+"Howpsuzdygyna ynanmasaňyz, bu paketi gurnamaň.",
+"Xavfsiz ekänigä işonçıngız komil bolmasa, bu paketnı ornatmang."
+],
+"426": [
+"Howpsuzdygyna ynanmasaňyz, bu paketleri gurnamaň.",
+"Xavfsiz ekänigä işonçıngız komil bolmasa, bu paketlanı ornatmang."
+]
+}

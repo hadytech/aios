@@ -1,0 +1,3725 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: fwupd\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-17 17:10+0000\n"
+"PO-Revision-Date: 2026-12-29 08:34+0000\n"
+"Last-Translator: AIOS translation team\n"
+"Language-Team: AIOS Türkmen dili\n"
+"Language: tk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: AIOS translation (AI-made, review by a native speaker before submitting)\n"
+
+msgid "Linux Vendor Firmware Service (stable firmware)"
+msgstr "Linux Vendor Firmware Service (durnukly proşiwka)"
+
+msgid ""
+"The LVFS is a free service that operates as an independent legal entity and "
+"has no connection with $OS_RELEASE:NAME$. Your distributor may not have "
+"verified any of the firmware updates for compatibility with your system or "
+"connected devices. All firmware is provided only by the original equipment "
+"manufacturer."
+msgstr ""
+"LVFS garaşsyz hukuk taraply hökmünde işleýän mugt hyzmat bolup, "
+"$OS_RELEASE:NAME$ bilen hiç hili baglanyşygy ýok. Distribýutoryňyz proşiwka "
+"täzelenmeleriniň ulgamyňyz ýa-da birikdirilen enjamlar bilen gabat "
+"gelýändigini barlamadyk bolmagy mümkin. Ähli proşiwkalar diňe enjamyň asyl "
+"öndürijisi tarapyndan berilýär."
+
+msgid ""
+"Enabling this functionality is done at your own risk, which means you have "
+"to contact your original equipment manufacturer regarding any problems "
+"caused by these updates. Only problems with the update process itself should"
+" be filed at $OS_RELEASE:BUG_REPORT_URL$."
+msgstr ""
+"Bu funksiýany işjeňleşdirmek öz howpuňyza edilýär, ýagny bu täzelenmeleriň "
+"sebäp bolan islendik meselesi boýunça enjamyň asyl öndürijisine ýüz tutmaly."
+" Diňe täzeleme işiniň özündäki meseleler barada $OS_RELEASE:BUG_REPORT_URL$ "
+"salgysyna habar bermeli."
+
+msgid "Linux Vendor Firmware Service (testing firmware)"
+msgstr "Linux Vendor Firmware Service (synagdaky proşiwka)"
+
+msgid ""
+"This remote contains firmware which is not embargoed, but is still being "
+"tested by the hardware vendor. You should ensure you have a way to manually "
+"downgrade the firmware if the firmware update fails."
+msgstr ""
+"Bu çeşmede embargo astynda däl, ýöne enjam öndürijisiniň heniz synaýan "
+"proşiwkasy bar. Proşiwka täzelenmesi şowsuz bolsa, ony el bilen peseltmäge "
+"mümkinçiligiňiziň bardygyna göz ýetiriň."
+
+msgid "Secure Boot"
+msgstr "Howpsuz ýükleme"
+
+msgid "Firmware Update Opt-in"
+msgstr "Proşiwka täzelemä razylyk"
+
+msgid "Wake on LAN"
+msgstr "Wake on LAN"
+
+msgid "Num Lock"
+msgstr "Num Lock"
+
+msgid "Memory Encryption"
+msgstr "Ýady şifrlemek"
+
+msgid "Dedicated Video Memory"
+msgstr "Bölünen wideo ýat"
+
+msgid "Camera"
+msgstr "Kamera"
+
+msgid "Microphone"
+msgstr "Mikrofon"
+
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+msgid "Wireless LAN"
+msgstr "Simsiz LAN"
+
+msgid "Fingerprint Reader"
+msgstr "Barmak yzy skaneri"
+
+msgid "Touchscreen"
+msgstr "Sensorly ekran"
+
+msgid "Audio"
+msgstr "Audio"
+
+msgid "Media Card Reader"
+msgstr "Ýat kartasy okaýjysy"
+
+msgid "Keyboard Backlight"
+msgstr "Klawiatura yşyklandyryşy"
+
+msgid "BIOS updates delivered via LVFS or Windows Update"
+msgstr "LVFS ýa-da Windows Update arkaly gelýän BIOS täzelenmeleri"
+
+msgid "Settings will apply after system reboots"
+msgstr "Sazlamalar ulgam täzeden başlansoň ulanylar"
+
+msgid "Stop the fwupd service"
+msgstr "fwupd hyzmatyny duruzmak"
+
+msgid "Authentication is required to stop the firmware update service"
+msgstr "Proşiwka täzeleme hyzmatyny duruzmak üçin tanamak gerek"
+
+msgid "Install signed system firmware"
+msgstr "Gol çekilen ulgam proşiwkasyny gurnamak"
+
+msgid "Authentication is required to update the firmware on this machine"
+msgstr "Bu kompýuterdäki proşiwkany täzelemek üçin tanamak gerek"
+
+msgid "Install unsigned system firmware"
+msgstr "Gol çekilmedik ulgam proşiwkasyny gurnamak"
+
+msgid "Install old version of signed system firmware"
+msgstr "Gol çekilen ulgam proşiwkasynyň köne wersiýasyny gurnamak"
+
+msgid "Authentication is required to downgrade the firmware on this machine"
+msgstr "Bu kompýuterdäki proşiwkany peseltmek üçin tanamak gerek"
+
+msgid "Install old version of unsigned system firmware"
+msgstr "Gol çekilmedik ulgam proşiwkasynyň köne wersiýasyny gurnamak"
+
+msgid "Install signed device firmware"
+msgstr "Gol çekilen enjam proşiwkasyny gurnamak"
+
+msgid ""
+"Authentication is required to update the firmware on a removable device"
+msgstr "Aýrylýan enjamdaky proşiwkany täzelemek üçin tanamak gerek"
+
+msgid "Install unsigned device firmware"
+msgstr "Gol çekilmedik enjam proşiwkasyny gurnamak"
+
+msgid ""
+"Authentication is required to downgrade the firmware on a removable device"
+msgstr "Aýrylýan enjamdaky proşiwkany peseltmek üçin tanamak gerek"
+
+msgid "Install device firmware without metadata"
+msgstr "Enjam proşiwkasyny metamaglumatsyz gurnamak"
+
+msgid "Authentication is required to install firmware without metadata"
+msgstr "Proşiwkany metamaglumatsyz gurnamak üçin tanamak gerek"
+
+msgid "Unlock the device to allow access"
+msgstr "Girmäge rugsat bermek üçin enjamyň gulpuny açmak"
+
+msgid "Authentication is required to unlock a device"
+msgstr "Enjamyň gulpuny açmak üçin tanamak gerek"
+
+msgid "Modify daemon configuration"
+msgstr "Hyzmat sazlamasyny üýtgetmek"
+
+msgid "Authentication is required to modify daemon configuration"
+msgstr "Hyzmat sazlamasyny üýtgetmek üçin tanamak gerek"
+
+msgid "Reset daemon configuration"
+msgstr "Hyzmat sazlamasyny dikeltmek"
+
+msgid "Authentication is required to reset daemon configuration to defaults"
+msgstr "Hyzmat sazlamasyny deslapky ýagdaýa gaýtarmak üçin tanamak gerek"
+
+msgid "Modify a device property"
+msgstr "Enjam häsiýetini üýtgetmek"
+
+msgid "Authentication is required to modify a device property"
+msgstr "Enjam häsiýetini üýtgetmek üçin tanamak gerek"
+
+msgid "Activate the new firmware on the device"
+msgstr "Enjamda täze proşiwkany işjeňleşdirmek"
+
+msgid "Authentication is required to switch to the new firmware version"
+msgstr "Täze proşiwka wersiýasyna geçmek üçin tanamak gerek"
+
+msgid "Restart the system to complete a firmware update"
+msgstr "Proşiwka täzelemesini tamamlamak üçin ulgamy täzeden başlatmak"
+
+msgid ""
+"Authentication is required to restart the system to complete a firmware "
+"update"
+msgstr ""
+"Proşiwka täzelemesini tamamlamak üçin ulgamy täzeden başlatmak üçin tanamak "
+"gerek"
+
+msgid "Clear stored firmware update results"
+msgstr "Saklanan proşiwka täzeleme netijelerini arassalamak"
+
+msgid "Authentication is required to clear firmware update results"
+msgstr "Proşiwka täzeleme netijelerini arassalamak üçin tanamak gerek"
+
+msgid "Verify device firmware"
+msgstr "Enjam proşiwkasyny barlamak"
+
+msgid "Authentication is required to verify firmware on a device"
+msgstr "Enjamdaky proşiwkany barlamak üçin tanamak gerek"
+
+msgid "Update the stored device verification information"
+msgstr "Saklanan enjam barlag maglumatyny täzelemek"
+
+msgid ""
+"Authentication is required to update the stored checksums for the device"
+msgstr "Enjam üçin saklanan barlag jemlerini täzelemek üçin tanamak gerek"
+
+msgid "Get configured remotes"
+msgstr "Sazlanan çeşmeleri almak"
+
+msgid ""
+"Authentication is required to get the list of configured remotes used for "
+"firmware updates"
+msgstr ""
+"Proşiwka täzelemek üçin sazlanan çeşmeleriň sanawyny almak üçin tanamak "
+"gerek"
+
+msgid "Update the metadata for a configured remote"
+msgstr "Sazlanan çeşmäniň metamaglumatlaryny täzelemek"
+
+msgid ""
+"Authentication is required to update the metadata for a configured remote "
+"used for firmware updates"
+msgstr ""
+"Proşiwka täzelemek üçin sazlanan çeşmäniň metamaglumatlaryny täzelemek üçin "
+"tanamak gerek"
+
+msgid "Modify a configured remote"
+msgstr "Sazlanan çeşmäni üýtgetmek"
+
+msgid ""
+"Authentication is required to enable or disable a configured remote used for"
+" firmware updates"
+msgstr ""
+"Proşiwka täzelemek üçin sazlanan çeşmäni açmak ýa-da öçürmek üçin tanamak "
+"gerek"
+
+msgid ""
+"Authentication is required to modify a configured remote used for firmware "
+"updates"
+msgstr "Proşiwka täzelemek üçin sazlanan çeşmäni üýtgetmek üçin tanamak gerek"
+
+msgid "Clean a configured remote"
+msgstr "Sazlanan çeşmäni arassalamak"
+
+msgid "Authentication is required to delete metadata from a remote"
+msgstr "Çeşmeden metamaglumatlary pozmak üçin tanamak gerek"
+
+msgid "Sets the list of approved firmware"
+msgstr "Tassyklanan proşiwkalaryň sanawyny belleýär"
+
+msgid "Authentication is required to set the list of approved firmware"
+msgstr "Tassyklanan proşiwkalaryň sanawyny bellemek üçin tanamak gerek"
+
+msgid "Sign data using the client certificate"
+msgstr "Müşderi sertifikaty bilen maglumatlara gol çekmek"
+
+msgid "Authentication is required to sign data using the client certificate"
+msgstr "Müşderi sertifikaty bilen maglumatlara gol çekmek üçin tanamak gerek"
+
+msgid "Get BIOS settings"
+msgstr "BIOS sazlamalaryny almak"
+
+msgid "Authentication is required to read BIOS settings"
+msgstr "BIOS sazlamalaryny okamak üçin tanamak gerek"
+
+msgid "Set one or more BIOS settings"
+msgstr "Bir ýa-da birnäçe BIOS sazlamasyny bellemek"
+
+msgid "Authentication is required to modify BIOS settings"
+msgstr "BIOS sazlamalaryny üýtgetmek üçin tanamak gerek"
+
+msgid "Security hardening for HSI"
+msgstr "HSI üçin howpsuzlygy berkitmek"
+
+msgid "Authentication is required to fix a host security issue"
+msgstr "Host howpsuzlyk meselesini düzetmek üçin tanamak gerek"
+
+msgid "Authentication is required to undo the fix for a host security issue"
+msgstr ""
+"Host howpsuzlyk meselesiniň düzedilişini yzyna almak üçin tanamak gerek"
+
+msgid "Load device emulation data"
+msgstr "Enjam emulýasiýa maglumatlaryny ýüklemek"
+
+msgid "Authentication is required to load hardware emulation data"
+msgstr "Enjam emulýasiýa maglumatlaryny ýüklemek üçin tanamak gerek"
+
+msgid "Save device emulation data"
+msgstr "Enjam emulýasiýa maglumatlaryny saklamak"
+
+msgid "Authentication is required to save hardware emulation data"
+msgstr "Enjam emulýasiýa maglumatlaryny saklamak üçin tanamak gerek"
+
+msgid "Enable emulation data collection"
+msgstr "Emulýasiýa maglumatlaryny ýygnamagy açmak"
+
+msgid "Authentication is required to enable emulation data collection"
+msgstr "Emulýasiýa maglumatlaryny ýygnamagy açmak üçin tanamak gerek"
+
+msgid "Install firmware on emulated device"
+msgstr "Emulirlenen enjama proşiwka gurnamak"
+
+msgid "Authentication is required to install firmware on an emulated device"
+msgstr "Emulirlenen enjama proşiwka gurnamak üçin tanamak gerek"
+
+msgid "Installing firmware update…"
+msgstr "Proşiwka täzelenmesi gurnalýar…"
+
+msgid "Show extra debugging information"
+msgstr "Goşmaça näsazlyk maglumatyny görkezmek"
+
+msgid "Show the calculated version of the dbx"
+msgstr "dbx-iň hasaplanan wersiýasyny görkezmek"
+
+msgid "List entries in dbx"
+msgstr "dbx-daky ýazgylary sanamak"
+
+msgid "Apply update files"
+msgstr "Täzeleme faýllaryny ulanmak"
+
+msgid "Specify the dbx database file"
+msgstr "dbx maglumatlar bazasynyň faýlyny görkezmek"
+
+msgid "FILENAME"
+msgstr "FILENAME"
+
+msgid "Override the default ESP path"
+msgstr "Deslapky ESP ýoluny çalyşmak"
+
+msgid "PATH"
+msgstr "PATH"
+
+msgid "Apply update even when not advised"
+msgstr "Maslahat berilmese-de täzelemäni ulanmak"
+
+msgid "This tool allows an administrator to apply UEFI dbx updates."
+msgstr ""
+"Bu gural administratora UEFI dbx täzelenmelerini ulanmaga mümkinçilik "
+"berýär."
+
+msgid "UEFI dbx Utility"
+msgstr "UEFI dbx kömekçi programmasy"
+
+msgid "Failed to parse arguments"
+msgstr "Argumentleri derňäp bolmady"
+
+msgid "Failed to load context"
+msgstr "Konteksti ýükläp bolmady"
+
+msgid "Failed to load local dbx"
+msgstr "Ýerli dbx-i ýükläp bolmady"
+
+msgid "Failed to load system dbx"
+msgstr "Ulgam dbx-ini ýükläp bolmady"
+
+msgid "Version"
+msgstr "Wersiýa"
+
+msgid "This program may only work correctly as root"
+msgstr "Bu programma diňe root hökmünde dogry işläp biler"
+
+msgid "Filename required"
+msgstr "Faýl ady gerek"
+
+msgid "Parsing system dbx…"
+msgstr "Ulgam dbx-i derňelýär…"
+
+msgid "Parsing dbx update…"
+msgstr "dbx täzelenmesi derňelýär…"
+
+msgid "Failed to parse local dbx"
+msgstr "Ýerli dbx-i derňäp bolmady"
+
+msgid "Cannot apply as dbx update has already been applied."
+msgstr "Ulanyp bolmaýar, sebäbi dbx täzelenmesi eýýäm ulanyldy."
+
+msgid "Validating ESP contents…"
+msgstr "ESP mazmuny barlanýar…"
+
+msgid "Failed to validate ESP contents"
+msgstr "ESP mazmunyny barlap bolmady"
+
+msgid "Applying update…"
+msgstr "Täzeleme ulanylýar…"
+
+msgid "Failed to apply update"
+msgstr "Täzelemäni ulanyp bolmady"
+
+msgid "Done!"
+msgstr "Taýýar!"
+
+msgid "No action specified!"
+msgstr "Hiç hili amal görkezilmedi!"
+
+msgid "Unnamed setting"
+msgstr "Atsyz sazlama"
+
+msgid "Choose one of the available values"
+msgstr "Bar bahalaryň birini saýlaň"
+
+msgid "Enter a valid integer"
+msgstr "Dogry bitin san giriziň"
+
+#, python-brace-format
+msgid "Value must be between {lower} and {upper}"
+msgstr "Baha {lower} bilen {upper} aralygynda bolmaly"
+
+#, python-brace-format
+msgid "Value must use an increment of {increment}"
+msgstr "Baha {increment} ädim bilen üýtgemeli"
+
+#, python-brace-format
+msgid "Text length must be between {lower} and {upper}"
+msgstr "Tekstiň uzynlygy {lower} bilen {upper} aralygynda bolmaly"
+
+msgid "This setting type cannot be changed"
+msgstr "Bu sazlama görnüşini üýtgedip bolmaýar"
+
+msgid "Cancel"
+msgstr "Ýatyr"
+
+msgid "Save"
+msgstr "Sakla"
+
+msgid "Install Local Firmware"
+msgstr "Ýerli proşiwkany gurnamak"
+
+msgid "Path to a .cab firmware archive"
+msgstr ".cab proşiwka arhiwine ýol"
+
+msgid "Continue"
+msgstr "Dowam et"
+
+msgid "File not found"
+msgstr "Faýl tapylmady"
+
+msgid "bytes"
+msgstr "baýt"
+
+msgid "KB"
+msgstr "KB"
+
+msgid "MB"
+msgstr "MB"
+
+msgid "GB"
+msgstr "GB"
+
+#, python-brace-format
+msgid "{seconds} seconds"
+msgstr "{seconds} sekunt"
+
+#, python-brace-format
+msgid "{minutes} minutes"
+msgstr "{minutes} minut"
+
+msgid "Valid"
+msgstr "Dogry"
+
+msgid "Invalid"
+msgstr "Nädogry"
+
+msgid "Enabled"
+msgstr "Açyk"
+
+msgid "Disabled"
+msgstr "Öçük"
+
+msgid "Locked"
+msgstr "Gulply"
+
+msgid "Unlocked"
+msgstr "Gulpy açyk"
+
+msgid "Encrypted"
+msgstr "Şifrlenen"
+
+msgid "Unencrypted"
+msgstr "Şifrlenmedik"
+
+msgid "Tainted"
+msgstr "Bozulan"
+
+msgid "Untainted"
+msgstr "Bozulmadyk"
+
+msgid "Found"
+msgstr "Tapyldy"
+
+msgid "Not found"
+msgstr "Tapylmady"
+
+msgid "Supported"
+msgstr "Goldanýar"
+
+msgid "Not supported"
+msgstr "Goldanmaýar"
+
+msgid "HSI-1 Critical"
+msgstr "HSI-1 Örän möhüm"
+
+msgid "HSI-2 Important"
+msgstr "HSI-2 Möhüm"
+
+msgid "HSI-3 Theoretical"
+msgstr "HSI-3 Nazary"
+
+msgid "HSI-4 System Protection"
+msgstr "HSI-4 Ulgam goragy"
+
+msgid "HSI-5 System Attestation"
+msgstr "HSI-5 Ulgam attestasiýasy"
+
+msgid "fwupd"
+msgstr "fwupd"
+
+msgid "Firmware management"
+msgstr "Proşiwkany dolandyrmak"
+
+msgid "Quit"
+msgstr "Çyk"
+
+msgid "Home"
+msgstr "Baş sahypa"
+
+msgid "Search"
+msgstr "Gözle"
+
+msgid "Edit"
+msgstr "Düzet"
+
+msgid "Apply"
+msgstr "Ulan"
+
+msgid "Refresh"
+msgstr "Täzele"
+
+msgid "Firmware Management"
+msgstr "Proşiwkany dolandyrmak"
+
+msgid "Choose what you would like to inspect or change."
+msgstr "Nämäni gözden geçirmek ýa-da üýtgetmek isleýändigiňizi saýlaň."
+
+msgid "Use ↑/↓ and Enter, or press 1, 2, or 3."
+msgstr "↑/↓ we Enter ulanyň ýa-da 1, 2 ýa-da 3 basyň."
+
+msgid "Manage BIOS Settings"
+msgstr "BIOS sazlamalaryny dolandyrmak"
+
+msgid "Manage Devices"
+msgstr "Enjamlary dolandyrmak"
+
+msgid "View Security Measurement"
+msgstr "Howpsuzlyk ölçegini görmek"
+
+msgid "Search BIOS settings"
+msgstr "BIOS sazlamalaryny gözlemek"
+
+msgid "BIOS Settings"
+msgstr "BIOS sazlamalary"
+
+msgid "Select a setting to view its details."
+msgstr "Jikme-jikliklerini görmek üçin sazlamany saýlaň."
+
+msgid "Search devices"
+msgstr "Enjamlary gözlemek"
+
+msgid "Devices"
+msgstr "Enjamlar"
+
+msgid "Refresh Metadata"
+msgstr "Metamaglumatlary täzelemek"
+
+msgid "Enable LVFS"
+msgstr "LVFS-i açmak"
+
+msgid "Install Local File"
+msgstr "Ýerli faýly gurnamak"
+
+msgid "Select a device to view its details."
+msgstr "Jikme-jikliklerini görmek üçin enjamy saýlaň."
+
+msgid "Available Releases"
+msgstr "Bar çykyşlar"
+
+msgid "Unlock"
+msgstr "Gulpy aç"
+
+msgid "Verify"
+msgstr "Barla"
+
+msgid "Store"
+msgstr "Sakla"
+
+msgid "Activate"
+msgstr "Işjeňleşdir"
+
+msgid "Install"
+msgstr "Gurna"
+
+msgid "Security Attributes"
+msgstr "Howpsuzlyk atributlary"
+
+msgid "Select a security attribute to view its details."
+msgstr "Jikme-jikliklerini görmek üçin howpsuzlyk atributyny saýlaň."
+
+msgid "fwupd is not connected"
+msgstr "fwupd birikdirilmedik"
+
+#, python-brace-format
+msgid "Failed to load BIOS settings: {error}"
+msgstr "BIOS sazlamalaryny ýükläp bolmady: {error}"
+
+#, python-brace-format
+msgid "{count} settings"
+msgstr "{count} sazlama"
+
+msgid "This system does not expose BIOS settings"
+msgstr "Bu ulgam BIOS sazlamalaryny açyp görkezmeýär"
+
+msgid "This setting is write-only."
+msgstr "Bu sazlama diňe ýazmak üçin."
+
+msgid "Current value"
+msgstr "Häzirki baha"
+
+msgid "Pending value"
+msgstr "Garaşylýan baha"
+
+msgid "Available values"
+msgstr "Bar bahalar"
+
+#, python-brace-format
+msgid "Range: {lower}–{upper}, increment {increment}"
+msgstr "Aralyk: {lower}–{upper}, ädim {increment}"
+
+#, python-brace-format
+msgid "Length: {lower}–{upper} characters"
+msgstr "Uzynlyk: {lower}–{upper} belgi"
+
+msgid "This setting is read-only."
+msgstr "Bu sazlama diňe okamak üçin."
+
+#, python-brace-format
+msgid "Failed to modify BIOS settings: {error}"
+msgstr "BIOS sazlamalaryny üýtgedip bolmady: {error}"
+
+msgid "BIOS settings changed successfully; reboot required"
+msgstr "BIOS sazlamalary üstünlikli üýtgedildi; täzeden başlatmak gerek"
+
+msgid "BIOS settings changed successfully"
+msgstr "BIOS sazlamalary üstünlikli üýtgedildi"
+
+#, python-brace-format
+msgid "Failed to load devices: {error}"
+msgstr "Enjamlary ýükläp bolmady: {error}"
+
+#, python-brace-format
+msgid "{count} devices"
+msgstr "{count} enjam"
+
+msgid "No supported devices were found"
+msgstr "Goldanylýan enjamlar tapylmady"
+
+msgid "Internal device"
+msgstr "Içki enjam"
+
+msgid "Updatable"
+msgstr "Täzeläp bolýar"
+
+msgid "Requires AC power"
+msgstr "Tok çeşmesi gerek"
+
+msgid "Supported by a remote"
+msgstr "Uzakdaky serwer goldaýar"
+
+msgid "Needs reboot"
+msgstr "Täzeden başlatmak gerek"
+
+msgid "Needs shutdown"
+msgstr "Öçürmek gerek"
+
+msgid "Needs activation"
+msgstr "Işjeňleşdirmek gerek"
+
+msgid "Stages updates"
+msgstr "Täzelenmeleri tapgyrlaýyn taýýarlaýar"
+
+msgid "Supports self-recovery"
+msgstr "Öz-özüni dikeltmegi goldaýar"
+
+msgid "End of life"
+msgstr "Goldaw möhleti gutardy"
+
+msgid "Signed payload"
+msgstr "Gol çekilen ýük"
+
+msgid "Unsigned payload"
+msgstr "Gol çekilmedik ýük"
+
+msgid "Emulated device"
+msgstr "Emulirlenen enjam"
+
+msgid "Unnamed device"
+msgstr "Atsyz enjam"
+
+msgid "Minimum Version"
+msgstr "Iň pes wersiýa"
+
+msgid "Bootloader Version"
+msgstr "Ýükleýji wersiýasy"
+
+msgid "Vendor"
+msgstr "Öndüriji"
+
+msgid "Branch"
+msgstr "Şaha"
+
+msgid "Serial Number"
+msgstr "Seriýa belgisi"
+
+msgid "Install Duration"
+msgstr "Gurnamagyň dowamlylygy"
+
+msgid "Flashes Left"
+msgstr "Galan ýazgy sany"
+
+msgid "Update Error"
+msgstr "Täzeleme ýalňyşlygy"
+
+msgid "Checksums"
+msgstr "Barlag jemleri"
+
+msgid "GUIDs"
+msgstr "GUID-ler"
+
+msgid "Instance IDs"
+msgstr "Nusga ID-leri"
+
+msgid "Security Issues"
+msgstr "Howpsuzlyk meseleleri"
+
+msgid "Flags"
+msgstr "Baýdaklar"
+
+msgid "Unknown"
+msgstr "Näbelli"
+
+#, python-brace-format
+msgid "Available Releases ({count})"
+msgstr "Bar çykyşlar ({count})"
+
+msgid "Update"
+msgstr "Täzele"
+
+msgid "Downgrade"
+msgstr "Peselt"
+
+msgid "Reinstall"
+msgstr "Täzeden gurna"
+
+msgid "Firmware"
+msgstr "Proşiwka"
+
+msgid "Action"
+msgstr "Amal"
+
+msgid "Summary"
+msgstr "Gysgaça"
+
+msgid "Remote"
+msgstr "Çeşme"
+
+msgid "Size"
+msgstr "Ölçeg"
+
+msgid "Update Message"
+msgstr "Täzeleme habary"
+
+msgid "Issues"
+msgstr "Meseleler"
+
+msgid "Suspend full-disk encryption protection before continuing."
+msgstr "Dowam etmezden öň doly disk şifrlemesiniň goragyny togtadyň."
+
+msgid "This release switches to an alternate firmware branch."
+msgstr "Bu çykyş başga proşiwka şahasyna geçýär."
+
+msgid "This firmware was built by the community."
+msgstr "Bu proşiwka jemgyýet tarapyndan guruldy."
+
+#, python-brace-format
+msgid "{action} {device} to version {version}?"
+msgstr "{device} {version} wersiýasyna {action}?"
+
+msgid "Installing firmware"
+msgstr "Proşiwka gurnalýar"
+
+msgid "Firmware installation completed"
+msgstr "Proşiwka gurnamak tamamlandy"
+
+#, python-brace-format
+msgid "{operation}…"
+msgstr "{operation}…"
+
+msgid "Failed to inspect firmware file"
+msgstr "Proşiwka faýlyny barlap bolmady"
+
+msgid "The firmware archive contains no installable releases"
+msgstr "Proşiwka arhiwinde gurnalýan çykyş ýok"
+
+msgid "unknown"
+msgstr "näbelli"
+
+msgid "firmware"
+msgstr "proşiwka"
+
+#, python-brace-format
+msgid "Install {name} version {version} from {path}?"
+msgstr "{path} ýolundan {name} {version} wersiýasy gurnalsynmy?"
+
+msgid "Local firmware installation completed"
+msgstr "Ýerli proşiwka gurnamak tamamlandy"
+
+msgid "Install Firmware"
+msgstr "Proşiwkany gurnamak"
+
+msgid "Refreshing metadata"
+msgstr "Metamaglumatlar täzelenýär"
+
+msgid "Firmware metadata refreshed"
+msgstr "Proşiwka metamaglumatlary täzelendi"
+
+msgid "Enabling LVFS"
+msgstr "LVFS açylýar"
+
+msgid "LVFS was enabled and its metadata refreshed"
+msgstr "LVFS açyldy we onuň metamaglumatlary täzelendi"
+
+msgid "OK"
+msgstr "Bolýar"
+
+#, python-brace-format
+msgid "Failed to load security attributes: {error}"
+msgstr "Howpsuzlyk atributlaryny ýükläp bolmady: {error}"
+
+msgid "Runtime Suffix"
+msgstr "Iş wagty goşulmasy"
+
+msgid "Unknown attribute"
+msgstr "Näbelli atribut"
+
+msgid "Unavailable"
+msgstr "Elýeterli däl"
+
+msgid "Host Security ID"
+msgstr "Host howpsuzlyk ID"
+
+#, python-brace-format
+msgid "{count} security attributes"
+msgstr "{count} howpsuzlyk atributy"
+
+msgid "Recent Security Events"
+msgstr "Soňky howpsuzlyk wakalary"
+
+msgid "Security attribute"
+msgstr "Howpsuzlyk atributy"
+
+msgid "Unknown device"
+msgstr "Näbelli enjam"
+
+msgid "Device Security Issues"
+msgstr "Enjam howpsuzlyk meseleleri"
+
+msgid "No recent security events"
+msgstr "Soňky howpsuzlyk wakalary ýok"
+
+msgid "Result"
+msgstr "Netije"
+
+msgid "Level"
+msgstr "Dereje"
+
+msgid "Plugin"
+msgstr "Plagin"
+
+msgid "Firmware Setting"
+msgstr "Proşiwka sazlamasy"
+
+msgid "Current Firmware Value"
+msgstr "Häzirki proşiwka bahasy"
+
+msgid "Target Firmware Value"
+msgstr "Maksat proşiwka bahasy"
+
+msgid "Current Kernel Value"
+msgstr "Häzirki ýadro bahasy"
+
+msgid "Target Kernel Value"
+msgstr "Maksat ýadro bahasy"
+
+msgid "More Information"
+msgstr "Has köp maglumat"
+
+msgid "Change the firmware configuration"
+msgstr "Proşiwka sazlamasyny üýtgetmek"
+
+msgid "Change the operating system configuration"
+msgstr "Operasion ulgam sazlamasyny üýtgetmek"
+
+msgid "Contact the hardware vendor"
+msgstr "Enjam öndürijisine ýüz tutmak"
+
+msgid "Suggested Actions"
+msgstr "Maslahat berilýän amallar"
+
+msgid "Unlocking device"
+msgstr "Enjamyň gulpy açylýar"
+
+msgid "Device unlocked"
+msgstr "Enjamyň gulpy açyldy"
+
+msgid "Verifying firmware"
+msgstr "Proşiwka barlanýar"
+
+msgid "Firmware verification succeeded"
+msgstr "Proşiwka barlagy üstünlikli"
+
+msgid "Updating verification data"
+msgstr "Barlag maglumatlary täzelenýär"
+
+msgid "Verification data updated"
+msgstr "Barlag maglumatlary täzelendi"
+
+msgid "Activating firmware"
+msgstr "Proşiwka işjeňleşdirilýär"
+
+msgid "Device firmware activated"
+msgstr "Enjam proşiwkasy işjeňleşdirildi"
+
+msgid "Manage firmware and platform security in a terminal interface"
+msgstr ""
+"Proşiwkany we platforma howpsuzlygyny terminal interfeýsinde dolandyrmak"
+
+#, python-brace-format
+msgid "Failed to initialize fwupd: {error}"
+msgstr "fwupd işledip bolmady: {error}"
+
+msgid ""
+"This firmware is provided by LVFS community members and is not provided (or "
+"supported) by the original hardware vendor."
+msgstr ""
+"Bu proşiwkany LVFS jemgyýetiniň agzalary berdi, enjamyň asyl öndürijisi "
+"bermedi (ýa-da goldamaýar)."
+
+msgid "Installing this update may also void any device warranty."
+msgstr "Bu täzelenmäni gurnamak enjamyň kepilligini hem ýatyryp biler."
+
+msgid "The vendor did not supply any release notes."
+msgstr "Öndüriji çykyş belliklerini bermedi."
+
+msgid "default"
+msgstr "deslapky"
+
+#, c-format
+msgid "%s Device Update"
+msgstr "%s enjam täzelenmesi"
+
+#, c-format
+msgid "%s Configuration Update"
+msgstr "%s sazlama täzelenmesi"
+
+#, c-format
+msgid "%s System Update"
+msgstr "%s ulgam täzelenmesi"
+
+#, c-format
+msgid "%s Embedded Controller Update"
+msgstr "%s içki kontroller täzelenmesi"
+
+#, c-format
+msgid "%s ME Update"
+msgstr "%s ME täzelenmesi"
+
+#, c-format
+msgid "%s Corporate ME Update"
+msgstr "%s korporatiw ME täzelenmesi"
+
+#, c-format
+msgid "%s Consumer ME Update"
+msgstr "%s sarp edijiler ME täzelenmesi"
+
+#, c-format
+msgid "%s Controller Update"
+msgstr "%s kontroller täzelenmesi"
+
+#, c-format
+msgid "%s Thunderbolt Controller Update"
+msgstr "%s Thunderbolt kontrolleri täzelenmesi"
+
+#, c-format
+msgid "%s CPU Microcode Update"
+msgstr "%s prosessor mikrokody täzelenmesi"
+
+#, c-format
+msgid "%s Battery Update"
+msgstr "%s batareýa täzelenmesi"
+
+#, c-format
+msgid "%s Camera Update"
+msgstr "%s kamera täzelenmesi"
+
+#, c-format
+msgid "%s TPM Update"
+msgstr "%s TPM täzelenmesi"
+
+#, c-format
+msgid "%s Touchpad Update"
+msgstr "%s sensorly panel täzelenmesi"
+
+#, c-format
+msgid "%s Mouse Update"
+msgstr "%s syçanjyk täzelenmesi"
+
+#, c-format
+msgid "%s Keyboard Update"
+msgstr "%s klawiatura täzelenmesi"
+
+#, c-format
+msgid "%s Storage Controller Update"
+msgstr "%s saklaýyş kontrolleri täzelenmesi"
+
+#, c-format
+msgid "%s Network Interface Update"
+msgstr "%s tor interfeýsi täzelenmesi"
+
+#, c-format
+msgid "%s Display Update"
+msgstr "%s displeý täzelenmesi"
+
+#, c-format
+msgid "%s BMC Update"
+msgstr "%s BMC täzelenmesi"
+
+#, c-format
+msgid "%s USB Receiver Update"
+msgstr "%s USB kabul ediji täzelenmesi"
+
+#, c-format
+msgid "%s Drive Update"
+msgstr "%s disk täzelenmesi"
+
+#, c-format
+msgid "%s Flash Drive Update"
+msgstr "%s fleşka täzelenmesi"
+
+#, c-format
+msgid "%s SSD Update"
+msgstr "%s SSD täzelenmesi"
+
+#, c-format
+msgid "%s GPU Update"
+msgstr "%s GPU täzelenmesi"
+
+#, c-format
+msgid "%s Dock Update"
+msgstr "%s dok-stansiýa täzelenmesi"
+
+#, c-format
+msgid "%s USB Dock Update"
+msgstr "%s USB dok-stansiýa täzelenmesi"
+
+#, c-format
+msgid "%s Fingerprint Reader Update"
+msgstr "%s barmak yzy skaneri täzelenmesi"
+
+#, c-format
+msgid "%s Graphics Tablet Update"
+msgstr "%s grafik planşet täzelenmesi"
+
+#, c-format
+msgid "%s Input Controller Update"
+msgstr "%s giriş kontrolleri täzelenmesi"
+
+#, c-format
+msgid "%s Headphones Update"
+msgstr "%s gulaklyk täzelenmesi"
+
+#, c-format
+msgid "%s Headset Update"
+msgstr "%s garnitura täzelenmesi"
+
+#, c-format
+msgid "%s Touchscreen Update"
+msgstr "%s sensorly ekran täzelenmesi"
+
+#, c-format
+msgid "%s Expansion Card"
+msgstr "%s giňeltme kartasy"
+
+#, c-format
+msgid "%s Update"
+msgstr "%s täzelenmesi"
+
+msgid "Enumeration"
+msgstr "Sanaw"
+
+msgid "Integer"
+msgstr "Bitin san"
+
+msgid "String"
+msgstr "Setir"
+
+msgid "Setting type"
+msgstr "Sazlama görnüşi"
+
+msgid "Write-only (not readable)"
+msgstr "Diňe ýazmak üçin (okap bolmaýar)"
+
+#, c-format
+msgid "Run without '%s' to see"
+msgstr "Görmek üçin '%s'-syz işlediň"
+
+msgid "Current Value"
+msgstr "Häzirki baha"
+
+msgid "Description"
+msgstr "Düşündiriş"
+
+msgid "AppStream ID"
+msgstr "AppStream ID"
+
+msgid "Icon"
+msgstr "Nyşan"
+
+msgid "True"
+msgstr "Dogry"
+
+msgid "False"
+msgstr "Ýalan"
+
+msgid "Read Only"
+msgstr "Diňe okamak üçin"
+
+msgid "Minimum value"
+msgstr "Iň kiçi baha"
+
+msgid "Maximum value"
+msgstr "Iň uly baha"
+
+msgid "Scalar Increment"
+msgstr "Skalýar ädim"
+
+msgid "Minimum length"
+msgstr "Iň gysga uzynlyk"
+
+msgid "Maximum length"
+msgstr "Iň uly uzynlyk"
+
+msgid "Possible Values"
+msgstr "Mümkin bahalar"
+
+#, c-format
+msgid "%u second"
+msgid_plural "%u seconds"
+msgstr[0] "%u sekunt"
+
+#, c-format
+msgid "%u minute"
+msgid_plural "%u minutes"
+msgstr[0] "%u minut"
+
+#, c-format
+msgid "%u hour"
+msgid_plural "%u hours"
+msgstr[0] "%u sagat"
+
+#, c-format
+msgid "%u day"
+msgid_plural "%u days"
+msgstr[0] "%u gün"
+
+msgid "System requires external power source"
+msgstr "Ulgama daşky tok çeşmesi gerek"
+
+msgid "Device is locked"
+msgstr "Enjam gulply"
+
+msgid "Supported on remote server"
+msgstr "Uzakdaky serwerde goldanýar"
+
+msgid "Requires a bootloader"
+msgstr "Ýükleýji gerek"
+
+msgid "Needs a reboot after installation"
+msgstr "Gurnamadan soň täzeden başlatmak gerek"
+
+msgid "Needs shutdown after installation"
+msgstr "Gurnamadan soň öçürmek gerek"
+
+msgid "Reported to remote server"
+msgstr "Uzakdaky serwere habar berildi"
+
+msgid "User has been notified"
+msgstr "Ulanyja habar berildi"
+
+msgid "Is in bootloader mode"
+msgstr "Ýükleýji tertibinde"
+
+msgid "Device is waiting to be plugged back in"
+msgstr "Enjam täzeden birikdirilmegine garaşýar"
+
+msgid "Device update needs activation"
+msgstr "Enjam täzelenmesini işjeňleşdirmek gerek"
+
+msgid "Device will not re-appear after update completes"
+msgstr "Täzeleme gutarandan soň enjam täzeden peýda bolmaz"
+
+msgid "Cryptographic hash verification is available"
+msgstr "Kriptografik haş barlagy bar"
+
+msgid "Device stages updates"
+msgstr "Enjam täzelenmeleri tapgyrlaýyn taýýarlaýar"
+
+msgid "Device can recover flash failures"
+msgstr "Enjam ýazgy näsazlyklaryndan dikelip bilýär"
+
+msgid "Device is usable for the duration of the update"
+msgstr "Enjamy täzeleme dowamynda ulanyp bolýar"
+
+msgid "Device firmware is required to have a version check"
+msgstr "Enjam proşiwkasy wersiýa barlagyndan geçmeli"
+
+msgid "Device is required to install all provided releases"
+msgstr "Enjam berlen ähli çykyşlary gurnamaly"
+
+msgid "Device supports switching to a different branch of firmware"
+msgstr "Enjam başga proşiwka şahasyna geçmegi goldaýar"
+
+msgid "Device will backup firmware before installing"
+msgstr "Enjam gurnamazdan öň proşiwkanyň ätiýaçlyk nusgasyny alýar"
+
+msgid "All devices of the same type will be updated at the same time"
+msgstr "Birmeňzeş görnüşdäki ähli enjamlar bir wagtda täzelener"
+
+msgid "Only version upgrades are allowed"
+msgstr "Diňe wersiýany ýokarlandyrmaga rugsat berilýär"
+
+msgid "Device is unreachable"
+msgstr "Enjama birigip bolmaýar"
+
+msgid "Full disk encryption secrets may be invalidated when updating"
+msgstr "Täzelenende doly disk şifrlemesiniň syrlary hereketsiz bolup biler"
+
+msgid "Signed Payload"
+msgstr "Gol çekilen ýük"
+
+msgid "Unsigned Payload"
+msgstr "Gol çekilmedik ýük"
+
+msgid "Emulated"
+msgstr "Emulirlenen"
+
+msgid "Tagged for emulation"
+msgstr "Emulýasiýa üçin bellenen"
+
+msgid "Installing a specific release is explicitly required"
+msgstr "Belli bir çykyşy gurnamak anyk talap edilýär"
+
+msgid "Can tag for emulation"
+msgstr "Emulýasiýa üçin bellenip bilner"
+
+msgid "Programmer target"
+msgstr "Programmirleýji nyşany"
+
+msgid "Displays may flicker or turn off during the update"
+msgstr "Täzeleme wagtynda displeýler ýalpyldap ýa-da öçüp biler"
+
+msgid "Message"
+msgstr "Habar"
+
+msgid "Image"
+msgstr "Surat"
+
+msgid "Message (custom)"
+msgstr "Habar (ýörite)"
+
+msgid "Image (custom)"
+msgstr "Surat (ýörite)"
+
+msgid "Pending"
+msgstr "Garaşylýar"
+
+msgid "Success"
+msgstr "Üstünlikli"
+
+msgid "Failed"
+msgstr "Şowsuz"
+
+msgid "Transient failure"
+msgstr "Wagtlaýyn şowsuzlyk"
+
+msgid "System power is too low"
+msgstr "Ulgamyň tok derejesi gaty pes"
+
+#, c-format
+msgid "System power is too low (%u%%, requires %u%%)"
+msgstr "Ulgamyň tok derejesi gaty pes (%u%%, %u%% gerek)"
+
+msgid "Device is unreachable, or out of wireless range"
+msgstr ""
+"Enjama birigip bolmaýar ýa-da ol simsiz aragatnaşyk aralygyndan daşarda"
+
+msgid "Device battery power is too low"
+msgstr "Enjamyň batareýa derejesi gaty pes"
+
+#, c-format
+msgid "Device battery power is too low (%u%%, requires %u%%)"
+msgstr "Enjamyň batareýa derejesi gaty pes (%u%%, %u%% gerek)"
+
+msgid "Device is waiting for the update to be applied"
+msgstr "Enjam täzelemäniň ulanylmagyna garaşýar"
+
+msgid "Device requires AC power to be connected"
+msgstr "Enjama tok çeşmesini birikdirmeli"
+
+msgid "Device cannot be updated while the lid is closed"
+msgstr "Gapak ýapyk wagty enjamy täzeläp bolmaýar"
+
+msgid "Device is emulated"
+msgstr "Enjam emulirlenen"
+
+msgid "Device requires a software license to update"
+msgstr "Enjamy täzelemek üçin programma ygtyýarnamasy gerek"
+
+msgid "All devices are prevented from update by system inhibit"
+msgstr "Ulgam päsgelçiligi sebäpli ähli enjamlary täzelemek gadagan"
+
+msgid "An update is in progress"
+msgstr "Täzeleme dowam edýär"
+
+msgid "Device is in use"
+msgstr "Enjam ulanylýar"
+
+msgid "Device requires a display to be plugged in"
+msgstr "Enjama displeý birikdirmeli"
+
+msgid "Device is lower priority than an equivalent device"
+msgstr "Enjam deň enjamdan pes ileri tutulyşda"
+
+msgid "System has been signed with an insecure key"
+msgstr "Ulgam howpsuz däl açar bilen gol çekilen"
+
+msgid "Device firmware has been locked"
+msgstr "Enjam proşiwkasy gulplanan"
+
+msgid "Unknown Device"
+msgstr "Näbelli enjam"
+
+msgid "Device ID"
+msgstr "Enjam ID"
+
+msgid "Previous version"
+msgstr "Öňki wersiýa"
+
+msgid "Current version"
+msgstr "Häzirki wersiýa"
+
+msgid "Maximum Version"
+msgstr "Iň ýokary wersiýa"
+
+msgid "URL"
+msgstr "URL"
+
+msgid "Release Branch"
+msgstr "Çykyş şahasy"
+
+msgid "Update State"
+msgstr "Täzeleme ýagdaýy"
+
+#, c-format
+msgid "%u%% (threshold %u%%)"
+msgstr "%u%% (çäk %u%%)"
+
+msgid "Battery"
+msgstr "Batareýa"
+
+msgid "Problems"
+msgstr "Meseleler"
+
+msgid "Last modified"
+msgstr "Soňky üýtgedilen"
+
+msgid "GUID"
+msgid_plural "GUIDs"
+msgstr[0] "GUID-ler"
+
+msgid "Device Flags"
+msgstr "Enjam baýdaklary"
+
+msgid "Device Requests"
+msgstr "Enjam haýyşlary"
+
+msgid "Issue"
+msgid_plural "Issues"
+msgstr[0] "Meseleler"
+
+msgid "Enabled if hardware matches"
+msgstr "Enjam gabat gelse açylýar"
+
+msgid "Ready"
+msgstr "Taýýar"
+
+msgid "Required hardware was not found"
+msgstr "Gerekli enjam tapylmady"
+
+msgid "UEFI firmware can not be updated in legacy BIOS mode"
+msgstr "Köne BIOS tertibinde UEFI proşiwkasyny täzeläp bolmaýar"
+
+msgid "UEFI capsule updates not available or enabled in firmware setup"
+msgstr ""
+"UEFI capsule täzelenmeleri ýok ýa-da proşiwka sazlamalarynda açylmadyk"
+
+#, c-format
+msgid "Firmware updates disabled; run '%s' to enable"
+msgstr "Proşiwka täzelenmeleri öçürilen; açmak üçin '%s' işlediň"
+
+msgid "Authentication details are required"
+msgstr "Tanamak maglumatlary gerek"
+
+msgid "Configuration is only readable by the system administrator"
+msgstr "Sazlamany diňe ulgam administratory okap bilýär"
+
+msgid "Loaded from an external module"
+msgstr "Daşky modulden ýüklenen"
+
+msgid "Will measure elements of system integrity around an update"
+msgstr "Täzeleme töweregindäki ulgam bitewiliginiň elementlerini ölçär"
+
+msgid "Required efivarfs filesystem was not found"
+msgstr "Gerekli efivarfs faýl ulgamy tapylmady"
+
+msgid "UEFI ESP partition not detected or configured"
+msgstr "UEFI ESP bölümi kesgitlenmedi ýa-da sazlanmadyk"
+
+msgid "UEFI ESP partition may not be set up correctly"
+msgstr "UEFI ESP bölümi dogry sazlanmadyk bolmagy mümkin"
+
+msgid "Plugin dependencies missing"
+msgstr "Plagin baglylyklary ýok"
+
+msgid "Running kernel is too old"
+msgstr "Işleýän ýadro gaty köne"
+
+msgid "Plugin is only for testing"
+msgstr "Plagin diňe synag üçin"
+
+msgid "Plugin enumeration may change device state"
+msgstr "Plaginiň sanawy enjamyň ýagdaýyny üýtgedip biler"
+
+msgid "Proprietary"
+msgstr "Hususy"
+
+msgid "Low"
+msgstr "Pes"
+
+msgid "Medium"
+msgstr "Orta"
+
+msgid "High"
+msgstr "Ýokary"
+
+msgid "Critical"
+msgstr "Örän möhüm"
+
+msgid "Trusted payload"
+msgstr "Ynamly ýük"
+
+msgid "Trusted metadata"
+msgstr "Ynamly metamaglumatlar"
+
+msgid "Is upgrade"
+msgstr "Ýokarlandyrma"
+
+msgid "Is downgrade"
+msgstr "Peseltme"
+
+msgid "Blocked version"
+msgstr "Petiklenen wersiýa"
+
+msgid "Not approved"
+msgstr "Tassyklanmadyk"
+
+msgid "Alternate branch"
+msgstr "Başga şaha"
+
+msgid "Community supported"
+msgstr "Jemgyýet goldaýar"
+
+msgid "Tested by trusted vendor"
+msgstr "Ynamly öndüriji synady"
+
+msgid "Local"
+msgstr "Ýerli"
+
+#, c-format
+msgid "Tested by %s"
+msgstr "%s synady"
+
+msgid "Tested"
+msgstr "Synagdan geçen"
+
+msgid "Distribution"
+msgstr "Distribusiýa"
+
+msgid "Old version"
+msgstr "Köne wersiýa"
+
+msgid "Version[fwupd]"
+msgstr "Wersiýa"
+
+msgid "New version"
+msgstr "Täze wersiýa"
+
+msgid "Remote ID"
+msgstr "Çeşme ID"
+
+msgid "Release ID"
+msgstr "Çykyş ID"
+
+msgid "Variant"
+msgstr "Wariant"
+
+msgid "License"
+msgstr "Ygtyýarnama"
+
+msgid "Created"
+msgstr "Döredilen"
+
+msgid "Urgency"
+msgstr "Gyssaglylyk"
+
+msgid "Details"
+msgstr "Jikme-jiklikler"
+
+msgid "Source"
+msgstr "Çeşme"
+
+msgid "SBOM"
+msgstr "SBOM"
+
+msgid "Duration"
+msgstr "Dowamlylyk"
+
+msgid "Update Image"
+msgstr "Täzeleme suraty"
+
+msgid "Release Flags"
+msgstr "Çykyş baýdaklary"
+
+msgid "Tag"
+msgid_plural "Tags"
+msgstr[0] "Tegler"
+
+msgid "Checksum"
+msgstr "Barlag jemi"
+
+msgid "Type"
+msgstr "Görnüş"
+
+msgid "P2P Metadata"
+msgstr "P2P metamaglumatlar"
+
+msgid "P2P Firmware"
+msgstr "P2P proşiwka"
+
+msgid "Age"
+msgstr "Ýaşy"
+
+msgid "Refresh Interval"
+msgstr "Täzeleme aralygy"
+
+msgid "Priority"
+msgstr "Ileri tutulyş"
+
+msgid "Requires Auth"
+msgstr "Tanamak gerek"
+
+msgid "Username"
+msgstr "Ulanyjy ady"
+
+msgid "Token"
+msgstr "Token"
+
+msgid "Filename"
+msgstr "Faýl ady"
+
+msgid "Filename Signature"
+msgstr "Faýl adynyň goly"
+
+msgid "Filename Source"
+msgstr "Faýl adynyň çeşmesi"
+
+msgid "Metadata URI"
+msgstr "Metamaglumat URI"
+
+msgid "Metadata Signature"
+msgstr "Metamaglumat goly"
+
+msgid "Firmware Base URI"
+msgstr "Proşiwka esasy URI"
+
+msgid "Report URI"
+msgstr "Hasabat URI"
+
+msgid "Automatic Reporting"
+msgstr "Awtomatik hasabat bermek"
+
+#, c-format
+msgid ""
+"The update will continue when %s has been unplugged and plugged back in."
+msgstr "%s aýrylyp täzeden birikdirilenden soň täzeleme dowam eder."
+
+msgid ""
+"The update will continue when the device has been unplugged and plugged back"
+" in."
+msgstr "Enjam aýrylyp täzeden birikdirilenden soň täzeleme dowam eder."
+
+#, c-format
+msgid "The update will continue when the USB cable of %s has been unplugged."
+msgstr "%s enjamynyň USB kabeli aýrylandan soň täzeleme dowam eder."
+
+msgid "The update will continue when the device USB cable has been unplugged."
+msgstr "Enjamyň USB kabeli aýrylandan soň täzeleme dowam eder."
+
+#, c-format
+msgid ""
+"The update will continue when the USB cable of %s has been plugged back in."
+msgstr ""
+"%s enjamynyň USB kabeli täzeden birikdirilenden soň täzeleme dowam eder."
+
+msgid ""
+"The update will continue when the device USB cable has been plugged back in."
+msgstr "Enjamyň USB kabeli täzeden birikdirilenden soň täzeleme dowam eder."
+
+msgid "Press unlock on the device to continue the update process."
+msgstr ""
+"Täzeleme işini dowam etdirmek üçin enjamda gulpy açmak düwmesine basyň."
+
+msgid ""
+"Do not turn off your computer or remove the AC adaptor while the update is "
+"in progress."
+msgstr "Täzeleme dowam edýärkä kompýuteri öçürmäň we tok adapterini aýyrmaň."
+
+#, c-format
+msgid "Unplug %s and replug it to continue the update process."
+msgstr "Täzeleme işini dowam etdirmek üçin %s aýryp, täzeden birikdiriň."
+
+msgid "Unplug the device and replug it to continue the update process."
+msgstr "Täzeleme işini dowam etdirmek üçin enjamy aýryp, täzeden birikdiriň."
+
+#, c-format
+msgid ""
+"The update will continue when the power cable of %s has been removed and "
+"plugged back in."
+msgstr ""
+"%s enjamynyň tok kabeli aýrylyp täzeden birikdirilenden soň täzeleme dowam "
+"eder."
+
+msgid ""
+"The update will continue when the device power cable has been removed and "
+"plugged back in."
+msgstr ""
+"Enjamyň tok kabeli aýrylyp täzeden birikdirilenden soň täzeleme dowam eder."
+
+msgid "(obsoleted)"
+msgstr "(könelen)"
+
+msgid "IOMMU device protection enabled"
+msgstr "IOMMU enjam goragy açyldy"
+
+msgid "IOMMU device protection disabled"
+msgstr "IOMMU enjam goragy öçürildi"
+
+msgid "Kernel is no longer tainted"
+msgstr "Ýadro indi bozulmadyk"
+
+msgid "Kernel is tainted"
+msgstr "Ýadro bozulan"
+
+msgid "Kernel lockdown disabled"
+msgstr "Ýadro gulplanyşy öçürildi"
+
+msgid "Kernel lockdown enabled"
+msgstr "Ýadro gulplanyşy açyldy"
+
+msgid "Pre-boot DMA protection is disabled"
+msgstr "Ýüklemeden öňki DMA goragy öçürilen"
+
+msgid "Pre-boot DMA protection is enabled"
+msgstr "Ýüklemeden öňki DMA goragy açyk"
+
+msgid "Secure Boot disabled"
+msgstr "Howpsuz ýükleme öçürildi"
+
+msgid "Secure Boot enabled"
+msgstr "Howpsuz ýükleme açyldy"
+
+msgid "All TPM PCRs are valid"
+msgstr "Ähli TPM PCR-ler dogry"
+
+msgid "A TPM PCR is now an invalid value"
+msgstr "TPM PCR-leriň biri indi nädogry bahada"
+
+msgid "All TPM PCRs are now valid"
+msgstr "Ähli TPM PCR-ler indi dogry"
+
+msgid "TPM PCR0 reconstruction is invalid"
+msgstr "TPM PCR0 täzeden gurluşy nädogry"
+
+msgid "TPM PCR0 reconstruction is now valid"
+msgstr "TPM PCR0 täzeden gurluşy indi dogry"
+
+msgid "UEFI memory protection is now locked"
+msgstr "UEFI ýat goragy indi gulply"
+
+msgid "UEFI memory protection is now unlocked"
+msgstr "UEFI ýat goragynyň gulpy indi açyk"
+
+msgid "UEFI NX bootloader protection is now enabled"
+msgstr "UEFI NX ýükleýji goragy indi açyk"
+
+msgid "UEFI NX bootloader protection is now disabled"
+msgstr "UEFI NX ýükleýji goragy indi öçük"
+
+msgid "The UEFI certificate store is now up to date"
+msgstr "UEFI sertifikat ammary indi täze"
+
+msgid "The UEFI certificate store no longer contains a test key"
+msgstr "UEFI sertifikat ammarynda indi synag açary ýok"
+
+msgid "The UEFI certificate store now contains a test key"
+msgstr "UEFI sertifikat ammarynda indi synag açary bar"
+
+msgid "HP SureStart is enabled"
+msgstr "HP SureStart açyk"
+
+msgid "AMD microcode signature vulnerability fixed"
+msgstr "AMD mikrokod golunyň gowşaklygy düzedildi"
+
+#, c-format
+msgid "%s disappeared: %s"
+msgstr "%s ýitdi: %s"
+
+#, c-format
+msgid "%s appeared: %s"
+msgstr "%s peýda boldy: %s"
+
+#, c-format
+msgid "%s changed: %s → %s"
+msgstr "%s üýtgedi: %s → %s"
+
+msgid "Host Security Events"
+msgstr "Host howpsuzlyk wakalary"
+
+msgid "There are devices with issues:"
+msgstr "Meseleli enjamlar bar:"
+
+msgid "This system has a low HSI security level."
+msgstr "Bu ulgamyň HSI howpsuzlyk derejesi pes."
+
+msgid "This system has HSI runtime issues."
+msgstr "Bu ulgamda HSI iş wagty meseleleri bar."
+
+msgid "The TPM PCR0 differs from reconstruction."
+msgstr "TPM PCR0 täzeden gurlanyndan tapawutlanýar."
+
+msgid ""
+"This tool allows an administrator to query and control the fwupd daemon, "
+"allowing them to perform actions such as installing or downgrading firmware."
+msgstr ""
+"Bu gural administratora fwupd hyzmatyny soramaga we dolandyrmaga, meselem "
+"proşiwkany gurnamaga ýa-da peseltmäge mümkinçilik berýär."
+
+msgid "Firmware Utility"
+msgstr "Proşiwka kömekçi programmasy"
+
+msgid "Unable to connect to service"
+msgstr "Hyzmata birigip bolmady"
+
+#, c-format
+msgid "Unsupported daemon version %s, client version is %s"
+msgstr "Hyzmat wersiýasy %s goldanmaýar, müşderi wersiýasy %s"
+
+msgid "Action Required:"
+msgstr "Amal gerek:"
+
+#, c-format
+msgid "Updating %s…"
+msgstr "%s täzelenýär…"
+
+#, c-format
+msgid "Downgrading %s…"
+msgstr "%s peseldilýär…"
+
+#, c-format
+msgid "Installing on %s…"
+msgstr "%s-a gurnalýar…"
+
+msgid "Selected device"
+msgstr "Saýlanan enjam"
+
+msgid "Choose device"
+msgstr "Enjamy saýlaň"
+
+#, c-format
+msgid "Your system is set up to the BKC of %s."
+msgstr "Ulgamyňyz %s BKC-sine sazlanan."
+
+#, c-format
+msgid ""
+"This device will be reverted back to %s when the %s command is performed."
+msgstr "%2$s buýrugy ýerine ýetirilende bu enjam %1$s-a gaýtarylar."
+
+msgid "Deviate from the best known configuration?"
+msgstr "Iň gowy belli sazlamadan çykylsynmy?"
+
+msgid "Perform operation?"
+msgstr "Amal ýerine ýetirilsinmi?"
+
+#, c-format
+msgid "Downgrade %s from %s to %s?"
+msgstr "%s %s-dan %s-a peseldilsinmi?"
+
+#, c-format
+msgid "Upgrade %s from %s to %s?"
+msgstr "%s %s-dan %s-a täzelensinmi?"
+
+#, c-format
+msgid "Reinstall %s to %s?"
+msgstr "%s %s-a täzeden gurnalsynmy?"
+
+#, c-format
+msgid "%s and all connected devices may not be usable while updating."
+msgstr ""
+"Täzeleme wagtynda %s we oňa birikdirilen ähli enjamlary ulanyp bolmazlygy "
+"mümkin."
+
+#, c-format
+msgid ""
+"%s must remain connected for the duration of the update to avoid damage."
+msgstr "Zaýalanmazlyk üçin %s täzeleme dowamynda birikdirilen bolmaly."
+
+#, c-format
+msgid ""
+"%s must remain plugged into a power source for the duration of the update to"
+" avoid damage."
+msgstr ""
+"Zaýalanmazlyk üçin %s täzeleme dowamynda tok çeşmesine birikdirilen bolmaly."
+
+msgid "Displays May Turn Off"
+msgstr "Displeýler öçüp biler"
+
+msgid ""
+"One or more displays may flicker or turn off during the update. Wait for the"
+" update to finish, and do not turn off your computer."
+msgstr ""
+"Täzeleme wagtynda bir ýa-da birnäçe displeý ýalpyldap ýa-da öçüp biler. "
+"Täzeläniň gutarmagyna garaşyň we kompýuteri öçürmäň."
+
+msgid ""
+"Some of the platform secrets may be invalidated when updating this firmware."
+msgstr ""
+"Bu proşiwkany täzelenende platformanyň käbir syrlary hereketsiz bolup biler."
+
+msgid "Please ensure you have the volume recovery key before continuing."
+msgstr "Dowam etmezden öň tom dikeldiş açaryňyzyň bardygyna göz ýetiriň."
+
+#, c-format
+msgid "See %s for more details."
+msgstr "Jikme-jik maglumat üçin %s serediň."
+
+msgid "Full Disk Encryption Detected"
+msgstr "Doly disk şifrlemesi tapyldy"
+
+#, c-format
+msgid "The firmware from %s is not supplied by %s, the hardware vendor."
+msgstr "%s-dan gelen proşiwkany enjam öndürijisi %s bermedi."
+
+#, c-format
+msgid ""
+"Your hardware may be damaged using this firmware, and installing this "
+"release may void any warranty with %s."
+msgstr ""
+"Bu proşiwka enjamyňyza zeper ýetirip biler we bu çykyşy gurnamak %s bilen "
+"kepilligi ýatyryp biler."
+
+#, c-format
+msgid "Switch branch from %s to %s?"
+msgstr "Şaha %s-dan %s-a çalyşsynmy?"
+
+msgid "Do you understand the consequences of changing the firmware branch?"
+msgstr "Proşiwka şahasyny üýtgetmegiň netijelerine düşünýärsiňizmi?"
+
+msgid "Enable new remote?"
+msgstr "Täze çeşme açylsynmy?"
+
+msgid "Agree and enable the remote?"
+msgstr "Razy bolup, çeşme açylsynmy?"
+
+msgid "This package has not been validated, it may not work properly."
+msgstr "Bu paket barlanmadyk, ol dogry işlemezligi mümkin."
+
+msgid "Devices that were previously not updated correctly:"
+msgstr "Öň dogry täzelenmedik enjamlar:"
+
+msgid "Devices that have previously been updated successfully:"
+msgstr "Öň üstünlikli täzelenen enjamlar:"
+
+msgid ""
+"Uploading firmware reports helps hardware vendors to quickly identify "
+"failing and successful updates on real devices."
+msgstr ""
+"Proşiwka hasabatlaryny ýüklemek enjam öndürijilerine hakyky enjamlardaky "
+"şowsuz we üstünlikli täzelenmeleri çalt anyklamaga kömek edýär."
+
+msgid "Review and upload report now?"
+msgstr "Hasabat gözden geçirilip, häzir ýüklensinmi?"
+
+msgid "Requires internet connection"
+msgstr "Internet birikmesi gerek"
+
+msgid "Do you want to disable this feature for future updates?"
+msgstr "Geljekki täzelenmeler üçin bu funksiýany öçürmek isleýärsiňizmi?"
+
+msgid "Do you want to upload reports automatically for future updates?"
+msgstr ""
+"Geljekki täzelenmeler üçin hasabatlary awtomatik ýüklemek isleýärsiňizmi?"
+
+msgid "An update requires the system to shutdown to complete."
+msgstr "Täzelemäni tamamlamak üçin ulgamy öçürmeli."
+
+msgid "Shutdown now?"
+msgstr "Häzir öçürilsinmi?"
+
+msgid "An update requires a reboot to complete."
+msgstr "Täzelemäni tamamlamak üçin täzeden başlatmak gerek."
+
+msgid "Restart now?"
+msgstr "Häzir täzeden başladylsynmy?"
+
+msgid "No reboot is necessary"
+msgstr "Täzeden başlatmak gerek däl"
+
+msgid "No hardware detected with firmware update capability"
+msgstr "Proşiwka täzeleme mümkinçiligi bolan enjam tapylmady"
+
+msgid "Action Required"
+msgstr "Amal gerek"
+
+msgid "Did not find any devices with matching GUIDs"
+msgstr "Gabat gelýän GUID-li enjam tapylmady"
+
+msgid "OK!"
+msgstr "Bolýar!"
+
+#, c-format
+msgid "Inhibit ID is %s."
+msgstr "Päsgelçilik ID-si: %s."
+
+#, c-format
+msgid "Automatically uninhibiting in %ums…"
+msgstr "%ums-dan soň päsgelçilik awtomatik aýrylar…"
+
+msgid "Use CTRL^C to cancel."
+msgstr "Ýatyrmak üçin CTRL^C ulanyň."
+
+msgid "System Update Inhibited"
+msgstr "Ulgam täzelenmesi saklanyldy"
+
+msgid "Device already exists"
+msgstr "Enjam eýýäm bar"
+
+#, c-format
+msgid "Successfully waited %.0fms for device"
+msgstr "Enjama %.0fms üstünlikli garaşyldy"
+
+#, c-format
+msgid "%u test was skipped"
+msgid_plural "%u tests were skipped"
+msgstr[0] "%u synag geçildi"
+
+msgid "Successfully installed firmware"
+msgstr "Proşiwka üstünlikli gurnaldy"
+
+msgid "Target"
+msgstr "Maksat"
+
+msgid "Payload"
+msgstr "Ýük"
+
+msgid "Signature"
+msgstr "Gol"
+
+msgid "Proceed with upload?"
+msgstr "Ýüklemek dowam etdirilsinmi?"
+
+msgid "Update failure is a known issue, visit this URL for more information:"
+msgstr ""
+"Täzeleme ýalňyşlygy belli mesele, has köp maglumat üçin bu URL-a giriň:"
+
+#, c-format
+msgid "Successfully uploaded %u report"
+msgid_plural "Successfully uploaded %u reports"
+msgstr[0] "%u hasabat üstünlikli ýüklendi"
+
+msgid "Saved report"
+msgstr "Hasabat saklandy"
+
+#, c-format
+msgid "%s is pending activation; use %s to complete the update."
+msgstr ""
+"%s işjeňleşdirilmegine garaşýar; täzelemäni tamamlamak üçin %s ulanyň."
+
+msgid "Successfully uploaded report"
+msgstr "Hasabat üstünlikli ýüklendi"
+
+msgid "Successfully updated device checksums"
+msgstr "Enjamyň barlag jemleri üstünlikli täzelendi"
+
+msgid "No remotes are currently enabled so no metadata is available."
+msgstr "Häzir hiç hili çeşme açyk däl, şonuň üçin metamaglumat ýok."
+
+msgid "Metadata can be obtained from the Linux Vendor Firmware Service."
+msgstr "Metamaglumatlary Linux Vendor Firmware Service-den alyp bolýar."
+
+msgid "Enable this remote?"
+msgstr "Bu çeşme açylsynmy?"
+
+msgid "Updating"
+msgstr "Täzelenýär"
+
+#, c-format
+msgid "Metadata is up to date; use %s to refresh again."
+msgstr "Metamaglumatlar täze; ýene täzelemek üçin %s ulanyň."
+
+msgid "Successfully downloaded new metadata:"
+msgstr "Täze metamaglumatlar üstünlikli ýüklendi:"
+
+msgid "No devices are updatable"
+msgstr "Täzelenýän enjam ýok"
+
+#, c-format
+msgid "%u device is updatable"
+msgid_plural "%u devices are updatable"
+msgstr[0] "%u enjamy täzeläp bolýar"
+
+#, c-format
+msgid ""
+"%u device is supported in the enabled remotes (an update has been published)"
+msgid_plural ""
+"%u devices are supported in the enabled remotes (an update has been "
+"published)"
+msgstr[0] "%u enjam açyk çeşmelerde goldanýar (täzelenme çykaryldy)"
+
+msgid "Successfully refreshed metadata manually"
+msgstr "Metamaglumatlar el bilen üstünlikli täzelendi"
+
+msgid "No releases available"
+msgstr "Bar çykyş ýok"
+
+msgid "No matching releases for search token"
+msgstr "Gözleg sözüne gabat gelýän çykyş ýok"
+
+msgid "Choose release"
+msgstr "Çykyşy saýlaň"
+
+msgid "Successfully verified device checksums"
+msgstr "Enjamyň barlag jemleri üstünlikli barlandy"
+
+#, c-format
+msgid ""
+"Firmware metadata has not been updated for %u day and may not be up to date."
+msgid_plural ""
+"Firmware metadata has not been updated for %u days and may not be up to "
+"date."
+msgstr[0] ""
+"Proşiwka metamaglumatlary %u günläp täzelenmedi we könelen bolmagy mümkin."
+
+msgid "Update now?"
+msgstr "Häzir täzelensinmi?"
+
+msgid "Devices with no available firmware updates:"
+msgstr "Proşiwka täzelenmesi ýok enjamlar:"
+
+msgid "Devices with the latest available firmware version:"
+msgstr "Iň soňky elýeterli proşiwka wersiýasy bolan enjamlar:"
+
+msgid "No updatable devices"
+msgstr "Täzelenýän enjam ýok"
+
+msgid "No updates available"
+msgstr "Täzelenme ýok"
+
+msgid "No remotes available"
+msgstr "Çeşme ýok"
+
+#, c-format
+msgid "%s is not currently updatable:"
+msgstr "%s häzirlikçe täzeläp bolmaýar:"
+
+msgid "Nothing to do"
+msgstr "Ediljek iş ýok"
+
+msgid "Devices with firmware updates that need user action:"
+msgstr "Ulanyjynyň amalyny talap edýän proşiwka täzelenmeli enjamlar:"
+
+msgid "Successfully modified remote"
+msgstr "Çeşme üstünlikli üýtgedildi"
+
+msgid "Successfully enabled remote"
+msgstr "Çeşme üstünlikli açyldy"
+
+msgid "Do you want to refresh this remote now?"
+msgstr "Bu çeşmäni häzir täzelemek isleýärsiňizmi?"
+
+msgid "Successfully enabled and refreshed remote"
+msgstr "Çeşme üstünlikli açyldy we täzelendi"
+
+msgid "Successfully cleaned remote"
+msgstr "Çeşme üstünlikli arassalandy"
+
+msgid "Successfully disabled remote"
+msgstr "Çeşme üstünlikli öçürildi"
+
+msgid "Delete the now-unused remote cache files?"
+msgstr "Indi ulanylmaýan çeşme keş faýllary pozulsynmy?"
+
+#, c-format
+msgid "No downgrades for %s"
+msgstr "%s üçin peseltme ýok"
+
+msgid "Choose branch"
+msgstr "Şahany saýlaň"
+
+msgid "Activating firmware update for"
+msgstr "Proşiwka täzelenmesi işjeňleşdirilýär:"
+
+msgid "Successfully activated all devices"
+msgstr "Ähli enjamlar üstünlikli işjeňleşdirildi"
+
+msgid "There is no approved firmware."
+msgstr "Tassyklanan proşiwka ýok."
+
+msgid "Approved firmware:"
+msgid_plural "Approved firmware:"
+msgstr[0] "Tassyklanan proşiwka:"
+
+msgid "No device update protocols found."
+msgstr "Enjam täzeleme protokollary tapylmady."
+
+msgid "Restart the daemon to make the change effective?"
+msgstr "Üýtgeşme güýje girer ýaly hyzmat täzeden başladylsynmy?"
+
+msgid "Successfully modified configuration value"
+msgstr "Sazlama bahasy üstünlikli üýtgedildi"
+
+msgid "Successfully reset configuration values"
+msgstr "Sazlama bahalary üstünlikli dikeldildi"
+
+#, c-format
+msgid "Upload these anonymous results to the %s to help other users?"
+msgstr ""
+"Beýleki ulanyjylara kömek etmek üçin bu anonim netijeler %s-a ýüklensinmi?"
+
+msgid "Host Security ID attributes uploaded successfully, thanks!"
+msgstr "Host howpsuzlyk ID atributlary üstünlikli ýüklendi, sag boluň!"
+
+msgid "Automatically upload every time?"
+msgstr "Her gezek awtomatik ýüklensinmi?"
+
+msgid "Configuration Change Suggested"
+msgstr "Sazlamany üýtgetmek maslahat berilýär"
+
+#, c-format
+msgid ""
+"This tool can change the BIOS setting '%s' from '%s' to '%s' automatically, "
+"but it will only be active after restarting the computer."
+msgstr ""
+"Bu gural BIOS-yň '%s' sazlamasyny '%s'-dan '%s'-a awtomatik üýtgedip bilýär,"
+" ýöne ol diňe kompýuter täzeden başlansoň işjeňleşer."
+
+msgid ""
+"You should ensure you are comfortable restoring the setting from the system "
+"firmware setup, as this change may cause the system to not boot into Linux "
+"or cause other system instability."
+msgstr ""
+"Sazlamany ulgam proşiwkasynyň sazlamalaryndan dikeldip biljekdigiňize ynamly"
+" bolmaly, sebäbi bu üýtgeşme ulgamyň Linux-a ýüklenmezligine ýa-da başga "
+"durnuksyzlyga getirip biler."
+
+#, c-format
+msgid ""
+"This tool can change the kernel argument from '%s' to '%s', but it will only"
+" be active after restarting the computer."
+msgstr ""
+"Bu gural ýadro argumentini '%s'-dan '%s'-a üýtgedip bilýär, ýöne ol diňe "
+"kompýuter täzeden başlansoň işjeňleşer."
+
+#, c-format
+msgid ""
+"This tool can add a kernel argument of '%s', but it will only be active "
+"after restarting the computer."
+msgstr ""
+"Bu gural '%s' ýadro argumentini goşup bilýär, ýöne ol diňe kompýuter täzeden"
+" başlansoň işjeňleşer."
+
+msgid ""
+"You should ensure you are comfortable restoring the setting from a recovery "
+"or installation disk, as this change may cause the system to not boot into "
+"Linux or cause other system instability."
+msgstr ""
+"Sazlamany dikeldiş ýa-da gurnama diskinden dikeldip biljekdigiňize ynamly "
+"bolmaly, sebäbi bu üýtgeşme ulgamyň Linux-a ýüklenmezligine ýa-da başga "
+"durnuksyzlyga getirip biler."
+
+msgid "Host Security ID:"
+msgstr "Host howpsuzlyk ID:"
+
+msgid "Show client and daemon versions"
+msgstr "Müşderi we hyzmat wersiýalaryny görkezmek"
+
+msgid "Set the download retries for transient errors"
+msgstr "Wagtlaýyn ýalňyşlyklar üçin ýükleme synanyşyklarynyň sanyny bellemek"
+
+msgid "Only use peer-to-peer networking when downloading files"
+msgstr "Faýllary ýüklänide diňe peer-to-peer tory ulanmak"
+
+msgid "Don't prompt for authentication (less details may be shown)"
+msgstr "Tanamak soramazlyk (azrak jikme-jiklik görkezilip biler)"
+
+msgid "Output in JSON format (disables all interactive prompts)"
+msgstr "JSON formatynda çykarmak (ähli interaktiw soraglary öçürýär)"
+
+msgid "Allow reinstalling existing firmware versions"
+msgstr "Bar proşiwka wersiýalaryny täzeden gurnamaga rugsat bermek"
+
+msgid "Allow downgrading firmware versions"
+msgstr "Proşiwka wersiýalaryny peseltmäge rugsat bermek"
+
+msgid "Allow switching firmware branch"
+msgstr "Proşiwka şahasyny çalyşmaga rugsat bermek"
+
+msgid "Force the action by relaxing some runtime checks"
+msgstr "Käbir iş wagty barlaglaryny ýumşadyp, amaly mejbur etmek"
+
+msgid "Answer yes to all questions"
+msgstr "Ähli soraglara hawa diýip jogap bermek"
+
+msgid "Sign the uploaded data with the client certificate"
+msgstr "Ýüklenen maglumatlara müşderi sertifikaty bilen gol çekmek"
+
+msgid "Do not check for unreported history"
+msgstr "Habar berilmedik taryhy barlamazlyk"
+
+msgid "Do not check for old metadata"
+msgstr "Köne metamaglumatlary barlamazlyk"
+
+msgid "Do not check if download remotes should be enabled"
+msgstr "Ýükleme çeşmeleriniň açylmalydygyny barlamazlyk"
+
+msgid "Do not check or prompt for reboot after update"
+msgstr "Täzelemeden soň täzeden başlatmagy barlamazlyk we soramazlyk"
+
+msgid "Do not perform device safety checks"
+msgstr "Enjam howpsuzlyk barlaglaryny geçirmezlik"
+
+msgid "Do not prompt for devices"
+msgstr "Enjamlary soramazlyk"
+
+msgid "Show all results"
+msgstr "Ähli netijeleri görkezmek"
+
+msgid "Show devices that are not updatable"
+msgstr "Täzeläp bolmaýan enjamlary görkezmek"
+
+msgid "Ignore SSL strict checks when downloading files"
+msgstr "Faýllary ýüklänide SSL berk barlaglaryny äsgermezlik"
+
+msgid "Do not prompt to fix security issues"
+msgstr "Howpsuzlyk meselelerini düzetmegi soramazlyk"
+
+msgid "Only install onto emulated devices"
+msgstr "Diňe emulirlenen enjamlara gurnamak"
+
+msgid "Do not write to the history database"
+msgstr "Taryh maglumatlar bazasyna ýazmazlyk"
+
+msgid ""
+"Filter with a set of device flags using a ~ prefix to exclude, e.g. "
+"'internal,~needs-reboot'"
+msgstr ""
+"Enjam baýdaklarynyň toplumy bilen süzmek, aýyrmak üçin ~ prefiksi, meselem "
+"'internal,~needs-reboot'"
+
+msgid ""
+"Filter with a set of release flags using a ~ prefix to exclude, e.g. "
+"'trusted-release,~trusted-metadata'"
+msgstr ""
+"Çykyş baýdaklarynyň toplumy bilen süzmek, aýyrmak üçin ~ prefiksi, meselem "
+"'trusted-release,~trusted-metadata'"
+
+msgid ""
+"Filter to specific protocols, e.g. '~org.uefi.capsule' or 'org.nvmexpress'"
+msgstr ""
+"Belli protokollar boýunça süzmek, meselem '~org.uefi.capsule' ýa-da "
+"'org.nvmexpress'"
+
+#, c-format
+msgid "Failed to parse flags for %s"
+msgstr "%s üçin baýdaklary derňäp bolmady"
+
+msgid "CLI Options"
+msgstr "Buýruk setiri opsiýalary"
+
+msgid "Show CLI options"
+msgstr "Buýruk setiri opsiýalaryny görkezmek"
+
+#, c-format
+msgid "Alias to %s"
+msgstr "%s üçin lakam"
+
+msgid "Command not found"
+msgstr "Buýruk tapylmady"
+
+msgid ""
+"The daemon has loaded 3rd party code and is no longer supported by the "
+"upstream developers!"
+msgstr ""
+"Hyzmat üçünji tarapyň koduny ýükledi we indi esasy işläp düzüjiler "
+"tarapyndan goldanmaýar!"
+
+#, c-format
+msgid "See %s for more information."
+msgstr "Has köp maglumat üçin %s serediň."
+
+msgid "Invalid arguments"
+msgstr "Nädogry argumentler"
+
+#, c-format
+msgid "Set BIOS setting '%s' using '%s'."
+msgstr "BIOS-yň '%s' sazlamasyny '%s' arkaly bellemek."
+
+msgid "This system doesn't support firmware settings"
+msgstr "Bu ulgam proşiwka sazlamalaryny goldamaýar"
+
+msgid "Unable to find attribute"
+msgstr "Atributy tapyp bolmady"
+
+msgid "Invalid arguments, expected an AppStream ID"
+msgstr "Nädogry argumentler, AppStream ID garaşylýardy"
+
+msgid "Fixed successfully"
+msgstr "Üstünlikli düzedildi"
+
+#, c-format
+msgid ""
+"Uploading a device list allows the %s team to know what hardware exists, and"
+" allows us to put pressure on vendors that do not upload firmware updates "
+"for their hardware."
+msgstr ""
+"Enjamlaryň sanawyny ýüklemek %s toparyna haýsy enjamlaryň bardygyny bilmäge "
+"we öz enjamlary üçin proşiwka täzelenmelerini ýüklemeýän öndürijilere basyş "
+"etmäge mümkinçilik berýär."
+
+msgid "Upload data now?"
+msgstr "Maglumatlar häzir ýüklensinmi?"
+
+msgid "Device list uploaded successfully, thanks!"
+msgstr "Enjamlaryň sanawy üstünlikli ýüklendi, sag boluň!"
+
+msgid "Fix reverted successfully"
+msgstr "Düzediş üstünlikli yzyna alyndy"
+
+#, c-format
+msgid "Enter your email address for remote '%s'"
+msgstr "'%s' çeşmesi üçin e-poçta salgyňyzy giriziň"
+
+#, c-format
+msgid "To get a new token please go to %s and click 'Generate Token'"
+msgstr ""
+"Täze token almak üçin %s salgysyna geçiň we 'Generate Token' düwmesine basyň"
+
+#, c-format
+msgid "Enter your token for remote '%s'"
+msgstr "'%s' çeşmesi üçin tokeniňizi giriziň"
+
+msgid "Remote enabled and refreshed successfully"
+msgstr "Çeşme üstünlikli açyldy we täzelendi"
+
+msgid "Cancelled"
+msgstr "Ýatyryldy"
+
+msgid "Device added:"
+msgstr "Enjam goşuldy:"
+
+msgid "Device removed:"
+msgstr "Enjam aýryldy:"
+
+msgid "Device changed:"
+msgstr "Enjam üýtgedi:"
+
+msgid "Changed"
+msgstr "Üýtgedi"
+
+msgid "Get all enabled plugins registered with the system"
+msgstr "Ulgamda hasaba alnan ähli açyk plaginleri almak"
+
+msgid "[DEVICE-ID|GUID]"
+msgstr "[DEVICE-ID|GUID]"
+
+msgid "Check if any devices are pending a reboot to complete update"
+msgstr ""
+"Täzelemäni tamamlamak üçin täzeden başlatmaga garaşýan enjamlaryň bardygyny "
+"barlamak"
+
+msgid "Restart or shut down the system to complete the pending updates"
+msgstr ""
+"Garaşylýan täzelenmeleri tamamlamak üçin ulgamy täzeden başlatmak ýa-da "
+"öçürmek"
+
+msgid "Get all devices that support firmware updates"
+msgstr "Proşiwka täzelemesini goldaýan ähli enjamlary almak"
+
+msgid "Show history of firmware updates"
+msgstr "Proşiwka täzelenmeleriniň taryhyny görkezmek"
+
+msgid "Share firmware history with the developers"
+msgstr "Proşiwka taryhyny işläp düzüjiler bilen paýlaşmak"
+
+msgid "Export firmware history for manual upload"
+msgstr "El bilen ýüklemek üçin proşiwka taryhyny eksport etmek"
+
+msgid "[DEVICE-ID|GUID] [VERSION]"
+msgstr "[DEVICE-ID|GUID] [VERSION]"
+
+msgid "Install a specific firmware file on all devices that match"
+msgstr "Belli proşiwka faýlyny gabat gelýän ähli enjamlara gurnamak"
+
+msgid "FILE [DEVICE-ID|GUID]"
+msgstr "FILE [DEVICE-ID|GUID]"
+
+msgid "Install a firmware file in cabinet format on this hardware"
+msgstr "Cabinet formatyndaky proşiwka faýlyny bu enjama gurnamak"
+
+msgid "FILENAME DEVICE-ID [VERSION]"
+msgstr "FILENAME DEVICE-ID [VERSION]"
+
+msgid "Write a raw firmware blob on a device"
+msgstr "Enjama çig proşiwka blobyny ýazmak"
+
+msgid "FILE"
+msgstr "FILE"
+
+msgid "Gets details about a firmware file"
+msgstr "Proşiwka faýly barada jikme-jiklikleri almak"
+
+msgid ""
+"Gets the list of updates for all specified devices, or all devices if "
+"unspecified"
+msgstr ""
+"Görkezilen ähli enjamlar üçin, görkezilmedik bolsa ähli enjamlar üçin "
+"täzelenmeleriň sanawyny almak"
+
+msgid ""
+"Updates all specified devices to latest firmware version, or all devices if "
+"unspecified"
+msgstr ""
+"Görkezilen ähli enjamlary, görkezilmedik bolsa ähli enjamlary iň soňky "
+"proşiwka wersiýasyna täzelemek"
+
+msgid "Checks cryptographic hash matches firmware"
+msgstr "Kriptografik haşyň proşiwka gabat gelýändigini barlamak"
+
+msgid "DEVICE-ID|GUID"
+msgstr "DEVICE-ID|GUID"
+
+msgid "Unlocks the device for firmware access"
+msgstr "Proşiwka girmek üçin enjamyň gulpuny açmak"
+
+msgid "Clears the results from the last update"
+msgstr "Soňky täzeläniň netijelerini arassalamak"
+
+msgid "Gets the results from the last update"
+msgstr "Soňky täzeläniň netijelerini almak"
+
+msgid "Gets the releases for a device"
+msgstr "Enjamyň çykyşlaryny almak"
+
+msgid "WORD"
+msgstr "WORD"
+
+msgid "Finds firmware releases from the metadata"
+msgstr "Metamaglumatlardan proşiwka çykyşlaryny tapmak"
+
+msgid "Gets the configured remotes"
+msgstr "Sazlanan çeşmeleri almak"
+
+msgid "Downgrades the firmware on a device"
+msgstr "Enjamdaky proşiwkany peseltmek"
+
+msgid "[FILE FILE_SIG REMOTE-ID]"
+msgstr "[FILE FILE_SIG REMOTE-ID]"
+
+msgid "Refresh metadata from remote server"
+msgstr "Uzakdaky serwerden metamaglumatlary täzelemek"
+
+msgid "Update the stored cryptographic hash with current ROM contents"
+msgstr "Saklanan kriptografik haşy häzirki ROM mazmuny bilen täzelemek"
+
+msgid "REMOTE-ID KEY VALUE"
+msgstr "REMOTE-ID KEY VALUE"
+
+msgid "Modifies a given remote"
+msgstr "Berlen çeşmäni üýtgetmek"
+
+msgid "REMOTE-ID"
+msgstr "REMOTE-ID"
+
+msgid "Enables a given remote"
+msgstr "Berlen çeşmäni açmak"
+
+msgid "Cleans a given remote"
+msgstr "Berlen çeşmäni arassalamak"
+
+msgid "Disables a given remote"
+msgstr "Berlen çeşmäni öçürmek"
+
+msgid "[REMOTE-ID] [USERNAME] [TOKEN]"
+msgstr "[REMOTE-ID] [USERNAME] [TOKEN]"
+
+msgid "Enable an authenticated remote"
+msgstr "Tanamakly çeşmäni açmak"
+
+msgid "Activate devices"
+msgstr "Enjamlary işjeňleşdirmek"
+
+msgid "Gets the list of approved firmware"
+msgstr "Tassyklanan proşiwkalaryň sanawyny almak"
+
+msgid "Gets the list of update protocols used by devices"
+msgstr "Enjamlaryň ulanýan täzeleme protokollarynyň sanawyny almak"
+
+msgid "FILENAME|CHECKSUM1[,CHECKSUM2][,CHECKSUM3]"
+msgstr "FILENAME|CHECKSUM1[,CHECKSUM2][,CHECKSUM3]"
+
+msgid "[SECTION] KEY VALUE"
+msgstr "[SECTION] KEY VALUE"
+
+msgid "Modifies a daemon configuration value"
+msgstr "Hyzmat sazlama bahasyny üýtgetmek"
+
+msgid "SECTION"
+msgstr "SECTION"
+
+msgid "Resets a daemon configuration section"
+msgstr "Hyzmat sazlama bölümini dikeltmek"
+
+msgid "Reinstall current firmware on the device"
+msgstr "Enjama häzirki proşiwkany täzeden gurnamak"
+
+msgid "[DEVICE-ID|GUID] [BRANCH]"
+msgstr "[DEVICE-ID|GUID] [BRANCH]"
+
+msgid "Switch the firmware branch on the device"
+msgstr "Enjamdaky proşiwka şahasyny çalyşmak"
+
+msgid "Gets the host security attributes"
+msgstr "Host howpsuzlyk atributlaryny almak"
+
+msgid "Sync firmware versions to the chosen configuration"
+msgstr "Proşiwka wersiýalaryny saýlanan sazlama laýyklaşdyrmak"
+
+msgid "LOCATION"
+msgstr "LOCATION"
+
+msgid "Download a file"
+msgstr "Faýly ýüklemek"
+
+msgid "[FILENAME1] [FILENAME2]"
+msgstr "[FILENAME1] [FILENAME2]"
+
+msgid "Test a device using a JSON manifest"
+msgstr "Enjamy JSON manifest arkaly synamak"
+
+msgid "Emulate a device using a JSON manifest"
+msgstr "Enjamy JSON manifest arkaly emulirlemek"
+
+msgid "[REASON] [TIMEOUT]"
+msgstr "[REASON] [TIMEOUT]"
+
+msgid "Inhibit the system to prevent upgrades"
+msgstr "Täzelenmeleriň öňüni almak üçin ulgamy saklamak"
+
+msgid "INHIBIT-ID"
+msgstr "INHIBIT-ID"
+
+msgid "Uninhibit the system to allow upgrades"
+msgstr "Täzelenmelere rugsat bermek üçin ulgam päsgelçiligini aýyrmak"
+
+msgid "GUID|DEVICE-ID"
+msgstr "GUID|DEVICE-ID"
+
+msgid "Wait for a device to appear"
+msgstr "Enjamyň peýda bolmagyna garaşmak"
+
+msgid "Asks the daemon to quit"
+msgstr "Hyzmatdan çykmagy haýyş etmek"
+
+msgid "[SETTING1] [SETTING2] [--no-authenticate]"
+msgstr "[SETTING1] [SETTING2] [--no-authenticate]"
+
+msgid ""
+"Retrieve BIOS settings.  If no arguments are passed all settings are "
+"returned"
+msgstr ""
+"BIOS sazlamalaryny almak.  Argument berilmese, ähli sazlamalar gaýtarylýar"
+
+msgid "SETTING1 VALUE1 [SETTING2] [VALUE2]"
+msgstr "SETTING1 VALUE1 [SETTING2] [VALUE2]"
+
+msgid "Sets one or more BIOS settings"
+msgstr "Bir ýa-da birnäçe BIOS sazlamasyny bellemek"
+
+msgid "Adds devices to watch for future emulation"
+msgstr "Geljekki emulýasiýa üçin gözegçilik edilýän enjamlary goşmak"
+
+msgid "Removes devices to watch for future emulation"
+msgstr "Geljekki emulýasiýa üçin gözegçilik edilýän enjamlary aýyrmak"
+
+msgid "[APPSTREAM_ID]"
+msgstr "[APPSTREAM_ID]"
+
+msgid "Fix a specific host security attribute"
+msgstr "Belli host howpsuzlyk atributyny düzetmek"
+
+msgid "Undo the host security attribute fix"
+msgstr "Host howpsuzlyk atributynyň düzedilişini yzyna almak"
+
+msgid "Upload the list of updatable devices to a remote server"
+msgstr "Täzelenýän enjamlaryň sanawyny uzakdaky serwere ýüklemek"
+
+msgid "Return all the hardware IDs for the machine"
+msgstr "Kompýuteriň ähli enjam ID-lerini gaýtarmak"
+
+msgid "Monitor the daemon for events"
+msgstr "Hyzmatyň wakalaryny yzarlamak"
+
+msgid ""
+"Ignoring SSL strict checks, to do this automatically in the future export "
+"DISABLE_SSL_STRICT in your environment"
+msgstr ""
+"SSL berk barlaglary äsgerilmeýär; geljekde muny awtomatik etmek üçin "
+"gurşawyňyzda DISABLE_SSL_STRICT eksport ediň"
+
+msgid ""
+"The system clock has not been set correctly and downloading files may fail."
+msgstr "Ulgam sagady dogry sazlanmadyk, faýllary ýüklemek şowsuz bolup biler."
+
+#, c-format
+msgid "Use %s for help"
+msgstr "Kömek üçin %s ulanyň"
+
+msgid "No command specified"
+msgstr "Hiç hili buýruk görkezilmedi"
+
+msgid "Failed to set front-end features"
+msgstr "Front-end mümkinçiliklerini bellep bolmady"
+
+#, c-format
+msgid "Please enter a number from 0 to %u:"
+msgstr "0-dan %u-a çenli san giriziň:"
+
+#, c-format
+msgid "Please enter either %s or %s:"
+msgstr "%s ýa-da %s giriziň:"
+
+msgid "Idle…"
+msgstr "Boş…"
+
+msgid "Decompressing…"
+msgstr "Açylýar…"
+
+msgid "Loading…"
+msgstr "Ýüklenýär…"
+
+msgid "Restarting device…"
+msgstr "Enjam täzeden başladylýar…"
+
+msgid "Reading…"
+msgstr "Okalýar…"
+
+msgid "Writing…"
+msgstr "Ýazylýar…"
+
+msgid "Erasing…"
+msgstr "Pozulýar…"
+
+msgid "Verifying…"
+msgstr "Barlanýar…"
+
+msgid "Scheduling…"
+msgstr "Meýilleşdirilýär…"
+
+msgid "Downloading…"
+msgstr "Ýüklenýär…"
+
+msgid "Authenticating…"
+msgstr "Tanalýar…"
+
+msgid "Waiting…"
+msgstr "Garaşylýar…"
+
+msgid "Less than one minute remaining"
+msgstr "Bir minutdan az galdy"
+
+#, c-format
+msgid "%.0f minute remaining"
+msgid_plural "%.0f minutes remaining"
+msgstr[0] "%.0f minut galdy"
+
+msgid "WARNING"
+msgstr "WARNING"
+
+msgid "Show debugging information for all domains"
+msgstr "Ähli domenler üçin näsazlyk maglumatyny görkezmek"
+
+msgid "Do not include timestamp prefix"
+msgstr "Wagt belgisi prefiksini goşmazlyk"
+
+msgid "Do not include log domain prefix"
+msgstr "Žurnal domeni prefiksini goşmazlyk"
+
+msgid "Show daemon verbose information for a particular domain"
+msgstr "Belli domen üçin hyzmatyň jikme-jik maglumatyny görkezmek"
+
+msgid "Debugging Options"
+msgstr "Näsazlyk düzediş opsiýalary"
+
+msgid "Show debugging options"
+msgstr "Näsazlyk düzediş opsiýalaryny görkezmek"
+
+msgid "Failed to lock"
+msgstr "Gulplap bolmady"
+
+msgid "Successfully disabled test devices"
+msgstr "Synag enjamlary üstünlikli öçürildi"
+
+msgid "Successfully enabled test devices"
+msgstr "Synag enjamlary üstünlikli açyldy"
+
+msgid "No firmware IDs found"
+msgstr "Proşiwka ID-leri tapylmady"
+
+msgid "No firmware found"
+msgstr "Proşiwka tapylmady"
+
+msgid "Choose firmware"
+msgstr "Proşiwkany saýlaň"
+
+msgid "Writing file:"
+msgstr "Faýl ýazylýar:"
+
+msgid "Selected volume"
+msgstr "Saýlanan tom"
+
+msgid "Choose volume"
+msgstr "Tomy saýlaň"
+
+msgid "Invalid arguments, expected INDEX NAME TARGET [MOUNTPOINT]"
+msgstr "Nädogry argumentler, INDEX NAME TARGET [MOUNTPOINT] garaşylýardy"
+
+msgid "Already exists, and no --force specified"
+msgstr "Eýýäm bar we --force görkezilmedik"
+
+#, c-format
+msgid "No volume matched %s"
+msgstr "%s bilen gabat gelýän tom ýok"
+
+msgid "Invalid arguments, expected base-16 integer"
+msgstr "Nädogry argumentler, on altylyk bitin san garaşylýardy"
+
+msgid "Invalid arguments, expected INDEX KEY [VALUE]"
+msgstr "Nädogry argumentler, INDEX KEY [VALUE] garaşylýardy"
+
+msgid "The EFI boot entry was not in hive format, falling back"
+msgstr "EFI ýükleme ýazgysy hive formatynda däldi, ätiýaçlyk usula geçilýär"
+
+msgid ""
+"The EFI boot entry is not in hive format, and shim may not be new enough to "
+"read it."
+msgstr ""
+"EFI ýükleme ýazgysy hive formatynda däl we shim ony okamak üçin ýeterlik "
+"täze bolmazlygy mümkin."
+
+msgid "Do you want to convert it now?"
+msgstr "Ony häzir öwürmek isleýärsiňizmi?"
+
+msgid "Invalid arguments, expected GUID"
+msgstr "Nädogry argumentler, GUID garaşylýardy"
+
+msgid "Invalid arguments, expected at least ARCHIVE FIRMWARE METAINFO"
+msgstr ""
+"Nädogry argumentler, iň bolmanda ARCHIVE FIRMWARE METAINFO garaşylýardy"
+
+msgid "Ignore firmware checksum failures"
+msgstr "Proşiwka barlag jemi ýalňyşlyklaryny äsgermezlik"
+
+msgid "Ignore firmware hardware mismatch failures"
+msgstr "Proşiwkanyň enjama gabat gelmezlik ýalňyşlyklaryny äsgermezlik"
+
+msgid "Ignore non-critical firmware requirements"
+msgstr "Möhüm däl proşiwka talaplaryny äsgermezlik"
+
+msgid "Do not search the firmware when parsing"
+msgstr "Derňelende proşiwkanyň içinden gözlemezlik"
+
+msgid "Manually enable specific plugins"
+msgstr "Belli plaginleri el bilen açmak"
+
+msgid "Location of public key directories used for JCat verification"
+msgstr "JCat barlagy üçin ulanylýan açyk açar bukjalarynyň ýerleşýän ýeri"
+
+msgid "Prefix for import and output files"
+msgstr "Import we çykyş faýllary üçin prefiks"
+
+msgid "Dump SMBIOS data from a file"
+msgstr "SMBIOS maglumatlaryny faýldan çykarmak"
+
+msgid "Get all device flags supported by fwupd"
+msgstr "fwupd-yň goldaýan ähli enjam baýdaklaryny almak"
+
+msgid "Attach to firmware mode"
+msgstr "Proşiwka tertibine birikmek"
+
+msgid "Get device report metadata"
+msgstr "Enjam hasabatynyň metamaglumatlaryny almak"
+
+msgid "Detach to bootloader mode"
+msgstr "Ýükleýji tertibine geçmek"
+
+msgid "Unbind current driver"
+msgstr "Häzirki draýweri aýyrmak"
+
+msgid "SUBSYSTEM DRIVER [DEVICE-ID|GUID]"
+msgstr "SUBSYSTEM DRIVER [DEVICE-ID|GUID]"
+
+msgid "Bind new kernel driver"
+msgstr "Täze ýadro draýwerini baglamak"
+
+msgid "HWIDS-FILE"
+msgstr "HWIDS-FILE"
+
+msgid "Save a file that allows generation of hardware IDs"
+msgstr "Enjam ID-lerini döretmäge mümkinçilik berýän faýly saklamak"
+
+msgid "Load a file that allows generation of hardware IDs"
+msgstr "Enjam ID-lerini döretmäge mümkinçilik berýän faýly ýüklemek"
+
+msgid "TEXT"
+msgstr "TEXT"
+
+msgctxt "command-description"
+msgid "Sign data using the client certificate"
+msgstr "Müşderi sertifikaty bilen maglumatlara gol çekmek"
+
+msgid "FILENAME CERTIFICATE PRIVATE-KEY"
+msgstr "FILENAME CERTIFICATE PRIVATE-KEY"
+
+msgid "Sign a firmware with a new key"
+msgstr "Proşiwka täze açar bilen gol çekmek"
+
+msgid "FILENAME [DEVICE-ID|GUID]"
+msgstr "FILENAME [DEVICE-ID|GUID]"
+
+msgid "Read a firmware blob from a device"
+msgstr "Enjamdan proşiwka blobyny okamak"
+
+msgid "Read a firmware from a device"
+msgstr "Enjamdan proşiwkany okamak"
+
+msgid "FILENAME OFFSET DATA [FIRMWARE-TYPE]"
+msgstr "FILENAME OFFSET DATA [FIRMWARE-TYPE]"
+
+msgid "Patch a firmware blob at a known offset"
+msgstr "Proşiwka blobyny belli süýşmede ýamamak"
+
+msgid "FILENAME-SRC FILENAME-DST [FIRMWARE-TYPE-SRC] [FIRMWARE-TYPE-DST]"
+msgstr "FILENAME-SRC FILENAME-DST [FIRMWARE-TYPE-SRC] [FIRMWARE-TYPE-DST]"
+
+msgid "Convert a firmware file"
+msgstr "Proşiwka faýlyny öwürmek"
+
+msgid "BUILDER-JSON FILENAME-DST"
+msgstr "BUILDER-JSON FILENAME-DST"
+
+msgid "Build a firmware file"
+msgstr "Proşiwka faýlyny gurmak"
+
+msgid "FILENAME [FIRMWARE-TYPE]"
+msgstr "FILENAME [FIRMWARE-TYPE]"
+
+msgid "Parse and show details about a firmware file"
+msgstr "Proşiwka faýlyny derňemek we jikme-jikliklerini görkezmek"
+
+msgid "Export a firmware file structure to JSON"
+msgstr "Proşiwka faýlynyň gurluşyny JSON-a eksport etmek"
+
+msgid "Extract a firmware blob to images"
+msgstr "Proşiwka blobyny suratlara çykarmak"
+
+msgid "List the available firmware types"
+msgstr "Bar proşiwka görnüşlerini sanamak"
+
+msgid "List the available firmware GTypes"
+msgstr "Bar proşiwka GType-larini sanamak"
+
+msgid "Mounts the ESP"
+msgstr "ESP-ni birikdirýär"
+
+msgid "Unmounts the ESP"
+msgstr "ESP-ni aýyrýar"
+
+msgid "Lists files on the ESP"
+msgstr "ESP-daky faýllary sanaýar"
+
+msgid "Erase all firmware update history"
+msgstr "Ähli proşiwka täzeleme taryhyny pozmak"
+
+msgid "ARCHIVE FIRMWARE METAINFO [FIRMWARE] [METAINFO] [JCATFILE]"
+msgstr "ARCHIVE FIRMWARE METAINFO [FIRMWARE] [METAINFO] [JCATFILE]"
+
+msgid "Build a cabinet archive from a firmware blob and XML metadata"
+msgstr "Proşiwka blobyndan we XML metamaglumatlardan cabinet arhiwini gurmak"
+
+msgctxt "command-argument"
+msgid "GUID"
+msgstr "GUID"
+
+msgid "List EFI variables with a specific GUID"
+msgstr "Belli GUID-li EFI üýtgeýänlerini sanamak"
+
+msgid "List EFI boot parameters"
+msgstr "EFI ýükleme parametrlerini sanamak"
+
+msgid "INDEX"
+msgstr "INDEX"
+
+msgid "Set the EFI boot next"
+msgstr "EFI indiki ýüklemäni bellemek"
+
+msgid "INDEX1,INDEX2"
+msgstr "INDEX1,INDEX2"
+
+msgid "Set the EFI boot order"
+msgstr "EFI ýükleme tertibini bellemek"
+
+msgid "Delete an EFI boot entry"
+msgstr "EFI ýükleme ýazgysyny pozmak"
+
+msgid "INDEX NAME TARGET [MOUNTPOINT]"
+msgstr "INDEX NAME TARGET [MOUNTPOINT]"
+
+msgid "Create an EFI boot entry"
+msgstr "EFI ýükleme ýazgysyny döretmek"
+
+msgid "INDEX KEY [VALUE]"
+msgstr "INDEX KEY [VALUE]"
+
+msgid "Set or remove an EFI boot hive entry"
+msgstr "EFI ýükleme hive ýazgysyny bellemek ýa-da aýyrmak"
+
+msgid "List EFI boot files"
+msgstr "EFI ýükleme faýllaryny sanamak"
+
+msgid "[DEVICE]"
+msgstr "[DEVICE]"
+
+msgid "Run the post-reboot cleanup action"
+msgstr "Täzeden başlanandan soňky arassalaýyş amalyny ýerine ýetirmek"
+
+msgid "Enables virtual testing devices"
+msgstr "Wirtual synag enjamlaryny açýar"
+
+msgid "Disables virtual testing devices"
+msgstr "Wirtual synag enjamlaryny öçürýär"
+
+msgid "Get all known version formats"
+msgstr "Ähli belli wersiýa formatlaryny almak"
+
+msgid "VERSION1 VERSION2 [FORMAT]"
+msgstr "VERSION1 VERSION2 [FORMAT]"
+
+msgid "Compares two versions for equality"
+msgstr "Iki wersiýany deňlik üçin deňeşdirýär"
+
+msgid "KIND FILENAME"
+msgstr "KIND FILENAME"
+
+msgid "Calculates a CRC of a file"
+msgstr "Faýlyň CRC-sini hasaplaýar"
+
+msgid "CRC FILENAME"
+msgstr "CRC FILENAME"
+
+msgid "Finds an algorithm that matches the file CRC"
+msgstr "Faýl CRC-sine gabat gelýän algoritmi tapýar"
+
+msgid "[PCR]"
+msgstr "[PCR]"
+
+msgid "Parse the system PCR eventlog"
+msgstr "Ulgamyň PCR wakalar žurnalyny derňemek"
+
+msgid "Show information about a JCat file"
+msgstr "JCat faýly barada maglumat görkezmek"
+
+msgid "FILENAME ID ALIAS_ID"
+msgstr "FILENAME ID ALIAS_ID"
+
+msgid "Add an alias for a specific JCat item"
+msgstr "Belli JCat elementi üçin lakam goşmak"
+
+msgid "Remove an alias for a specific JCat item"
+msgstr "Belli JCat elementiniň lakamyny aýyrmak"
+
+msgid "FILENAME [KIND]"
+msgstr "FILENAME [KIND]"
+
+msgid "Exports all embedded signatures to files"
+msgstr "Ähli içki gollary faýllara eksport edýär"
+
+msgid "FILENAME DATA DETACHED_KEY"
+msgstr "FILENAME DATA DETACHED_KEY"
+
+msgid "Import an existing signature to a JCat file"
+msgstr "Bar goly JCat faýlyna import etmek"
+
+msgid "FILENAME SOURCE [KIND[:VARIANT]] [TARGET]"
+msgstr "FILENAME SOURCE [KIND[:VARIANT]] [TARGET]"
+
+msgid "Add a self-signed signature to a JCat file"
+msgstr "JCat faýlyna öz-özünden gol çekilen gol goşmak"
+
+msgid "FILENAME SOURCE CERT PRIVKEY [KIND[:VARIANT]] [TARGET]"
+msgstr "FILENAME SOURCE CERT PRIVKEY [KIND[:VARIANT]] [TARGET]"
+
+msgid "Add a signature to a JCat file"
+msgstr "JCat faýlyna gol goşmak"
+
+msgid "FILENAME [SOURCE]"
+msgstr "FILENAME [SOURCE]"
+
+msgid "Verify a signature from a JCat file"
+msgstr "JCat faýlyndaky goly barlamak"
+
+msgid ""
+"This tool allows an administrator to use the fwupd plugins without being "
+"installed on the host system."
+msgstr ""
+"Bu gural administratora fwupd plaginlerini host ulgama gurnamazdan ulanmaga "
+"mümkinçilik berýär."
+
+#, c-format
+msgid "%u device has been updated and needs a reboot."
+msgid_plural "%u devices have been updated and need a reboot."
+msgstr[0] "%u enjam täzelendi we täzeden başlatmagy talap edýär."
+
+#, c-format
+msgid "Reboot to complete the update."
+msgstr "Täzelemäni tamamlamak üçin täzeden başladyň."
+
+#, c-format
+msgid "%u device is not the best known configuration."
+msgid_plural "%u devices are not the best known configuration."
+msgstr[0] "%u enjam iň gowy belli sazlamada däl."
+
+#, c-format
+msgid "Run `%s` to complete this action."
+msgstr "Bu amaly tamamlamak üçin `%s` işlediň."
+
+#, c-format
+msgid "%u device has a firmware upgrade available."
+msgid_plural "%u devices have a firmware upgrade available."
+msgstr[0] "%u enjam üçin proşiwka täzelenmesi bar."
+
+#, c-format
+msgid "Run `%s` for more information."
+msgstr "Has köp maglumat üçin `%s` işlediň."
+
+msgid "Exit after a small delay"
+msgstr "Azajyk garaşyp çykmak"
+
+msgid "Exit after the engine has loaded"
+msgstr "Hereketlendiriji ýüklenenden soň çykmak"
+
+msgid "Firmware Update Daemon"
+msgstr "Proşiwka täzeleme hyzmaty"
+
+msgid "Firmware Update D-Bus Service"
+msgstr "Proşiwka täzeleme D-Bus hyzmaty"
+
+msgid ""
+"Your distributor may not have verified any of the firmware updates for "
+"compatibility with your system or connected devices."
+msgstr ""
+"Distribýutoryňyz proşiwka täzelenmeleriniň ulgamyňyz ýa-da birikdirilen "
+"enjamlar bilen gabat gelýändigini barlamadyk bolmagy mümkin."
+
+msgid "Enabling this remote is done at your own risk."
+msgstr "Bu çeşmäni açmak öz howpuňyza edilýär."
+
+msgid "SPI write"
+msgstr "SPI ýazgy"
+
+msgid "SPI lock"
+msgstr "SPI gulpy"
+
+msgid "SPI BIOS region"
+msgstr "SPI BIOS sebiti"
+
+msgid "SPI BIOS Descriptor"
+msgstr "SPI BIOS deskriptory"
+
+msgid "Locked MTD"
+msgstr "Gulplanan MTD"
+
+msgid "Hardware disk encryption"
+msgstr "Enjam disk şifrlemesi"
+
+msgid "Pre-boot DMA protection"
+msgstr "Ýüklemeden öňki DMA goragy"
+
+msgid "Intel BootGuard"
+msgstr "Intel BootGuard"
+
+msgid "Intel BootGuard verified boot"
+msgstr "Intel BootGuard barlanan ýükleme"
+
+msgid "Intel BootGuard ACM protected"
+msgstr "Intel BootGuard ACM goralan"
+
+msgid "Intel BootGuard error policy"
+msgstr "Intel BootGuard ýalňyşlyk syýasaty"
+
+msgid "Intel BootGuard OTP fuse"
+msgstr "Intel BootGuard OTP goragy"
+
+msgid "CET Platform"
+msgstr "CET platformasy"
+
+msgid "CET OS Support"
+msgstr "CET OS goldawy"
+
+msgid "SMAP"
+msgstr "SMAP"
+
+msgid "Encrypted RAM"
+msgstr "Şifrlenen RAM"
+
+msgid "IOMMU"
+msgstr "IOMMU"
+
+msgid "Linux kernel lockdown"
+msgstr "Linux ýadrosynyň gulplanyşy"
+
+msgid "Linux kernel"
+msgstr "Linux ýadrosy"
+
+msgid "Linux swap"
+msgstr "Linux swap"
+
+msgid "Suspend-to-ram"
+msgstr "RAM-a uklatmak"
+
+msgid "Suspend-to-idle"
+msgstr "Boş ýagdaýa uklatmak"
+
+msgid "UEFI platform key"
+msgstr "UEFI platforma açary"
+
+msgid "UEFI secure boot"
+msgstr "UEFI howpsuz ýükleme"
+
+msgid "UEFI bootservice variables"
+msgstr "UEFI ýükleme hyzmatynyň üýtgeýänleri"
+
+msgid "TPM empty PCRs"
+msgstr "TPM boş PCR-leri"
+
+msgid "TPM PCR0 reconstruction"
+msgstr "TPM PCR0 täzeden gurluşy"
+
+msgid "TPM v2.0"
+msgstr "TPM v2.0"
+
+#, c-format
+msgid "%s manufacturing mode"
+msgstr "%s önümçilik tertibi"
+
+msgid "MEI manufacturing mode"
+msgstr "MEI önümçilik tertibi"
+
+#, c-format
+msgid "%s override"
+msgstr "%s aýlanyp geçmek"
+
+msgid "MEI override"
+msgstr "MEI aýlanyp geçmek"
+
+msgid "MEI key manifest"
+msgstr "MEI açar manifesti"
+
+#, c-format
+msgid "%s v%s"
+msgstr "%s v%s"
+
+#, c-format
+msgid "%s version"
+msgstr "%s wersiýasy"
+
+msgid "MEI version"
+msgstr "MEI wersiýasy"
+
+msgid "Firmware updates"
+msgstr "Proşiwka täzelenmeleri"
+
+msgid "Firmware attestation"
+msgstr "Proşiwka attestasiýasy"
+
+msgid "fwupd plugins"
+msgstr "fwupd plaginleri"
+
+msgid "Platform debugging"
+msgstr "Platforma näsazlyk düzedişi"
+
+msgid "Supported CPU"
+msgstr "Goldanylýan prosessor"
+
+msgid "Processor rollback protection"
+msgstr "Prosessory yza gaýtarmakdan gorag"
+
+msgid "Platform secure boot"
+msgstr "Platforma howpsuz ýükleme"
+
+msgid "SPI replay protection"
+msgstr "SPI gaýtalamadan gorag"
+
+msgid "SPI write protection"
+msgstr "SPI ýazgydan gorag"
+
+msgid "coreboot verified boot"
+msgstr "coreboot barlanan ýükleme"
+
+msgid "Fused platform"
+msgstr "Berkidilen platforma"
+
+msgid "Emulated host"
+msgstr "Emulirlenen host"
+
+msgid "BIOS rollback protection"
+msgstr "BIOS-y yza gaýtarmakdan gorag"
+
+msgid "Intel GDS mitigation"
+msgstr "Intel GDS ýumşatmak"
+
+msgid "BIOS firmware updates"
+msgstr "BIOS proşiwka täzelenmeleri"
+
+msgid "SMM locked down"
+msgstr "SMM gulplanan"
+
+msgid "UEFI memory protection"
+msgstr "UEFI ýat goragy"
+
+msgid "UEFI NX protection"
+msgstr "UEFI NX goragy"
+
+msgid "UEFI db (Microsoft UEFI)"
+msgstr "UEFI db (Microsoft UEFI)"
+
+msgid "UEFI db"
+msgstr "UEFI db"
+
+msgid "HP SureStart"
+msgstr "HP SureStart"
+
+msgid "AMD microcode signature"
+msgstr "AMD mikrokod goly"
+
+msgid "Firmware Write Protection"
+msgstr "Proşiwkany ýazgydan gorag"
+
+msgid "Firmware Write Protection Lock"
+msgstr "Proşiwkany ýazgydan gorag gulpy"
+
+msgid "Firmware BIOS Region"
+msgstr "Proşiwka BIOS sebiti"
+
+msgid "Firmware BIOS Descriptor"
+msgstr "Proşiwka BIOS deskriptory"
+
+msgid "Hardware Disk Encryption"
+msgstr "Enjam disk şifrlemesi"
+
+msgid "Pre-boot DMA Protection"
+msgstr "Ýüklemeden öňki DMA goragy"
+
+msgid "Intel BootGuard Verified Boot"
+msgstr "Intel BootGuard barlanan ýükleme"
+
+msgid "Intel BootGuard ACM Protected"
+msgstr "Intel BootGuard ACM goralan"
+
+msgid "Intel BootGuard Error Policy"
+msgstr "Intel BootGuard ýalňyşlyk syýasaty"
+
+msgid "Intel BootGuard Fuse"
+msgstr "Intel BootGuard goragy"
+
+msgid "Control-flow Enforcement Technology"
+msgstr "Dolandyryş akymyny gözegçilik tehnologiýasy"
+
+msgid "Supervisor Mode Access Prevention"
+msgstr "Gözegçi tertibine girmegiň öňüni almak"
+
+msgid "IOMMU Protection"
+msgstr "IOMMU goragy"
+
+msgid "Linux Kernel Lockdown"
+msgstr "Linux ýadrosynyň gulplanyşy"
+
+msgid "Linux Kernel Verification"
+msgstr "Linux ýadrosynyň barlagy"
+
+msgid "Linux Swap"
+msgstr "Linux swap"
+
+msgid "Suspend To RAM"
+msgstr "RAM-a uklatmak"
+
+msgid "Suspend To Idle"
+msgstr "Boş ýagdaýa uklatmak"
+
+msgid "UEFI Platform Key"
+msgstr "UEFI platforma açary"
+
+msgid "UEFI Secure Boot"
+msgstr "UEFI howpsuz ýükleme"
+
+msgid "UEFI Bootservice Variables"
+msgstr "UEFI ýükleme hyzmatynyň üýtgeýänleri"
+
+msgid "TPM Platform Configuration"
+msgstr "TPM platforma sazlamasy"
+
+msgid "TPM Reconstruction"
+msgstr "TPM täzeden gurmak"
+
+msgid "Intel Management Engine Manufacturing Mode"
+msgstr "Intel Management Engine önümçilik tertibi"
+
+msgid "Intel Management Engine Override"
+msgstr "Intel Management Engine aýlanyp geçmek"
+
+msgid "MEI Key Manifest"
+msgstr "MEI açar manifesti"
+
+msgid "Intel Management Engine Version"
+msgstr "Intel Management Engine wersiýasy"
+
+msgid "Firmware Updates"
+msgstr "Proşiwka täzelenmeleri"
+
+msgid "Firmware Attestation"
+msgstr "Proşiwka attestasiýasy"
+
+msgid "Firmware Updater Verification"
+msgstr "Proşiwka täzeleýjisini barlamak"
+
+msgid "Platform Debugging"
+msgstr "Platforma näsazlyk düzedişi"
+
+msgid "Processor Security Checks"
+msgstr "Prosessor howpsuzlyk barlaglary"
+
+msgid "AMD Secure Processor Rollback Protection"
+msgstr "AMD Secure Processor yza gaýtarmakdan gorag"
+
+msgid "AMD Platform Secure Boot"
+msgstr "AMD platforma howpsuz ýükleme"
+
+msgid "AMD Firmware Replay Protection"
+msgstr "AMD proşiwkany gaýtalamadan gorag"
+
+msgid "AMD Firmware Write Protection"
+msgstr "AMD proşiwkany ýazgydan gorag"
+
+msgid "coreboot Verified Boot"
+msgstr "coreboot barlanan ýükleme"
+
+msgid "Fused Platform"
+msgstr "Berkidilen platforma"
+
+msgid "BIOS Rollback Protection"
+msgstr "BIOS-y yza gaýtarmakdan gorag"
+
+msgid "Intel GDS Mitigation"
+msgstr "Intel GDS ýumşatmak"
+
+msgid "BIOS Firmware Updates"
+msgstr "BIOS proşiwka täzelenmeleri"
+
+msgid "System Management Mode"
+msgstr "Ulgamy dolandyryş tertibi"
+
+msgid "UEFI Memory Protection"
+msgstr "UEFI ýat goragy"
+
+msgid "UEFI NX Protection"
+msgstr "UEFI NX goragy"
+
+msgid "AMD Microcode Signature"
+msgstr "AMD mikrokod goly"
+
+msgid ""
+"Firmware Write Protection protects device firmware memory from being "
+"tampered with."
+msgstr ""
+"Proşiwkany ýazgydan gorag enjam proşiwkasynyň ýadyny üýtgedilmekden goraýar."
+
+msgid ""
+"Firmware BIOS Region protects device firmware memory from being tampered "
+"with."
+msgstr ""
+"Proşiwka BIOS sebiti enjam proşiwkasynyň ýadyny üýtgedilmekden goraýar."
+
+msgid ""
+"Firmware BIOS Descriptor protects device firmware memory from being tampered"
+" with."
+msgstr ""
+"Proşiwka BIOS deskriptory enjam proşiwkasynyň ýadyny üýtgedilmekden goraýar."
+
+msgid ""
+"Locked MTD prevents device firmware from being changed after the device has "
+"started."
+msgstr ""
+"Gulplanan MTD enjam başlansoň onuň proşiwkasynyň üýtgedilmegine ýol "
+"bermeýär."
+
+msgid ""
+"Hardware disk encryption means that an attacker with physical access cannot "
+"read data from removed NVMe drives."
+msgstr ""
+"Enjam disk şifrlemesi fiziki girip bilýän hüjümçiniň aýrylan NVMe disklerden"
+" maglumat okap bilmejekdigini aňladýar."
+
+msgid ""
+"Pre-boot DMA protection prevents devices from accessing system memory after "
+"being connected to the computer."
+msgstr ""
+"Ýüklemeden öňki DMA goragy kompýutere birikdirilen enjamlaryň ulgam ýadyna "
+"girmegine ýol bermeýär."
+
+msgid ""
+"Intel BootGuard prevents unauthorized device software from operating when "
+"the device is started."
+msgstr ""
+"Intel BootGuard enjam başlananda rugsatsyz enjam programmasynyň işlemegine "
+"ýol bermeýär."
+
+msgid ""
+"Intel BootGuard Error Policy ensures the device does not continue to start "
+"if its device software has been tampered with."
+msgstr ""
+"Intel BootGuard ýalňyşlyk syýasaty enjam programmasy üýtgedilen bolsa, "
+"enjamyň başlanmagyny dowam etdirmezligini üpjün edýär."
+
+msgid ""
+"Control-Flow Enforcement Technology detects and prevents certain methods for"
+" running malicious software on the device."
+msgstr ""
+"Dolandyryş akymyny gözegçilik tehnologiýasy enjamda zyýanly programmalary "
+"işletmegiň käbir usullaryny anyklaýar we öňüni alýar."
+
+msgid ""
+"Supervisor Mode Access Prevention ensures critical parts of device memory "
+"are not accessed by less secure programs."
+msgstr ""
+"Gözegçi tertibine girmegiň öňüni almak enjam ýadynyň möhüm böleklerine az "
+"howpsuz programmalaryň girmezligini üpjün edýär."
+
+msgid ""
+"Encrypted RAM makes it impossible for information that is stored in device "
+"memory to be read if the memory chip is removed and accessed."
+msgstr ""
+"Şifrlenen RAM ýat çipi aýrylyp, oňa girlende enjam ýadyndaky maglumaty okap "
+"bolmazlygyny üpjün edýär."
+
+msgid ""
+"IOMMU Protection prevents connected devices from accessing unauthorized "
+"parts of system memory."
+msgstr ""
+"IOMMU goragy birikdirilen enjamlaryň ulgam ýadynyň rugsatsyz böleklerine "
+"girmegine ýol bermeýär."
+
+msgid ""
+"Linux Kernel Lockdown mode prevents administrator (root) accounts from "
+"accessing and changing critical parts of system software."
+msgstr ""
+"Linux ýadrosynyň gulplanyş tertibi administrator (root) hasaplaryna ulgam "
+"programmasynyň möhüm böleklerine girmäge we olary üýtgetmäge ýol bermeýär."
+
+msgid ""
+"Linux Kernel Verification makes sure that critical system software has not "
+"been tampered with. Using device drivers which are not provided with the "
+"system can prevent this security feature from working correctly."
+msgstr ""
+"Linux ýadrosynyň barlagy möhüm ulgam programmasynyň üýtgedilmändigini üpjün "
+"edýär. Ulgam bilen bile gelmeýän enjam draýwerlerini ulanmak bu howpsuzlyk "
+"funksiýasynyň dogry işlemegine päsgel berip biler."
+
+msgid ""
+"Linux Kernel Swap temporarily saves information to disk as you work. If the "
+"information is not protected, it could be accessed by someone if they "
+"obtained the disk."
+msgstr ""
+"Linux ýadrosynyň swapy siz işleýärkäňiz maglumaty wagtlaýyn diske saklaýar. "
+"Maglumat goralmadyk bolsa, diski ele salan adam oňa girip biler."
+
+msgid ""
+"Suspend to RAM allows the device to quickly go to sleep in order to save "
+"power. While the device has been suspended, its memory could be physically "
+"removed and its information accessed."
+msgstr ""
+"RAM-a uklatmak tok tygşytlamak üçin enjamy çalt ukladýar. Enjam ukudaka onuň"
+" ýadyny fiziki aýryp, maglumatyna girip bolýar."
+
+msgid ""
+"Suspend to Idle allows the device to quickly go to sleep in order to save "
+"power. While the device has been suspended, its memory could be physically "
+"removed and its information accessed."
+msgstr ""
+"Boş ýagdaýa uklatmak tok tygşytlamak üçin enjamy çalt ukladýar. Enjam "
+"ukudaka onuň ýadyny fiziki aýryp, maglumatyna girip bolýar."
+
+msgid ""
+"The UEFI Platform Key is used to determine if device software comes from a "
+"trusted source."
+msgstr ""
+"UEFI platforma açary enjam programmasynyň ynamly çeşmeden gelendigini "
+"kesgitlemek üçin ulanylýar."
+
+msgid ""
+"UEFI Secure Boot prevents malicious software from being loaded when the "
+"device starts."
+msgstr ""
+"UEFI howpsuz ýükleme enjam başlananda zyýanly programmalaryň ýüklenmegine "
+"ýol bermeýär."
+
+msgid "UEFI boot service variables should not be readable from runtime mode."
+msgstr ""
+"UEFI ýükleme hyzmatynyň üýtgeýänleri iş wagty tertibinde okalmaly däl."
+
+msgid ""
+"The TPM (Trusted Platform Module) Platform Configuration is used to check "
+"whether the device start process has been modified."
+msgstr ""
+"TPM (Ynamly platforma moduly) platforma sazlamasy enjamyň başlanyş işiniň "
+"üýtgedilendigini barlamak üçin ulanylýar."
+
+msgid ""
+"The TPM (Trusted Platform Module) Reconstruction is used to check whether "
+"the device start process has been modified."
+msgstr ""
+"TPM (Ynamly platforma moduly) täzeden gurmak enjamyň başlanyş işiniň "
+"üýtgedilendigini barlamak üçin ulanylýar."
+
+msgid ""
+"TPM (Trusted Platform Module) is a computer chip that detects when hardware "
+"components have been tampered with."
+msgstr ""
+"TPM (Ynamly platforma moduly) enjam bölekleriniň üýtgedilendigini anyklaýan "
+"kompýuter çipidir."
+
+msgid ""
+"Manufacturing Mode is used when the device is manufactured and security "
+"features are not yet enabled."
+msgstr ""
+"Önümçilik tertibi enjam öndürilýärkä we howpsuzlyk funksiýalary heniz "
+"açylmadyk wagty ulanylýar."
+
+msgid ""
+"Intel Management Engine Override disables checks for device software "
+"tampering."
+msgstr ""
+"Intel Management Engine aýlanyp geçmesi enjam programmasynyň "
+"üýtgedilendigini barlamagy öçürýär."
+
+msgid ""
+"The Intel Management Engine Key Manifest must be valid so that the device "
+"firmware can be trusted by the CPU."
+msgstr ""
+"Prosessoryň enjam proşiwkasyna ynanmagy üçin Intel Management Engine açar "
+"manifesti dogry bolmaly."
+
+msgid ""
+"The Intel Management Engine controls device components and needs to have a "
+"recent version to avoid security issues."
+msgstr ""
+"Intel Management Engine enjam böleklerini dolandyrýar we howpsuzlyk "
+"meselelerinden gaça durmak üçin täze wersiýada bolmaly."
+
+msgid "Device software updates are provided for this device."
+msgstr "Bu enjam üçin enjam programmasynyň täzelenmeleri berilýär."
+
+msgid ""
+"Firmware Attestation checks device software using a reference copy, to make "
+"sure that it has not been changed."
+msgstr ""
+"Proşiwka attestasiýasy enjam programmasynyň üýtgedilmändigini barlamak üçin "
+"ony salgylanma nusgasy bilen deňeşdirýär."
+
+msgid ""
+"Firmware Updater Verification checks that software used for updating has not"
+" been tampered with."
+msgstr ""
+"Proşiwka täzeleýjisini barlamak täzelemek üçin ulanylýan programmanyň "
+"üýtgedilmändigini barlaýar."
+
+msgid ""
+"Platform Debugging allows device security features to be disabled. This "
+"should only be used by hardware manufacturers."
+msgstr ""
+"Platforma näsazlyk düzedişi enjamyň howpsuzlyk funksiýalaryny öçürmäge "
+"mümkinçilik berýär. Ony diňe enjam öndürijiler ulanmaly."
+
+msgid "Each system should have tests to ensure firmware security."
+msgstr "Her ulgamda proşiwka howpsuzlygyny üpjün edýän synaglar bolmaly."
+
+msgid ""
+"Rollback Protection prevents device software from being downgraded to an "
+"older version that has security problems."
+msgstr ""
+"Yza gaýtarmakdan gorag enjam programmasynyň howpsuzlyk meseleleri bolan köne"
+" wersiýa peseldilmegine ýol bermeýär."
+
+msgid ""
+"Platform Secure Boot prevents unsigned software from being loaded when the "
+"device starts."
+msgstr ""
+"Platforma howpsuz ýüklemesi enjam başlananda gol çekilmedik programmalaryň "
+"ýüklenmegine ýol bermeýär."
+
+msgid ""
+"coreboot verified boot prevents unsigned firmware from being loaded when the"
+" device starts."
+msgstr ""
+"coreboot barlanan ýükleme enjam başlananda gol çekilmedik proşiwkanyň "
+"ýüklenmegine ýol bermeýär."
+
+msgid ""
+"CPU Microcode must be updated to mitigate against various information-"
+"disclosure security issues."
+msgstr ""
+"Dürli maglumat paş edilmegi howpsuzlyk meselelerini ýumşatmak üçin prosessor"
+" mikrokodyny täzelemeli."
+
+msgid "Enabling firmware updates for the BIOS allows fixing security issues."
+msgstr ""
+"BIOS üçin proşiwka täzelenmelerini açmak howpsuzlyk meselelerini düzetmäge "
+"mümkinçilik berýär."
+
+msgid ""
+"System management mode is used by the firmware to access resident BIOS code "
+"and data."
+msgstr ""
+"Ulgamy dolandyryş tertibini proşiwka hemişelik BIOS koduna we maglumatlaryna"
+" girmek üçin ulanýar."
+
+msgid ""
+"The UEFI system can set up memory attributes at boot which prevent common "
+"exploits from running."
+msgstr ""
+"UEFI ulgamy ýüklenende giňden ýaýran ekspluatlaryň işlemegine ýol bermeýän "
+"ýat atributlaryny sazlap bilýär."
+
+msgid "The UEFI bootloader compiled with Data Execution Prevention support."
+msgstr ""
+"UEFI ýükleýjisi maglumatlaryň ýerine ýetirilmeginiň öňüni alyş goldawy bilen"
+" kompilirlenen."
+
+msgid ""
+"The UEFI db contains the list of valid certificates that can be used to "
+"authorize what EFI binaries are allowed to run."
+msgstr ""
+"UEFI db haýsy EFI ikilik faýllaryň işlemegine rugsat berilýändigini "
+"kesgitlemek üçin ulanylýan dogry sertifikatlaryň sanawyny öz içine alýar."
+
+msgid ""
+"HP SureStart is a firmware security feature that protects the BIOS from "
+"tampering."
+msgstr ""
+"HP SureStart BIOS-y üýtgedilmekden goraýan proşiwka howpsuzlyk "
+"funksiýasydyr."
+
+msgid ""
+"AMD Microcode Signature verification ensures that CPU microcode is authentic"
+" and has not been tampered with."
+msgstr ""
+"AMD mikrokod golunyň barlagy prosessor mikrokodynyň hakykydygyny we "
+"üýtgedilmändigini üpjün edýär."

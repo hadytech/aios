@@ -1,0 +1,17 @@
+# Firefox, Thunderbird and LibreOffice come from Flathub, sandboxed (hook 0700-aios-flatpak-apps).
+# Daily apps
+hunspell-uz
+totem
+totem-plugins
+rhythmbox
+gnome-sound-recorder
+# Codecs
+gstreamer1.0-plugins-good
+gstreamer1.0-plugins-bad
+gstreamer1.0-plugins-ugly
+gstreamer1.0-libav
+gstreamer1.0-vaapi
+ffmpeg
+# Backups and snapshots
+deja-dup
+timeshift

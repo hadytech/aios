@@ -1,0 +1,5 @@
+// /etc/xdg/fastfetch/config.jsonc
+{
+  "logo": { "source": "/usr/share/fastfetch/logos/aios.txt", "color": { "1": "38;2;25;179;194", "2": "38;2;240;244;250", "3": "38;2;227;176;75" } },
+  "modules": ["title","separator","os","kernel","uptime","packages","shell","de","wm","terminal","cpu","gpu","memory","disk","locale"]
+}

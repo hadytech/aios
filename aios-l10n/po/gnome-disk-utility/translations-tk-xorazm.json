@@ -1,0 +1,3018 @@
+{
+"0": [
+"Disk şekilini birikdiriji",
+"Disk obrazı ulağıçı"
+],
+"1": [
+"Disk şekillerini birikdir",
+"Disk obrazlarını ulaş"
+],
+"2": [
+"Disk şekilini ýazyjy",
+"Disk obrazı yazğıçı"
+],
+"3": [
+"Disk şekillerini enjamlara ýaz",
+"Disk obrazlarını qurılmalarğa yazış"
+],
+"4": [
+"Disk şekilini döretmek/dikeltmek penjireleri üçin deslapky ýer",
+"Disk obrazı yaratış/tiklaş aynaları üçün dastlabki jay"
+],
+"5": [
+"Disk şekilini döretmek/dikeltmek penjireleri üçin deslapky ýer. Boş bolsa, ~/Documents bukjasy ulanylýar.",
+"Disk obrazı yaratış/tiklaş aynaları üçün dastlabki jay. Boş bolsa, ~/Documents papkası işlätilädir."
+],
+"6": [
+"Okamak/ýazmak synagy üçin ölçeg synagynyň öz içine aljak nusgalarynyň sany.",
+"Oqış/yazış sınavı üçün ölçäv sınavı qamraydığan namunala sanı."
+],
+"7": [
+"Her nusga üçin okaljak/ýazyljak MiB (1048576 baýt) sany.",
+"Har bir namuna üçün oqılädigän/yazılädigän MiB (1048576 bayt) sanı."
+],
+"8": [
+"Ýazmak synagyny işletmek ýa-da öçürmek.",
+"Yazış sınavını yaqış yaki öçüriş."
+],
+"9": [
+"Elýeterlilik wagty synagy üçin ölçeg synagynyň ederek nusgalarynyň sany.",
+"Kiriş vaqtı sınavı üçün ölçäv sınavı qıladığan namunala sanı."
+],
+"10": [
+"Diskler",
+"Diskla"
+],
+"11": [
+"GNOME üçin diskleri dolandyrmak guraly",
+"GNOME üçün disk başqarış qurolı"
+],
+"12": [
+"Diskler diskleri we blok enjamlaryny barlamagyň, formatlamagyň, bölümlere bölmegiň we sazlamagyň aňsat ýoluny hödürleýär.",
+"Diskla diskla va blok qurılmalarını tekşiriş, formatläş, bölimlärgä ayırış va sazlaşnıng oson yolını beredir."
+],
+"13": [
+"Diskler bilen SMART maglumatlaryny görüp, enjamlary dolandyryp, fiziki diskleriň öndürijiligini ölçäp we USB fleşkalara şekil ýazyp bilersiňiz.",
+"Diskla bilän SMART maʼlumatını körip, qurılmalanı başqarıp, fizik diskla unumdarlığını ölçäp va USB fleşkalarğa obraz yazıp bilasız."
+],
+"14": [
+"Diskleri bölümlere böl we formatla",
+"Disklanı bölimlärgä ayırış va formatläş"
+],
+"15": [
+"Diskiň tizligini we saglyk ýagdaýyny barla",
+"Disk tezligi va sağlıq holatını tekşiriş"
+],
+"16": [
+"Ýatda saklaýjy enjamlaryňyzy dolandyryň",
+"Saqlağıç qurılmalarıngıznı başqarıng"
+],
+"17": [
+"GNOME taslamasy",
+"GNOME layihası"
+],
+"18": [
+"Diskleri we göterijileri dolandyr",
+"Diskla va saqlağıçlanı başqarış"
+],
+"19": [
+"disk;draýw;tom;gaty disk;hdd;disk;cdrom;dvd;bölüm;iso;şekil;ätiýaçlyk nusga;dikeltmek;ölçeg synagy;raid;luks;şifrleme;S.M.A.R.T.;smart;",
+"disk;disk yurgizgiç;tom;qattıq disk;hdd;disk;cdrom;dvd;bölim;iso;obraz;zaxıra nusxa;tiklaş;ölçäv sınavı;raid;luks;şifrläş;S.M.A.R.T.;smart;"
+],
+"20": [
+"Ýalňyşlyk ýüze çykdy",
+"Xata çıqtı"
+],
+"21": [
+"Şekile ýazmaga rugsat ber",
+"Obrazgä yazışqa ruxsat beriş"
+],
+"22": [
+"Birikdirmek üçin disk şekil(ler)ini saýlaň",
+"Ulaş üçün disk obraz(lar)ını saylang"
+],
+"23": [
+"_Ýatyr",
+"_Bekar qılış"
+],
+"24": [
+"_Birikdir",
+"_Ulaş"
+],
+"25": [
+"_Diňe okamak üçin birikdir",
+"_Tek oqış üçün ulaş"
+],
+"26": [
+"Bellenen bolsa, birikdirme diňe okamak üçin bolar. Bu esasy disk şekiliniň üýtgedilmegini islemeýän bolsaňyz peýdalydyr",
+"Belgilängän bolsa, ulaş tek oqış üçün boladır. Bu asosiy disk obrazı özgärtilişini istämäsängız foydalı"
+],
+"27": [
+"udisks hyzmatyna birikmekde ýalňyşlyk: %s (%s, %d)",
+"udisks xizmatıgä ulanışda xata: %s (%s, %d)"
+],
+"28": [
+"Bir ýa-da birnäçe disk şekil faýlyny dakyň we birikdiriň.",
+"Bir yaki bir neçä disk obrazı faylını taqıng va ulang."
+],
+"29": [
+"“%s” açyp bolmaýar — tom birikdirilmedik bolmagy mümkinmi?",
+"“%s” nı açıp bolmaydır — tom ulanmağan bolışı mumkinmi?"
+],
+"30": [
+"“%s” açmakda ýalňyşlyk: %m",
+"“%s” nı açışda xata: %m"
+],
+"31": [
+"Disk şekilini dakmakda ýalňyşlyk: %s (%s, %d)",
+"Disk obrazını taqışda xata: %s (%s, %d)"
+],
+"32": [
+"Işleýän işler togtadylsynmy?",
+"Işläp turğan işlä toxtatılsınmı?"
+],
+"33": [
+"Häzir ýapmak işleýän işleri togtadar we zaýalanan netijä getirer.",
+"Hozır yapış işläp turğan işlänı toxtatadır va buzılğan natijağa olıp kelädir."
+],
+"34": [
+"%s açmakda ýalňyşlyk: %s",
+"%s nı açışda xata: %s"
+],
+"35": [
+"%s üçin blok enjamyny gözlemekde ýalňyşlyk",
+"%s üçün blok qurılmasını qıdırışda xata"
+],
+"36": [
+"Enjamy saýla",
+"Qurılmanı saylaş"
+],
+"37": [
+"Saýlanan enjamy formatla",
+"Saylanğan qurılmanı formatläş"
+],
+"38": [
+"Hasaba alynmaýar, gabat gelmek üçin saklanýar",
+"Hisabgä alınmaydır, moslik üçün saqlanadır"
+],
+"39": [
+"Disk şekilini dikelt",
+"Disk obrazını tiklaş"
+],
+"40": [
+"--format-device --block-device bilen bilelikde ulanylmaly\n",
+"--format-device --block-device bilän birgä işlätilişi gäräk\n"
+],
+"41": [
+"--format-device --restore-disk-image bilen bilelikde ulanylmaly däl",
+"--format-device --restore-disk-image bilän birgä işlätilmäsligi gäräk"
+],
+"42": [
+"gnome-disk-utility %s\nUDisks %s (%d.%d.%d bilen gurlan)",
+"gnome-disk-utility %s\nUDisks %s (%d.%d.%d bilän yığılğan)"
+],
+"43": [
+"Okamak ýalňyşlyklarynyň ýygylygy",
+"Oqış xatalarınıng çastotası"
+],
+"44": [
+"Diskden çig maglumatlary okanyňyzda ýalňyşlyklaryň ýygylygy. Nol däl baha diskiň üstünde ýa-da okaýyş/ýazyş kellelerinde meseläni görkezýär",
+"Diskdän xom maʼlumatnı oqığanda xatala çastotası. Nol bolmağan qiymat disk sirtidä yaki oqış/yazış başçalarıda muammonı körsätädir"
+],
+"45": [
+"Geçirijilik öndürijiligi",
+"Ötkäzuvçanlıq unumdarlığı"
+],
+"46": [
+"Diskiň ortaça netijeliligi",
+"Diskning ortaça samaradorlığı"
+],
+"47": [
+"Aýlanyp başlamak wagty",
+"Aylanış başlanış vaqtı"
+],
+"48": [
+"Diski aýlap başlatmak üçin gerek wagt",
+"Disknı aylantırıp başlaş üçün gäräk vaqt"
+],
+"49": [
+"Başlamak/Durmak sany",
+"Başlanış/Toxtaş sanı"
+],
+"50": [
+"Şpindeliň başlamak/durmak sikilleriniň sany",
+"Şpindel başlanış/toxtaş tsikllarınıng sanı"
+],
+"51": [
+"Täzeden bölünen sektorlaryň sany",
+"Qayta ajratılğan sektorla sanı"
+],
+"52": [
+"Täzeden kartalaşdyrylan sektorlaryň sany. Gaty disk okamak/ýazmak/barlamak ýalňyşlygyny tapanda, sektory “täzeden bölünen” diýip belleýär we maglumatlary aýratyn ätiýaçlyk meýdana (ätiýaçlyk meýdany) geçirýär",
+"Qayta xaritalanğan sektorla sanı. Qattıq disk oqış/yazış/tekşiriş xatasını tapqanda, sektornı “qayta ajratılğan” dep belgiläydir va maʼlumatnı maxsus zaxıra maydanğa (zaxıra maydanı) köçirädir"
+],
+"53": [
+"Okaýyş kanalynyň ätiýaçlygy",
+"Oqış kanalı zaxırası"
+],
+"54": [
+"Maglumat okalanda kanalyň ätiýaçlygy.",
+"Maʼlumat oqılğanda kanal zaxırası."
+],
+"55": [
+"Gözleg ýalňyşlyklarynyň ýygylygy",
+"Izläş xatalarınıng çastotası"
+],
+"56": [
+"Ýerleşdirilende ýalňyşlyklaryň ýygylygy",
+"Jaylaştırışda xatala çastotası"
+],
+"57": [
+"Gözleg taýmeriniň öndürijiligi",
+"Izläş taymeri unumdarlığı"
+],
+"58": [
+"Ýerleşdirilende amallaryň ortaça netijeliligi",
+"Jaylaştırışda amallanıng ortaça samaradorlığı"
+],
+"59": [
+"Ýakylan sagatlar",
+"Yaqıq bolğan saatla"
+],
+"60": [
+"Ýakylan ýagdaýda geçen sagatlaryň sany",
+"Yaqıq holatda ötkän saatla sanı"
+],
+"61": [
+"Aýlanyp başlamak synanyşyklarynyň sany",
+"Aylanış başlanış urınışları sanı"
+],
+"62": [
+"Aýlap başlatmak üçin gaýtadan synanyşyklaryň sany",
+"Aylantırıp başlaş üçün qayta urınışla sanı"
+],
+"63": [
+"Kalibrleme synanyşyklarynyň sany",
+"Kalibrläş urınışları sanı"
+],
+"64": [
+"Enjamy kalibrlemek synanyşyklarynyň sany",
+"Qurılmanı kalibrläş urınışları sanı"
+],
+"65": [
+"Ýakyş sikilleriniň sany",
+"Yaqış tsikllarınıng sanı"
+],
+"66": [
+"Ýakylan wakalaryň sany",
+"Yaqılış hodisaları sanı"
+],
+"67": [
+"Ýumşak okamak ýalňyşlyklarynyň ýygylygy",
+"Yumşaq oqış xatalarınıng çastotası"
+],
+"68": [
+"Diskden okalanda ýalňyşlyklaryň ýygylygy",
+"Diskdän oqılğanda xatala çastotası"
+],
+"69": [
+"Habar berlen düzedip bolmaýan ýalňyşlyklar",
+"Xabar berilgän tuzatıp bolmaydığan xatala"
+],
+"70": [
+"Enjam ECC bilen dikeldip bolmadyk ýalňyşlyklaryň sany",
+"Apparat ECC bilän tiklap bolmağan xatala sanı"
+],
+"71": [
+"Ýokary uçuşly ýazgylar",
+"Yuqarı uçuşlı yazuvla"
+],
+"72": [
+"Ýazgy kellesiniň adaty iş aralygyndan daşarda uçýan gezekleriniň sany",
+"Yazuv başçası odatiy işläş oralığıdan taşqarıda uçqan marta sanı"
+],
+"73": [
+"Howa akymynyň temperaturasy",
+"Hava oqımı temperaturası"
+],
+"74": [
+"Diskiň howa akymynyň temperaturasy",
+"Diskning hava oqımı temperaturası"
+],
+"75": [
+"G-datçik ýalňyşlyklarynyň ýygylygy",
+"G-datçik xatalarınıng çastotası"
+],
+"76": [
+"Urgy ýükleri netijesinde ýalňyşlyklaryň ýygylygy",
+"Zarba yükläri natijasıda xatala çastotası"
+],
+"77": [
+"Öçürilende yza çekilmeleriň sany",
+"Öçirilgändä arqağa tortılış sanı"
+],
+"78": [
+"Öçürilme ýa-da gyssagly yza çekilme sikilleriniň sany",
+"Öçiriliş yaki favqulodda arqağa tortılış tsikllarınıng sanı"
+],
+"79": [
+"Ýükleme/Düşürme sikilleriniň sany",
+"Yükläş/Tüşüriş tsikllarınıng sanı"
+],
+"80": [
+"Gonuş zolagynyň ýagdaýyna sikilleriň sany",
+"Qonış zonası holatıgä tsikllar sanı"
+],
+"81": [
+"Temperatura",
+"Temperatura"
+],
+"82": [
+"Diskiň häzirki içki temperaturasy",
+"Diskning joriy içki temperaturası"
+],
+"83": [
+"Enjam ECC bilen dikeldilen",
+"Apparat ECC bilän tiklänğän"
+],
+"84": [
+"Uçuşda ECC ýalňyşlyklarynyň sany",
+"Uçışda ECC xataları sanı"
+],
+"85": [
+"Täzeden bölmeleriň sany",
+"Qayta ajratışla sanı"
+],
+"86": [
+"Täzeden kartalaşdyrma amallarynyň sany. Bu atributyň çig bahasy täzeden bölünen sektorlardan ätiýaçlyk meýdana maglumat geçirmek synanyşyklarynyň (üstünlikli we şowsuz) umumy sanyny görkezýär",
+"Qayta xaritaläş amallarınıng sanı. Bu atributnıng xom qiymatı qayta ajratılğan sektorladan zaxıra maydanğa maʼlumat köçiriş urınışlarınıng (muvaffaqiyatlı va muvaffaqiyatsız) jami sanını körsätädir"
+],
+"87": [
+"Garaşýan sektorlaryň häzirki sany",
+"Kutädigän sektorlanıng joriy sanı"
+],
+"88": [
+"Täzeden kartalaşdyrylmagyna garaşýan sektorlaryň sany. Garaşýan sektor soňra üstünlikli ýazylsa ýa-da okalsa, bu baha azalýar we sektor täzeden kartalaşdyrylmaýar. Sektordaky okamak ýalňyşlyklary ony täzeden kartalaşdyrmaýar, ol diňe şowsuz ýazmak synanyşygynda täzeden kartalaşdyrylar",
+"Qayta xaritalanışnı kutädigän sektorla sanı. Kutädigän sektor songra muvaffaqiyatlı yazılsa yaki oqılsa, bu qiymat kamayadır va sektor qayta xaritalanmaydır. Sektordagı oqış xataları uni qayta xaritalamaydır, u tek muvaffaqiyatsız yazış urınışıda qayta xaritalanadır"
+],
+"89": [
+"Düzedip bolmaýan sektorlaryň sany",
+"Tuzatıp bolmaydığan sektorla sanı"
+],
+"90": [
+"Sektory okanda/ýazanda düzedip bolmaýan ýalňyşlyklaryň umumy sany. Bu atributyň bahasynyň ýokarlanmagy diskiň üstündäki kemçilikleri we/ýa-da mehaniki kiçi ulgamdaky meseleleri görkezýär",
+"Sektornı oqığanda/yazğanda tuzatıp bolmaydığan xatalanıng jami sanı. Bu atribut qiymatınıng oşışı disk sirtidägi nuqsonlanı va/yaki mexanik kiçik dizimdägi muammolanı körsätädir"
+],
+"91": [
+"UDMA CRC ýalňyşlyklarynyň ýygylygy",
+"UDMA CRC xatalarınıng çastotası"
+],
+"92": [
+"UDMA tertibinde CRC ýalňyşlyklarynyň sany",
+"UDMA rejimidä CRC xataları sanı"
+],
+"93": [
+"Ýazmak ýalňyşlyklarynyň ýygylygy",
+"Yazış xatalarınıng çastotası"
+],
+"94": [
+"Diske ýazylanda ýalňyşlyklaryň sany (ýa-da) köp zolakly ýalňyşlyk ýygylygy (ýa-da) uçuş beýikligi",
+"Diskgä yazılğanda xatala sanı (yaki) köp zonalı xata çastotası (yaki) uçış balandlığı"
+],
+"95": [
+"Ýumşak okamak ýalňyşlyklarynyň ýygylygy",
+"Yumşaq oqış xatalarınıng çastotası"
+],
+"96": [
+"Ýoldan çykmak ýalňyşlyklarynyň sany",
+"Yoldan çıqış xataları sanı"
+],
+"97": [
+"Maglumat salgy belgisi ýalňyşlyklary",
+"Maʼlumat manzil belgisi xataları"
+],
+"98": [
+"Maglumat salgy belgisi (DAM) ýalňyşlyklarynyň sany (ýa-da) öndürijä mahsus",
+"Maʼlumat manzil belgisi (DAM) xataları sanı (yaki) işlab çıqaruvçığa xos"
+],
+"99": [
+"Run Out Cancel",
+"Run Out Cancel"
+],
+"100": [
+"ECC ýalňyşlyklarynyň sany",
+"ECC xataları sanı"
+],
+"101": [
+"Ýumşak ECC düzedişi",
+"Yumşaq ECC tuzatışı"
+],
+"102": [
+"Programma ECC bilen düzedilen ýalňyşlyklaryň sany",
+"Dastur ECC bilän tuzatılğan xatala sanı"
+],
+"103": [
+"Termiki gödeklik ýygylygy",
+"Termik notekislik çastotası"
+],
+"104": [
+"Termiki gödeklik ýalňyşlyklarynyň sany",
+"Termik notekislik xataları sanı"
+],
+"105": [
+"Uçuş beýikligi",
+"Uçış balandlığı"
+],
+"106": [
+"Kelleleriň diskiň üstünden beýikligi",
+"Başçalanıng disk sirtidän balandlığı"
+],
+"107": [
+"Aýlanmanyň ýokary togy",
+"Aylanışnıng yuqarı toki"
+],
+"108": [
+"Diski aýlap başlatmak üçin ulanylan ýokary togyň mukdary",
+"Disknı aylantırıp başlaş üçün işlätilgän yuqarı tok miqdorı"
+],
+"109": [
+"Aýlanma güwleme",
+"Aylanış vızıllaşı"
+],
+"110": [
+"Diski aýlap başlatmak üçin güwleme amallarynyň sany",
+"Disknı aylantırıp başlaş üçün vızıllaş amallarınıng sanı"
+],
+"111": [
+"Awtonom gözleg öndürijiligi",
+"Oflayn izläş unumdarlığı"
+],
+"112": [
+"Diskiň awtonom amallar wagtyndaky gözleg öndürijiligi",
+"Diskning oflayn amalla vaqtıdagı izläş unumdarlığı"
+],
+"113": [
+"Diskiň süýşmegi",
+"Disk siljişi"
+],
+"114": [
+"Diskiň süýşmegi ammarda güýçli urgy ýüki, ýykylmak (ýa-da) temperatura netijesinde mümkin",
+"Disk siljişi saqlağıçda kuçli zarba yüki, yıqılış (yaki) temperatura natijasıda mumkin"
+],
+"115": [
+"Urgy datçigi tarapyndan tapylan urgy ýükleri netijesindäki ýalňyşlyklaryň sany",
+"Zarba datçigi tapqan zarba yükläri natijasıdagı xatala sanı"
+],
+"116": [
+"Ýüklenen sagatlar",
+"Yüklängän saatla"
+],
+"117": [
+"Umumy iş ýagdaýyndaky sagatlaryň sany",
+"Umumiy işläş holatıdagı saatla sanı"
+],
+"118": [
+"Ýükleme/Düşürme gaýtadan synanyşyklarynyň sany",
+"Yükläş/Tüşüriş qayta urınışları sanı"
+],
+"119": [
+"Okamak, ýazmak, kelleleri ýerleşdirmek we ş.m. ýaly amallaryň köp gaýtalanmagy sebäpli diske düşýän ýük",
+"Oqış, yazış, başçalanı jaylaştırış va h.k. kibi amallanıng köp qaytalanışı sababı diskgä tüşädigän yük"
+],
+"120": [
+"Sürtülme ýüki",
+"Işqalanış yüki"
+],
+"121": [
+"Ammaryň mehaniki böleklerindäki sürtülme sebäpli diske düşýän ýük",
+"Saqlağıç mexanik bölägläridägi işqalanış sababı diskgä tüşädigän yük"
+],
+"122": [
+"Ýükleme sikilleriniň umumy sany",
+"Yükläş tsikllarınıng jami sanı"
+],
+"123": [
+"Ýükleme wagty",
+"Yükläş vaqtı"
+],
+"124": [
+"Diske ýüklemegiň umumy wagty",
+"Diskgä yükläşning umumiy vaqtı"
+],
+"125": [
+"Aýlaw momentiniň güýçlendiriliş sany",
+"Aylanış momenti kuçäytiriliş sanı"
+],
+"126": [
+"Diskiň aýlanma momentiniň tagallalarynyň mukdary",
+"Disk aylanış momenti urınışlarınıng miqdorı"
+],
+"127": [
+"Öçürilende yza çekilme wakalarynyň sany",
+"Öçirilgändä arqağa tortılış hodisaları sanı"
+],
+"128": [
+"GMR kelle amplitudasy",
+"GMR başça amplitudası"
+],
+"129": [
+"Iş tertibinde kelleleriň (GMR-kelle) titreme amplitudasy",
+"Işläş rejimidä başçalanıng (GMR-başça) titräş amplitudası"
+],
+"130": [
+"Diskiň temperaturasy",
+"Disk temperaturası"
+],
+"131": [
+"Galan çydamlylyk",
+"Qolğan çıdamlılıq"
+],
+"132": [
+"Diskde tamamlanan fiziki pozmak sikilleriniň diskiň goldaýan iň köp fiziki pozmak sikillerine göterim gatnaşygy",
+"Diskdä tugağan fizik öçüriş tsikllarınıng disk qollaydığan maksimal fizik öçüriş tsikllarıgä foiz nisbatı"
+],
+"133": [
+"Düzedip bolmaýan ECC sany",
+"Tuzatıp bolmaydığan ECC sanı"
+],
+"134": [
+"Düzedip bolmaýan ECC ýalňyşlyklarynyň sany",
+"Tuzatıp bolmaydığan ECC xataları sanı"
+],
+"135": [
+"Gowy bloklaryň derejesi",
+"Yaxşı blokla darajası"
+],
+"136": [
+"Elýeterli ätiýaçlyk bloklaryň ätiýaçlyk bloklaryň umumy sanyna göterim gatnaşygy",
+"Mavjud zaxıra bloklanıng zaxıra bloklanıng jami sanıgä foiz nisbatı"
+],
+"137": [
+"Kelläniň uçuş sagatlary",
+"Başça uçış saatları"
+],
+"138": [
+"Kelläniň ýerleşdirilýän wagty",
+"Başça jaylaştırılädigän vaqt"
+],
+"139": [
+"Okamak ýalňyşlygyny gaýtadan synanyşmagyň ýygylygy",
+"Oqış xatasını qayta urınış çastotası"
+],
+"140": [
+"Diskden okalanda ýalňyşlyklaryň sany",
+"Diskdän oqılğanda xatala sanı"
+],
+"141": [
+"Ýazylan LBA-laryň umumy sany",
+"Yazılğan LBA larnıng jami sanı"
+],
+"142": [
+"Diskiň ömründe ýazylan maglumatlaryň mukdary",
+"Disk ömridä yazılğan maʼlumat miqdorı"
+],
+"143": [
+"Okalan LBA-laryň umumy sany",
+"Oqılğan LBA larnıng jami sanı"
+],
+"144": [
+"Diskiň ömründe okalan maglumatlaryň mukdary",
+"Disk ömridä oqılğan maʼlumat miqdorı"
+],
+"145": [
+"%d atribut üçin düşündiriş ýok",
+"%d atribut üçün tavsif yoq"
+],
+"146": [
+"ŞOWSUZLYGA BARÝAR",
+"BUZILMAQDA"
+],
+"147": [
+"Geçmişde şowsuz bolupdy",
+"Ötmişdä buzılğan edi"
+],
+"148": [
+"Kadaly",
+"Yaxşı"
+],
+"149": [
+"%d sektor",
+"%d sektor"
+],
+"150": [
+"%.0f° C / %.0f° F",
+"%.0f° C / %.0f° F"
+],
+"151": [
+"Ýok",
+"Yoq"
+],
+"152": [
+"Soňky öz-özüni barlag üstünlikli tamamlandy",
+"Songgı öz-özini tekşiriş muvaffaqiyatlı tugadı"
+],
+"153": [
+"Soňky öz-özüni barlag bes edildi",
+"Songgı öz-özini tekşiriş üzildi"
+],
+"154": [
+"Soňky öz-özüni barlag kesildi",
+"Songgı öz-özini tekşiriş toxtatıldı"
+],
+"155": [
+"Soňky öz-özüni barlag tamamlanmady",
+"Songgı öz-özini tekşiriş tugamadı"
+],
+"156": [
+"Soňky öz-özüni barlag şowsuz",
+"Songgı öz-özini tekşiriş muvaffaqiyatsız"
+],
+"157": [
+"Soňky öz-özüni barlag şowsuz (elektrik)",
+"Songgı öz-özini tekşiriş muvaffaqiyatsız (elektr)"
+],
+"158": [
+"Soňky öz-özüni barlag şowsuz (serwo)",
+"Songgı öz-özini tekşiriş muvaffaqiyatsız (servo)"
+],
+"159": [
+"Soňky öz-özüni barlag şowsuz (okamak)",
+"Songgı öz-özini tekşiriş muvaffaqiyatsız (oqış)"
+],
+"160": [
+"Soňky öz-özüni barlag şowsuz (işlemek)",
+"Songgı öz-özini tekşiriş muvaffaqiyatsız (işläş)"
+],
+"161": [
+"Öz-özüni barlag dowam edýär — %d%% galdy",
+"Öz-özini tekşiriş davam ätädir — %d%% qaldı"
+],
+"162": [
+"Näbelli (%s)",
+"Nomaʼlum (%s)"
+],
+"163": [
+"%s öň",
+"%s aldın"
+],
+"164": [
+"SMART goldanmaýar",
+"SMART qollanmaydır"
+],
+"165": [
+"SMART işjeň däl",
+"SMART yaqıq emas"
+],
+"166": [
+"Öz-özüni barlag dowam edýär",
+"Öz-özini tekşiriş davam ätädir"
+],
+"167": [
+"DISK ÝAKYN WAGTDA ŞOWSUZ BOLMAGY ÄHTIMAL",
+"DISK YAQINDA BUZILIŞI EHTIMOL"
+],
+"168": [
+"ÖZ-ÖZÜNI BARLAG ŞOWSUZ",
+"ÖZ-ÖZINI TEKŞIRIŞ MUVAFFAQIYATSIZ"
+],
+"169": [
+"Disk kadaly, %d atribut şowsuzlyga barýar",
+"Disk yaxşı, %d atribut buzılmaqda"
+],
+"170": [
+"Disk kadaly, %d erbet sektor",
+"Disk yaxşı, %d yamon sektor"
+],
+"171": [
+"Disk kadaly, %d atribut geçmişde şowsuz bolupdy",
+"Disk yaxşı, %d atribut ötmişdä buzılğan edi"
+],
+"172": [
+"Disk kadaly",
+"Disk yaxşı"
+],
+"173": [
+"%s (%s)",
+"%s (%s)"
+],
+"174": [
+"Şowsuzlykdan öň",
+"Buzılışdan aldın"
+],
+"175": [
+"Köne ýaş",
+"Eskiliq"
+],
+"176": [
+"Onlaýn",
+"Onlayn"
+],
+"177": [
+"Awtonom",
+"Oflayn"
+],
+"178": [
+"Çäk geçildi",
+"Çäk aşdı"
+],
+"179": [
+"Çäk geçilmedi",
+"Çäk aşmadı"
+],
+"180": [
+"SMART maglumatlaryny täzelemekde ýalňyşlyk",
+"SMART maʼlumatını yangılaşda xata"
+],
+"181": [
+"SMART öz-özüni barlagyny bes etmekde ýalňyşlyk",
+"SMART öz-özini tekşirişni toxtatışda xata"
+],
+"182": [
+"SMART öz-özüni barlagyny başlatmakda ýalňyşlyk",
+"SMART öz-özini tekşirişni başlaşda xata"
+],
+"183": [
+"SMART-yň işjeňligini çalyşmaga synanyşylanda ýalňyşlyk ýüze çykdy",
+"SMART yaqıq yaki öçiq holatını almaştırışqa urınğanda xata çıqtı"
+],
+"184": [
+"ID",
+"ID"
+],
+"185": [
+"Atribut",
+"Atribut"
+],
+"186": [
+"Baha",
+"Qiymat"
+],
+"187": [
+"Kadalaşdyrylan",
+"Normallaştırılğan"
+],
+"188": [
+"Çäk",
+"Çäk"
+],
+"189": [
+"Iň erbet",
+"Ing yamon"
+],
+"190": [
+"Görnüşi",
+"Turi"
+],
+"191": [
+"Täzelenmeler",
+"Yangılanışla"
+],
+"192": [
+"Baha bermek",
+"Baholaş"
+],
+"193": [
+"%d MB/s",
+"%d MB/s"
+],
+"194": [
+"%3g ms",
+"%3g ms"
+],
+"195": [
+"%s/s",
+"%s/s"
+],
+"196": [
+"%u nusga",
+"%u namuna"
+],
+"197": [
+"%s (%s öň)",
+"%s (%s aldın)"
+],
+"198": [
+"Ölçeg synagynyň maglumaty ýok",
+"Ölçäv sınavı maʼlumatı yoq"
+],
+"199": [
+"Enjam açylýar…",
+"Qurılma açılış…"
+],
+"200": [
+"Geçiriş tizligi ölçenýär (%2.1f%% tamamlandy)…",
+"Uzatış tezligi ölçänädir (%2.1f%% tugadı)…"
+],
+"201": [
+"Elýeterlilik wagty ölçenýär (%2.1f%% tamamlandy)…",
+"Kiriş vaqtı ölçänädir (%2.1f%% tugadı)…"
+],
+"202": [
+"Ýalňyşlyk ýüze çykdy",
+"Xata çıqtı"
+],
+"203": [
+"%.2f ms",
+"%.2f ms"
+],
+"204": [
+"Enjamyň öndürijiligi ölçenýär",
+"Qurılma unumdarlığı ölçänädir"
+],
+"205": [
+"Enjamyň ölçegini almakda ýalňyşlyk: %m",
+"Qurılma ölçämini alışda xata: %m"
+],
+"206": [
+"Sahypa ölçegini almakda ýalňyşlyk: %m\n",
+"Sahifa ölçämini alışda xata: %m\n"
+],
+"207": [
+"%lld süýşmä geçmekde ýalňyşlyk",
+"%lld siljişgä ötişdä xata"
+],
+"208": [
+"%s süýşmeden %s deslapky okamakda ýalňyşlyk",
+"%s siljişdän %s nı aldındän oqışda xata"
+],
+"209": [
+"%s süýşmä geçmekde ýalňyşlyk",
+"%s siljişgä ötişdä xata"
+],
+"210": [
+"%s süýşmeden %s okamakda ýalňyşlyk",
+"%s siljişdän %s nı oqışda xata"
+],
+"211": [
+"%lld süýşmeden %lld baýt deslapky okamakda ýalňyşlyk",
+"%lld siljişdän %lld bayt aldındän oqışda xata"
+],
+"212": [
+"%lld süýşmede %lld baýt ýazmakda ýalňyşlyk: %m",
+"%lld siljişdä %lld bayt yazışda xata: %m"
+],
+"213": [
+"%lld baýt ýazylmalydy, diňe %lld ýazyldy: %m",
+"%lld bayt yazılışı gäräk edi, tek %lld yazıldı: %m"
+],
+"214": [
+"Sinhronlamakda ýalňyşlyk (%lld süýşmede): %m",
+"Sinxronlaşda xata (%lld siljişdä): %m"
+],
+"215": [
+"%lld süýşmä geçmekde ýalňyşlyk: %m",
+"%lld siljişgä ötişdä xata: %m"
+],
+"216": [
+"%lld süýşmeden %lld baýt okamakda ýalňyşlyk",
+"%lld siljişdän %lld bayt oqışda xata"
+],
+"217": [
+"Parol sözleri gabat gelmeýär",
+"Parol ibaraları mos kelmäydir"
+],
+"218": [
+"Parol sözi bar bolan parol sözi bilen gabat gelýär",
+"Parol ibarası bar parol ibarası bilän bir xil"
+],
+"219": [
+"/etc/crypttab täzelemekde ýalňyşlyk",
+"/etc/crypttab nı yangılaşda xata"
+],
+"220": [
+"Parol sözüni üýtgetmekde ýalňyşlyk",
+"Parol ibarasını özgärtişdä xata"
+],
+"221": [
+"Konfigurasiýa maglumatlaryny almakda ýalňyşlyk",
+"Konfiguratsiya maʼlumatını alışda xata"
+],
+"222": [
+"/etc/crypttab konfigurasiýa maglumatlary nädogry düzülen",
+"/etc/crypttab konfiguratsiya maʼlumatı notoğrı tuzilgän"
+],
+"223": [
+"Bu enjamyň parol sözüni üýtgetmek <i>/etc/crypttab</i> faýlynda salgylanýan parol sözüni hem täzeläp biler",
+"Bu qurılma parol ibarasını özgärtiş <i>/etc/crypttab</i> faylıda körsätilgän parol ibarasını häm yangılaydır"
+],
+"224": [
+"%s — %s",
+"%s — %s"
+],
+"225": [
+"%s (%.1f%%)",
+"%s (%.1f%%)"
+],
+"226": [
+"%s disk şekili (%s).img",
+"%s disk obrazı (%s).img"
+],
+"227": [
+"Disk şekilini okamak ýalňyşlygy",
+"Disk obrazını oqış xatası"
+],
+"228": [
+"Disk şekili üçin ýer bölünýär",
+"Disk obrazı üçün jay ajratılış"
+],
+"229": [
+"DVD açarlary alynýar",
+"DVD kalitläri alınış"
+],
+"230": [
+"%s okalmaýar (nollar bilen çalşyldy)",
+"%s oqılmaydır (nolla bilän almaştırıldı)"
+],
+"231": [
+"Disk şekilini göçürmek tamamlandy",
+"Disk obrazını nusxalaş tugadı"
+],
+"232": [
+"Disk şekilini döretmekde ýalňyşlyk",
+"Disk obrazını yaratışda xata"
+],
+"233": [
+"Disk şekili döredilende dikeldip bolmaýan okamak ýalňyşlyklary",
+"Disk obrazı yaratılğanda tiklap bolmaydığan oqış xataları"
+],
+"234": [
+"“%3$s” enjamyndaky maglumatlaryň %1$2.1f%% (%2$s) bölegi okalmady we döredilen disk şekil faýlynda nollar bilen çalşyldy. Bu adatça göteriji çyzylan bolsa ýa-da diskde fiziki zeper bar bolsa ýüze çykýar",
+"“%3$s” qurılmasıdagı maʼlumatnıng %1$2.1f%% (%2$s) bölägi oqılmadı va yaratılğan disk obrazı faylıda nolla bilän almaştırıldı. Bu odatda saqlağıç çizılğan bolsa yaki diskdä fizik zarar bar bolsa boladır"
+],
+"235": [
+"Disk şekil faýlyny _poz",
+"Disk obrazı faylını _öçüriş"
+],
+"236": [
+"_Ýap",
+"_Yapış"
+],
+"237": [
+"Enjamyň ölçegini kesgitlemekde ýalňyşlyk: ",
+"Qurılma ölçämini belgiläşdä xata: "
+],
+"238": [
+"Enjamyň ölçegi 0",
+"Qurılma ölçämi 0"
+],
+"239": [
+"Disk şekil faýly üçin ýer bölmekde ýalňyşlyk: ",
+"Disk obrazı faylı üçün jay ajratışda xata: "
+],
+"240": [
+"“%s” atly faýl eýýäm bar.  Ony çalyşmak isleýärsiňizmi?",
+"“%s” atlı fayl allaqaçan bar.  Uni almaştırmaqçımısız?"
+],
+"241": [
+"Faýl “%s” içinde eýýäm bar.  Ony çalyşmak mazmunynyň üstünden ýazar.",
+"Fayl “%s” içidä allaqaçan bar.  Uni almaştırış mazmunı üstidän yazadır."
+],
+"242": [
+"_Çalyş",
+"_Almaştırış"
+],
+"243": [
+"Faýly ýazmak üçin açmakda ýalňyşlyk",
+"Faylnı yazış üçün açışda xata"
+],
+"244": [
+"Enjam disk şekiline göçürilýär",
+"Qurılma disk obrazıgä nusxalanadır"
+],
+"245": [
+"Disk şekili döredilýär",
+"Disk obrazı yaratılış"
+],
+"246": [
+"%s guraly ýok.",
+"%s qurolı yoq."
+],
+"247": [
+"_Öňki",
+"_Aldıngı"
+],
+"248": [
+"_Döret",
+"_Yaratış"
+],
+"249": [
+"_Formatla",
+"_Formatläş"
+],
+"250": [
+"_Indiki",
+"_Keyingi"
+],
+"251": [
+"Tomy formatlamakda ýalňyşlyk",
+"Tomnı formatläşdä xata"
+],
+"252": [
+"Bölüm döretmekde ýalňyşlyk",
+"Bölim yaratışda xata"
+],
+"253": [
+"Bölüm döret",
+"Bölim yaratış"
+],
+"254": [
+"Tomy formatla",
+"Tomnı formatläş"
+],
+"255": [
+"Aýratyn format",
+"Maxsus format"
+],
+"256": [
+"Açar söz belle",
+"Parol belgiläş"
+],
+"257": [
+"Jikme-jiklikleri tassykla",
+"Tafsilatlanı tasdiqlaş"
+],
+"258": [
+"_Formatla",
+"_Formatläş"
+],
+"259": [
+"XFS — Linux faýl ulgamy",
+"XFS — Linux fayl dizimi"
+],
+"260": [
+"Linux swap bölümi",
+"Linux swap bölimi"
+],
+"261": [
+"Btrfs — Ýazanda göçürýän Linux faýl ulgamy, suratlar üçin",
+"Btrfs — Yazğanda nusxalaydığan Linux fayl dizimi, suratla üçün"
+],
+"262": [
+"F2FS — Fleş ýady üçin Linux faýl ulgamy",
+"F2FS — Fleş xotirası üçün Linux fayl dizimi"
+],
+"263": [
+"exFAT — Fleş ýady üçin Windows faýl ulgamy, SDXC kartlarda ulanylýar",
+"exFAT — Fleş xotirası üçün Windows fayl dizimi, SDXC kartalarda işlätilädir"
+],
+"264": [
+"UDF — Uniwersal disk formaty, köp ulgamlarda aýrylýan enjamlar üçin",
+"UDF — Universal disk formatı, köp dizimlärdä çıqarılädigän qurılmala üçün"
+],
+"265": [
+"Faýl ulgamy ýok",
+"Fayl dizimi yoq"
+],
+"266": [
+"Täze bölüm döredip bolmaýar. Eýýäm dört esasy bölüm bar.",
+"Yangı bölim yaratıp bolmaydır. Allaqaçan tört asosiy bölim bar."
+],
+"267": [
+"Bu döredip boljak soňky esasy bölüm.",
+"Bu yaratıp bolädigän songgı asosiy bölim."
+],
+"268": [
+"Açar sözler gabat gelmeýär",
+"Parolla mos kelmäydir"
+],
+"269": [
+"/etc/crypttab ýazgysyny aýyrmakda ýalňyşlyk",
+"/etc/crypttab yazuvını alışda xata"
+],
+"270": [
+"/etc/crypttab ýazgysyny goşmakda ýalňyşlyk",
+"/etc/crypttab yazuvını qoşışda xata"
+],
+"271": [
+"/etc/crypttab ýazgysyny täzelemekde ýalňyşlyk",
+"/etc/crypttab yazuvını yangılaşda xata"
+],
+"272": [
+"Dörediler",
+"Yaratıladır"
+],
+"273": [
+"Ýok",
+"Yoq"
+],
+"274": [
+"Pozular",
+"Öçiriladir"
+],
+"275": [
+"Diňe <i>/etc/crypttab</i> faýlynda salgylanýan parol sözi üýtgediler. Diskdäki parol sözüni üýtgetmek üçin <i>Parol sözüni üýtget…</i> ulanyň",
+"Tek <i>/etc/crypttab</i> faylıda körsätilgän parol ibarası özgärtiladir. Diskdägi parol ibarasını özgärtiş üçün <i>Parol ibarasını özgärtiş…</i> nı işläting"
+],
+"276": [
+"(Ýok)",
+"(Yoq)"
+],
+"277": [
+"Disk enjamlary",
+"Disk qurılmaları"
+],
+"278": [
+"Beýleki enjamlar",
+"Başqa qurılmala"
+],
+"279": [
+"Hiç haçan",
+"Heç qaçan"
+],
+"280": [
+"Öndüriji tarapyndan kesgitlenen",
+"Işlab çıqaruvçı belgilägän"
+],
+"281": [
+"Ätiýaçlandyrylan",
+"Zaxıralanğan"
+],
+"282": [
+"255 (Öçürilen)",
+"255 (Öçirilgän)"
+],
+"283": [
+"%d (Aýlanmany togtatmaga rugsat berilýär)",
+"%d (Aylanışnı toxtatışqa ruxsat berilädir)"
+],
+"284": [
+"%d (Aýlanmany togtatmaga rugsat berilmeýär)",
+"%d (Aylanışnı toxtatışqa ruxsat berilmäydir)"
+],
+"285": [
+"0 (Öçürilen)",
+"0 (Öçirilgän)"
+],
+"286": [
+"Konfigurasiýany bellemekde ýalňyşlyk",
+"Konfiguratsiyanı belgiläşdä xata"
+],
+"287": [
+"Hiç haçan",
+"Heç qaçan"
+],
+"288": [
+"5 minut",
+"5 minut"
+],
+"289": [
+"10 minut",
+"10 minut"
+],
+"290": [
+"15 minut",
+"15 minut"
+],
+"291": [
+"3 sagat",
+"3 saat"
+],
+"292": [
+"Energiýa tygşytla",
+"Energiya tejäş"
+],
+"293": [
+"← Aýlanmany togtatmak",
+"← Aylanışnı toxtatış"
+],
+"294": [
+"Has gowy işle",
+"Yaxşıraq işläş"
+],
+"295": [
+"Sessiz (haýal)",
+"Avazsız (sekin)"
+],
+"296": [
+"Sesli (çalt)",
+"Avazlı (tez)"
+],
+"297": [
+"Belligi bellemekde ýalňyşlyk",
+"Yorlıqnı belgiläşdä xata"
+],
+"298": [
+"Bellik bar bolan bellik bilen gabat gelýär",
+"Yorlıq bar yorlıq bilän bir xil"
+],
+"299": [
+"Diski formatlamakda ýalňyşlyk",
+"Disknı formatläşdä xata"
+],
+"300": [
+"Diski formatlamak isleýändigiňize ynanýarsyňyzmy?",
+"Disknı formatlamaqçı ekänıngızgä işonçıngız kamilmi?"
+],
+"301": [
+"Diskdäki ähli maglumatlar ýiter, ýöne maglumat dikeltmek hyzmatlary tarapyndan dikeldilip bilner",
+"Diskdägi bütün maʼlumat yoqoladır, lekin maʼlumat tiklaş xizmatları uni tiklayalışı mumkin"
+],
+"302": [
+"<b>Maslahat</b>: Köne kompýuteriňizi ýa-da diskiňizi gaýtadan işlemäge, satmaga ýa-da bermäge meýilleşdirýän bolsaňyz, şahsy maglumatlaryňyzyň nädogry ellere düşmezligi üçin has berk pozmak görnüşini ulanmaly",
+"<b>Maslahat</b>: Äski kompyuteringız yaki diskingıznı qayta işläşgä, sotışqa yaki berişgä rejaläştırsangız, şaxsiy maʼlumatıngız notoğrı qollarğa tüşmäsligi üçün puxtaraq öçüriş turini işlätiş gäräk"
+],
+"303": [
+"Diskdäki ähli maglumatlaryň üstünden ýazylar we olary maglumat dikeltmek hyzmatlary dikeldip bilmez",
+"Diskdägi bütün maʼlumat üstidän yazıladır va ulanı maʼlumat tiklaş xizmatları tiklayalmaydır"
+],
+"304": [
+"<b>DUÝDURYŞ</b>: Howpsuz pozmak buýrugy örän uzak wagt alyp biler, ony ýatyryp bolmaýar we käbir enjamlarda dogry işlemezligi mümkin. Iň erbet ýagdaýda diskiňiz ulanyp bolmajak ýagdaýa düşüp ýa-da ulgamyňyz gaçyp ýa-da doňup biler. Dowam etmezden öň <a href='https://ata.wiki.kernel.org/index.php/ATA_Secure_Erase'>ATA Secure Erase</a> baradaky makalany okaň we howplara düşünýändigiňize göz ýetiriň",
+"<b>OGOHLANTIRIŞ</b>: Xavfsiz öçüriş buyruqı juda uzaq vaqt alışı mumkin, uni bekar qılıp bolmaydır va baʼzi apparatlarda toğrı işlämäsligi mumkin. Ing yamon holatda diskingız işlätip bolmaydığan holatgä tüşişi yaki dizimingız çöküşi yaki qotıp qalışı mumkin. Davam ätişdän aldın <a href='https://ata.wiki.kernel.org/index.php/ATA_Secure_Erase'>ATA Secure Erase</a> haqıdagı maqolanı oqıng va xavflanı tüşüngänıngızgä işonç hosil qılıng"
+],
+"305": [
+"Azyndan %s",
+"Kamida %s"
+],
+"306": [
+"Takmynan %s",
+"Taxminan %s"
+],
+"307": [
+"Bar bolan maglumatlaryň üstünden ýazma",
+"Bar maʼlumat üstidän yazmaş"
+],
+"308": [
+"Çalt",
+"Tez"
+],
+"309": [
+"Bar bolan maglumatlaryň üstünden nollar bilen ýaz",
+"Bar maʼlumat üstidän nolla bilän yazış"
+],
+"310": [
+"Haýal",
+"Sekin"
+],
+"311": [
+"ATA howpsuz pozmak",
+"ATA xavfsiz öçüriş"
+],
+"312": [
+"ATA giňeldilen howpsuz pozmak",
+"ATA kengäytilgän xavfsiz öçüriş"
+],
+"313": [
+"Ähli ulgamlar we enjamlar bilen gabat gelýär",
+"Bütün dizim va qurılmala bilän mos"
+],
+"314": [
+"MBR / DOS",
+"MBR / DOS"
+],
+"315": [
+"Häzirki zaman ulgamlary we 2 TB-dan uly gaty diskler bilen gabat gelýär",
+"Zamonaviy dizimla va 2 TB dan katta qattıq diskla bilän mos"
+],
+"316": [
+"GPT",
+"GPT"
+],
+"317": [
+"Bölümlere bölmek ýok",
+"Bölimlärgä ayırış yoq"
+],
+"318": [
+"Boş",
+"Boş"
+],
+"319": [
+"Berlen esasy önüm maglumatly enjamyň %u bölümine gabat gelýär",
+"Berilgän asosiy mahsulot maʼlumatlı qurılmanıng %u-bölimigä mos kelädir"
+],
+"320": [
+"Berlen esasy önüm maglumatly enjamyň tutuş diskine gabat gelýär",
+"Berilgän asosiy mahsulot maʼlumatlı qurılmanıng butun diskigä mos kelädir"
+],
+"321": [
+"Berlen porta ýa-da salga birikdirilen islendik enjamyň %u bölümine gabat gelýär",
+"Berilgän port yaki manzilgä ulanğan har qanday qurılmanıng %u-bölimigä mos kelädir"
+],
+"322": [
+"Berlen porta ýa-da salga birikdirilen islendik enjamyň tutuş diskine gabat gelýär",
+"Berilgän port yaki manzilgä ulanğan har qanday qurılmanıng butun diskigä mos kelädir"
+],
+"323": [
+"Berlen bellikli islendik enjama gabat gelýär",
+"Berilgän yorlıqlı har qanday qurılmağa mos kelädir"
+],
+"324": [
+"Berlen UUID-li enjama gabat gelýär",
+"Berilgän UUID li qurılmağa mos kelädir"
+],
+"325": [
+"Berlen enjama gabat gelýär",
+"Berilgän qurılmağa mos kelädir"
+],
+"326": [
+"Bu ýazgy üýtgedilse ýa-da aýrylsa, ulgam dogry işlemezligi mümkin.",
+"Bu yazuv özgärtilsä yaki alınsa, dizim toğrı işlämäsligi mumkin."
+],
+"327": [
+"Köne /etc/fstab ýazgysyny aýyrmakda ýalňyşlyk",
+"Äski /etc/fstab yazuvını alışda xata"
+],
+"328": [
+"Täze /etc/fstab ýazgysyny goşmakda ýalňyşlyk",
+"Yangı /etc/fstab yazuvını qoşışda xata"
+],
+"329": [
+"/etc/fstab ýazgysyny täzelemekde ýalňyşlyk",
+"/etc/fstab yazuvını yangılaşda xata"
+],
+"330": [
+"Faýly ýazmakda ýalňyşlyk",
+"Faylnı yazışda xata"
+],
+"331": [
+"Atsyz (%s).img",
+"Atsız (%s).img"
+],
+"332": [
+"Bölüm görnüşini bellemekde ýalňyşlyk",
+"Bölim turini belgiläşdä xata"
+],
+"333": [
+"Bölüm adyny bellemekde ýalňyşlyk",
+"Bölim atını belgiläşdä xata"
+],
+"334": [
+"Bölüm baýdaklaryny bellemekde ýalňyşlyk",
+"Bölim bayraqlarını belgiläşdä xata"
+],
+"335": [
+"32 bitlik <i>GUID</i> hökmünde görkezilen bölüm görnüşi",
+"32 bitli <i>GUID</i> sifatıda körsätilgän bölim turi"
+],
+"336": [
+"Köne BIOS üçin _ýüklenýän",
+"Äski BIOS üçün _yüklänädigän"
+],
+"337": [
+"Bu Master Boot Record <i>ýüklenýän</i> baýdagyna deňdir. Adatça diňe MBR ulgamlaryndaky GPT bölümleri üçin ulanylýar",
+"Bu Master Boot Record <i>yüklänädigän</i> bayrağıgä teng. Odatda tek MBR dizimläridägi GPT bölimläri üçün işlätilädir"
+],
+"338": [
+"8 bitlik belgisiz bitin san hökmündäki bölüm görnüşi",
+"8 bitli işorasız butun san sifatıdagı bölim turi"
+],
+"339": [
+"_Ýüklenýän",
+"_Yüklänädigän"
+],
+"340": [
+"Platformanyň ýükleýjisiniň OU-nyň nireden ýüklenmelidigini kesgitlemek üçin ulanýan baýdagy. Käwagt bu baýdak bellenen bölüme <i>işjeň</i> bölüm diýilýär",
+"Platforma yüklägiçi OD qaydan yüklänişini belgiläş üçün işlätädigän bayraq. Baʼzan bu bayraq qoyılğan bölim <i>faol</i> bölim dep ataladır"
+],
+"341": [
+"Gowşak",
+"Kuçsiz"
+],
+"342": [
+"Kanagatlanarly",
+"Qoniqarlı"
+],
+"343": [
+"Gowy",
+"Yaxşı"
+],
+"344": [
+"Güýçli",
+"Kuçli"
+],
+"345": [
+"Häzirki ölçegi",
+"Joriy ölçämi"
+],
+"346": [
+"Iň kiçi ölçegi",
+"Minimal ölçämi"
+],
+"347": [
+"_Ölçegini üýtget",
+"_Ölçämini özgärtiş"
+],
+"348": [
+"Faýl ulgamynyň ölçegini üýtgetmekde ýalňyşlyk",
+"Fayl dizimi ölçämini özgärtişdä xata"
+],
+"349": [
+"Bölümiň ölçegini üýtgetmekde ýalňyşlyk",
+"Bölim ölçämini özgärtişdä xata"
+],
+"350": [
+"Ölçeg üýtgedilenden soň faýl ulgamyny bejermekde ýalňyşlyk",
+"Ölçäm özgärtilgändän song fayl dizimini tuzatışda xata"
+],
+"351": [
+"Ölçegi üýtgetmek taýýar däl",
+"Ölçäm özgärtiş tayyar emas"
+],
+"352": [
+"Faýl ulgamyna gaty uzak garaşyldy",
+"Fayl dizimini juda uzaq kutildi"
+],
+"353": [
+"Faýl ulgamyny bejermekde ýalňyşlyk",
+"Fayl dizimini tuzatışda xata"
+],
+"354": [
+"Faýl ulgamyny birikdirmekde ýalňyşlyk",
+"Fayl dizimini ulaşda xata"
+],
+"355": [
+"Ölçege laýyklaşdyr",
+"Ölçämgä moslaş"
+],
+"356": [
+"Iň kiçi ölçegi hasaplamak üçin faýl ulgamyny birikdirmekde ýalňyşlyk",
+"Minimal ölçämni hisablaş üçün fayl dizimini ulaşda xata"
+],
+"357": [
+"Faýl XZ bilen gysylan ýaly däl",
+"Fayl XZ bilän siqılğan kibi emas"
+],
+"358": [
+"Açylandan soň %s",
+"Açılğandan song %s"
+],
+"359": [
+"0 ölçegli şekili dikeldip bolmaýar",
+"0 ölçämli obraznı tiklap bolmaydır"
+],
+"360": [
+"Disk şekili barmaly enjamdan %s kiçi",
+"Disk obrazı manzil qurılmasıdan %s kiçik"
+],
+"361": [
+"Disk şekili barmaly enjamdan %s uly",
+"Disk obrazı manzil qurılmasıdan %s katta"
+],
+"362": [
+"Disk şekilini dikeltmekde ýalňyşlyk",
+"Disk obrazını tiklaşda xata"
+],
+"363": [
+"Faýly okamak üçin açmakda ýalňyşlyk",
+"Faylnı oqış üçün açışda xata"
+],
+"364": [
+"Faýlyň ölçegini kesgitlemekde ýalňyşlyk",
+"Fayl ölçämini belgiläşdä xata"
+],
+"365": [
+"Disk şekili enjama göçürilýär",
+"Disk obrazı qurılmağa nusxalanadır"
+],
+"366": [
+"Disk şekili dikeldilýär",
+"Disk obrazı tiklänädir"
+],
+"367": [
+"Disk şekilini enjama ýazmak isleýändigiňize ynanýarsyňyzmy?",
+"Disk obrazını qurılmağa yazmaqçı ekänıngızgä işonçıngız kamilmi?"
+],
+"368": [
+"Bar bolan ähli maglumatlar ýiter",
+"Bütün bar maʼlumat yoqoladır"
+],
+"369": [
+"_Dikelt",
+"_Tiklaş"
+],
+"370": [
+"Şifrleme parol sözi açarlar ammaryndan alyndy",
+"Şifrläş parol ibarası kalitla omboridän alındı"
+],
+"371": [
+"Enjamyň gulpuny açmakda ýalňyşlyk",
+"Qurılma qulfını açışda xata"
+],
+"372": [
+"Açar faýlyny saýlaň",
+"Kalit faylını saylang"
+],
+"373": [
+"Gulpy açmak üçin opsiýalary belläň",
+"Qulf açış üçün variantlanı belgiläng"
+],
+"374": [
+"Tomlar tory",
+"Tomla setkası"
+],
+"375": [
+"Göteriji ýok",
+"Saqlağıç yoq"
+],
+"376": [
+"Faýl ulgamy",
+"Fayl dizimi"
+],
+"377": [
+"Swap",
+"Swap"
+],
+"378": [
+"Bölüm %u: %s",
+"Bölim %u: %s"
+],
+"379": [
+"Bölüm %u",
+"Bölim %u"
+],
+"380": [
+"Giňeldilen bölüm",
+"Kengäytilgän bölim"
+],
+"381": [
+"Boş ýer",
+"Boş jay"
+],
+"382": [
+"Loop enjamyny pozmakda ýalňyşlyk",
+"Loop qurılmasını öçürişdä xata"
+],
+"383": [
+"Disk şekilini dakmakda ýalňyşlyk",
+"Disk obrazını taqışda xata"
+],
+"384": [
+"Dakmak üçin disk şekilini saýlaň",
+"Taqış üçün disk obrazını saylang"
+],
+"385": [
+"_Dak",
+"_Taqış"
+],
+"386": [
+"_Diňe okamak üçin loop enjamyny sazla",
+"_Tek oqış üçün loop qurılmasını sazlaş"
+],
+"387": [
+"Bellenen bolsa, loop enjamy diňe okamak üçin bolar. Bu esasy faýlyň üýtgedilmegini islemeýän bolsaňyz peýdalydyr",
+"Belgilängän bolsa, loop qurılması tek oqış üçün boladır. Bu asosiy fayl özgärtilişini istämäsängız foydalı"
+],
+"388": [
+"%s (Diňe okamak)",
+"%s (Tek oqış)"
+],
+"389": [
+"%s galdy (%s/sek)",
+"%s qaldı (%s/sek)"
+],
+"390": [
+"%s galdy",
+"%s qaldı"
+],
+"391": [
+"%s / %s — %s",
+"%s / %s — %s"
+],
+"392": [
+"%s: %2.1f%%",
+"%s: %2.1f%%"
+],
+"393": [
+"Blok enjamy boş",
+"Blok qurılması boş"
+],
+"394": [
+"Näbelli (%s)",
+"Nomaʼlum (%s)"
+],
+"395": [
+"Başga ýere birikdirilen",
+"Başqa jaygä ulanğan"
+],
+"396": [
+"Loop enjamy boş",
+"Loop qurılması boş"
+],
+"397": [
+"%s — %s boş (%.1f%% doly)",
+"%s — %s boş (%.1f%% dolu)"
+],
+"398": [
+"Näbelli",
+"Nomaʼlum"
+],
+"399": [
+"Faýl ulgamynyň köki",
+"Fayl dizimi ildizi"
+],
+"400": [
+"%s ýerinde birikdirilen",
+"%s jayıda ulanğan"
+],
+"401": [
+"Birikdirilmedik",
+"Ulanmağan"
+],
+"402": [
+"Işjeň",
+"Faol"
+],
+"403": [
+"Işjeň däl",
+"Faol emas"
+],
+"404": [
+"Gulpy açyk",
+"Qulfı açıq"
+],
+"405": [
+"Gulply",
+"Qulflanğan"
+],
+"406": [
+"Giňeldilen bölüm",
+"Kengäytilgän bölim"
+],
+"407": [
+"%s — %s",
+"%s — %s"
+],
+"408": [
+"Bölünmedik ýer",
+"Ajratılmağan jay"
+],
+"409": [
+"Faýl ulgamy bejerilende ýalňyşlyk",
+"Fayl dizimi tuzatılğanda xata"
+],
+"410": [
+"Bejermek üstünlikli",
+"Tuzatış muvaffaqiyatlı"
+],
+"411": [
+"Bejermek şowsuz",
+"Tuzatış muvaffaqiyatsız"
+],
+"412": [
+"%2$s üstündäki %1$s faýl ulgamy bejerildi.",
+"%2$s üstidägi %1$s fayl dizimi tuzatıldı."
+],
+"413": [
+"%2$s üstündäki %1$s faýl ulgamyny bejerip bolmady.",
+"%2$s üstidägi %1$s fayl dizimini tuzatıp bolmadı."
+],
+"414": [
+"Bejermegi tassykla",
+"Tuzatışnı tasdiqlaş"
+],
+"415": [
+"Faýl ulgamyny bejermek hemişe mümkin däl we maglumatlaryň ýitmegine sebäp bolup biler. Ýiten faýllary dikeldýän kriminalistik gurallary ulanmak üçin ilki ätiýaçlyk nusgasyny almagy göz öňünde tutuň. Amal, esasan hem bölümde köp maglumat bar bolsa, uzak wagt alyp biler.",
+"Fayl dizimini tuzatış har dayım mumkin emas va maʼlumat yoqoluvıgä sabab bolışı mumkin. Yoqolğan fayllanı tiklaydığan ekspertiza qurollarını işlätiş üçün aldın zaxıra nusxasını alışnı oylap köring. Amal, äyniqsa bölimdä köp maʼlumat bolsa, uzaq vaqt alışı mumkin."
+],
+"416": [
+"Faýl ulgamyna eýeçilik alnanda ýalňyşlyk",
+"Fayl dizimigä egälik alınğanda xata"
+],
+"417": [
+"Faýl ulgamy barlananda ýalňyşlyk",
+"Fayl dizimi tekşirilgändä xata"
+],
+"418": [
+"Faýl ulgamy bitewi",
+"Fayl dizimi butun"
+],
+"419": [
+"Faýl ulgamy zaýalanan",
+"Fayl dizimi buzılğan"
+],
+"420": [
+"%2$s üstündäki %1$s faýl ulgamy zaýalanmadyk.",
+"%2$s üstidägi %1$s fayl dizimi buzılmağan."
+],
+"421": [
+"%2$s üstündäki %1$s faýl ulgamyny bejermeli.",
+"%2$s üstidägi %1$s fayl dizimini tuzatış gäräk."
+],
+"422": [
+"Barlagy tassykla",
+"Tekşirişni tasdiqlaş"
+],
+"423": [
+"Barlag, esasan hem bölümde köp maglumat bar bolsa, uzak wagt alyp biler.",
+"Tekşiriş, äyniqsa bölimdä köp maʼlumat bolsa, uzaq vaqt alışı mumkin."
+],
+"424": [
+"Diski garaşma tertibine geçirjek bolanda ýalňyşlyk ýüze çykdy",
+"Disknı kutiş rejimigä ötkäzişgä urınğanda xata çıqtı"
+],
+"425": [
+"Diski garaşma tertibinden oýarjak bolanda ýalňyşlyk ýüze çykdy",
+"Disknı kutiş rejimidän uyğatışqa urınğanda xata çıqtı"
+],
+"426": [
+"Diski öçürmekde ýalňyşlyk",
+"Disknı öçürişdä xata"
+],
+"427": [
+"Diskleri öçürmek isleýändigiňize ynanýarsyňyzmy?",
+"Disklanı öçürmäkçi ekänıngızgä işonçıngız kamilmi?"
+],
+"428": [
+"Bu amal ulgamy aşakdaky diskleri öçürmäge we aýyrmaga taýýarlar.",
+"Bu amal dizimni aşağıdagı disklanı öçüriş va çıqarışqa tayyarlaydır."
+],
+"429": [
+"_Öçür",
+"_Öçüriş"
+],
+"430": [
+"Faýl ulgamyny birikdirmekde ýalňyşlyk",
+"Fayl dizimini ulaşda xata"
+],
+"431": [
+"Bölümi pozmakda ýalňyşlyk",
+"Bölimni öçürişdä xata"
+],
+"432": [
+"Bölümi pozmak isleýändigiňize ynanýarsyňyzmy?",
+"Bölimni öçürmäkçi ekänıngızgä işonçıngız kamilmi?"
+],
+"433": [
+"Bölümdäki ähli maglumatlar ýiter",
+"Bölimdägi bütün maʼlumat yoqoladır"
+],
+"434": [
+"_Poz",
+"_Öçüriş"
+],
+"435": [
+"Göterijini çykarmakda ýalňyşlyk",
+"Saqlağıçnı çıqarışda xata"
+],
+"436": [
+"Swap-y başlatmakda ýalňyşlyk",
+"Swap nı başlaşda xata"
+],
+"437": [
+"Swap-y togtatmakda ýalňyşlyk",
+"Swap nı toxtatışda xata"
+],
+"438": [
+"Awtomatik arassalamak baýdagyny bellemekde ýalňyşlyk",
+"Avtomatik tazalaş bayrağını qoyışda xata"
+],
+"439": [
+"Işi ýatyrmakda ýalňyşlyk",
+"Işni bekar qılışda xata"
+],
+"440": [
+"Nädogry gysylan maglumatlar",
+"Notoğrı siqılğan maʼlumat"
+],
+"441": [
+"Ýat ýeterlik däl",
+"Xotira yetärli emas"
+],
+"442": [
+"Içki ýalňyşlyk",
+"Içki xata"
+],
+"443": [
+"Has köp giriş gerek",
+"Köpräk kiriş gäräk"
+],
+"444": [
+"Awtorlyk hukugy © 2008-2013 Red Hat, Inc.\nAwtorlyk hukugy © 2008-2013 David Zeuthen\nAwtorlyk hukugy © 2009-2017 GNOME taslamasy\n",
+"Mualliflik huquqı © 2008-2013 Red Hat, Inc.\nMualliflik huquqı © 2008-2013 David Zeuthen\nMualliflik huquqı © 2009-2017 GNOME layihası\n"
+],
+"445": [
+"Diskleri we göterijileri görüň, üýtgediň we sazlaň",
+"Diskla va saqlağıçlanı köring, özgärting va sazlang"
+],
+"446": [
+"AIOS terjime topary",
+"AIOS tarjima jamaası"
+],
+"447": [
+"_Täze disk şekili…",
+"_Yangı disk obrazı…"
+],
+"448": [
+"Disk şekilini _dak… (.iso, .img)",
+"Disk obrazını _taqış… (.iso, .img)"
+],
+"449": [
+"_Klawiatura gysga ýollary",
+"_Tez tugmala"
+],
+"450": [
+"_Kömek",
+"_Yardam"
+],
+"451": [
+"Diskler _hakynda",
+"Diskla _haqıda"
+],
+"452": [
+"Öndürijilik synagy",
+"Unumdarlıq sınavı"
+],
+"453": [
+"Synagy _başlat…",
+"Sınavnı _başlaş…"
+],
+"454": [
+"Synagy _bes et",
+"Sınavnı _toxtatış"
+],
+"455": [
+"Soňky synag",
+"Songgı sınav"
+],
+"456": [
+"Ortaça okamak tizligi",
+"Ortaça oqış tezligi"
+],
+"457": [
+"Ortaça ýazmak tizligi",
+"Ortaça yazış tezligi"
+],
+"458": [
+"Ortaça elýeterlilik wagty",
+"Ortaça kiriş vaqtı"
+],
+"459": [
+"Disk ýa-da enjam",
+"Disk yaki qurılma"
+],
+"460": [
+"Nusganyň ölçegi",
+"Namuna ölçämi"
+],
+"461": [
+"Synag sazlamalary",
+"Sınav sazlamaları"
+],
+"462": [
+"Synagy _başlat…",
+"Sınavnı _başlaş…"
+],
+"463": [
+"Öndürijilik synagy enjamyň dürli meýdanlarynda geçiriş tizligini ölçemegi we bir tötänleýin meýdandan beýlekisine geçmek üçin näçe wagt gerekdigini ölçemegi öz içine alýar. Ýazmak synagyny ulanmazdan öň möhüm maglumatlaryň ätiýaçlyk nusgasyny alyň.",
+"Unumdarlıq sınavı qurılmanıng har xil maydanlarıda uzatış tezligini ölçäş va bir tasodifiy maydandan başqasıgä ötiş üçün qançä vaqt gäräklägini ölçäşni öz içigä aladır. Yazış sınavını işlätişdän aldın muhim maʼlumatnıng zaxıra nusxasını alıng."
+],
+"464": [
+"Geçiriş tizligi",
+"Uzatış tezligi"
+],
+"465": [
+"_Nusgalaryň sany",
+"_Namunala sanı"
+],
+"466": [
+"Nusganyň _ölçegi (MiB)",
+"Namuna _ölçämi (MiB)"
+],
+"467": [
+"_Ýazmak synagyny geçir",
+"_Yazış sınavını ötkäziş"
+],
+"468": [
+"Diskiň ýazmak tizligini synamak diske aýratyn girişi talap edýär (meselem, disk ýa-da onuň bölümleri birikdirilen ýa-da ulanylýan bolup bilmez) we maglumatlary okap, soňra yzyna ýazmagy öz içine alýar. Netijede diskiň mazmuny üýtgemeýär.\n\nBellenmedik bolsa, synagyň ýazmak bölegi geçirilmez, ýöne beýleki tarapdan enjama aýratyn giriş gerek däl (meselem, disk ýa-da enjam ulanylýan bolup biler).",
+"Diskning yazış tezligini sınaş diskgä alohida kirişni talab qıladır (masalan, disk yaki uning bölimläri ulanğan yaki işlätilädigän bolışı mumkin emas) va maʼlumatnı oqıp, songra qayta yazışnı öz içigä aladır. Natijada disk mazmunı özgärmäydir.\n\nBelgilänmägän bolsa, sınavnıng yazış bölägi ötkäzilmäydir, lekin başqa tarafdan qurılmağa alohida kiriş gäräk emas (masalan, disk yaki qurılma işlätilädigän bolışı mumkin)."
+],
+"469": [
+"Nusgalaryň sany. Uly san has tekiz grafikleri berýär, ýöne synag has köp wagt alar.",
+"Namunala sanı. Katta san tekisraq grafikla beredir, lekin sınav köpräk vaqt aladır."
+],
+"470": [
+"Her nusga üçin okaljak/ýazyljak MiB (1048576 baýt) sany. Uly nusga ölçegleri has takyk netije berýär, ýöne synag has köp wagt alýar.",
+"Har bir namuna üçün oqılädigän/yazılädigän MiB (1048576 bayt) sanı. Katta namuna ölçämläri aniqraq natija beredir, lekin sınav köpräk vaqt aladır."
+],
+"471": [
+"Elýeterlilik wagty",
+"Kiriş vaqtı"
+],
+"472": [
+"_Nusgalaryň sany",
+"_Namunala sanı"
+],
+"473": [
+"Nusgalaryň sany. Uly san elýeterlilik wagtynyň has takyk suratyny berýär, ýöne has köp wagt alýar.",
+"Namunala sanı. Katta san kiriş vaqtınıng aniqraq körinişini beredir, lekin köpräk vaqt aladır."
+],
+"474": [
+"Parol sözüni üýtget",
+"Parol ibarasını özgärtiş"
+],
+"475": [
+"_Häzirki parol sözi",
+"_Joriy parol ibarası"
+],
+"476": [
+"Maglumatlary goramak üçin ulanylýan häzirki parol sözüni giriziň",
+"Maʼlumatnı himoyalaş üçün işlätiladigän joriy parol ibarasını giriting"
+],
+"477": [
+"Täze _parol sözi",
+"Yangı _parol ibarası"
+],
+"478": [
+"Maglumatlary goramak üçin ulanyljak täze parol sözüni giriziň",
+"Maʼlumatnı himoyalaş üçün işlätiladigän yangı parol ibarasını giriting"
+],
+"479": [
+"Parol sözüni _tassykla",
+"Parol ibarasını _tasdiqlaş"
+],
+"480": [
+"Ýokarda girizilen parol sözüni tassyklaň",
+"Yuqarıda giritilgän parol ibarasını tasdiqlang"
+],
+"481": [
+"Parol sözüniň berkligi",
+"Parol ibarasınıng mustahkamligi"
+],
+"482": [
+"Parol sözlerini _görkez",
+"Parol ibaralarını _görsätiş"
+],
+"483": [
+"Ýokarda girizilen parol sözlerini görmek üçin şu gutyjygy belläň",
+"Yuqarıda giritilgän parol ibaralarını köriş üçün bu qutiçanı belgiläng"
+],
+"484": [
+"_Üýtget",
+"_Özgärtiş"
+],
+"485": [
+"Duýduryş: tomdaky ähli maglumatlar ýiter",
+"Ogohlantırış: tomdagı bütün maʼlumat yoqoladır"
+],
+"486": [
+"Dowam etmezden öň häzirki tomuň jikme-jikliklerini tassyklaň.",
+"Davam ätişdän aldın joriy tom tafsilatlarını tasdiqlang."
+],
+"487": [
+"Enjam",
+"Qurılma"
+],
+"488": [
+"Tom",
+"Tom"
+],
+"489": [
+"Ulanylan",
+"Işlätilgän"
+],
+"490": [
+"Ýeri",
+"Jayı"
+],
+"491": [
+"Disk şekilini döret",
+"Disk obrazını yaratış"
+],
+"492": [
+"_Ady",
+"_Atı"
+],
+"493": [
+"_Bukjada sakla",
+"_Papkada saqlaş"
+],
+"494": [
+"Bukja saýlaň",
+"Papka saylang"
+],
+"495": [
+"Çeşme",
+"Manba"
+],
+"496": [
+"Döretmegi _başlat…",
+"Yaratışnı _başlaş…"
+],
+"497": [
+"Tomuň _ady",
+"Tom _atı"
+],
+"498": [
+"Faýl ulgamy üçin ulanyljak at. Bu enjama /dev/disk/by-label bukjasyndaky simwoliki salgylanma arkaly salgylanmak isleseňiz peýdalydyr.",
+"Fayl dizimi üçün işlätiladigän at. Bu qurılmağa /dev/disk/by-label papkasıdagı simvolik havola arqalı murojaat qılmaqçı bolsangız foydalı."
+],
+"499": [
+"Mysal üçin: “Angelanyň faýllary” ýa-da “Ätiýaçlyk nusga”.",
+"Masalan: “Angelanıng faylları” yaki “Zaxıra nusxa”."
+],
+"500": [
+"_Poz",
+"_Öçüriş"
+],
+"501": [
+"Bar bolan maglumatlaryň üstünden ýazýar, ýöne has köp wagt alýar.",
+"Bar maʼlumat üstidän yazadır, lekin köpräk vaqt aladır."
+],
+"502": [
+"Diňe Linux ulgamlary bilen ulanmak üçin _içki disk (Ext4)",
+"Tek Linux dizimläri bilän işlätiş üçün _içki disk (Ext4)"
+],
+"503": [
+"Tomy açar söz bilen _gora (LUKS)",
+"Tomnı parol bilän _himoyalaş (LUKS)"
+],
+"504": [
+"_Windows bilen ulanmak üçin (NTFS)",
+"_Windows bilän işlätiş üçün (NTFS)"
+],
+"505": [
+"Ähli _ulgamlar we enjamlar bilen ulanmak üçin (FAT)",
+"Bütün _dizim va qurılmala bilän işlätiş üçün (FAT)"
+],
+"506": [
+"_Başga",
+"_Başqa"
+],
+"507": [
+"Deslapky opsiýalar talaplaryňyza laýyk gelmese, aşakdaky faýl ulgamlarynyň birini saýlaň. Tehniki tapawutlardan habarly boluň we ulanyş ýagdaýyňyz barada öwreniň.",
+"Dastlabki variantla ehtiyacıngızgä mos kelmäsä, aşağıdagı fayl dizimläridän birini saylang. Texnik farqlardan xabardor bolıng va işlätiş holatıngız haqıda örgäning."
+],
+"508": [
+"Bölümiň _ölçegi",
+"Bölim _ölçämi"
+],
+"509": [
+"Dörediljek bölümiň ölçegi",
+"Yaratiladigän bölimning ölçämi"
+],
+"510": [
+"baýt",
+"bayt"
+],
+"511": [
+"kB",
+"kB"
+],
+"512": [
+"MB",
+"MB"
+],
+"513": [
+"GB",
+"GB"
+],
+"514": [
+"TB",
+"TB"
+],
+"515": [
+"PB",
+"PB"
+],
+"516": [
+"KiB",
+"KiB"
+],
+"517": [
+"MiB",
+"MiB"
+],
+"518": [
+"GiB",
+"GiB"
+],
+"519": [
+"TiB",
+"TiB"
+],
+"520": [
+"PiB",
+"PiB"
+],
+"521": [
+"_Soňundaky boş ýer",
+"_Keyingi boş jay"
+],
+"522": [
+"Bölümden soňky boş ýer",
+"Bölimdän songgı boş jay"
+],
+"523": [
+"Giňeldilen bölüm",
+"Kengäytilgän bölim"
+],
+"524": [
+"Giňeldilen bölümlerde logiki bölümler bolup biler",
+"Kengäytilgän bölimlärdä mantiqiy bölimlä bolışı mumkin"
+],
+"525": [
+"Tomdaky maglumatlara diňe dogry açar söz bilen girip bolar. Ony ýatdan çykarmazlyga üns beriň.",
+"Tomdagı maʼlumatqa tek toğrı parol bilän kirip bolädir. Uni unutmaslıqqa ehtiyat bolıng."
+],
+"526": [
+"_Açar söz",
+"_Parol"
+],
+"527": [
+"_Tassykla",
+"_Tasdiqlaş"
+],
+"528": [
+"Maglumatlary goramak üçin ulanylýan parol sözüni giriziň",
+"Maʼlumatnı himoyalaş üçün işlätiladigän parol ibarasını giriting"
+],
+"529": [
+"Açar sözi _görkez",
+"Parolnı _görsätiş"
+],
+"530": [
+"Baş we kiçi harplary garyşdyryň we bir-iki san ulanyp görüň.",
+"Baş va kiçik harflanı aralaştırıng va bir-ikki raqam işlätip köring."
+],
+"531": [
+"Disk sazlamalary",
+"Disk sazlamaları"
+],
+"532": [
+"Garaşma wagt çägi sazlamalaryny ulan",
+"Kutiş vaqtı çägi sazlamalarını qollaş"
+],
+"533": [
+"Başlanda we disk birikdirilende garaşma wagt çägini sazlamak üçin ýakyň",
+"Başlanğanda va disk ulanğanda kutiş vaqtı çägini sazlaş üçün yaqıng"
+],
+"534": [
+"Şundan soň garaşma tertibine geç",
+"Şundan song kutiş rejimigä ötiş"
+],
+"535": [
+"_Garaşma",
+"_Kutiş"
+],
+"536": [
+"Giňişleýin energiýa dolandyryş sazlamalaryny ulan",
+"Kengäytilgän energiya başqaruv sazlamalarını qollaş"
+],
+"537": [
+"Başlanda we disk birikdirilende APM-i sazlamak üçin ýakyň",
+"Başlanğanda va disk ulanğanda APM nı sazlaş üçün yaqıng"
+],
+"538": [
+"APM derejesi",
+"APM darajası"
+],
+"539": [
+"Agressiw aýlanmany togtatmak diski garaşylandan has çalt köneldip biler. Wagtal-wagtal “Başlamak/Durmak sany” SMART atributyny barlaň",
+"Agressiv aylanış toxtatış disknı kutilgändän tezraq eskirtişi mumkin. Vaqtı-vaqtı bilän “Başlanış/Toxtaş sanı” SMART atributını tekşiring"
+],
+"540": [
+"_APM",
+"_APM"
+],
+"541": [
+"Awtomatik akustik dolandyryş sazlamalaryny ulan",
+"Avtomatik akustik başqaruv sazlamalarını qollaş"
+],
+"542": [
+"Başlanda we disk birikdirilende AAM-i sazlamak üçin ýakyň",
+"Başlanğanda va disk ulanğanda AAM nı sazlaş üçün yaqıng"
+],
+"543": [
+"Öndüriji maslahat berýär",
+"Işlab çıqaruvçı tavsiya qıladır"
+],
+"544": [
+"AAM derejesi",
+"AAM darajası"
+],
+"545": [
+"_AAM",
+"_AAM"
+],
+"546": [
+"Ýazmak keşiniň sazlamalaryny ulan",
+"Yazış keşi sazlamalarını qollaş"
+],
+"547": [
+"Başlanda we disk birikdirilende ýazmak keşi sazlamasyny sazlamak üçin ýakyň",
+"Başlanğanda va disk ulanğanda yazış keşi sazlamasını sazlaş üçün yaqıng"
+],
+"548": [
+"_Sazlama",
+"_Sazlama"
+],
+"549": [
+"Ýazmak keşini işlet",
+"Yazış keşini yaqış"
+],
+"550": [
+"Ýazmak keşini öçür",
+"Yazış keşini öçüriş"
+],
+"551": [
+"Ýazmak keşini işletmek öndürijiligi ýokarlandyrýar, ýöne tok kesilende ulgamy maglumat ýitgisine duçar edýär",
+"Yazış keşini yaqış unumdarlıqnı oşıradır, lekin tok uzılğanda dizimni maʼlumat yoqoluvıgä duçar qıladır"
+],
+"552": [
+"_Ýazmak keşi",
+"_Yazış keşi"
+],
+"553": [
+"Programma menýusy",
+"Ilava menyusı"
+],
+"554": [
+"Esasy görnüşe gaýt",
+"Asosiy körinişgä qaytış"
+],
+"555": [
+"Disk opsiýalary",
+"Disk variantları"
+],
+"556": [
+"Bu diski öçür",
+"Bu disknı öçüriş"
+],
+"557": [
+"Bu diski çykar",
+"Bu disknı çıqarış"
+],
+"558": [
+"Bu loop enjamyny aýyr",
+"Bu loop qurılmasını uzış"
+],
+"559": [
+"Enjam saýlanmady",
+"Qurılma saylanmadı"
+],
+"560": [
+"Dolandyrmak üçin enjam saýlaň.",
+"Başqarış üçün qurılma saylang."
+],
+"561": [
+"Model",
+"Model"
+],
+"562": [
+"Seriýa belgisi",
+"Seriya raqamı"
+],
+"563": [
+"Bütindünýä ady (WWN)",
+"Butun dünyo atı (WWN)"
+],
+"564": [
+"Göteriji",
+"Saqlağıç"
+],
+"565": [
+"Iş",
+"Iş"
+],
+"566": [
+"Ady",
+"Atı"
+],
+"567": [
+"Ölçegi",
+"Ölçämi"
+],
+"568": [
+"Awtomatik arassalamak",
+"Avtomatik tazalaş"
+],
+"569": [
+"Aýyrandan soň loop enjamyny aýyr",
+"Uzğandan song loop qurılmasını uzış"
+],
+"570": [
+"Esasy faýl",
+"Asosiy fayl"
+],
+"571": [
+"Bölümlere bölmek",
+"Bölimlärgä ayırış"
+],
+"572": [
+"_Tomlar",
+"_Tomla"
+],
+"573": [
+"Saýlanan bölümi birikdir",
+"Saylanğan bölimni ulaş"
+],
+"574": [
+"Saýlanan bölümi aýyr",
+"Saylanğan bölimni uzış"
+],
+"575": [
+"Saýlanan swap bölümini işjeňleşdir",
+"Saylanğan swap bölimini faollaştırış"
+],
+"576": [
+"Saýlanan swap bölümini işjeňsizleşdir",
+"Saylanğan swap bölimini faolsızlaştırış"
+],
+"577": [
+"Saýlanan şifrlenen bölümiň gulpuny aç",
+"Saylanğan şifrlänğän bölim qulfını açış"
+],
+"578": [
+"Saýlanan şifrlenen bölümi gulpla",
+"Saylanğan şifrlänğän bölimni qulflaş"
+],
+"579": [
+"Bölünmedik ýerde bölüm döret",
+"Ajratılmağan jayda bölim yaratış"
+],
+"580": [
+"Goşmaça bölüm opsiýalary",
+"Qoşımça bölim variantları"
+],
+"581": [
+"Saýlanan bölümi poz",
+"Saylanğan bölimni öçüriş"
+],
+"582": [
+"Mazmuny",
+"Mazmunı"
+],
+"583": [
+"UUID",
+"UUID"
+],
+"584": [
+"Bölüm görnüşi",
+"Bölim turi"
+],
+"585": [
+"Diski _formatla…",
+"Disknı _formatläş…"
+],
+"586": [
+"Disk şekilini _döret…",
+"Disk obrazını _yaratış…"
+],
+"587": [
+"Disk şekilini _dikelt…",
+"Disk obrazını _tiklaş…"
+],
+"588": [
+"Diskiň öndürijiligini _synag et…",
+"Disk unumdarlığını _sınaş…"
+],
+"589": [
+"_SMART maglumatlary we öz-özüni barlaglar…",
+"_SMART maʼlumatı va öz-özini tekşiruvla…"
+],
+"590": [
+"Disk _sazlamalary…",
+"Disk _sazlamaları…"
+],
+"591": [
+"Häzir _garaşma tertibine geç",
+"Hozır _kutiş rejimigä ötiş"
+],
+"592": [
+"Garaşma tertibinden _oýar",
+"Kutiş rejimidän _uyğatış"
+],
+"593": [
+"Şifrleme opsiýalary",
+"Şifrläş variantları"
+],
+"594": [
+"_Ulanyjy sessiýasynyň deslapkylary",
+"_Faydalanuvçı seansı dastlabkiläri"
+],
+"595": [
+"Enjamyň şifrleme opsiýalaryny we parol sözüni dolandyrmak üçin <i>Ulanyjy sessiýasynyň deslapkylaryny</i> öçüriň. Opsiýalar <b>/etc/crypttab</b> faýlyndaky ýazga degişlidir",
+"Qurılma şifrläş variantları va parol ibarasını başqarış üçün <i>Faydalanuvçı seansı dastlabkilärini</i> öçüring. Variantla <b>/etc/crypttab</b> faylıdagı yazuvğa mos kelädir"
+],
+"596": [
+"_Opsiýalar",
+"_Variantla"
+],
+"597": [
+"Ulgam başlanda _gulpuny aç",
+"Dizim başlanğanda _qulfını açış"
+],
+"598": [
+"Bellenen bolsa, ulgam başlanda enjamyň gulpy açylar [!noauto]",
+"Belgilängän bolsa, dizim başlanğanda qurılma qulfı açıladır [!noauto]"
+],
+"599": [
+"Gulpy açmak üçin goşmaça _ygtyýarlyk talap et",
+"Qulf açış üçün qoşımça _ruxsat talab qılış"
+],
+"600": [
+"Bellenen bolsa, enjamyň gulpuny açmak üçin goşmaça ygtyýarlyk talap edilýär [x-udisks-auth]",
+"Belgilängän bolsa, qurılma qulfını açış üçün qoşımça ruxsat talab qılınadır [x-udisks-auth]"
+],
+"601": [
+"Enjamyň gulpy açylanda ulanyljak opsiýalar",
+"Qurılma qulfı açılğanda işlätiladigän variantla"
+],
+"602": [
+"Gulpy açylan enjam üçin ulanyljak at — enjam <b>/dev/mapper</b>/ prefiksli at hökmünde sazlanýar",
+"Qulfı açılğan qurılma üçün işlätiladigän at — qurılma <b>/dev/mapper</b>/ prefiksli at sifatıda sazlanadır"
+],
+"603": [
+"_Parol sözi",
+"_Parol ibarası"
+],
+"604": [
+"Enjamyň parol sözi ýa-da enjam sazlananda ulanyjydan soramak üçin boş",
+"Qurılma parol ibarası yaki qurılma sazlanğanda faydalanuvçıdan soraş üçün boş"
+],
+"605": [
+"Parol sözüni _görkez",
+"Parol ibarasını _görsätiş"
+],
+"606": [
+"Parol söz faýly",
+"Parol ibarası faylı"
+],
+"607": [
+"_Bolýar",
+"_Yaxşı"
+],
+"608": [
+"Faýl ulgamynyň belligini üýtget",
+"Fayl dizimi yorlığını özgärtiş"
+],
+"609": [
+"Islendik üýtgeşmeden öň bu faýl ulgamy awtomatik aýrylar.",
+"Har qanday özgärişdän aldın bu fayl dizimi avtomatik uzıladır."
+],
+"610": [
+"_Bellik",
+"_Yorlıq"
+],
+"611": [
+"Birikdiriş opsiýalary",
+"Ulaş variantları"
+],
+"612": [
+"Enjamyň birikdiriş nokadyny we birikdiriş opsiýalaryny dolandyrmak üçin <i>Ulanyjy sessiýasynyň deslapkylaryny</i> öçüriň. Opsiýalar <b>/etc/fstab</b> faýlyndaky ýazga degişlidir",
+"Qurılma ulaş nuqtası va ulaş variantlarını başqarış üçün <i>Faydalanuvçı seansı dastlabkilärini</i> öçüring. Variantla <b>/etc/fstab</b> faylıdagı yazuvğa mos kelädir"
+],
+"613": [
+"Şeýle _tanat",
+"Şundaq _tanıtış"
+],
+"614": [
+"<b>Ýörite enjam faýly</b> — ýazgynyň gerimini dolandyrmak üçin <b>/dev/disk</b> iýerarhiýasyndaky simwoliki salgylanmalary ulanyň",
+"<b>Maxsus qurılma faylı</b> — yazuv qamrovını başqarış üçün <b>/dev/disk</b> iyerarxiyasıdagı simvolik havolalanı işläting"
+],
+"615": [
+"Ýörite enjam faýly — ýazgynyň gerimini dolandyrmak üçin /dev/disk iýerarhiýasyndaky simwoliki salgylanmalary ulanyň",
+"Maxsus qurılma faylı — yazuv qamrovını başqarış üçün /dev/disk iyerarxiyasıdagı simvolik havolalanı işläting"
+],
+"616": [
+"Birikdiriş _nokady",
+"Ulaş _nuqtası"
+],
+"617": [
+"Faýl ulgamynyň _görnüşi",
+"Fayl dizimi _turi"
+],
+"618": [
+"Enjamy birikdirmeli bukja",
+"Qurılmanı ulaydığan papka"
+],
+"619": [
+"Ulanyljak faýl ulgamynyň görnüşi",
+"Işlätiladigän fayl dizimi turi"
+],
+"620": [
+"Görkezilýän _ady",
+"Görsätiladigän _atı"
+],
+"621": [
+"Bellenen bolsa, ulanyjy interfeýsinde enjam üçin ulanyljak at [x-gvfs-name=]",
+"Belgilängän bolsa, faydalanuvçı interfeysidä qurılma üçün işlätiladigän at [x-gvfs-name=]"
+],
+"622": [
+"Nyşanyň _ady",
+"Belgi _atı"
+],
+"623": [
+"Bellenen bolsa, ulanyjy interfeýsinde enjam üçin ulanyljak nyşanyň ady [x-gvfs-icon=]",
+"Belgilängän bolsa, faydalanuvçı interfeysidä qurılma üçün işlätiladigän belgi atı [x-gvfs-icon=]"
+],
+"624": [
+"Ulanyjy interfeýsinde _görkez",
+"Faydalanuvçı interfeysidä _görsätiş"
+],
+"625": [
+"Bellenen bolsa, enjam bukjasyna garamazdan ulanyjy interfeýsinde hemişe görkezilýär [x-gvfs-show]",
+"Belgilängän bolsa, qurılma papkasıgä qaramay faydalanuvçı interfeysidä har dayım görsätilädir [x-gvfs-show]"
+],
+"626": [
+"Birikdirmek üçin goşmaça _ygtyýarlyk talap et",
+"Ulaş üçün qoşımça _ruxsat talab qılış"
+],
+"627": [
+"Bellenen bolsa, enjamy birikdirmek üçin goşmaça ygtyýarlyk talap edilýär [x-udisks-auth]",
+"Belgilängän bolsa, qurılmanı ulaş üçün qoşımça ruxsat talab qılınadır [x-udisks-auth]"
+],
+"628": [
+"Ulgam _başlanda birikdir",
+"Dizim _başlanğanda ulaş"
+],
+"629": [
+"Bellenen bolsa, ulgam başlanda enjam birikdiriler [!noauto]",
+"Belgilängän bolsa, dizim başlanğanda qurılma ulanadır [!noauto]"
+],
+"630": [
+"_Simwoliki nyşanyň ady",
+"_Simvolik belgi atı"
+],
+"631": [
+"Bellenen bolsa, ulanyjy interfeýsinde enjam üçin ulanyljak simwoliki nyşanyň ady [x-gvfs-symbolic-icon=]",
+"Belgilängän bolsa, faydalanuvçı interfeysidä qurılma üçün işlätiladigän simvolik belgi atı [x-gvfs-symbolic-icon=]"
+],
+"632": [
+"Birikdiriş _opsiýalary",
+"Ulaş _variantları"
+],
+"633": [
+"<b>/etc/fstab</b> faýlynda saklanýan birikdiriş opsiýalary",
+"<b>/etc/fstab</b> faylıda saqlanğan ulaş variantları"
+],
+"634": [
+"Bölümi üýtget",
+"Bölimni tahrirläş"
+],
+"635": [
+"_Görnüşi",
+"_Turi"
+],
+"636": [
+"Bölümiň ady (36 unikod nyşanyna çenli). Bu enjama <b>/dev/disk/by-partlabel</b> bukjasyndaky simwoliki salgylanma arkaly salgylanmak isleseňiz peýdalydyr",
+"Bölim atı (36 unikod belgisigä gäçä). Bu qurılmağa <b>/dev/disk/by-partlabel</b> papkasıdagı simvolik havola arqalı murojaat qılmaqçı bolsangız foydalı"
+],
+"637": [
+"Baýdaklar",
+"Bayraqla"
+],
+"638": [
+"_Ulgam bölümi",
+"_Dizim bölimi"
+],
+"639": [
+"Bölümiň we onuň mazmunynyň OU/platformanyň işlemegi üçin zerurdygyny görkezmek üçin ulanylýar. Mazmuny pozmazlyga ýa-da üstünden ýazmazlyga aýratyn üns bermeli",
+"Bölim va uning mazmunı OD/platforma işläşi üçün zarurlığını körsätiş üçün işlätilädir. Mazmunnı öçürmäslik yaki üstidän yazmaslıqqa alohida ehtiyat bolış gäräk"
+],
+"640": [
+"Mikroprogrammadan _gizle",
+"Mikrodasturdan _yaşırış"
+],
+"641": [
+"EFI mikroprogrammasynyň bölümiň mazmunyny hasaba almaly däldigini we ondan okamaga synanyşmaly däldigini görkezýär",
+"EFI mikrodasturı bölim mazmunını hisabgä almaslığı va undan oqışqa urınmaslığı kerakligini körsätädir"
+],
+"642": [
+"Birnäçe diski poz",
+"Bir neçä disknı öçüriş"
+],
+"643": [
+"_Poz…",
+"_Öçüriş…"
+],
+"644": [
+"Pozmagyň _görnüşi",
+"Öçüriş _turi"
+],
+"645": [
+"Diski formatla",
+"Disknı formatläş"
+],
+"646": [
+"_Bölümlere bölmek",
+"_Bölimlärgä ayırış"
+],
+"647": [
+"_Formatla…",
+"_Formatläş…"
+],
+"648": [
+"Täze disk şekili",
+"Yangı disk obrazı"
+],
+"649": [
+"Şekiliň _ölçegi",
+"Obraz _ölçämi"
+],
+"650": [
+"Dörediljek şekiliň ölçegi",
+"Yaratiladigän obraz ölçämi"
+],
+"651": [
+"Täze _şekili dak…",
+"Yangı _obraznı taqış…"
+],
+"652": [
+"Tomuň ölçegini üýtget",
+"Tom ölçämini özgärtiş"
+],
+"653": [
+"Faýl ulgamynyň ölçegini üýtgetmek maglumatlaryň ýitmegine getirip biler. Öňünden maglumatlaryňyzyň ätiýaçlyk nusgasyny almagy maslahat berýäris. Köp maglumat geçirilmeli bolsa, ölçegi üýtgetmek has uzak dowam eder. Iň kiçi ölçeg häzirki mazmuna görä hasaplanýar. Faýl ulgamynyň çalt we ygtybarly işlemegi üçin goşmaça boş ýer goýuň.",
+"Fayl dizimi ölçämini özgärtiş maʼlumat yoqoluvıgä olıp kelişi mumkin. Aldındän maʼlumatıngıznıng zaxıra nusxasını alışnı tavsiya qılamız. Köp maʼlumat köçirilişi gäräk bolsa, ölçäm özgärtiş uzaqraq davam ätädir. Minimal ölçäm joriy mazmunğa körä hisablanadır. Fayl dizimi tez va işonçlı işläşi üçün qoşımça boş jay qoldıring."
+],
+"654": [
+"_Tapawut",
+"_Farq"
+],
+"655": [
+"Öňki bölüm ölçeginden tapawut",
+"Aldıngı bölim ölçämidän farq"
+],
+"656": [
+"Disk şekilini dikelt",
+"Disk obrazını tiklaş"
+],
+"657": [
+"Dikeldiljek _şekil",
+"Tiklänädigän _obraz"
+],
+"658": [
+"Dikeltmek üçin disk şekilini saýlaň",
+"Tiklaş üçün disk obrazını saylang"
+],
+"659": [
+"Barmaly ýer",
+"Manzil"
+],
+"660": [
+"_Barmaly ýer",
+"_Manzil"
+],
+"661": [
+"Dikeldiljek şekil",
+"Tiklänädigän obraz"
+],
+"662": [
+"Şekiliň ölçegi",
+"Obraz ölçämi"
+],
+"663": [
+"Dikeltmegi _başlat…",
+"Tiklaşnı _başlaş…"
+],
+"664": [
+"Umumy",
+"Umumiy"
+],
+"665": [
+"Kömek",
+"Yardam"
+],
+"666": [
+"Programma menýusyny aç",
+"Ilava menyusını açış"
+],
+"667": [
+"Klawiatura gysga ýollary",
+"Tez tugmala"
+],
+"668": [
+"Çyk",
+"Çıqış"
+],
+"669": [
+"Diskler",
+"Diskla"
+],
+"670": [
+"Täze boş disk şekilini döret",
+"Yangı boş disk obrazını yaratış"
+],
+"671": [
+"Bar bolan disk şekilini dak",
+"Bar disk obrazını taqış"
+],
+"672": [
+"Häzirki diskiň saýlawyny aýyr",
+"Joriy disk saylawını alış"
+],
+"673": [
+"Disk",
+"Disk"
+],
+"674": [
+"Disk menýusyny aç",
+"Disk menyusını açış"
+],
+"675": [
+"Diski formatla",
+"Disknı formatläş"
+],
+"676": [
+"Şekili diske dikelt",
+"Obraznı diskgä tiklaş"
+],
+"677": [
+"SMART maglumatlary",
+"SMART maʼlumatı"
+],
+"678": [
+"Disk sazlamalary",
+"Disk sazlamaları"
+],
+"679": [
+"Bölüm",
+"Bölim"
+],
+"680": [
+"Tom menýusyny aç",
+"Tom menyusını açış"
+],
+"681": [
+"Saýlanan tomy formatla",
+"Saylanğan tomnı formatläş"
+],
+"682": [
+"SMART maglumatlary we öz-özüni barlaglar",
+"SMART maʼlumatı va öz-özini tekşiruvla"
+],
+"683": [
+"Öz-özüni barlagy _başlat",
+"Öz-özini tekşirişni _başlaş"
+],
+"684": [
+"SMART öz-özüni barlagyny başlatmak üçin basyň",
+"SMART öz-özini tekşirişni başlaş üçün basıng"
+],
+"685": [
+"Öz-özüni barlagy _togtat",
+"Öz-özini tekşirişni _toxtatış"
+],
+"686": [
+"Häzir dowam edýän SMART öz-özüni barlagyny togtatmak üçin basyň",
+"Hozır davam ätädigän SMART öz-özini tekşirişni toxtatış üçün basıng"
+],
+"687": [
+"Ýap",
+"Yapış"
+],
+"688": [
+"Täzele",
+"Yangılaş"
+],
+"689": [
+"SMART maglumatlaryny gaty diskden mejbury täzeden okamak üçin basyň",
+"SMART maʼlumatını qattıq diskdän mäjburiy qayta oqış üçün basıng"
+],
+"690": [
+"Ýakylan wagty",
+"Yaqıq vaqtı"
+],
+"691": [
+"Täzelendi",
+"Yangılandı"
+],
+"692": [
+"Öz-özüni barlagyň netijesi",
+"Öz-özini tekşiriş natijası"
+],
+"693": [
+"Öz-özüne baha bermek",
+"Öz-özini baholaş"
+],
+"694": [
+"Umumy baha",
+"Umumiy baho"
+],
+"695": [
+"Gaty disk üçin SMART-yň işjeňligini çalyşmak üçin basyň",
+"Qattıq disk üçün SMART nı yaqış yaki öçüriş üçün basıng"
+],
+"696": [
+"SMART _atributlary",
+"SMART _atributları"
+],
+"697": [
+"_Gysga",
+"_Qısqa"
+],
+"698": [
+"_Giňeldilen",
+"_Kengäytilgän"
+],
+"699": [
+"_Daşamak",
+"_Taşuv"
+],
+"700": [
+"Eýeçilik almagy tassykla",
+"Egälik alışnı tasdiqlaş"
+],
+"701": [
+"Faýl ulgamynyň eýeçiligini siziň ulanyjyňyza we toparyňyza üýtgedýär. Rekursiw tertip ähli içki bukjalaryň we faýllaryň eýeçiligini hem üýtgedýär, faýl ulgamynda eýeçiligi dürli ulanyjylara degişli bolmaly bukja gurluşy bar bolsa (meselem, ulgamyň ätiýaçlyk nusgasy ýa-da birnäçe ulanyjynyň girýän faýl ulgamy), bu weýran ediji netijelere getirip biler.",
+"Fayl dizimi egäligini faydalanuvçıngız va guruhıngızgä özgärtädir. Rekursiv rejim bütün içki papka va fayllanıng egäligini häm özgärtädir, fayl dizimidä egäligi har xil faydalanuvçılarğa tegişli bolışı gäräk bolğan papka tuzilişi bar bolsa (masalan, dizim zaxıra nusxası yaki bir neçä faydalanuvçı kirädigän fayl dizimi), bu buzğunçı natijalarğa olıp kelişi mumkin."
+],
+"702": [
+"_Rekursiw tertibi işlet",
+"_Rekursiv rejimni yaqış"
+],
+"703": [
+"Gulpy açmak üçin parol sözüni giriziň",
+"Qulf açış üçün parol ibarasını giriting"
+],
+"704": [
+"Bu tomda tötänleýin maglumatlar bolany üçin ol VeraCrypt tomy bolup biler.",
+"Bu tomda tasodifiy maʼlumat bolğanı üçün u VeraCrypt tomı bolışı mumkin."
+],
+"705": [
+"Görkezilen bolsa",
+"Körsätilgän bolsa"
+],
+"706": [
+"Tomuň görnüşi",
+"Tom turi"
+],
+"707": [
+"_Gizlin",
+"_Yaşırın"
+],
+"708": [
+"Bu tomuň gulpuny açmagyň deregine, onuň içinde gizlenen ikinji tomuň gulpuny açmaga synanyş.",
+"Bu tom qulfını açış ornıgä, uning içidä yaşırılğan ikkinçi tom qulfını açışqa urınış."
+],
+"709": [
+"Windows _ulgamy",
+"Windows _dizimi"
+],
+"710": [
+"Şifrlenen Windows ulgam bölüminiň ýa-da diskiniň gulpuny aç.",
+"Şifrlänğän Windows dizim bölimi yaki diski qulfını açış."
+],
+"711": [
+"_PIM",
+"_PIM"
+],
+"712": [
+"Bellenen bolsa, bu tom üçin ulanyljak VeraCrypt PIM (Şahsy gaýtalanma köpeldijisi) san bahasy.",
+"Belgilängän bolsa, bu tom üçün işlätiladigän VeraCrypt PIM (Şaxsiy iteratsiya köpaytuvçısı) son qiymatı."
+],
+"713": [
+"_Açar faýllary",
+"_Kalit faylları"
+],
+"714": [
+"Bu tomuň gulpuny açmak üçin açar faýlyny saýlaň",
+"Bu tom qulfını açış üçün kalit faylını saylang"
+],
+"715": [
+"_Gulpy aç",
+"_Qulfnı açış"
+],
+"716": [
+"Bölümi _formatla…",
+"Bölimni _formatläş…"
+],
+"717": [
+"Bölümi _üýtget…",
+"Bölimni _tahrirläş…"
+],
+"718": [
+"Faýl _ulgamyny üýtget…",
+"Fayl _dizimini tahrirläş…"
+],
+"719": [
+"Parol _sözüni üýtget…",
+"Parol _ibarasını özgärtiş…"
+],
+"720": [
+"_Ölçegini üýtget…",
+"_Ölçämini özgärtiş…"
+],
+"721": [
+"Faýl ulgamyny _barla…",
+"Fayl dizimini _tekşiriş…"
+],
+"722": [
+"Faýl ulgamyny _bejer…",
+"Fayl dizimini _tuzatış…"
+],
+"723": [
+"_Eýeçilik al…",
+"_Egälik alış…"
+],
+"724": [
+"Birikdiriş _opsiýalaryny üýtget…",
+"Ulaş _variantlarını tahrirläş…"
+],
+"725": [
+"Şifrleme _opsiýalaryny üýtget…",
+"Şifrläş _variantlarını tahrirläş…"
+],
+"726": [
+"Bölüm şekilini _döret…",
+"Bölim obrazını _yaratış…"
+],
+"727": [
+"Bölüm şekilini _dikelt…",
+"Bölim obrazını _tiklaş…"
+],
+"728": [
+"Bölümiň öndürijiligini _synag et…",
+"Bölim unumdarlığını _sınaş…"
+],
+"729": [
+"Ähli faýllar",
+"Bütün faylla"
+],
+"730": [
+"Disk şekilleri (*.img, *.img.xz, *.iso)",
+"Disk obrazları (*.img, *.img.xz, *.iso)"
+],
+"731": [
+"Disk şekilleri (*.img, *.iso)",
+"Disk obrazları (*.img, *.iso)"
+],
+"732": [
+"%d ýyl",
+"%d yıl"
+],
+"733": [
+"%d aý",
+"%d ay"
+],
+"734": [
+"%d gün",
+"%d gün"
+],
+"735": [
+"%d sagat",
+"%d saat"
+],
+"736": [
+"%d minut",
+"%d minut"
+],
+"737": [
+"%d sekunt",
+"%d sekund"
+],
+"738": [
+"%d millisekunt",
+"%d millisekund"
+],
+"739": [
+"%s, %s we %s",
+"%s, %s va %s"
+],
+"740": [
+"%s we %s",
+"%s va %s"
+],
+"741": [
+"%s we %s",
+"%s va %s"
+],
+"742": [
+"%s we %s",
+"%s va %s"
+],
+"743": [
+"%s we %s",
+"%s va %s"
+],
+"744": [
+"Bir minutdan az",
+"Bir minutdan az"
+],
+"745": [
+"%s",
+"%s"
+],
+"746": [
+"%s",
+"%s"
+],
+"747": [
+"Täsir edilýän enjamlar",
+"Taʼsir qılınğan qurılmala"
+],
+"748": [
+"Faýl ulgamyny aýyrmakda ýalňyşlyk",
+"Fayl dizimini uzışda xata"
+],
+"749": [
+"Enjamy gulplamakda ýalňyşlyk",
+"Qurılmanı qulflaşda xata"
+],
+"750": [
+"Loop enjamy üçin awtomatik arassalamagy öçürmekde ýalňyşlyk",
+"Loop qurılması üçün avtomatik tazalaşnı öçürişdä xata"
+],
+"751": [
+"Gaty diskde meseleler tapyldy",
+"Qattıq diskdä muammola tapıldı"
+],
+"752": [
+"Gaty disk ýakyn wagtda şowsuz bolmagy ähtimal.",
+"Qattıq disk yaqında buzılışı ehtimol."
+],
+"753": [
+"Barla",
+"Tekşiriş"
+]
+}

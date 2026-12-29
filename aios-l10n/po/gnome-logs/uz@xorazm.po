@@ -1,0 +1,635 @@
+# Khorezmian (Oghuz, AIOS draft standard) translation for gnome-logs, made for AIOS.
+# This file is distributed under the same license as the gnome-logs package.
+# Draft: machine-assisted by Claude, needs review by native speakers; follows the AIOS Khorezmian standard approved by Hidaayah for v1.
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-logs master\n"
+"Report-Msgid-Bugs-To: https://bugzilla.gnome.org/browse.cgi?product=gnome-logs\n"
+"POT-Creation-Date: 2025-03-16 08:22+0000\n"
+"PO-Revision-Date: 2026-12-29 07:23+0000\n"
+"Last-Translator: AIOS translation team\n"
+"Language-Team: AIOS Xorazm tili\n"
+"Language: uz@xorazm\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: AIOS build_po.py\n"
+
+#: data/gl-categorylist.ui:12
+msgid "Important"
+msgstr "Muhim"
+
+#: data/gl-categorylist.ui:23
+msgid "Alerts"
+msgstr "Ogohlantırışla"
+
+#: data/gl-categorylist.ui:34
+msgid "Starred"
+msgstr "Yulduzçalı"
+
+#: data/gl-categorylist.ui:44
+msgid "All"
+msgstr "Hämmäsi"
+
+#: data/gl-categorylist.ui:54 src/gl-eventviewrow.c:211
+msgid "Applications"
+msgstr "Ilavala"
+
+#: data/gl-categorylist.ui:64 src/gl-eventviewrow.c:220
+msgid "System"
+msgstr "Tizim"
+
+#: data/gl-categorylist.ui:74 src/gl-eventviewrow.c:224
+msgid "Security"
+msgstr "Xavfsizlik"
+
+#: data/gl-categorylist.ui:84 src/gl-eventviewrow.c:216
+msgid "Hardware"
+msgstr "Qurılmala"
+
+#: data/gl-categorylist.ui:95
+msgid "Updates"
+msgstr "Yangılanışla"
+
+#: data/gl-categorylist.ui:106
+msgid "Usage"
+msgstr "Işlätiliş"
+
+#: data/gl-eventtoolbar.ui:6
+msgid "_New Window"
+msgstr "_Yangı ayna"
+
+#: data/gl-eventtoolbar.ui:12
+msgid "_Keyboard Shortcuts"
+msgstr "_Tez tugmala"
+
+#: data/gl-eventtoolbar.ui:16
+msgid "_Help"
+msgstr "_Yardam"
+
+#: data/gl-eventtoolbar.ui:20
+msgid "_About Logs"
+msgstr "Jurnalla _haqıda"
+
+#: data/gl-eventtoolbar.ui:35
+msgid "Main Menu"
+msgstr "Asosiy menyu"
+
+#: data/gl-eventtoolbar.ui:41
+msgid "Export logs to a file"
+msgstr "Jurnallanı faylgä eksport qılış"
+
+#: data/gl-eventtoolbar.ui:49
+msgid "Choose the boot from which to view logs"
+msgstr "Jurnalların köriş üçün yüklänişni saylang"
+
+#: data/gl-eventtoolbar.ui:59
+msgid "Search all the logs of the current category"
+msgstr "Joriy turkumnıng bütün jurnallarıda qıdırış"
+
+#: data/gl-eventviewdetail.ui:23
+msgid "Sender"
+msgstr "Yuboruvçı"
+
+#: data/gl-eventviewdetail.ui:52
+msgid "Time"
+msgstr "Vaqt"
+
+#: data/gl-eventviewdetail.ui:81 data/gl-searchpopover.ui:867
+msgid "Message"
+msgstr "Xabar"
+
+#: data/gl-eventviewdetail.ui:112 data/gl-searchpopover.ui:887
+msgid "Audit Session"
+msgstr "Audit sessiyası"
+
+#: data/gl-eventviewdetail.ui:141 data/gl-searchpopover.ui:882
+msgid "Kernel Device"
+msgstr "Yadro qurılması"
+
+#: data/gl-eventviewdetail.ui:169
+msgid "Priority"
+msgstr "Ustuvorlıq"
+
+#: data/gl-eventviewdetail.ui:198
+msgid "Subject"
+msgstr "Mavzusı"
+
+#: data/gl-eventviewdetail.ui:230
+msgid "Defined By"
+msgstr "Belgiläguvçı"
+
+#: data/gl-eventviewdetail.ui:260
+msgid "Support"
+msgstr "Qollav"
+
+#: data/gl-eventviewdetail.ui:292
+msgid "Documentation"
+msgstr "Hujjatla"
+
+#: data/gl-eventviewlist.ui:29
+msgid "Search logs"
+msgstr "Jurnallarda qıdırış"
+
+#: data/gl-eventviewlist.ui:35
+msgid "Select journal field and timestamp range filtering options"
+msgstr "Jurnal maydanını va vaqt oralığı süzgiç variantların saylang"
+
+#: data/gl-searchpopover.ui:27
+msgid "Select a Journal Field to filter the Logs according to it"
+msgstr "Jurnallanı süziş üçün jurnal maydanını saylang"
+
+#: data/gl-searchpopover.ui:34 data/gl-searchpopover.ui:843
+msgid "All Available Fields"
+msgstr "Bütün mavjud maydanla"
+
+#: data/gl-searchpopover.ui:66 data/gl-searchpopover.ui:220
+msgid "Parameters"
+msgstr "Parametrla"
+
+#. Translators: What [journal fields to search in]
+#: data/gl-searchpopover.ui:101
+msgid "What"
+msgstr "Nemä"
+
+#: data/gl-searchpopover.ui:117
+msgid "Select Journal Field…"
+msgstr "Jurnal maydanını saylaş…"
+
+#. When [log entries to be shown for a given timestamp range]
+#: data/gl-searchpopover.ui:140
+msgid "When"
+msgstr "Qaçan"
+
+#: data/gl-searchpopover.ui:156
+msgid "Show Logs from…"
+msgstr "Jurnallanı körsätiş…"
+
+#: data/gl-searchpopover.ui:181
+msgid "Select Timestamp Range of the Log Entries to be shown"
+msgstr "Körsätiladigän jurnal yazuvlarınıng vaqt oralığını saylang"
+
+#: data/gl-searchpopover.ui:188 data/gl-searchpopover.ui:906
+#: src/gl-searchpopover.c:1306
+msgid "Current Boot"
+msgstr "Joriy yükläniş"
+
+#: data/gl-searchpopover.ui:255
+msgid "Search Type"
+msgstr "Qıdırış turi"
+
+#: data/gl-searchpopover.ui:266
+msgid "Substring"
+msgstr "Qism satr"
+
+#: data/gl-searchpopover.ui:268
+msgid "Match in any part of the string"
+msgstr "Satrnıng istälgän jayıda mos keladir"
+
+#: data/gl-searchpopover.ui:275
+msgid "Exact"
+msgstr "Aniq"
+
+#: data/gl-searchpopover.ui:277
+msgid "Match complete string only"
+msgstr "Tek toliq satr mos keladir"
+
+#: data/gl-searchpopover.ui:319
+msgid "Back"
+msgstr "Arqağa"
+
+#: data/gl-searchpopover.ui:337
+msgid "Show Logs Starting From…"
+msgstr "Jurnallanı şu vaqtdan körsätiş…"
+
+#: data/gl-searchpopover.ui:358
+msgid "Select a start date"
+msgstr "Başlanğıç sananı saylang"
+
+#: data/gl-searchpopover.ui:365 src/gl-searchpopover.c:503
+msgid "Select Start Date…"
+msgstr "Başlanğıç sananı saylaş…"
+
+#: data/gl-searchpopover.ui:384 data/gl-searchpopover.ui:626
+msgid "22 January 2016 or 1/22/2016"
+msgstr "22 yanvar 2016 yaki 22.01.2016"
+
+#: data/gl-searchpopover.ui:423
+msgid "Select start time"
+msgstr "Başlanğıç vaqtnı saylang"
+
+#: data/gl-searchpopover.ui:430 src/gl-searchpopover.c:504
+msgid "Select Start Time…"
+msgstr "Başlanğıç vaqtnı saylaş…"
+
+#: data/gl-searchpopover.ui:454 data/gl-searchpopover.ui:699
+msgid "Hr"
+msgstr "Saat"
+
+#: data/gl-searchpopover.ui:480 data/gl-searchpopover.ui:729
+msgid "Min"
+msgstr "Daq"
+
+#: data/gl-searchpopover.ui:510 data/gl-searchpopover.ui:759
+msgid "Sec"
+msgstr "Son"
+
+#: data/gl-searchpopover.ui:540 data/gl-searchpopover.ui:789
+msgid "AM/PM"
+msgstr "T.A./T.S."
+
+#: data/gl-searchpopover.ui:579
+msgid "Until…"
+msgstr "Gäçä…"
+
+#: data/gl-searchpopover.ui:600
+msgid "Select an end date"
+msgstr "Tugaş sanasını saylang"
+
+#: data/gl-searchpopover.ui:607 src/gl-searchpopover.c:521
+msgid "Select End Date…"
+msgstr "Tugaş sanasını saylaş…"
+
+#: data/gl-searchpopover.ui:668
+msgid "Select end time"
+msgstr "Tugaş vaqtını saylang"
+
+#: data/gl-searchpopover.ui:675 src/gl-searchpopover.c:522
+msgid "Select End Time…"
+msgstr "Tugaş vaqtını saylaş…"
+
+#: data/gl-searchpopover.ui:852
+msgid "PID"
+msgstr "PID"
+
+#: data/gl-searchpopover.ui:857
+msgid "UID"
+msgstr "UID"
+
+#: data/gl-searchpopover.ui:862
+msgid "GID"
+msgstr "GID"
+
+#: data/gl-searchpopover.ui:872
+msgid "Process Name"
+msgstr "Jarayan atı"
+
+#: data/gl-searchpopover.ui:877
+msgid "Systemd Unit"
+msgstr "Systemd birligi"
+
+#: data/gl-searchpopover.ui:892
+msgid "Executable Path"
+msgstr "Bajarıluvçı fayl yolı"
+
+#: data/gl-searchpopover.ui:911
+msgid "Previous Boot"
+msgstr "Aldıngı yükläniş"
+
+#: data/gl-searchpopover.ui:920
+msgid "Today"
+msgstr "Bugün"
+
+#: data/gl-searchpopover.ui:925
+msgid "Yesterday"
+msgstr "Kecä"
+
+#: data/gl-searchpopover.ui:930
+msgid "Last 3 days"
+msgstr "Songgı 3 gün"
+
+#: data/gl-searchpopover.ui:939
+msgid "Entire Journal"
+msgstr "Butun jurnal"
+
+#: data/gl-searchpopover.ui:948
+msgid "Set Custom Range…"
+msgstr "Xos oraliq belgiläş…"
+
+#: data/gl-window.ui:30
+msgid "Help"
+msgstr "Yardam"
+
+#: data/gl-window.ui:37
+msgid "Ignore"
+msgstr "Etibarsız qoldırış"
+
+#: data/help-overlay.ui:8
+msgctxt "shortcut window"
+msgid "General"
+msgstr "Umumiy"
+
+#: data/help-overlay.ui:12
+msgctxt "shortcut window"
+msgid "Open a new window"
+msgstr "Yangı ayna açış"
+
+#: data/help-overlay.ui:18
+msgctxt "shortcut window"
+msgid "Close a window"
+msgstr "Aynanı yapış"
+
+#: data/help-overlay.ui:24
+msgctxt "shortcut window"
+msgid "Show help"
+msgstr "Yardamnı görsätiş"
+
+#: data/help-overlay.ui:30
+msgctxt "shortcut window"
+msgid "Keyboard shortcuts"
+msgstr "Tez tugmala"
+
+#: data/help-overlay.ui:37
+msgctxt "shortcut window"
+msgid "Application"
+msgstr "Ilava"
+
+#: data/help-overlay.ui:41
+msgctxt "shortcut window"
+msgid "Find"
+msgstr "Tapış"
+
+#: data/help-overlay.ui:47
+msgctxt "shortcut window"
+msgid "Export logs to a file"
+msgstr "Jurnallanı faylgä eksport qılış"
+
+#: data/org.gnome.Logs.appdata.xml.in:7 data/org.gnome.Logs.desktop.in:3
+#: src/gl-application.c:132 src/gl-eventtoolbar.c:143
+msgid "Logs"
+msgstr "Jurnalla"
+
+#: data/org.gnome.Logs.appdata.xml.in:8 data/org.gnome.Logs.desktop.in:5
+msgid "View detailed event logs for the system"
+msgstr "Tizimnıng batafsil hodisa jurnallarını köriş"
+
+#: data/org.gnome.Logs.appdata.xml.in:10
+msgid ""
+"Logs shows events from the systemd journal, and sorts them into categories, "
+"such as hardware and applications."
+msgstr ""
+"Jurnalla systemd jurnalıdagı hodisalanı körsätädir va ulanı qurılmala, "
+"ilavala kibi turkumlarğa ajratadır."
+
+#: data/org.gnome.Logs.appdata.xml.in:12
+msgid ""
+"Using Logs you can search your logs by typing a search term, and view "
+"detailed information about each event by clicking on it."
+msgstr ""
+"Jurnalla bilän qıdırış sözini yazıp jurnallarda qıdıra va har bir hodisanı "
+"basıp, uning batafsil maʼlumatını körä alasız."
+
+#: data/org.gnome.Logs.appdata.xml.in:54 src/gl-application.c:134
+msgid "The GNOME Project"
+msgstr "GNOME loyihası"
+
+#: data/org.gnome.Logs.desktop.in:4
+msgid "Log Viewer"
+msgstr "Jurnal körüvçi"
+
+#. Translators: Search terms to find this application. Do NOT translate or
+#. localize the semicolons! The list MUST also end with a semicolon!
+#: data/org.gnome.Logs.desktop.in:7
+msgid "log;journal;debug;error;"
+msgstr "jurnal;journal;sozlaş;xata;"
+
+#: data/org.gnome.Logs.gschema.xml:5
+msgid "Ignore warning"
+msgstr "Ogohlantırışnı etibarsız qoldırış"
+
+#: data/org.gnome.Logs.gschema.xml:6
+msgid ""
+"Whether to ignore the warning that says you don’t have sufficient permission"
+" to view logs. If ignored, the warning won’t show up again."
+msgstr ""
+"Jurnallanı köriş üçün ruxsatıngız yetärli emasligi haqıdagı ogohlantırışnı "
+"etibarsız qoldırışmı. Qoldırılsa, ogohlantırış endi körinmäydir."
+
+#: data/org.gnome.Logs.gschema.xml:10
+msgid "How to sort list rows in the event view list"
+msgstr "Hodisa ruyxatıda satrlanı qanday tartiblaş"
+
+#: data/org.gnome.Logs.gschema.xml:11
+msgid "Sort list rows in ascending or descending order for the selected type"
+msgstr "Saylanğan tur üçün satrlanı ösüvçi yaki kamayuvçı tartibdä tartiblaş"
+
+#: src/gl-application.c:82 src/gl-window.c:285
+msgid "Failed To Open Help"
+msgstr "Yardamnı açıp bolmadı"
+
+#: src/gl-application.c:85 src/gl-window.c:288
+#, c-format
+msgid "Failed to open the given help URI: %s"
+msgstr "Berilgän yardam URI sini açıp bolmadı: %s"
+
+#: src/gl-application.c:88 src/gl-window.c:175 src/gl-window.c:291
+msgid "_Close"
+msgstr "_Yapış"
+
+#: src/gl-application.c:137
+msgid "translator-credits"
+msgstr "AIOS tarjima jamaası"
+
+#: src/gl-application.c:270
+msgid "Print version information and exit"
+msgstr "Versiya maʼlumatını görsätip çıqış"
+
+#. Translators: Boot refers to a single run (or bootup) of the system
+#: src/gl-eventtoolbar.c:134
+msgid "Boot"
+msgstr "Yükläniş"
+
+#. Translators: Shown when there are no (zero) results in the current
+#. * view.
+#: src/gl-eventviewlist.c:431
+msgid "No Results"
+msgstr "Natija yoq"
+
+#: src/gl-eventviewrow.c:228
+msgid "Other"
+msgstr "Başqa"
+
+#. Translators: if only custom start timestamp is set, then we update
+#. * the timestamp range button label in popover to show that
+#. * logs are shown in the window starting from this timestamp
+#. * until the ending timestamp of journal.
+#: src/gl-searchpopover.c:687
+#, c-format
+msgid "From %s"
+msgstr "%s dan"
+
+#. Translators: if only custom end timestamp is set, then we update
+#. * the timestamp range button label in popover to show that
+#. * logs are shown in the window upto this timestamp
+#. * with the starting timestamp being the current time.
+#: src/gl-searchpopover.c:700
+#, c-format
+msgid "Until %s"
+msgstr "%s gäçä"
+
+#. Translators: date format for the start date entry
+#. * and start date button label in the custom range submenu,
+#. * showing the day of month in decimal number, full month
+#. * name as string, the year as a decimal number including the century.
+#. Translators: date format for the end date entry
+#. * and end date button label in the custom range submenu,
+#. * showing the day of month in decimal number, full month
+#. * name as string, the year as a decimal number including the century.
+#: src/gl-searchpopover.c:734 src/gl-searchpopover.c:1102
+msgid "%e %B %Y"
+msgstr "%e %B %Y"
+
+#: src/gl-searchpopover.c:873
+#, c-format
+msgid "AM"
+msgstr "T.A."
+
+#: src/gl-searchpopover.c:877
+#, c-format
+msgid "PM"
+msgstr "T.S."
+
+#. Translators: timestamp format for the custom start time button
+#. * label in the custom range submenu, showing the time with seconds
+#. * in 12-hour format.
+#. Translators: timestamp format for the custom end time button
+#. * label in the custom range submenu, showing the time with seconds
+#. * in 12-hour format.
+#: src/gl-searchpopover.c:985 src/gl-searchpopover.c:1225
+msgid "%I:%M:%S %p"
+msgstr "%I:%M:%S %p"
+
+#. Translators: timestamp format for the custom start time button
+#. * label in the custom range submenu, showing the time with seconds
+#. * in 24-hour format.
+#. Translators: timestamp format for the custom end time button
+#. * label in the custom range submenu, showing the time with seconds
+#. * in 24-hour format.
+#: src/gl-searchpopover.c:992 src/gl-searchpopover.c:1232
+msgid "%T"
+msgstr "%T"
+
+#. Translators: timestamp format for events on the
+#. * current day, showing the time with seconds in
+#. * 12-hour format.
+#: src/gl-util.c:126
+msgid "%l:%M:%S %p"
+msgstr "%l:%M:%S %p"
+
+#. Translators: timestamp format for events on the
+#. * current day, showing the time without seconds in
+#. * 12-hour format.
+#: src/gl-util.c:133
+msgid "%l:%M %p"
+msgstr "%l:%M %p"
+
+#. Translators: timestamp format for events in
+#. * the current year, showing the abbreviated
+#. * month name, day of the month and the time
+#. * with seconds in 12-hour format.
+#: src/gl-util.c:144
+msgid "%b %e %l:%M:%S %p"
+msgstr "%b %e %l:%M:%S %p"
+
+#. Translators: timestamp format for events in the
+#. * current year, showing the abbreviated month name,
+#. * day of the month and the time without seconds in
+#. * 12-hour format.
+#: src/gl-util.c:152
+msgid "%b %e %l:%M %p"
+msgstr "%b %e %l:%M %p"
+
+#. Translators: timestamp format for events in
+#. * a different year, showing the abbreviated
+#. * month name, day of the month, year and the
+#. * time with seconds in 12-hour format.
+#: src/gl-util.c:163
+msgid "%b %e %Y %l:%M:%S %p"
+msgstr "%b %e %Y %l:%M:%S %p"
+
+#. Translators: timestamp format for events in
+#. * a different year, showing the abbreviated
+#. * month name day of the month, year and the
+#. * time without seconds in 12-hour format.
+#: src/gl-util.c:172
+msgid "%b %e %Y %l:%M %p"
+msgstr "%b %e %Y %l:%M %p"
+
+#. Translators: timestamp format for events on the
+#. * current day, showing the time with seconds in
+#. * 24-hour format.
+#: src/gl-util.c:189
+msgid "%H:%M:%S"
+msgstr "%H:%M:%S"
+
+#. Translators: timestamp format for events on the
+#. * current day, showing the time without seconds in
+#. * 24-hour format.
+#: src/gl-util.c:196
+msgid "%H:%M"
+msgstr "%H:%M"
+
+#. Translators: timestamp format for events in the
+#. * current year, showing the abbreviated month name,
+#. * day of the month and the time with seconds in
+#. * 24-hour format.
+#: src/gl-util.c:206
+msgid "%b %e %H:%M:%S"
+msgstr "%e %b %H:%M:%S"
+
+#. Translators: timestamp format for events in the
+#. * current year, showing the abbreviated month name,
+#. * day of the month and the time without seconds in
+#. * 24-hour format.
+#: src/gl-util.c:214
+msgid "%b %e %H:%M"
+msgstr "%e %b %H:%M"
+
+#. Translators: timestamp format for events in
+#. * a different year, showing the abbreviated
+#. * month name, day of the month, year and the
+#. * time with seconds in 24-hour format.
+#: src/gl-util.c:225
+msgid "%b %e %Y %H:%M:%S"
+msgstr "%e %b %Y %H:%M:%S"
+
+#. Translators: timestamp format for events in a
+#. * different year, showing the abbreviated month name,
+#. * day of the month, year and the time without seconds
+#. * in 24-hour format.
+#: src/gl-util.c:233
+msgid "%b %e %Y %H:%M"
+msgstr "%e %b %Y %H:%M"
+
+#. Transltors: the first string is the earliest timestamp of the boot,
+#. * and the second string is the newest timestamp. An example string might
+#. * be '08:10 - 08:30'
+#: src/gl-util.c:297
+#, c-format
+msgid "%s – %s"
+msgstr "%s – %s"
+
+#: src/gl-window.c:172
+msgid "Export Failed"
+msgstr "Eksport bajarılmadı"
+
+#: src/gl-window.c:173
+msgid "Unable to export log messages to a file"
+msgstr "Jurnal xabarlarını faylgä eksport qılıp bolmaydır"
+
+#: src/gl-window.c:194
+msgid "log messages"
+msgstr "jurnal xabarları"
+
+#: src/gl-window.c:471 src/gl-window.c:488
+msgid "Unable to read system logs"
+msgstr "Tizim jurnallarını oqıp bolmaydır"
+
+#: src/gl-window.c:478
+msgid "Unable to read user logs"
+msgstr "Faydalanuvçı jurnallarını oqıp bolmaydır"
+
+#: src/gl-window.c:496
+msgid "No logs available"
+msgstr "Jurnal yoq"

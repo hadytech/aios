@@ -1,0 +1,48 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-text-editor main\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/chergert/gnome-text-editor/issues\n"
+"POT-Creation-Date: 2025-03-28 11:09+0000\n"
+"PO-Revision-Date: 2025-04-02 15:52+0500\n"
+"Last-Translator: \n"
+"Language-Team: Uzbek (Latin) <uz@li.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: AIOS translation (AI-made, review by a native speaker before submitting)\n"
+
+#: src/editor-animation.c:1047
+#, c-format
+msgid "Failed to retrieve va_list value: %s"
+msgstr "va_list qiymatini olib boʻlmadi: %s"
+
+#: src/editor-application.c:634
+msgid "[FILES…]"
+msgstr "[FAYLLAR…]"
+
+#: src/editor-file-manager.c:99
+msgid "File path is NULL"
+msgstr "Fayl yoʻli NULL"
+
+#: src/editor-path.c:128
+msgid "Document Portal"
+msgstr "Hujjatlar portali"
+
+#: src/editor-position-label.ui:32
+msgid "Col"
+msgstr "Ust"
+
+#: src/editor-preferences-dialog.ui:148 src/editor-properties-panel.ui:106
+msgid "A_uto Indentation"
+msgstr "_Avtomatik chekinish"
+
+#: src/editor-preferences-dialog.ui:207
+msgid "_Discover Document Settings"
+msgstr "Hujjat sozlamalarini _aniqlash"
+
+#: src/editor-window.ui:402
+msgid "P_references"
+msgstr "_Sozlamalar"

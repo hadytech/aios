@@ -1,0 +1,5386 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-software gnome-48\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-software/issues\n"
+"POT-Creation-Date: 2025-04-02 14:26+0000\n"
+"PO-Revision-Date: 2026-12-29 06:55+0000\n"
+"Last-Translator: AIOS translation team\n"
+"Language-Team: AIOS Türkmen dili\n"
+"Language: tk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: AIOS translation (AI-made, review by a native speaker before submitting)\n"
+
+#: data/metainfo/org.gnome.Software.metainfo.xml.in:7 src/gs-shell.ui:35
+#: src/org.gnome.Software.desktop.in:3
+msgid "Software"
+msgstr "Programmalar"
+
+#: data/metainfo/org.gnome.Software.metainfo.xml.in:8
+msgid "Install and update apps"
+msgstr "Programmalary gurna we täzele"
+
+#: data/metainfo/org.gnome.Software.metainfo.xml.in:10
+msgid ""
+"Software allows you to find and install new apps and system extensions and "
+"remove existing installed apps."
+msgstr ""
+"Programmalar täze programmalary we ulgam giňeltmelerini tapmaga we "
+"gurnamaga, şeýle hem gurnalan programmalary aýyrmaga mümkinçilik berýär."
+
+#: data/metainfo/org.gnome.Software.metainfo.xml.in:14
+msgid ""
+"Software showcases featured and popular apps with useful descriptions and "
+"multiple screenshots per app. Apps can be found either through browsing the "
+"list of categories or by searching. It also allows you to update your system"
+" using an offline update."
+msgstr ""
+"Programmalar saýlanan we meşhur programmalary peýdaly düşündirişler we her "
+"programma üçin birnäçe ekran suraty bilen görkezýär. Programmalary "
+"kategoriýalar sanawyny gözden geçirip ýa-da gözläp tapyp bolýar. Şeýle hem "
+"ol ulgamyňyzy awtonom täzeleme bilen täzelemäge mümkinçilik berýär."
+
+#: data/metainfo/org.gnome.Software.metainfo.xml.in:25
+msgid "Overview panel"
+msgstr "Syn paneli"
+
+#: data/metainfo/org.gnome.Software.metainfo.xml.in:29
+#: data/metainfo/org.gnome.Software.metainfo.xml.in:33
+msgid "Details panel"
+msgstr "Jikme-jiklikler paneli"
+
+#: data/metainfo/org.gnome.Software.metainfo.xml.in:37
+msgid "Installed panel"
+msgstr "Gurnalanlar paneli"
+
+#: data/metainfo/org.gnome.Software.metainfo.xml.in:41
+#: data/metainfo/org.gnome.Software.metainfo.xml.in:45
+msgid "Updates panel"
+msgstr "Täzelenmeler paneli"
+
+#: data/metainfo/org.gnome.Software.metainfo.xml.in:49
+msgid "The update details"
+msgstr "Täzelenmäniň jikme-jiklikleri"
+
+#: data/metainfo/org.gnome.Software.metainfo.xml.in:2768
+#: src/gs-application.c:263
+msgid "The GNOME Project"
+msgstr "GNOME taslamasy"
+
+#: data/org.gnome.software.dkms-helper.policy.in.in:11
+msgid "Test akmods key in Shim UEFI"
+msgstr "Shim UEFI-de akmods açaryny synag et"
+
+#: data/org.gnome.software.dkms-helper.policy.in.in:12
+msgid "Authentication is required to test akmods key in Shim UEFI"
+msgstr "Shim UEFI-de akmods açaryny synag etmek üçin tassyklama gerek"
+
+#: data/org.gnome.software.dkms-helper.policy.in.in:22
+msgid "Enroll akmods key to Shim UEFI"
+msgstr "Akmods açaryny Shim UEFI-a hasaba al"
+
+#: data/org.gnome.software.dkms-helper.policy.in.in:23
+msgid "Authentication is required to enroll akmods key to Shim UEFI"
+msgstr "Akmods açaryny Shim UEFI-a hasaba almak üçin tassyklama gerek"
+
+#: data/org.gnome.software.dkms-helper.policy.in.in:33
+msgid "Test DKMS key in Shim UEFI"
+msgstr "Shim UEFI-de DKMS açaryny synag et"
+
+#: data/org.gnome.software.dkms-helper.policy.in.in:34
+msgid "Authentication is required to test DKMS key in Shim UEFI"
+msgstr "Shim UEFI-de DKMS açaryny synag etmek üçin tassyklama gerek"
+
+#: data/org.gnome.software.dkms-helper.policy.in.in:44
+msgid "Enroll DKMS key to Shim UEFI"
+msgstr "DKMS açaryny Shim UEFI-a hasaba al"
+
+#: data/org.gnome.software.dkms-helper.policy.in.in:45
+msgid "Authentication is required to enroll DKMS key to Shim UEFI"
+msgstr "DKMS açaryny Shim UEFI-a hasaba almak üçin tassyklama gerek"
+
+#: data/org.gnome.software.external-appstream.policy.in.in:11
+msgid "Install an appstream file into a system location"
+msgstr "Appstream faýlyny ulgam ýerine gurna"
+
+#: data/org.gnome.software.external-appstream.policy.in.in:12
+msgid "Installing an appstream file into a system location"
+msgstr "Appstream faýly ulgam ýerine gurnalýar"
+
+#: data/org.gnome.software.gschema.xml:5
+msgid "A list of compatible projects"
+msgstr "Gabat gelýän taslamalaryň sanawy"
+
+#: data/org.gnome.software.gschema.xml:6
+msgid ""
+"This is a list of compatible projects we should show such as GNOME, KDE and "
+"XFCE."
+msgstr ""
+"Bu GNOME, KDE we XFCE ýaly görkezmeli gabat gelýän taslamalaryň sanawy."
+
+#: data/org.gnome.software.gschema.xml:10
+msgid "Whether to manage updates and upgrades in GNOME Software"
+msgstr ""
+"Täzelenmeleri we kämilleşdirmeleri GNOME Programmalarda dolandyrmalydygy"
+
+#: data/org.gnome.software.gschema.xml:11
+msgid ""
+"If disabled, GNOME Software will hide the updates panel, not perform any "
+"automatic updates actions or prompt for upgrades."
+msgstr ""
+"Öçürilen bolsa, GNOME Programmalar täzelenmeler panelini gizlär, awtomatik "
+"täzeleme hereketlerini ýerine ýetirmez we kämilleşdirmeleri teklip etmez."
+
+#: data/org.gnome.software.gschema.xml:15
+msgid "Automatically download and install updates"
+msgstr "Täzelenmeleri awtomatik ýükle we gurna"
+
+#: data/org.gnome.software.gschema.xml:16
+msgid ""
+"If enabled, GNOME Software automatically downloads software updates in the "
+"background, also installing ones that do not require a reboot."
+msgstr ""
+"Işjeň bolsa, GNOME Programmalar programma täzelenmelerini fonda awtomatik "
+"ýükleýär we täzeden başlatmagy talap etmeýänlerini gurnaýar."
+
+#: data/org.gnome.software.gschema.xml:20
+msgid "Notify the user about software updated in the background"
+msgstr "Fonda täzelenen programmalar barada ulanyja habar ber"
+
+#: data/org.gnome.software.gschema.xml:21
+msgid ""
+"If enabled, GNOME Software notifies the user about updates that happened "
+"whilst the user was idle."
+msgstr ""
+"Işjeň bolsa, GNOME Programmalar ulanyjy işjeň däl wagty bolan täzelenmeler "
+"barada habar berýär."
+
+#: data/org.gnome.software.gschema.xml:25
+msgid "Whether to automatically refresh when on a metered connection"
+msgstr "Ölçegli birikmede awtomatik täzelemelidigi"
+
+#: data/org.gnome.software.gschema.xml:26
+msgid ""
+"If enabled, GNOME Software automatically refreshes in the background even "
+"when using a metered connection (eventually downloading some metadata, "
+"checking for updates, etc., which may incur in costs for the user)."
+msgstr ""
+"Işjeň bolsa, GNOME Programmalar ölçegli birikme ulanylanda hem fonda "
+"awtomatik täzelenýär (käbir metamaglumatlary ýükläp, täzelenmeleri barlap we"
+" ş.m., bu ulanyjy üçin çykdajy döredip biler)."
+
+#: data/org.gnome.software.gschema.xml:30
+msgid "Whether it’s the very first run of GNOME Software"
+msgstr "GNOME Programmalaryň ilkinji işledilişidigi"
+
+#: data/org.gnome.software.gschema.xml:34
+msgid "Show star ratings next to applications"
+msgstr "Programmalaryň gapdalynda ýyldyz bahalaryny görkez"
+
+#: data/org.gnome.software.gschema.xml:38
+msgid "Filter applications based on the default branch set for the remote"
+msgstr "Programmalary uzakdaky çeşme üçin bellenen deslapky şaha görä süz"
+
+#: data/org.gnome.software.gschema.xml:42
+msgid "Non-free applications show a warning dialog before install"
+msgstr "Erkin däl programmalar gurnalmazdan öň duýduryş penjiresini görkezýär"
+
+#: data/org.gnome.software.gschema.xml:43
+msgid ""
+"When non-free applications are installed a warning dialog can be shown. This"
+" controls if that dialog is suppressed."
+msgstr ""
+"Erkin däl programmalar gurnalanda duýduryş penjiresi görkezilip bilner. Bu "
+"şol penjiräniň gizlenýändigini dolandyrýar."
+
+#: data/org.gnome.software.gschema.xml:47
+msgid "The last update check timestamp"
+msgstr "Soňky täzelenme barlagynyň wagt belligi"
+
+#: data/org.gnome.software.gschema.xml:51
+msgid "The last upgrade notification timestamp"
+msgstr "Soňky kämilleşdirme bildirişiniň wagt belligi"
+
+#: data/org.gnome.software.gschema.xml:55
+msgid "The last update notification timestamp"
+msgstr "Soňky täzelenme bildirişiniň wagt belligi"
+
+#: data/org.gnome.software.gschema.xml:59
+msgid "The timestamp of the first security update, cleared after update"
+msgstr ""
+"Ilkinji howpsuzlyk täzelenmesiniň wagt belligi, täzelemeden soň arassalanýar"
+
+#: data/org.gnome.software.gschema.xml:63
+msgid "The last update timestamp"
+msgstr "Soňky täzelenmäniň wagt belligi"
+
+#: data/org.gnome.software.gschema.xml:67
+msgid "The age in seconds to verify the upstream screenshot is still valid"
+msgstr ""
+"Esasy ekran suratynyň henizem dogrudygyny barlamak üçin sekuntdaky ýaşy"
+
+#: data/org.gnome.software.gschema.xml:68
+msgid ""
+"Choosing a larger value will mean less round-trips to the remote server but "
+"updates to the screenshots may take longer to show to the user. A value of 0"
+" means to never check the server if the image already exists in the cache."
+msgstr ""
+"Has uly baha saýlamak uzakdaky serwere az ýüz tutmagy aňladýar, ýöne ekran "
+"suratlarynyň täzelenmeleri ulanyja has gijräk görkezilip biler. 0 bahasy "
+"surat keşde eýýäm bar bolsa serweri hiç haçan barlamazlygy aňladýar."
+
+#: data/org.gnome.software.gschema.xml:77
+msgid "The server to use for application reviews"
+msgstr "Programma synlary üçin ulanyljak serwer"
+
+#: data/org.gnome.software.gschema.xml:81
+msgid "The minimum karma score for reviews"
+msgstr "Synlar üçin iň pes karma baly"
+
+#: data/org.gnome.software.gschema.xml:82
+msgid "Reviews with karma less than this number will not be shown."
+msgstr "Karmasy bu sandan az bolan synlar görkezilmez."
+
+#: data/org.gnome.software.gschema.xml:86
+msgid ""
+"A list of official repositories that should not be considered 3rd party"
+msgstr "Üçünji tarap hasaplanmaly däl resmi ammarlaryň sanawy"
+
+#: data/org.gnome.software.gschema.xml:90
+msgid "A list of required repositories that cannot be disabled or removed"
+msgstr "Öçürip ýa-da aýryp bolmaýan zerur ammarlaryň sanawy"
+
+#: data/org.gnome.software.gschema.xml:94
+msgid ""
+"A list of official repositories that should be considered free software"
+msgstr "Erkin programma üpjünçiligi hasaplanmaly resmi ammarlaryň sanawy"
+
+#: data/org.gnome.software.gschema.xml:98
+msgid ""
+"The licence URL to use when an application should be considered free "
+"software"
+msgstr ""
+"Programma erkin programma hasaplanmaly bolanda ulanyljak ygtyýarnama URL-i"
+
+#: data/org.gnome.software.gschema.xml:102
+msgid ""
+"Install bundled applications for all users on the system where possible"
+msgstr ""
+"Mümkin bolsa, toplanan programmalary ulgamdaky ähli ulanyjylar üçin gurna"
+
+#: data/org.gnome.software.gschema.xml:106
+msgid "Allow access to the Software Repositories dialog"
+msgstr "Programma ammarlary penjiresine girmäge rugsat ber"
+
+#: data/org.gnome.software.gschema.xml:110
+msgid "Offer upgrades for pre-releases"
+msgstr "Synag wersiýalary üçin kämilleşdirmeleri teklip et"
+
+#: data/org.gnome.software.gschema.xml:114
+msgid "Show some UI elements informing the user that an app is non-free"
+msgstr ""
+"Ulanyja programmanyň erkin däldigini habar berýän käbir interfeýs "
+"elementlerini görkez"
+
+#: data/org.gnome.software.gschema.xml:118
+msgid "Show the installed size for apps in the list of installed applications"
+msgstr ""
+"Gurnalan programmalaryň sanawynda programmalaryň gurnalan ölçegini görkez"
+
+#: data/org.gnome.software.gschema.xml:122
+msgid "'https://en.wikipedia.org/wiki/Proprietary_software'"
+msgstr "'https://en.wikipedia.org/wiki/Proprietary_software'"
+
+#: data/org.gnome.software.gschema.xml:123
+msgid "The URI that explains nonfree and proprietary software"
+msgstr "Erkin däl we hususy programma üpjünçiligini düşündirýän URI"
+
+#: data/org.gnome.software.gschema.xml:127
+msgid ""
+"A list of URLs pointing to appstream files that will be downloaded into an "
+"swcatalog folder"
+msgstr ""
+"swcatalog bukjasyna ýükleniljek appstream faýllaryna salgylanýan URL-leriň "
+"sanawy"
+
+#: data/org.gnome.software.gschema.xml:131
+msgid ""
+"Install the AppStream files to a system-wide location for all users. If "
+"false, files are installed in non-standard $XDG_DATA_HOME/swcatalog/xml "
+"directory"
+msgstr ""
+"AppStream faýllaryny ähli ulanyjylar üçin ulgam boýunça ýere gurna. False "
+"bolsa, faýllar standart däl $XDG_DATA_HOME/swcatalog/xml bukjasyna gurnalýar"
+
+#: data/org.gnome.software.gschema.xml:135
+msgid ""
+"Priority order of packaging formats to prefer, with more important formats "
+"listed first. An empty array means the default order. Omitted formats are "
+"assumed to be listed last. Example packaging formats are: deb, flatpak, rpm,"
+" snap. The formats can be optionally specified with an origin name, divided "
+"by a colon, for example 'flatpak:flathub'."
+msgstr ""
+"Ileri tutulýan gaplama formatlarynyň ileri tutma tertibi, has möhüm "
+"formatlar birinji sanalýar. Boş massiw deslapky tertibi aňladýar. "
+"Görkezilmedik formatlar iň soňunda sanalan hasaplanýar. Gaplama "
+"formatlarynyň mysallary: deb, flatpak, rpm, snap. Formatlar islege görä iki "
+"nokat bilen bölünen çeşme ady bilen görkezilip bilner, meselem "
+"'flatpak:flathub'."
+
+#: data/org.gnome.software.gschema.xml:139
+msgid "The timestamp of the last attempt to remove unused Flatpak runtimes"
+msgstr ""
+"Ulanylmaýan Flatpak işleýiş gurşawlaryny aýyrmak boýunça soňky synanyşygyň "
+"wagt belligi"
+
+#: data/org.gnome.software.gschema.xml:143
+msgid ""
+"Set to 'true' to show only freely licensed apps and hide any proprietary "
+"apps."
+msgstr ""
+"Diňe erkin ygtyýarnamaly programmalary görkezmek we ähli hususy "
+"programmalary gizlemek üçin 'true' belläň."
+
+#: data/org.gnome.software.gschema.xml:147
+msgid ""
+"Set to 'true' to show only apps from developers whose identity has been "
+"verified."
+msgstr ""
+"Diňe şahsyýeti tassyklanan işläp düzüjileriň programmalaryny görkezmek üçin "
+"'true' belläň."
+
+#: data/org.gnome.software.gschema.xml:151
+msgid "The timestamp of the last received historical updates."
+msgstr "Soňky alnan taryhy täzelenmeleriň wagt belligi."
+
+#: data/org.gnome.software.gschema.xml:158
+msgid "A string storing the gnome-online-account id used to login"
+msgstr "Girmek üçin ulanylýan gnome-online-account id-ni saklaýan setir"
+
+#: gs-install-appstream/gs-install-appstream.c:185
+msgid "GNOME Software AppStream system-wide installer"
+msgstr "GNOME Programmalaryň ulgam boýunça AppStream gurnaýjysy"
+
+#: gs-install-appstream/gs-install-appstream.c:187
+msgid "Failed to parse command line arguments"
+msgstr "Buýruk setiriniň argumentlerini derňäp bolmady"
+
+#: gs-install-appstream/gs-install-appstream.c:194
+msgid "You need to specify exactly one filename"
+msgstr "Takyk bir faýl adyny görkezmeli"
+
+#: gs-install-appstream/gs-install-appstream.c:201
+msgid "This program can only be used by the root user"
+msgstr "Bu programmany diňe root ulanyjy ulanyp biler"
+
+#: gs-install-appstream/gs-install-appstream.c:209
+#, c-format
+msgid "Failed to validate content type: %s"
+msgstr "Mazmun görnüşini barlap bolmady: %s"
+
+#: gs-install-appstream/gs-install-appstream.c:220
+#, c-format
+msgid "Failed to move: %s"
+msgstr "Geçirip bolmady: %s"
+
+#: src/gnome-software-local-file-flatpak.desktop.in:3
+#: src/gnome-software-local-file-fwupd.desktop.in:3
+#: src/gnome-software-local-file-packagekit.desktop.in:3
+#: src/gnome-software-local-file-snap.desktop.in:3
+msgid "Software Install"
+msgstr "Programma gurnamak"
+
+#: src/gnome-software-local-file-flatpak.desktop.in:4
+#: src/gnome-software-local-file-fwupd.desktop.in:4
+#: src/gnome-software-local-file-packagekit.desktop.in:4
+#: src/gnome-software-local-file-snap.desktop.in:4
+msgid "Install selected software on the system"
+msgstr "Saýlanan programma üpjünçiligini ulgama gurna"
+
+#: src/gs-age-rating-context-dialog.c:134
+msgid "Cartoon Violence"
+msgstr "Multfilm zorlugy"
+
+#: src/gs-age-rating-context-dialog.c:136
+msgid "No information regarding cartoon violence"
+msgstr "Multfilm zorlugy barada maglumat ýok"
+
+#: src/gs-age-rating-context-dialog.c:144
+msgid "Fantasy Violence"
+msgstr "Fantastik zorluk"
+
+#: src/gs-age-rating-context-dialog.c:146
+msgid "No information regarding fantasy violence"
+msgstr "Fantastik zorluk barada maglumat ýok"
+
+#: src/gs-age-rating-context-dialog.c:154
+msgid "Realistic Violence"
+msgstr "Real zorluk"
+
+#: src/gs-age-rating-context-dialog.c:156
+msgid "No information regarding realistic violence"
+msgstr "Real zorluk barada maglumat ýok"
+
+#: src/gs-age-rating-context-dialog.c:164
+msgid "Violence Depicting Bloodshed"
+msgstr "Gan dökülmegini görkezýän zorluk"
+
+#: src/gs-age-rating-context-dialog.c:166
+msgid "No information regarding bloodshed"
+msgstr "Gan dökülmegi barada maglumat ýok"
+
+#: src/gs-age-rating-context-dialog.c:174
+msgid "Sexual Violence"
+msgstr "Jynsy zorluk"
+
+#: src/gs-age-rating-context-dialog.c:176
+msgid "No information regarding sexual violence"
+msgstr "Jynsy zorluk barada maglumat ýok"
+
+#: src/gs-age-rating-context-dialog.c:184
+msgid "Alcohol"
+msgstr "Alkogol"
+
+#: src/gs-age-rating-context-dialog.c:186
+msgid "No information regarding references to alcohol"
+msgstr "Alkogola salgylanmalar barada maglumat ýok"
+
+#: src/gs-age-rating-context-dialog.c:194
+msgid "Narcotics"
+msgstr "Neşe serişdeleri"
+
+#: src/gs-age-rating-context-dialog.c:196
+msgid "No information regarding references to illicit drugs"
+msgstr "Bikanun neşe serişdelerine salgylanmalar barada maglumat ýok"
+
+#: src/gs-age-rating-context-dialog.c:204
+msgid "Tobacco"
+msgstr "Temmäki"
+
+#: src/gs-age-rating-context-dialog.c:206
+msgid "No information regarding references to tobacco products"
+msgstr "Temmäki önümlerine salgylanmalar barada maglumat ýok"
+
+#: src/gs-age-rating-context-dialog.c:214
+#: src/gs-age-rating-context-dialog.c:543
+msgid "Nudity"
+msgstr "Ýalaňaçlyk"
+
+#: src/gs-age-rating-context-dialog.c:216
+msgid "No information regarding nudity of any sort"
+msgstr "Islendik görnüşdäki ýalaňaçlyk barada maglumat ýok"
+
+#: src/gs-age-rating-context-dialog.c:224
+msgid "Sexual Themes"
+msgstr "Jynsy temalar"
+
+#: src/gs-age-rating-context-dialog.c:226
+msgid "No information regarding references to or depictions of sexual nature"
+msgstr ""
+"Jynsy häsiýetli salgylanmalar ýa-da şekillendirmeler barada maglumat ýok"
+
+#: src/gs-age-rating-context-dialog.c:234
+msgid "Profanity"
+msgstr "Sögünç"
+
+#: src/gs-age-rating-context-dialog.c:236
+msgid "No information regarding profanity of any kind"
+msgstr "Islendik görnüşdäki sögünç barada maglumat ýok"
+
+#: src/gs-age-rating-context-dialog.c:244
+msgid "Inappropriate Humor"
+msgstr "Ýerliksiz degişme"
+
+#: src/gs-age-rating-context-dialog.c:246
+msgid "No information regarding inappropriate humor"
+msgstr "Ýerliksiz degişme barada maglumat ýok"
+
+#: src/gs-age-rating-context-dialog.c:254
+msgid "Discrimination"
+msgstr "Kemsitme"
+
+#: src/gs-age-rating-context-dialog.c:256
+msgid "No information regarding discriminatory language of any kind"
+msgstr "Islendik görnüşdäki kemsidiji dil barada maglumat ýok"
+
+#: src/gs-age-rating-context-dialog.c:264
+msgid "Advertising"
+msgstr "Mahabat"
+
+#: src/gs-age-rating-context-dialog.c:266
+msgid "No information regarding advertising of any kind"
+msgstr "Islendik görnüşdäki mahabat barada maglumat ýok"
+
+#: src/gs-age-rating-context-dialog.c:274
+msgid "Gambling"
+msgstr "Kumar"
+
+#: src/gs-age-rating-context-dialog.c:276
+msgid "No information regarding gambling of any kind"
+msgstr "Islendik görnüşdäki kumar barada maglumat ýok"
+
+#: src/gs-age-rating-context-dialog.c:284
+msgid "Purchasing"
+msgstr "Satyn almak"
+
+#: src/gs-age-rating-context-dialog.c:286
+msgid "No information regarding the ability to spend money"
+msgstr "Pul sarp etmek mümkinçiligi barada maglumat ýok"
+
+#: src/gs-age-rating-context-dialog.c:294
+msgid "Chat Between Users"
+msgstr "Ulanyjylaryň arasynda söhbet"
+
+#: src/gs-age-rating-context-dialog.c:296
+msgid "No information regarding ways to chat with other users"
+msgstr "Beýleki ulanyjylar bilen söhbet etmegiň ýollary barada maglumat ýok"
+
+#: src/gs-age-rating-context-dialog.c:304
+msgid "Audio Chat Between Users"
+msgstr "Ulanyjylaryň arasynda sesli söhbet"
+
+#: src/gs-age-rating-context-dialog.c:306
+msgid "No information regarding ways to talk with other users"
+msgstr "Beýleki ulanyjylar bilen gürleşmegiň ýollary barada maglumat ýok"
+
+#: src/gs-age-rating-context-dialog.c:314
+msgid "Contact Details"
+msgstr "Habarlaşmak maglumatlary"
+
+#: src/gs-age-rating-context-dialog.c:316
+msgid ""
+"No information regarding sharing of social network usernames or email "
+"addresses"
+msgstr ""
+"Sosial tor ulanyjy atlaryny ýa-da e-poçta salgylaryny paýlaşmak barada "
+"maglumat ýok"
+
+#: src/gs-age-rating-context-dialog.c:324
+msgid "Identifying Information"
+msgstr "Şahsyýeti kesgitleýän maglumatlar"
+
+#: src/gs-age-rating-context-dialog.c:326
+msgid ""
+"No information regarding sharing of user information with third parties"
+msgstr ""
+"Ulanyjy maglumatlaryny üçünji taraplar bilen paýlaşmak barada maglumat ýok"
+
+#: src/gs-age-rating-context-dialog.c:334
+msgid "Location Sharing"
+msgstr "Ýerleşişi paýlaşmak"
+
+#: src/gs-age-rating-context-dialog.c:336
+msgid "No information regarding sharing of physical location with other users"
+msgstr ""
+"Fiziki ýerleşişi beýleki ulanyjylar bilen paýlaşmak barada maglumat ýok"
+
+#: src/gs-age-rating-context-dialog.c:360
+msgid "Homosexuality"
+msgstr "Gomoseksualizm"
+
+#: src/gs-age-rating-context-dialog.c:362
+msgid "No information regarding references to homosexuality"
+msgstr "Gomoseksualizme salgylanmalar barada maglumat ýok"
+
+#: src/gs-age-rating-context-dialog.c:370
+msgid "Prostitution"
+msgstr "Jelepçilik"
+
+#: src/gs-age-rating-context-dialog.c:372
+msgid "No information regarding references to prostitution"
+msgstr "Jelepçilige salgylanmalar barada maglumat ýok"
+
+#: src/gs-age-rating-context-dialog.c:380
+msgid "Adultery"
+msgstr "Zyna"
+
+#: src/gs-age-rating-context-dialog.c:382
+msgid "No information regarding references to adultery"
+msgstr "Zyna salgylanmalar barada maglumat ýok"
+
+#: src/gs-age-rating-context-dialog.c:390
+msgid "Sexualized Characters"
+msgstr "Jynsy häsiýet berlen gahrymanlar"
+
+#: src/gs-age-rating-context-dialog.c:392
+msgid "No information regarding sexualized characters"
+msgstr "Jynsy häsiýet berlen gahrymanlar barada maglumat ýok"
+
+#: src/gs-age-rating-context-dialog.c:400
+msgid "Desecration"
+msgstr "Mukaddeslige hormatsyzlyk"
+
+#: src/gs-age-rating-context-dialog.c:402
+msgid "No information regarding references to desecration"
+msgstr "Mukaddeslige hormatsyzlyga salgylanmalar barada maglumat ýok"
+
+#: src/gs-age-rating-context-dialog.c:410
+msgid "Human Remains"
+msgstr "Adam galyndylary"
+
+#: src/gs-age-rating-context-dialog.c:412
+msgid "No information regarding visible dead human remains"
+msgstr "Görünýän ölen adam galyndylary barada maglumat ýok"
+
+#: src/gs-age-rating-context-dialog.c:420
+msgid "Slavery"
+msgstr "Gulçulyk"
+
+#: src/gs-age-rating-context-dialog.c:422
+msgid "No information regarding references to slavery"
+msgstr "Gulçulyga salgylanmalar barada maglumat ýok"
+
+#: src/gs-age-rating-context-dialog.c:494
+msgid "Does not include references to drugs"
+msgstr "Neşe serişdelerine salgylanmalar ýok"
+
+#: src/gs-age-rating-context-dialog.c:496
+msgid ""
+"Does not include swearing, profanity, and other kinds of strong language"
+msgstr "Sögünç, haram sözler we beýleki gödek diller ýok"
+
+#: src/gs-age-rating-context-dialog.c:498
+msgid "Does not include ads or monetary transactions"
+msgstr "Mahabat ýa-da pul geleşikleri ýok"
+
+#: src/gs-age-rating-context-dialog.c:500
+msgid "Does not include sex or nudity"
+msgstr "Jyns ýa-da ýalaňaçlyk ýok"
+
+#: src/gs-age-rating-context-dialog.c:502
+msgid "Does not include uncontrolled chat functionality"
+msgstr "Gözegçiliksiz söhbet aýratynlygy ýok"
+
+#: src/gs-age-rating-context-dialog.c:504
+msgid "Does not include violence"
+msgstr "Zorluk ýok"
+
+#: src/gs-age-rating-context-dialog.c:537
+msgid "Drugs"
+msgstr "Neşe serişdeleri"
+
+#: src/gs-age-rating-context-dialog.c:539
+msgid "Strong Language"
+msgstr "Gödek dil"
+
+#: src/gs-age-rating-context-dialog.c:541
+msgid "Money"
+msgstr "Pul"
+
+#: src/gs-age-rating-context-dialog.c:545
+msgid "Social"
+msgstr "Sosial"
+
+#: src/gs-age-rating-context-dialog.c:547
+msgid "Violence"
+msgstr "Zorluk"
+
+#: src/gs-age-rating-context-dialog.c:659
+#, c-format
+msgid "%s • %s"
+msgstr "%s • %s"
+
+#: src/gs-age-rating-context-dialog.c:936
+msgctxt "Age rating"
+msgid "All"
+msgstr "Hemmeler"
+
+#: src/gs-age-rating-context-dialog.c:949 src/gs-app-context-bar.c:206
+#: src/gs-storage-context-dialog.c:89
+msgid "?"
+msgstr "?"
+
+#: src/gs-age-rating-context-dialog.c:1010
+#, c-format
+msgid "%s has an unknown age rating"
+msgstr "%s üçin ýaş derejesi näbelli"
+
+#: src/gs-age-rating-context-dialog.c:1021
+#, c-format
+msgid "%s is suitable for everyone"
+msgstr "%s hemmeler üçin laýyk"
+
+#: src/gs-age-rating-context-dialog.c:1025
+#, c-format
+msgid "%s is suitable for toddlers"
+msgstr "%s körpeler üçin laýyk"
+
+#: src/gs-age-rating-context-dialog.c:1029
+#, c-format
+msgid "%s is suitable for young children"
+msgstr "%s kiçi çagalar üçin laýyk"
+
+#: src/gs-age-rating-context-dialog.c:1033
+#, c-format
+msgid "%s is suitable for children"
+msgstr "%s çagalar üçin laýyk"
+
+#: src/gs-age-rating-context-dialog.c:1037
+#, c-format
+msgid "%s is suitable for teenagers"
+msgstr "%s ýetginjekler üçin laýyk"
+
+#: src/gs-age-rating-context-dialog.c:1041
+#, c-format
+msgid "%s is suitable for adults"
+msgstr "%s ulular üçin laýyk"
+
+#: src/gs-age-rating-context-dialog.c:1046
+#, c-format
+msgid "%s is suitable for %s"
+msgstr "%s %s üçin laýyk"
+
+#: src/gs-age-rating-context-dialog.ui:6 src/gs-app-context-bar.ui:217
+msgid "Age Rating"
+msgstr "Ýaş derejesi"
+
+#: src/gs-age-rating-context-dialog.ui:61
+#: src/gs-hardware-support-context-dialog.ui:63
+#: src/gs-safety-context-dialog.ui:130
+msgid "_How to contribute missing information"
+msgstr "Ýetmeýän maglumatlary nädip _goşmaly"
+
+#: lib/gs-app.c:6390
+msgid "Local file"
+msgstr "Ýerli faýl"
+
+#: lib/gs-app.c:6409 src/gs-safety-context-dialog.c:535
+#, c-format
+msgid "%s (%s)"
+msgstr "%s (%s)"
+
+#: lib/gs-app.c:6486 src/gs-safety-context-dialog.c:772
+#: src/gs-safety-context-dialog.ui:92
+msgid "Package"
+msgstr "Gap"
+
+#: src/gs-app-addon-row.c:93 src/gs-app-row.c:528
+msgid "Pending"
+msgstr "Garaşylýar"
+
+#: src/gs-app-addon-row.c:97 src/gs-app-row.c:532 src/gs-details-page.c:394
+msgid "Pending install"
+msgstr "Gurnamaga garaşylýar"
+
+#: src/gs-app-addon-row.c:101 src/gs-app-row.c:536 src/gs-details-page.c:401
+msgid "Pending remove"
+msgstr "Aýyrmaga garaşylýar"
+
+#: src/gs-app-addon-row.c:105 src/gs-app-row.c:215 src/gs-details-page.c:382
+msgid "Installing"
+msgstr "Gurnalýar"
+
+#: src/gs-app-addon-row.c:109
+msgid "Removing"
+msgstr "Aýrylýar"
+
+#: src/gs-app-addon-row.c:113 src/gs-app-row.c:229 src/gs-details-page.c:387
+#: src/gs-details-page.ui:316
+msgid "Downloading"
+msgstr "Ýüklenýär"
+
+#: src/gs-app-addon-row.ui:21 src/gs-common.c:279 src/gs-details-page.c:1056
+#: src/gs-details-page.c:1091 src/gs-details-page.ui:203 src/gs-page.c:425
+#: plugins/packagekit/gs-packagekit-task.c:149
+msgid "_Install"
+msgstr "_Gurna"
+
+#: src/gs-app-addon-row.ui:29 src/gs-details-page.c:1176
+msgid "_Uninstall…"
+msgstr "_Aýyr…"
+
+#: src/gs-app-details-page.c:60
+msgid "Network"
+msgstr "Tor"
+
+#: src/gs-app-details-page.c:60
+msgid "Can communicate over the network"
+msgstr "Tor arkaly aragatnaşyk saklap bilýär"
+
+#: src/gs-app-details-page.c:61
+msgid "System Services"
+msgstr "Ulgam hyzmatlary"
+
+#: src/gs-app-details-page.c:61
+msgid "Can access D-Bus services on the system bus"
+msgstr "Ulgam şinasyndaky D-Bus hyzmatlaryna girip bilýär"
+
+#: src/gs-app-details-page.c:62
+msgid "Session Services"
+msgstr "Sessiýa hyzmatlary"
+
+#: src/gs-app-details-page.c:62
+msgid "Can access D-Bus services on the session bus"
+msgstr "Sessiýa şinasyndaky D-Bus hyzmatlaryna girip bilýär"
+
+#: src/gs-app-details-page.c:63 src/gs-app-details-page.c:64
+#: src/gs-app-details-page.c:65 src/gs-app-details-page.c:66
+msgid "Devices"
+msgstr "Enjamlar"
+
+#: src/gs-app-details-page.c:63
+msgid "Can access arbitrary devices such as webcams"
+msgstr "Web kameralar ýaly islendik enjamlara girip bilýär"
+
+#: src/gs-app-details-page.c:64 src/gs-app-context-bar.c:338
+#: src/gs-safety-context-dialog.c:227
+msgid "Can access input devices"
+msgstr "Giriş enjamlaryna girip bilýär"
+
+#: src/gs-app-details-page.c:65 src/gs-app-context-bar.c:345
+msgid "Can access microphones and play audio"
+msgstr "Mikrofonlara girip we ses çalyp bilýär"
+
+#: src/gs-app-details-page.c:66
+msgid "Can access system device files"
+msgstr "Ulgamyň enjam faýllaryna girip bilýär"
+
+#: src/gs-app-details-page.c:67
+msgid "Screen contents"
+msgstr "Ekranyň mazmuny"
+
+#: src/gs-app-details-page.c:67 src/gs-app-context-bar.c:359
+msgid "Can access screen contents"
+msgstr "Ekranyň mazmunyna girip bilýär"
+
+#: src/gs-app-details-page.c:68 src/gs-app-details-page.c:69
+msgid "Home folder"
+msgstr "Öý bukjasy"
+
+#: src/gs-app-details-page.c:68 src/gs-app-details-page.c:70
+#: src/gs-app-details-page.c:73 src/gs-app-details-page.c:144
+msgid "Can view, edit and create files"
+msgstr "Faýllary görüp, üýtgedip we döredip bilýär"
+
+#: src/gs-app-details-page.c:69 src/gs-app-details-page.c:71
+#: src/gs-app-details-page.c:74 src/gs-app-details-page.c:139
+msgid "Can view files"
+msgstr "Faýllary görüp bilýär"
+
+#: src/gs-app-details-page.c:70 src/gs-app-details-page.c:71
+msgid "File system"
+msgstr "Faýl ulgamy"
+
+#: src/gs-app-details-page.c:73 src/gs-app-details-page.c:74
+msgid "Downloads folder"
+msgstr "Ýüklemeler bukjasy"
+
+#: src/gs-app-details-page.c:75
+msgid "Settings"
+msgstr "Sazlamalar"
+
+#: src/gs-app-details-page.c:75
+msgid "Can view and change any settings"
+msgstr "Islendik sazlamany görüp we üýtgedip bilýär"
+
+#: src/gs-app-details-page.c:76
+msgid "Legacy display system"
+msgstr "Köne displeý ulgamy"
+
+#: src/gs-app-details-page.c:76
+msgid "Uses an old, insecure display system"
+msgstr "Köne, howpsuz däl displeý ulgamyny ulanýar"
+
+#: src/gs-app-details-page.c:77
+msgid "Sandbox escape"
+msgstr "Gum sandygyndan çykmak"
+
+#: src/gs-app-details-page.c:77
+msgid "Can escape the sandbox and circumvent any other restrictions"
+msgstr ""
+"Gum sandygyndan çykyp we beýleki ähli çäklendirmeleri aýlanyp geçip bilýär"
+
+#: src/gs-app-details-page.c:210
+msgid "No update description available."
+msgstr "Täzelenmäniň düşündirişi ýok."
+
+#: src/gs-app-details-page.c:234
+msgid "Update Details"
+msgstr "Täzelenmäniň jikme-jiklikleri"
+
+#: src/gs-app-details-page.ui:27 src/gs-app-row.c:591
+msgid "Requires additional permissions"
+msgstr "Goşmaça rugsatlary talap edýär"
+
+#: src/gs-app-reviews-dialog.c:129
+msgid "Invalid ratings data received from server"
+msgstr "Serwerden nädogry baha maglumatlary alyndy"
+
+#: src/gs-app-reviews-dialog.c:132 src/gs-details-page.c:2414
+msgid "Could not communicate with ratings server"
+msgstr "Baha serweri bilen habarlaşyp bolmady"
+
+#: src/gs-app-reviews-dialog.ui:6 src/gs-details-page.ui:1045
+msgid "Reviews"
+msgstr "Synlar"
+
+#: src/gs-app-reviews-dialog.ui:23
+msgid "No reviews were found for this app."
+msgstr "Bu programma üçin syn tapylmady."
+
+#: src/gs-app-reviews-dialog.ui:25
+msgid "No Reviews"
+msgstr "Syn ýok"
+
+#: src/gs-app-version-history-dialog.ui:6 src/gs-details-page.ui:512
+msgid "Version History"
+msgstr "Wersiýa taryhy"
+
+#: src/gs-app-version-history-row.c:135
+#, c-format
+msgid "New in Version %s"
+msgstr "%s wersiýasynda täze"
+
+#: src/gs-app-version-history-row.c:142
+#, c-format
+msgid "Version %s"
+msgstr "Wersiýa %s"
+
+#: src/gs-app-version-history-row.c:144
+msgid "No details for this release"
+msgstr "Bu neşir üçin jikme-jiklik ýok"
+
+#: src/gs-app-version-history-row.c:158 src/gs-review-row.c:63
+msgid "%e %B %Y"
+msgstr "%e %B %Y"
+
+#: src/gs-application.c:124
+msgid "Start up mode: either ‘updates’, ‘updated’, ‘installed’ or ‘overview’"
+msgstr "Başlangyç tertibi: ‘updates’, ‘updated’, ‘installed’ ýa-da ‘overview’"
+
+#: src/gs-application.c:124
+msgid "MODE"
+msgstr "MODE"
+
+#: src/gs-application.c:126
+msgid "Search for applications"
+msgstr "Programmalary gözle"
+
+#: src/gs-application.c:126
+msgid "SEARCH"
+msgstr "SEARCH"
+
+#: src/gs-application.c:128
+msgid "Show application details (using application ID)"
+msgstr "Programmanyň jikme-jikliklerini görkez (programma ID-si bilen)"
+
+#: src/gs-application.c:128 src/gs-application.c:132 src/gs-application.c:134
+msgid "ID"
+msgstr "ID"
+
+#: src/gs-application.c:130
+msgid "Show application details (using package name)"
+msgstr "Programmanyň jikme-jikliklerini görkez (gap ady bilen)"
+
+#: src/gs-application.c:130
+msgid "PKGNAME"
+msgstr "PKGNAME"
+
+#: src/gs-application.c:132
+msgid "Install the application (using application ID)"
+msgstr "Programmany gurna (programma ID-si bilen)"
+
+#: src/gs-application.c:134
+msgid "Uninstall the application (using application ID)"
+msgstr "Programmany aýyr (programma ID-si bilen)"
+
+#: src/gs-application.c:136
+msgid "Open a local package file"
+msgstr "Ýerli gap faýlyny aç"
+
+#: src/gs-application.c:136 src/gs-application.c:141
+msgid "FILENAME"
+msgstr "FILENAME"
+
+#: src/gs-application.c:138
+msgid ""
+"The kind of interaction expected for this action: either ‘none’, ‘notify’, "
+"or ‘full’"
+msgstr ""
+"Bu hereket üçin garaşylýan täsirleşme görnüşi: ‘none’, ‘notify’ ýa-da ‘full’"
+
+#: src/gs-application.c:139
+msgid "INTERACTION"
+msgstr "INTERACTION"
+
+#: src/gs-application.c:141
+msgid "Show a local metainfo or appdata file"
+msgstr "Ýerli metainfo ýa-da appdata faýlyny görkez"
+
+#: src/gs-application.c:143
+msgid ""
+"Enable verbose debugging output (from the running instance, if already "
+"running)"
+msgstr ""
+"Jikme-jik ýalňyşlyk düzediş çykyşyny işlet (eger eýýäm işleýän bolsa, "
+"işleýän nusgadan)"
+
+#: src/gs-application.c:145
+msgid "Installs any pending updates in the background"
+msgstr "Garaşylýan islendik täzelenmeleri fonda gurnaýar"
+
+#: src/gs-application.c:147
+msgid "Show preferences"
+msgstr "Sazlamalary görkez"
+
+#: src/gs-application.c:149
+msgid "Quit the running instance"
+msgstr "Işleýän nusgadan çyk"
+
+#: src/gs-application.c:151
+msgid "Prefer local file sources to AppStream"
+msgstr "Ýerli faýl çeşmelerini AppStream-den ileri tut"
+
+#: src/gs-application.c:153
+msgid "Show version number"
+msgstr "Wersiýa belgisini görkez"
+
+#: src/gs-application.c:270
+msgid "Copyright © 2016–2023 GNOME Software contributors"
+msgstr "Awtorlyk hukugy © 2016–2023 GNOME Programmalaryň goşant goşanlary"
+
+#: src/gs-application.c:272
+msgid "translator-credits"
+msgstr "AIOS terjime topary"
+
+#: src/gs-application.c:508
+msgid "Sorry! There are no details for that application."
+msgstr "Bagyşlaň! Bu programma üçin jikme-jiklik ýok."
+
+#: src/gs-app-context-bar.c:162 src/gs-storage-context-dialog.c:133
+msgid "Installed Size"
+msgstr "Gurnalan ölçegi"
+
+#: src/gs-app-context-bar.c:165
+#, c-format
+msgid "Includes %s of data and %s of cache"
+msgstr "%s maglumat we %s keş öz içine alýar"
+
+#: src/gs-app-context-bar.c:168
+#, c-format
+msgid "Includes %s of data"
+msgstr "%s maglumat öz içine alýar"
+
+#: src/gs-app-context-bar.c:171
+#, c-format
+msgid "Includes %s of cache"
+msgstr "%s keş öz içine alýar"
+
+#: src/gs-app-context-bar.c:174
+msgid "Cache and data usage unknown"
+msgstr "Keş we maglumat ulanylyşy näbelli"
+
+#: src/gs-app-context-bar.c:187 src/gs-storage-context-dialog.c:165
+msgid "Download Size"
+msgstr "Ýükleme ölçegi"
+
+#: src/gs-app-context-bar.c:191
+msgid "Needs no additional system downloads"
+msgstr "Goşmaça ulgam ýüklemesi gerek däl"
+
+#: src/gs-app-context-bar.c:193
+msgid "Needs an unknown size of additional system downloads"
+msgstr "Näbelli ölçegde goşmaça ulgam ýüklemesi gerek"
+
+#: src/gs-app-context-bar.c:198
+#, c-format
+msgid "Needs %s of additional system downloads"
+msgstr "%s goşmaça ulgam ýüklemesi gerek"
+
+#: src/gs-app-context-bar.c:212
+msgid "Size is unknown"
+msgstr "Ölçegi näbelli"
+
+#: src/gs-app-context-bar.c:293
+msgid "No permissions"
+msgstr "Rugsat ýok"
+
+#: src/gs-app-context-bar.c:310
+msgid "Has network access"
+msgstr "Tora girip bilýär"
+
+#: src/gs-app-context-bar.c:317
+msgid "Uses system services"
+msgstr "Ulgam hyzmatlaryny ulanýar"
+
+#: src/gs-app-context-bar.c:324
+msgid "Uses session services"
+msgstr "Sessiýa hyzmatlaryny ulanýar"
+
+#: src/gs-app-context-bar.c:331
+msgid "Can access hardware devices"
+msgstr "Enjamlara girip bilýär"
+
+#: src/gs-app-context-bar.c:352
+msgid "Can access system devices"
+msgstr "Ulgam enjamlaryna girip bilýär"
+
+#: src/gs-app-context-bar.c:371
+msgid "Can read/write all your data"
+msgstr "Ähli maglumatlaryňyzy okap/ýazyp bilýär"
+
+#: src/gs-app-context-bar.c:383
+msgid "Can read all your data"
+msgstr "Ähli maglumatlaryňyzy okap bilýär"
+
+#: src/gs-app-context-bar.c:390
+msgid "Can read/write your downloads"
+msgstr "Ýüklemeleriňizi okap/ýazyp bilýär"
+
+#: src/gs-app-context-bar.c:397
+msgid "Can read your downloads"
+msgstr "Ýüklemeleriňizi okap bilýär"
+
+#: src/gs-app-context-bar.c:404
+msgid "Can access some specific files"
+msgstr "Käbir aýratyn faýllara girip bilýär"
+
+#: src/gs-app-context-bar.c:411 src/gs-safety-context-dialog.c:275
+msgid "Can access and change user settings"
+msgstr "Ulanyjy sazlamalaryna girip we üýtgedip bilýär"
+
+#: src/gs-app-context-bar.c:418 src/gs-safety-context-dialog.c:259
+msgid "Uses a legacy windowing system"
+msgstr "Köne penjire ulgamyny ulanýar"
+
+#: src/gs-app-context-bar.c:425 src/gs-safety-context-dialog.c:267
+msgid "Can acquire arbitrary permissions"
+msgstr "Islendik rugsatlary alyp bilýär"
+
+#: src/gs-app-context-bar.c:437
+msgid "Software developer is verified"
+msgstr "Programma işläp düzüjisi tassyklanan"
+
+#: src/gs-app-context-bar.c:455 src/gs-safety-context-dialog.c:144
+msgid "Reviewed by OS distributor"
+msgstr "OU paýlaýjysy tarapyndan gözden geçirildi"
+
+#: src/gs-app-context-bar.c:461 src/gs-safety-context-dialog.c:147
+#, c-format
+msgid "Reviewed by %s"
+msgstr "%s tarapyndan gözden geçirildi"
+
+#: src/gs-app-context-bar.c:477 src/gs-safety-context-dialog.c:161
+msgid "Provided by a third party"
+msgstr "Üçünji tarap tarapyndan berildi"
+
+#: src/gs-app-context-bar.c:487
+msgid "Software no longer supported"
+msgstr "Programma indi goldanmaýar"
+
+#: src/gs-app-context-bar.c:499
+msgid "Auditable code"
+msgstr "Barlap bolýan kod"
+
+#: src/gs-app-context-bar.c:505
+msgid "Unknown license"
+msgstr "Näbelli ygtyýarnama"
+
+#: src/gs-app-context-bar.c:512
+msgid "Proprietary code"
+msgstr "Hususy kod"
+
+#: src/gs-app-context-bar.c:519
+msgid "Special license"
+msgstr "Aýratyn ygtyýarnama"
+
+#: src/gs-app-context-bar.c:533 src/gs-app-context-bar.c:816
+msgid "; "
+msgstr "; "
+
+#: src/gs-app-context-bar.c:541
+msgid "Privileged"
+msgstr "Ýörite hukukly"
+
+#: src/gs-app-context-bar.c:548
+msgid "Safe"
+msgstr "Howpsuz"
+
+#: src/gs-app-context-bar.c:555
+msgid "Probably Safe"
+msgstr "Belki howpsuz"
+
+#: src/gs-app-context-bar.c:562
+msgid "Potentially Unsafe"
+msgstr "Howpsuz bolmazlygy mümkin"
+
+#: src/gs-app-context-bar.c:569
+msgid "Unsafe"
+msgstr "Howpsuz däl"
+
+#: src/gs-app-context-bar.c:647 src/gs-app-context-bar.c:679
+#: src/gs-hardware-support-context-dialog.c:615
+msgid "Mobile Only"
+msgstr "Diňe mobil"
+
+#: src/gs-app-context-bar.c:648
+msgid "Only works on a small screen"
+msgstr "Diňe kiçi ekranda işleýär"
+
+#: src/gs-app-context-bar.c:653 src/gs-app-context-bar.c:686
+#: src/gs-app-context-bar.c:693 src/gs-app-context-bar.c:743
+#: src/gs-app-context-bar.c:748 src/gs-hardware-support-context-dialog.c:595
+msgid "Desktop Only"
+msgstr "Diňe iş stoly"
+
+#: src/gs-app-context-bar.c:654
+msgid "Only works on a large screen"
+msgstr "Diňe uly ekranda işleýär"
+
+#: src/gs-app-context-bar.c:658 src/gs-hardware-support-context-dialog.c:633
+msgid "Screen Size Mismatch"
+msgstr "Ekran ölçegi gabat gelmeýär"
+
+#: src/gs-app-context-bar.c:659 src/gs-hardware-support-context-dialog.c:634
+msgid "Doesn’t support your current screen size"
+msgstr "Häzirki ekran ölçegiňizi goldamaýar"
+
+#: src/gs-app-context-bar.c:680 src/gs-hardware-support-context-dialog.c:686
+#: src/gs-hardware-support-context-dialog.c:692
+msgid "Requires a touchscreen"
+msgstr "Sensor ekran gerek"
+
+#: src/gs-app-context-bar.c:687 src/gs-hardware-support-context-dialog.c:646
+#: src/gs-hardware-support-context-dialog.c:652
+msgid "Requires a keyboard"
+msgstr "Klawiatura gerek"
+
+#: src/gs-app-context-bar.c:694
+msgid "Requires a mouse"
+msgstr "Syçan gerek"
+
+#: src/gs-app-context-bar.c:705
+msgid "Gamepad Needed"
+msgstr "Geýmpad gerek"
+
+#: src/gs-app-context-bar.c:706
+msgid "Requires a gamepad to play"
+msgstr "Oýnamak üçin geýmpad gerek"
+
+#: src/gs-app-context-bar.c:730
+msgid "Adaptive"
+msgstr "Uýgunlaşýan"
+
+#: src/gs-app-context-bar.c:731
+msgid "Works on phones, tablets and desktops"
+msgstr "Telefonlarda, planşetlerde we iş stollarynda işleýär"
+
+#: src/gs-app-context-bar.c:744
+msgid "Probably requires a keyboard or mouse"
+msgstr "Belki klawiatura ýa-da syçan gerek"
+
+#: src/gs-app-context-bar.c:749
+msgid "Works on desktops and laptops"
+msgstr "Iş stollarynda we noutbuklarda işleýär"
+
+#: src/gs-app-context-bar.c:791
+msgid "Contains no age-inappropriate content"
+msgstr "Ýaşa laýyk däl mazmun ýok"
+
+#: src/gs-app-context-bar.c:839
+msgid "No age rating information available"
+msgstr "Ýaş derejesi barada maglumat ýok"
+
+#: src/gs-app-row.c:156
+msgid "Visit Website"
+msgstr "Web saýty aç"
+
+#: src/gs-app-row.c:162
+msgid "Install…"
+msgstr "Gurna…"
+
+#: src/gs-app-row.c:170 src/gs-updates-section.ui:63
+msgid "Cancel"
+msgstr "Ýatyr"
+
+#: src/gs-app-row.c:178
+msgid "Install"
+msgstr "Gurna"
+
+#: src/gs-app-row.c:187
+msgid "Download"
+msgstr "Ýükle"
+
+#: src/gs-app-row.c:191
+msgid "Update"
+msgstr "Täzele"
+
+#: src/gs-app-row.c:198 src/gs-app-row.c:208
+msgid "Uninstall…"
+msgstr "Aýyr…"
+
+#: src/gs-app-row.c:222
+msgid "Uninstalling"
+msgstr "Aýrylýar"
+
+#: src/gs-app-row.c:323 src/gs-app-row.ui:60
+msgid "Critical update"
+msgstr "Möhüm täzelenme"
+
+#: src/gs-app-row.c:401
+msgid "Device cannot be used during update."
+msgstr "Täzelenme wagtynda enjamy ulanyp bolmaýar."
+
+#: src/gs-app-row.c:411 src/gs-shell-search-provider.c:270
+#, c-format
+msgid "Source: %s"
+msgstr "Çeşme: %s"
+
+#: src/gs-app-row.c:598
+#, c-format
+msgid "Renamed from %s"
+msgstr "%s-dan adyny üýtgetdi"
+
+#: src/gs-app-row.c:635 src/gs-details-page.ui:535
+msgid "Stopped Receiving Updates"
+msgstr "Täzelenme almagy bes etdi"
+
+#: src/gs-app-row.ui:58 src/gs-os-update-page.c:142
+msgid "Critical Update"
+msgstr "Möhüm täzelenme"
+
+#: src/gs-app-row.ui:227 src/gs-feature-tile.c:621
+msgctxt "Single app"
+msgid "Installed"
+msgstr "Gurnalan"
+
+#: src/gs-app-translation-dialog.c:68
+#, c-format
+msgid "Help Translate %s"
+msgstr "%s terjime etmäge kömek ediň"
+
+#: src/gs-app-translation-dialog.c:71
+#, c-format
+msgid ""
+"%s is designed, developed, and translated by an international community of contributors.\n"
+"\n"
+"This means that while it’s not yet available in your language, you can get involved and help translate it yourself."
+msgstr ""
+"%s halkara goşant goşujylar jemgyýeti tarapyndan dizaýn edilýär, işlenip düzülýär we terjime edilýär.\n"
+"\n"
+"Bu, entek siziň diliňizde elýeterli bolmasa-da, oňa gatnaşyp, ony özüňiz terjime etmäge kömek edip biljekdigiňizi aňladýar."
+
+#: src/gs-app-translation-dialog.ui:6
+msgid "Translations"
+msgstr "Terjimeler"
+
+#: src/gs-app-translation-dialog.ui:87
+msgid "_Translation Website"
+msgstr "_Terjime web saýty"
+
+#: src/gs-basic-auth-dialog.c:88
+#, c-format
+msgid "Login required remote %s (realm %s)"
+msgstr "Girmegi talap edýän uzakdaky %s (realm %s)"
+
+#: src/gs-basic-auth-dialog.ui:6
+msgid "Login Required"
+msgstr "Girmek gerek"
+
+#: src/gs-basic-auth-dialog.ui:18 src/gs-common.c:272 src/gs-common.c:678
+#: src/gs-details-page.ui:291 src/gs-dkms-dialog.ui:28
+#: src/gs-dkms-dialog.ui:120 src/gs-page.c:423 src/gs-removal-dialog.ui:24
+#: src/gs-remove-app-dialog.ui:14 src/gs-repos-dialog.c:174
+#: src/gs-repos-dialog.c:250 src/gs-review-dialog.ui:24
+#: src/gs-review-row.c:235 src/gs-review-row.c:259 src/gs-updates-page.c:852
+#: src/gs-upgrade-banner.ui:198
+msgid "_Cancel"
+msgstr "_Ýatyr"
+
+#: src/gs-basic-auth-dialog.ui:27
+msgid "_Login"
+msgstr "_Gir"
+
+#: src/gs-basic-auth-dialog.ui:45
+msgid "_User"
+msgstr "_Ulanyjy"
+
+#: src/gs-basic-auth-dialog.ui:54
+msgid "_Password"
+msgstr "_Açar söz"
+
+#: lib/gs-category.c:209
+msgid "Other"
+msgstr "Başga"
+
+#: lib/gs-category.c:214
+msgctxt "Category"
+msgid "All"
+msgstr "Hemmesi"
+
+#: lib/gs-category.c:218
+msgid "Featured"
+msgstr "Saýlananlar"
+
+#: src/gs-category-page.ui:40 src/gs-overview-page.ui:68
+msgid "Editor’s Choice"
+msgstr "Redaktoryň saýlawy"
+
+#: src/gs-category-page.ui:69 src/gs-overview-page.ui:93
+msgid "New & Updated"
+msgstr "Täze we täzelenen"
+
+#: src/gs-category-page.ui:98
+msgid "Picks from the Web"
+msgstr "Webden saýlananlar"
+
+#: src/gs-category-page.ui:126
+msgid "Other Software"
+msgstr "Beýleki programmalar"
+
+#: src/gs-common.c:65 src/gs-common.c:88
+#, c-format
+msgid "%s Installed"
+msgstr "%s gurnaldy"
+
+#: src/gs-common.c:69 src/gs-common.c:92
+msgid "A restart is required for the changes to take effect"
+msgstr "Üýtgeşmeleriň güýje girmegi üçin täzeden başlatmak gerek"
+
+#: src/gs-common.c:73
+msgid "The app is ready to be used"
+msgstr "Programma ulanmaga taýýar"
+
+#: src/gs-common.c:81
+msgid "System Updates Installed"
+msgstr "Ulgam täzelenmeleri gurnaldy"
+
+#: src/gs-common.c:84
+msgid "Recently installed updates are available to review"
+msgstr "Ýakynda gurnalan täzelenmeleri gözden geçirip bolýar"
+
+#: src/gs-common.c:103 src/gs-common.c:846
+msgid "Restart"
+msgstr "Täzeden başlat"
+
+#: src/gs-common.c:109
+msgid "Launch"
+msgstr "Işlet"
+
+#: src/gs-common.c:208
+msgid "Install Software?"
+msgstr "Programma gurnalsynmy?"
+
+#: src/gs-common.c:210
+msgid "Install Third-Party Software?"
+msgstr "Üçünji tarap programmasy gurnalsynmy?"
+
+#: src/gs-common.c:214
+msgid "Enable Software Repository?"
+msgstr "Programma ammary işjeňleşdirilsinmi?"
+
+#: src/gs-common.c:216 src/gs-repos-dialog.c:171
+msgid "Enable Third-Party Software Repository?"
+msgstr "Üçünji tarap programma ammary işjeňleşdirilsinmi?"
+
+#: src/gs-common.c:228
+#, c-format
+msgid ""
+"%s is not <a href=\"https://en.wikipedia.org/wiki/Free_and_open-"
+"source_software\">free and open source software</a>, and is provided by "
+"“%s”."
+msgstr ""
+"%s <a href=\"https://en.wikipedia.org/wiki/Free_and_open-"
+"source_software\">erkin we açyk çeşmeli programma</a> däl we “%s” tarapyndan"
+" berilýär."
+
+#: src/gs-common.c:238
+#, c-format
+msgid "%s is provided by “%s”."
+msgstr "%s “%s” tarapyndan berilýär."
+
+#: src/gs-common.c:247
+msgid "This software repository must be enabled to continue installation."
+msgstr "Gurnamagy dowam etmek üçin bu programma ammary işjeňleşdirilmeli."
+
+#: src/gs-common.c:257
+#, c-format
+msgid "It may be illegal to install or use %s in some countries."
+msgstr "Käbir ýurtlarda %s gurnamak ýa-da ulanmak bikanun bolup biler."
+
+#: src/gs-common.c:263
+msgid "It may be illegal to install or use this codec in some countries."
+msgstr "Käbir ýurtlarda bu kodegi gurnamak ýa-da ulanmak bikanun bolup biler."
+
+#: src/gs-common.c:275
+msgid "Don’t _Warn Again"
+msgstr "Indi _duýdurma"
+
+#: src/gs-common.c:284
+msgid "Enable and _Install"
+msgstr "Işjeňleşdir we _gurna"
+
+#: src/gs-common.c:495
+msgid "Detailed errors from the package manager follow:"
+msgstr "Gap dolandyryjysynyň jikme-jik ýalňyşlyklary:"
+
+#: src/gs-common.c:500 src/gs-safety-context-dialog.ui:67
+#: src/gs-updates-paused-banner.c:77 src/gs-utils-error-dialog-simple.ui:31
+msgid "Details"
+msgstr "Jikme-jiklikler"
+
+#: src/gs-common.c:558 src/gs-updates-paused-banner.c:64
+msgid "_Close"
+msgstr "_Ýap"
+
+#: src/gs-common.c:590
+msgid "Details copied to clipboard"
+msgstr "Jikme-jiklikler alyş-çalyş buferine göçürildi"
+
+#: src/gs-common.c:670
+msgid "_Accept"
+msgstr "_Kabul et"
+
+#: src/gs-common.c:821
+msgid "An update has been installed"
+msgid_plural "Updates have been installed"
+msgstr[0] "Täzelenmeler gurnaldy"
+
+#: src/gs-common.c:831
+msgid "An app has been uninstalled"
+msgid_plural "Apps have been uninstalled"
+msgstr[0] "Programmalar aýryldy"
+
+#: src/gs-common.c:837
+msgid "A restart is required for it to take effect"
+msgid_plural "A restart is required for them to take effect"
+msgstr[0] "Güýje girmegi üçin täzeden başlatmak gerek"
+
+#: src/gs-common.c:844
+msgid "Not Now"
+msgstr "Häzir däl"
+
+#: src/gs-common.c:939
+msgid "Today"
+msgstr "Şu gün"
+
+#: src/gs-common.c:942
+msgid "Yesterday"
+msgstr "Düýn"
+
+#: src/gs-common.c:944
+#, c-format
+msgid "%d day ago"
+msgid_plural "%d days ago"
+msgstr[0] "%d gün öň"
+
+#: src/gs-common.c:948
+#, c-format
+msgid "%d week ago"
+msgid_plural "%d weeks ago"
+msgstr[0] "%d hepde öň"
+
+#: src/gs-common.c:952
+#, c-format
+msgid "%d month ago"
+msgid_plural "%d months ago"
+msgstr[0] "%d aý öň"
+
+#: src/gs-common.c:956
+#, c-format
+msgid "%d year ago"
+msgid_plural "%d years ago"
+msgstr[0] "%d ýyl öň"
+
+#: src/gs-common.c:1013
+msgid "Just now"
+msgstr "Ýaňy"
+
+#: src/gs-common.c:1015
+#, c-format
+msgid "%d minute ago"
+msgid_plural "%d minutes ago"
+msgstr[0] "%d minut öň"
+
+#: src/gs-common.c:1017
+#, c-format
+msgid "%d hour ago"
+msgid_plural "%d hours ago"
+msgstr[0] "%d sagat öň"
+
+#: src/gs-common.c:1380
+#, c-format
+msgctxt "format-size"
+msgid "%s %s"
+msgstr "%s %s"
+
+#: lib/gs-desktop-data.c:16
+msgctxt "Menu of Graphics & Photography"
+msgid "All"
+msgstr "Hemmesi"
+
+#: lib/gs-desktop-data.c:20
+msgctxt "Menu of Graphics & Photography"
+msgid "Featured"
+msgstr "Saýlananlar"
+
+#: lib/gs-desktop-data.c:24
+msgctxt "Menu of Graphics & Photography"
+msgid "3D Graphics"
+msgstr "3D grafika"
+
+#: lib/gs-desktop-data.c:27
+msgctxt "Menu of Graphics & Photography"
+msgid "Photography"
+msgstr "Fotografiýa"
+
+#: lib/gs-desktop-data.c:30
+msgctxt "Menu of Graphics & Photography"
+msgid "Scanning"
+msgstr "Skanirlemek"
+
+#: lib/gs-desktop-data.c:33
+msgctxt "Menu of Graphics & Photography"
+msgid "Vector Graphics"
+msgstr "Wektor grafikasy"
+
+#: lib/gs-desktop-data.c:36
+msgctxt "Menu of Graphics & Photography"
+msgid "Viewers"
+msgstr "Görüjiler"
+
+#: lib/gs-desktop-data.c:39
+msgctxt "Menu of Audio & Video"
+msgid "Audio Creation & Editing"
+msgstr "Ses döretmek we redaktirlemek"
+
+#: lib/gs-desktop-data.c:45
+msgctxt "Menu of Audio & Video"
+msgid "Music Players"
+msgstr "Saz pleýerleri"
+
+#: lib/gs-desktop-data.c:53
+msgctxt "Menu of Productivity"
+msgid "All"
+msgstr "Hemmesi"
+
+#: lib/gs-desktop-data.c:58
+msgctxt "Menu of Productivity"
+msgid "Featured"
+msgstr "Saýlananlar"
+
+#: lib/gs-desktop-data.c:62
+msgctxt "Menu of Productivity"
+msgid "Calendar"
+msgstr "Senenama"
+
+#: lib/gs-desktop-data.c:66
+msgctxt "Menu of Productivity"
+msgid "Database"
+msgstr "Maglumatlar binasy"
+
+#: lib/gs-desktop-data.c:69
+msgctxt "Menu of Productivity"
+msgid "Finance"
+msgstr "Maliýe"
+
+#: lib/gs-desktop-data.c:73
+msgctxt "Menu of Productivity"
+msgid "Word Processor"
+msgstr "Tekst prosessory"
+
+#: lib/gs-desktop-data.c:77
+msgctxt "Menu of Utilities"
+msgid "Text Editors"
+msgstr "Tekst redaktorlary"
+
+#: lib/gs-desktop-data.c:80
+msgctxt "Menu of Communication & News"
+msgid "Web Browsers"
+msgstr "Web brauzerler"
+
+#: lib/gs-desktop-data.c:87
+msgctxt "Menu of Audio & Video"
+msgid "All"
+msgstr "Hemmesi"
+
+#: lib/gs-desktop-data.c:90
+msgctxt "Menu of Audio & Video"
+msgid "Featured"
+msgstr "Saýlananlar"
+
+#: lib/gs-desktop-data.c:93
+msgctxt "Menu of Games"
+msgid "Action"
+msgstr "Hereket"
+
+#: lib/gs-desktop-data.c:96
+msgctxt "Menu of Games"
+msgid "Adventure"
+msgstr "Başdan geçirme"
+
+#: lib/gs-desktop-data.c:99
+msgctxt "Menu of Games"
+msgid "Arcade"
+msgstr "Arkada"
+
+#: lib/gs-desktop-data.c:102
+msgctxt "Menu of Games"
+msgid "Blocks"
+msgstr "Bloklar"
+
+#: lib/gs-desktop-data.c:105
+msgctxt "Menu of Games"
+msgid "Board"
+msgstr "Stol oýunlary"
+
+#: lib/gs-desktop-data.c:108
+msgctxt "Menu of Games"
+msgid "Card"
+msgstr "Kart oýunlary"
+
+#: lib/gs-desktop-data.c:111
+msgctxt "Menu of Games"
+msgid "Emulators"
+msgstr "Emulýatorlar"
+
+#: lib/gs-desktop-data.c:114
+msgctxt "Menu of Games"
+msgid "Kids"
+msgstr "Çagalar"
+
+#: lib/gs-desktop-data.c:117
+msgctxt "Menu of Games"
+msgid "Logic"
+msgstr "Logika"
+
+#: lib/gs-desktop-data.c:121
+msgctxt "Menu of Games"
+msgid "Role Playing"
+msgstr "Rol oýunlary"
+
+#: lib/gs-desktop-data.c:124
+msgctxt "Menu of Games"
+msgid "Sports"
+msgstr "Sport"
+
+#: lib/gs-desktop-data.c:127
+msgctxt "Menu of Games"
+msgid "Strategy"
+msgstr "Strategiýa"
+
+#: lib/gs-desktop-data.c:134
+msgctxt "Menu of Communication & News"
+msgid "All"
+msgstr "Hemmesi"
+
+#: lib/gs-desktop-data.c:137
+msgctxt "Menu of Communication & News"
+msgid "Featured"
+msgstr "Saýlananlar"
+
+#: lib/gs-desktop-data.c:140
+msgctxt "Menu of Communication & News"
+msgid "Chat"
+msgstr "Söhbet"
+
+#: lib/gs-desktop-data.c:151
+msgctxt "Menu of Education & Science"
+msgid "All"
+msgstr "Hemmesi"
+
+#: lib/gs-desktop-data.c:158
+msgctxt "Menu of Education & Science"
+msgid "Featured"
+msgstr "Saýlananlar"
+
+#: lib/gs-desktop-data.c:163
+msgctxt "Menu of Education & Science"
+msgid "Artificial Intelligence"
+msgstr "Emeli aň"
+
+#: lib/gs-desktop-data.c:166
+msgctxt "Menu of Education & Science"
+msgid "Astronomy"
+msgstr "Astronomiýa"
+
+#: lib/gs-desktop-data.c:170
+msgctxt "Menu of Education & Science"
+msgid "Chemistry"
+msgstr "Himiýa"
+
+#: lib/gs-desktop-data.c:174
+msgctxt "Menu of Education & Science"
+msgid "Languages"
+msgstr "Diller"
+
+#: lib/gs-desktop-data.c:178
+msgctxt "Menu of Education & Science"
+msgid "Math"
+msgstr "Matematika"
+
+#: lib/gs-desktop-data.c:185
+msgctxt "Menu of Communication & News"
+msgid "News"
+msgstr "Habarlar"
+
+#: lib/gs-desktop-data.c:189
+msgctxt "Menu of Education & Science"
+msgid "Robotics"
+msgstr "Robototehnika"
+
+#: lib/gs-desktop-data.c:192
+msgctxt "Menu of Art"
+msgid "Art"
+msgstr "Sungat"
+
+#: lib/gs-desktop-data.c:195
+msgctxt "Menu of Reference"
+msgid "Biography"
+msgstr "Terjimehal"
+
+#: lib/gs-desktop-data.c:198
+msgctxt "Menu of Reference"
+msgid "Comics"
+msgstr "Komiksler"
+
+#: lib/gs-desktop-data.c:201
+msgctxt "Menu of Reference"
+msgid "Fiction"
+msgstr "Çeper edebiýat"
+
+#: lib/gs-desktop-data.c:204
+msgctxt "Menu of Reference"
+msgid "Health"
+msgstr "Saglyk"
+
+#: lib/gs-desktop-data.c:207
+msgctxt "Menu of Reference"
+msgid "History"
+msgstr "Taryh"
+
+#: lib/gs-desktop-data.c:210
+msgctxt "Menu of Reference"
+msgid "Lifestyle"
+msgstr "Durmuş ýörelgesi"
+
+#: lib/gs-desktop-data.c:213
+msgctxt "Menu of Reference"
+msgid "Politics"
+msgstr "Syýasat"
+
+#: lib/gs-desktop-data.c:216
+msgctxt "Menu of Reference"
+msgid "Sports"
+msgstr "Sport"
+
+#: lib/gs-desktop-data.c:223
+msgctxt "Menu of Developer Tools"
+msgid "All"
+msgstr "Hemmesi"
+
+#: lib/gs-desktop-data.c:226
+msgctxt "Menu of Developer Tools"
+msgid "Featured"
+msgstr "Saýlananlar"
+
+#: lib/gs-desktop-data.c:229
+msgctxt "Menu of Developer Tools"
+msgid "Debuggers"
+msgstr "Ýalňyşlyk düzedijiler"
+
+#: lib/gs-desktop-data.c:232
+msgctxt "Menu of Developer Tools"
+msgid "IDEs"
+msgstr "IDE-ler"
+
+#: lib/gs-desktop-data.c:240
+msgctxt "Menu of Add-ons"
+msgid "Codecs"
+msgstr "Kodekler"
+
+#: lib/gs-desktop-data.c:247
+msgctxt "Menu of Add-ons"
+msgid "Hardware Drivers"
+msgstr "Enjam draýwerleri"
+
+#: lib/gs-desktop-data.c:254
+msgctxt "Menu of Add-ons"
+msgid "Fonts"
+msgstr "Şriftler"
+
+#: lib/gs-desktop-data.c:261
+msgctxt "Menu of Add-ons"
+msgid "Input Sources"
+msgstr "Giriş çeşmeleri"
+
+#: lib/gs-desktop-data.c:268
+msgctxt "Menu of Add-ons"
+msgid "Language Packs"
+msgstr "Dil gaplary"
+
+#: lib/gs-desktop-data.c:275
+msgctxt "Menu of Add-ons"
+msgid "Localization"
+msgstr "Ýerlileşdirme"
+
+#: lib/gs-desktop-data.c:285
+msgid "Create"
+msgstr "Döret"
+
+#: lib/gs-desktop-data.c:287
+msgid "Work"
+msgstr "Iş"
+
+#: lib/gs-desktop-data.c:289
+msgid "Play"
+msgstr "Oýna"
+
+#: lib/gs-desktop-data.c:291
+msgid "Socialize"
+msgstr "Aragatnaşyk"
+
+#: lib/gs-desktop-data.c:293
+msgid "Learn"
+msgstr "Öwren"
+
+#: lib/gs-desktop-data.c:295
+msgid "Develop"
+msgstr "Işläp düz"
+
+#: lib/gs-desktop-data.c:298
+msgid "Codecs"
+msgstr "Kodekler"
+
+#: lib/gs-desktop-data.c:300
+msgid "Hardware Drivers"
+msgstr "Enjam draýwerleri"
+
+#: lib/gs-desktop-data.c:302
+msgid "Fonts"
+msgstr "Şriftler"
+
+#: lib/gs-desktop-data.c:304
+msgid "Input Sources"
+msgstr "Giriş çeşmeleri"
+
+#: lib/gs-desktop-data.c:306
+msgid "Language Packs"
+msgstr "Dil gaplary"
+
+#: lib/gs-desktop-data.c:308
+msgid "Localization"
+msgstr "Ýerlileşdirme"
+
+#: src/gs-dbus-helper.c:291
+msgid "An app"
+msgstr "Bir programma"
+
+#: src/gs-dbus-helper.c:297
+#, c-format
+msgid "%s is requesting additional file format support."
+msgstr "%s goşmaça faýl formaty goldawyny soraýar."
+
+#: src/gs-dbus-helper.c:299
+msgid "Additional MIME Types Required"
+msgstr "Goşmaça MIME görnüşleri gerek"
+
+#: src/gs-dbus-helper.c:303
+#, c-format
+msgid "%s is requesting additional fonts."
+msgstr "%s goşmaça şriftleri soraýar."
+
+#: src/gs-dbus-helper.c:305
+msgid "Additional Fonts Required"
+msgstr "Goşmaça şriftler gerek"
+
+#: src/gs-dbus-helper.c:309
+#, c-format
+msgid "%s is requesting additional multimedia codecs."
+msgstr "%s goşmaça multimedia kodeklerini soraýar."
+
+#: src/gs-dbus-helper.c:311
+msgid "Additional Multimedia Codecs Required"
+msgstr "Goşmaça multimedia kodekleri gerek"
+
+#: src/gs-dbus-helper.c:315
+#, c-format
+msgid "%s is requesting additional printer drivers."
+msgstr "%s goşmaça printer draýwerlerini soraýar."
+
+#: src/gs-dbus-helper.c:317
+msgid "Additional Printer Drivers Required"
+msgstr "Goşmaça printer draýwerleri gerek"
+
+#: src/gs-dbus-helper.c:321
+#, c-format
+msgid "%s is requesting additional packages."
+msgstr "%s goşmaça gaplary soraýar."
+
+#: src/gs-dbus-helper.c:323
+msgid "Additional Packages Required"
+msgstr "Goşmaça gaplar gerek"
+
+#: src/gs-dbus-helper.c:338
+msgid "Find in Software"
+msgstr "Programmalarda tap"
+
+#: src/gs-description-box.c:93 src/gs-description-box.c:348
+msgid "_Show More"
+msgstr "Has köp _görkez"
+
+#: src/gs-description-box.c:93
+msgid "_Show Less"
+msgstr "Has az _görkez"
+
+#: src/gs-details-page.c:377
+msgid "Removing…"
+msgstr "Aýrylýar…"
+
+#: src/gs-details-page.c:392
+msgid "Requires restart to finish install"
+msgstr "Gurnamagy tamamlamak üçin täzeden başlatmak gerek"
+
+#: src/gs-details-page.c:399
+msgid "Requires restart to finish remove"
+msgstr "Aýyrmagy tamamlamak üçin täzeden başlatmak gerek"
+
+#: src/gs-details-page.c:415
+msgid "Pending installation…"
+msgstr "Gurnamaga garaşylýar…"
+
+#: src/gs-details-page.c:421
+msgid "Pending update…"
+msgstr "Täzelenmä garaşylýar…"
+
+#: src/gs-details-page.c:436 src/gs-upgrade-banner.c:180
+msgid "Downloading…"
+msgstr "Ýüklenýär…"
+
+#: src/gs-details-page.c:439
+msgid "Preparing…"
+msgstr "Taýýarlanýar…"
+
+#: src/gs-details-page.c:442
+msgid "Uninstalling…"
+msgstr "Aýrylýar…"
+
+#: src/gs-details-page.c:569
+#, c-format
+msgid "%s is not installed, but it still has data present."
+msgstr "%s gurnalmadyk, ýöne onuň maglumatlary henizem bar."
+
+#: src/gs-details-page.c:1073 src/gs-toast.c:65
+msgid "_Restart"
+msgstr "_Täzeden başlat"
+
+#: src/gs-details-page.c:1079
+msgid "_Enable…"
+msgstr "_Işjeňleşdir…"
+
+#: src/gs-details-page.c:1105
+msgid "_Install…"
+msgstr "_Gurna…"
+
+#: src/gs-details-page.c:1315
+#, c-format
+msgid "%s will appear in US English"
+msgstr "%s ABŞ iňlis dilinde görüner"
+
+#: src/gs-details-page.c:1323
+msgid "This app will appear in US English"
+msgstr "Bu programma ABŞ iňlis dilinde görüner"
+
+#: src/gs-details-page.c:1325
+msgid "This software will appear in US English"
+msgstr "Bu programma üpjünçiligi ABŞ iňlis dilinde görüner"
+
+#: src/gs-details-page.c:1360 src/gs-details-page.ui:36
+msgid "Help _Translate"
+msgstr "_Terjime etmäge kömek et"
+
+#: src/gs-details-page.c:1425
+#, c-format
+msgid "Other Apps by %s"
+msgstr "%s tarapyndan beýleki programmalar"
+
+#: src/gs-details-page.c:1461
+#, c-format
+msgid "Developer %s has proven the ownership of %s"
+msgstr "Işläp düzüji %s %s eýeçiligini subut etdi"
+
+#: src/gs-details-page.c:1464
+#, c-format
+msgid "Developer has proven the ownership of %s"
+msgstr "Işläp düzüji %s eýeçiligini subut etdi"
+
+#: src/gs-details-page.c:1827
+msgid "You need internet access to write a review"
+msgstr "Syn ýazmak üçin internet girişi gerek"
+
+#: src/gs-details-page.c:1930
+msgid "This app is no longer receiving updates, including security fixes"
+msgstr ""
+"Bu programma indi täzelenme, şol sanda howpsuzlyk düzedişlerini almaýar"
+
+#: src/gs-details-page.c:1931
+msgid ""
+"This app is already provided by your distribution and should not be "
+"replaced."
+msgstr ""
+"Bu programma eýýäm paýlaýyşyňyz tarapyndan berilýär we çalşylmaly däl."
+
+#: src/gs-details-page.c:1932
+msgid ""
+"This app doesn’t provide any links to a website, code repository or issue "
+"tracker."
+msgstr ""
+"Bu programma web saýta, kod ammaryna ýa-da mesele yzarlaýja hiç hili "
+"salgylanma bermeýär."
+
+#: src/gs-details-page.c:1934
+msgid "This software is no longer receiving updates, including security fixes"
+msgstr ""
+"Bu programma üpjünçiligi indi täzelenme, şol sanda howpsuzlyk düzedişlerini "
+"almaýar"
+
+#: src/gs-details-page.c:1935
+msgid ""
+"This software is already provided by your distribution and should not be "
+"replaced."
+msgstr ""
+"Bu programma üpjünçiligi eýýäm paýlaýyşyňyz tarapyndan berilýär we "
+"çalşylmaly däl."
+
+#: src/gs-details-page.c:1936
+msgid ""
+"This software doesn’t provide any links to a website, code repository or "
+"issue tracker."
+msgstr ""
+"Bu programma üpjünçiligi web saýta, kod ammaryna ýa-da mesele yzarlaýja hiç "
+"hili salgylanma bermeýär."
+
+#: src/gs-details-page.c:2026 src/gs-details-page.c:2043
+#, c-format
+msgid ""
+"Software failed to retrieve information for “%s” and is unable to show the "
+"details for this app."
+msgstr ""
+"Programmalar “%s” üçin maglumat alyp bilmedi we bu programmanyň jikme-"
+"jikliklerini görkezip bilmeýär."
+
+#: src/gs-details-page.c:2411
+msgid "Invalid review response received from server"
+msgstr "Serwerden nädogry syn jogaby alyndy"
+
+#: src/gs-details-page.c:2421
+#, c-format
+msgid "Failed to submit review for “%s”: %s"
+msgstr "“%s” üçin syny iberip bolmady: %s"
+
+#: src/gs-details-page.ui:7
+msgid "Details page"
+msgstr "Jikme-jiklikler sahypasy"
+
+#: src/gs-details-page.ui:22
+msgid "Loading App Details"
+msgstr "Programmanyň jikme-jiklikleri ýüklenýär"
+
+#: src/gs-details-page.ui:146
+msgid "Verified"
+msgstr "Tassyklanan"
+
+#: src/gs-details-page.ui:220
+msgid "_Open"
+msgstr "_Aç"
+
+#: src/gs-details-page.ui:236 plugins/packagekit/gs-packagekit-task.c:159
+msgid "_Update"
+msgstr "_Täzele"
+
+#: src/gs-details-page.ui:254 src/gs-details-page.ui:264
+msgid "Uninstall"
+msgstr "Aýyr"
+
+#: src/gs-details-page.ui:453 src/gs-installed-page.ui:126
+msgid "Add-ons"
+msgstr "Goşmaçalar"
+
+#: src/gs-details-page.ui:606
+msgid "This app can only be used when there is an active internet connection."
+msgstr "Bu programmany diňe işjeň internet birikmesi bolanda ulanyp bolýar."
+
+#: src/gs-details-page.ui:629
+msgid "Software Repository Included"
+msgstr "Programma ammary goşulan"
+
+#: src/gs-details-page.ui:639
+msgid ""
+"This app includes a software repository which provides updates, as well as "
+"access to other software."
+msgstr ""
+"Bu programmada täzelenmeleri berýän we beýleki programmalara girmäge "
+"mümkinçilik berýän programma ammary bar."
+
+#: src/gs-details-page.ui:667
+msgid "No Software Repository Included"
+msgstr "Programma ammary goşulmadyk"
+
+#: src/gs-details-page.ui:677
+msgid ""
+"This app does not include a software repository. It will not be updated with"
+" new versions."
+msgstr ""
+"Bu programmada programma ammary ýok. Ol täze wersiýalar bilen täzelenmez."
+
+#: src/gs-details-page.ui:736
+msgid "Software Repository Identified"
+msgstr "Programma ammary tanaldy"
+
+#: src/gs-details-page.ui:746
+msgid ""
+"Adding this software repository will give you access to additional software "
+"and upgrades."
+msgstr ""
+"Bu programma ammaryny goşmak size goşmaça programmalara we kämilleşdirmelere"
+" girmäge mümkinçilik berer."
+
+#: src/gs-details-page.ui:753
+msgid "Only use software repositories that you trust."
+msgstr "Diňe ynanýan programma ammarlaryňyzy ulanyň."
+
+#: src/gs-details-page.ui:794
+msgid "Clear app data"
+msgstr "Programma maglumatlaryny arassala"
+
+#: src/gs-details-page.ui:811
+msgid "D_elete Data"
+msgstr "Maglumatlary _poz"
+
+#: src/gs-details-page.ui:887
+msgid "No Metadata"
+msgstr "Metamaglumat ýok"
+
+#: src/gs-details-page.ui:924
+msgid "Project _Website"
+msgstr "Taslamanyň _web saýty"
+
+#: src/gs-details-page.ui:940
+msgid "_Donate"
+msgstr "_Haýyr-sahawat"
+
+#: src/gs-details-page.ui:956
+msgid "Contribute _Translations"
+msgstr "_Terjimelere goşant goş"
+
+#: src/gs-details-page.ui:972
+msgid "_Report an Issue"
+msgstr "Mesele barada _habar ber"
+
+#: src/gs-details-page.ui:988
+msgid "_Help"
+msgstr "_Kömek"
+
+#: src/gs-details-page.ui:1004
+msgctxt "verb"
+msgid "_Contact"
+msgstr "_Habarlaş"
+
+#: src/gs-details-page.ui:1085
+msgid "Write R_eview"
+msgstr "_Syn ýaz"
+
+#: src/gs-details-page.ui:1102
+msgid "All Reviews"
+msgstr "Ähli synlar"
+
+#: src/gs-details-page.ui:1174
+msgid "Unable to Show App Details"
+msgstr "Programmanyň jikme-jikliklerini görkezip bolmaýar"
+
+#: src/gs-dkms-dialog.c:66
+msgid "Failed to prepare reboot"
+msgstr "Täzeden başlatmaga taýýarlap bolmady"
+
+#: src/gs-dkms-dialog.c:92
+msgid "Unknown error"
+msgstr "Näbelli ýalňyşlyk"
+
+#: src/gs-dkms-dialog.c:98
+msgid "The key was not found"
+msgstr "Açar tapylmady"
+
+#: src/gs-dkms-dialog.c:101
+msgid "The key is not enrolled"
+msgstr "Açar hasaba alynmadyk"
+
+#: src/gs-dkms-dialog.ui:17 src/gs-dkms-dialog.ui:108
+msgid "MOK Enrollment Required"
+msgstr "MOK hasaba almak gerek"
+
+#: src/gs-dkms-dialog.ui:36
+msgid "_Next"
+msgstr "_Indiki"
+
+#: src/gs-dkms-dialog.ui:55
+msgid ""
+"This device has Secure Boot enabled. To allow new drivers to be enabled, a "
+"new machine owner key (MOK) must be enrolled. The process requires a "
+"password to be entered later in the process. Please note down the following "
+"password associated with the key:"
+msgstr ""
+"Bu enjamda Howpsuz ýükleme işjeň. Täze draýwerleriň işjeňleşdirilmegine "
+"rugsat bermek üçin täze maşyn eýesiniň açary (MOK) hasaba alynmaly. Bu amal "
+"soňra açar sözüň girizilmegini talap edýär. Açar bilen baglanyşykly aşakdaky"
+" açar sözi ýazyp alyň:"
+
+#: src/gs-dkms-dialog.ui:83
+msgid "I have made a note of the MOK _password"
+msgstr "MOK _açar sözüni ýazyp aldym"
+
+#: src/gs-dkms-dialog.ui:128
+msgid "_Restart & Enroll…"
+msgstr "_Täzeden başlat we hasaba al…"
+
+#: src/gs-dkms-dialog.ui:149
+msgid "Setup Instructions: Please Read Carefully"
+msgstr "Sazlamak görkezmeleri: Üns bilen okaň"
+
+#: src/gs-dkms-dialog.ui:166
+msgid ""
+"After restart, a device setup screen will be shown. To enable new drivers, "
+"proceed through the setup steps:"
+msgstr ""
+"Täzeden başlanandan soň enjamy sazlamak ekrany görkeziler. Täze draýwerleri "
+"işjeňleşdirmek üçin sazlamak ädimlerinden geçiň:"
+
+#: src/gs-dkms-dialog.ui:179
+msgid ""
+"• Select “Enroll MOK”\n"
+"• Select “Yes” to enroll keys\n"
+"• Enter the MOK password when prompted\n"
+"• Then select “Reboot”"
+msgstr ""
+"• “Enroll MOK” saýlaň\n"
+"• Açarlary hasaba almak üçin “Yes” saýlaň\n"
+"• Soralanda MOK açar sözüni giriziň\n"
+"• Soňra “Reboot” saýlaň"
+
+#: src/gs-dkms-dialog.ui:211
+msgid "Security Implications"
+msgstr "Howpsuzlyk netijeleri"
+
+#: src/gs-dkms-dialog.ui:230
+msgid ""
+"After successful key enrollment, be aware that any future updates to the "
+"module or any other module will be implicitly trusted. All future updates "
+"will happen transparently with no interaction and or authorization."
+msgstr ""
+"Açar üstünlikli hasaba alnandan soň, moduluň ýa-da islendik beýleki moduluň "
+"geljekdäki ähli täzelenmeleriniň ýaşyryn ynanyljakdygyny bilip goýuň. "
+"Geljekdäki ähli täzelenmeler hiç hili täsirleşmesiz we ygtyýarlyksyz "
+"görünmän bolar."
+
+#: src/gs-dkms-dialog.ui:244
+msgid ""
+"Further guidance can be found on the <a "
+"href=\"https://docs.fedoraproject.org/en-US/quick-docs/mok-"
+"enrollment/\">docs page</a>."
+msgstr ""
+"Goşmaça görkezmeleri <a href=\"https://docs.fedoraproject.org/en-US/quick-"
+"docs/mok-enrollment/\">resminama sahypasynda</a> tapyp bilersiňiz."
+
+#: lib/gs-external-appstream-utils.c:293
+msgid "Downloading extra metadata files…"
+msgstr "Goşmaça metamaglumat faýllary ýüklenýär…"
+
+#: src/gs-extras-page.c:142
+msgid " and "
+msgstr " we "
+
+#: src/gs-extras-page.c:145
+msgid ", "
+msgstr ", "
+
+#: src/gs-extras-page.c:171
+#, c-format
+msgid "Available fonts for the %s script"
+msgid_plural "Available fonts for the %s scripts"
+msgstr[0] "%s ýazuw ulgamy üçin elýeterli şriftler"
+
+#: src/gs-extras-page.c:179
+#, c-format
+msgid "Available software for %s"
+msgid_plural "Available software for %s"
+msgstr[0] "%s üçin elýeterli programmalar"
+
+#: src/gs-extras-page.c:225
+msgid "Requested software not found"
+msgstr "Soralan programma tapylmady"
+
+#: src/gs-extras-page.c:227
+msgid "Failed to find requested software"
+msgstr "Soralan programmany tapyp bolmady"
+
+#: src/gs-extras-page.c:409
+#, c-format
+msgid "%s not found"
+msgstr "%s tapylmady"
+
+#: src/gs-extras-page.c:413
+msgid "on the website"
+msgstr "web saýtda"
+
+#: src/gs-extras-page.c:420
+#, c-format
+msgid "No apps are available that provide the file %s."
+msgstr "%s faýlyny berýän programma ýok."
+
+#: src/gs-extras-page.c:424 src/gs-extras-page.c:435 src/gs-extras-page.c:446
+#, c-format
+msgid ""
+"Information about %s, as well as options for how to get missing apps might "
+"be found %s."
+msgstr ""
+"%s barada maglumat, şeýle hem ýetmeýän programmalary nädip almalydygy barada"
+" opsiýalar %s tapylyp bilner."
+
+#: src/gs-extras-page.c:431 src/gs-extras-page.c:453
+#, c-format
+msgid "No apps are available for %s support."
+msgstr "%s goldawy üçin programma ýok."
+
+#: src/gs-extras-page.c:442
+#, c-format
+msgid "%s is not available."
+msgstr "%s elýeterli däl."
+
+#: src/gs-extras-page.c:457
+#, c-format
+msgid ""
+"Information about %s, as well as options for how to get an app that can "
+"support this format might be found %s."
+msgstr ""
+"%s barada maglumat, şeýle hem bu formaty goldap bilýän programmany nädip "
+"almalydygy barada opsiýalar %s tapylyp bilner."
+
+#: src/gs-extras-page.c:464
+#, c-format
+msgid "No fonts are available for the %s script support."
+msgstr "%s ýazuw ulgamyny goldamak üçin şrift ýok."
+
+#: src/gs-extras-page.c:468
+#, c-format
+msgid ""
+"Information about %s, as well as options for how to get additional fonts "
+"might be found %s."
+msgstr ""
+"%s barada maglumat, şeýle hem goşmaça şriftleri nädip almalydygy barada "
+"opsiýalar %s tapylyp bilner."
+
+#: src/gs-extras-page.c:475
+#, c-format
+msgid "No addon codecs are available for the %s format."
+msgstr "%s formaty üçin goşmaça kodek ýok."
+
+#: src/gs-extras-page.c:479
+#, c-format
+msgid ""
+"Information about %s, as well as options for how to get a codec that can "
+"play this format might be found %s."
+msgstr ""
+"%s barada maglumat, şeýle hem bu formaty çalyp bilýän kodegi nädip "
+"almalydygy barada opsiýalar %s tapylyp bilner."
+
+#: src/gs-extras-page.c:486
+#, c-format
+msgid "No Plasma resources are available for %s support."
+msgstr "%s goldawy üçin Plasma serişdesi ýok."
+
+#: src/gs-extras-page.c:490
+#, c-format
+msgid ""
+"Information about %s, as well as options for how to get additional Plasma "
+"resources might be found %s."
+msgstr ""
+"%s barada maglumat, şeýle hem goşmaça Plasma serişdelerini nädip almalydygy "
+"barada opsiýalar %s tapylyp bilner."
+
+#: src/gs-extras-page.c:497
+#, c-format
+msgid "No printer drivers are available for %s."
+msgstr "%s üçin printer draýweri ýok."
+
+#: src/gs-extras-page.c:501
+#, c-format
+msgid ""
+"Information about %s, as well as options for how to get a driver that "
+"supports this printer might be found %s."
+msgstr ""
+"%s barada maglumat, şeýle hem bu printeri goldaýan draýweri nädip almalydygy"
+" barada opsiýalar %s tapylyp bilner."
+
+#: src/gs-extras-page.c:547
+msgid "the documentation"
+msgstr "resminamada"
+
+#: src/gs-extras-page.c:553
+#, c-format
+msgid ""
+"Unable to find the %s requested by %s. Please see %s for more information."
+msgid_plural ""
+"Unable to find the %s requested by %s. Please see %s for more information."
+msgstr[0] ""
+"%2$s tarapyndan soralan %1$s tapylmady. Goşmaça maglumat üçin %3$s serediň."
+
+#: src/gs-extras-page.c:562
+#, c-format
+msgid ""
+"Unable to find the %s you were searching for. Please see %s for more "
+"information."
+msgid_plural ""
+"Unable to find the %s you were searching for. Please see %s for more "
+"information."
+msgstr[0] "Gözleýän %s tapylmady. Goşmaça maglumat üçin %s serediň."
+
+#: src/gs-extras-page.c:640 src/gs-extras-page.c:697 src/gs-extras-page.c:737
+#, c-format
+msgid "Failed to find any search results: %s"
+msgstr "Hiç hili gözleg netijesi tapylmady: %s"
+
+#: src/gs-extras-page.c:954
+#, c-format
+msgid "%s file format"
+msgstr "%s faýl formaty"
+
+#: src/gs-extras-page.c:1312
+msgid "Install _All"
+msgstr "_Hemmesini gurna"
+
+#: src/gs-extras-page.c:1342
+msgid "Unable to Find Requested Software"
+msgstr "Soralan programmany tapyp bolmaýar"
+
+#: src/gs-extras-page.ui:7
+msgid "Codecs page"
+msgstr "Kodekler sahypasy"
+
+#: src/gs-extras-page.ui:81
+msgid "No Results Found"
+msgstr "Netije tapylmady"
+
+#: src/gs-extras-page.ui:93
+msgid "Unable To Perform Search"
+msgstr "Gözlegi ýerine ýetirip bolmaýar"
+
+#: src/gs-featured-carousel.ui:43
+msgid "Previous"
+msgstr "Öňki"
+
+#: src/gs-featured-carousel.ui:66
+msgid "Next"
+msgstr "Indiki"
+
+#: src/gs-featured-carousel.ui:83
+msgid "Featured Apps List"
+msgstr "Saýlanan programmalaryň sanawy"
+
+#: src/gs-hardware-support-context-dialog.c:589
+#: src/gs-hardware-support-context-dialog.c:598
+msgid "Desktop Support"
+msgstr "Iş stoly goldawy"
+
+#: src/gs-hardware-support-context-dialog.c:590
+#: src/gs-hardware-support-context-dialog.c:599
+msgid "Supports being used on a large screen"
+msgstr "Uly ekranda ulanylmagy goldaýar"
+
+#: src/gs-hardware-support-context-dialog.c:592
+msgid "Desktop Support Unknown"
+msgstr "Iş stoly goldawy näbelli"
+
+#: src/gs-hardware-support-context-dialog.c:593
+msgid "Not enough information to know if large screens are supported"
+msgstr "Uly ekranlaryň goldanylýandygyny bilmek üçin maglumat ýeterlik däl"
+
+#: src/gs-hardware-support-context-dialog.c:596
+msgid "Requires a large screen"
+msgstr "Uly ekran gerek"
+
+#: src/gs-hardware-support-context-dialog.c:601
+msgid "Desktop Not Supported"
+msgstr "Iş stoly goldanmaýar"
+
+#: src/gs-hardware-support-context-dialog.c:602
+msgid "Cannot be used on a large screen"
+msgstr "Uly ekranda ulanyp bolmaýar"
+
+#: src/gs-hardware-support-context-dialog.c:609
+#: src/gs-hardware-support-context-dialog.c:618
+msgid "Mobile Support"
+msgstr "Mobil goldaw"
+
+#: src/gs-hardware-support-context-dialog.c:610
+#: src/gs-hardware-support-context-dialog.c:619
+msgid "Supports being used on a small screen"
+msgstr "Kiçi ekranda ulanylmagy goldaýar"
+
+#: src/gs-hardware-support-context-dialog.c:612
+msgid "Mobile Support Unknown"
+msgstr "Mobil goldaw näbelli"
+
+#: src/gs-hardware-support-context-dialog.c:613
+msgid "Not enough information to know if small screens are supported"
+msgstr "Kiçi ekranlaryň goldanylýandygyny bilmek üçin maglumat ýeterlik däl"
+
+#: src/gs-hardware-support-context-dialog.c:616
+msgid "Requires a small screen"
+msgstr "Kiçi ekran gerek"
+
+#: src/gs-hardware-support-context-dialog.c:621
+msgid "Mobile Not Supported"
+msgstr "Mobil goldanmaýar"
+
+#: src/gs-hardware-support-context-dialog.c:622
+msgid "Cannot be used on a small screen"
+msgstr "Kiçi ekranda ulanyp bolmaýar"
+
+#: src/gs-hardware-support-context-dialog.c:645
+#: src/gs-hardware-support-context-dialog.c:654
+msgid "Keyboard Support"
+msgstr "Klawiatura goldawy"
+
+#: src/gs-hardware-support-context-dialog.c:648
+msgid "Keyboard Support Unknown"
+msgstr "Klawiatura goldawy näbelli"
+
+#: src/gs-hardware-support-context-dialog.c:649
+msgid "Not enough information to know if keyboards are supported"
+msgstr "Klawiaturalaryň goldanylýandygyny bilmek üçin maglumat ýeterlik däl"
+
+#: src/gs-hardware-support-context-dialog.c:651
+msgid "Keyboard Required"
+msgstr "Klawiatura gerek"
+
+#: src/gs-hardware-support-context-dialog.c:655
+msgid "Supports keyboards"
+msgstr "Klawiaturalary goldaýar"
+
+#: src/gs-hardware-support-context-dialog.c:657
+msgid "Keyboard Not Supported"
+msgstr "Klawiatura goldanmaýar"
+
+#: src/gs-hardware-support-context-dialog.c:658
+msgid "Cannot be used with a keyboard"
+msgstr "Klawiatura bilen ulanyp bolmaýar"
+
+#: src/gs-hardware-support-context-dialog.c:665
+#: src/gs-hardware-support-context-dialog.c:674
+msgid "Mouse Support"
+msgstr "Syçan goldawy"
+
+#: src/gs-hardware-support-context-dialog.c:666
+#: src/gs-hardware-support-context-dialog.c:672
+msgid "Requires a mouse or pointing device"
+msgstr "Syçan ýa-da görkeziji enjam gerek"
+
+#: src/gs-hardware-support-context-dialog.c:668
+msgid "Mouse Support Unknown"
+msgstr "Syçan goldawy näbelli"
+
+#: src/gs-hardware-support-context-dialog.c:669
+msgid ""
+"Not enough information to know if mice or pointing devices are supported"
+msgstr ""
+"Syçanlaryň ýa-da görkeziji enjamlaryň goldanylýandygyny bilmek üçin maglumat"
+" ýeterlik däl"
+
+#: src/gs-hardware-support-context-dialog.c:671
+msgid "Mouse Required"
+msgstr "Syçan gerek"
+
+#: src/gs-hardware-support-context-dialog.c:675
+msgid "Supports mice and pointing devices"
+msgstr "Syçanlary we görkeziji enjamlary goldaýar"
+
+#: src/gs-hardware-support-context-dialog.c:677
+msgid "Mouse Not Supported"
+msgstr "Syçan goldanmaýar"
+
+#: src/gs-hardware-support-context-dialog.c:678
+msgid "Cannot be used with a mouse or pointing device"
+msgstr "Syçan ýa-da görkeziji enjam bilen ulanyp bolmaýar"
+
+#: src/gs-hardware-support-context-dialog.c:685
+#: src/gs-hardware-support-context-dialog.c:694
+msgid "Touchscreen Support"
+msgstr "Sensor ekran goldawy"
+
+#: src/gs-hardware-support-context-dialog.c:688
+msgid "Touchscreen Support Unknown"
+msgstr "Sensor ekran goldawy näbelli"
+
+#: src/gs-hardware-support-context-dialog.c:689
+msgid "Not enough information to know if touchscreens are supported"
+msgstr "Sensor ekranlaryň goldanylýandygyny bilmek üçin maglumat ýeterlik däl"
+
+#: src/gs-hardware-support-context-dialog.c:691
+msgid "Touchscreen Required"
+msgstr "Sensor ekran gerek"
+
+#: src/gs-hardware-support-context-dialog.c:695
+msgid "Supports touchscreens"
+msgstr "Sensor ekranlary goldaýar"
+
+#: src/gs-hardware-support-context-dialog.c:697
+msgid "Touchscreen Not Supported"
+msgstr "Sensor ekran goldanmaýar"
+
+#: src/gs-hardware-support-context-dialog.c:698
+msgid "Cannot be used with a touchscreen"
+msgstr "Sensor ekran bilen ulanyp bolmaýar"
+
+#: src/gs-hardware-support-context-dialog.c:711
+msgid "Gamepad Required"
+msgstr "Geýmpad gerek"
+
+#: src/gs-hardware-support-context-dialog.c:712
+msgid "Requires a gamepad"
+msgstr "Geýmpad gerek"
+
+#: src/gs-hardware-support-context-dialog.c:714
+msgid "Gamepad Support"
+msgstr "Geýmpad goldawy"
+
+#: src/gs-hardware-support-context-dialog.c:715
+msgid "Supports gamepads"
+msgstr "Geýmpadlary goldaýar"
+
+#: src/gs-hardware-support-context-dialog.c:724
+#, c-format
+msgid "%s probably works on this device"
+msgstr "%s bu enjamda belki işleýär"
+
+#: src/gs-hardware-support-context-dialog.c:731
+#, c-format
+msgid "%s works on this device"
+msgstr "%s bu enjamda işleýär"
+
+#: src/gs-hardware-support-context-dialog.c:738
+#, c-format
+msgid "%s possibly works on this device"
+msgstr "%s bu enjamda işlemegi mümkin"
+
+#: src/gs-hardware-support-context-dialog.c:745
+#, c-format
+msgid "%s will not work properly on this device"
+msgstr "%s bu enjamda dogry işlemez"
+
+#: src/gs-hardware-support-context-dialog.c:752
+#, c-format
+msgid "%s will not work on this device"
+msgstr "%s bu enjamda işlemez"
+
+#: src/gs-hardware-support-context-dialog.ui:6
+msgid "Hardware Support"
+msgstr "Enjam goldawy"
+
+#: src/gs-help-overlay.ui:13
+msgid "Navigation"
+msgstr "Nawigasiýa"
+
+#: src/gs-help-overlay.ui:18
+msgid "Navigate to Explore Page"
+msgstr "Gözden geçir sahypasyna geç"
+
+#: src/gs-help-overlay.ui:24
+msgid "Navigate to Installed Page"
+msgstr "Gurnalanlar sahypasyna geç"
+
+#: src/gs-help-overlay.ui:30
+msgid "Navigate to Updates Page"
+msgstr "Täzelenmeler sahypasyna geç"
+
+#: src/gs-help-overlay.ui:36
+msgid "Open Search Bar"
+msgstr "Gözleg setirini aç"
+
+#: src/gs-help-overlay.ui:44
+msgid "Windows"
+msgstr "Penjireler"
+
+#: src/gs-help-overlay.ui:49
+msgid "Open Preferences"
+msgstr "Sazlamalary aç"
+
+#: src/gs-help-overlay.ui:55
+msgid "Open Software Repositories"
+msgstr "Programma ammarlaryny aç"
+
+#: src/gs-help-overlay.ui:63
+msgid "Help"
+msgstr "Kömek"
+
+#: src/gs-help-overlay.ui:68
+msgid "Open Keyboard Shortcuts"
+msgstr "Klawiatura gysga ýollaryny aç"
+
+#: src/gs-installed-page.c:820
+msgctxt "List of installed apps"
+msgid "Installed"
+msgstr "Gurnalan"
+
+#: src/gs-installed-page.ui:7
+msgid "Installed page"
+msgstr "Gurnalanlar sahypasy"
+
+#: src/gs-installed-page.ui:46
+msgid "In Progress"
+msgstr "Dowam edýär"
+
+#: src/gs-installed-page.ui:66 plugins/flatpak/gs-flatpak-utils.c:107
+msgid "Apps"
+msgstr "Programmalar"
+
+#: src/gs-installed-page.ui:86
+msgid "Web Apps"
+msgstr "Web programmalar"
+
+#: src/gs-installed-page.ui:106
+msgid "System Apps"
+msgstr "Ulgam programmalary"
+
+#: src/gs-license-tile.c:102
+msgid "Community Built"
+msgstr "Jemgyýet tarapyndan döredilen"
+
+#: src/gs-license-tile.c:113 src/gs-license-tile.ui:87
+msgid "_Get Involved"
+msgstr "_Gatnaş"
+
+#: src/gs-license-tile.c:121
+#, c-format
+msgid ""
+"This app is developed in the open by an international community, and released under the <a href=\"%s\">%s license</a>.\n"
+"\n"
+"You can participate and help make it even better."
+msgstr ""
+"Bu programma halkara jemgyýet tarapyndan açyk işlenip düzülýär we <a href=\"%s\">%s ygtyýarnamasy</a> boýunça çykarylýar.\n"
+"\n"
+"Siz gatnaşyp, ony has-da gowulandyrmaga kömek edip bilersiňiz."
+
+#: src/gs-license-tile.c:128
+#, c-format
+msgid ""
+"This app is developed in the open by an international community, and released under the %s license.\n"
+"\n"
+"You can participate and help make it even better."
+msgstr ""
+"Bu programma halkara jemgyýet tarapyndan açyk işlenip düzülýär we %s ygtyýarnamasy boýunça çykarylýar.\n"
+"\n"
+"Siz gatnaşyp, ony has-da gowulandyrmaga kömek edip bilersiňiz."
+
+#: src/gs-license-tile.c:135
+#, c-format
+msgid ""
+"This software is developed in the open by an international community, and released under the <a href=\"%s\">%s license</a>.\n"
+"\n"
+"You can participate and help make it even better."
+msgstr ""
+"Bu programma üpjünçiligi halkara jemgyýet tarapyndan açyk işlenip düzülýär we <a href=\"%s\">%s ygtyýarnamasy</a> boýunça çykarylýar.\n"
+"\n"
+"Siz gatnaşyp, ony has-da gowulandyrmaga kömek edip bilersiňiz."
+
+#: src/gs-license-tile.c:142
+#, c-format
+msgid ""
+"This software is developed in the open by an international community, and released under the %s license.\n"
+"\n"
+"You can participate and help make it even better."
+msgstr ""
+"Bu programma üpjünçiligi halkara jemgyýet tarapyndan açyk işlenip düzülýär we %s ygtyýarnamasy boýunça çykarylýar.\n"
+"\n"
+"Siz gatnaşyp, ony has-da gowulandyrmaga kömek edip bilersiňiz."
+
+#: src/gs-license-tile.c:148 src/gs-safety-context-dialog.c:409
+msgid "Unknown License"
+msgstr "Näbelli ygtyýarnama"
+
+#: src/gs-license-tile.c:154 src/gs-license-tile.c:172
+#: src/gs-license-tile.c:196
+msgid "_Learn More"
+msgstr "Has köp _öwren"
+
+#: src/gs-license-tile.c:157
+msgid ""
+"This app does not specify what license it is developed under, and may be proprietary. It may be insecure in ways that are hard to detect, and it may change without oversight.\n"
+"\n"
+"You may or may not be able to contribute to this app."
+msgstr ""
+"Bu programma haýsy ygtyýarnama boýunça işlenip düzülýändigini görkezmeýär we hususy bolup biler. Ol tapmak kyn bolan ýollar bilen howpsuz bolmazlygy we gözegçiliksiz üýtgemegi mümkin.\n"
+"\n"
+"Bu programma goşant goşup bilmegiňiz ýa-da bilmezligiňiz mümkin."
+
+#: src/gs-license-tile.c:161
+msgid ""
+"This software does not specify what license it is developed under, and may be proprietary. It may be insecure in ways that are hard to detect, and it may change without oversight.\n"
+"\n"
+"You may or may not be able to contribute to this software."
+msgstr ""
+"Bu programma üpjünçiligi haýsy ygtyýarnama boýunça işlenip düzülýändigini görkezmeýär we hususy bolup biler. Ol tapmak kyn bolan ýollar bilen howpsuz bolmazlygy we gözegçiliksiz üýtgemegi mümkin.\n"
+"\n"
+"Bu programma üpjünçiligine goşant goşup bilmegiňiz ýa-da bilmezligiňiz mümkin."
+
+#: src/gs-license-tile.c:166 src/gs-safety-context-dialog.c:574
+msgid "Proprietary"
+msgstr "Hususy"
+
+#: src/gs-license-tile.c:175
+msgid ""
+"This app is not developed in the open, so only its developers know how it works. It may be insecure in ways that are hard to detect, and it may change without oversight.\n"
+"\n"
+"You may not be able to contribute to this app."
+msgstr ""
+"Bu programma açyk işlenip düzülmeýär, şonuň üçin onuň nähili işleýändigini diňe işläp düzüjileri bilýär. Ol tapmak kyn bolan ýollar bilen howpsuz bolmazlygy we gözegçiliksiz üýtgemegi mümkin.\n"
+"\n"
+"Bu programma goşant goşup bilmezligiňiz mümkin."
+
+#: src/gs-license-tile.c:179
+msgid ""
+"This software is not developed in the open, so only its developers know how it works. It may be insecure in ways that are hard to detect, and it may change without oversight.\n"
+"\n"
+"You may not be able to contribute to this software."
+msgstr ""
+"Bu programma üpjünçiligi açyk işlenip düzülmeýär, şonuň üçin onuň nähili işleýändigini diňe işläp düzüjileri bilýär. Ol tapmak kyn bolan ýollar bilen howpsuz bolmazlygy we gözegçiliksiz üýtgemegi mümkin.\n"
+"\n"
+"Bu programma üpjünçiligine goşant goşup bilmezligiňiz mümkin."
+
+#: src/gs-license-tile.c:190 src/gs-safety-context-dialog.c:446
+msgid "Special License"
+msgstr "Aýratyn ygtyýarnama"
+
+#: src/gs-license-tile.c:201
+#, c-format
+msgid ""
+"This app is developed under the special license <a href=\"%s\">%s</a>.\n"
+"\n"
+"You may or may not be able to contribute to this app."
+msgstr ""
+"Bu programma <a href=\"%s\">%s</a> aýratyn ygtyýarnamasy boýunça işlenip düzülýär.\n"
+"\n"
+"Bu programma goşant goşup bilmegiňiz ýa-da bilmezligiňiz mümkin."
+
+#: src/gs-license-tile.c:208
+#, c-format
+msgid ""
+"This app is developed under the special license “%s”.\n"
+"\n"
+"You may or may not be able to contribute to this app."
+msgstr ""
+"Bu programma “%s” aýratyn ygtyýarnamasy boýunça işlenip düzülýär.\n"
+"\n"
+"Bu programma goşant goşup bilmegiňiz ýa-da bilmezligiňiz mümkin."
+
+#: src/gs-license-tile.c:215
+#, c-format
+msgid ""
+"This software is developed under the special license <a href=\"%s\">%s</a>.\n"
+"\n"
+"You may or may not be able to contribute to this software."
+msgstr ""
+"Bu programma üpjünçiligi <a href=\"%s\">%s</a> aýratyn ygtyýarnamasy boýunça işlenip düzülýär.\n"
+"\n"
+"Bu programma üpjünçiligine goşant goşup bilmegiňiz ýa-da bilmezligiňiz mümkin."
+
+#: src/gs-license-tile.c:223
+#, c-format
+msgid ""
+"This software is developed under the special license “%s”.\n"
+"\n"
+"You may or may not be able to contribute to this software."
+msgstr ""
+"Bu programma üpjünçiligi “%s” aýratyn ygtyýarnamasy boýunça işlenip düzülýär.\n"
+"\n"
+"Bu programma üpjünçiligine goşant goşup bilmegiňiz ýa-da bilmezligiňiz mümkin."
+
+#: src/gs-loading-page.c:80
+msgid "Refreshing Data"
+msgstr "Maglumatlar täzelenýär"
+
+#: src/gs-loading-page.ui:7
+msgid "Loading page"
+msgstr "Sahypa ýüklenýär"
+
+#: src/gs-loading-page.ui:12
+msgid "Starting Up"
+msgstr "Başlanýar"
+
+#: src/gs-origin-popover-row.c:105
+msgid "Unknown source"
+msgstr "Näbelli çeşme"
+
+#: src/gs-origin-popover-row.ui:105
+msgid "Beta"
+msgstr "Beta"
+
+#: src/gs-origin-popover-row.ui:131
+msgid "User"
+msgstr "Ulanyjy"
+
+#: src/gs-os-update-page.c:237
+msgid "Additions"
+msgstr "Goşulanlar"
+
+#: src/gs-os-update-page.c:241
+msgid "Removals"
+msgstr "Aýrylanlar"
+
+#: src/gs-os-update-page.c:245
+msgctxt "Packages to be updated during a system upgrade"
+msgid "Updates"
+msgstr "Täzelenmeler"
+
+#: src/gs-os-update-page.c:249
+msgid "Downgrades"
+msgstr "Köne wersiýa geçişler"
+
+#: src/gs-overview-page.c:735
+msgid "selected external sources"
+msgstr "saýlanan daşky çeşmeler"
+
+#: src/gs-overview-page.c:739
+#, c-format
+msgid ""
+"Provides access to additional software from %s. Some proprietary software is included.\n"
+"\n"
+"You can enable those repositories later in Software Repositories preferences."
+msgstr ""
+"%s-dan goşmaça programmalara girmäge mümkinçilik berýär. Käbir hususy programmalar hem bar.\n"
+"\n"
+"Bu ammarlary soňra Programma ammarlary sazlamalarynda işjeňleşdirip bilersiňiz."
+
+#: src/gs-overview-page.c:743
+msgid "Enable Third Party Software Repositories?"
+msgstr "Üçünji tarap programma ammarlary işjeňleşdirilsinmi?"
+
+#: src/gs-overview-page.c:748
+msgid "_Ignore"
+msgstr "_Hasaba alma"
+
+#: src/gs-overview-page.c:750 src/gs-repos-dialog.c:176
+msgid "_Enable"
+msgstr "_Işjeňleşdir"
+
+#: src/gs-overview-page.c:953
+msgid "Available for your operating system"
+msgstr "Operasion ulgamyňyz üçin elýeterli"
+
+#: src/gs-overview-page.c:957
+#, c-format
+msgid "Available for %s"
+msgstr "%s üçin elýeterli"
+
+#: src/gs-overview-page.c:1256
+msgid "Explore"
+msgstr "Gözden geçir"
+
+#: src/gs-overview-page.ui:7
+msgid "Overview page"
+msgstr "Syn sahypasy"
+
+#: src/gs-overview-page.ui:146
+msgid "Available Apps"
+msgstr "Elýeterli programmalar"
+
+#: src/gs-overview-page.ui:173
+msgid "Other Categories"
+msgstr "Beýleki kategoriýalar"
+
+#: src/gs-overview-page.ui:215
+msgid "No App Data Found"
+msgstr "Programma maglumaty tapylmady"
+
+#: lib/gs-plugin-loader.c:2754
+msgctxt "Distribution name"
+msgid "Unknown"
+msgstr "Näbelli"
+
+#: src/gs-page.c:91
+msgid "_OK"
+msgstr "_Bolýar"
+
+#: src/gs-page.c:272
+msgid "User declined installation"
+msgstr "Ulanyjy gurnamany ret etdi"
+
+#: src/gs-page.c:418
+#, c-format
+msgid "Prepare %s"
+msgstr "%s taýýarla"
+
+#: src/gs-page.c:566
+#, c-format
+msgid "Are you sure you want to remove the %s repository?"
+msgstr "%s ammaryny aýyrmak isleýändigiňize ynanýarsyňyzmy?"
+
+#: src/gs-page.c:570
+#, c-format
+msgid ""
+"All apps from %s will be uninstalled, and you will have to re-install the "
+"repository to use them again."
+msgstr ""
+"%s-daky ähli programmalar aýrylar we olary täzeden ulanmak üçin ammary "
+"täzeden gurnamaly bolarsyňyz."
+
+#: src/gs-page.c:579 src/gs-page.c:590 src/gs-page.c:601 src/gs-page.c:612
+#: src/gs-page.c:623 src/gs-page.c:635
+#, c-format
+msgid "Uninstall %s?"
+msgstr "%s aýrylsynmy?"
+
+#: src/gs-page.c:583 src/gs-page.c:642
+#, c-format
+msgid "It will not be possible to use %s after removal."
+msgstr "Aýrylandan soň %s ulanyp bolmaz."
+
+#: src/gs-page.c:594
+#, c-format
+msgid ""
+"It will not be possible to use any apps which depend on %s after removal."
+msgstr "Aýrylandan soň %s bagly islendik programmany ulanyp bolmaz."
+
+#: src/gs-page.c:604
+#, c-format
+msgid ""
+"It will not be possible to use %s after removal, and any documents which use"
+" it will appear in a different font."
+msgstr ""
+"Aýrylandan soň %s ulanyp bolmaz we ony ulanýan islendik resminama başga "
+"şriftde görüner."
+
+#: src/gs-page.c:615
+#, c-format
+msgid ""
+"It will not be possible to use %s after removal. This may mean some media "
+"files will no longer be playable."
+msgstr ""
+"Aýrylandan soň %s ulanyp bolmaz. Bu käbir media faýllarynyň indi "
+"çalynmajakdygyny aňladyp biler."
+
+#: src/gs-page.c:626
+#, c-format
+msgid ""
+"Hardware which depends on %s may no longer function correctly after removal."
+msgstr "Aýrylandan soň %s bagly enjamlar indi dogry işlemezligi mümkin."
+
+#: src/gs-page.c:650
+#, c-format
+msgid ""
+"It will not be possible to use %s after removal. App data and settings will "
+"be kept on disk, to allow restoring the app in the future."
+msgstr ""
+"Aýrylandan soň %s ulanyp bolmaz. Programmany geljekde dikeltmek üçin "
+"programma maglumatlary we sazlamalary diskde saklanar."
+
+#: src/gs-prefs-dialog.ui:6
+msgid "Preferences"
+msgstr "Sazlamalar"
+
+#: src/gs-prefs-dialog.ui:12
+msgid "Software Updates"
+msgstr "Programma täzelenmeleri"
+
+#: src/gs-prefs-dialog.ui:15 src/gs-safety-context-dialog.ui:108
+msgid "More Information"
+msgstr "Goşmaça maglumat"
+
+#: src/gs-prefs-dialog.ui:26
+msgid ""
+"Checking for and downloading updates uses data and power. Automatic update "
+"features are therefore paused when on metered network connections and when "
+"power saver is on."
+msgstr ""
+"Täzelenmeleri barlamak we ýüklemek maglumat we energiýa sarp edýär. Şonuň "
+"üçin awtomatik täzeleme aýratynlyklary ölçegli tor birikmelerinde we "
+"energiýa tygşytlaýjy açyk wagty saklanýar."
+
+#: src/gs-prefs-dialog.ui:42
+msgid "_Automatic"
+msgstr "_Awtomatik"
+
+#: src/gs-prefs-dialog.ui:43
+msgid "Automatically check for and download updates"
+msgstr "Täzelenmeleri awtomatik barla we ýükle"
+
+#: src/gs-prefs-dialog.ui:57
+msgid "_Manual"
+msgstr "_El bilen"
+
+#: src/gs-prefs-dialog.ui:58
+msgid "Checking for and downloading updates must be done manually"
+msgstr "Täzelenmeleri barlamak we ýüklemek el bilen edilmeli"
+
+#: src/gs-prefs-dialog.ui:76
+msgid "Automatic Update _Notifications"
+msgstr "Awtomatik täzeleme _bildirişleri"
+
+#: src/gs-prefs-dialog.ui:77
+msgid "Notify when updates have been automatically installed"
+msgstr "Täzelenmeler awtomatik gurnalanda habar ber"
+
+#: src/gs-prefs-dialog.ui:86
+msgid "Content Filters"
+msgstr "Mazmun süzgüçleri"
+
+#: src/gs-prefs-dialog.ui:89
+msgid "Only Show _Free Software"
+msgstr "Diňe _erkin programmalary görkez"
+
+#: src/gs-prefs-dialog.ui:90
+msgid "Hide proprietary software when browsing and searching"
+msgstr "Gözden geçirende we gözlände hususy programmalary gizle"
+
+#: src/gs-prefs-dialog.ui:97
+msgid "Only Show _Verified Developers"
+msgstr "Diňe _tassyklanan işläp düzüjileri görkez"
+
+#: src/gs-prefs-dialog.ui:98
+msgid "Show only apps from developers whose identity has been verified"
+msgstr "Diňe şahsyýeti tassyklanan işläp düzüjileriň programmalaryny görkez"
+
+#: src/gs-removal-dialog.c:96
+#, c-format
+msgid ""
+"Installed software is incompatible with %s, and will be automatically "
+"removed during upgrade."
+msgstr ""
+"Gurnalan programma üpjünçiligi %s bilen gabat gelmeýär we kämilleşdirme "
+"wagtynda awtomatik aýrylar."
+
+#: src/gs-removal-dialog.ui:6
+msgid "Incompatible Software"
+msgstr "Gabat gelmeýän programma üpjünçiligi"
+
+#: src/gs-removal-dialog.ui:33
+msgid "_Upgrade"
+msgstr "_Kämilleşdir"
+
+#: src/gs-remove-app-dialog.ui:15
+msgid "_Uninstall"
+msgstr "_Aýyr"
+
+#: src/gs-remove-app-dialog.ui:19
+msgid "App Settings &amp; Data"
+msgstr "Programma sazlamalary we maglumatlary"
+
+#: src/gs-remove-app-dialog.ui:22
+msgid "_Keep"
+msgstr "_Sakla"
+
+#: src/gs-remove-app-dialog.ui:23
+msgid "Allows restoring app settings and content"
+msgstr "Programma sazlamalaryny we mazmunyny dikeltmäge mümkinçilik berýär"
+
+#: src/gs-remove-app-dialog.ui:37
+msgid "_Delete"
+msgstr "_Poz"
+
+#: src/gs-remove-app-dialog.ui:38
+msgid "Permanently deletes data to save disk space"
+msgstr "Disk ýerini tygşytlamak üçin maglumatlary hemişelik pozýar"
+
+#: src/gs-repos-dialog.c:243
+#, c-format
+msgid ""
+"Software that has been installed from “%s” will cease to receive updates."
+msgstr "“%s”-dan gurnalan programma üpjünçiligi täzelenme almagy bes eder."
+
+#: src/gs-repos-dialog.c:247
+msgid "Disable Repository?"
+msgstr "Ammar öçürilsinmi?"
+
+#: src/gs-repos-dialog.c:247
+msgid "Remove Repository?"
+msgstr "Ammar aýrylsynmy?"
+
+#: src/gs-repos-dialog.c:254
+msgid "_Disable"
+msgstr "_Öçür"
+
+#: src/gs-repos-dialog.c:258 src/gs-review-row.c:262
+msgid "_Remove"
+msgstr "_Aýyr"
+
+#: src/gs-repos-dialog.c:605
+msgid "Enable New Repositories"
+msgstr "Täze ammarlary işjeňleşdir"
+
+#: src/gs-repos-dialog.c:606
+msgid "Turn on new repositories when they are added"
+msgstr "Täze ammarlar goşulanda olary ýak"
+
+#: src/gs-repos-dialog.c:613
+msgid "more information"
+msgstr "goşmaça maglumat"
+
+#: src/gs-repos-dialog.c:618
+#, c-format
+msgid "Additional repositories from selected third parties — %s."
+msgstr "Saýlanan üçünji taraplaryň goşmaça ammarlary — %s."
+
+#: src/gs-repos-dialog.c:623
+msgid "Fedora Third Party Repositories"
+msgstr "Fedora üçünji tarap ammarlary"
+
+#: src/gs-repos-dialog.c:777
+msgid "the operating system"
+msgstr "operasion ulgam"
+
+#: src/gs-repos-dialog.c:833
+#, c-format
+msgid "These repositories supplement the default software provided by %s."
+msgstr "Bu ammarlar %s tarapyndan berilýän deslapky programmalary doldurýar."
+
+#: src/gs-repos-dialog.ui:6
+msgid "Software Repositories"
+msgstr "Programma ammarlary"
+
+#: src/gs-repos-dialog.ui:39
+msgid "No Repositories"
+msgstr "Ammar ýok"
+
+#: src/gs-repo-row.c:182
+#, c-format
+msgid "%u app installed"
+msgid_plural "%u apps installed"
+msgstr[0] "%u programma gurnalan"
+
+#: src/gs-repo-row.c:190
+#, c-format
+msgid "%u add-on installed"
+msgid_plural "%u add-ons installed"
+msgstr[0] "%u goşmaça gurnalan"
+
+#: src/gs-repo-row.c:201
+#, c-format
+msgid "%u app"
+msgid_plural "%u apps"
+msgstr[0] "%u programma"
+
+#: src/gs-repo-row.c:210
+#, c-format
+msgid "%u add-on"
+msgid_plural "%u add-ons"
+msgstr[0] "%u goşmaça"
+
+#: src/gs-repo-row.c:226
+#, c-format
+msgid "%s and %s installed"
+msgid_plural "%s and %s installed"
+msgstr[0] "%s we %s gurnalan"
+
+#: src/gs-repo-row.c:242
+msgid "Checking installed software…"
+msgstr "Gurnalan programmalar barlanýar…"
+
+#: src/gs-repo-row.c:250
+#, c-format
+msgctxt "repo-row"
+msgid "%s • %s"
+msgstr "%s • %s"
+
+#: src/gs-repo-row.c:400
+msgid "Remove"
+msgstr "Aýyr"
+
+#: src/gs-review-dialog.c:92
+msgid "Hate it"
+msgstr "Halamaýaryn"
+
+#: src/gs-review-dialog.c:96
+msgid "Don’t like it"
+msgstr "Göwnüme ýaramaýar"
+
+#: src/gs-review-dialog.c:100
+msgid "It’s OK"
+msgstr "Bolýar"
+
+#: src/gs-review-dialog.c:104
+msgid "Like it"
+msgstr "Halaýaryn"
+
+#: src/gs-review-dialog.c:108
+msgid "Love it"
+msgstr "Gaty halaýaryn"
+
+#: src/gs-review-dialog.c:112
+msgid "Select a Star to Leave a Rating"
+msgstr "Baha bermek üçin ýyldyz saýlaň"
+
+#: src/gs-review-dialog.c:130
+msgid "Please take more time writing the review"
+msgstr "Syny ýazmaga köpräk wagt sarp ediň"
+
+#: src/gs-review-dialog.c:133
+msgid "Please choose a star rating"
+msgstr "Ýyldyz bahasyny saýlaň"
+
+#: src/gs-review-dialog.c:136
+msgid "The summary is too short"
+msgstr "Gysgaça mazmun gaty gysga"
+
+#: src/gs-review-dialog.c:139
+msgid "The summary is too long"
+msgstr "Gysgaça mazmun gaty uzyn"
+
+#: src/gs-review-dialog.c:142
+msgid "The description is too short"
+msgstr "Düşündiriş gaty gysga"
+
+#: src/gs-review-dialog.c:145
+msgid "The description is too long"
+msgstr "Düşündiriş gaty uzyn"
+
+#: src/gs-review-dialog.ui:6
+msgid "Write a Review"
+msgstr "Syn ýaz"
+
+#: src/gs-review-dialog.ui:32
+msgid "_Send"
+msgstr "_Iber"
+
+#: src/gs-review-dialog.ui:42
+msgid ""
+"Please provide a rating, summary and review text. Reviews should not be used"
+" to report problems: instead, contact the developer or your support "
+"provider."
+msgstr ""
+"Baha, gysgaça mazmun we syn tekstini beriň. Synlar meseleler barada habar "
+"bermek üçin ulanylmaly däl: onuň deregine işläp düzüji ýa-da goldaw üpjün "
+"edijiňiz bilen habarlaşyň."
+
+#: src/gs-review-dialog.ui:76
+msgid "Review Summary"
+msgstr "Synyň gysgaça mazmuny"
+
+#: src/gs-review-dialog.ui:110
+msgctxt "app review"
+msgid "Write a short review"
+msgstr "Gysga syn ýazyň"
+
+#: src/gs-review-dialog.ui:152
+msgid ""
+"Find what data is sent in our <a "
+"href=\"https://odrs.gnome.org/privacy\">privacy policy</a>. The full name "
+"attached to your account will be shown publicly."
+msgstr ""
+"Haýsy maglumatlaryň iberilýändigini <a "
+"href=\"https://odrs.gnome.org/privacy\">gizlinlik syýasatymyzda</a> tapyň. "
+"Hasabyňyza dakylan doly at hemmä görkeziler."
+
+#: src/gs-review-histogram.c:72
+#, c-format
+msgid "%u review total"
+msgid_plural "%u reviews total"
+msgstr[0] "Jemi %u syn"
+
+#: src/gs-review-histogram.ui:88
+msgid "out of 5 stars"
+msgstr "5 ýyldyzdan"
+
+#: src/gs-review-row.c:56
+msgctxt "Reviewer name"
+msgid "Unknown"
+msgstr "Näbelli"
+
+#: src/gs-review-row.c:223
+msgid "You can report reviews for abusive, rude, or discriminatory behavior."
+msgstr ""
+"Kemsidiji, gödek ýa-da diskriminasion häsiýetli synlar barada habar berip "
+"bilersiňiz."
+
+#: src/gs-review-row.c:228
+msgid ""
+"Once reported, a review will be hidden until it has been checked by an "
+"administrator."
+msgstr ""
+"Habar berlenden soň, syn administrator tarapyndan barlanýança gizlener."
+
+#: src/gs-review-row.c:233
+msgid "Report Review?"
+msgstr "Syn barada habar berilsinmi?"
+
+#: src/gs-review-row.c:238
+msgid "_Report"
+msgstr "_Habar ber"
+
+#: src/gs-review-row.c:254
+msgid "Remove Review?"
+msgstr "Syn aýrylsynmy?"
+
+#: src/gs-review-row.c:257
+msgid "Removing a review cannot be undone."
+msgstr "Syny aýyrmagy yzyna alyp bolmaýar."
+
+#: src/gs-review-row.ui:89
+msgid "Like Review"
+msgstr "Syny halamak"
+
+#: src/gs-review-row.ui:101
+msgid "Dislike Review"
+msgstr "Syny halamazlyk"
+
+#: src/gs-review-row.ui:117
+msgid "Report…"
+msgstr "Habar ber…"
+
+#: src/gs-review-row.ui:130
+msgid "Remove…"
+msgstr "Aýyr…"
+
+#: src/gs-safety-context-dialog.c:154
+msgid ""
+"App isn’t sandboxed but the distribution has checked that it is not "
+"malicious"
+msgstr ""
+"Programma gum sandygynda däl, ýöne paýlaýyş onuň zyýanly däldigini barlady"
+
+#: src/gs-safety-context-dialog.c:162
+msgid "Check that you trust the vendor, as the app isn’t sandboxed"
+msgstr ""
+"Programma gum sandygynda däl, şonuň üçin üpjün edijä ynanýandygyňyzy barlaň"
+
+#: src/gs-safety-context-dialog.c:176
+msgid "No Permissions"
+msgstr "Rugsat ýok"
+
+#: src/gs-safety-context-dialog.c:177
+msgid "App is fully sandboxed"
+msgstr "Programma doly gum sandygynda"
+
+#: src/gs-safety-context-dialog.c:188
+msgid "Network Access"
+msgstr "Tor girişi"
+
+#: src/gs-safety-context-dialog.c:189
+msgid "Can access the internet"
+msgstr "Internete girip bilýär"
+
+#: src/gs-safety-context-dialog.c:192
+msgid "No Network Access"
+msgstr "Tor girişi ýok"
+
+#: src/gs-safety-context-dialog.c:193
+msgid "Cannot access the internet"
+msgstr "Internete girip bilmeýär"
+
+#: src/gs-safety-context-dialog.c:199
+msgid "Uses System Services"
+msgstr "Ulgam hyzmatlaryny ulanýar"
+
+#: src/gs-safety-context-dialog.c:200
+msgid "Can request data from system services"
+msgstr "Ulgam hyzmatlaryndan maglumat sorap bilýär"
+
+#: src/gs-safety-context-dialog.c:207
+msgid "Uses Session Services"
+msgstr "Sessiýa hyzmatlaryny ulanýar"
+
+#: src/gs-safety-context-dialog.c:208
+msgid "Can request data from session services"
+msgstr "Sessiýa hyzmatlaryndan maglumat sorap bilýär"
+
+#: src/gs-safety-context-dialog.c:215
+msgid "User Device Access"
+msgstr "Ulanyjy enjamlaryna giriş"
+
+#: src/gs-safety-context-dialog.c:216
+msgid "Can access devices such as webcams or gaming controllers"
+msgstr "Web kameralar ýa-da oýun dolandyryjylary ýaly enjamlara girip bilýär"
+
+#: src/gs-safety-context-dialog.c:219
+msgid "No User Device Access"
+msgstr "Ulanyjy enjamlaryna giriş ýok"
+
+#: src/gs-safety-context-dialog.c:220
+msgid "Cannot access devices such as webcams or gaming controllers"
+msgstr ""
+"Web kameralar ýa-da oýun dolandyryjylary ýaly enjamlara girip bilmeýär"
+
+#: src/gs-safety-context-dialog.c:226
+msgid "Input Device Access"
+msgstr "Giriş enjamlaryna giriş"
+
+#: src/gs-safety-context-dialog.c:234
+msgid "Microphone Access and Audio Playback"
+msgstr "Mikrofona giriş we ses çalmak"
+
+#: src/gs-safety-context-dialog.c:235
+msgid "Can listen using microphones and play audio without asking permission"
+msgstr "Rugsat soramazdan mikrofonlar bilen diňläp we ses çalyp bilýär"
+
+#: src/gs-safety-context-dialog.c:242
+msgid "System Device Access"
+msgstr "Ulgam enjamlaryna giriş"
+
+#: src/gs-safety-context-dialog.c:243
+msgid "Can access system devices which require elevated permissions"
+msgstr "Ýokary rugsatlary talap edýän ulgam enjamlaryna girip bilýär"
+
+#: src/gs-safety-context-dialog.c:250
+msgid "Screen Contents Access"
+msgstr "Ekran mazmunyna giriş"
+
+#: src/gs-safety-context-dialog.c:251
+msgid "Can access the contents of the screen or other windows"
+msgstr "Ekranyň ýa-da beýleki penjireleriň mazmunyna girip bilýär"
+
+#: src/gs-safety-context-dialog.c:258
+msgid "Legacy Windowing System"
+msgstr "Köne penjire ulgamy"
+
+#: src/gs-safety-context-dialog.c:266
+msgid "Arbitrary Permissions"
+msgstr "Islendik rugsatlar"
+
+#: src/gs-safety-context-dialog.c:274
+msgid "User Settings"
+msgstr "Ulanyjy sazlamalary"
+
+#: src/gs-safety-context-dialog.c:286
+msgid "Full File System Read/Write Access"
+msgstr "Faýl ulgamyna doly okamak/ýazmak girişi"
+
+#: src/gs-safety-context-dialog.c:287
+msgid "Can read and write all data on the file system"
+msgstr "Faýl ulgamyndaky ähli maglumatlary okap we ýazyp bilýär"
+
+#: src/gs-safety-context-dialog.c:295
+msgid "Home Folder Read/Write Access"
+msgstr "Öý bukjasyna okamak/ýazmak girişi"
+
+#: src/gs-safety-context-dialog.c:296
+msgid "Can read and write all data in your home directory"
+msgstr "Öý bukjaňyzdaky ähli maglumatlary okap we ýazyp bilýär"
+
+#: src/gs-safety-context-dialog.c:304
+msgid "Full File System Read Access"
+msgstr "Faýl ulgamyna doly okamak girişi"
+
+#: src/gs-safety-context-dialog.c:305
+msgid "Can read all data on the file system"
+msgstr "Faýl ulgamyndaky ähli maglumatlary okap bilýär"
+
+#: src/gs-safety-context-dialog.c:314
+msgid "Home Folder Read Access"
+msgstr "Öý bukjasyna okamak girişi"
+
+#: src/gs-safety-context-dialog.c:315
+msgid "Can read all data in your home directory"
+msgstr "Öý bukjaňyzdaky ähli maglumatlary okap bilýär"
+
+#: src/gs-safety-context-dialog.c:324
+msgid "Download Folder Read/Write Access"
+msgstr "Ýüklemeler bukjasyna okamak/ýazmak girişi"
+
+#: src/gs-safety-context-dialog.c:325
+msgid "Can read and write all data in your downloads directory"
+msgstr "Ýüklemeler bukjaňyzdaky ähli maglumatlary okap we ýazyp bilýär"
+
+#: src/gs-safety-context-dialog.c:336
+msgid "Download Folder Read Access"
+msgstr "Ýüklemeler bukjasyna okamak girişi"
+
+#: src/gs-safety-context-dialog.c:337
+msgid "Can read all data in your downloads directory"
+msgstr "Ýüklemeler bukjaňyzdaky ähli maglumatlary okap bilýär"
+
+#: src/gs-safety-context-dialog.c:347
+msgid "Can read and write all data in the directory"
+msgstr "Bukjadaky ähli maglumatlary okap we ýazyp bilýär"
+
+#: src/gs-safety-context-dialog.c:358
+msgid "Can read all data in the directory"
+msgstr "Bukjadaky ähli maglumatlary okap bilýär"
+
+#: src/gs-safety-context-dialog.c:374
+msgid "No File System Access"
+msgstr "Faýl ulgamyna giriş ýok"
+
+#: src/gs-safety-context-dialog.c:375
+msgid "Cannot access the file system at all"
+msgstr "Faýl ulgamyna asla girip bilmeýär"
+
+#: src/gs-safety-context-dialog.c:385
+msgid "App developer is verified"
+msgstr "Programma işläp düzüjisi tassyklanan"
+
+#: src/gs-safety-context-dialog.c:386
+msgid ""
+"The developer of this app has been verified to be who they say they are"
+msgstr "Bu programmanyň işläp düzüjisiniň özüni kim diýse şoldugy tassyklandy"
+
+#: src/gs-safety-context-dialog.c:397
+msgid "Insecure Dependencies"
+msgstr "Howpsuz däl baglylyklar"
+
+#: src/gs-safety-context-dialog.c:398
+msgid ""
+"Software or its dependencies are no longer supported and may be insecure"
+msgstr ""
+"Programma ýa-da onuň baglylyklary indi goldanmaýar we howpsuz bolmazlygy "
+"mümkin"
+
+#: src/gs-safety-context-dialog.c:411
+msgid ""
+"This app does not specify what license it is developed under, and may be "
+"proprietary"
+msgstr ""
+"Bu programma haýsy ygtyýarnama boýunça işlenip düzülýändigini görkezmeýär we"
+" hususy bolup biler"
+
+#: src/gs-safety-context-dialog.c:412
+msgid ""
+"This software does not specify what license it is developed under, and may "
+"be proprietary"
+msgstr ""
+"Bu programma üpjünçiligi haýsy ygtyýarnama boýunça işlenip düzülýändigini "
+"görkezmeýär we hususy bolup biler"
+
+#: src/gs-safety-context-dialog.c:425
+msgid "Proprietary Code"
+msgstr "Hususy kod"
+
+#: src/gs-safety-context-dialog.c:426
+msgid ""
+"The source code is not public, so it cannot be independently audited and "
+"might be unsafe"
+msgstr ""
+"Çeşme kody açyk däl, şonuň üçin ony garaşsyz barlap bolmaýar we howpsuz "
+"bolmazlygy mümkin"
+
+#: src/gs-safety-context-dialog.c:434
+#, c-format
+msgid "This app is developed under the special license “%s”"
+msgstr "Bu programma “%s” aýratyn ygtyýarnamasy boýunça işlenip düzülýär"
+
+#: src/gs-safety-context-dialog.c:437
+#, c-format
+msgid "This software is developed under the special license “%s”"
+msgstr ""
+"Bu programma üpjünçiligi “%s” aýratyn ygtyýarnamasy boýunça işlenip düzülýär"
+
+#: src/gs-safety-context-dialog.c:450
+msgid "Auditable Code"
+msgstr "Barlap bolýan kod"
+
+#: src/gs-safety-context-dialog.c:451
+msgid ""
+"The source code is public and can be independently audited, which makes the "
+"app more likely to be safe"
+msgstr ""
+"Çeşme kody açyk we garaşsyz barlanyp bilner, bu programmanyň howpsuz bolmak "
+"ähtimallygyny artdyrýar"
+
+#: src/gs-safety-context-dialog.c:460
+#, c-format
+msgid "%s is privileged"
+msgstr "%s ýörite hukukly"
+
+#: src/gs-safety-context-dialog.c:467
+#, c-format
+msgid "%s is safe"
+msgstr "%s howpsuz"
+
+#: src/gs-safety-context-dialog.c:474
+#, c-format
+msgid "%s is probably safe"
+msgstr "%s belki howpsuz"
+
+#: src/gs-safety-context-dialog.c:481
+#, c-format
+msgid "%s is potentially unsafe"
+msgstr "%s howpsuz bolmazlygy mümkin"
+
+#: src/gs-safety-context-dialog.c:488
+#, c-format
+msgid "%s is unsafe"
+msgstr "%s howpsuz däl"
+
+#: src/gs-safety-context-dialog.c:571
+msgctxt "Unknown license"
+msgid "Unknown"
+msgstr "Näbelli"
+
+#: src/gs-safety-context-dialog.ui:6
+msgid "Safety"
+msgstr "Howpsuzlyk"
+
+#: src/gs-safety-context-dialog.ui:70
+msgid "License"
+msgstr "Ygtyýarnama"
+
+#: src/gs-safety-context-dialog.ui:81
+msgid "Source"
+msgstr "Çeşme"
+
+#: src/gs-safety-context-dialog.ui:103
+msgid "SDK"
+msgstr "SDK"
+
+#: src/gs-safety-context-dialog.ui:152
+msgid ""
+"This app uses an outdated version of the software platform (SDK) and might "
+"contain bugs or security vulnerabilities which will not be fixed."
+msgstr ""
+"Bu programma programma platformasynyň (SDK) könelen wersiýasyny ulanýar we "
+"düzedilmejek ýalňyşlyklary ýa-da howpsuzlyk gowşaklyklaryny öz içine alyp "
+"biler."
+
+#: src/gs-screenshot-carousel.ui:46
+msgid "Previous Screenshot"
+msgstr "Öňki ekran suraty"
+
+#: src/gs-screenshot-carousel.ui:74
+msgid "Next Screenshot"
+msgstr "Indiki ekran suraty"
+
+#: src/gs-screenshot-carousel.ui:130
+msgid "No Screenshots"
+msgstr "Ekran suraty ýok"
+
+#: src/gs-screenshot-image.c:363 src/gs-screenshot-image.c:404
+#: src/gs-screenshot-image.c:608
+msgid "Screenshot not found"
+msgstr "Ekran suraty tapylmady"
+
+#: src/gs-screenshot-image.c:414
+msgid "Failed to load image"
+msgstr "Suraty ýükläp bolmady"
+
+#: src/gs-screenshot-image.c:636
+msgid "Screenshot size not found"
+msgstr "Ekran suratynyň ölçegi tapylmady"
+
+#: src/gs-screenshot-image.c:725
+msgid "Could not create cache"
+msgstr "Keş döredip bolmady"
+
+#: src/gs-screenshot-image.c:739
+msgid "Screenshot not valid"
+msgstr "Ekran suraty nädogry"
+
+#: src/gs-screenshot-image.c:777
+msgid "Screenshot not available"
+msgstr "Ekran suraty elýeterli däl"
+
+#: src/gs-screenshot-image.ui:6
+msgid "Screenshot"
+msgstr "Ekran suraty"
+
+#: src/gs-search-page.c:176
+#, c-format
+msgid "%u more match"
+msgid_plural "%u more matches"
+msgstr[0] "Ýene %u gabat gelme"
+
+#: src/gs-search-page.ui:7
+msgid "Search page"
+msgstr "Gözleg sahypasy"
+
+#: src/gs-search-page.ui:18
+msgid "Search for Apps"
+msgstr "Programmalary gözle"
+
+#: src/gs-search-page.ui:39
+msgid "No App Found"
+msgstr "Programma tapylmady"
+
+#: src/gs-shell.c:1135 src/gs-shell.c:1140 src/gs-shell.c:1155
+#: src/gs-shell.c:1159
+#, c-format
+msgid "“%s”"
+msgstr "“%s”"
+
+#: src/gs-shell.c:1213 src/gs-shell.c:1265
+msgid "Unable to download updates"
+msgstr "Täzelenmeleri ýükläp bolmady"
+
+#: src/gs-shell.c:1218
+msgid "Unable to download firmware updates"
+msgstr "Mikroprogramma täzelenmelerini ýükläp bolmady"
+
+#: src/gs-shell.c:1221
+#, c-format
+msgid "Unable to download firmware updates from %s"
+msgstr "%s-dan mikroprogramma täzelenmelerini ýükläp bolmady"
+
+#: src/gs-shell.c:1226
+#, c-format
+msgid "Unable to download updates from %s"
+msgstr "%s-dan täzelenmeleri ýükläp bolmady"
+
+#: src/gs-shell.c:1233 src/gs-shell.c:1451
+msgid "Unable to update: internet access required"
+msgstr "Täzeläp bolmady: internet girişi gerek"
+
+#: src/gs-shell.c:1236 src/gs-shell.c:1454
+msgid "Unable to update: not enough disk space"
+msgstr "Täzeläp bolmady: diskde ýeterlik ýer ýok"
+
+#: src/gs-shell.c:1241
+#, c-format
+msgid "Unable to download updates from %s: not enough disk space"
+msgstr "%s-dan täzelenmeleri ýükläp bolmady: diskde ýeterlik ýer ýok"
+
+#: src/gs-shell.c:1247 src/gs-shell.c:1465
+msgid "Unable to update: authentication required"
+msgstr "Täzeläp bolmady: tassyklama gerek"
+
+#: src/gs-shell.c:1251 src/gs-shell.c:1476
+msgid "Unable to update: invalid authentication"
+msgstr "Täzeläp bolmady: nädogry tassyklama"
+
+#: src/gs-shell.c:1255 src/gs-shell.c:1487
+msgid "Unable to update: permission required"
+msgstr "Täzeläp bolmady: rugsat gerek"
+
+#: src/gs-shell.c:1256
+msgid ""
+"Unable to download updates: you do not have permission to install software"
+msgstr "Täzelenmeleri ýükläp bolmady: programma gurnamaga rugsadyňyz ýok"
+
+#: src/gs-shell.c:1268
+msgid "Unable to get list of updates"
+msgstr "Täzelenmeleriň sanawyny alyp bolmady"
+
+#: src/gs-shell.c:1303
+msgid "Unable to install: download failed"
+msgstr "Gurnap bolmady: ýükleme şowsuz"
+
+#: src/gs-shell.c:1309
+#, c-format
+msgid "Unable to install %s: failed download from %s"
+msgstr "%s gurnap bolmady: %s-dan ýükleme şowsuz"
+
+#: src/gs-shell.c:1314
+#, c-format
+msgid "Unable to install %s: download failed"
+msgstr "%s gurnap bolmady: ýükleme şowsuz"
+
+#: src/gs-shell.c:1320
+msgid "Unable to install: missing runtime"
+msgstr "Gurnap bolmady: işleýiş gurşawy ýok"
+
+#: src/gs-shell.c:1326
+#, c-format
+msgid "Unable to install %s: runtime %s unavailable"
+msgstr "%s gurnap bolmady: %s işleýiş gurşawy elýeterli däl"
+
+#: src/gs-shell.c:1329 src/gs-shell.c:1385 src/gs-shell.c:1387
+#, c-format
+msgid "Unable to install %s"
+msgstr "%s gurnap bolmady"
+
+#: src/gs-shell.c:1335
+msgid "Unable to install: internet access required"
+msgstr "Gurnap bolmady: internet girişi gerek"
+
+#: src/gs-shell.c:1338
+msgid "Unable to install: invalid app format"
+msgstr "Gurnap bolmady: nädogry programma formaty"
+
+#: src/gs-shell.c:1341
+msgid "Unable to install: not enough disk space"
+msgstr "Gurnap bolmady: diskde ýeterlik ýer ýok"
+
+#: src/gs-shell.c:1344
+#, c-format
+msgid "Unable to install %s: not enough disk space"
+msgstr "%s gurnap bolmady: diskde ýeterlik ýer ýok"
+
+#: src/gs-shell.c:1348
+msgid "Unable to install: authentication required"
+msgstr "Gurnap bolmady: tassyklama gerek"
+
+#: src/gs-shell.c:1350
+#, c-format
+msgid "Unable to install %s: authentication required"
+msgstr "%s gurnap bolmady: tassyklama gerek"
+
+#: src/gs-shell.c:1354
+msgid "Unable to install: invalid authentication"
+msgstr "Gurnap bolmady: nädogry tassyklama"
+
+#: src/gs-shell.c:1357
+#, c-format
+msgid "Unable to install %s: invalid authentication"
+msgstr "%s gurnap bolmady: nädogry tassyklama"
+
+#: src/gs-shell.c:1361
+msgid "Unable to install: permission required"
+msgstr "Gurnap bolmady: rugsat gerek"
+
+#: src/gs-shell.c:1364
+#, c-format
+msgid "Unable to install %s: permission required"
+msgstr "%s gurnap bolmady: rugsat gerek"
+
+#: src/gs-shell.c:1368
+msgid "Unable to install: device must be plugged in"
+msgstr "Gurnap bolmady: enjamy toga dakmaly"
+
+#: src/gs-shell.c:1371
+#, c-format
+msgid "Unable to install %s: device must be plugged in"
+msgstr "%s gurnap bolmady: enjamy toga dakmaly"
+
+#: src/gs-shell.c:1374
+msgid "Unable to install: low battery"
+msgstr "Gurnap bolmady: batareýa az"
+
+#: src/gs-shell.c:1377
+#, c-format
+msgid "Unable to install %s: low battery"
+msgstr "%s gurnap bolmady: batareýa az"
+
+#: src/gs-shell.c:1430
+#, c-format
+msgid "Unable to update %s from %s: download failed"
+msgstr "%2$s-dan %1$s täzeläp bolmady: ýükleme şowsuz"
+
+#: src/gs-shell.c:1436
+#, c-format
+msgid "Unable to update %s: download failed"
+msgstr "%s täzeläp bolmady: ýükleme şowsuz"
+
+#: src/gs-shell.c:1443
+#, c-format
+msgid "Unable to install updates from %s: download failed"
+msgstr "%s-dan täzelenmeleri gurnap bolmady: ýükleme şowsuz"
+
+#: src/gs-shell.c:1447
+msgid "Unable to update: download failed"
+msgstr "Täzeläp bolmady: ýükleme şowsuz"
+
+#: src/gs-shell.c:1459
+#, c-format
+msgid "Unable to update %s: not enough disk space"
+msgstr "%s täzeläp bolmady: diskde ýeterlik ýer ýok"
+
+#: src/gs-shell.c:1470
+#, c-format
+msgid "Unable to update %s: authentication required"
+msgstr "%s täzeläp bolmady: tassyklama gerek"
+
+#: src/gs-shell.c:1481
+#, c-format
+msgid "Unable to update %s: invalid authentication"
+msgstr "%s täzeläp bolmady: nädogry tassyklama"
+
+#: src/gs-shell.c:1492
+#, c-format
+msgid "Unable to update %s: permission required"
+msgstr "%s täzeläp bolmady: rugsat gerek"
+
+#: src/gs-shell.c:1498
+msgid "Unable to update: device must be plugged in"
+msgstr "Täzeläp bolmady: enjamy toga dakmaly"
+
+#: src/gs-shell.c:1503
+#, c-format
+msgid "Unable to update %s: device must be plugged in"
+msgstr "%s täzeläp bolmady: enjamy toga dakmaly"
+
+#: src/gs-shell.c:1508
+msgid "Unable to update: low battery"
+msgstr "Täzeläp bolmady: batareýa az"
+
+#: src/gs-shell.c:1513
+#, c-format
+msgid "Unable to update %s: low battery"
+msgstr "%s täzeläp bolmady: batareýa az"
+
+#: src/gs-shell.c:1524
+#, c-format
+msgid "Unable to update %s"
+msgstr "%s täzeläp bolmady"
+
+#: src/gs-shell.c:1528
+msgid "Unable to update"
+msgstr "Täzeläp bolmady"
+
+#: src/gs-shell.c:1565 src/gs-shell.c:1638
+msgid "Unable to upgrade"
+msgstr "Kämilleşdirip bolmady"
+
+#: src/gs-shell.c:1569
+#, c-format
+msgid "Unable to upgrade to %s from %s"
+msgstr "%2$s-dan %1$s wersiýasyna kämilleşdirip bolmady"
+
+#: src/gs-shell.c:1573
+msgid "Unable to upgrade: download failed"
+msgstr "Kämilleşdirip bolmady: ýükleme şowsuz"
+
+#: src/gs-shell.c:1576
+#, c-format
+msgid "Unable to upgrade to %s: download failed"
+msgstr "%s wersiýasyna kämilleşdirip bolmady: ýükleme şowsuz"
+
+#: src/gs-shell.c:1582
+msgid "Unable to upgrade: internet access required"
+msgstr "Kämilleşdirip bolmady: internet girişi gerek"
+
+#: src/gs-shell.c:1585
+#, c-format
+msgid "Unable to upgrade to %s: internet access required"
+msgstr "%s wersiýasyna kämilleşdirip bolmady: internet girişi gerek"
+
+#: src/gs-shell.c:1589
+msgid "Unable to upgrade: not enough disk space"
+msgstr "Kämilleşdirip bolmady: diskde ýeterlik ýer ýok"
+
+#: src/gs-shell.c:1592
+#, c-format
+msgid "Unable to upgrade to %s: not enough disk space"
+msgstr "%s wersiýasyna kämilleşdirip bolmady: diskde ýeterlik ýer ýok"
+
+#: src/gs-shell.c:1597
+msgid "Unable to upgrade: authentication required"
+msgstr "Kämilleşdirip bolmady: tassyklama gerek"
+
+#: src/gs-shell.c:1600
+#, c-format
+msgid "Unable to upgrade to %s: authentication required"
+msgstr "%s wersiýasyna kämilleşdirip bolmady: tassyklama gerek"
+
+#: src/gs-shell.c:1605
+msgid "Unable to upgrade: invalid authentication"
+msgstr "Kämilleşdirip bolmady: nädogry tassyklama"
+
+#: src/gs-shell.c:1608
+#, c-format
+msgid "Unable to upgrade to %s: invalid authentication"
+msgstr "%s wersiýasyna kämilleşdirip bolmady: nädogry tassyklama"
+
+#: src/gs-shell.c:1613
+msgid "Unable to upgrade: permission required"
+msgstr "Kämilleşdirip bolmady: rugsat gerek"
+
+#: src/gs-shell.c:1616
+#, c-format
+msgid "Unable to upgrade to %s: permission required"
+msgstr "%s wersiýasyna kämilleşdirip bolmady: rugsat gerek"
+
+#: src/gs-shell.c:1621
+msgid "Unable to upgrade: device must be plugged in"
+msgstr "Kämilleşdirip bolmady: enjamy toga dakmaly"
+
+#: src/gs-shell.c:1624
+#, c-format
+msgid "Unable to upgrade to %s: device must be plugged in"
+msgstr "%s wersiýasyna kämilleşdirip bolmady: enjamy toga dakmaly"
+
+#: src/gs-shell.c:1628
+msgid "Unable to upgrade: low battery"
+msgstr "Kämilleşdirip bolmady: batareýa az"
+
+#: src/gs-shell.c:1631
+#, c-format
+msgid "Unable to upgrade to %s: low battery"
+msgstr "%s wersiýasyna kämilleşdirip bolmady: batareýa az"
+
+#: src/gs-shell.c:1641
+#, c-format
+msgid "Unable to upgrade to %s"
+msgstr "%s wersiýasyna kämilleşdirip bolmady"
+
+#: src/gs-shell.c:1675
+msgid "Unable to uninstall: authentication required"
+msgstr "Aýryp bolmady: tassyklama gerek"
+
+#: src/gs-shell.c:1678
+#, c-format
+msgid "Unable to uninstall %s: authentication required"
+msgstr "%s aýryp bolmady: tassyklama gerek"
+
+#: src/gs-shell.c:1683
+msgid "Unable to uninstall: invalid authentication"
+msgstr "Aýryp bolmady: nädogry tassyklama"
+
+#: src/gs-shell.c:1686
+#, c-format
+msgid "Unable to uninstall %s: invalid authentication"
+msgstr "%s aýryp bolmady: nädogry tassyklama"
+
+#: src/gs-shell.c:1691
+msgid "Unable to uninstall: permission required"
+msgstr "Aýryp bolmady: rugsat gerek"
+
+#: src/gs-shell.c:1694
+#, c-format
+msgid "Unable to uninstall %s: permission required"
+msgstr "%s aýryp bolmady: rugsat gerek"
+
+#: src/gs-shell.c:1699
+msgid "Unable to uninstall: device must be plugged in"
+msgstr "Aýryp bolmady: enjamy toga dakmaly"
+
+#: src/gs-shell.c:1702
+#, c-format
+msgid "Unable to uninstall %s: device must be plugged in"
+msgstr "%s aýryp bolmady: enjamy toga dakmaly"
+
+#: src/gs-shell.c:1706
+msgid "Unable to uninstall: low battery"
+msgstr "Aýryp bolmady: batareýa az"
+
+#: src/gs-shell.c:1709
+#, c-format
+msgid "Unable to uninstall %s: low battery"
+msgstr "%s aýryp bolmady: batareýa az"
+
+#: src/gs-shell.c:1720
+#, c-format
+msgid "Unable to uninstall %s"
+msgstr "%s aýryp bolmady"
+
+#: src/gs-shell.c:1759
+#, c-format
+msgid "Unable to launch %s"
+msgstr "%s işledip bolmady"
+
+#: src/gs-shell.c:1764 src/gs-shell.c:1792 src/gs-shell.c:1836
+#: src/gs-shell.c:1880 src/gs-shell.c:1919 src/gs-shell.c:1944
+msgid "Sorry, something went wrong"
+msgstr "Bagyşlaň, bir zat nädogry boldy"
+
+#: src/gs-shell.c:1772
+#, c-format
+msgid "Unable to launch %s: %s is not installed"
+msgstr "%s işledip bolmady: %s gurnalmadyk"
+
+#: src/gs-shell.c:1782 src/gs-shell.c:1826 src/gs-shell.c:1870
+#: src/gs-shell.c:1924
+msgid "Not enough disk space for operation"
+msgstr "Amal üçin diskde ýeterlik ýer ýok"
+
+#: src/gs-shell.c:1818
+msgid "Unable to install: file type not supported"
+msgstr "Gurnap bolmady: faýl görnüşi goldanmaýar"
+
+#: src/gs-shell.c:1822 src/gs-shell.c:1866
+msgid "Unable to install: authentication failed"
+msgstr "Gurnap bolmady: tassyklama şowsuz"
+
+#: src/gs-shell.c:1862
+msgid "Unable to install"
+msgstr "Gurnap bolmady"
+
+#: src/gs-shell.c:1913
+#, c-format
+msgid "Unable to contact %s"
+msgstr "%s bilen habarlaşyp bolmady"
+
+#: src/gs-shell.c:1928
+msgid "Restart Software to use new plugins"
+msgstr "Täze goşmaçalary ulanmak üçin Programmalary täzeden başladyň"
+
+#: src/gs-shell.c:1932
+msgid "Device needs to be plugged in"
+msgstr "Enjamy toga dakmaly"
+
+#: src/gs-shell.c:1935
+msgid "Battery level is too low"
+msgstr "Batareýanyň derejesi gaty pes"
+
+#: src/gs-shell.ui:8
+msgid "_Software Repositories"
+msgstr "_Programma ammarlary"
+
+#: src/gs-shell.ui:15
+msgid "_Preferences"
+msgstr "_Sazlamalar"
+
+#: src/gs-shell.ui:19
+msgid "_Keyboard Shortcuts"
+msgstr "_Klawiatura gysga ýollary"
+
+#: src/gs-shell.ui:23
+msgid "_About Software"
+msgstr "Programmalar _hakynda"
+
+#: src/gs-shell.ui:142 src/gs-shell.ui:144
+msgid "Search"
+msgstr "Gözleg"
+
+#: src/gs-shell.ui:158 src/gs-shell.ui:160
+msgid "Main Menu"
+msgstr "Esasy menýu"
+
+#: src/gs-shell.ui:187
+msgid "Search apps"
+msgstr "Programmalary gözle"
+
+#: src/gs-shell.ui:213
+msgid "_Explore"
+msgstr "_Gözden geçir"
+
+#: src/gs-shell.ui:227
+msgctxt "List of installed apps"
+msgid "_Installed"
+msgstr "_Gurnalan"
+
+#: src/gs-shell.ui:249
+msgctxt "Header bar button for list of apps to be updated"
+msgid "_Updates"
+msgstr "_Täzelenmeler"
+
+#: src/gs-shell.ui:287 src/gs-shell.ui:358
+msgid "Go back"
+msgstr "Yza gaýt"
+
+#: src/gs-storage-context-dialog.c:95
+msgid "None"
+msgstr "Ýok"
+
+#: src/gs-storage-context-dialog.c:139
+msgid "App Data"
+msgstr "Programma maglumatlary"
+
+#: src/gs-storage-context-dialog.c:140
+msgid "Data needed for the app to run"
+msgstr "Programmanyň işlemegi üçin gerekli maglumatlar"
+
+#: src/gs-storage-context-dialog.c:145
+msgid "User Data"
+msgstr "Ulanyjy maglumatlary"
+
+#: src/gs-storage-context-dialog.c:146
+msgid "Data created by you in the app"
+msgstr "Programmada siziň döreden maglumatlaryňyz"
+
+#: src/gs-storage-context-dialog.c:153
+msgid "Cache Data"
+msgstr "Keş maglumatlary"
+
+#: src/gs-storage-context-dialog.c:154
+msgid "Temporary cached data"
+msgstr "Wagtlaýyn keşlenen maglumatlar"
+
+#: src/gs-storage-context-dialog.c:172
+msgid "The app itself"
+msgstr "Programmanyň özi"
+
+#: src/gs-storage-context-dialog.c:177
+msgid "Required Dependencies"
+msgstr "Zerur baglylyklar"
+
+#: src/gs-storage-context-dialog.c:178
+msgid "Shared system components required by this app"
+msgstr "Bu programma üçin zerur bolan umumy ulgam bölekleri"
+
+#: src/gs-storage-context-dialog.c:188
+msgctxt "Download size"
+msgid "Unknown"
+msgstr "Näbelli"
+
+#: src/gs-storage-context-dialog.c:262
+msgid "Cached data can be cleared from the <a href='#'>_app settings</a>"
+msgstr ""
+"Keşlenen maglumatlary <a href='#'>_programma sazlamalaryndan</a> arassalap "
+"bolýar"
+
+#: src/gs-storage-context-dialog.ui:6
+msgid "Storage"
+msgstr "Ammar"
+
+#: src/gs-summary-tile.c:139
+#, c-format
+msgid "%s (Installed)"
+msgstr "%s (Gurnalan)"
+
+#: src/gs-summary-tile.c:144
+#, c-format
+msgid "%s (Installing)"
+msgstr "%s (Gurnalýar)"
+
+#: src/gs-summary-tile.c:149
+#, c-format
+msgid "%s (Downloading)"
+msgstr "%s (Ýüklenýär)"
+
+#: src/gs-summary-tile.c:154
+#, c-format
+msgid "%s (Removing)"
+msgstr "%s (Aýrylýar)"
+
+#: src/gs-toast.c:58 src/gs-toast.c:68
+msgid "_Details"
+msgstr "_Jikme-jiklikler"
+
+#: src/gs-toast.c:62
+msgid "_Examine"
+msgstr "_Barla"
+
+#: src/gs-update-dialog.c:107
+#, c-format
+msgid "Installed on %s"
+msgstr "%s gurnaldy"
+
+#: src/gs-update-dialog.c:129
+msgid "Installed Updates"
+msgstr "Gurnalan täzelenmeler"
+
+#: src/gs-update-dialog.ui:59
+msgid "No Updates Installed"
+msgstr "Täzelenme gurnalmady"
+
+#: src/gs-update-monitor.c:217
+msgid "Updates Are Out of Date"
+msgstr "Täzelenmeler köne"
+
+#: src/gs-update-monitor.c:218
+msgid "Please check for available updates"
+msgstr "Elýeterli täzelenmeleri barlaň"
+
+#: src/gs-update-monitor.c:224
+msgid "Critical Updates Ready to Install"
+msgstr "Möhüm täzelenmeler gurnamaga taýýar"
+
+#: src/gs-update-monitor.c:225
+msgid "Install critical updates as soon as possible"
+msgstr "Möhüm täzelenmeleri mümkin boldugyça tiz gurnaň"
+
+#: src/gs-update-monitor.c:228
+msgid "Critical Updates Available to Download"
+msgstr "Möhüm täzelenmeler ýüklemäge elýeterli"
+
+#: src/gs-update-monitor.c:229
+msgid "Download critical updates as soon as possible"
+msgstr "Möhüm täzelenmeleri mümkin boldugyça tiz ýükläň"
+
+#: src/gs-update-monitor.c:235
+msgid "Updates Ready to Install"
+msgstr "Täzelenmeler gurnamaga taýýar"
+
+#: src/gs-update-monitor.c:236
+msgid "Software updates are ready and waiting"
+msgstr "Programma täzelenmeleri taýýar we garaşýar"
+
+#: src/gs-update-monitor.c:242
+msgid "Updates Available to Download"
+msgstr "Täzelenmeler ýüklemäge elýeterli"
+
+#: src/gs-update-monitor.c:243
+msgid "Software updates can be downloaded"
+msgstr "Programma täzelenmelerini ýükläp bolýar"
+
+#: src/gs-update-monitor.c:363
+#, c-format
+msgid "%u App Updated — Restart Required"
+msgid_plural "%u Apps Updated — Restart Required"
+msgstr[0] "%u programma täzelendi — täzeden başlatmak gerek"
+
+#: src/gs-update-monitor.c:369
+#, c-format
+msgid "%u App Updated"
+msgid_plural "%u Apps Updated"
+msgstr[0] "%u programma täzelendi"
+
+#: src/gs-update-monitor.c:380
+#, c-format
+msgid "%s has been updated."
+msgstr "%s täzelendi."
+
+#: src/gs-update-monitor.c:383
+msgid "Please restart the app."
+msgstr "Programmany täzeden başladyň."
+
+#: src/gs-update-monitor.c:391
+#, c-format
+msgid "%s and %s have been updated."
+msgstr "%s we %s täzelendi."
+
+#: src/gs-update-monitor.c:397 src/gs-update-monitor.c:416
+#, c-format
+msgid "%u app requires a restart."
+msgid_plural "%u apps require a restart."
+msgstr[0] "%u programma täzeden başlatmagy talap edýär."
+
+#: src/gs-update-monitor.c:409
+#, c-format
+msgid "Includes %s, %s and %s."
+msgstr "%s, %s we %s öz içine alýar."
+
+#: src/gs-update-monitor.c:711
+msgid "System Has Reached End of Life"
+msgstr "Ulgamyň goldaw möhleti gutardy"
+
+#: src/gs-update-monitor.c:713
+msgid "Upgrade to continue receiving updates"
+msgstr "Täzelenme almagy dowam etmek üçin kämilleşdiriň"
+
+#: src/gs-update-monitor.c:768
+#, c-format
+msgid "A new version of %s is available to install"
+msgstr "%s täze wersiýasy gurnamaga elýeterli"
+
+#: src/gs-update-monitor.c:772
+msgid "Software Upgrade Available"
+msgstr "Programma kämilleşdirmesi elýeterli"
+
+#: src/gs-update-monitor.c:1270
+msgid "Software Updates Failed"
+msgstr "Programma täzelenmeleri şowsuz"
+
+#: src/gs-update-monitor.c:1272
+msgid "Prepared updates were not installed"
+msgstr "Taýýarlanan täzelenmeler gurnalmady"
+
+#: src/gs-update-monitor.c:1273
+msgid "Show Details"
+msgstr "Jikme-jiklikleri görkez"
+
+#: src/gs-update-monitor.c:1318
+msgid "System Upgrade Complete"
+msgstr "Ulgamy kämilleşdirmek tamamlandy"
+
+#: src/gs-update-monitor.c:1323
+#, c-format
+msgid "Welcome to %s %s!"
+msgstr "%s %s-a hoş geldiňiz!"
+
+#: src/gs-update-monitor.c:1332
+msgid "Software Update Installed"
+msgid_plural "Software Updates Installed"
+msgstr[0] "Programma täzelenmeleri gurnaldy"
+
+#: src/gs-update-monitor.c:1336
+msgid "An important operating system update has been installed."
+msgid_plural "Important operating system updates have been installed."
+msgstr[0] "Möhüm operasion ulgam täzelenmeleri gurnaldy."
+
+#: src/gs-update-monitor.c:1347
+msgctxt "updates"
+msgid "Review"
+msgstr "Gözden geçir"
+
+#: src/gs-update-monitor.c:1400
+msgid "Failed To Update"
+msgstr "Täzeläp bolmady"
+
+#: src/gs-update-monitor.c:1405
+msgid "The system was already up to date."
+msgstr "Ulgam eýýäm täzedi."
+
+#: src/gs-update-monitor.c:1410
+msgid "The update was cancelled."
+msgstr "Täzelenme ýatyryldy."
+
+#: src/gs-update-monitor.c:1415
+msgid ""
+"Internet access was required but wasn’t available. Please make sure that you"
+" have internet access and try again."
+msgstr ""
+"Internet girişi gerekdi, ýöne elýeterli däldi. Internet girişiňiziň "
+"bardygyna göz ýetiriň we gaýtadan synanyşyň."
+
+#: src/gs-update-monitor.c:1420
+msgid ""
+"There were security issues with the update. Please consult your software "
+"provider for more details."
+msgstr ""
+"Täzelenmede howpsuzlyk meseleleri boldy. Jikme-jiklikler üçin programma "
+"üpjün edijiňize ýüz tutuň."
+
+#: src/gs-update-monitor.c:1425
+msgid ""
+"There wasn’t enough disk space. Please free up some space and try again."
+msgstr "Diskde ýeterlik ýer ýokdy. Biraz ýer boşadyň we gaýtadan synanyşyň."
+
+#: src/gs-update-monitor.c:1429
+msgid ""
+"We’re sorry: the update failed to install. Please wait for another update "
+"and try again. If the problem persists, contact your software provider."
+msgstr ""
+"Bagyşlaň: täzelenmäni gurnap bolmady. Başga bir täzelenmä garaşyň we "
+"gaýtadan synanyşyň. Mesele dowam etse, programma üpjün edijiňize ýüz tutuň."
+
+#: src/gs-updates-page.c:261
+#, c-format
+msgid "Last checked: %s"
+msgstr "Soňky barlag: %s"
+
+#: src/gs-updates-page.c:314
+msgid "Stop"
+msgstr "Togtat"
+
+#: src/gs-updates-page.c:323 src/gs-updates-page.c:335
+msgid "Check for Updates"
+msgstr "Täzelenmeleri barla"
+
+#: src/gs-updates-page.c:586
+#, c-format
+msgid "%s %s has stopped receiving critical software updates"
+msgstr "%s %s möhüm programma täzelenmelerini almagy bes etdi"
+
+#: src/gs-updates-page.c:592
+msgid "Your operating system has stopped receiving critical software updates"
+msgstr "Operasion ulgamyňyz möhüm programma täzelenmelerini almagy bes etdi"
+
+#: src/gs-updates-page.c:848
+msgid "Charges May Apply"
+msgstr "Töleg alynmagy mümkin"
+
+#: src/gs-updates-page.c:850
+msgid ""
+"Checking for updates while using mobile broadband could cause you to incur "
+"charges."
+msgstr ""
+"Mobil giň zolakly aragatnaşyk ulanylanda täzelenmeleri barlamak size töleg "
+"getirip biler."
+
+#: src/gs-updates-page.c:854
+msgid "Check _Anyway"
+msgstr "Ýene-de _barla"
+
+#: src/gs-updates-page.c:892
+msgid "Software Upgrades Downloaded"
+msgstr "Programma kämilleşdirmeleri ýüklendi"
+
+#: src/gs-updates-page.c:893
+msgid "Upgrades are ready to be installed"
+msgstr "Kämilleşdirmeler gurnamaga taýýar"
+
+#: src/gs-updates-page.c:1228
+msgid "Check for updates"
+msgstr "Täzelenmeleri barla"
+
+#: src/gs-updates-page.c:1264
+msgctxt "Apps to be updated"
+msgid "Updates"
+msgstr "Täzelenmeler"
+
+#: src/gs-updates-page.ui:7
+msgid "Updates page"
+msgstr "Täzelenmeler sahypasy"
+
+#: src/gs-updates-page.ui:28
+msgid "Loading Updates"
+msgstr "Täzelenmeler ýüklenýär"
+
+#: src/gs-updates-page.ui:29
+msgid "This could take a while"
+msgstr "Bu biraz wagt alyp biler"
+
+#: src/gs-updates-page.ui:141
+msgid "Up to Date"
+msgstr "Täze"
+
+#: src/gs-updates-page.ui:179
+msgid "Use Mobile Data?"
+msgstr "Mobil maglumat ulanylsynmy?"
+
+#: src/gs-updates-page.ui:180
+msgid ""
+"Checking for updates when using mobile broadband could cause you to incur "
+"charges"
+msgstr ""
+"Mobil giň zolakly aragatnaşyk ulanylanda täzelenmeleri barlamak size töleg "
+"getirip biler"
+
+#: src/gs-updates-page.ui:183
+msgid "_Check Anyway"
+msgstr "Ýene-de _barla"
+
+#: src/gs-updates-page.ui:202
+msgid "No Connection"
+msgstr "Birikme ýok"
+
+#: src/gs-updates-page.ui:203
+msgid "Go online to check for updates"
+msgstr "Täzelenmeleri barlamak üçin onlaýn boluň"
+
+#: src/gs-updates-page.ui:206
+msgid "_Network Settings"
+msgstr "_Tor sazlamalary"
+
+#: src/gs-updates-page.ui:226 src/gs-updates-page.ui:240
+msgid "Error"
+msgstr "Ýalňyşlyk"
+
+#: src/gs-updates-page.ui:241
+msgid "Updates are automatically managed"
+msgstr "Täzelenmeler awtomatik dolandyrylýar"
+
+#: src/gs-updates-paused-banner.c:44
+msgid "Software Updates Paused"
+msgstr "Programma täzelenmeleri saklandy"
+
+#: src/gs-updates-paused-banner.c:47
+msgid "Automatic software updates have been paused for the following reasons:\n"
+msgstr "Awtomatik programma täzelenmeleri aşakdaky sebäplere görä saklandy:\n"
+
+#: src/gs-updates-paused-banner.c:49
+msgid ""
+"\n"
+"• The current network connection is metered"
+msgstr ""
+"\n"
+"• Häzirki tor birikmesi ölçegli"
+
+#: src/gs-updates-paused-banner.c:51
+msgid ""
+"\n"
+"• The current network connection prohibits large downloads"
+msgstr ""
+"\n"
+"• Häzirki tor birikmesi uly ýüklemeleri gadagan edýär"
+
+#: src/gs-updates-paused-banner.c:53
+msgid ""
+"\n"
+"• Power saver mode is active"
+msgstr ""
+"\n"
+"• Energiýa tygşytlaýjy tertip işjeň"
+
+#: src/gs-updates-paused-banner.c:55
+msgid ""
+"\n"
+"• Game mode is active"
+msgstr ""
+"\n"
+"• Oýun tertibi işjeň"
+
+#: src/gs-updates-paused-banner.c:79
+msgid "Software updates paused"
+msgstr "Programma täzelenmeleri saklandy"
+
+#: src/gs-updates-paused-banner.c:84
+msgid "Network connection is metered — software updates paused"
+msgstr "Tor birikmesi ölçegli — programma täzelenmeleri saklandy"
+
+#: src/gs-updates-paused-banner.c:86
+msgid "Network connection prohibits large downloads — software updates paused"
+msgstr ""
+"Tor birikmesi uly ýüklemeleri gadagan edýär — programma täzelenmeleri "
+"saklandy"
+
+#: src/gs-updates-paused-banner.c:88
+msgid "Power saver mode is active — software updates paused"
+msgstr "Energiýa tygşytlaýjy tertip işjeň — programma täzelenmeleri saklandy"
+
+#: src/gs-updates-paused-banner.c:90
+msgid "Game mode is active — software updates paused"
+msgstr "Oýun tertibi işjeň — programma täzelenmeleri saklandy"
+
+#: src/gs-updates-section.c:320
+msgid "_Restart & Update…"
+msgstr "_Täzeden başlat we täzele…"
+
+#: src/gs-updates-section.c:326
+msgid "U_pdate All"
+msgstr "_Hemmesini täzele"
+
+#: src/gs-updates-section.c:403
+msgid "Software Updates Downloaded"
+msgstr "Programma täzelenmeleri ýüklendi"
+
+#: src/gs-updates-section.c:404
+msgid "Updates are ready to be installed"
+msgstr "Täzelenmeler gurnamaga taýýar"
+
+#: src/gs-updates-section.c:495
+msgid "Integrated Firmware"
+msgstr "Içki mikroprogramma"
+
+#: src/gs-updates-section.c:500
+msgid "Requires Restart"
+msgstr "Täzeden başlatmak gerek"
+
+#: src/gs-updates-section.c:505
+msgid "App Updates"
+msgstr "Programma täzelenmeleri"
+
+#: src/gs-updates-section.c:510
+msgid "Device Firmware"
+msgstr "Enjam mikroprogrammasy"
+
+#: src/gs-updates-section.ui:33 src/gs-upgrade-banner.ui:73
+#: plugins/packagekit/gs-packagekit-task.c:154
+msgid "_Download"
+msgstr "_Ýükle"
+
+#: src/gs-upgrade-banner.c:91
+#, c-format
+msgid "%s %s Available"
+msgstr "%s %s elýeterli"
+
+#: src/gs-upgrade-banner.c:96
+#, c-format
+msgid "%s Available"
+msgstr "%s elýeterli"
+
+#: src/gs-upgrade-banner.c:155
+msgid "Learn about the new version"
+msgstr "Täze wersiýa barada öwreniň"
+
+#: src/gs-upgrade-banner.c:198
+#, c-format
+msgid "%s of %s downloaded"
+msgstr "%2$s-dan %1$s ýüklendi"
+
+#: src/gs-upgrade-banner.c:202
+#, c-format
+msgid "%u%% downloaded"
+msgstr "%u%% ýüklendi"
+
+#: src/gs-upgrade-banner.ui:43
+msgid "A major upgrade, with new features and added polish."
+msgstr "Täze aýratynlyklar we gowulandyrmalar bilen uly kämilleşdirme."
+
+#: src/gs-upgrade-banner.ui:153
+msgid "Cancel Upgrade"
+msgstr "Kämilleşdirmäni ýatyr"
+
+#: src/gs-upgrade-banner.ui:184
+msgid "_Restart & Upgrade…"
+msgstr "_Täzeden başlat we kämilleşdir…"
+
+#: src/gs-upgrade-banner.ui:212
+msgid "Remember to back up data and files before upgrading."
+msgstr ""
+"Kämilleşdirmezden öň maglumatlaryňyzyň we faýllaryňyzyň ätiýaçlyk nusgasyny "
+"almagy ýatdan çykarmaň."
+
+#: src/gs-utils-error-dialog-simple.ui:4
+msgid "Error Details"
+msgstr "Ýalňyşlygyň jikme-jiklikleri"
+
+#: src/gs-utils-error-dialog-simple.ui:34
+msgid "Copy Details"
+msgstr "Jikme-jiklikleri göçür"
+
+#: lib/gs-utils.c:581 lib/gs-utils.c:612
+#, c-format
+msgid "Failed to delete file “%s”: %s"
+msgstr "“%s” faýlyny pozup bolmady: %s"
+
+#: lib/gs-utils.c:623
+#, c-format
+msgid "Failed to delete directory “%s”: %s"
+msgstr "“%s” bukjasyny pozup bolmady: %s"
+
+#: src/org.gnome.Software.desktop.in:4
+msgid "Add, remove or update software on this computer"
+msgstr "Bu kompýuterde programma üpjünçiligini goşuň, aýyryň ýa-da täzeläň"
+
+#: src/org.gnome.Software.desktop.in:12
+msgid ""
+"Updates;Upgrade;Sources;Repositories;Preferences;Install;Uninstall;Program;Software;App;Store;"
+msgstr ""
+"Täzelenmeler;Kämilleşdirme;Çeşmeler;Ammarlar;Sazlamalar;Gurna;Aýyr;Programma;Programma"
+" üpjünçiligi;Programma;Dükan;"
+
+#: plugins/dkms/gs-plugin-dkms.c:176
+#, c-format
+msgid "%s Ready"
+msgstr "%s taýýar"
+
+#: plugins/dkms/gs-plugin-dkms.c:184
+#, c-format
+msgid "The %s is ready to be enabled and staged for the next boot."
+msgstr "%s işjeňleşdirilmäge we indiki ýüklemä taýýarlanmaga taýýar."
+
+#: plugins/dkms/gs-plugin-dkms.c:189
+msgid "Enable"
+msgstr "Işjeňleşdir"
+
+#: plugins/core/gs-plugin-generic-updates.c:69
+#: plugins/rpm-ostree/gs-plugin-rpm-ostree.c:3173
+msgid "System Updates"
+msgstr "Ulgam täzelenmeleri"
+
+#: plugins/core/gs-plugin-generic-updates.c:74
+#: plugins/rpm-ostree/gs-plugin-rpm-ostree.c:3178
+msgid ""
+"General system updates, such as security or bug fixes, and performance "
+"improvements."
+msgstr ""
+"Howpsuzlyk ýa-da ýalňyşlyk düzedişleri we öndürijilik gowulandyrmalary ýaly "
+"umumy ulgam täzelenmeleri."
+
+#: plugins/eos-updater/gs-plugin-eos-updater.c:688
+#, c-format
+msgid "%s update with new features and fixes."
+msgstr "Täze aýratynlyklar we düzedişler bilen %s täzelenmesi."
+
+#: plugins/eos-updater/gs-plugin-eos-updater.c:1331
+msgid "EOS update service could not fetch and apply the update."
+msgstr "EOS täzeleme hyzmaty täzelenmäni alyp we ulanyp bilmedi."
+
+#: plugins/epiphany/gs-plugin-epiphany.c:496
+#: plugins/epiphany/gs-plugin-epiphany.c:500
+msgid "Web App"
+msgstr "Web programma"
+
+#: plugins/epiphany/org.gnome.Software.Plugin.Epiphany.metainfo.xml.in:6
+msgid "Web Apps Support"
+msgstr "Web programmalaryň goldawy"
+
+#: plugins/epiphany/org.gnome.Software.Plugin.Epiphany.metainfo.xml.in:7
+msgid "Run popular web applications in a browser"
+msgstr "Meşhur web programmalary brauzerde işlet"
+
+#: plugins/fedora-pkgdb-collections/gs-plugin-fedora-pkgdb-collections.c:417
+#: plugins/opensuse-distro-upgrade/gs-plugin-opensuse-distro-upgrade.c:95
+msgid ""
+"Upgrade for the latest features, performance and stability improvements."
+msgstr ""
+"Iň täze aýratynlyklar, öndürijilik we durnuklylyk gowulandyrmalary üçin "
+"kämilleşdiriň."
+
+#: plugins/flatpak/org.gnome.Software.Plugin.Flatpak.metainfo.xml.in:6
+msgid "Flatpak Support"
+msgstr "Flatpak goldawy"
+
+#: plugins/flatpak/org.gnome.Software.Plugin.Flatpak.metainfo.xml.in:7
+msgid "Flatpak is a framework for desktop apps on Linux"
+msgstr "Flatpak Linux-da iş stoly programmalary üçin karkasdyr"
+
+#: plugins/flatpak/gs-flatpak.c:360
+#, c-format
+msgid "System folder %s"
+msgstr "%s ulgam bukjasy"
+
+#: plugins/flatpak/gs-flatpak.c:361 plugins/flatpak/gs-flatpak.c:362
+#, c-format
+msgid "Home subfolder %s"
+msgstr "%s öý içki bukjasy"
+
+#: plugins/flatpak/gs-flatpak.c:363
+msgid "Host system folders"
+msgstr "Hostuň ulgam bukjalary"
+
+#: plugins/flatpak/gs-flatpak.c:364
+msgid "Host system configuration from /etc"
+msgstr "/etc-den hostuň ulgam konfigurasiýasy"
+
+#: plugins/flatpak/gs-flatpak.c:365
+msgid "Desktop folder"
+msgstr "Iş stoly bukjasy"
+
+#: plugins/flatpak/gs-flatpak.c:365
+#, c-format
+msgid "Desktop subfolder %s"
+msgstr "%s iş stoly içki bukjasy"
+
+#: plugins/flatpak/gs-flatpak.c:366
+msgid "Documents folder"
+msgstr "Resminamalar bukjasy"
+
+#: plugins/flatpak/gs-flatpak.c:366
+#, c-format
+msgid "Documents subfolder %s"
+msgstr "%s resminamalar içki bukjasy"
+
+#: plugins/flatpak/gs-flatpak.c:367
+msgid "Music folder"
+msgstr "Saz bukjasy"
+
+#: plugins/flatpak/gs-flatpak.c:367
+#, c-format
+msgid "Music subfolder %s"
+msgstr "%s saz içki bukjasy"
+
+#: plugins/flatpak/gs-flatpak.c:368
+msgid "Pictures folder"
+msgstr "Suratlar bukjasy"
+
+#: plugins/flatpak/gs-flatpak.c:368
+#, c-format
+msgid "Pictures subfolder %s"
+msgstr "%s suratlar içki bukjasy"
+
+#: plugins/flatpak/gs-flatpak.c:369
+msgid "Public Share folder"
+msgstr "Jemgyýetçilik paýlaşma bukjasy"
+
+#: plugins/flatpak/gs-flatpak.c:369
+#, c-format
+msgid "Public Share subfolder %s"
+msgstr "%s jemgyýetçilik paýlaşma içki bukjasy"
+
+#: plugins/flatpak/gs-flatpak.c:370
+msgid "Videos folder"
+msgstr "Wideolar bukjasy"
+
+#: plugins/flatpak/gs-flatpak.c:370
+#, c-format
+msgid "Videos subfolder %s"
+msgstr "%s wideolar içki bukjasy"
+
+#: plugins/flatpak/gs-flatpak.c:371
+msgid "Templates folder"
+msgstr "Şablonlar bukjasy"
+
+#: plugins/flatpak/gs-flatpak.c:371
+#, c-format
+msgid "Templates subfolder %s"
+msgstr "%s şablonlar içki bukjasy"
+
+#: plugins/flatpak/gs-flatpak.c:372
+msgid "User cache folder"
+msgstr "Ulanyjy keş bukjasy"
+
+#: plugins/flatpak/gs-flatpak.c:372
+#, c-format
+msgid "User cache subfolder %s"
+msgstr "%s ulanyjy keş içki bukjasy"
+
+#: plugins/flatpak/gs-flatpak.c:373
+msgid "User configuration folder"
+msgstr "Ulanyjy konfigurasiýa bukjasy"
+
+#: plugins/flatpak/gs-flatpak.c:373
+#, c-format
+msgid "User configuration subfolder %s"
+msgstr "%s ulanyjy konfigurasiýa içki bukjasy"
+
+#: plugins/flatpak/gs-flatpak.c:374
+msgid "User data folder"
+msgstr "Ulanyjy maglumat bukjasy"
+
+#: plugins/flatpak/gs-flatpak.c:374
+#, c-format
+msgid "User data subfolder %s"
+msgstr "%s ulanyjy maglumat içki bukjasy"
+
+#: plugins/flatpak/gs-flatpak.c:375
+msgid "User runtime folder"
+msgstr "Ulanyjy işleýiş bukjasy"
+
+#: plugins/flatpak/gs-flatpak.c:375
+#, c-format
+msgid "User runtime subfolder %s"
+msgstr "%s ulanyjy işleýiş içki bukjasy"
+
+#: plugins/flatpak/gs-flatpak.c:433
+#, c-format
+msgid "Filesystem access to %s"
+msgstr "%s faýl ulgamyna giriş"
+
+#: plugins/flatpak/gs-flatpak.c:1380
+#, c-format
+msgid "Getting flatpak metadata for %s…"
+msgstr "%s üçin flatpak metamaglumatlary alynýar…"
+
+#: plugins/flatpak/gs-flatpak.c:3606
+#, c-format
+msgid "Failed to refine addon ‘%s’: %s"
+msgstr "‘%s’ goşmaçany takyklap bolmady: %s"
+
+#: plugins/flatpak/gs-flatpak-utils.c:94
+msgid "User Installation"
+msgstr "Ulanyjy gurnamasy"
+
+#: plugins/flatpak/gs-flatpak-utils.c:94
+msgid "System Installation"
+msgstr "Ulgam gurnamasy"
+
+#: plugins/flatpak/gs-flatpak-utils.c:273
+msgid "App ID"
+msgstr "Programma ID-si"
+
+#: plugins/flatpak/gs-plugin-flatpak.c:1368
+#, c-format
+msgid "Failed to add to install for addon ‘%s’: %s"
+msgstr "‘%s’ goşmaçasyny gurnamaga goşup bolmady: %s"
+
+#: plugins/flatpak/gs-plugin-flatpak.c:1382
+#, c-format
+msgid "Failed to add to uninstall for addon ‘%s’: %s"
+msgstr "‘%s’ goşmaçasyny aýyrmaga goşup bolmady: %s"
+
+#: plugins/flatpak/gs-plugin-flatpak.c:1963
+#, c-format
+msgid ""
+"Remote “%s” doesn't allow install of “%s”, possibly due to its filter. "
+"Remove the filter and repeat the install. Detailed error: %s"
+msgstr ""
+"Uzakdaky “%s” “%s” gurnamaga rugsat bermeýär, belki süzgüçi sebäpli. Süzgüçi"
+" aýyryň we gurnamagy gaýtalaň. Jikme-jik ýalňyşlyk: %s"
+
+#: plugins/fwupd/gs-fwupd-app.c:70
+msgid "System power is too low to perform the update"
+msgstr "Täzelemek üçin ulgamyň energiýasy gaty pes"
+
+#: plugins/fwupd/gs-fwupd-app.c:74
+#, c-format
+msgid "System power is too low to perform the update (%u%%, requires %u%%)"
+msgstr "Täzelemek üçin ulgamyň energiýasy gaty pes (%u%%, %u%% gerek)"
+
+#: plugins/fwupd/gs-fwupd-app.c:80
+msgid "Device is unreachable, or out of wireless range"
+msgstr "Enjam elýeterli däl ýa-da simsiz aralykdan daşarda"
+
+#: plugins/fwupd/gs-fwupd-app.c:86
+#, c-format
+msgid "Device battery power is too low"
+msgstr "Enjamyň batareýa energiýasy gaty pes"
+
+#: plugins/fwupd/gs-fwupd-app.c:89
+#, c-format
+msgid "Device battery power is too low (%u%%, requires %u%%)"
+msgstr "Enjamyň batareýa energiýasy gaty pes (%u%%, %u%% gerek)"
+
+#: plugins/fwupd/gs-fwupd-app.c:95
+msgid "Device is waiting for the update to be applied"
+msgstr "Enjam täzelenmäniň ulanylmagyna garaşýar"
+
+#: plugins/fwupd/gs-fwupd-app.c:99
+msgid "Device requires AC power to be connected"
+msgstr "Enjam üýtgeýän tok çeşmesine birikdirilmeli"
+
+#: plugins/fwupd/gs-fwupd-app.c:103
+msgid "Device cannot be used while the lid is closed"
+msgstr "Gapak ýapyk wagty enjamy ulanyp bolmaýar"
+
+#: plugins/fwupd/gs-fwupd-app.c:212
+#, c-format
+msgid "%s Device Update"
+msgstr "%s enjam täzelenmesi"
+
+#: plugins/fwupd/gs-fwupd-app.c:217
+#, c-format
+msgid "%s System Update"
+msgstr "%s ulgam täzelenmesi"
+
+#: plugins/fwupd/gs-fwupd-app.c:222
+#, c-format
+msgid "%s Embedded Controller Update"
+msgstr "%s içki kontroller täzelenmesi"
+
+#: plugins/fwupd/gs-fwupd-app.c:227
+#, c-format
+msgid "%s ME Update"
+msgstr "%s ME täzelenmesi"
+
+#: plugins/fwupd/gs-fwupd-app.c:232
+#, c-format
+msgid "%s Corporate ME Update"
+msgstr "%s korporatiw ME täzelenmesi"
+
+#: plugins/fwupd/gs-fwupd-app.c:237
+#, c-format
+msgid "%s Consumer ME Update"
+msgstr "%s sarp ediji ME täzelenmesi"
+
+#: plugins/fwupd/gs-fwupd-app.c:243
+#, c-format
+msgid "%s Controller Update"
+msgstr "%s kontroller täzelenmesi"
+
+#: plugins/fwupd/gs-fwupd-app.c:249
+#, c-format
+msgid "%s Thunderbolt Controller Update"
+msgstr "%s Thunderbolt kontroller täzelenmesi"
+
+#: plugins/fwupd/gs-fwupd-app.c:254
+#, c-format
+msgid "%s CPU Microcode Update"
+msgstr "%s CPU mikrokod täzelenmesi"
+
+#: plugins/fwupd/gs-fwupd-app.c:259
+#, c-format
+msgid "%s Configuration Update"
+msgstr "%s konfigurasiýa täzelenmesi"
+
+#: plugins/fwupd/gs-fwupd-app.c:263
+#, c-format
+msgid "%s Battery Update"
+msgstr "%s batareýa täzelenmesi"
+
+#: plugins/fwupd/gs-fwupd-app.c:268
+#, c-format
+msgid "%s Camera Update"
+msgstr "%s kamera täzelenmesi"
+
+#: plugins/fwupd/gs-fwupd-app.c:272
+#, c-format
+msgid "%s TPM Update"
+msgstr "%s TPM täzelenmesi"
+
+#: plugins/fwupd/gs-fwupd-app.c:276
+#, c-format
+msgid "%s Touchpad Update"
+msgstr "%s sensor panel täzelenmesi"
+
+#: plugins/fwupd/gs-fwupd-app.c:280
+#, c-format
+msgid "%s Mouse Update"
+msgstr "%s syçan täzelenmesi"
+
+#: plugins/fwupd/gs-fwupd-app.c:284
+#, c-format
+msgid "%s Keyboard Update"
+msgstr "%s klawiatura täzelenmesi"
+
+#: plugins/fwupd/gs-fwupd-app.c:288
+#, c-format
+msgid "%s Storage Controller Update"
+msgstr "%s ammar kontrolleri täzelenmesi"
+
+#: plugins/fwupd/gs-fwupd-app.c:293
+#, c-format
+msgid "%s Network Interface Update"
+msgstr "%s tor interfeýsi täzelenmesi"
+
+#: plugins/fwupd/gs-fwupd-app.c:298
+#, c-format
+msgid "%s Display Update"
+msgstr "%s displeý täzelenmesi"
+
+#: plugins/fwupd/gs-fwupd-app.c:303
+#, c-format
+msgid "%s BMC Update"
+msgstr "%s BMC täzelenmesi"
+
+#: plugins/fwupd/gs-fwupd-app.c:308
+#, c-format
+msgid "%s USB Receiver Update"
+msgstr "%s USB kabul ediji täzelenmesi"
+
+#: plugins/fwupd/gs-fwupd-app.c:312
+#, c-format
+msgid "%s Drive Update"
+msgstr "%s disk täzelenmesi"
+
+#: plugins/fwupd/gs-fwupd-app.c:316
+#, c-format
+msgid "%s Flash Drive Update"
+msgstr "%s fleş disk täzelenmesi"
+
+#: plugins/fwupd/gs-fwupd-app.c:321
+#, c-format
+msgid "%s SSD Update"
+msgstr "%s SSD täzelenmesi"
+
+#: plugins/fwupd/gs-fwupd-app.c:326
+#, c-format
+msgid "%s GPU Update"
+msgstr "%s GPU täzelenmesi"
+
+#: plugins/fwupd/gs-fwupd-app.c:331
+#, c-format
+msgid "%s Dock Update"
+msgstr "%s dok stansiýa täzelenmesi"
+
+#: plugins/fwupd/gs-fwupd-app.c:336
+#, c-format
+msgid "%s USB Dock Update"
+msgstr "%s USB dok stansiýa täzelenmesi"
+
+#: plugins/fwupd/gs-plugin-fwupd.c:921
+msgid "Firmware"
+msgstr "Mikroprogramma"
+
+#: plugins/fwupd/gs-plugin-fwupd.c:1945
+msgid "Firmware update could not be applied: "
+msgstr "Mikroprogramma täzelenmesini ulanyp bolmady: "
+
+#: plugins/fwupd/org.gnome.Software.Plugin.Fwupd.metainfo.xml.in:6
+msgid "Firmware Upgrade Support"
+msgstr "Mikroprogramma kämilleşdirme goldawy"
+
+#: plugins/fwupd/org.gnome.Software.Plugin.Fwupd.metainfo.xml.in:7
+msgid "Provides support for firmware upgrades"
+msgstr "Mikroprogramma kämilleşdirmelerini goldaýar"
+
+#: plugins/packagekit/gs-packagekit-task.c:147
+msgid "Install Unsigned Software?"
+msgstr "Gol çekilmedik programma gurnalsynmy?"
+
+#: plugins/packagekit/gs-packagekit-task.c:148
+msgid ""
+"Software that is to be installed is not signed. It will not be possible to "
+"verify the origin of updates to this software, or whether updates have been "
+"tampered with."
+msgstr ""
+"Gurnaljak programma gol çekilmedik. Bu programmanyň täzelenmeleriniň gelip "
+"çykyşyny ýa-da olaryň üýtgedilendigini barlap bolmaz."
+
+#: plugins/packagekit/gs-packagekit-task.c:152
+msgid "Download Unsigned Software?"
+msgstr "Gol çekilmedik programma ýüklensinmi?"
+
+#: plugins/packagekit/gs-packagekit-task.c:153
+msgid ""
+"Unsigned updates are available. Without a signature, it is not possible to "
+"verify the origin of the update, or whether it has been tampered with."
+msgstr ""
+"Gol çekilmedik täzelenmeler bar. Golsuz täzelenmäniň gelip çykyşyny ýa-da "
+"onuň üýtgedilendigini barlap bolmaýar."
+
+#: plugins/packagekit/gs-packagekit-task.c:157
+msgid "Update Unsigned Software?"
+msgstr "Gol çekilmedik programma täzelensinmi?"
+
+#: plugins/packagekit/gs-packagekit-task.c:158
+msgid ""
+"Unsigned updates are available. Without a signature, it is not possible to "
+"verify the origin of the update, or whether it has been tampered with. "
+"Software updates will be disabled until unsigned updates are either removed "
+"or updated."
+msgstr ""
+"Gol çekilmedik täzelenmeler bar. Golsuz täzelenmäniň gelip çykyşyny ýa-da "
+"onuň üýtgedilendigini barlap bolmaýar. Gol çekilmedik täzelenmeler "
+"aýrylýança ýa-da täzelenýänçä programma täzelenmeleri öçüriler."
+
+#: plugins/packagekit/gs-plugin-packagekit.c:1473
+msgid "Failed to install updates: "
+msgstr "Täzelenmeleri gurnap bolmady: "
+
+#: plugins/packagekit/gs-plugin-packagekit.c:1568
+msgid "Packages"
+msgstr "Gaplar"
+
+#: plugins/rpm-ostree/gs-plugin-rpm-ostree.c:1413
+#: plugins/rpm-ostree/gs-plugin-rpm-ostree.c:1439
+msgid "Failed to wait on transaction end before download: "
+msgstr "Ýüklemeden öň tranzaksiýanyň soňuna garaşyp bolmady: "
+
+#: plugins/rpm-ostree/gs-plugin-rpm-ostree.c:1446
+#: plugins/rpm-ostree/gs-plugin-rpm-ostree.c:1459
+msgid "Failed to download updates: "
+msgstr "Täzelenmeleri ýükläp bolmady: "
+
+#: plugins/rpm-ostree/gs-plugin-rpm-ostree.c:1498
+#: plugins/rpm-ostree/gs-plugin-rpm-ostree.c:1508
+msgid "Failed to trigger update: "
+msgstr "Täzelenmäni başladyp bolmady: "
+
+#: plugins/rpm-ostree/gs-plugin-rpm-ostree.c:3273
+msgid "Operating System (OSTree)"
+msgstr "Operasion ulgam (OSTree)"
+
+#: plugins/snap/gs-plugin-snap.c:300
+msgid "Snap Store"
+msgstr "Snap dükany"
+
+#: plugins/snap/org.gnome.Software.Plugin.Snap.metainfo.xml.in:6
+msgid "Snap Support"
+msgstr "Snap goldawy"
+
+#: plugins/snap/org.gnome.Software.Plugin.Snap.metainfo.xml.in:7
+msgid "A snap is a universal Linux package"
+msgstr "Snap uniwersal Linux gapydyr"
+
+#: plugins/systemd-sysupdate/gs-plugin-systemd-sysupdate.c:766
+msgid "System"
+msgstr "Ulgam"
+
+#: plugins/systemd-sysupdate/gs-plugin-systemd-sysupdate.c:770
+msgid "System component"
+msgstr "Ulgam bölegi"
+
+#: plugins/systemd-sysupdate/gs-plugin-systemd-sysupdate.c:1021
+#, c-format
+msgid "Removing sysupdate job '%s' failed with status %i"
+msgstr "‘%s’ sysupdate işini aýyrmak %i ýagdaýy bilen şowsuz boldy"

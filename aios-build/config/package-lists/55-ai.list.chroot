@@ -1,0 +1,14 @@
+# Built-in AI and voice assistant (aios-assistant needs these from Debian)
+python3-gi
+gir1.2-gtk-4.0
+gir1.2-adw-1
+python3-numpy
+python3-cryptography
+libsecret-tools
+gnome-keyring
+pipewire-bin
+wireplumber
+espeak-ng
+libgomp1
+libvulkan1
+mesa-vulkan-drivers

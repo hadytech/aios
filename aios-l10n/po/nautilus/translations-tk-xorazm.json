@@ -1,0 +1,4550 @@
+{
+ "0": [
+  "Programmany işlet",
+  "Dasturnı işlätiş"
+ ],
+ "1": [
+  "Faýllar",
+  "Faylla"
+ ],
+ "2": [
+  "Faýllara gir we olary tertiple",
+  "Fayllanı açış va tartiblaş"
+ ],
+ "3": [
+  "Nautilus ady bilen hem tanalýan Faýllar GNOME iş stolunyň esasy faýl dolandyryjysydyr. Ol faýllaryňyzy dolandyrmagyň we faýl ulgamyňyzy gözden geçirmegiň ýönekeý we bitewi usulyny hödürleýär.",
+  "Nautilus atı bilän häm tanılğan Faylla GNOME iş stolini asosiy fayl başqarğıçı. U fayllarıngıznı başqarış va fayl dizimingiznı körip çıqışnı oddiy va bir butun yolını beradır."
+ ],
+ "4": [
+  "Nautilus faýl dolandyryjynyň ähli esasy funksiýalaryny we has köpüsini goldaýar. Ol faýllaryňyzy we bukjalaryňyzy ýerli we torda gözläp hem dolandyryp, aýrylýan göterijilere maglumat ýazyp we okap, skriptleri we programmalary işledip bilýär. Onuň üç görnüşi bar: nyşan tory, nyşan sanawy we agaç sanawy. Funksiýalaryny goşmaçalar we skriptler bilen giňeldip bolýar.",
+  "Nautilus fayl başqarğıçnı bütün asosiy funksiyalarını va undan häm köpini qollaydır. U fayl va papkalarıngıznı mahalliy va tarmaqda qıdırıp başqaradır, alınadığan saqlağıçlarğa maʼlumat yazadır va oqıydır, skript va ilavalanı işlätädir. Unıng üç körinişi bar: belgi jadvalı, belgi ruyxatı va daraxt ruyxatı. Funksiyalarını qoşımçala va skriptla bilän kengaytıp bolädir."
+ ],
+ "5": [
+  "Tor görnüşi",
+  "Jadval körinişi"
+ ],
+ "6": [
+  "Sanaw görnüşi",
+  "Ruyxat körinişi"
+ ],
+ "7": [
+  "Gözleg",
+  "Qıdırış"
+ ],
+ "8": [
+  "bukja;dolandyryjy;gözden geçir;disk;faýl ulgamy;nautilus;",
+  "papka;başqarğıç;körip çıqış;disk;fayl dizimi;nautilus;"
+ ],
+ "9": [
+  "Täze penjire",
+  "Yangı ayna"
+ ],
+ "10": [
+  "Ýol zolagynyň ýerine hemişe ýer giriziş meýdançasyny ulan",
+  "Yol panelini ornıgä har dayım manzil kiritiş maydanını işlätiş"
+ ],
+ "11": [
+  "Dogry bolsa, Faýllar ýer gural panelinde ýol zolagynyň ýerine hemişe tekst giriş meýdançasyny ulanar.",
+  "Rost bolsa, Faylla manzil panelidä yol panelini ornıgä har dayım matn kiritiş maydanını işlätädir."
+ ],
+ "12": [
+  "Gaýtalanýan gözlegi nirede ýerine ýetirmeli",
+  "Içki papkalarda qıdırışnı qayerdä bajarış"
+ ],
+ "13": [
+  "Faýllaryň içki bukjalarda gözlemeli ýerleri. Mümkin bahalar: “local-only”, “always”, “never”.",
+  "Faylla içki papkalarda qıdırışı gäräk bolğan jayla. Mumkin qiymatla: “local-only”, “always”, “never”."
+ ],
+ "14": [
+  "Gözleg senelerini soňky ulanylan ýa-da soňky üýtgedilen boýunça süz",
+  "Qıdırış sanalarını songgı işlätilgän yaki songgı özgärtilgän boyıça süzgiläş"
+ ],
+ "15": [
+  "Gözleg senelerini soňky ulanylan ýa-da soňky üýtgedilen boýunça süz.",
+  "Qıdırış sanalarını songgı işlätilgän yaki songgı özgärtilgän boyıça süzgiläş."
+ ],
+ "16": [
+  "Hemişelik pozmak üçin kontekst menýu elementini görkezmelimi",
+  "Butunläy öçüriş üçün kontekst menyu elementini görsätiş gäräkmi"
+ ],
+ "17": [
+  "Dogry bolsa, Faýllar zibil sebedini geçip hemişelik pozmak üçin kontekst menýu elementini görkezer.",
+  "Rost bolsa, Faylla axlat qutısını aylanıp ötip butunläy öçüriş üçün kontekst menyu elementini görsätädir."
+ ],
+ "18": [
+  "Göçürilen ýa-da saýlanan faýllardan salgylanma döretmek üçin kontekst menýu elementlerini görkezmelimi",
+  "Nusxalanğan yaki saylanğan fayllardan havola yaratış üçün kontekst menyu elementlärini görsätiş gäräkmi"
+ ],
+ "19": [
+  "Dogry bolsa, Faýllar göçürilen ýa-da saýlanan faýllardan salgylanma döretmek üçin kontekst menýu elementlerini görkezer.",
+  "Rost bolsa, Faylla nusxalanğan yaki saylanğan fayllardan havola yaratış üçün kontekst menyu elementlärini görsätädir."
+ ],
+ "20": [
+  "Bukjadaky elementleriň sanyny haçan görkezmeli",
+  "Papkadagı elementla sanını qaçan görsätiş"
+ ],
+ "21": [
+  "Bukjadaky elementleriň sanyny görkezmek üçin tizlik ylalaşygy. “always” bolsa, bukja uzakdaky serwerde bolsa-da, hemişe san görkeziler. “local-only” bolsa, diňe ýerli faýl ulgamlary üçin görkeziler. “never” bolsa, san hiç haçan hasaplanmaz.",
+  "Papkadagı elementla sanını görsätiş üçün tezlik kelişuvı. “always” bolsa, papka masafaviy serverdä bolsa häm har dayım san görsätilädir. “local-only” bolsa, tek mahalliy fayl dizimläri üçün görsätilädir. “never” bolsa, san heç qaçan hisablanmaydır."
+ ],
+ "22": [
+  "Faýllary açmak üçin ulanylýan basyş görnüşi",
+  "Fayllanı açış üçün işlätiladigän basış turi"
+ ],
+ "23": [
+  "Mümkin bahalar: faýllary bir basyşda açmak üçin “single” ýa-da iki basyşda açmak üçin “double”.",
+  "Mumkin qiymatla: fayllanı bir basışda açış üçün “single” yaki ikki basışda açış üçün “double”."
+ ],
+ "24": [
+  "Näbelli MIME görnüşleri üçin bukja gurnaýjyny görkez",
+  "Nomaʼlum MIME turläri üçün paket ornatğıçnı görsätiş"
+ ],
+ "25": [
+  "Näbelli MIME görnüşi açylanda, ony işläp biljek programmany gözlemek üçin ulanyja bukja gurnaýjy penjiresini görkezmelimi.",
+  "Nomaʼlum MIME turi açılğanda, uni açalaydığan ilavanı qıdırış üçün faydalanuvçığa paket ornatğıç aynasını görsätiş gäräkmi."
+ ],
+ "26": [
+  "Faýllarda syçanyň goşmaça düwme wakalaryny ulan",
+  "Fayllada sıçqançanı qoşımça tugmalarını işlätiş"
+ ],
+ "27": [
+  "“Öňe” we “Yza” düwmeleri bolan syçanly ulanyjylar üçin bu açar olaryň biri basylanda Faýllarda haýsydyr bir hereketiň edilýändigini kesgitleýär.",
+  "“Algä” va “Arqağa” tugmaları bar sıçqança işlätädigänla üçün bu kalit ulardan biri basılğanda Fayllada amal bajarılışını belgiläydir."
+ ],
+ "28": [
+  "Brauzer penjiresinde “Öňe” buýrugyny işjeňleşdirýän syçan düwmesi",
+  "Brauzer aynasıda “Algä” buyruğını işlätädigän sıçqança tugması"
+ ],
+ "29": [
+  "“Öňe” we “Yza” düwmeleri bolan syçanly ulanyjylar üçin bu açar brauzer penjiresinde “Öňe” buýrugyny haýsy düwmäniň işjeňleşdirýändigini belleýär. Mümkin bahalar 6-dan 14-e çenli.",
+  "“Algä” va “Arqağa” tugmaları bar sıçqança işlätädigänla üçün bu kalit brauzer aynasıda “Algä” buyruğını qaysı tugma işlätişini belgiläydir. Mumkin qiymatla 6 dan 14 gä qädär."
+ ],
+ "30": [
+  "Brauzer penjiresinde “Yza” buýrugyny işjeňleşdirýän syçan düwmesi",
+  "Brauzer aynasıda “Arqağa” buyruğını işlätädigän sıçqança tugması"
+ ],
+ "31": [
+  "“Öňe” we “Yza” düwmeleri bolan syçanly ulanyjylar üçin bu açar brauzer penjiresinde “Yza” buýrugyny haýsy düwmäniň işjeňleşdirýändigini belleýär. Mümkin bahalar 6-dan 14-e çenli.",
+  "“Algä” va “Arqağa” tugmaları bar sıçqança işlätädigänla üçün bu kalit brauzer aynasıda “Arqağa” buyruğını qaysı tugma işlätişini belgiläydir. Mumkin qiymatla 6 dan 14 gä qädär."
+ ],
+ "32": [
+  "Faýllaryň kiçi suratlaryny haçan görkezmeli",
+  "Fayllanı kiçik suratlarını qaçan görsätiş"
+ ],
+ "33": [
+  "Faýly kiçi surat hökmünde görkezmek üçin tizlik ylalaşygy. “always” bolsa, bukja uzakdaky serwerde bolsa-da, hemişe kiçi surat görkeziler. “local-only” bolsa, diňe ýerli faýl ulgamlary üçin. “never” bolsa, kiçi surat döredilmez, umumy nyşan ulanylar. Adyna garamazdan, bu öňünden görüp bolýan ähli faýl görnüşlerine degişlidir.",
+  "Faylnı kiçik surat sifatıda görsätiş üçün tezlik kelişuvı. “always” bolsa, papka masafaviy serverdä bolsa häm har dayım kiçik surat görsätilädir. “local-only” bolsa, tek mahalliy fayl dizimläri üçün. “never” bolsa, kiçik surat yaratılmaydır, umumiy belgi işlätilädir. Atıgä qaramay, bu aldındagı körinişi bar bütün fayl turlarıgä tegişli."
+ ],
+ "34": [
+  "Kiçi surat üçin iň uly surat ölçegi",
+  "Kiçik surat üçün äng katta surat ölçämi"
+ ],
+ "35": [
+  "Bu ölçegden (megabaýtda) uly suratlaryň kiçi suraty döredilmez. Bu sazlamanyň maksady uzak ýüklenýän ýa-da köp ýat ulanýan uly suratlaryň kiçi suratyny döretmezlikdir.",
+  "Bu ölçämdän (megabaytda) katta suratlanı kiçik suratı yaratılmaydır. Bu sazlamanı maqsadı uzaq yüklänädigän yaki köp xatıra işlätädigän katta suratlanı kiçik suratını yaratmaslıq."
+ ],
+ "36": [
+  "Deslapky tertipleşdiriş",
+  "Dastlabki tartiblaş"
+ ],
+ "37": [
+  "Nyşan görnüşindäki elementler üçin deslapky tertipleşdiriş. Mümkin bahalar: “name”, “size”, “type”, “mtime”, “atime” we “starred”.",
+  "Belgi körinişidägi elementla üçün dastlabki tartiblaş. Mumkin qiymatla: “name”, “size”, “type”, “mtime”, “atime” va “starred”."
+ ],
+ "38": [
+  "Täze penjirelerde ters tertipleşdiriş",
+  "Yangı aynalarda tärs tartiblaş"
+ ],
+ "39": [
+  "Dogry bolsa, täze penjirelerdäki faýllar ters tertipde tertipleşdiriler. Meselem, ady boýunça bolsa, “a”-dan “z”-e däl-de, “z”-den “a”-a; ölçegi boýunça bolsa, artýan tertipde däl-de, kemelýän tertipde tertipleşdiriler.",
+  "Rost bolsa, yangı aynalardagı faylla tärs tartibdä tartiblänädir. Masalan, at boyıça bolsa, “a” dan “z” gä emas, “z” dan “a” gä; ölçäm boyıça bolsa, ösädigän emas, kamayadığan tartibdä."
+ ],
+ "40": [
+  "Deslapky bukja görüji",
+  "Dastlabki papka körgiçi"
+ ],
+ "41": [
+  "Bukja açylanda bu görüji ulanylýar. Mümkin bahalar: “list-view” we “icon-view”.",
+  "Papka açılğanda şu körgiç işlätilädir. Mumkin qiymatla: “list-view” va “icon-view”."
+ ],
+ "42": [
+  "Gizlin faýllary görkezmelimi",
+  "Yaşırın fayllanı görsätiş gäräkmi"
+ ],
+ "43": [
+  "Bu açar könelen we hasaba alynmaýar. Onuň ýerine “org.gtk.Settings.FileChooser”-däki “show-hidden” açary ulanylýar.",
+  "Bu kalit eskirgän va hisabgä alınmaydır. Unıng ornıgä “org.gtk.Settings.FileChooser” dägi “show-hidden” kaliti işlätilädir."
+ ],
+ "44": [
+  "GTK 4 sazlamalaryny göçürmek ýerine ýetirildimi",
+  "GTK 4 sazlamalarını köçiriş bajarıldımı"
+ ],
+ "45": [
+  "GtkFileChooser bilen paýlaşylýan sazlamalar GTK 3 açarlaryndan GTK 4 açarlaryna geçirildimi.",
+  "GtkFileChooser bilän umumiy sazlamala GTK 3 kalitläridän GTK 4 kalitlärigä köçirildimi."
+ ],
+ "46": [
+  "Süýräp goýmakda üstündäki bukjany belli wagtdan soň açmalymy",
+  "Sürüp tüşürişdä üstidägi papkanı bir az vaqtdan keyin açış gäräkmi"
+ ],
+ "47": [
+  "Dogry bolsa, süýräp goýmak amalynda üstündäki bukja belli wagtdan soň awtomatik açylar.",
+  "Rost bolsa, sürüp tüşüriş amalıda üstidägi papka bir az vaqtdan keyin avtomatik açıladır."
+ ],
+ "48": [
+  "Täze penjire/goýma açylanda doly tekst gözlegi deslapky açyk bolmalymy",
+  "Yangı ayna yaki varaq açılğanda toliq matn qıdırışı dastlabki yaqıq bolışı gäräkmi"
+ ],
+ "49": [
+  "Dogry bolsa, Faýllar adyndan başga faýlyň mazmunyny hem gözlär. Bu deslapky ýagdaýy üýtgedýär, ony gözleg penjirejiginde henizem üýtgedip bolýar",
+  "Rost bolsa, Faylla atdan taşqarı fayl mazmunını häm qıdıradır. Bu dastlabki holatnı özgärtädir, uni qıdırış aynaçasıda baribir özgärtip bolädir"
+ ],
+ "50": [
+  "Faýl wagt bellikleri görnüşlerde nähili görkezilmeli",
+  "Fayl vaqt belgiläri körinişlärdä qanday görsätilişi"
+ ],
+ "51": [
+  "'simple' bolsa, Faýllar Şu gün we Düýn sözlerini wagt bilen, beýleki ýagdaýda wagtsyz takyk senäni görkezer. 'detailed' bolsa, hemişe takyk senäni we wagty görkezer.",
+  "'simple' bolsa, Faylla Bügün va Dün sözlärini vaqt bilän, başqa holatda vaqtsız aniq sananı görsätädir. 'detailed' bolsa, har dayım aniq sana va vaqtnı görsätädir."
+ ],
+ "52": [
+  "Faýllary gysmak üçin deslapky format",
+  "Fayllanı siqış üçün dastlabki format"
+ ],
+ "53": [
+  "Faýllar gysylanda saýlanjak format.",
+  "Faylla siqılğanda saylanajaq format."
+ ],
+ "54": [
+  "Nyşanlaryň aşagyndaky mümkin ýazgylaryň sanawy",
+  "Belgila tagıdagı mumkin yazuvla ruyxatı"
+ ],
+ "55": [
+  "Nyşan görnüşinde nyşanyň aşagyndaky ýazgylaryň sanawy. Görkezilýän ýazgylaryň sany ulaltma derejesine bagly. Käbir mümkin bahalar: “size”, “type”, “date_modified”, “owner”, “group”, “permissions” we “mime_type”.",
+  "Belgi körinişidä belgi tagıdagı yazuvla ruyxatı. Görsätiladigän yazuvla sanı kattalaştırış darajasıgä bağlı. Baʼzi mumkin qiymatla: “size”, “type”, “date_modified”, “owner”, “group”, “permissions” va “mime_type”."
+ ],
+ "56": [
+  "Nyşan görnüşiniň deslapky ulaltma derejesi",
+  "Belgi körinişini dastlabki kattalaştırış darajası"
+ ],
+ "57": [
+  "Sanaw görnüşiniň deslapky ulaltma derejesi",
+  "Ruyxat körinişini dastlabki kattalaştırış darajası"
+ ],
+ "58": [
+  "Sanaw görnüşinde görünýän sütünler",
+  "Ruyxat körinişidä körinädigän ustunla"
+ ],
+ "59": [
+  "Sanaw görnüşinde sütünleriň tertibi",
+  "Ruyxat körinişidä ustunla tartibi"
+ ],
+ "60": [
+  "Agaç görnüşini ulan",
+  "Daraxt körinişini işlätiş"
+ ],
+ "61": [
+  "Sanaw görnüşinde tekiz sanawyň ýerine agaç ulanylmalymy.",
+  "Ruyxat körinişidä tekis ruyxat ornıgä daraxt işlätilişi gäräkmi."
+ ],
+ "62": [
+  "Penjiräniň başlangyç ölçegi",
+  "Aynanı dastlabki ölçämi"
+ ],
+ "63": [
+  "Programma penjiresiniň başlangyç inini we beýikligini saklaýan jübüt.",
+  "Ilava aynasını dastlabki kängligi va bälänlıgini saqlaydığan juft."
+ ],
+ "64": [
+  "Nawigasiýa penjiresi giňeldilmelimi",
+  "Navigatsiya aynası kattalaştırılışı gäräkmi"
+ ],
+ "65": [
+  "Nawigasiýa penjiresi deslapky giňeldilen bolmalymy.",
+  "Navigatsiya aynası dastlabki kattalaştırılğan bolışı gäräkmi."
+ ],
+ "66": [
+  "Bu amaly ýatyr düwmesine basyp togtadyp bilersiňiz.",
+  "Bu amalnı bekar qılış tugmasını basıp toxtatıp bilasız."
+ ],
+ "67": [
+  "_Ýatyr",
+  "_Bekar qılış"
+ ],
+ "68": [
+  "%d sagat",
+  "%d saat"
+ ],
+ "69": [
+  "%d minut",
+  "%d daqiqa"
+ ],
+ "70": [
+  "%d sekunt",
+  "%d soniya"
+ ],
+ "71": [
+  "%s %s %s",
+  "%s %s %s"
+ ],
+ "72": [
+  "%s %s",
+  "%s %s"
+ ],
+ "73": [
+  "0 sekunt",
+  "0 soniya"
+ ],
+ "74": [
+  "Ady",
+  "Sarlavha"
+ ],
+ "75": [
+  "Ýerine ýetiriji",
+  "Ijraçı"
+ ],
+ "76": [
+  "Albom",
+  "Albom"
+ ],
+ "77": [
+  "Teswir",
+  "Izah"
+ ],
+ "78": [
+  "Ýyl",
+  "Yıl"
+ ],
+ "79": [
+  "%d kbit/s",
+  "%d kbit/s"
+ ],
+ "80": [
+  "%d × %d",
+  "%d × %d"
+ ],
+ "81": [
+  "Ölçegleri",
+  "Ölçämla"
+ ],
+ "82": [
+  "Wideo kodek",
+  "Video kodek"
+ ],
+ "83": [
+  "Wideo bit tizligi",
+  "Video bit tezligi"
+ ],
+ "84": [
+  "Sekuntda %0.2f kadr",
+  "Soniyada %0.2f kadr"
+ ],
+ "85": [
+  "Kadr tizligi",
+  "Kadr tezligi"
+ ],
+ "86": [
+  "Ses kodek",
+  "Audio kodek"
+ ],
+ "87": [
+  "Ses bit tizligi",
+  "Audio bit tezligi"
+ ],
+ "88": [
+  "Diskretizasiýa ýygylygy",
+  "Diskretlaş çastotası"
+ ],
+ "89": [
+  "Gurşap alýan ses",
+  "Atrof avaz"
+ ],
+ "90": [
+  "Mono",
+  "Mono"
+ ],
+ "91": [
+  "Stereo",
+  "Stereo"
+ ],
+ "92": [
+  "Kanallar",
+  "Kanalla"
+ ],
+ "93": [
+  "Wah! Bir zat nädogry boldy.",
+  "Voy! Bir närsä xata ketti."
+ ],
+ "94": [
+  "Ses we wideo häsiýetleri",
+  "Audio va video xususiyatları"
+ ],
+ "95": [
+  "Ses häsiýetleri",
+  "Audio xususiyatları"
+ ],
+ "96": [
+  "Wideo häsiýetleri",
+  "Video xususiyatları"
+ ],
+ "97": [
+  "Dowamlylygy",
+  "Davamiylik"
+ ],
+ "98": [
+  "Konteýner",
+  "Konteyner"
+ ],
+ "99": [
+  "Ses/wideo häsiýetleri",
+  "Audio/video xususiyatları"
+ ],
+ "100": [
+  "Suratyň görnüşi",
+  "Surat turi"
+ ],
+ "101": [
+  "%d piksel",
+  "%d piksel"
+ ],
+ "102": [
+  "Ini",
+  "Kängligi"
+ ],
+ "103": [
+  "Beýikligi",
+  "Bälänligi"
+ ],
+ "104": [
+  "Kameranyň markasy",
+  "Kamera markası"
+ ],
+ "105": [
+  "Kameranyň modeli",
+  "Kamera modeli"
+ ],
+ "106": [
+  "Ekspozisiýa wagty",
+  "Ekspozitsiya vaqtı"
+ ],
+ "107": [
+  "Ekspozisiýa programmasy",
+  "Ekspozitsiya dasturı"
+ ],
+ "108": [
+  "Diafragma bahasy",
+  "Diafragma qiymatı"
+ ],
+ "109": [
+  "ISO duýgurlygy",
+  "ISO sezgirligi"
+ ],
+ "110": [
+  "Fleş işledi",
+  "Fleş yaqıldı"
+ ],
+ "111": [
+  "Ölçeg tertibi",
+  "Ölçäş rejimi"
+ ],
+ "112": [
+  "Fokus aralygy",
+  "Fokus masafası"
+ ],
+ "113": [
+  "Programma üpjünçiligi",
+  "Dastur"
+ ],
+ "114": [
+  "Düşündiriş",
+  "Tavsif"
+ ],
+ "115": [
+  "Açar sözler",
+  "Kalit sözla"
+ ],
+ "116": [
+  "Döreden",
+  "Yaratğan"
+ ],
+ "117": [
+  "Döredilen senesi",
+  "Yaratılğan sana"
+ ],
+ "118": [
+  "Awtorlyk hukugy",
+  "Mualliflik huquqı"
+ ],
+ "119": [
+  "Baha",
+  "Baho"
+ ],
+ "120": [
+  "D",
+  "Ş"
+ ],
+ "121": [
+  "G",
+  "J"
+ ],
+ "122": [
+  "G",
+  "Ş"
+ ],
+ "123": [
+  "B",
+  "Ğ"
+ ],
+ "124": [
+  "Koordinatlar",
+  "Koordinatala"
+ ],
+ "125": [
+  "Surat maglumatyny ýükläp bolmady",
+  "Surat maʼlumatını yükläp bolmadı"
+ ],
+ "126": [
+  "Surat häsiýetleri",
+  "Surat xususiyatları"
+ ],
+ "127": [
+  "Gerekli bukjany döredip bolmaýar. Şu bukjany dörediň ýa-da ony döretmäge mümkinçilik berjek rugsatlary belläň:\n%s",
+  "Gäräkli papkanı yaratıp bolmaydır. Şu papkanı yarating yaki uni yaratışgä imkan beradığan ruxsatlanı belgiläng:\n%s"
+ ],
+ "128": [
+  "Gerekli bukjalary döredip bolmaýar. Şu bukjalary dörediň ýa-da olary döretmäge mümkinçilik berjek rugsatlary belläň:\n%s",
+  "Gäräkli papkalanı yaratıp bolmaydır. Şu papkalanı yarating yaki ulanı yaratışgä imkan beradığan ruxsatlanı belgiläng:\n%s"
+ ],
+ "129": [
+  "--quit URI-ler bilen ulanylyp bilinmez.",
+  "--quit URI-la bilän işlätilmäydir."
+ ],
+ "130": [
+  "--select iň azyndan bir URI bilen ulanylmaly.",
+  "--select äng kamı bitta URI bilän işlätilişi gäräk."
+ ],
+ "131": [
+  "Kömegi görkezmekde ýalňyşlyk ýüze çykdy",
+  "Yardamnı görsätişdä xata çıqtı"
+ ],
+ "132": [
+  "_Bolýar",
+  "_Yaxşı"
+ ],
+ "133": [
+  "“%s” içki protokol. Bu ýeri gönüden-göni açmak goldanmaýar.",
+  "“%s” içki protokol. Bu jaynı doğrıdan-doğrı açış qollanmaydır."
+ ],
+ "134": [
+  "Programmanyň wersiýasyny görkez.",
+  "Dastur versiyasını görsätiş."
+ ],
+ "135": [
+  "Görkezilen URI-leri gözden geçirmek üçin hemişe täze penjire aç",
+  "Belgilängän URI-lanı körip çıqış üçün har dayım yangı ayna açış"
+ ],
+ "136": [
+  "Nautilus-dan çyk.",
+  "Nautilus-dan çıqış."
+ ],
+ "137": [
+  "Görkezilen URI-ni ene bukjada saýla.",
+  "Belgilängän URI-nı ana papkada saylaş."
+ ],
+ "138": [
+  "[URI…]",
+  "[URI…]"
+ ],
+ "139": [
+  "“%s” deslapky programma edilip bellenende ýalňyşlyk: %s",
+  "“%s” nı dastlabki ilava qılıp belgiläşdä xata: %s"
+ ],
+ "140": [
+  "Deslapky edip bellenip bilinmedi",
+  "Dastlabki qılıp belgiläp bolmadı"
+ ],
+ "141": [
+  "Bolýar",
+  "Yaxşı"
+ ],
+ "142": [
+  "<b>%s</b> açmak üçin programma saýlaň",
+  "<b>%s</b> nı açış üçün ilava saylang"
+ ],
+ "143": [
+  "Elementleri aç",
+  "Elementlanı açış"
+ ],
+ "144": [
+  "Bukjany aç",
+  "Papkanı açış"
+ ],
+ "145": [
+  "Faýly aç",
+  "Faylnı açış"
+ ],
+ "146": [
+  "Programmany başladyp bolmady:\n%s",
+  "Dasturnı başlap bolmadı:\n%s"
+ ],
+ "147": [
+  "Programma ýerine ýetirilýän diýlip bellenmedik.",
+  "Dastur bajarılädigän deb belgilänmägän."
+ ],
+ "148": [
+  "Programmany tapyp bolmady",
+  "Dasturnı tapıp bolmadı"
+ ],
+ "149": [
+  "Wah! Bu programmany işletmekde mesele ýüze çykdy.",
+  "Voy! Bu dasturnı işlätişdä muammo çıqtı."
+ ],
+ "150": [
+  "Bu ýere ynanmaýan bolsaňyz ýa-da ikirjiňlenýän bolsaňyz, Ýatyr düwmesine basyň.",
+  "Bu jaygä işonmasangız yaki ikkilansangız, Bekar qılış tugmasını basıng."
+ ],
+ "151": [
+  "“%s” awtomatik başlamaly programma üpjünçiligini saklaýar. Ony işletmek isleýärsiňizmi?",
+  "“%s” içidä avtomatik başlanajaq dastur bar. Uni işlätmäkçimisiz?"
+ ],
+ "152": [
+  "_Işlet",
+  "_Işlätiş"
+ ],
+ "153": [
+  "“%s” gaýtalanmaýan täze at bolmaz.",
+  "“%s” yagona yangı at bolmaydır."
+ ],
+ "154": [
+  "“%s” bar bolan faýl bilen gabat geler.",
+  "“%s” bar fayl bilän toqnaşadır."
+ ],
+ "155": [
+  "Ady boş bolup bilmez.",
+  "At boş bolışı mumkin emas."
+ ],
+ "156": [
+  "Adyň içinde “/” bolup bilmez.",
+  "At içidä “/” bolışı mumkin emas."
+ ],
+ "157": [
+  "“.” dogry at däl.",
+  "“.” toğrı at emas."
+ ],
+ "158": [
+  "“..” dogry at däl.",
+  "“..” toğrı at emas."
+ ],
+ "159": [
+  "%d bukjanyň adyny üýtget",
+  "%d papka atını özgärtiş"
+ ],
+ "160": [
+  "%d faýlyň adyny üýtget",
+  "%d fayl atını özgärtiş"
+ ],
+ "161": [
+  "%d faýlyň we bukjanyň adyny üýtget",
+  "%d fayl va papka atını özgärtiş"
+ ],
+ "162": [
+  "Asyl ady (artýan)",
+  "Asl at (ösiş tartibi)"
+ ],
+ "163": [
+  "Asyl ady (kemelýän)",
+  "Asl at (kamayış tartibi)"
+ ],
+ "164": [
+  "Ilkinji üýtgedilen",
+  "Birinçi özgärtilgän"
+ ],
+ "165": [
+  "Soňky üýtgedilen",
+  "Songgı özgärtilgän"
+ ],
+ "166": [
+  "Ilkinji döredilen",
+  "Birinçi yaratılğan"
+ ],
+ "167": [
+  "Soňky döredilen",
+  "Songgı yaratılğan"
+ ],
+ "168": [
+  "Kameranyň modeli",
+  "Kamera modeli"
+ ],
+ "169": [
+  "Döredilen senesi",
+  "Yaratılğan sana"
+ ],
+ "170": [
+  "Möwsümiň belgisi",
+  "Mavsum raqamı"
+ ],
+ "171": [
+  "Bölümiň belgisi",
+  "Qısm raqamı"
+ ],
+ "172": [
+  "Aýdymyň belgisi",
+  "Trek raqamı"
+ ],
+ "173": [
+  "Ýerine ýetirijiniň ady",
+  "Ijraçı atı"
+ ],
+ "174": [
+  "Albomyň ady",
+  "Albom atı"
+ ],
+ "175": [
+  "Asyl faýl ady",
+  "Asl fayl atı"
+ ],
+ "176": [
+  "1, 2, 3",
+  "1, 2, 3"
+ ],
+ "177": [
+  "01, 02, 03",
+  "01, 02, 03"
+ ],
+ "178": [
+  "001, 002, 003",
+  "001, 002, 003"
+ ],
+ "179": [
+  "Öý",
+  "Uy"
+ ],
+ "180": [
+  "Alyş-çalyş buferiniň setiri NULL bolup bilmez.",
+  "Vaqtinçalıq xatıra qatorı NULL bolışı mumkin emas."
+ ],
+ "181": [
+  "Nautilus alyş-çalyş buferi “cut” ýa-da “copy” bilen başlamaly.",
+  "Nautilus vaqtinçalıq xatırası “cut” yaki “copy” bilän başlanışı gäräk."
+ ],
+ "182": [
+  "Nautilus alyş-çalyş buferinde boş setirler bolmaly däl.",
+  "Nautilus vaqtinçalıq xatırasıda boş qatorla bolmasın."
+ ],
+ "183": [
+  "Has köp gör",
+  "Köpräk göriş"
+ ],
+ "184": [
+  "Ady",
+  "At"
+ ],
+ "185": [
+  "Faýlyň ady we nyşany.",
+  "Fayl atı va belgisi."
+ ],
+ "186": [
+  "Ölçegi",
+  "Ölçämi"
+ ],
+ "187": [
+  "Faýlyň ölçegi.",
+  "Fayl ölçämi."
+ ],
+ "188": [
+  "Görnüşi",
+  "Turi"
+ ],
+ "189": [
+  "Faýlyň görnüşi.",
+  "Fayl turi."
+ ],
+ "190": [
+  "Üýtgedilen",
+  "Özgärtilgän"
+ ],
+ "191": [
+  "Faýlyň üýtgedilen senesi.",
+  "Fayl özgärtilgän sana."
+ ],
+ "192": [
+  "Jikme-jik görnüşi",
+  "Batafsil turi"
+ ],
+ "193": [
+  "Faýlyň jikme-jik görnüşi.",
+  "Faylnı batafsil turi."
+ ],
+ "194": [
+  "Açylan",
+  "Açılğan"
+ ],
+ "195": [
+  "Faýlyň soňky açylan senesi.",
+  "Fayl songgı açılğan sana."
+ ],
+ "196": [
+  "Döredilen",
+  "Yaratılğan"
+ ],
+ "197": [
+  "Faýlyň döredilen senesi.",
+  "Fayl yaratılğan sana."
+ ],
+ "198": [
+  "Eýesi",
+  "Egäsi"
+ ],
+ "199": [
+  "Faýlyň eýesi.",
+  "Fayl egäsi."
+ ],
+ "200": [
+  "Topar",
+  "Guruh"
+ ],
+ "201": [
+  "Faýlyň topary.",
+  "Fayl guruhı."
+ ],
+ "202": [
+  "Rugsatlar",
+  "Ruxsatla"
+ ],
+ "203": [
+  "Faýlyň rugsatlary.",
+  "Fayl ruxsatları."
+ ],
+ "204": [
+  "Täzeligi",
+  "Yangılığı"
+ ],
+ "205": [
+  "Ulanyjynyň faýly soňky açan senesi.",
+  "Faydalanuvçı faylnı songgı açğan sana."
+ ],
+ "206": [
+  "Ýyldyz",
+  "Yulduz"
+ ],
+ "207": [
+  "Faýlyň ýyldyzlydygyny görkezýär.",
+  "Fayl yulduzlanğanını görsätädir."
+ ],
+ "208": [
+  "Zibile atylan senesi",
+  "Axlatgä tüşgän sana"
+ ],
+ "209": [
+  "Faýlyň zibil sebedine geçirilen senesi",
+  "Fayl axlat qutısıgä köçirilgän sana"
+ ],
+ "210": [
+  "Asyl ýeri",
+  "Asl jayı"
+ ],
+ "211": [
+  "Faýlyň zibil sebedine geçirilmezden öňki asyl ýeri",
+  "Faylnı axlat qutısıgä köçirilişidän aldıngı asl jayı"
+ ],
+ "212": [
+  "Laýyklygy",
+  "Mosligi"
+ ],
+ "213": [
+  "Gözleg üçin laýyklyk derejesi",
+  "Qıdırış üçün moslik darajası"
+ ],
+ "214": [
+  "ZIP (.zip)",
+  "ZIP (.zip)"
+ ],
+ "215": [
+  "Ähli operasion ulgamlar bilen gabat gelýär.",
+  "Bütün operatsion dizimla bilän mos."
+ ],
+ "216": [
+  "Şifrlenen ZIP (.zip)",
+  "Şifrlängän ZIP (.zip)"
+ ],
+ "217": [
+  "Açar söz bilen goralýan ZIP, Windows we Mac-da gurnalan bolmaly.",
+  "Parol bilän qorulğan ZIP, Windows va Mac-da ornatılgan bolışı gäräk."
+ ],
+ "218": [
+  "TAR (.tar.xz)",
+  "TAR (.tar.xz)"
+ ],
+ "219": [
+  "Kiçi arhiwler, emma diňe Linux we Mac.",
+  "Kiçikräk arxivla, lekin tek Linux va Mac."
+ ],
+ "220": [
+  "7Z (.7z)",
+  "7Z (.7z)"
+ ],
+ "221": [
+  "Kiçi arhiwler, emma Windows we Mac-da gurnalan bolmaly.",
+  "Kiçikräk arxivla, lekin Windows va Mac-da ornatılgan bolışı gäräk."
+ ],
+ "222": [
+  "%d.%m.%Y %H:%M",
+  "%d.%m.%Y %H:%M"
+ ],
+ "223": [
+  "%d.%m.%Y %I:%M %p",
+  "%d.%m.%Y %I:%M %p"
+ ],
+ "224": [
+  "Şu gün %-H:%M",
+  "Bügün %-H:%M"
+ ],
+ "225": [
+  "Şu gün %-I:%M %p",
+  "Bügün %-I:%M %p"
+ ],
+ "226": [
+  "Düýn %-H:%M",
+  "Dün %-H:%M"
+ ],
+ "227": [
+  "Düýn %-I:%M %p",
+  "Dün %-I:%M %p"
+ ],
+ "228": [
+  "%-e %b %Y",
+  "%-e %b %Y"
+ ],
+ "229": [
+  "%-e %B %Y %H:%M:%S",
+  "%-e %B %Y %H:%M:%S"
+ ],
+ "230": [
+  "%-e %B %Y %I:%M:%S %p",
+  "%-e %B %Y %I:%M:%S %p"
+ ],
+ "231": [
+  "Jikme-jiklikler: %s",
+  "Tafsilatla: %s"
+ ],
+ "232": [
+  "Programmany işe girizmekde ýalňyşlyk ýüze çykdy.",
+  "Ilavanı başlaşda xata çıqtı."
+ ],
+ "233": [
+  "Jikme-jiklikler: proksi döredilmedi.",
+  "Tafsilatla: proksi yaratılmadı."
+ ],
+ "234": [
+  "%s (%s)",
+  "%s (%s)"
+ ],
+ "235": [
+  "Şu ýere _geçir",
+  "Şu jayga _köçiriş"
+ ],
+ "236": [
+  "Şu ýere _göçür",
+  "Şu jayga _nusxalaş"
+ ],
+ "237": [
+  "Şu ýere _salgylanma döret",
+  "Şu jayga _havola yaratış"
+ ],
+ "238": [
+  "Ýatyr",
+  "Bekar qılış"
+ ],
+ "239": [
+  "Taşlanan surat",
+  "Tüşürilgän surat"
+ ],
+ "240": [
+  "“%s” mazmunyny görmek üçin gerekli rugsatlaryňyz ýok.",
+  "“%s” mazmunını köriş üçün gäräkli ruxsatıngız yoq."
+ ],
+ "241": [
+  "“%s” tapylmady. Belki ol ýakynda pozulandyr.",
+  "“%s” tapılmadı. Balki u yaqında öçürilgändir."
+ ],
+ "242": [
+  "Bagyşlaň, “%s” mazmunynyň hemmesini görkezip bolmady: %s",
+  "Käçiring, “%s” mazmunını hämmäsini görsätip bolmadı: %s"
+ ],
+ "243": [
+  "Bu ýeri görkezip bolmady.",
+  "Bu jaynı görsätip bolmadı."
+ ],
+ "244": [
+  "“%s” toparyny üýtgetmek üçin gerekli rugsatlaryňyz ýok.",
+  "“%s” guruhını özgärtiş üçün gäräkli ruxsatıngız yoq."
+ ],
+ "245": [
+  "Bagyşlaň, “%s” toparyny üýtgedip bolmady: %s",
+  "Käçiring, “%s” guruhını özgärtip bolmadı: %s"
+ ],
+ "246": [
+  "Topary üýtgedip bolmady.",
+  "Guruhnı özgärtip bolmadı."
+ ],
+ "247": [
+  "Bagyşlaň, “%s” eýesini üýtgedip bolmady: %s",
+  "Käçiring, “%s” egäsini özgärtip bolmadı: %s"
+ ],
+ "248": [
+  "Eýesini üýtgedip bolmady.",
+  "Egäsini özgärtip bolmadı."
+ ],
+ "249": [
+  "Bagyşlaň, “%s” rugsatlaryny üýtgedip bolmady: %s",
+  "Käçiring, “%s” ruxsatlarını özgärtip bolmadı: %s"
+ ],
+ "250": [
+  "Rugsatlary üýtgedip bolmady.",
+  "Ruxsatlanı özgärtip bolmadı."
+ ],
+ "251": [
+  "“%s” ady bu ýerde eýýäm ulanylýar. Başga at ulanyň.",
+  "“%s” atı bu jayda band. Başqa at işläting."
+ ],
+ "252": [
+  "Bu ýerde “%s” ýok. Belki ol ýaňy geçirilendir ýa-da pozulandyr?",
+  "Bu jayda “%s” yoq. Balki u hazır köçirilgän yaki öçürilgändir?"
+ ],
+ "253": [
+  "“%s” adyny üýtgetmek üçin gerekli rugsatlaryňyz ýok.",
+  "“%s” atını özgärtiş üçün gäräkli ruxsatıngız yoq."
+ ],
+ "254": [
+  "“%s” ady nädogry, sebäbi onda “%c” nyşany bar. Başga at ulanyň.",
+  "“%s” atı xata, çunki unda “%c” belgisi bar. Başqa at işläting."
+ ],
+ "255": [
+  "“%s” ady nädogry. Başga at ulanyň.",
+  "“%s” atı xata. Başqa at işläting."
+ ],
+ "256": [
+  "“%s” ady örän uzyn. Başga at ulanyň.",
+  "“%s” atı juda uzun. Başqa at işläting."
+ ],
+ "257": [
+  "“%s” adyny üýtgedip bolmady, sebäbi ony bir proses ulanýar. Başga programmada açyk bolsa, adyny üýtgetmezden öň ony ýapyň.",
+  "“%s” atını özgärtip bolmadı, çunki uni bir jarayon işlätädir. Başqa ilavada açıq bolsa, atını özgärtişdän aldın uni yapıng."
+ ],
+ "258": [
+  "Bagyşlaň, “%s” adyny “%s” edip üýtgedip bolmady: %s",
+  "Käçiring, “%s” atını “%s” qılıp özgärtip bolmadı: %s"
+ ],
+ "259": [
+  "Elementiň adyny üýtgedip bolmady.",
+  "Element atını özgärtip bolmadı."
+ ],
+ "260": [
+  "“%s” ady “%s” edilip üýtgedilýär.",
+  "“%s” atı “%s” qılıp özgärtiliş."
+ ],
+ "261": [
+  "Bu faýly birikdirip bolmaýar",
+  "Bu faylnı ulap bolmaydır"
+ ],
+ "262": [
+  "Bu faýly aýryp bolmaýar",
+  "Bu faylnı uzıp bolmaydır"
+ ],
+ "263": [
+  "Bu faýly çykaryp bolmaýar",
+  "Bu faylnı çıqarıp bolmaydır"
+ ],
+ "264": [
+  "Bu faýly başladyp bolmaýar",
+  "Bu faylnı başlap bolmaydır"
+ ],
+ "265": [
+  "Bu faýly togtadyp bolmaýar",
+  "Bu faylnı toxtatıp bolmaydır"
+ ],
+ "266": [
+  "Faýl atlarynda egri çyzyklara rugsat berilmeýär",
+  "Fayl atlarıda qıya çiziqla mumkin emas"
+ ],
+ "267": [
+  "Ýokary derejeli faýllaryň adyny üýtgedip bolmaýar",
+  "Yuqarı darajadagı fayllanı atını özgärtip bolmaydır"
+ ],
+ "268": [
+  "Faýl tapylmady",
+  "Fayl tapılmadı"
+ ],
+ "269": [
+  "Rugsatlary bellemäge rugsat ýok",
+  "Ruxsatlanı belgiläşgä ruxsat yoq"
+ ],
+ "270": [
+  "Eýesini bellemäge rugsat ýok",
+  "Egäsini belgiläşgä ruxsat yoq"
+ ],
+ "271": [
+  "Görkezilen “%s” eýesi ýok",
+  "Belgilängän “%s” egäsi yoq"
+ ],
+ "272": [
+  "Topary bellemäge rugsat ýok",
+  "Guruhnı belgiläşgä ruxsat yoq"
+ ],
+ "273": [
+  "Görkezilen “%s” topary ýok",
+  "Belgilängän “%s” guruhı yoq"
+ ],
+ "274": [
+  "%s (Siz)",
+  "%s (Siz)"
+ ],
+ "275": [
+  "%'u element",
+  "%'u element"
+ ],
+ "276": [
+  "%'u bukja",
+  "%'u papka"
+ ],
+ "277": [
+  "%'u faýl",
+  "%'u fayl"
+ ],
+ "278": [
+  "%s baýt",
+  "%s bayt"
+ ],
+ "279": [
+  "? baýt",
+  "? bayt"
+ ],
+ "280": [
+  "? element",
+  "? element"
+ ],
+ "281": [
+  "Näbelli görnüş",
+  "Nomaʼlum tur"
+ ],
+ "282": [
+  "Näbelli",
+  "Nomaʼlum"
+ ],
+ "283": [
+  "Programma",
+  "Dastur"
+ ],
+ "284": [
+  "Ses",
+  "Audio"
+ ],
+ "285": [
+  "Şrift",
+  "Şrift"
+ ],
+ "286": [
+  "Surat",
+  "Surat"
+ ],
+ "287": [
+  "Arhiw",
+  "Arxiv"
+ ],
+ "288": [
+  "Belgileme",
+  "Belgiläş tili"
+ ],
+ "289": [
+  "Tekst",
+  "Matn"
+ ],
+ "290": [
+  "Wideo",
+  "Video"
+ ],
+ "291": [
+  "Habarlaşmalar",
+  "Kontaktla"
+ ],
+ "292": [
+  "Senenama",
+  "Taqvim"
+ ],
+ "293": [
+  "Resminama",
+  "Hujjat"
+ ],
+ "294": [
+  "Prezentasiýa",
+  "Taqdimat"
+ ],
+ "295": [
+  "Elektron tablisa",
+  "Elektron jadval"
+ ],
+ "296": [
+  "Beýleki",
+  "Başqa"
+ ],
+ "297": [
+  "Ikilik",
+  "Ikkilik"
+ ],
+ "298": [
+  "Bukja",
+  "Papka"
+ ],
+ "299": [
+  "Salgylanma",
+  "Havola"
+ ],
+ "300": [
+  "%s salgylanmasy",
+  "%s gä havola"
+ ],
+ "301": [
+  "Salgylanma (döwük)",
+  "Havola (buzılğan)"
+ ],
+ "302": [
+  "%s boş",
+  "%s boş"
+ ],
+ "303": [
+  "Saklanda çalşylsynmy?",
+  "Saqlağanda almaştırılsınmı?"
+ ],
+ "304": [
+  "“%s” eýýäm “%s” içinde bar. Saklamak onuň mazmunyny çalşar ýa-da üstünden ýazar.",
+  "“%s” “%s” içidä allaqaçan bar. Saqlaş unıng mazmunını almaştıradır."
+ ],
+ "305": [
+  "_Çalyş",
+  "_Almaştırış"
+ ],
+ "306": [
+  "Bukja atlarynda “/” bolup bilmez",
+  "Papka atlarıda “/” bolışı mumkin emas"
+ ],
+ "307": [
+  "Faýl atlarynda “/” bolup bilmez",
+  "Fayl atlarıda “/” bolışı mumkin emas"
+ ],
+ "308": [
+  "Bukja “.” diýlip atlandyrylyp bilinmez",
+  "Papka atı “.” bolışı mumkin emas"
+ ],
+ "309": [
+  "Faýl “.” diýlip atlandyrylyp bilinmez",
+  "Fayl atı “.” bolışı mumkin emas"
+ ],
+ "310": [
+  "Bukja “..” diýlip atlandyrylyp bilinmez",
+  "Papka atı “..” bolışı mumkin emas"
+ ],
+ "311": [
+  "Faýl “..” diýlip atlandyrylyp bilinmez",
+  "Fayl atı “..” bolışı mumkin emas"
+ ],
+ "312": [
+  "Bukjanyň ady örän uzyn",
+  "Papka atı juda uzun"
+ ],
+ "313": [
+  "Faýlyň ady örän uzyn",
+  "Fayl atı juda uzun"
+ ],
+ "314": [
+  "Ady “.” bilen başlaýan bukjalar gizlin bolýar",
+  "Atı “.” bilän başlanadığan papkala yaşırın boladır"
+ ],
+ "315": [
+  "Ady “.” bilen başlaýan faýllar gizlin bolýar",
+  "Atı “.” bilän başlanadığan faylla yaşırın boladır"
+ ],
+ "316": [
+  "Şeýle atly bukja eýýäm bar",
+  "Şu atlı papka allaqaçan bar"
+ ],
+ "317": [
+  "Şeýle atly faýl eýýäm bar",
+  "Şu atlı fayl allaqaçan bar"
+ ],
+ "318": [
+  "_Geç",
+  "_Ötkäziş"
+ ],
+ "319": [
+  "Hemmesini _geç",
+  "Hämmäsini ö_tkäziş"
+ ],
+ "320": [
+  "_Gaýtadan synanyş",
+  "_Qayta urınış"
+ ],
+ "321": [
+  "_Poz",
+  "_Öçüriş"
+ ],
+ "322": [
+  "_Hemmesini poz",
+  "_Hämmäsini öçüriş"
+ ],
+ "323": [
+  "Hemmesini _çalyş",
+  "Hämmäsini _almaştırış"
+ ],
+ "324": [
+  "_Birleşdir",
+  "_Birläştırış"
+ ],
+ "325": [
+  "_Hemmesini birleşdir",
+  "_Hämmäsini birläştırış"
+ ],
+ "326": [
+  "Her niçik-de _göçür",
+  "Baribir _nusxalaş"
+ ],
+ "327": [
+  "Her niçik-de _dowam et",
+  "Baribir _davam etiş"
+ ],
+ "328": [
+  "Zibil sebedini _boşat",
+  "Axlat qutısını _boşatış"
+ ],
+ "329": [
+  "%'d sekunt",
+  "%'d soniya"
+ ],
+ "330": [
+  "%'d minut",
+  "%'d daqiqa"
+ ],
+ "331": [
+  "%'d sagat",
+  "%'d saat"
+ ],
+ "332": [
+  "näbelli",
+  "nomaʼlum"
+ ],
+ "333": [
+  "“%s” hemişelik pozulsynmy?",
+  "“%s” butunläy öçürilsinmi?"
+ ],
+ "334": [
+  "Saýlanan %'d element hemişelik pozulsynmy?",
+  "Saylanğan %'d element butunläy öçürilsinmi?"
+ ],
+ "335": [
+  "Hemişelik pozulan elementleri dikeldip bolmaýar",
+  "Butunläy öçürilgän elementlanı tiklap bolmaydır"
+ ],
+ "336": [
+  "Zibil sebedi boşadylsynmy?",
+  "Axlat qutısı boşatılsınmı?"
+ ],
+ "337": [
+  "Zibil sebedindäki ähli elementler hemişelik pozular",
+  "Axlat qutısıdagı bütün elementla butunläy öçürilädir"
+ ],
+ "338": [
+  "“%s” arassalandy",
+  "“%s” tazalandı"
+ ],
+ "339": [
+  "“%s” pozuldy",
+  "“%s” öçürildi"
+ ],
+ "340": [
+  "“%s” arassalanýar",
+  "“%s” tazalanış"
+ ],
+ "341": [
+  "“%s” pozulýar",
+  "“%s” öçüriliş"
+ ],
+ "342": [
+  "%'d faýl arassalandy",
+  "%'d fayl tazalandı"
+ ],
+ "343": [
+  "%'d faýl pozuldy",
+  "%'d fayl öçürildi"
+ ],
+ "344": [
+  "%'d faýl arassalanýar",
+  "%'d fayl tazalanış"
+ ],
+ "345": [
+  "%'d faýl pozulýar",
+  "%'d fayl öçüriliş"
+ ],
+ "346": [
+  "%'d / %'d",
+  "%'d / %'d"
+ ],
+ "347": [
+  "%'d / %'d — %s galdy",
+  "%'d / %'d — %s qaldı"
+ ],
+ "348": [
+  "(%d faýl/s)",
+  "(%d fayl/s)"
+ ],
+ "349": [
+  "Ähli içki faýllary pozup bolmady",
+  "Bütün içki fayllanı öçürip bolmadı"
+ ],
+ "350": [
+  "Pozulanda ýalňyşlyk.",
+  "Öçürişdä xata."
+ ],
+ "351": [
+  "“%s” bukjasyny pozmak üçin ýeterlik rugsatyňyz ýok.",
+  "“%s” papkasını öçüriş üçün yetärli ruxsatıngız yoq."
+ ],
+ "352": [
+  "“%s” bukjasyny pozmakda ýalňyşlyk ýüze çykdy.",
+  "“%s” papkasını öçürişdä xata çıqtı."
+ ],
+ "353": [
+  "“%s” faýlyny pozmak üçin ýeterlik rugsatyňyz ýok.",
+  "“%s” faylını öçüriş üçün yetärli ruxsatıngız yoq."
+ ],
+ "354": [
+  "“%s” faýlyny pozmakda ýalňyşlyk ýüze çykdy.",
+  "“%s” faylını öçürişdä xata çıqtı."
+ ],
+ "355": [
+  "“%s” zibil sebedine geçirilýär",
+  "“%s” axlat qutısıgä köçiriliş"
+ ],
+ "356": [
+  "“%s” zibil sebedine geçirildi",
+  "“%s” axlat qutısıgä köçirildi"
+ ],
+ "357": [
+  "%'d faýl zibil sebedine geçirilýär",
+  "%'d fayl axlat qutısıgä köçiriliş"
+ ],
+ "358": [
+  "%'d faýl zibil sebedine geçirildi",
+  "%'d fayl axlat qutısıgä köçirildi"
+ ],
+ "359": [
+  "“%s” zibil sebedine geçirilip bilinmeýär. Ony derrew pozmak isleýärsiňizmi?",
+  "“%s” nı axlat qutısıgä köçirip bolmaydır. Uni därhal öçürmäkçimisiz?"
+ ],
+ "360": [
+  "Bu uzakdaky ýer elementleri zibil sebedine ibermegi goldamaýar.",
+  "Bu masafaviy jay elementlanı axlat qutısıgä yubarışnı qollamaydır."
+ ],
+ "361": [
+  "Faýllar zibil sebedine geçirilýär",
+  "Faylla axlat qutısıgä köçiriliş"
+ ],
+ "362": [
+  "Faýllar pozulýar",
+  "Faylla öçüriliş"
+ ],
+ "363": [
+  "“%s” çykaryp bolmady",
+  "“%s” nı çıqarıp bolmadı"
+ ],
+ "364": [
+  "“%s” aýryp bolmady",
+  "“%s” nı uzıp bolmadı"
+ ],
+ "365": [
+  "Çykarmazdan öň zibil sebedi boşadylsynmy?",
+  "Çıqarışdan aldın axlat qutısı boşatılsınmı?"
+ ],
+ "366": [
+  "“%s” içinde ýer boşatmak üçin zibil sebedini boşadyň. Zibil sebedindäki ähli elementler hemişelik pozular.",
+  "“%s” içidä jay boşatış üçün axlat qutısını boşatıng. Axlat qutısıdagı bütün elementla butunläy öçürilädir."
+ ],
+ "367": [
+  "Boşat_ma",
+  "Boşat_mang"
+ ],
+ "368": [
+  "_Boşat",
+  "_Boşatış"
+ ],
+ "369": [
+  "“%s” girip bolmady",
+  "“%s” gä girip bolmadı"
+ ],
+ "370": [
+  "%'d faýly (%s) göçürmäge taýýarlanylýar",
+  "%'d fayl (%s) nusxalaşgä tayyarlanış"
+ ],
+ "371": [
+  "%'d faýly (%s) geçirmäge taýýarlanylýar",
+  "%'d fayl (%s) köçirişgä tayyarlanış"
+ ],
+ "372": [
+  "%'d faýly (%s) pozmaga taýýarlanylýar",
+  "%'d fayl (%s) öçürişgä tayyarlanış"
+ ],
+ "373": [
+  "%'d faýly zibil sebedine geçirmäge taýýarlanylýar",
+  "%'d fayl axlat qutısıgä köçirişgä tayyarlanış"
+ ],
+ "374": [
+  "%'d faýly gysmaga taýýarlanylýar",
+  "%'d fayl siqışgä tayyarlanış"
+ ],
+ "375": [
+  "Göçürilende ýalňyşlyk.",
+  "Nusxalaşda xata."
+ ],
+ "376": [
+  "Geçirilende ýalňyşlyk.",
+  "Köçirişdä xata."
+ ],
+ "377": [
+  "Faýllar zibil sebedine geçirilende ýalňyşlyk.",
+  "Fayllanı axlat qutısıgä köçirişdä xata."
+ ],
+ "378": [
+  "Faýllar gysylanda ýalňyşlyk.",
+  "Fayllanı siqışda xata."
+ ],
+ "379": [
+  "“%s” bukjasyndaky faýllary görmäge rugsatyňyz ýoklugy sebäpli olary işläp bolmaýar.",
+  "“%s” papkasıdagı fayllanı köriş ruxsatıngız yoq, şunıng üçün ulanı işläp bolmaydır."
+ ],
+ "380": [
+  "“%s” bukjasyndaky faýllar barada maglumat almakda ýalňyşlyk ýüze çykdy.",
+  "“%s” papkasıdagı faylla haqıda maʼlumat alışda xata çıqtı."
+ ],
+ "381": [
+  "“%s” bukjasyny okamaga rugsatyňyz ýoklugy sebäpli ony işläp bolmaýar.",
+  "“%s” papkasını oqış ruxsatıngız yoq, şunıng üçün uni işläp bolmaydır."
+ ],
+ "382": [
+  "“%s” bukjasyny okamakda ýalňyşlyk ýüze çykdy.",
+  "“%s” papkasını oqışda xata çıqtı."
+ ],
+ "383": [
+  "“%s” faýlyny okamaga rugsatyňyz ýoklugy sebäpli ony işläp bolmaýar.",
+  "“%s” faylını oqış ruxsatıngız yoq, şunıng üçün uni işläp bolmaydır."
+ ],
+ "384": [
+  "“%s” barada maglumat almakda ýalňyşlyk ýüze çykdy.",
+  "“%s” haqıda maʼlumat alışda xata çıqtı."
+ ],
+ "385": [
+  "“%s” içine göçürilende ýalňyşlyk.",
+  "“%s” gä nusxalaşda xata."
+ ],
+ "386": [
+  "Barmaly bukja girmäge rugsatyňyz ýok.",
+  "Manzil papkasıgä giriş ruxsatıngız yoq."
+ ],
+ "387": [
+  "Barmaly ýer barada maglumat almakda ýalňyşlyk ýüze çykdy.",
+  "Manzil haqıda maʼlumat alışda xata çıqtı."
+ ],
+ "388": [
+  "Barmaly ýer bukja däl.",
+  "Manzil papka emas."
+ ],
+ "389": [
+  "Barmaly ýerde ýer ýeterlik däl. Ýer boşatmak üçin faýllary aýyryp görüň.",
+  "Manzildä jay yetärli emas. Jay boşatış üçün fayllanı öçürip göring."
+ ],
+ "390": [
+  "Barmaly ýere göçürmek üçin ýene %s ýer gerek.",
+  "Manzilgä nusxalaş üçün yänä %s jay gäräk."
+ ],
+ "391": [
+  "Faýl barmaly ýer üçin örän uly",
+  "Fayl manzil üçün juda katta"
+ ],
+ "392": [
+  "4,3 GB-dan uly faýllary FAT faýl ulgamyna göçürip bolmaýar.",
+  "4,3 GB dan katta fayllanı FAT fayl dizimigä nusxalap bolmaydır."
+ ],
+ "393": [
+  "Barmaly ýer diňe okamak üçin.",
+  "Manzil tek oqış üçün."
+ ],
+ "394": [
+  "“%s” “%s” içine geçirilýär",
+  "“%s” “%s” gä köçiriliş"
+ ],
+ "395": [
+  "“%s” “%s” içine geçirildi",
+  "“%s” “%s” gä köçirildi"
+ ],
+ "396": [
+  "“%s” “%s” içine göçürilýär",
+  "“%s” “%s” gä nusxalanış"
+ ],
+ "397": [
+  "“%s” “%s” içine göçürildi",
+  "“%s” “%s” gä nusxalandı"
+ ],
+ "398": [
+  "“%s” köpeldilýär",
+  "“%s” ikkiläniş"
+ ],
+ "399": [
+  "“%s” köpeldildi",
+  "“%s” ikkilandi"
+ ],
+ "400": [
+  "%'d faýl “%s” içine geçirilýär",
+  "%'d fayl “%s” gä köçiriliş"
+ ],
+ "401": [
+  "%'d faýl “%s” içine göçürilýär",
+  "%'d fayl “%s” gä nusxalanış"
+ ],
+ "402": [
+  "%'d faýl “%s” içine geçirildi",
+  "%'d fayl “%s” gä köçirildi"
+ ],
+ "403": [
+  "%'d faýl “%s” içine göçürildi",
+  "%'d fayl “%s” gä nusxalandı"
+ ],
+ "404": [
+  "“%s” içinde %'d faýl köpeldilýär",
+  "“%s” içidä %'d fayl ikkiläniş"
+ ],
+ "405": [
+  "“%s” içinde %'d faýl köpeldildi",
+  "“%s” içidä %'d fayl ikkilandi"
+ ],
+ "406": [
+  "%s / %s",
+  "%s / %s"
+ ],
+ "407": [
+  "%s / %s — %s galdy (%s/s)",
+  "%s / %s — %s qaldı (%s/s)"
+ ],
+ "408": [
+  "%'d / %'d — %s galdy (%s/s)",
+  "%'d / %'d — %s qaldı (%s/s)"
+ ],
+ "409": [
+  "Barmaly ýerde “%s” bukjasyny döretmäge rugsatyňyz ýoklugy sebäpli ony göçürip bolmaýar.",
+  "Manzildä “%s” papkasını yaratış ruxsatıngız yoq, şunıng üçün uni nusxalap bolmaydır."
+ ],
+ "410": [
+  "“%s” bukjasyny döretmekde ýalňyşlyk ýüze çykdy.",
+  "“%s” papkasını yaratışda xata çıqtı."
+ ],
+ "411": [
+  "“%s” bukjasyndaky faýllary görmäge rugsatyňyz ýoklugy sebäpli olary göçürip bolmaýar.",
+  "“%s” papkasıdagı fayllanı köriş ruxsatıngız yoq, şunıng üçün ulanı nusxalap bolmaydır."
+ ],
+ "412": [
+  "Faýllary _geç",
+  "Fayllanı _ötkäziş"
+ ],
+ "413": [
+  "“%s” bukjasyny okamaga rugsatyňyz ýoklugy sebäpli ony göçürip bolmaýar.",
+  "“%s” papkasını oqış ruxsatıngız yoq, şunıng üçün uni nusxalap bolmaydır."
+ ],
+ "414": [
+  "“%s” geçirilende ýalňyşlyk.",
+  "“%s” nı köçirişdä xata."
+ ],
+ "415": [
+  "Çeşme bukjasyny aýryp bolmady.",
+  "Manba papkasını öçürip bolmadı."
+ ],
+ "416": [
+  "Çeşme barada maglumat almakda ýalňyşlyk ýüze çykdy.",
+  "Manba haqıda maʼlumat alışda xata çıqtı."
+ ],
+ "417": [
+  "Bukjany öz içine geçirip bilmersiňiz.",
+  "Papkanı öz içigä köçirip bolmaydır."
+ ],
+ "418": [
+  "Bukjany öz içine göçürip bilmersiňiz.",
+  "Papkanı öz içigä nusxalap bolmaydır."
+ ],
+ "419": [
+  "Barmaly bukja çeşme bukjasynyň içinde.",
+  "Manzil papkası manba papkası içidä."
+ ],
+ "420": [
+  "Faýly öz üstüne geçirip bilmersiňiz.",
+  "Faylnı öz üstigä köçirip bolmaydır."
+ ],
+ "421": [
+  "Faýly öz üstüne göçürip bilmersiňiz.",
+  "Faylnı öz üstigä nusxalap bolmaydır."
+ ],
+ "422": [
+  "Çeşme faýlynyň üstünden barmaly faýl ýazylar.",
+  "Manba faylı üstidän manzil faylı yazıladır."
+ ],
+ "423": [
+  "“%s” göçürilende ýalňyşlyk.",
+  "“%s” nı nusxalaşda xata."
+ ],
+ "424": [
+  "%s içindäki şol bir atly bar bolan faýly aýryp bolmady.",
+  "%s içidägi bir xil atlı bar faylnı öçürip bolmadı."
+ ],
+ "425": [
+  "Faýly %s içine göçürmekde ýalňyşlyk ýüze çykdy.",
+  "Faylnı %s gä nusxalaşda xata çıqtı."
+ ],
+ "426": [
+  "Faýllar göçürilýär",
+  "Faylla nusxalanış"
+ ],
+ "427": [
+  "“%s” içine geçirmäge taýýarlanylýar",
+  "“%s” gä köçirişgä tayyarlanış"
+ ],
+ "428": [
+  "%'d faýly geçirmäge taýýarlanylýar",
+  "%'d faylnı köçirişgä tayyarlanış"
+ ],
+ "429": [
+  "Faýly %s içine geçirmekde ýalňyşlyk ýüze çykdy.",
+  "Faylnı %s gä köçirişdä xata çıqtı."
+ ],
+ "430": [
+  "Faýllar geçirilýär",
+  "Faylla köçiriliş"
+ ],
+ "431": [
+  "“%s” içinde salgylanmalar döredilýär",
+  "“%s” içidä havolala yaratılış"
+ ],
+ "432": [
+  "%'d faýla salgylanma döredilýär",
+  "%'d faylgä havola yaratılış"
+ ],
+ "433": [
+  "“%s” salgylanmasy döredilende ýalňyşlyk.",
+  "“%s” gä havola yaratışda xata."
+ ],
+ "434": [
+  "Simwoliki salgylanmalar diňe ýerli faýllar üçin goldanýar",
+  "Simvolik havolala tek mahalliy faylla üçün qollanadır"
+ ],
+ "435": [
+  "Maksat simwoliki salgylanmalary goldamaýar.",
+  "Maqsad simvolik havolalanı qollamaydır."
+ ],
+ "436": [
+  "%s içinde simwoliki salgylanma döretmekde ýalňyşlyk ýüze çykdy.",
+  "%s içidä simvolik havola yaratışda xata çıqtı."
+ ],
+ "437": [
+  "Rugsatlar bellenýär",
+  "Ruxsatla belgilänış"
+ ],
+ "438": [
+  "Atsyz bukja",
+  "Atsız papka"
+ ],
+ "439": [
+  "Atsyz resminama",
+  "Atsız hujjat"
+ ],
+ "440": [
+  "“%s” bukjasy döredilende ýalňyşlyk.",
+  "“%s” papkasını yaratışda xata."
+ ],
+ "441": [
+  "“%s” faýly döredilende ýalňyşlyk.",
+  "“%s” faylını yaratışda xata."
+ ],
+ "442": [
+  "%s içinde bukja döretmekde ýalňyşlyk ýüze çykdy.",
+  "%s içidä papka yaratışda xata çıqtı."
+ ],
+ "443": [
+  "Surat faýla ýazylýar",
+  "Surat faylgä saqlanış"
+ ],
+ "444": [
+  "Surat faýla üstünlikli ýazyldy",
+  "Surat faylgä muvaffaqiyatlı saqlandı"
+ ],
+ "445": [
+  "Suraty saklap bolmady",
+  "Suratnı saqlap bolmadı"
+ ],
+ "446": [
+  "Goýlan surat",
+  "Qoyılğan surat"
+ ],
+ "447": [
+  "Alyş-çalyş buferiniň maglumatlary alynýar",
+  "Vaqtinçalıq xatıra maʼlumatları alınış"
+ ],
+ "448": [
+  "Surat maglumatlary alynýar",
+  "Surat maʼlumatları alınış"
+ ],
+ "449": [
+  "Zibil sebedi boşadylýar",
+  "Axlat qutısı boşatılış"
+ ],
+ "450": [
+  "Barmaly ýer barlanýar",
+  "Manzil tekşiriliş"
+ ],
+ "451": [
+  "“%s” arhiwden çykarylýar",
+  "“%s” arxivdän çıqarılış"
+ ],
+ "452": [
+  "“%s” arhiwden çykarmakda ýalňyşlyk",
+  "“%s” nı arxivdän çıqarışda xata"
+ ],
+ "453": [
+  "“%s” arhiwden çykarylanda ýalňyşlyk ýüze çykdy.",
+  "“%s” nı arxivdän çıqarğanda xata çıqtı."
+ ],
+ "454": [
+  "“%s” arhiwden çykarmak üçin boş ýer ýeterlik däl",
+  "“%s” nı arxivdän çıqarış üçün boş jay yetärli emas"
+ ],
+ "455": [
+  "“%s” “%s” içine arhiwden çykaryldy",
+  "“%s” “%s” gä arxivdän çıqarıldı"
+ ],
+ "456": [
+  "%'d faýl “%s” içine arhiwden çykaryldy",
+  "%'d fayl “%s” gä arxivdän çıqarıldı"
+ ],
+ "457": [
+  "Arhiwden çykarmaga taýýarlanylýar",
+  "Arxivdän çıqarışgä tayyarlanış"
+ ],
+ "458": [
+  "Faýllar arhiwden çykarylýar",
+  "Faylla arxivdän çıqarılış"
+ ],
+ "459": [
+  "“%s” “%s” içine gysylýar",
+  "“%s” “%s” gä siqılış"
+ ],
+ "460": [
+  "%'d faýl “%s” içine gysylýar",
+  "%'d fayl “%s” gä siqılış"
+ ],
+ "461": [
+  "“%s” “%s” içine gysylanda ýalňyşlyk",
+  "“%s” nı “%s” gä siqışda xata"
+ ],
+ "462": [
+  "%'d faýl “%s” içine gysylanda ýalňyşlyk",
+  "%'d faylnı “%s” gä siqışda xata"
+ ],
+ "463": [
+  "Faýllar gysylanda ýalňyşlyk ýüze çykdy.",
+  "Fayllanı siqışda xata çıqtı."
+ ],
+ "464": [
+  "“%s” “%s” içine gysyldy",
+  "“%s” “%s” gä siqıldı"
+ ],
+ "465": [
+  "%'d faýl “%s” içine gysyldy",
+  "%'d fayl “%s” gä siqıldı"
+ ],
+ "466": [
+  "Faýllar gysylýar",
+  "Faylla siqılış"
+ ],
+ "467": [
+  "Gözlenýär…",
+  "Qıdırış…"
+ ],
+ "468": [
+  "Ýüklenýär…",
+  "Yükläniş…"
+ ],
+ "469": [
+  "Mysallar: ",
+  "Misalla: "
+ ],
+ "470": [
+  "Faýllary goýup bolmady",
+  "Fayllanı qoyıp bolmadı"
+ ],
+ "471": [
+  "Ýyldyzlylara faýl goýup bolmaýar",
+  "Yulduzlılarğa fayl qoyıp bolmaydır"
+ ],
+ "472": [
+  "Soňkulara faýl goýup bolmaýar",
+  "Songgılarğa fayl qoyıp bolmaydır"
+ ],
+ "473": [
+  "Zibil sebedine faýl goýup bolmaýar",
+  "Axlat qutısıgä fayl qoyıp bolmaydır"
+ ],
+ "474": [
+  "Rugsatlar bu bukja faýl goýmaga ýol bermeýär",
+  "Ruxsatla bu papkağa fayl qoyışgä yol bermäydir"
+ ],
+ "475": [
+  "“%s” saýlandy",
+  "“%s” saylandı"
+ ],
+ "476": [
+  "%'d bukja saýlandy",
+  "%'d papka saylandı"
+ ],
+ "477": [
+  "(%'d element bar)",
+  "(içidä %'d element)"
+ ],
+ "478": [
+  "(jemi %'d element bar)",
+  "(jami %'d element)"
+ ],
+ "479": [
+  "%'d element saýlandy",
+  "%'d element saylandı"
+ ],
+ "480": [
+  "Başga %'d element saýlandy",
+  "Başqa %'d element saylandı"
+ ],
+ "481": [
+  "(%s)",
+  "(%s)"
+ ],
+ "482": [
+  "%s, %s",
+  "%s, %s"
+ ],
+ "483": [
+  "Gözleg _sazlamalary",
+  "Qıdırış _sazlamaları"
+ ],
+ "484": [
+  "Her _ýerde gözle",
+  "Har _jayda qıdırış"
+ ],
+ "485": [
+  "Gözleg üçin has köp ýer sazlamalarda goşup bolýar",
+  "Qıdırış üçün köpräk jaynı sazlamalarda qoşıp bolädir"
+ ],
+ "486": [
+  "“%s” içinde gabat gelýän ýok",
+  "“%s” içidä mos gälädigän yoq"
+ ],
+ "487": [
+  "Netije tapylmady",
+  "Natija tapılmadı"
+ ],
+ "488": [
+  "Zibil sebedi boş",
+  "Axlat qutısı boş"
+ ],
+ "489": [
+  "Ýyldyzly faýl ýok",
+  "Yulduzlı fayl yoq"
+ ],
+ "490": [
+  "Soňky faýl ýok",
+  "Songgı fayl yoq"
+ ],
+ "491": [
+  "Belli birikme ýok",
+  "Maʼlum ulanış yoq"
+ ],
+ "492": [
+  "Tor ýerine birikmek üçin salgy giriziň.",
+  "Tarmaq jayıgä ulanış üçün manzil giriting."
+ ],
+ "493": [
+  "Bukja boş",
+  "Papka boş"
+ ],
+ "494": [
+  "Geçirmeli ýeri saýla",
+  "Köçiriş manzilini saylang"
+ ],
+ "495": [
+  "Göçürmeli ýeri saýla",
+  "Nusxalaş manzilini saylang"
+ ],
+ "496": [
+  "_Saýla",
+  "_Saylaş"
+ ],
+ "497": [
+  "Arhiwden çykarmaly ýeri saýla",
+  "Arxivdän çıqarış manzilini saylang"
+ ],
+ "498": [
+  "E-poçta ibermekde ýalňyşlyk.",
+  "Elektron poçta yubarışda xata."
+ ],
+ "499": [
+  "“%s” aýryp bolmady",
+  "“%s” nı alıp bolmadı"
+ ],
+ "500": [
+  "Diski togtadyp bolmady",
+  "Disknı toxtatıp bolmadı"
+ ],
+ "501": [
+  "“%s” başladyp bolmady",
+  "“%s” nı başlap bolmadı"
+ ],
+ "502": [
+  "Saýlanan bilen täze bukja (%'d element)",
+  "Saylanğanla bilän yangı papka (%'d element)"
+ ],
+ "503": [
+  "%s bilen aç",
+  "%s bilän açış"
+ ],
+ "504": [
+  "Işlet",
+  "Işlätiş"
+ ],
+ "505": [
+  "Arhiwden çykar",
+  "Arxivdän çıqarış"
+ ],
+ "506": [
+  "Şu ýere çykar…",
+  "Manzilgä çıqarış…"
+ ],
+ "507": [
+  "Aç",
+  "Açış"
+ ],
+ "508": [
+  "_Başlat",
+  "_Başlaş"
+ ],
+ "509": [
+  "_Birikdir",
+  "_Ulaş"
+ ],
+ "510": [
+  "Köp diskli enjamy _başlat",
+  "Köp diskli qurılmanı _başlaş"
+ ],
+ "511": [
+  "Diskiň gulpuny _aç",
+  "Disk qulfını _açış"
+ ],
+ "512": [
+  "Diski togtat",
+  "Disknı toxtatış"
+ ],
+ "513": [
+  "Diski _howpsuz aýyr",
+  "Disknı _xavfsiz alış"
+ ],
+ "514": [
+  "_Aýyr",
+  "_Uzış"
+ ],
+ "515": [
+  "Köp diskli enjamy _togtat",
+  "Köp diskli qurılmanı _toxtatış"
+ ],
+ "516": [
+  "Diski _gulpla",
+  "Disknı _qulflaş"
+ ],
+ "517": [
+  "Taşlanan tekst.txt",
+  "Tüşürilgän matn.txt"
+ ],
+ "518": [
+  "Süýräp goýmak goldanmaýar.",
+  "Sürüp tüşüriş qollanmaydır."
+ ],
+ "519": [
+  "Nädogry süýräp goýmak görnüşi ulanyldy.",
+  "Xata sürüp tüşüriş turi işlätildi."
+ ],
+ "520": [
+  "Yzyna al",
+  "Bekar qılış"
+ ],
+ "521": [
+  "Soňky hereketi yzyna al",
+  "Songgı amalnı bekar qılış"
+ ],
+ "522": [
+  "Gaýtala",
+  "Qaytalaş"
+ ],
+ "523": [
+  "Soňky yzyna alnan hereketi gaýtala",
+  "Songgı bekar qılınğan amalnı qaytalaş"
+ ],
+ "524": [
+  "%d elementi “%s” içine yzyna geçir",
+  "%d elementnı “%s” gä qaytarıp köçiriş"
+ ],
+ "525": [
+  "%d elementi “%s” içine geçir",
+  "%d elementnı “%s” gä köçiriş"
+ ],
+ "526": [
+  "%d elementiň geçirilmegini _yzyna al",
+  "%d element köçirilişini _bekar qılış"
+ ],
+ "527": [
+  "%d elementiň geçirilmegini _gaýtala",
+  "%d element köçirilişini _qaytalaş"
+ ],
+ "528": [
+  "“%s” “%s” içine yzyna geçir",
+  "“%s” nı “%s” gä qaytarıp köçiriş"
+ ],
+ "529": [
+  "“%s” “%s” içine geçir",
+  "“%s” nı “%s” gä köçiriş"
+ ],
+ "530": [
+  "Geçirmegi _yzyna al",
+  "Köçirişni _bekar qılış"
+ ],
+ "531": [
+  "Geçirmegi _gaýtala",
+  "Köçirişni _qaytalaş"
+ ],
+ "532": [
+  "Zibil sebedinden dikeltmegi _yzyna al",
+  "Axlatdan tiklaşnı _bekar qılış"
+ ],
+ "533": [
+  "Zibil sebedinden dikeltmegi _gaýtala",
+  "Axlatdan tiklaşnı _qaytalaş"
+ ],
+ "534": [
+  "%d elementi zibil sebedine yzyna geçir",
+  "%d elementnı axlat qutısıgä qaytarış"
+ ],
+ "535": [
+  "%d elementi zibil sebedinden dikelt",
+  "%d elementnı axlatdan tiklaş"
+ ],
+ "536": [
+  "“%s” zibil sebedine yzyna geçir",
+  "“%s” nı axlat qutısıgä qaytarış"
+ ],
+ "537": [
+  "“%s” zibil sebedinden dikelt",
+  "“%s” nı axlatdan tiklaş"
+ ],
+ "538": [
+  "Göçürilen %d elementi poz",
+  "Nusxalanğan %d elementnı öçüriş"
+ ],
+ "539": [
+  "%d elementi “%s” içine göçür",
+  "%d elementnı “%s” gä nusxalaş"
+ ],
+ "540": [
+  "%d elementiň göçürilmegini _yzyna al",
+  "%d element nusxalanışını _bekar qılış"
+ ],
+ "541": [
+  "%d elementiň göçürilmegini _gaýtala",
+  "%d element nusxalanışını _qaytalaş"
+ ],
+ "542": [
+  "“%s” poz",
+  "“%s” nı öçüriş"
+ ],
+ "543": [
+  "“%s” “%s” içine göçür",
+  "“%s” nı “%s” gä nusxalaş"
+ ],
+ "544": [
+  "Göçürmegi _yzyna al",
+  "Nusxalaşnı _bekar qılış"
+ ],
+ "545": [
+  "Göçürmegi _gaýtala",
+  "Nusxalaşnı _qaytalaş"
+ ],
+ "546": [
+  "Köpeldilen %d elementi poz",
+  "Ikkilängän %d elementnı öçüriş"
+ ],
+ "547": [
+  "“%s” içinde %d elementi köpelt",
+  "“%s” içidä %d elementnı ikkiläş"
+ ],
+ "548": [
+  "%d elementiň köpeldilmegini _yzyna al",
+  "%d element ikkilänişini _bekar qılış"
+ ],
+ "549": [
+  "%d elementiň köpeldilmegini _gaýtala",
+  "%d element ikkilänişini _qaytalaş"
+ ],
+ "550": [
+  "“%s” içinde “%s” köpelt",
+  "“%s” içidä “%s” nı ikkiläş"
+ ],
+ "551": [
+  "Köpeltmegi _yzyna al",
+  "Ikkiläşni _bekar qılış"
+ ],
+ "552": [
+  "Köpeltmegi _gaýtala",
+  "Ikkiläşni _qaytalaş"
+ ],
+ "553": [
+  "%d elemente salgylanmalary poz",
+  "%d elementgä havolalanı öçüriş"
+ ],
+ "554": [
+  "%d elemente salgylanma döret",
+  "%d elementgä havola yaratış"
+ ],
+ "555": [
+  "“%s” salgylanmasyny poz",
+  "“%s” gä havolanı öçüriş"
+ ],
+ "556": [
+  "“%s” salgylanmasyny döret",
+  "“%s” gä havola yaratış"
+ ],
+ "557": [
+  "Salgylanma döretmegi _yzyna al",
+  "Havola yaratışnı _bekar qılış"
+ ],
+ "558": [
+  "Salgylanma döretmegi _gaýtala",
+  "Havola yaratışnı _qaytalaş"
+ ],
+ "559": [
+  "Boş “%s” faýlyny döret",
+  "Boş “%s” faylını yaratış"
+ ],
+ "560": [
+  "Boş faýl döretmegi _yzyna al",
+  "Boş fayl yaratışnı _bekar qılış"
+ ],
+ "561": [
+  "Boş faýl döretmegi _gaýtala",
+  "Boş fayl yaratışnı _qaytalaş"
+ ],
+ "562": [
+  "Täze “%s” bukjasyny döret",
+  "Yangı “%s” papkasını yaratış"
+ ],
+ "563": [
+  "Bukja döretmegi _yzyna al",
+  "Papka yaratışnı _bekar qılış"
+ ],
+ "564": [
+  "Bukja döretmegi _gaýtala",
+  "Papka yaratışnı _qaytalaş"
+ ],
+ "565": [
+  "Şablondan täze “%s” faýlyny döret ",
+  "Şablondan yangı “%s” faylını yaratış "
+ ],
+ "566": [
+  "Şablondan döretmegi _yzyna al",
+  "Şablondan yaratışnı _bekar qılış"
+ ],
+ "567": [
+  "Şablondan döretmegi _gaýtala",
+  "Şablondan yaratışnı _qaytalaş"
+ ],
+ "568": [
+  "“%s” adyny “%s” et",
+  "“%s” atını “%s” qılış"
+ ],
+ "569": [
+  "Adyny üýtgetmegi _yzyna al",
+  "At özgärtişni _bekar qılış"
+ ],
+ "570": [
+  "Adyny üýtgetmegi _gaýtala",
+  "At özgärtişni _qaytalaş"
+ ],
+ "571": [
+  "%d faýlyň adyny toplumlaýyn üýtget",
+  "%d fayl atını toplab özgärtiş"
+ ],
+ "572": [
+  "Toplumlaýyn at üýtgetmegi _yzyna al",
+  "Toplab at özgärtişni _bekar qılış"
+ ],
+ "573": [
+  "Toplumlaýyn at üýtgetmegi _gaýtala",
+  "Toplab at özgärtişni _qaytalaş"
+ ],
+ "574": [
+  "%d faýldan ýyldyzy aýyr",
+  "%d fayldan yulduznı alış"
+ ],
+ "575": [
+  "%d faýla ýyldyz goý",
+  "%d faylgä yulduz qoyış"
+ ],
+ "576": [
+  "Ýyldyz goýmagy _yzyna al",
+  "Yulduz qoyışnı _bekar qılış"
+ ],
+ "577": [
+  "Ýyldyz goýmagy _gaýtala",
+  "Yulduz qoyışnı _qaytalaş"
+ ],
+ "578": [
+  "Ýyldyz aýyrmagy _yzyna al",
+  "Yulduz alışnı _bekar qılış"
+ ],
+ "579": [
+  "Ýyldyz aýyrmagy _gaýtala",
+  "Yulduz alışnı _qaytalaş"
+ ],
+ "580": [
+  "%d elementi zibil sebedine geçir",
+  "%d elementnı axlat qutısıgä köçiriş"
+ ],
+ "581": [
+  "“%s” “%s” içine dikelt",
+  "“%s” nı “%s” gä tiklaş"
+ ],
+ "582": [
+  "“%s” zibil sebedine geçir",
+  "“%s” nı axlat qutısıgä köçiriş"
+ ],
+ "583": [
+  "Zibile geçirmegi _yzyna al",
+  "Axlatgä köçirişni _bekar qılış"
+ ],
+ "584": [
+  "Zibile geçirmegi _gaýtala",
+  "Axlatgä köçirişni _qaytalaş"
+ ],
+ "585": [
+  "“%s” içindäki elementleriň asyl rugsatlaryny dikelt",
+  "“%s” içidägi elementlanı asl ruxsatlarını tiklaş"
+ ],
+ "586": [
+  "“%s” içindäki elementleriň rugsatlaryny belle",
+  "“%s” içidägi elementla ruxsatlarını belgiläş"
+ ],
+ "587": [
+  "Rugsat üýtgetmegi _yzyna al",
+  "Ruxsat özgärtişni _bekar qılış"
+ ],
+ "588": [
+  "Rugsat üýtgetmegi _gaýtala",
+  "Ruxsat özgärtişni _qaytalaş"
+ ],
+ "589": [
+  "“%s” asyl rugsatlaryny dikelt",
+  "“%s” asl ruxsatlarını tiklaş"
+ ],
+ "590": [
+  "“%s” rugsatlaryny belle",
+  "“%s” ruxsatlarını belgiläş"
+ ],
+ "591": [
+  "“%s” toparyny “%s” edip dikelt",
+  "“%s” guruhını “%s” qılıp tiklaş"
+ ],
+ "592": [
+  "“%s” toparyny “%s” edip belle",
+  "“%s” guruhını “%s” qılıp belgiläş"
+ ],
+ "593": [
+  "Topar üýtgetmegi _yzyna al",
+  "Guruh özgärtişni _bekar qılış"
+ ],
+ "594": [
+  "Topar üýtgetmegi _gaýtala",
+  "Guruh özgärtişni _qaytalaş"
+ ],
+ "595": [
+  "“%s” eýesini “%s” edip dikelt",
+  "“%s” egäsini “%s” qılıp tiklaş"
+ ],
+ "596": [
+  "“%s” eýesini “%s” edip belle",
+  "“%s” egäsini “%s” qılıp belgiläş"
+ ],
+ "597": [
+  "Eýe üýtgetmegi _yzyna al",
+  "Egä özgärtişni _bekar qılış"
+ ],
+ "598": [
+  "Eýe üýtgetmegi _gaýtala",
+  "Egä özgärtişni _qaytalaş"
+ ],
+ "599": [
+  "Arhiwden çykarmagy _yzyna al",
+  "Arxivdän çıqarışnı _bekar qılış"
+ ],
+ "600": [
+  "Arhiwden çykarmagy _gaýtala",
+  "Arxivdän çıqarışnı _qaytalaş"
+ ],
+ "601": [
+  "Arhiwden çykarylan %d faýly poz",
+  "Arxivdän çıqarılğan %d faylnı öçüriş"
+ ],
+ "602": [
+  "“%s” arhiwden çykar",
+  "“%s” nı arxivdän çıqarış"
+ ],
+ "603": [
+  "%d faýly arhiwden çykar",
+  "%d faylnı arxivdän çıqarış"
+ ],
+ "604": [
+  "“%s” gys",
+  "“%s” nı siqış"
+ ],
+ "605": [
+  "%d faýly gys",
+  "%d faylnı siqış"
+ ],
+ "606": [
+  "Gysmagy _yzyna al",
+  "Siqışnı _bekar qılış"
+ ],
+ "607": [
+  "Gysmagy _gaýtala",
+  "Siqışnı _qaytalaş"
+ ],
+ "608": [
+  "“%s” asyl ýerini kesgitläp bolmady ",
+  "“%s” asl jayını belgiläp bolmadı "
+ ],
+ "609": [
+  "Elementi zibil sebedinden dikeldip bolmaýar",
+  "Elementnı axlatdan tiklap bolmaydır"
+ ],
+ "610": [
+  "Foto CD",
+  "Foto CD"
+ ],
+ "611": [
+  "Sanly suratlar bar",
+  "Raqamlı suratla bar"
+ ],
+ "612": [
+  "Saz bar",
+  "Muzıka bar"
+ ],
+ "613": [
+  "Işletmeli programma bar",
+  "Işlätiladigän dastur bar"
+ ],
+ "614": [
+  "Gurnamaly programma bar",
+  "Ornatılajaq dastur bar"
+ ],
+ "615": [
+  "“%s” hökmünde tanaldy",
+  "“%s” sifatıda tanıldı"
+ ],
+ "616": [
+  "Saz we suratlar bar",
+  "Muzıka va suratla bar"
+ ],
+ "617": [
+  "Suratlar we saz bar",
+  "Suratla va muzıka bar"
+ ],
+ "618": [
+  "Nusga",
+  "Nusxa"
+ ],
+ "619": [
+  "Nusga %zu",
+  "Nusxa %zu"
+ ],
+ "620": [
+  "%s salgylanmasy (%zu)",
+  "%s gä havola (%zu)"
+ ],
+ "621": [
+  "Mazmun görnüşi",
+  "Mazmun körinişi"
+ ],
+ "622": [
+  "Häzirki ýeriň görnüşi",
+  "Joriy jay körinişi"
+ ],
+ "623": [
+  "Tor",
+  "Tarmaq"
+ ],
+ "624": [
+  "Ýyldyzly",
+  "Yulduzlı"
+ ],
+ "625": [
+  "Zibil sebedindäki faýllar 1 sagatdan soň hemişelik pozulýar",
+  "Axlat qutısıdagı faylla 1 saatdan keyin butunläy öçürilädir"
+ ],
+ "626": [
+  "Zibil sebedindäki faýllar %d günden soň hemişelik pozulýar",
+  "Axlat qutısıdagı faylla %d gündän keyin butunläy öçürilädir"
+ ],
+ "627": [
+  "Bu bukjadaky ýerine ýetirilýän faýllar Skriptler menýusynda görner",
+  "Bu papkadagı bajarılädigän faylla Skriptla menyusıda körinädir"
+ ],
+ "628": [
+  "Bu bukjanyň mazmunyny torda paýlaşmak üçin Faýl paýlaşmagy açyň",
+  "Bu papka mazmunını tarmaqda ulaşış üçün Fayl ulaşışnı yaqıng"
+ ],
+ "629": [
+  "Paýlaşma sazlamalary",
+  "Ulaşış sazlamaları"
+ ],
+ "630": [
+  "Täze resminamalar üçin şablon hökmünde ulanmak üçin faýllary bu bukja goýuň",
+  "Yangı hujjatla üçün şablon sifatıda işlätiş üçün fayllanı bu papkağa qoyıng"
+ ],
+ "631": [
+  "_Has köp öwren",
+  "_Batafsil"
+ ],
+ "632": [
+  "Zibil sebedini _boşat…",
+  "Axlat qutısını _boşatış…"
+ ],
+ "633": [
+  "Zibil sebedi _sazlamalary",
+  "Axlat qutısı _sazlamaları"
+ ],
+ "634": [
+  "Meýdançany arassala",
+  "Maydannı tazalaş"
+ ],
+ "635": [
+  "Ýere geç",
+  "Manzilgä ötiş"
+ ],
+ "636": [
+  "\n========================================================\nBu programma root hökmünde (hatda sudo bilen hem) işledilse\ndogry işläp bilmez. Onuň ýerine `nautilus admin:/` işlediň.\n========================================================",
+  "\n========================================================\nBu ilava root sifatıda (häm sudo bilän häm) işlätilsä\ntoğrı işlämäydir. Unıng ornıgä `nautilus admin:/` işläting.\n========================================================"
+ ],
+ "637": [
+  "Islendik",
+  "Har qanday"
+ ],
+ "638": [
+  "Bukjalar",
+  "Papkala"
+ ],
+ "639": [
+  "Resminamalar",
+  "Hujjatla"
+ ],
+ "640": [
+  "Illýustrasiýa",
+  "Illyustratsiya"
+ ],
+ "641": [
+  "Saz",
+  "Muzıka"
+ ],
+ "642": [
+  "PDF / PostScript",
+  "PDF / PostScript"
+ ],
+ "643": [
+  "Surat",
+  "Surat"
+ ],
+ "644": [
+  "Tekst faýly",
+  "Matn faylı"
+ ],
+ "645": [
+  "Bu salgylanmany ulanyp bolmaýar, sebäbi onuň maksady ýok.",
+  "Bu havolanı işlätip bolmaydır, çunki unıng maqsadı yoq."
+ ],
+ "646": [
+  "Bu salgylanmany ulanyp bolmaýar, sebäbi onuň “%s” maksady ýok.",
+  "Bu havolanı işlätip bolmaydır, çunki unıng “%s” maqsadı yoq."
+ ],
+ "647": [
+  "“%s” salgylanmasy döwük. Ony zibil sebedine geçirmelimi?",
+  "“%s” havolası buzılğan. Uni axlat qutısıgä köçirişmi?"
+ ],
+ "648": [
+  "Zibil sebedine _geçir",
+  "Axlat qutısıgä _köçiriş"
+ ],
+ "649": [
+  "“%s” salgylanmasy döwük.",
+  "“%s” havolası buzılğan."
+ ],
+ "650": [
+  "Ähli faýllary açmak isleýändigiňize ynanýarsyňyzmy?",
+  "Bütün fayllanı açmaqçı ekänıngızgä işonçıngız kamilmi?"
+ ],
+ "651": [
+  "Bu %d aýratyn goýmany we penjiräni açar.",
+  "Bu %d alohida varaq va aynanı açadır."
+ ],
+ "652": [
+  "Bu %d aýratyn goýmany açar.",
+  "Bu %d alohida varaqnı açadır."
+ ],
+ "653": [
+  "Bu %d aýratyn penjiräni açar.",
+  "Bu %d alohida aynanı açadır."
+ ],
+ "654": [
+  "Hemmesini _aç",
+  "Hämmäsini _açış"
+ ],
+ "655": [
+  "“%s” görkezip bolmady",
+  "“%s” nı görsätip bolmadı"
+ ],
+ "656": [
+  "Faýlyň görnüşi näbelli",
+  "Fayl turi nomaʼlum"
+ ],
+ "657": [
+  "“%s” faýllary üçin gurnalan programma ýok",
+  "“%s” faylları üçün ornatılgan ilava yoq"
+ ],
+ "658": [
+  "Programma _saýla",
+  "Ilava _saylaş"
+ ],
+ "659": [
+  "Programma gözlemäge synanyşylanda içki ýalňyşlyk ýüze çykdy:",
+  "Ilava qıdırışgä urınğanda içki xata çıqtı:"
+ ],
+ "660": [
+  "Programma gözläp bolmady",
+  "Ilava qıdırıp bolmadı"
+ ],
+ "661": [
+  "Programmalar dükanynda _gözle",
+  "Dastur dükanıda _qıdırış"
+ ],
+ "662": [
+  "“%s” faýllary üçin gurnalan programma ýok. Bu faýly açmak üçin programma gözlemek isleýärsiňizmi?",
+  "“%s” faylları üçün ornatılgan ilava yoq. Bu faylnı açış üçün ilava qıdırmaqçımısız?"
+ ],
+ "663": [
+  "Ýere girip bolmady",
+  "Jaygä girip bolmadı"
+ ],
+ "664": [
+  "Ýeri başladyp bolmady",
+  "Jaynı başlap bolmadı"
+ ],
+ "665": [
+  "“%s” açylýar.",
+  "“%s” açılış."
+ ],
+ "666": [
+  "%d element açylýar.",
+  "%d element açılış."
+ ],
+ "667": [
+  "_Ýap",
+  "_Yapış"
+ ],
+ "668": [
+  "Bir_ikdir",
+  "U_laş"
+ ],
+ "669": [
+  "Ýaty_r",
+  "Bekar qı_lış"
+ ],
+ "670": [
+  "Uzakdaky serweriň ýerini alyp bolmady",
+  "Masafaviy server jayını alıp bolmadı"
+ ],
+ "671": [
+  "AppleTalk",
+  "AppleTalk"
+ ],
+ "672": [
+  "Faýl geçiriş protokoly",
+  "Fayl uzatış protokolı"
+ ],
+ "673": [
+  "ftp:// ýa-da ftps://",
+  "ftp:// yaki ftps://"
+ ],
+ "674": [
+  "Tor faýl ulgamy",
+  "Tarmaq fayl dizimi"
+ ],
+ "675": [
+  "Samba",
+  "Samba"
+ ],
+ "676": [
+  "SSH faýl geçiriş protokoly",
+  "SSH fayl uzatış protokolı"
+ ],
+ "677": [
+  "sftp:// ýa-da ssh://",
+  "sftp:// yaki ssh://"
+ ],
+ "678": [
+  "WebDAV",
+  "WebDAV"
+ ],
+ "679": [
+  "dav:// ýa-da davs://",
+  "dav:// yaki davs://"
+ ],
+ "680": [
+  "Onlaýn hasap",
+  "Onlayn hisab"
+ ],
+ "681": [
+  "Birikdirilen",
+  "Ulanğan"
+ ],
+ "682": [
+  "Öňki",
+  "Aldıngı"
+ ],
+ "683": [
+  "Häzirki torda elýeterli",
+  "Joriy tarmaqda mavjud"
+ ],
+ "684": [
+  "“%s” barmaly bukjany simwoliki salgylanma bilen çalyşjak bolýarsyňyz.",
+  "“%s” manzil papkasını simvolik havola bilän almaştırmaqçısız."
+ ],
+ "685": [
+  "Barmaly bukjanyň mazmuny pozulmazlygy üçin buňa rugsat berilmeýär.",
+  "Manzil papkası mazmunı öçürilmäsligi üçün bunga ruxsat berilmäydir."
+ ],
+ "686": [
+  "Simwoliki salgylanmanyň adyny üýtgediň ýa-da geç düwmesine basyň.",
+  "Simvolik havola atını özgärting yaki ötkäziş tugmasını basıng."
+ ],
+ "687": [
+  "“%s” bukjasy birleşdirilsinmi?",
+  "“%s” papkası birläştırılsınmı?"
+ ],
+ "688": [
+  "Birleşdirmek göçürilýän faýllar bilen gabat gelýän islendik faýly çalyşmazdan öň tassyklama sorar.",
+  "Birläştırış nusxalanadığan faylla bilän toqnaşadığan har bir faylnı almaştırışdan aldın tasdiqlaş soraydır."
+ ],
+ "689": [
+  "“%s” içinde şol bir atly köne bukja eýýäm bar.",
+  "“%s” içidä bir xil atlı äskiräk papka allaqaçan bar."
+ ],
+ "690": [
+  "“%s” içinde şol bir atly täze bukja eýýäm bar.",
+  "“%s” içidä bir xil atlı yangıraq papka allaqaçan bar."
+ ],
+ "691": [
+  "“%s” içinde şol bir atly başga bukja eýýäm bar.",
+  "“%s” içidä bir xil atlı başqa papka allaqaçan bar."
+ ],
+ "692": [
+  "“%s” bukjasy çalşylsynmy?",
+  "“%s” papkası almaştırılsınmı?"
+ ],
+ "693": [
+  "Çalyşmak bukjadaky ähli faýllary aýyrar.",
+  "Almaştırış papkadagı bütün fayllanı öçürädir."
+ ],
+ "694": [
+  "“%s” içinde şol bir atly bukja eýýäm bar.",
+  "“%s” içidä bir xil atlı papka allaqaçan bar."
+ ],
+ "695": [
+  "“%s” faýly çalşylsynmy?",
+  "“%s” faylı almaştırılsınmı?"
+ ],
+ "696": [
+  "Çalyşmak onuň mazmunynyň üstünden ýazar.",
+  "Almaştırış unıng mazmunı üstidän yazadır."
+ ],
+ "697": [
+  "“%s” içinde şol bir atly köne faýl eýýäm bar.",
+  "“%s” içidä bir xil atlı äskiräk fayl allaqaçan bar."
+ ],
+ "698": [
+  "“%s” içinde şol bir atly täze faýl eýýäm bar.",
+  "“%s” içidä bir xil atlı yangıraq fayl allaqaçan bar."
+ ],
+ "699": [
+  "“%s” içinde şol bir atly başga faýl eýýäm bar.",
+  "“%s” içidä bir xil atlı başqa fayl allaqaçan bar."
+ ],
+ "700": [
+  "Asyl bukja",
+  "Asl papka"
+ ],
+ "701": [
+  "Mazmuny:",
+  "Mazmunı:"
+ ],
+ "702": [
+  "Asyl faýl",
+  "Asl fayl"
+ ],
+ "703": [
+  "Ölçegi:",
+  "Ölçämi:"
+ ],
+ "704": [
+  "Görnüşi:",
+  "Turi:"
+ ],
+ "705": [
+  "Soňky üýtgedilen:",
+  "Songgı özgärtilgän:"
+ ],
+ "706": [
+  "Şunuň bilen birleşdir",
+  "Şu bilän birläştırış"
+ ],
+ "707": [
+  "Şunuň bilen çalyş",
+  "Şu bilän almaştırış"
+ ],
+ "708": [
+  "Bukjany birleşdir",
+  "Papkanı birläştırış"
+ ],
+ "709": [
+  "Faýl we bukja gabat gelmezligi",
+  "Fayl va papka toqnaşuvı"
+ ],
+ "710": [
+  "Faýl gabat gelmezligi",
+  "Fayl toqnaşuvı"
+ ],
+ "711": [
+  "Açar söz bilen goralýan arhiwler entek goldanmaýar. Bu sanawda arhiwi açyp bilýän programmalar bar.",
+  "Parol bilän qorulğan arxivla hali qollanmaydır. Bu ruyxatda arxivnı açalaydığan ilavala bar."
+ ],
+ "712": [
+  "“%s” açar söz bilen goralýar.",
+  "“%s” parol bilän qorulğan."
+ ],
+ "713": [
+  "Häzirki bukjanyň menýusy",
+  "Joriy papka menyusı"
+ ],
+ "714": [
+  "Operasion ulgam",
+  "Operatsion dizim"
+ ],
+ "715": [
+  "Administrator kök bukjasy",
+  "Administrator ildiz papkası"
+ ],
+ "716": [
+  "_Aç",
+  "_Açış"
+ ],
+ "717": [
+  "_Sakla",
+  "_Saqlaş"
+ ],
+ "718": [
+  "Diňe okamak üçin aç",
+  "Tek oqış üçün açış"
+ ],
+ "719": [
+  "Hiç biri",
+  "Heç biri"
+ ],
+ "720": [
+  "Mysallar: “%s”, “%s”",
+  "Misalla: “%s”, “%s”"
+ ],
+ "721": [
+  "Bir basyş",
+  "Bir basış"
+ ],
+ "722": [
+  "Iki basyş",
+  "Ikki basış"
+ ],
+ "723": [
+  "Diňe bu enjamda",
+  "Tek bu qurılmada"
+ ],
+ "724": [
+  "Ähli ýerler",
+  "Bütün jayla"
+ ],
+ "725": [
+  "Hiç haçan",
+  "Heç qaçan"
+ ],
+ "726": [
+  "Ähli faýllar",
+  "Bütün faylla"
+ ],
+ "727": [
+  "Ähli bukjalar",
+  "Bütün papkala"
+ ],
+ "728": [
+  "Bagyşlaň, uzakdaky ýerden buýruk ýerine ýetirip bilmersiňiz.",
+  "Käçiring, masafaviy jaydan buyruq bajarıp bolmaydır."
+ ],
+ "729": [
+  "Bu howpsuzlyk sebäpli öçürildi.",
+  "Bu xavfsizlik üçün öçürilgän."
+ ],
+ "730": [
+  "Bu goýmak ýeri diňe ýerli faýllary goldaýar.",
+  "Bu tüşüriş jayı tek mahalliy fayllanı qollaydır."
+ ],
+ "731": [
+  "Ýerli däl faýllary açmak üçin olary ýerli bukja göçüriň we täzeden taşlaň.",
+  "Mahalliy bolmağan fayllanı açış üçün ulanı mahalliy papkağa nusxalap, qayta tüşüring."
+ ],
+ "732": [
+  "Ýerli däl faýllary açmak üçin olary ýerli bukja göçüriň we täzeden taşlaň. Siziň taşlan ýerli faýllaryňyz eýýäm açyldy.",
+  "Mahalliy bolmağan fayllanı açış üçün ulanı mahalliy papkağa nusxalap, qayta tüşüring. Siz tüşürgän mahalliy faylla allaqaçan açıldı."
+ ],
+ "733": [
+  "Jikme-jiklikler: ",
+  "Tafsilatla: "
+ ],
+ "734": [
+  "Ýatyryldy",
+  "Bekar qılındı"
+ ],
+ "735": [
+  "Taýýarlanýar",
+  "Tayyarlanış"
+ ],
+ "736": [
+  "Amal tamamlandy",
+  "Amal tugadı"
+ ],
+ "737": [
+  "Faýl amallary",
+  "Fayl amalları"
+ ],
+ "738": [
+  "Jikme-jiklikleri görkez",
+  "Tafsilatlanı görsätiş"
+ ],
+ "739": [
+  "%'d faýl amaly işjeň",
+  "%'d fayl amalı faol"
+ ],
+ "740": [
+  "Ähli faýl amallary tamamlandy",
+  "Bütün fayl amalları tugadı"
+ ],
+ "741": [
+  "Okamak we ýazmak",
+  "Oqış va yazış"
+ ],
+ "742": [
+  "Faýllary döretmek we pozmak",
+  "Fayl yaratış va öçüriş"
+ ],
+ "743": [
+  "Okamak we ýazmak, girmek ýok",
+  "Oqış va yazış, kiriş yoq"
+ ],
+ "744": [
+  "Diňe okamak",
+  "Tek oqış"
+ ],
+ "745": [
+  "Faýllara girmek",
+  "Fayllarğa kiriş"
+ ],
+ "746": [
+  "Diňe faýllaryň sanawy",
+  "Tek faylla ruyxatı"
+ ],
+ "747": [
+  "Diňe ýazmak",
+  "Tek yazış"
+ ],
+ "748": [
+  "Diňe ýazmak, girmek ýok",
+  "Tek yazış, kiriş yoq"
+ ],
+ "749": [
+  "Diňe girmek",
+  "Tek kiriş"
+ ],
+ "750": [
+  "Aýratyn nyşan aýryldy",
+  "Maxsus belgi alındı"
+ ],
+ "751": [
+  "_Yzyna al",
+  "_Bekar qılış"
+ ],
+ "752": [
+  "Birden köp aýratyn nyşany birden bellemek bolmaýar!",
+  "Bir vaqtda birdän ortıq maxsus belgi qoyıp bolmaydır!"
+ ],
+ "753": [
+  "Aýratyn nyşan bellemek üçin diňe bir surat taşlaň.",
+  "Maxsus belgi qoyış üçün tek bitta surat tüşüring."
+ ],
+ "754": [
+  "Taşlan faýlyňyz ýerli däl.",
+  "Tüşürgän faylıngız mahalliy emas."
+ ],
+ "755": [
+  "Aýratyn nyşan hökmünde diňe ýerli suratlary ulanyp bilersiňiz.",
+  "Maxsus belgi sifatıda tek mahalliy suratlanı işlätip bilasız."
+ ],
+ "756": [
+  "Taşlan faýlyňyz surat däl.",
+  "Tüşürgän faylıngız surat emas."
+ ],
+ "757": [
+  "Ýyldyzy aýyr",
+  "Yulduznı alış"
+ ],
+ "758": [
+  "Topar üýtgetmek ýatyrylsynmy?",
+  "Guruh özgärtiş bekar qılınsınmı?"
+ ],
+ "759": [
+  "Eýe üýtgetmek ýatyrylsynmy?",
+  "Egä özgärtiş bekar qılınsınmı?"
+ ],
+ "760": [
+  "Birnäçe",
+  "Bir neçä"
+ ],
+ "761": [
+  "Boş bukja",
+  "Boş papka"
+ ],
+ "762": [
+  "Mazmunyny okap bolmaýar",
+  "Mazmunını oqıp bolmaydır"
+ ],
+ "763": [
+  "%'d element, jemi %s",
+  "%'d element, jami %s"
+ ],
+ "764": [
+  "(käbir mazmuny okap bolmaýar)",
+  "(baʼzi mazmunını oqıp bolmaydır)"
+ ],
+ "765": [
+  "%s faýl ulgamy",
+  "%s fayl dizimi"
+ ],
+ "766": [
+  "“%s” rugsatlaryny kesgitläp bolmady.",
+  "“%s” ruxsatlarını belgiläp bolmadı."
+ ],
+ "767": [
+  "Häsiýetler penjiresi döredilýär.",
+  "Xususiyatla aynası yaratılış."
+ ],
+ "768": [
+  "Aýratyn nyşan saýlaň",
+  "Maxsus belgi saylang"
+ ],
+ "769": [
+  "“%s” gözle",
+  "“%s” nı qıdırış"
+ ],
+ "770": [
+  "Gözleg haýal bolup biler we içki bukjalary ýa-da faýllaryň mazmunyny öz içine almaz",
+  "Qıdırış sekin bolışı mumkin va içki papkala yaki fayl mazmunını qamramaydır"
+ ],
+ "771": [
+  "Gözleg haýal bolup biler we faýllaryň mazmunyny öz içine almaz",
+  "Qıdırış sekin bolışı mumkin va fayl mazmunını qamramaydır"
+ ],
+ "772": [
+  "Uzakdaky ýer",
+  "Masafaviy jay"
+ ],
+ "773": [
+  "Daşky disk",
+  "Taşqı disk"
+ ],
+ "774": [
+  "Bukja gözleg ýerlerinde ýok",
+  "Papka qıdırış jaylarıda yoq"
+ ],
+ "775": [
+  "Içki bukjalar gözleg ýerlerinde ýok",
+  "Içki papkala qıdırış jaylarıda yoq"
+ ],
+ "776": [
+  "Käbir içki bukjalar gözleg netijelerine goşulmaz",
+  "Baʼzi içki papkala qıdırış natijasıgä qoşılmaydır"
+ ],
+ "777": [
+  "Gözleg haýal bolar we käbir bukjalar üçin faýllaryň mazmunyny öz içine almaz",
+  "Qıdırış sekin boladır va baʼzi papkala üçün fayl mazmunını qamramaydır"
+ ],
+ "778": [
+  "Süzgüçi aýyr",
+  "Süzgiçni alış"
+ ],
+ "779": [
+  "_Gözleg sazlamalary",
+  "_Qıdırış sazlamaları"
+ ],
+ "780": [
+  "Gözleg netijelerini süz",
+  "Qıdırış natijasını süzgiläş"
+ ],
+ "781": [
+  "Gözleg maglumaty",
+  "Qıdırış maʼlumatı"
+ ],
+ "782": [
+  "Häzirki bukjada gözle",
+  "Joriy papkada qıdırış"
+ ],
+ "783": [
+  "Her ýerde gözle",
+  "Har jayda qıdırış"
+ ],
+ "784": [
+  "Bukjanyň adyny üýtget",
+  "Papka atını özgärtiş"
+ ],
+ "785": [
+  "Faýlyň adyny üýtget",
+  "Fayl atını özgärtiş"
+ ],
+ "786": [
+  "Soralan gözlegi tamamlap bolmady",
+  "Soralğan qıdırışnı tugatıp bolmadı"
+ ],
+ "787": [
+  "Wagt aralyklaryny görkez",
+  "Vaqt oralıqlarını görsätiş"
+ ],
+ "788": [
+  "Senenamany ulan",
+  "Taqvimnı işlätiş"
+ ],
+ "789": [
+  "Islendik wagt",
+  "Har qanday vaqt"
+ ],
+ "790": [
+  "Başga görnüş…",
+  "Başqa tur…"
+ ],
+ "791": [
+  "Seneleri saýla…",
+  "Sanalanı saylaş…"
+ ],
+ "792": [
+  "Zibil sebedi",
+  "Axlat qutısı"
+ ],
+ "793": [
+  "%d gün öňden bäri",
+  "%d gün aldındän beri"
+ ],
+ "794": [
+  "%d gün öň",
+  "%d gün aldın"
+ ],
+ "795": [
+  "%d hepde öňden bäri",
+  "%d hafta aldındän beri"
+ ],
+ "796": [
+  "%d hepde öň",
+  "%d hafta aldın"
+ ],
+ "797": [
+  "%d aý öňden bäri",
+  "%d ay aldındän beri"
+ ],
+ "798": [
+  "%d aý öň",
+  "%d ay aldın"
+ ],
+ "799": [
+  "%d ýyl öňden bäri",
+  "%d yıl aldındän beri"
+ ],
+ "800": [
+  "%d ýyl öň",
+  "%d yıl aldın"
+ ],
+ "801": [
+  "Täze goýma",
+  "Yangı varaq"
+ ],
+ "802": [
+  "Häzirki görnüşi ýap",
+  "Joriy körinişni yapış"
+ ],
+ "803": [
+  "“%s” zibil sebedine geçirildi",
+  "“%s” axlat qutısıgä köçirildi"
+ ],
+ "804": [
+  "%d faýl zibil sebedine geçirildi",
+  "%d fayl axlat qutısıgä köçirildi"
+ ],
+ "805": [
+  "“%s” ýyldyzy aýryldy",
+  "“%s” dan yulduz alındı"
+ ],
+ "806": [
+  "%d faýldan ýyldyz aýryldy",
+  "%d fayldan yulduz alındı"
+ ],
+ "807": [
+  "_Gaýtala",
+  "_Qaytalaş"
+ ],
+ "808": [
+  "%s aç",
+  "%s nı açış"
+ ],
+ "809": [
+  "GNOME taslamasy",
+  "GNOME layihası"
+ ],
+ "810": [
+  "Häzirki wagtda gurnalan goşmaça ýok.",
+  "Hozırda ornatılgan qoşımça yoq."
+ ],
+ "811": [
+  "Häzir gurnalan goşmaçalar:",
+  "Hozır ornatılgan qoşımçala:"
+ ],
+ "812": [
+  "Diňe ýalňyşlyk synagy üçin şu buýrugy ulanyp bolýar:",
+  "Tek xata sınavı üçün şu buyruqnı işlätip bolädir:"
+ ],
+ "813": [
+  "AIOS terjime topary",
+  "AIOS tarjima jamaası"
+ ],
+ "814": [
+  "Ene bukja",
+  "Ana papka"
+ ],
+ "815": [
+  "Yza",
+  "Arqağa"
+ ],
+ "816": [
+  "Öňe",
+  "Algä"
+ ],
+ "817": [
+  "Her ýerde gözle",
+  "Har jayda qıdırış"
+ ],
+ "818": [
+  "Ähli gözleg ýerlerinde faýllary we bukjalary tap",
+  "Bütün qıdırış jaylarıda fayl va papkalanı tapış"
+ ],
+ "819": [
+  "Gözleg sazlamalary",
+  "Qıdırış sazlamaları"
+ ],
+ "820": [
+  "Bu bukjanyň mazmunyny görkezip bolmaýar.",
+  "Bu papka mazmunını görsätip bolmaydır."
+ ],
+ "821": [
+  "Bu ýer bukja däl ýaly.",
+  "Bu jay papka emas kibi."
+ ],
+ "822": [
+  "“%s” tapylmady. Ýazylyşyny barlaň we gaýtadan synanyşyň.",
+  "“%s” tapılmadı. Yazılışını tekşirip, qayta urınıp göring."
+ ],
+ "823": [
+  "Soralan faýl tapylmady. Ýazylyşyny barlaň we gaýtadan synanyşyň.",
+  "Soralğan fayl tapılmadı. Yazılışını tekşirip, qayta urınıp göring."
+ ],
+ "824": [
+  "“%s” ýerleri goldanmaýar.",
+  "“%s” jayları qollanmaydır."
+ ],
+ "825": [
+  "Bu görnüşli ýeri işläp bolmaýar.",
+  "Bu turdagı jaynı işläp bolmaydır."
+ ],
+ "826": [
+  "Soralan ýere girip bolmaýar.",
+  "Soralğan jaygä girip bolmaydır."
+ ],
+ "827": [
+  "Soralan ýere girmäge rugsat ýok.",
+  "Soralğan jaygä giriş ruxsatı yoq."
+ ],
+ "828": [
+  "Soralan ýer tapylmady. Ýazylyşyny ýa-da tor sazlamalaryny barlaň.",
+  "Soralğan jay tapılmadı. Yazılışını yaki tarmaq sazlamalarını tekşiring."
+ ],
+ "829": [
+  "Serwer birikmäni ret etdi. Adatça bu tor diwarynyň girişi böwetleýändigini ýa-da uzakdaky hyzmatyň işlemeýändigini aňladýar.",
+  "Server ulanışnı rad etti. Odatda bu tarmaq devarı kirişni bekitänini yaki masafaviy xizmat işlämäyänini bildiradır."
+ ],
+ "830": [
+  "Işlenmedik ýalňyşlyk habary: %s",
+  "Işlänmägän xata xabarı: %s"
+ ],
+ "831": [
+  "Şunuň bilen aç:",
+  "Şu bilän açış:"
+ ],
+ "832": [
+  "Umumy",
+  "Umumiy"
+ ],
+ "833": [
+  "Täze penjire",
+  "Yangı ayna"
+ ],
+ "834": [
+  "Penjiräni ýa-da goýmany ýap",
+  "Aynanı yaki varaqnı yapış"
+ ],
+ "835": [
+  "Çyk",
+  "Çıqış"
+ ],
+ "836": [
+  "Her ýerde gözle",
+  "Har jayda qıdırış"
+ ],
+ "837": [
+  "Häzirki bukjada gözle",
+  "Joriy papkada qıdırış"
+ ],
+ "838": [
+  "Häzirki ýeri bellige goş",
+  "Joriy jaynı xatçöpgä qoşış"
+ ],
+ "839": [
+  "Kömegi görkez",
+  "Yardamnı görsätiş"
+ ],
+ "840": [
+  "Sazlamalary görkez",
+  "Sazlamalanı görsätiş"
+ ],
+ "841": [
+  "Gysga ýollar",
+  "Tez tugmala"
+ ],
+ "842": [
+  "Yzyna al",
+  "Bekar qılış"
+ ],
+ "843": [
+  "Gaýtala",
+  "Qaytalaş"
+ ],
+ "844": [
+  "Açmak",
+  "Açış"
+ ],
+ "845": [
+  "Aç",
+  "Açış"
+ ],
+ "846": [
+  "Täze goýmada aç",
+  "Yangı varaqda açış"
+ ],
+ "847": [
+  "Täze penjirede aç",
+  "Yangı aynada açış"
+ ],
+ "848": [
+  "Elementiň ýerini aç (diňe gözleg we soňkular)",
+  "Element jayını açış (tek qıdırış va songgıla)"
+ ],
+ "849": [
+  "Deslapky programma bilen aç",
+  "Dastlabki ilava bilän açış"
+ ],
+ "850": [
+  "Goýmalar",
+  "Varaqla"
+ ],
+ "851": [
+  "Täze goýma",
+  "Yangı varaq"
+ ],
+ "852": [
+  "Öňki goýma geç",
+  "Aldıngı varaqqa ötiş"
+ ],
+ "853": [
+  "Indiki goýma geç",
+  "Keyingi varaqqa ötiş"
+ ],
+ "854": [
+  "Goýmany aç",
+  "Varaqnı açış"
+ ],
+ "855": [
+  "Goýmany çepe süýşür",
+  "Varaqnı çapqa sürış"
+ ],
+ "856": [
+  "Goýmany saga süýşür",
+  "Varaqnı ongqa sürış"
+ ],
+ "857": [
+  "Ýapylan goýmany dikelt",
+  "Yapılğan varaqnı tiklaş"
+ ],
+ "858": [
+  "Nawigasiýa",
+  "Navigatsiya"
+ ],
+ "859": [
+  "Yza git",
+  "Arqağa ötiş"
+ ],
+ "860": [
+  "Öňe git",
+  "Algä ötiş"
+ ],
+ "861": [
+  "Ýokary git",
+  "Yuqarığa ötiş"
+ ],
+ "862": [
+  "Aşak git",
+  "Pastqa ötiş"
+ ],
+ "863": [
+  "Öý bukjasyna git",
+  "Uy papkasıgä ötiş"
+ ],
+ "864": [
+  "Ýeri giriz",
+  "Manzilni giritiş"
+ ],
+ "865": [
+  "Kök ýeri bilen ýer zolagy",
+  "Ildiz jayı bilän manzil paneli"
+ ],
+ "866": [
+  "Öý ýeri bilen ýer zolagy",
+  "Uy jayı bilän manzil paneli"
+ ],
+ "867": [
+  "Görnüş",
+  "Köriniş"
+ ],
+ "868": [
+  "Ulalt",
+  "Kattalaştırış"
+ ],
+ "869": [
+  "Kiçelt",
+  "Kiçiraytış"
+ ],
+ "870": [
+  "Ulaltmany başlangyç ýagdaýa getir",
+  "Kattalaştırışnı dastlabki holatgä qaytarış"
+ ],
+ "871": [
+  "Görnüşi täzele",
+  "Körinişni yangılaş"
+ ],
+ "872": [
+  "Gizlin faýllary görkez/gizle",
+  "Yaşırın fayllanı görsätiş/yaşırış"
+ ],
+ "873": [
+  "Gapdal paneli görkez/gizle",
+  "Yan panelni görsätiş/yaşırış"
+ ],
+ "874": [
+  "Häzirki bukjanyň menýusyny aç",
+  "Joriy papka menyusını açış"
+ ],
+ "875": [
+  "Sanaw görnüşi",
+  "Ruyxat körinişi"
+ ],
+ "876": [
+  "Tor görnüşi",
+  "Jadval körinişi"
+ ],
+ "877": [
+  "Bukjany aç",
+  "Papkanı yayış"
+ ],
+ "878": [
+  "Bukjany ýygna",
+  "Papkanı yığış"
+ ],
+ "879": [
+  "Redaktirlemek",
+  "Tahrirläş"
+ ],
+ "880": [
+  "Bukja döret",
+  "Papka yaratış"
+ ],
+ "881": [
+  "Adyny üýtget",
+  "Atını özgärtiş"
+ ],
+ "882": [
+  "Zibil sebedine geçir",
+  "Axlat qutısıgä köçiriş"
+ ],
+ "883": [
+  "Hemişelik poz",
+  "Butunläy öçüriş"
+ ],
+ "884": [
+  "Göçürilen elemente salgylanma döret",
+  "Nusxalanğan elementgä havola yaratış"
+ ],
+ "885": [
+  "Saýlanan elemente salgylanma döret",
+  "Saylanğan elementgä havola yaratış"
+ ],
+ "886": [
+  "Kes",
+  "Kesiş"
+ ],
+ "887": [
+  "Göçür",
+  "Nusxalaş"
+ ],
+ "888": [
+  "Goý",
+  "Qoyış"
+ ],
+ "889": [
+  "Hemmesini saýla",
+  "Hämmäsini saylaş"
+ ],
+ "890": [
+  "Saýlawy öwür",
+  "Saylawnı tärsgä aylantırış"
+ ],
+ "891": [
+  "Gabat gelýän elementleri saýla",
+  "Mos gälädigän elementlanı saylaş"
+ ],
+ "892": [
+  "Element häsiýetlerini görkez",
+  "Element xususiyatlarını görsätiş"
+ ],
+ "893": [
+  "Saýlanan faýllary açmak üçin programma saýlaň.",
+  "Saylanğan fayllanı açış üçün ilava saylang."
+ ],
+ "894": [
+  "Bu faýl görnüşi üçin hemişe ulan",
+  "Bu fayl turi üçün har dayım işlätiş"
+ ],
+ "895": [
+  "Awtomatik sanlar",
+  "Avtomatik raqamla"
+ ],
+ "896": [
+  "1, 2, 3, 4",
+  "1, 2, 3, 4"
+ ],
+ "897": [
+  "01, 02, 03, 04",
+  "01, 02, 03, 04"
+ ],
+ "898": [
+  "001, 002, 003, 004",
+  "001, 002, 003, 004"
+ ],
+ "899": [
+  "Metamaglumatlar",
+  "Metamaʼlumatla"
+ ],
+ "900": [
+  "Döredilen senesi",
+  "Yaratılğan sana"
+ ],
+ "901": [
+  "Möwsümiň belgisi",
+  "Mavsum raqamı"
+ ],
+ "902": [
+  "Bölümiň belgisi",
+  "Qısm raqamı"
+ ],
+ "903": [
+  "Aýdymyň belgisi",
+  "Trek raqamı"
+ ],
+ "904": [
+  "Ýerine ýetirijiniň ady",
+  "Ijraçı atı"
+ ],
+ "905": [
+  "Albomyň ady",
+  "Albom atı"
+ ],
+ "906": [
+  "Asyl faýl ady",
+  "Asl fayl atı"
+ ],
+ "907": [
+  "_Adyny üýtget",
+  "_Atını özgärtiş"
+ ],
+ "908": [
+  "Şablon _ulanyp adyny üýtget",
+  "Şablon _bilän atını özgärtiş"
+ ],
+ "909": [
+  "_Teksti tap we çalyş",
+  "_Matnnı tapış va almaştırış"
+ ],
+ "910": [
+  "Format",
+  "Format"
+ ],
+ "911": [
+  "Goş",
+  "Qoşış"
+ ],
+ "912": [
+  "Awtomatik sanlaryň tertibi",
+  "Avtomatik raqamlaş tartibi"
+ ],
+ "913": [
+  "Çalyş",
+  "Almaştırış"
+ ],
+ "914": [
+  "Bar bolan tekst",
+  "Bar matn"
+ ],
+ "915": [
+  "Görünýän sütünler",
+  "Körinädigän ustunla"
+ ],
+ "916": [
+  "Bu bukja aýratyn sazlamalary ulanýar",
+  "Bu papka maxsus sazlamalanı işlätädir"
+ ],
+ "917": [
+  "_Yzyna gaýtar",
+  "_Qaytarış"
+ ],
+ "918": [
+  "_Diňe häzirki bukja ulan",
+  "_Tek joriy papkağa qollaş"
+ ],
+ "919": [
+  "_Ýokary süýşür",
+  "_Yuqarığa sürış"
+ ],
+ "920": [
+  "_Aşak süýşür",
+  "_Pastqa sürış"
+ ],
+ "921": [
+  "Faýllary we bukjalary gys",
+  "Fayl va papkalanı siqış"
+ ],
+ "922": [
+  "_Gys",
+  "_Siqış"
+ ],
+ "923": [
+  "Arhiwiň _ady",
+  "Arxiv _atı"
+ ],
+ "924": [
+  "_Gysyş usuly",
+  "_Siqış usulı"
+ ],
+ "925": [
+  "Şifrleme",
+  "Şifrläş"
+ ],
+ "926": [
+  "Gysyş usuly açar söz goragyny goldasa, arhiwiň mazmunyny açar söz bilen şifrle.",
+  "Siqış usulı parol himoyasını qollasa, arxiv mazmunını parol bilän şifrläş."
+ ],
+ "927": [
+  "_Açar söz",
+  "_Parol"
+ ],
+ "928": [
+  "Açar sözi _tassykla",
+  "Parolnı _tasdiqlaş"
+ ],
+ "929": [
+  "Täze bukja",
+  "Yangı papka"
+ ],
+ "930": [
+  "_Bukjanyň ady",
+  "_Papka atı"
+ ],
+ "931": [
+  "_Döret",
+  "_Yaratış"
+ ],
+ "932": [
+  "Gapdal paneli görkez",
+  "Yan panelni görsätiş"
+ ],
+ "933": [
+  "Faýl adyny üýtget",
+  "Fayl atını tahrirläş"
+ ],
+ "934": [
+  "Faýl adyny yzyna gaýtar",
+  "Fayl atını qaytarış"
+ ],
+ "935": [
+  "Faýl ady",
+  "Fayl atı"
+ ],
+ "936": [
+  "Opsiýalary görkez",
+  "Variantlanı görsätiş"
+ ],
+ "937": [
+  "Görünýän faýllar süzgüji",
+  "Körinädigän faylla süzgiçi"
+ ],
+ "938": [
+  "Barmaly ýer üçin _täze at saýlaň",
+  "Manzil üçün _yangı at saylang"
+ ],
+ "939": [
+  "_Yzyna gaýtar",
+  "_Qaytarış"
+ ],
+ "940": [
+  "Bu hereketi ähli faýllara we bukjalara _ulan",
+  "Bu amalnı bütün fayl va papkalarğa _qollaş"
+ ],
+ "941": [
+  "Içindäki faýllaryň rugsatlaryny üýtget",
+  "Içidägi fayllanı ruxsatlarını özgärtiş"
+ ],
+ "942": [
+  "_Üýtget",
+  "_Özgärtiş"
+ ],
+ "943": [
+  "_Faýllar",
+  "_Faylla"
+ ],
+ "944": [
+  "_Bukjalar",
+  "_Papkala"
+ ],
+ "945": [
+  "Faý_llar",
+  "Fay_lla"
+ ],
+ "946": [
+  "Buk_jalar",
+  "Pap_kala"
+ ],
+ "947": [
+  "Beýlekiler",
+  "Başqala"
+ ],
+ "948": [
+  "Faýl_lar",
+  "Fayll_a"
+ ],
+ "949": [
+  "Bukja_lar",
+  "Papka_la"
+ ],
+ "950": [
+  "Täze _bukja…",
+  "Yangı _papka…"
+ ],
+ "951": [
+  "Täze _resminama",
+  "Yangı _hujjat"
+ ],
+ "952": [
+  "Şunuň bilen _aç…",
+  "Şu bilän _açış…"
+ ],
+ "953": [
+  "_Konsolda aç",
+  "_Konsolda açış"
+ ],
+ "954": [
+  "_Goý",
+  "_Qoyış"
+ ],
+ "955": [
+  "_Salgylanma hökmünde goý",
+  "_Havola sifatıda qoyış"
+ ],
+ "956": [
+  "_Hemmesini saýla",
+  "_Hämmäsini saylaş"
+ ],
+ "957": [
+  "_Görünýän sütünler",
+  "_Körinädigän ustunla"
+ ],
+ "958": [
+  "Zibil sebedini _boşat…",
+  "Axlat qutısını _boşatış…"
+ ],
+ "959": [
+  "_Häsiýetler",
+  "_Xususiyatla"
+ ],
+ "960": [
+  "_Arhiwden çykar",
+  "_Arxivdän çıqarış"
+ ],
+ "961": [
+  "Şu ýere _çykar…",
+  "Manzilgä _çıqarış…"
+ ],
+ "962": [
+  "Programma hökmünde _işlet",
+  "Dastur sifatıda _işlätiş"
+ ],
+ "963": [
+  "Täze _goýmada aç",
+  "Yangı _varaqda açış"
+ ],
+ "964": [
+  "Täze _penjirede aç",
+  "Yangı _aynada açış"
+ ],
+ "965": [
+  "Elementiň _ýerini aç",
+  "Element _jayını açış"
+ ],
+ "966": [
+  "_Skriptler",
+  "_Skriptla"
+ ],
+ "967": [
+  "Skriptler bukjasyny _aç",
+  "Skriptla papkasını _açış"
+ ],
+ "968": [
+  "_Birikdir",
+  "_Ulaş"
+ ],
+ "969": [
+  "_Aýyr",
+  "_Uzış"
+ ],
+ "970": [
+  "_Çykar",
+  "_Çıqarış"
+ ],
+ "971": [
+  "_Togtat",
+  "_Toxtatış"
+ ],
+ "972": [
+  "Göterijini _tap",
+  "Saqlağıçnı _tapış"
+ ],
+ "973": [
+  "_Kes",
+  "_Kesiş"
+ ],
+ "974": [
+  "_Göçür",
+  "_Nusxalaş"
+ ],
+ "975": [
+  "Şu ýere geçir…",
+  "Manzilgä köçiriş…"
+ ],
+ "976": [
+  "Şu ýere göçür…",
+  "Manzilgä nusxalaş…"
+ ],
+ "977": [
+  "Adyny _üýtget…",
+  "Atını _özgärtiş…"
+ ],
+ "978": [
+  "Bukjanyň içine _goý",
+  "Papka içigä _qoyış"
+ ],
+ "979": [
+  "_Salgylanma döret",
+  "_Havola yaratış"
+ ],
+ "980": [
+  "_Gys…",
+  "_Siqış…"
+ ],
+ "981": [
+  "Fon edip belle…",
+  "Fon qılıp qoyış…"
+ ],
+ "982": [
+  "E-poçta…",
+  "Elektron poçta…"
+ ],
+ "983": [
+  "Zibil sebedinden _poz…",
+  "Axlatdan _öçüriş…"
+ ],
+ "984": [
+  "Hemişelik _poz…",
+  "Butunläy _öçüriş…"
+ ],
+ "985": [
+  "Zibil sebedinden _dikelt",
+  "Axlatdan _tiklaş"
+ ],
+ "986": [
+  "Soňkulardan _aýyr",
+  "Songgılardan _alış"
+ ],
+ "987": [
+  "Salgyny _göçür",
+  "Manzilni _nusxalaş"
+ ],
+ "988": [
+  "_Aýyr",
+  "_Alış"
+ ],
+ "989": [
+  "Gabat gelýän elementleri saýla",
+  "Mos gälädigän elementlanı saylaş"
+ ],
+ "990": [
+  "Nusga",
+  "Andaza"
+ ],
+ "991": [
+  "Doly tekst gabat gelşi",
+  "Toliq matn mosligi"
+ ],
+ "992": [
+  "Serwer salgylary",
+  "Server manzilläri"
+ ],
+ "993": [
+  "Serwer salgylary protokol prefiksinden we salgydan ybarat. Mysallar:",
+  "Server manzilläri protokol prefiksi va manzildän iborat. Misalla:"
+ ],
+ "994": [
+  "Elýeterli protokollar",
+  "Mavjud protokolla"
+ ],
+ "995": [
+  "Prefiks",
+  "Prefiks"
+ ],
+ "996": [
+  "Serwer salgysy",
+  "Server manzili"
+ ],
+ "997": [
+  "Serwer salgysy barada maglumat",
+  "Server manzili haqıda maʼlumat"
+ ],
+ "998": [
+  "Aýyr",
+  "Uzış"
+ ],
+ "999": [
+  "Açar söz gerek",
+  "Parol gäräk"
+ ],
+ "1000": [
+  "Açar sözi giriziň…",
+  "Parolnı giriting…"
+ ],
+ "1001": [
+  "_Häsiýetler",
+  "_Xususiyatla"
+ ],
+ "1002": [
+  "_Täzeden ýükle",
+  "_Qayta yükläş"
+ ],
+ "1003": [
+  "_Togtat",
+  "_Toxtatış"
+ ],
+ "1004": [
+  "_Belliklere goş",
+  "_Xatçöplarğa qoşış"
+ ],
+ "1005": [
+  "_Belliklerden aýyr",
+  "_Xatçöplardan alış"
+ ],
+ "1006": [
+  "Bukja _ýyldyz goý",
+  "Papkağa _yulduz qoyış"
+ ],
+ "1007": [
+  "Bukjadan ýyldyzy _aýyr",
+  "Papkadan yulduznı _alış"
+ ],
+ "1008": [
+  "_Ýeri üýtget",
+  "_Manzilni tahrirläş"
+ ],
+ "1009": [
+  "Ýeri _göçür",
+  "Manzilni _nusxalaş"
+ ],
+ "1010": [
+  "Faýl dolandyryjyda _aç",
+  "Fayl başqarğıçda _açış"
+ ],
+ "1011": [
+  "Umumy",
+  "Umumiy"
+ ],
+ "1012": [
+  "_Bukjalary faýllardan öň tertiple",
+  "_Papkalanı fayllardan aldın tartiblaş"
+ ],
+ "1013": [
+  "Sanaw görnüşinde _açylýan bukjalar",
+  "Ruyxat körinişidä _yayıladığan papkala"
+ ],
+ "1014": [
+  "Elementleri _açmak hereketi",
+  "Elementlanı _açış amalı"
+ ],
+ "1015": [
+  "Kontekst menýusynyň goşmaça hereketleri",
+  "Kontekst menyusını qoşımça amalları"
+ ],
+ "1016": [
+  "Menýularda has köp hereket görkez. Hereketler görkezilmese-de, klawiatura gysga ýollaryny ulanyp bolýar.",
+  "Menyularda köpräk amal görsätiş. Amalla görsätilmäsä häm tez tugmalanı işlätip bolädir."
+ ],
+ "1017": [
+  "Hemişelik _poz",
+  "Butunläy _öçüriş"
+ ],
+ "1018": [
+  "Öndürijilik",
+  "Unumdarlıq"
+ ],
+ "1019": [
+  "Bu aýratynlyklar, esasan hem bu enjamdan daşardaky, meselem uzakdaky serwerdäki faýllary gözden geçirende haýallyga we artykmaç tor ulanylyşyna sebäp bolup biler.",
+  "Bu imkaniyatla, äyniqsa bu qurılmadan taşqarıdagı, masalan masafaviy serverdägi fayllanı körip çıqqanda sekinläşgä va ortıqça tarmaq işlätilişigä sabab bolışı mumkin."
+ ],
+ "1020": [
+  "_Içki bukjalarda gözle",
+  "_Içki papkalarda qıdırış"
+ ],
+ "1021": [
+  "_Kiçi suratlary görkez",
+  "_Kiçik suratlanı görsätiş"
+ ],
+ "1022": [
+  "Bukjalardaky faýllaryň _sanyny hasapla",
+  "Papkalardagı fayllanı _sanını hisablaş"
+ ],
+ "1023": [
+  "Sene we wagt formaty",
+  "Sana va vaqt formatı"
+ ],
+ "1024": [
+  "Sanaw we tor görnüşlerinde seneleriň we wagtlaryň nähili görkeziljekdigini saýlaň.",
+  "Ruyxat va jadval körinişläridä sana va vaqtla qanday görsätilişini saylang."
+ ],
+ "1025": [
+  "_Ýönekeý",
+  "_Oddiy"
+ ],
+ "1026": [
+  "_Jikme-jik",
+  "_Batafsil"
+ ],
+ "1027": [
+  "Faýl we bukja atlarynyň aşagynda görkeziljek maglumaty goşuň. Ýakynlaşdyrylanda has köp maglumat görner.",
+  "Fayl va papka atları tagıda görsätiladigän maʼlumatnı qoşıng. Yaqınlaştırğanda köpräk maʼlumat körinädir."
+ ],
+ "1028": [
+  "Tor görnüşiniň ýazgylary",
+  "Jadval körinişi yazuvları"
+ ],
+ "1029": [
+  "_Birinji",
+  "_Birinçi"
+ ],
+ "1030": [
+  "_Ikinji",
+  "_Ikkinçi"
+ ],
+ "1031": [
+  "_Üçünji",
+  "_Üçinçi"
+ ],
+ "1032": [
+  "Faýl amallaryny görkez",
+  "Fayl amallarını görsätiş"
+ ],
+ "1033": [
+  "Häsiýetler",
+  "Xususiyatla"
+ ],
+ "1034": [
+  "Aýratyn nyşan belle",
+  "Maxsus belgi qoyış"
+ ],
+ "1035": [
+  "Aýratyn nyşany aýyr",
+  "Maxsus belginı alış"
+ ],
+ "1036": [
+  "Näbelli faýl ulgamy",
+  "Nomaʼlum fayl dizimi"
+ ],
+ "1037": [
+  "jemi",
+  "jami"
+ ],
+ "1038": [
+  "ulanylan",
+  "işlätilgän"
+ ],
+ "1039": [
+  "boş",
+  "boş"
+ ],
+ "1040": [
+  "Disklerde _aç",
+  "Diskla ilavasıda _açış"
+ ],
+ "1041": [
+  "_Salgylanmanyň maksady",
+  "_Havola maqsadı"
+ ],
+ "1042": [
+  "Salgylanmanyň maksadyny aç",
+  "Havola maqsadını açış"
+ ],
+ "1043": [
+  "Ene _bukja",
+  "Ana _papka"
+ ],
+ "1044": [
+  "Ene bukjany aç",
+  "Ana papkanı açış"
+ ],
+ "1045": [
+  "_Rugsatlar",
+  "_Ruxsatla"
+ ],
+ "1046": [
+  "Programma hökmünde _ýerine ýetirilýän",
+  "Dastur sifatıda _bajarılädigän"
+ ],
+ "1047": [
+  "Aýratyn rugsatlary belle",
+  "Maxsus ruxsatlanı belgiläş"
+ ],
+ "1048": [
+  "Näbelli rugsatlar",
+  "Nomaʼlum ruxsatla"
+ ],
+ "1049": [
+  "Saýlanan faýllaryň rugsatlaryny kesgitläp bolmady",
+  "Saylanğan faylla ruxsatlarını belgiläp bolmadı"
+ ],
+ "1050": [
+  "Bu rugsatlary diňe eýesi üýtgedip biler",
+  "Bu ruxsatlanı tek egäsi özgärtä aladır"
+ ],
+ "1051": [
+  "_Eýesi",
+  "_Egäsi"
+ ],
+ "1052": [
+  "Giriş",
+  "Kiriş"
+ ],
+ "1053": [
+  "Bukja girmek",
+  "Papkağa kiriş"
+ ],
+ "1054": [
+  "Faýla girmek",
+  "Faylgä kiriş"
+ ],
+ "1055": [
+  "_Topar",
+  "_Guruh"
+ ],
+ "1056": [
+  "Beýleki ulanyjylar",
+  "Başqa faydalanuvçıla"
+ ],
+ "1057": [
+  "Howpsuzlyk konteksti",
+  "Xavfsizlik konteksti"
+ ],
+ "1058": [
+  "Içindäki _faýllaryň rugsatlaryny üýtget…",
+  "Içidägi _fayllanı ruxsatlarını özgärtiş…"
+ ],
+ "1059": [
+  "Täze faýl ady",
+  "Yangı fayl atı"
+ ],
+ "1060": [
+  "Haçan",
+  "Qaçan"
+ ],
+ "1061": [
+  "_Seneleri saýla…",
+  "_Sanalanı saylaş…"
+ ],
+ "1062": [
+  "Sene süzgüjini arassala",
+  "Sana süzgiçini tazalaş"
+ ],
+ "1063": [
+  "Şundan bäri…",
+  "Şundan beri…"
+ ],
+ "1064": [
+  "Soňky _üýtgedilen",
+  "Songgı _özgärtilgän"
+ ],
+ "1065": [
+  "Soňky _ulanylan",
+  "Songgı _işlätilgän"
+ ],
+ "1066": [
+  "_Döredilen",
+  "_Yaratılğan"
+ ],
+ "1067": [
+  "Näme",
+  "Nimä"
+ ],
+ "1068": [
+  "_Islendik",
+  "_Har qanday"
+ ],
+ "1069": [
+  "Doly _tekst",
+  "Toliq _matn"
+ ],
+ "1070": [
+  "Faýllaryň içinde gözle",
+  "Fayl içidä qıdırış"
+ ],
+ "1071": [
+  "Faýl _ady",
+  "Fayl _atı"
+ ],
+ "1072": [
+  "Faýllaryň içinde gözleme",
+  "Fayl içidä qıdırmang"
+ ],
+ "1073": [
+  "Faýl görnüşi süzgüjini goş",
+  "Fayl turi süzgiçini qoşış"
+ ],
+ "1074": [
+  "_Goş",
+  "_Qoşış"
+ ],
+ "1075": [
+  "Faýl görnüşlerini gözle",
+  "Fayl turlarını qıdırış"
+ ],
+ "1076": [
+  "Faýl görnüşlerini gözle",
+  "Fayl turlarını qıdırış"
+ ],
+ "1077": [
+  "Görnüşi, ady ýa-da düşündirişi boýunça gözle",
+  "Tur, at yaki tavsif boyıça qıdırış"
+ ],
+ "1078": [
+  "Başga gözleg synanyşyň",
+  "Başqaça qıdırıp göring"
+ ],
+ "1079": [
+  "Häzirki bukjada gözle",
+  "Joriy papkada qıdırış"
+ ],
+ "1080": [
+  "_A-Z",
+  "_A-Z"
+ ],
+ "1081": [
+  "_Z-A",
+  "_Z-A"
+ ],
+ "1082": [
+  "Soňky _üýtgedilen",
+  "Songgı _özgärtilgän"
+ ],
+ "1083": [
+  "_Ilkinji üýtgedilen",
+  "_Birinçi özgärtilgän"
+ ],
+ "1084": [
+  "_Ölçegi",
+  "_Ölçämi"
+ ],
+ "1085": [
+  "_Görnüşi",
+  "_Turi"
+ ],
+ "1086": [
+  "Soňky _zibile atylan",
+  "Songgı _axlatgä tüşgän"
+ ],
+ "1087": [
+  "Nyşan ölçegi",
+  "Belgi ölçämi"
+ ],
+ "1088": [
+  "Tertiple",
+  "Tartiblaş"
+ ],
+ "1089": [
+  "_Gizlin faýllary görkez",
+  "_Yaşırın fayllanı görsätiş"
+ ],
+ "1090": [
+  "_Görünýän sütünler…",
+  "_Körinädigän ustunla…"
+ ],
+ "1091": [
+  "Görnüş opsiýalary",
+  "Köriniş variantları"
+ ],
+ "1092": [
+  "Kiçelt",
+  "Kiçiraytış"
+ ],
+ "1093": [
+  "Ulalt",
+  "Kattalaştırış"
+ ],
+ "1094": [
+  "Täze _penjire",
+  "Yangı _ayna"
+ ],
+ "1095": [
+  "Täze _goýma",
+  "Yangı _varaq"
+ ],
+ "1096": [
+  "_Sazlamalar",
+  "_Sazlamala"
+ ],
+ "1097": [
+  "_Klawiatura gysga ýollary",
+  "_Tez tugmala"
+ ],
+ "1098": [
+  "_Kömek",
+  "_Yardam"
+ ],
+ "1099": [
+  "Faýllar _hakynda",
+  "Faylla _haqıda"
+ ],
+ "1100": [
+  "Täze _goýma",
+  "Yangı _varaq"
+ ],
+ "1101": [
+  "Ýapylan goýmany _dikelt",
+  "Yapılğan varaqnı _tiklaş"
+ ],
+ "1102": [
+  "Goýmany täze _penjirä geçir",
+  "Varaqnı yangı _aynağa köçiriş"
+ ],
+ "1103": [
+  "Goýmany _çepe süýşür",
+  "Varaqnı _çapqa sürış"
+ ],
+ "1104": [
+  "Goýmany _saga süýşür",
+  "Varaqnı _ongqa sürış"
+ ],
+ "1105": [
+  "Goýmany _ýap",
+  "Varaqnı _yapış"
+ ],
+ "1106": [
+  "_Beýleki goýmalary ýap",
+  "_Başqa varaqlanı yapış"
+ ],
+ "1107": [
+  "Esasy menýu",
+  "Asosiy menyu"
+ ],
+ "1108": [
+  "Çykar",
+  "Çıqarış"
+ ],
+ "1109": [
+  "Aýyr",
+  "Uzış"
+ ],
+ "1110": [
+  "Şahsy bukjany aç",
+  "Şaxsiy papkanı açış"
+ ],
+ "1111": [
+  "Soňkular",
+  "Songgıla"
+ ],
+ "1112": [
+  "Soňky faýllar",
+  "Songgı faylla"
+ ],
+ "1113": [
+  "Ýyldyzly faýllar",
+  "Yulduzlı faylla"
+ ],
+ "1114": [
+  "Iş stoly",
+  "Iş stoli"
+ ],
+ "1115": [
+  "Iş stolunyň mazmunyny bukjada aç",
+  "Iş stoli mazmunını papkada açış"
+ ],
+ "1116": [
+  "Tor ýerlerini aç",
+  "Tarmaq jaylarını açış"
+ ],
+ "1117": [
+  "Zibil sebedini aç",
+  "Axlat qutısını açış"
+ ],
+ "1118": [
+  "“%s” birikdir we aç",
+  "“%s” nı ulap açış"
+ ],
+ "1119": [
+  "Täze bellik",
+  "Yangı xatçöp"
+ ],
+ "1120": [
+  "Täze bellik goş",
+  "Yangı xatçöp qoşış"
+ ],
+ "1121": [
+  "“%s” gulpuny açmakda ýalňyşlyk",
+  "“%s” qulfını açışda xata"
+ ],
+ "1122": [
+  "Bu at eýýäm alnan",
+  "Bu at band"
+ ],
+ "1123": [
+  "“%s” togtadyp bolmady",
+  "“%s” nı toxtatıp bolmadı"
+ ],
+ "1124": [
+  "“%s” media üýtgeşmeleri üçin barlap bolmady",
+  "“%s” nı media özgärişläri üçün tekşirip bolmadı"
+ ],
+ "1125": [
+  "_Belliklerden aýyr",
+  "_Xatçöplardan alış"
+ ],
+ "1126": [
+  "_Ýak",
+  "_Yaqış"
+ ],
+ "1127": [
+  "Diski _birikdir",
+  "Disknı _ulaş"
+ ],
+ "1128": [
+  "Köp diskli enjamy _başlat",
+  "Köp diskli qurılmanı _başlaş"
+ ],
+ "1129": [
+  "Enjamyň gulpuny _aç",
+  "Qurılma qulfını _açış"
+ ],
+ "1130": [
+  "Diski _aýyr",
+  "Disknı _uzış"
+ ],
+ "1131": [
+  "Köp diskli enjamy _togtat",
+  "Köp diskli qurılmanı _toxtatış"
+ ],
+ "1132": [
+  "Enjamy _gulpla",
+  "Qurılmanı _qulflaş"
+ ],
+ "1133": [
+  "Formatla…",
+  "Formatläş…"
+ ],
+ "1134": [
+  "Enjam",
+  "Qurılma"
+ ],
+ "1135": [
+  "Gapdal panel",
+  "Yan panel"
+ ],
+ "1136": [
+  "Umumy gysga ýollaryň, birikdiriş nokatlarynyň we bellikleriň sanawy.",
+  "Umumiy tez yolla, ulaş nuqtaları va xatçöpla ruyxatı."
+ ]
+}

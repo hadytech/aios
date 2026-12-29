@@ -1,0 +1,338 @@
+# Uzbek (Latin) translation for xdg-desktop-portal-gnome.
+# Copyright (C) 2025 xdg-desktop-portal-gnome's COPYRIGHT HOLDER
+# This file is distributed under the same license as the xdg-desktop-portal-gnome package.
+# Islom_karimov <ikarimov253@gmail.com>,  2025.
+#
+# Converted to the Uzbek new Latin alphabet (Ö Ğ Ş Ç) for AIOS.
+msgid ""
+msgstr ""
+"Project-Id-Version: xdg-desktop-portal-gnome main\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/xdg-desktop-portal-gnome/issues/\n"
+"POT-Creation-Date: 2025-03-17 19:55+0000\n"
+"PO-Revision-Date: 2025-03-27 18:14+0500\n"
+"Last-Translator: \n"
+"Language-Team: Uzbek (Latin) <uz@li.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.5\n"
+
+#: data/xdg-desktop-portal-gnome.desktop.in.in:4
+msgid "Portal"
+msgstr "Portal"
+
+#: src/access.c:203
+msgid "Deny"
+msgstr "Rad etiş"
+
+#: src/access.c:206
+msgid "Allow"
+msgstr "Ruxsat beriş"
+
+#: src/accountdialog.c:159
+msgid "Select an Image"
+msgstr "Rasimni tanlang"
+
+#: src/accountdialog.c:162
+msgid "Cancel"
+msgstr "Bekor qiliş"
+
+#: src/accountdialog.c:163
+msgid "Select"
+msgstr "Tanlaş"
+
+#: src/accountdialog.c:164
+msgid "Clear"
+msgstr "Tozalaş"
+
+#: src/accountdialog.c:171
+msgid "Images"
+msgstr "Rasimlar"
+
+#: src/accountdialog.c:233
+#, c-format
+msgid "Share your personal information with %1$s? %2$s"
+msgstr "Şaxsiy maʼlumotlaringizni %1$s bilan baham körasizmi? %2$s"
+
+#: src/accountdialog.c:239
+#, c-format
+msgid "Share your personal information with the requesting app? %s"
+msgstr ""
+"Şaxsiy maʼlumotlaringizni sörov yuborayotgan ilova bilan baham körasizmi? %s"
+
+#: src/accountdialog.ui:4
+msgid "Share Details"
+msgstr "Tafsilotlarni ulaşiş"
+
+#: src/accountdialog.ui:29 src/appchooserdialog.ui:17
+#: src/dynamic-launcher.c:258 src/inputcapturedialog.ui:13
+#: src/remotedesktopdialog.ui:28 src/screencastdialog.ui:31
+#: src/screenshotdialog.ui:29 src/wallpaperdialog.ui:28
+msgid "_Cancel"
+msgstr "_Bekor qiliş"
+
+#: src/accountdialog.ui:36 src/inputcapturedialog.ui:21
+#: src/remotedesktopdialog.ui:36 src/screencastdialog.ui:39
+#: src/screenshotdialog.ui:52
+msgid "_Share"
+msgstr "_Ulaşiş"
+
+#: src/accountdialog.ui:89
+msgid "Change Avatar"
+msgstr "Avatarni özgartiriş"
+
+#: src/accountdialog.ui:112
+msgid "Name"
+msgstr "Ism"
+
+#: src/accountdialog.ui:118
+msgid "Username"
+msgstr "Foydalanuvçi nomi"
+
+#: src/appchooserdialog.c:176
+msgid "_OK"
+msgstr "_Hop"
+
+#: src/appchooserdialog.c:195
+msgid "Failed to start Software"
+msgstr "Dastur işga tuşmadi"
+
+#: src/appchooserdialog.c:348
+#, c-format
+msgid "Choose an app to open the file “%s”"
+msgstr "“%s” faylini oçiş uçun ilovani tanlang"
+
+#: src/appchooserdialog.c:353
+msgid "Choose an app"
+msgstr "Ilovani tanlang"
+
+#: src/appchooserdialog.c:370
+#, c-format
+msgid ""
+"No apps installed that can open “%s”. You can find more apps in Software"
+msgstr ""
+"“%s” ni oça oladigan ilova örnatilmagan. Boşqa ilovalarni Ilovalar dökonidan"
+" topişingiz mumkin"
+
+#: src/appchooserdialog.c:375
+msgid "No suitable app installed. You can find more apps in Software."
+msgstr ""
+"Mos ilova örnatilmagan. Qöşimça ilovalarni Dasturlar bölimida topişingiz "
+"mumkin."
+
+#: src/appchooserdialog.ui:5
+msgid "Open With…"
+msgstr "Bilan oçiş…"
+
+#: src/appchooserdialog.ui:25
+msgid "_Open"
+msgstr "_Oçiş"
+
+#: src/appchooserdialog.ui:68
+msgid "No Apps Available"
+msgstr "Mavjud ilovalar yöq"
+
+#: src/appchooserdialog.ui:76
+msgid "_Find More in Software"
+msgstr "Ilovalar dökonidan _boşqasini topiş"
+
+#: src/dynamic-launcher.c:250
+msgid "Create Web App"
+msgstr "Web ilova yaratiş"
+
+#: src/dynamic-launcher.c:252
+msgid "Create App"
+msgstr "Ilova yaratiş"
+
+#: src/dynamic-launcher.c:260
+msgid "C_reate"
+msgstr "_Yaratiş"
+
+#. Translators: This string refers to a key combination
+#: src/globalshortcuts.c:352
+#, c-format
+msgid "Press %s"
+msgstr "%sni bosing"
+
+#. Translators: This string refers to 2 key combinations
+#: src/globalshortcuts.c:361
+#, c-format
+msgid "Press %s or %s"
+msgstr "%s yoki %s tugmasini bosing"
+
+#: src/globalshortcuts.c:468
+msgid "Undocumented shortcut"
+msgstr "Hujjatlaştirilmagan yorliq"
+
+#: src/inputcapturedialog.c:105
+#, c-format
+msgid "The application %s wants to capture input events"
+msgstr "%s ilovasi kiritiş hodisalarini yozib olmoqçi"
+
+#: src/inputcapturedialog.c:110
+msgid "An application wants to capture input events"
+msgstr "Ilova kiritiş hodisalarini yozib olmoqçi"
+
+#: src/inputcapturedialog.ui:7
+msgid "Capture Input"
+msgstr "Kiritişni uşlaş"
+
+#: src/inputcapturedialog.ui:68
+msgid "Allow Remote _Input Capturing"
+msgstr "Masofadan _kiritişni uşlaşga ruxsat beriş"
+
+#: src/remotedesktopdialog.ui:7
+msgid "Remote Desktop"
+msgstr "Masofaviy iş stoli"
+
+#: src/remotedesktopdialog.ui:70
+msgid "_Remember This Selection"
+msgstr "Bu Tanlovni _Eslab Qoliş"
+
+#: src/remotedesktopdialog.ui:85
+msgid "Allow Remote _Interaction"
+msgstr "Masofaviy _özaro aloqaga ruxsat beriş"
+
+#: src/remotedesktopdialog.ui:93
+msgid "Allow _Clipboard Access"
+msgstr "_Buferga kirişga ruxsat beriş"
+
+#: src/screencastdialog.ui:5
+msgid "Share Screen"
+msgstr "Ekranni ulaşiş"
+
+#: src/screencastwidget.c:292
+msgid "Virtual Monitor"
+msgstr "Virtual monitor"
+
+#: src/screencastwidget.c:636
+#, c-format
+msgid "%s wants to share your screen. Choose what you'd like to share."
+msgstr "%s ekraningizni ulaşmoqçi. Nimani baham körişni tanlang."
+
+#: src/screencastwidget.c:641
+msgid "An app wants to share your screen. Choose what you'd like to share."
+msgstr "Ilova ekraningizni ulaşmoqçi. Nimani baham körişni tanlang."
+
+#: src/screencastwidget.ui:17
+msgid "_Remember this selection"
+msgstr "Bu tanlovni _eslab qoliş"
+
+#: src/screencastwidget.ui:46
+msgid "_Window"
+msgstr "_Oyna"
+
+#: src/screencastwidget.ui:66
+msgid "_Display"
+msgstr "_Displey"
+
+#: src/screenshotdialog.c:432
+#, c-format
+msgid "Share this screenshot with %s?"
+msgstr "Bu skrinşotni %s bilan ulaşasizmi?"
+
+#: src/screenshotdialog.c:436
+msgid "Share this screenshot with the requesting app?"
+msgstr "Bu skrinşotni sörayotgan ilova bilan ulaşasizmi?"
+
+#: src/screenshotdialog.ui:9
+msgid "Screenshot"
+msgstr "Skrinşot"
+
+#: src/screenshotdialog.ui:45
+msgid "_Options…"
+msgstr "_Parametrlar…"
+
+#: src/screenshotdialog.ui:70
+msgid "Take _Screenshot"
+msgstr "_Skrinşot oliş"
+
+#: src/screenshotdialog.ui:131
+msgid "Take Screenshot"
+msgstr "Skrinşot oliş"
+
+#: src/screenshotdialog.ui:141
+msgid "Grab Whole Sc_reen"
+msgstr "Butun ekranni ol_iş"
+
+#: src/screenshotdialog.ui:151
+msgid "Grab Current _Window"
+msgstr "Joriy _oynani oliş"
+
+#: src/screenshotdialog.ui:161
+msgid "Select _Area to Grab"
+msgstr "Oliş uçun _maydonni tanlang"
+
+#: src/screenshotdialog.ui:173
+msgid "Grab after a _delay of"
+msgstr "_Keçiktirişdan keyin oliş"
+
+#: src/screenshotdialog.ui:184
+msgid "seconds"
+msgstr "soniyalar"
+
+#: src/screenshotdialog.ui:193
+msgid "Effects"
+msgstr "Effektlar"
+
+#: src/screenshotdialog.ui:203
+msgid "Include _Pointer"
+msgstr "_Kursorni qöşiş"
+
+#: src/screenshotdialog.ui:211
+msgid "Include Window _Border"
+msgstr "Oyna _çegarasini qöşiş"
+
+#: src/settings.c:335
+msgid "Requested setting not found"
+msgstr "Söralgan sozlama topilmadi"
+
+#: src/usbdialog.c:102
+msgid "Serial Number"
+msgstr "Seriya raqami"
+
+#: src/usbdialog.c:210
+#, c-format
+msgid "%s wants to access the following USB devices"
+msgstr "%s quyidagi USB qurilmalariga kirmoqçi"
+
+#: src/usbdialog.c:215
+msgid "An app wants to access the following USB devices"
+msgstr "Ilova quyidagi USB qurilmalarga kirişni xohlaydi"
+
+#: src/usbdialog.c:275
+msgid "Unknown device"
+msgstr "Nomaʼlum qurilma"
+
+#: src/usbdialog.c:276
+msgid "Unknown vendor"
+msgstr "Nomaʼlum işlab çiqaruvçi"
+
+#: src/usbdialog.ui:8
+msgid "Device Access"
+msgstr "Qurilma Ruhsati"
+
+#: src/usbdialog.ui:31
+msgid "_Deny"
+msgstr "_Rad etiş"
+
+#: src/usbdialog.ui:40
+msgid "_Allow"
+msgstr "_Ruxsat beriş"
+
+#: src/usbdialog.ui:90
+msgid "Failed to display USB device"
+msgstr "USB qurilmani körsatib bölmadi"
+
+#: src/wallpaperdialog.ui:8
+msgid "Set Background"
+msgstr "Fon sifatida örnatiş"
+
+#: src/wallpaperdialog.ui:35
+msgid "_Set"
+msgstr "_Örnatiş"
+
+#: src/wallpaperdialog.ui:67
+msgid "Failed to load image file"
+msgstr "Rasm faylini yuklab bölmadi"

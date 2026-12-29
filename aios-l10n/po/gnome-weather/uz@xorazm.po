@@ -1,0 +1,255 @@
+# Khorezmian (Oghuz, AIOS draft standard) translation for gnome-weather, made for AIOS.
+# This file is distributed under the same license as the gnome-weather package.
+# Draft: machine-assisted by Claude, needs review by native speakers; follows the AIOS Khorezmian standard approved by Hidaayah for v1.
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-weather main\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-weather/issues/\n"
+"POT-Creation-Date: 2025-03-16 09:32+0000\n"
+"PO-Revision-Date: 2026-12-29 07:14+0000\n"
+"Last-Translator: AIOS translation team\n"
+"Language-Team: AIOS Xorazm tili\n"
+"Language: uz@xorazm\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: AIOS build_po.py\n"
+
+#: data/org.gnome.Weather.appdata.xml.in.in:5
+#: data/org.gnome.Weather.desktop.in.in:4 data/window.ui:82
+#: src/app/application.js:43 src/app/window.js:186 src/app/window.js:197
+#: src/service/main.js:49
+msgid "Weather"
+msgstr "Hava"
+
+#: data/org.gnome.Weather.appdata.xml.in.in:6
+#: data/org.gnome.Weather.desktop.in.in:5
+msgid "Show weather conditions and forecast"
+msgstr "Hava holatı va proqnoznı körsätiş"
+
+#: data/org.gnome.Weather.appdata.xml.in.in:16
+msgid ""
+"A small application that allows you to monitor the current weather "
+"conditions for your city, or anywhere in the world."
+msgstr ""
+"Şähäringizdägi yaki dünyänıng istälgän jayıdagı joriy hava holatını "
+"kuzatışqa imkan beradigän kiçik ilava."
+
+#: data/org.gnome.Weather.appdata.xml.in.in:20
+msgid ""
+"It provides access to detailed forecasts, up to 7 days, with hourly details "
+"for the current and next day, using various internet services."
+msgstr ""
+"Har xil internet xizmatlarını işlätip, bugünki va ertängi gün üçün saatbay "
+"tafsilatla bilän 7 güngäçä batafsil proqnozla beredir."
+
+#: data/org.gnome.Weather.appdata.xml.in.in:24
+msgid ""
+"It also optionally integrates with the GNOME Shell, allowing you to see the "
+"current conditions of the most recently searched cities by just typing the "
+"name in the Activities Overview."
+msgstr ""
+"Xohlasangız GNOME Shell bilän ham birläşädir: Faollıqla körinişidä atını "
+"yazıp, songgı qıdırılğan şähärlänıng joriy holatını körä alasız."
+
+#. developer_name tag deprecated with Appstream 1.0
+#: data/org.gnome.Weather.appdata.xml.in.in:451 src/app/window.js:188
+msgid "The GNOME Project"
+msgstr "GNOME loyihası"
+
+#. Translators: Search terms to find this application. Do NOT translate or
+#. localize the semicolons! The list MUST also end with a semicolon!
+#: data/org.gnome.Weather.desktop.in.in:13
+msgid "Weather;Forecast;"
+msgstr "Hava;Proqnoz;"
+
+#: data/org.gnome.Weather.desktop.in.in:14
+msgid "Allows weather information to be displayed for your location."
+msgstr "Jayıngız üçün hava maʼlumatını görsätişgä ruxsat beredir."
+
+#: data/org.gnome.Weather.gschema.xml:6
+msgid "Configured cities to show weather for"
+msgstr "Havası görsätiladigän sazlanğan şähärlä"
+
+#: data/org.gnome.Weather.gschema.xml:7
+msgid ""
+"The locations shown in the world view of gnome-weather. Each value is a "
+"GVariant returned by gweather_location_serialize()."
+msgstr ""
+"gnome-weather dünyä körinişidä görsätiladigän jayla. Har qiymat "
+"gweather_location_serialize() qaytarğan GVariant."
+
+#: data/org.gnome.Weather.gschema.xml:14
+msgid "The width of the main window."
+msgstr "Asosiy aynanıng engi."
+
+#: data/org.gnome.Weather.gschema.xml:18
+msgid "The height of the main window."
+msgstr "Asosiy aynanıng boyı."
+
+#: data/org.gnome.Weather.gschema.xml:22
+msgid "Window maximized"
+msgstr "Ayna kattalaştırılğan"
+
+#: data/org.gnome.Weather.gschema.xml:23
+msgid "Whether or not the window is maximized."
+msgstr "Aynanıng kattalaştırılğan-kattalaştırılmağanı."
+
+#: data/day-entry.ui:20
+msgid "Night"
+msgstr "Kecä"
+
+#: data/day-entry.ui:33
+msgid "Morning"
+msgstr "Ertälab"
+
+#: data/day-entry.ui:46
+msgid "Afternoon"
+msgstr "Tüşdän song"
+
+#: data/day-entry.ui:59
+msgid "Evening"
+msgstr "Aqşam"
+
+#: data/places-popover.ui:15 data/places-popover.ui:76
+msgid "Search for a city"
+msgstr "Şähär qıdırış"
+
+#: data/weather-widget.ui:42
+msgid "Places"
+msgstr "Jayla"
+
+#: data/weather-widget.ui:92
+msgid "_Hourly"
+msgstr "_Saatbay"
+
+#: data/weather-widget.ui:124
+msgid "_Daily"
+msgstr "_Künlik"
+
+#: data/window.ui:6
+msgid "Temperature Unit"
+msgstr "Harorat birligi"
+
+#: data/window.ui:8
+msgid "_Celsius"
+msgstr "_Selsiy"
+
+#: data/window.ui:13
+msgid "_Fahrenheit"
+msgstr "_Farengeyt"
+
+#: data/window.ui:21
+msgid "_About Weather"
+msgstr "Hava _haqıda"
+
+#: data/window.ui:47
+msgid "Welcome to Weather!"
+msgstr "Hava ilavasıgä xoş kälibsiz!"
+
+#: data/window.ui:48
+msgid "To get started, select a location."
+msgstr "Başlaş üçün jay saylang."
+
+#: data/window.ui:54
+msgid "Search for a city or country"
+msgstr "Şähär yaki mämläkät qıdırıng"
+
+#: data/window.ui:73
+msgid "Refresh"
+msgstr "Yangılaş"
+
+#: data/window.ui:87
+msgid "Main Menu"
+msgstr "Asosiy menyu"
+
+#: src/app/city.js:196
+#, javascript-format
+msgid "Feels like %.0f°"
+msgstr "%.0f° dek sezilädir"
+
+#: src/app/city.js:227
+msgid "Updated just now."
+msgstr "Häzir yangılandı."
+
+#: src/app/city.js:232
+#, javascript-format
+msgid "Updated %d minute ago."
+msgid_plural "Updated %d minutes ago."
+msgstr[0] "%d daqiqa aldın yangılandı."
+
+#: src/app/city.js:238
+#, javascript-format
+msgid "Updated %d hour ago."
+msgid_plural "Updated %d hours ago."
+msgstr[0] "%d saat aldın yangılandı."
+
+#: src/app/city.js:244
+#, javascript-format
+msgid "Updated %d day ago."
+msgid_plural "Updated %d days ago."
+msgstr[0] "%d gün aldın yangılandı."
+
+#: src/app/city.js:250
+#, javascript-format
+msgid "Updated %d week ago."
+msgid_plural "Updated %d weeks ago."
+msgstr[0] "%d häftä aldın yangılandı."
+
+#: src/app/city.js:255
+#, javascript-format
+msgid "Updated %d month ago."
+msgid_plural "Updated %d months ago."
+msgstr[0] "%d ay aldın yangılandı."
+
+#: src/app/dailyForecast.js:37
+msgid "Daily Forecast"
+msgstr "Günlik proqnoz"
+
+#: src/app/dailyForecast.js:102 src/app/hourlyForecast.js:91
+msgid "Forecast not Available"
+msgstr "Proqnoz yoq"
+
+#. Translators: this is the time format for day and month name according to
+#. the current locale
+#: src/app/dailyForecast.js:220
+msgid "%b %e"
+msgstr "%e %b"
+
+#: src/app/hourlyForecast.js:42
+msgid "Hourly Forecast"
+msgstr "Saatbay proqnoz"
+
+#: src/app/hourlyForecast.js:108
+msgid "Now"
+msgstr "Häzir"
+
+#. Translators: this is a time format without date used for AM/PM
+#: src/app/hourlyForecast.js:115
+msgid "%l∶%M %p"
+msgstr "%H∶%M"
+
+#: src/app/window.js:185
+msgid "translator-credits"
+msgstr "AIOS tarjima jamaası"
+
+#: src/app/world.js:39
+msgid "World view"
+msgstr "Dünyä körinişi"
+
+#. TRANSLATORS: this is the temperature string, minimum and maximum.
+#. The two values are already formatted, so it would be something like
+#. "7 °C / 19 °C"
+#: src/misc/util.js:103
+#, javascript-format
+msgid "%s / %s"
+msgstr "%s / %s"
+
+#. TRANSLATORS: this is the description shown in the overview search
+#. It's the current weather conditions followed by the temperature,
+#. like "Clear sky, 14 °C"
+#: src/service/searchProvider.js:182
+#, javascript-format
+msgid "%s, %s"
+msgstr "%s, %s"

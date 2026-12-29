@@ -1,0 +1,1643 @@
+# Khorezmian (Oghuz, AIOS draft standard) translation for gnome-system-monitor, made for AIOS.
+# This file is distributed under the same license as the gnome-system-monitor package.
+# Draft: machine-assisted by Claude, needs review by native speakers; follows the AIOS Khorezmian standard approved by Hidaayah for v1.
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-system-monitor main\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-system-monitor/issues\n"
+"POT-Creation-Date: 2025-03-23 17:50+0000\n"
+"PO-Revision-Date: 2026-12-29 06:59+0000\n"
+"Last-Translator: AIOS translation team\n"
+"Language-Team: AIOS Xorazm tili\n"
+"Language: uz@xorazm\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: AIOS build_po.py\n"
+
+#: data/disks.ui:31 data/memmaps.ui:424
+msgid "Device"
+msgstr "Qurılma"
+
+#: data/disks.ui:85
+msgid "Directory"
+msgstr "Papka"
+
+#: data/disks.ui:120 data/openfiles.ui:80 src/legacy/gsm_color_button.c:601
+msgid "Type"
+msgstr "Turi"
+
+#: data/disks.ui:155
+msgid "Total"
+msgstr "Jami"
+
+#: data/disks.ui:192
+msgid "Free"
+msgstr "Boş"
+
+#: data/disks.ui:229
+msgid "Available"
+msgstr "Mavjud"
+
+#: data/disks.ui:266
+msgid "Used"
+msgstr "Işlätilgän"
+
+#: data/gnome-system-monitor-kde.desktop.in.in:3 src/application.cpp:430
+msgid "GNOME System Monitor"
+msgstr "GNOME dizim kuzatuvçısı"
+
+#: data/gnome-system-monitor-kde.desktop.in.in:4
+#: data/org.gnome.SystemMonitor.desktop.in.in:4
+msgid "View current processes and monitor system state"
+msgstr "Joriy jarayonlanı köring va dizim holatını kuzating"
+
+#. Translators: Search terms to find this application. Do NOT translate or
+#. localize the semicolons! The list MUST also end with a semicolon!
+#: data/gnome-system-monitor-kde.desktop.in.in:16
+msgid "Monitor;System;Process;CPU;Memory;Network;History;Usage;"
+msgstr "Kuzatuvçı;Dizim;Jarayon;CPU;Xotira;Tarmaq;Tarix;Işlätiliş;"
+
+#: data/help-overlay.ui:12
+msgctxt "shortcut window"
+msgid "General"
+msgstr "Umumiy"
+
+#: data/help-overlay.ui:17
+msgctxt "shortcut window"
+msgid "Show help"
+msgstr "Yardamnı görsätiş"
+
+#: data/help-overlay.ui:23
+msgctxt "shortcut window"
+msgid "Open menu"
+msgstr "Menyunı açış"
+
+#: data/help-overlay.ui:29
+msgctxt "shortcut window"
+msgid "Show preferences"
+msgstr "Sazlamalanı görsätiş"
+
+#: data/help-overlay.ui:37
+msgctxt "shortcut window"
+msgid "Keyboard shortcuts"
+msgstr "Tez tugmala"
+
+#: data/help-overlay.ui:44
+msgctxt "shortcut window"
+msgid "Quit"
+msgstr "Çıqış"
+
+#: data/help-overlay.ui:50
+msgctxt "shortcut window"
+msgid "Search"
+msgstr "Qıdırış"
+
+#: data/help-overlay.ui:56
+msgctxt "shortcut window"
+msgid "Show Resources"
+msgstr "Resurslanı görsätiş"
+
+#: data/help-overlay.ui:62
+msgctxt "shortcut window"
+msgid "Show Processes"
+msgstr "Jarayonlanı görsätiş"
+
+#: data/help-overlay.ui:68
+msgctxt "shortcut window"
+msgid "Show File Systems"
+msgstr "Fayl dizimlärini görsätiş"
+
+#: data/help-overlay.ui:75
+msgctxt "shortcut window"
+msgid "Refresh"
+msgstr "Yangılaş"
+
+#: data/help-overlay.ui:82
+msgctxt "shortcut window"
+msgid "Processes"
+msgstr "Jarayonla"
+
+#: data/help-overlay.ui:87
+msgctxt "shortcut window"
+msgid "Show dependencies"
+msgstr "Bağlılıqlanı görsätiş"
+
+#: data/help-overlay.ui:94
+msgctxt "shortcut window"
+msgid "Show process properties"
+msgstr "Jarayon xususiyatlarını görsätiş"
+
+#: data/help-overlay.ui:101
+msgctxt "shortcut window"
+msgid "Memory maps"
+msgstr "Xotira xaritaları"
+
+#: data/help-overlay.ui:108
+msgctxt "shortcut window"
+msgid "Open files"
+msgstr "Açıq faylla"
+
+#: data/help-overlay.ui:114
+msgctxt "shortcut window"
+msgid "Send stop signal"
+msgstr "Toxtatıp turış signalını yuboriş"
+
+#: data/help-overlay.ui:120
+msgctxt "shortcut window"
+msgid "Send continue signal"
+msgstr "Davam ätiş signalını yuboriş"
+
+#: data/help-overlay.ui:126
+msgctxt "shortcut window"
+msgid "Send Terminate signal"
+msgstr "Tugatış signalını yuboriş"
+
+#: data/help-overlay.ui:132
+msgctxt "shortcut window"
+msgid "Send Kill signal"
+msgstr "Öldiriş signalını yuboriş"
+
+#: data/interface.ui:6 data/org.gnome.SystemMonitor.metainfo.xml.in.in:7
+#: data/org.gnome.SystemMonitor.desktop.in.in:3 src/application.cpp:404
+msgid "System Monitor"
+msgstr "Dizim kuzatuvçısı"
+
+#: data/interface.ui:22
+msgid "Search"
+msgstr "Qıdırış"
+
+#: data/interface.ui:29
+msgid "Main Menu"
+msgstr "Asosiy menyu"
+
+#: data/interface.ui:44
+msgid "Search processes and users"
+msgstr "Jarayon va faydalanuvçılanı qıdırış"
+
+#: data/interface.ui:58
+msgid "_Resources"
+msgstr "_Resursla"
+
+#: data/interface.ui:103 data/preferences.ui:50 data/procproperties.ui:86
+#: src/interface.cpp:270 src/proctable.cpp:345
+#, no-c-format
+msgid "CPU"
+msgstr "CPU"
+
+#: data/interface.ui:134 data/procproperties.ui:97 src/interface.cpp:308
+#: src/proctable.cpp:352
+msgid "Memory"
+msgstr "Xotira"
+
+#: data/interface.ui:145 src/interface.cpp:320
+msgid "Swap"
+msgstr "Swap"
+
+#: data/interface.ui:162 data/preferences.ui:61
+msgid "Memory and Swap"
+msgstr "Xotira va swap"
+
+#: data/interface.ui:193 src/interface.cpp:349
+msgid "Receiving"
+msgstr "Qabul qılınadır"
+
+#: data/interface.ui:203
+msgid "Total Received"
+msgstr "Jami qabul qılınğan"
+
+#: data/interface.ui:213 src/interface.cpp:367
+msgid "Sending"
+msgstr "Yuborılädir"
+
+#: data/interface.ui:223
+msgid "Total Sent"
+msgstr "Jami yuborılğan"
+
+#: data/interface.ui:240 data/preferences.ui:78
+msgid "Network"
+msgstr "Tarmaq"
+
+#: data/interface.ui:271 src/interface.cpp:402
+msgid "Reading"
+msgstr "Oqılädir"
+
+#: data/interface.ui:281
+msgid "Total Read"
+msgstr "Jami oqılğan"
+
+#: data/interface.ui:291 src/interface.cpp:420
+msgid "Writing"
+msgstr "Yazılädir"
+
+#: data/interface.ui:301
+msgid "Total Written"
+msgstr "Jami yazılğan"
+
+#: data/interface.ui:318
+msgid "Disk"
+msgstr "Disk"
+
+#: data/interface.ui:338
+msgid "_Processes"
+msgstr "_Jarayonla"
+
+#: data/interface.ui:356
+msgctxt "interface"
+msgid "_End Process…"
+msgstr "Jarayonnı _tugatış…"
+
+#: data/interface.ui:379
+msgid "Process Properties"
+msgstr "Jarayon xususiyatları"
+
+#: data/interface.ui:396
+msgid "_File Systems"
+msgstr "_Fayl dizimläri"
+
+#: data/lsof.ui:4
+msgctxt "Window title for Search for Open Files dialog"
+msgid "Search for Open Files"
+msgstr "Açıq fayllanı qıdırış"
+
+#: data/lsof.ui:30
+msgid "Filter files by name"
+msgstr "Fayllanı atı boyıça süzgiläş"
+
+#: data/lsof.ui:36
+msgid "Case Insensitive"
+msgstr "Harf kattalığıgä sezgir emas"
+
+#: data/lsof.ui:67
+msgid "Process"
+msgstr "Jarayon"
+
+#: data/lsof.ui:115
+msgid "PID"
+msgstr "PID"
+
+#: data/lsof.ui:149 data/memmaps.ui:45
+msgid "Filename"
+msgstr "Fayl atı"
+
+#: data/memmaps.ui:15
+msgid "Memory Maps"
+msgstr "Xotira xaritaları"
+
+#. virtual memory start
+#: data/memmaps.ui:83
+msgid "VM Start"
+msgstr "VM başı"
+
+#. virtual memory end
+#: data/memmaps.ui:122
+msgid "VM End"
+msgstr "VM ahırı"
+
+#. virtual memory syze
+#: data/memmaps.ui:161
+msgid "VM Size"
+msgstr "VM ölçämi"
+
+#: data/memmaps.ui:198
+msgid "Flags"
+msgstr "Bayraqla"
+
+#. virtual memory offset
+#: data/memmaps.ui:237
+msgid "VM Offset"
+msgstr "VM siljişi"
+
+#. memory that has not been modified since it has been allocated
+#: data/memmaps.ui:276
+msgid "Private Clean"
+msgstr "Şaxsiy toza"
+
+#. memory that has been modified since it has been allocated
+#: data/memmaps.ui:313
+msgid "Private Dirty"
+msgstr "Şaxsiy kir"
+
+#. shared memory that has not been modified since it has been allocated
+#: data/memmaps.ui:350
+msgid "Shared Clean"
+msgstr "Bölüşilgän toza"
+
+#. shared memory that has been modified since it has been allocated
+#: data/memmaps.ui:387
+msgid "Shared Dirty"
+msgstr "Bölüşilgän kir"
+
+#: data/memmaps.ui:462
+msgid "Inode"
+msgstr "Inode"
+
+#: data/menus.ui:7 data/menus.ui:62
+msgctxt "Menu item to Open Search for Open Files dialog"
+msgid "_Search for Open Files"
+msgstr "Açıq fayllanı _qıdırış"
+
+#: data/menus.ui:13 data/menus.ui:68
+msgid "_Preferences"
+msgstr "_Sazlamala"
+
+#: data/menus.ui:17 data/menus.ui:72
+msgid "_Help"
+msgstr "_Yardam"
+
+#: data/menus.ui:21 data/menus.ui:76
+msgid "_Keyboard Shortcuts"
+msgstr "_Tez tugmala"
+
+#: data/menus.ui:25 data/menus.ui:80
+msgid "_About System Monitor"
+msgstr "Dizim kuzatuvçısı _haqıda"
+
+#: data/menus.ui:33
+msgid "_Refresh"
+msgstr "_Yangılaş"
+
+#: data/menus.ui:39
+msgid "Ac_tive Processes"
+msgstr "_Faol jarayonla"
+
+#: data/menus.ui:44
+msgid "All Pro_cesses"
+msgstr "Bütün _jarayonla"
+
+#: data/menus.ui:49
+msgid "_My Processes"
+msgstr "_Mening jarayonlarım"
+
+#: data/menus.ui:56
+msgid "Show _Dependencies"
+msgstr "_Bağlılıqlanı görsätiş"
+
+#: data/menus.ui:88
+msgid "_Properties"
+msgstr "_Xususiyatla"
+
+#: data/menus.ui:94
+msgid "_Memory Maps"
+msgstr "_Xotira xaritaları"
+
+#. Translators: this means 'Files that are open' (open is not a verb here)
+#: data/menus.ui:98
+msgid "_Open Files"
+msgstr "_Açıq faylla"
+
+#: data/menus.ui:104
+msgid "_Change Priority"
+msgstr "Ustuvorlıqnı _özgärtiş"
+
+#: data/menus.ui:107
+msgid "_Very High"
+msgstr "_Juda yuqarı"
+
+#: data/menus.ui:112
+msgid "_High"
+msgstr "_Yuqarı"
+
+#: data/menus.ui:117
+msgid "_Normal"
+msgstr "_Odatiy"
+
+#: data/menus.ui:122
+msgid "_Low"
+msgstr "_Past"
+
+#: data/menus.ui:127
+msgid "Ve_ry Low"
+msgstr "J_uda past"
+
+#: data/menus.ui:134
+msgid "Cus_tom"
+msgstr "_Maxsus"
+
+#: data/menus.ui:141
+msgid "Set _Affinity…"
+msgstr "_Bağlanışnı belgiläş…"
+
+#: data/menus.ui:147 data/procproperties.ui:217
+msgid "_Stop…"
+msgstr "_Toxtatıp turış…"
+
+#: data/menus.ui:151 src/procproperties.cpp:217
+msgid "_Resume"
+msgstr "_Davam ätiş"
+
+#: data/menus.ui:155 src/procproperties.cpp:214
+msgid "_Terminate…"
+msgstr "_Tugatış…"
+
+#: data/menus.ui:159 data/procproperties.ui:224
+msgid "_Force Stop…"
+msgstr "_Mäjburiy toxtatış…"
+
+#: data/openfiles.ui:16
+msgid "Open Files"
+msgstr "Açıq faylla"
+
+#: data/openfiles.ui:46
+msgctxt ""
+"FD here means File Descriptor. Use a short translation if possible, and at "
+"most 2-3 characters"
+msgid "FD"
+msgstr "FD"
+
+#: data/openfiles.ui:114
+msgid "Object"
+msgstr "Obyekt"
+
+#: data/org.gnome.gnome-system-monitor.policy.in.in:11
+msgid "Kill process"
+msgstr "Jarayonnı öldiriş"
+
+#: data/org.gnome.gnome-system-monitor.policy.in.in:12
+msgid "Privileges are required to control other users’ processes"
+msgstr "Başqa faydalanuvçılanıng jarayonlarını başqarış üçün imtiyazla gäräk"
+
+#: data/org.gnome.gnome-system-monitor.policy.in.in:22
+msgid "Renice process"
+msgstr "Jarayon ustuvorlığını özgärtiş"
+
+#: data/org.gnome.gnome-system-monitor.policy.in.in:23
+msgid "Privileges are required to change the priority of processes"
+msgstr "Jarayonla ustuvorlığını özgärtiş üçün imtiyazla gäräk"
+
+#: data/org.gnome.SystemMonitor.metainfo.xml.in.in:8
+msgid "View and manage system resources"
+msgstr "Dizim resurslarını köring va başqarıng"
+
+#: data/org.gnome.SystemMonitor.metainfo.xml.in.in:10
+msgid ""
+"System Monitor is a process viewer and system monitor with an attractive, "
+"easy-to-use interface."
+msgstr ""
+"Dizim kuzatuvçısı jozibalı, işlätişgä oson interfeysli jarayon körüvçi va "
+"dizim kuzatuvçısıdır."
+
+#: data/org.gnome.SystemMonitor.metainfo.xml.in.in:14
+msgid ""
+"System Monitor can help you find out what applications are using the "
+"processor or the memory of your computer, can manage the running "
+"applications, force stop processes not responding, and change the state or "
+"priority of existing processes."
+msgstr ""
+"Dizim kuzatuvçısı kompyuteringız protsessorı yaki xotirasını qaysı ilavala "
+"işlätişini biliş, işläp turğan ilavalanı başqarış, javob bermäydigän "
+"jarayonlanı mäjburiy toxtatış va bar jarayonlanıng holatı yaki ustuvorlığını"
+" özgärtişgä yardam berä aladır."
+
+#: data/org.gnome.SystemMonitor.metainfo.xml.in.in:20
+msgid ""
+"The resource graphs feature shows you a quick overview of what is going on "
+"with your computer displaying recent network, memory and processor usage."
+msgstr ""
+"Resurs grafikläri imkaniyatı songgı tarmaq, xotira va protsessor "
+"işlätilişini körsätip, kompyuteringızdä nimä bolıp turğanını tez körsätädir."
+
+#: data/org.gnome.SystemMonitor.metainfo.xml.in.in:28
+msgid "Process list view"
+msgstr "Jarayonla ruyxatı körinişi"
+
+#: data/org.gnome.SystemMonitor.metainfo.xml.in.in:32
+msgid "Resources overview"
+msgstr "Resursla körinişi"
+
+#: data/org.gnome.SystemMonitor.metainfo.xml.in.in:36
+msgid "File Systems view"
+msgstr "Fayl dizimläri körinişi"
+
+#. Translators: Search terms to find this application. Do NOT translate or
+#. localize the semicolons! The list MUST also end with a semicolon!
+#: data/org.gnome.SystemMonitor.desktop.in.in:16
+msgid ""
+"Monitor;System;Process;CPU;Memory;Network;History;Usage;Performance;Task;Manager;Activity;"
+msgstr ""
+"Kuzatuvçı;Dizim;Jarayon;CPU;Xotira;Tarmaq;Tarix;Işlätiliş;Unumdarlıq;Vazifa;Başqarğıç;Faollıq;"
+
+#: data/preferences.ui:6
+msgid "Preferences"
+msgstr "Sazlamala"
+
+#: data/preferences.ui:12
+msgid "Resources"
+msgstr "Resursla"
+
+#: data/preferences.ui:16 data/preferences.ui:101 data/preferences.ui:150
+msgid "Behavior"
+msgstr "Özini tutışı"
+
+#: data/preferences.ui:20 data/preferences.ui:105 data/preferences.ui:154
+msgid "_Update Interval in Seconds"
+msgstr "Yangılaş oralığı, _sekundlarda"
+
+#: data/preferences.ui:28
+msgid "_Chart Data Points"
+msgstr "Diagramma _maʼlumat nuqtaları"
+
+#: data/preferences.ui:43
+msgid "Draw Charts as S_mooth Graphs"
+msgstr "Diagrammalanı _tekis grafik sifatıda çiziş"
+
+#: data/preferences.ui:54
+msgid "_Draw CPU Chart as Stacked Area Chart"
+msgstr "CPU diagrammasını üstma-üst maydan diagramması sifatıda _çiziş"
+
+#: data/preferences.ui:65
+msgid "Show Memory and Swap in IEC"
+msgstr "Xotira va swap nı IEC da görsätiş"
+
+#: data/preferences.ui:71
+msgid "Show Memory in Logarithmic Scale"
+msgstr "Xotiranı logarifmik masştabda görsätiş"
+
+#: data/preferences.ui:82
+msgid "_Show Network Speed in Bits"
+msgstr "Tarmaq tezligini bitlärdä _görsätiş"
+
+#: data/preferences.ui:88
+msgid "Show Network _Totals in Bits"
+msgstr "Tarmaq _jamlarını bitlärdä görsätiş"
+
+#: data/preferences.ui:97
+msgid "Processes"
+msgstr "Jarayonla"
+
+#: data/preferences.ui:113
+msgid "Enable _Smooth Refresh"
+msgstr "_Tekis yangılaşnı yaqış"
+
+#: data/preferences.ui:119
+msgid "Alert Before Ending or _Force Stopping Processes"
+msgstr "Jarayonlanı tugatış yaki _mäjburiy toxtatışdan aldın ogohlantırış"
+
+#: data/preferences.ui:125
+msgid "_Divide CPU Usage by CPU Count"
+msgstr "CPU işlätilişini CPU sanıgä _bölüş"
+
+#: data/preferences.ui:131
+msgid "Show Memory in IEC"
+msgstr "Xotiranı IEC da görsätiş"
+
+#: data/preferences.ui:138 data/preferences.ui:169
+msgid "Information Fields"
+msgstr "Maʼlumat maydanları"
+
+#: data/preferences.ui:139
+msgid "Process information shown in list"
+msgstr "Ruyxatda görsätiladigän jarayon maʼlumatı"
+
+#: data/preferences.ui:146
+msgid "File Systems"
+msgstr "Fayl dizimläri"
+
+#: data/preferences.ui:162
+msgid "Show _All File Systems"
+msgstr "Bütün fayl dizimlärini _görsätiş"
+
+#: data/preferences.ui:170
+msgid "File system information shown in list"
+msgstr "Ruyxatda görsätiladigän fayl dizimi maʼlumatı"
+
+#: data/procproperties.ui:18
+msgid "Details"
+msgstr "Tafsilatla"
+
+#: data/procproperties.ui:21
+msgid "Process ID"
+msgstr "Jarayon ID si"
+
+#: data/procproperties.ui:32 src/proctable.cpp:338
+msgid "User"
+msgstr "Faydalanuvçı"
+
+#: data/procproperties.ui:45 data/procproperties.ui:70 src/proctable.cpp:339
+msgid "Status"
+msgstr "Holatı"
+
+#: data/procproperties.ui:48 src/proctable.cpp:347
+msgid "Started"
+msgstr "Başlandı"
+
+#: data/procproperties.ui:59 src/proctable.cpp:366
+msgid "Priority"
+msgstr "Ustuvorlıq"
+
+#: data/procproperties.ui:83
+msgid "Usage"
+msgstr "Işlätiliş"
+
+#: data/procproperties.ui:108 src/proctable.cpp:346
+msgid "CPU Time"
+msgstr "CPU vaqtı"
+
+#: data/procproperties.ui:119 src/proctable.cpp:340
+msgid "Virtual Memory"
+msgstr "Virtual xotira"
+
+#: data/procproperties.ui:130 src/proctable.cpp:341
+msgid "Resident Memory"
+msgstr "Rezident xotira"
+
+#: data/procproperties.ui:141 src/proctable.cpp:342
+msgid "Writable Memory"
+msgstr "Yazılädigän xotira"
+
+#: data/procproperties.ui:152 src/proctable.cpp:343
+msgid "Shared Memory"
+msgstr "Bölüşilgän xotira"
+
+#: data/procproperties.ui:167 src/proctable.cpp:350
+msgid "Security Context"
+msgstr "Xavfsizlik konteksti"
+
+#: data/procproperties.ui:175 src/proctable.cpp:351
+msgid "Command Line"
+msgstr "Buyruq satrı"
+
+#. xgettext: combined noun, the function the process is waiting in, see wchan
+#. ps(1)
+#: data/procproperties.ui:183 src/proctable.cpp:354
+msgid "Waiting Channel"
+msgstr "Kutiş kanalı"
+
+#: data/procproperties.ui:191 src/proctable.cpp:355
+msgid "Control Group"
+msgstr "Başqaruv guruhı"
+
+#: data/procproperties.ui:236
+msgid "More Actions"
+msgstr "Qoşımça amalla"
+
+#: data/renice.ui:4
+msgid ""
+"The priority of a process is given by its nice value. A lower nice value "
+"corresponds to a higher priority."
+msgstr ""
+"Jarayon ustuvorlığı uning nice qiymatı bilän berilädir. Past nice qiymatı "
+"yuqarı ustuvorlıqqa mos kelädir."
+
+#: data/renice.ui:9 data/setaffinity.ui:20 src/procdialogs.cpp:191
+msgid "_Cancel"
+msgstr "_Bekar qılış"
+
+#: data/renice.ui:10
+msgid "Change _Priority"
+msgstr "Ustuvorlıqnı _özgärtiş"
+
+#: data/renice.ui:17
+msgid "_Nice Value:"
+msgstr "_Nice qiymatı:"
+
+#: data/setaffinity.ui:15
+msgid "Set Affinity"
+msgstr "Bağlanışnı belgiläş"
+
+#: data/setaffinity.ui:26
+msgid "_Apply"
+msgstr "_Qollaş"
+
+#: data/setaffinity.ui:39
+msgid "Select CPUs allowed to run on"
+msgstr "Işläşgä ruxsat berilgän CPU larnı saylang"
+
+#: data/setaffinity.ui:46
+msgid "_Run on all CPUs"
+msgstr "Bütün CPU larda _işlätiş"
+
+#: data/setaffinity.ui:68
+msgid "Apply to Child _Threads"
+msgstr "Bala _oqımlarğa qollaş"
+
+#: src/application.cpp:405
+msgid "A simple process and system monitor."
+msgstr "Oddiy jarayon va dizim kuzatuvçısı."
+
+#: src/argv.cpp:20
+msgid "Show the Processes tab"
+msgstr "Jarayonla varağını görsätiş"
+
+#: src/argv.cpp:24
+msgid "Show the Resources tab"
+msgstr "Resursla varağını görsätiş"
+
+#: src/argv.cpp:28
+msgid "Show the File Systems tab"
+msgstr "Fayl dizimläri varağını görsätiş"
+
+#: src/argv.cpp:31
+msgid "Show the application’s version"
+msgstr "Ilava versiyasını görsätiş"
+
+#. Translators: color picker title, %s is CPU, Memory, Swap, Receiving,
+#. Sending
+#: src/interface.cpp:234
+#, c-format
+msgid "Pick a Color for “%s”"
+msgstr "“%s” üçün rang saylang"
+
+#. Set check box label value to CPU [1..2048]
+#: src/interface.cpp:272 src/setaffinity.cpp:408
+#, c-format
+msgid "CPU%d"
+msgstr "CPU%d"
+
+#: src/interface.cpp:483
+msgid "translator-credits"
+msgstr "AIOS tarjima jamaası"
+
+#. xgettext: ? stands for unknown
+#: src/legacy/e_date.c:175
+msgid "?"
+msgstr "?"
+
+#: src/legacy/e_date.c:183
+msgid "Today %l∶%M %p"
+msgstr "Bugün %l∶%M %p"
+
+#: src/legacy/e_date.c:194
+msgid "Yesterday %l∶%M %p"
+msgstr "Düynägün %l∶%M %p"
+
+#: src/legacy/e_date.c:209
+msgid "%a %l∶%M %p"
+msgstr "%a %l∶%M %p"
+
+#: src/legacy/e_date.c:218
+msgid "%b %d %l∶%M %p"
+msgstr "%d %b %l∶%M %p"
+
+#: src/legacy/e_date.c:220
+msgid "%b %d %Y"
+msgstr "%d %b %Y"
+
+#: src/legacy/gsm_color_button.c:577
+msgid "Fraction"
+msgstr "Ulüş"
+
+#. TRANSLATORS: description of the pie color picker's (mem, swap) filled
+#. percentage property
+#: src/legacy/gsm_color_button.c:579
+msgid "Percentage full for pie color pickers"
+msgstr "Doira rang saylağıçları üçün toluvlıq foizi"
+
+#: src/legacy/gsm_color_button.c:586
+msgid "Title"
+msgstr "Sarlavha"
+
+#: src/legacy/gsm_color_button.c:587
+msgid "The title of the color selection dialog"
+msgstr "Rang saylaş aynası sarlavhası"
+
+#: src/legacy/gsm_color_button.c:588 src/legacy/gsm_color_button.c:626
+msgid "Pick a Color"
+msgstr "Rang saylang"
+
+#: src/legacy/gsm_color_button.c:594
+msgid "Current Color"
+msgstr "Joriy rang"
+
+#: src/legacy/gsm_color_button.c:595
+msgid "The selected color"
+msgstr "Saylanğan rang"
+
+#: src/legacy/gsm_color_button.c:602
+msgid "Type of color picker"
+msgstr "Rang saylağıç turi"
+
+#: src/legacy/gsm_color_button.c:649
+msgid "Click to set graph colors"
+msgstr "Grafik ranglarını belgiläş üçün basıng"
+
+#. Translators: loadgraphs y axis percentage labels: 0 %, 50%, 100%
+#: src/load-graph.cpp:62 src/load-graph.cpp:77
+#, c-format
+msgid "%.0f %%"
+msgstr "%.0f %%"
+
+#: src/load-graph.cpp:126
+#, c-format
+msgid "%u hr"
+msgid_plural "%u hrs"
+msgstr[0] "%u saat"
+
+#: src/load-graph.cpp:127
+#, c-format
+msgid "%u min"
+msgid_plural "%u mins"
+msgstr[0] "%u min"
+
+#: src/load-graph.cpp:129
+#, c-format
+msgid "%u sec"
+msgid_plural "%u secs"
+msgstr[0] "%u sek"
+
+#. Update label
+#. Translators: CPU usage percentage label: 95.7%
+#: src/load-graph.cpp:520
+#, c-format
+msgid "%.1f%%"
+msgstr "%.1f%%"
+
+#: src/load-graph.cpp:548
+msgid "not available"
+msgstr "mavjud emas"
+
+#. xgettext: "540MiB (53 %) of 1.0 GiB" or "540MB (53 %) of 1.0 GB"
+#: src/load-graph.cpp:553
+#, c-format
+msgid "%s (%.1f%%) of %s"
+msgstr "%s (%.1f%%) / %s"
+
+#. xgettext: Used cache string, e.g.: "Cache 2.4GiB" or "Cache 2.4GB"
+#: src/load-graph.cpp:558
+#, c-format
+msgid "Cache %s"
+msgstr "Keş %s"
+
+#: src/lsof.cpp:111
+#, c-format
+msgid "%d Open File"
+msgid_plural "%d Open Files"
+msgstr[0] "%d açıq fayl"
+
+#: src/lsof.cpp:113
+#, c-format
+msgid "%d Matching Open File"
+msgid_plural "%d Matching Open Files"
+msgstr[0] "%d mos açıq fayl"
+
+#. Translators: process name and id
+#: src/memmaps.cpp:408 src/openfiles.cpp:282 src/setaffinity.cpp:384
+#, c-format
+msgid "%s (PID %u)"
+msgstr "%s (PID %u)"
+
+#: src/openfiles.cpp:30
+msgid "file"
+msgstr "fayl"
+
+#: src/openfiles.cpp:33
+msgid "pipe"
+msgstr "quvur"
+
+#: src/openfiles.cpp:36
+msgid "IPv6 network connection"
+msgstr "IPv6 tarmaq ulanışı"
+
+#: src/openfiles.cpp:39
+msgid "IPv4 network connection"
+msgstr "IPv4 tarmaq ulanışı"
+
+#: src/openfiles.cpp:42
+msgid "local socket"
+msgstr "mahalliy soket"
+
+#: src/openfiles.cpp:45
+msgid "unknown type"
+msgstr "nomaʼlum tur"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:5
+msgid "Main window width"
+msgstr "Asosiy ayna engi"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:10
+msgid "Main window height"
+msgstr "Asosiy ayna boyı"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:16
+msgid "Main Window should open maximized"
+msgstr "Asosiy ayna kattalaştırılğan holda açılışı gäräk"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:23
+msgid "Show process dependencies in tree form"
+msgstr "Jarayon bağlılıqlarını därax körinişidä görsätiş"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:30
+msgid "Solaris mode for CPU percentage"
+msgstr "CPU foizi üçün Solaris rejimi"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:32
+msgid ""
+"If TRUE, system-monitor operates in “Solaris mode” where a task’s CPU usage "
+"is divided by the total number of CPUs. Otherwise, it operates in “Irix "
+"mode”."
+msgstr ""
+"TRUE bolsa, dizim kuzatuvçısı “Solaris rejimidä” işläydir, unda vazifa CPU "
+"işlätilişi CPU larnıng jami sanıgä bölinädir. Bolmasa “Irix rejimidä” "
+"işläydir."
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:39
+msgid "Show memory in IEC"
+msgstr "Xotiranı IEC da görsätiş"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:46
+msgid "Enable/Disable smooth refresh"
+msgstr "Tekis yangılaşnı yaqış/öçüriş"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:53
+msgid "Show warning dialog when killing processes"
+msgstr "Jarayonlanı öldirgändä ogohlantırış aynasını görsätiş"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:60
+msgid "Time in milliseconds between updates of the process view"
+msgstr "Jarayon körinişi yangılanışları arasıdagı millisekund vaqt"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:66
+msgid "Time in milliseconds between updates of the graphs"
+msgstr "Grafikla yangılanışları arasıdagı millisekund vaqt"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:72
+msgid "Whether information about all file systems should be displayed"
+msgstr "Bütün fayl dizimläri haqıda maʼlumat görsätilişi kerakmi"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:74
+msgid ""
+"Whether to display information about all file systems (including types like "
+"“autofs” and “procfs”). Useful for getting a list of all currently mounted "
+"file systems."
+msgstr ""
+"Bütün fayl dizimläri haqıda maʼlumatnı görsätiş kerakmi (“autofs” va "
+"“procfs” kibi turlanı qoşıp). Hozır ulanğan bütün fayl dizimläri ruyxatını "
+"alış üçün foydalı."
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:81
+msgid "Time in milliseconds between updates of the devices list"
+msgstr "Qurılmala ruyxatı yangılanışları arasıdagı millisekund vaqt"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:87
+msgid "Time amount of data points in the resource graphs"
+msgstr "Resurs grafiklärıdagı maʼlumat nuqtaları miqdorı"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:97
+msgid "Determines which processes to show."
+msgstr "Qaysı jarayonla görsätilişini belgiläydir."
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:107
+msgid "Saves the currently viewed tab"
+msgstr "Hozır körilädigän varaqnı saqlaydır"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:130
+msgid "CPU colors"
+msgstr "CPU rangläri"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:132
+msgid "Each entry is in the format (CPU#, Hexadecimal color value)"
+msgstr "Har bir yazuv (CPU#, Onaltılıq rang qiymatı) formatıda"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:139
+msgid "Default graph memory color"
+msgstr "Xotira grafigining dastlabki rangi"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:146
+msgid "Default graph swap color"
+msgstr "Swap grafigining dastlabki rangi"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:153
+msgid "Default graph incoming network traffic color"
+msgstr "Kirädigän tarmaq trafiki grafigining dastlabki rangi"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:160
+msgid "Default graph outgoing network traffic color"
+msgstr "Çıqadığan tarmaq trafiki grafigining dastlabki rangi"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:167
+msgid "Default graph disk read color"
+msgstr "Disk oqış grafigining dastlabki rangi"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:174
+msgid "Default graph disk write color"
+msgstr "Disk yazış grafigining dastlabki rangi"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:181
+msgid "Show network traffic in bits"
+msgstr "Tarmaq trafikini bitlärdä görsätiş"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:188
+msgid "Show network totals in bits"
+msgstr "Tarmaq jamlarını bitlärdä görsätiş"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:195
+msgid "Show memory in logarithmic scale"
+msgstr "Xotiranı logarifmik masştabda görsätiş"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:197
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:206
+msgid ""
+"If TRUE, system-monitor shows the CPU chart as a stacked area chart instead "
+"of a line chart."
+msgstr ""
+"TRUE bolsa, dizim kuzatuvçısı CPU diagrammasını çiziqlı diagramma ornıgä "
+"üstma-üst maydan diagramması sifatıda görsätädir."
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:204
+msgid "Show CPU chart as stacked area chart"
+msgstr "CPU diagrammasını üstma-üst maydan diagramması sifatıda görsätiş"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:213
+msgid ""
+"Show CPU, Memory, Network, and Disk charts as smooth graphs using Bezier "
+"curves"
+msgstr ""
+"CPU, xotira, tarmaq va disk diagrammalarını Bezier egriläri bilän tekis "
+"grafik sifatıda görsätiş"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:215
+msgid ""
+"If TRUE, system-monitor shows the CPU, Memory, Network, and Disk charts as "
+"smoothed graphs, otherwise as line charts."
+msgstr ""
+"TRUE bolsa, dizim kuzatuvçısı CPU, xotira, tarmaq va disk diagrammalarını "
+"tekis grafik sifatıda, bolmasa çiziqlı diagramma sifatıda görsätädir."
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:222
+msgid "Show memory and swap in IEC"
+msgstr "Xotira va swap nı IEC da görsätiş"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:236
+msgid "Process view sort column"
+msgstr "Jarayon körinişining tartiblaş ustunı"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:243
+msgid "Process view columns order"
+msgstr "Jarayon körinişi ustunları tartibi"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:250
+msgid "Process view sort order"
+msgstr "Jarayon körinişining tartiblaş yönälişi"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:257
+msgid "Width of process “Name” column"
+msgstr "Jarayonnıng “Atı” ustunı engi"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:264
+msgid "Show process “Name” column on startup"
+msgstr "Başlanğanda jarayonnıng “Atı” ustunını görsätiş"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:271
+msgid "Width of process “User” column"
+msgstr "Jarayonnıng “Faydalanuvçı” ustunı engi"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:278
+msgid "Show process “User” column on startup"
+msgstr "Başlanğanda jarayonnıng “Faydalanuvçı” ustunını görsätiş"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:285
+msgid "Width of process “Status” column"
+msgstr "Jarayonnıng “Holatı” ustunı engi"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:292
+msgid "Show process “Status” column on startup"
+msgstr "Başlanğanda jarayonnıng “Holatı” ustunını görsätiş"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:299
+msgid "Width of process “Virtual Memory” column"
+msgstr "Jarayonnıng “Virtual xotira” ustunı engi"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:306
+msgid "Show process “Virtual Memory” column on startup"
+msgstr "Başlanğanda jarayonnıng “Virtual xotira” ustunını görsätiş"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:313
+msgid "Width of process “Resident Memory” column"
+msgstr "Jarayonnıng “Rezident xotira” ustunı engi"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:320
+msgid "Show process “Resident Memory” column on startup"
+msgstr "Başlanğanda jarayonnıng “Rezident xotira” ustunını görsätiş"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:327
+msgid "Width of process “Writable Memory” column"
+msgstr "Jarayonnıng “Yazılädigän xotira” ustunı engi"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:334
+msgid "Show process “Writable Memory” column on startup"
+msgstr "Başlanğanda jarayonnıng “Yazılädigän xotira” ustunını görsätiş"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:341
+msgid "Width of process “Shared Memory” column"
+msgstr "Jarayonnıng “Bölüşilgän xotira” ustunı engi"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:348
+msgid "Show process “Shared Memory” column on startup"
+msgstr "Başlanğanda jarayonnıng “Bölüşilgän xotira” ustunını görsätiş"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:355
+msgid "Width of process “X Server Memory” column"
+msgstr "Jarayonnıng “X server xotirası” ustunı engi"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:362
+msgid "Show process “X Server Memory” column on startup"
+msgstr "Başlanğanda jarayonnıng “X server xotirası” ustunını görsätiş"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:369
+msgid "Width of process “CPU %” column"
+msgstr "Jarayonnıng “CPU %” ustunı engi"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:376
+msgid "Show process “CPU %” column on startup"
+msgstr "Başlanğanda jarayonnıng “CPU %” ustunını görsätiş"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:383
+msgid "Width of process “CPU Time” column"
+msgstr "Jarayonnıng “CPU vaqtı” ustunı engi"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:390
+msgid "Show process “CPU Time” column on startup"
+msgstr "Başlanğanda jarayonnıng “CPU vaqtı” ustunını görsätiş"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:397
+msgid "Width of process “Started” column"
+msgstr "Jarayonnıng “Başlandı” ustunı engi"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:404
+msgid "Show process “Started” column on startup"
+msgstr "Başlanğanda jarayonnıng “Başlandı” ustunını görsätiş"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:411
+msgid "Width of process “Nice” column"
+msgstr "Jarayonnıng “Nice” ustunı engi"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:418
+msgid "Show process “Nice” column on startup"
+msgstr "Başlanğanda jarayonnıng “Nice” ustunını görsätiş"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:425
+msgid "Width of process “ID” column"
+msgstr "Jarayonnıng “ID” ustunı engi"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:432
+msgid "Show process “ID” column on startup"
+msgstr "Başlanğanda jarayonnıng “ID” ustunını görsätiş"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:439
+msgid "Width of process “SELinux Security Context” column"
+msgstr "Jarayonnıng “SELinux xavfsizlik konteksti” ustunı engi"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:445
+msgid "Show process “SELinux Security Context” column on startup"
+msgstr ""
+"Başlanğanda jarayonnıng “SELinux xavfsizlik konteksti” ustunını görsätiş"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:452
+msgid "Width of process “Command Line” column"
+msgstr "Jarayonnıng “Buyruq satrı” ustunı engi"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:459
+msgid "Show process “Command Line” column on startup"
+msgstr "Başlanğanda jarayonnıng “Buyruq satrı” ustunını görsätiş"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:466
+msgid "Width of process “Memory” column"
+msgstr "Jarayonnıng “Xotira” ustunı engi"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:473
+msgid "Show process “Memory” column on startup"
+msgstr "Başlanğanda jarayonnıng “Xotira” ustunını görsätiş"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:480
+msgid "Width of process “Waiting Channel” column"
+msgstr "Jarayonnıng “Kutiş kanalı” ustunı engi"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:487
+msgid "Show process “Waiting Channel” column on startup"
+msgstr "Başlanğanda jarayonnıng “Kutiş kanalı” ustunını görsätiş"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:494
+msgid "Width of process “Control Group” column"
+msgstr "Jarayonnıng “Başqaruv guruhı” ustunı engi"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:501
+msgid "Show process “Control Group” column on startup"
+msgstr "Başlanğanda jarayonnıng “Başqaruv guruhı” ustunını görsätiş"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:508
+msgid "Width of process “Unit” column"
+msgstr "Jarayonnıng “Birlik” ustunı engi"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:515
+msgid "Show process “Unit” column on startup"
+msgstr "Başlanğanda jarayonnıng “Birlik” ustunını görsätiş"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:522
+msgid "Width of process “Session” column"
+msgstr "Jarayonnıng “Seans” ustunı engi"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:529
+msgid "Show process “Session” column on startup"
+msgstr "Başlanğanda jarayonnıng “Seans” ustunını görsätiş"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:536
+msgid "Width of process “Seat” column"
+msgstr "Jarayonnıng “Jay” ustunı engi"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:543
+msgid "Show process “Seat” column on startup"
+msgstr "Başlanğanda jarayonnıng “Jay” ustunını görsätiş"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:550
+msgid "Width of process “Owner” column"
+msgstr "Jarayonnıng “Egäsi” ustunı engi"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:557
+msgid "Show process “Owner” column on startup"
+msgstr "Başlanğanda jarayonnıng “Egäsi” ustunını görsätiş"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:564
+msgid "Width of process “Disk read total” column"
+msgstr "Jarayonnıng “Diskdän jami oqılğan” ustunı engi"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:571
+msgid "Show process “Disk read total” column on startup"
+msgstr "Başlanğanda jarayonnıng “Diskdän jami oqılğan” ustunını görsätiş"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:578
+msgid "Width of process “Disk write total” column"
+msgstr "Jarayonnıng “Diskgä jami yazılğan” ustunı engi"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:585
+msgid "Show process “Disk write total” column on startup"
+msgstr "Başlanğanda jarayonnıng “Diskgä jami yazılğan” ustunını görsätiş"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:592
+msgid "Width of process “Disk read” column"
+msgstr "Jarayonnıng “Diskdän oqış” ustunı engi"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:599
+msgid "Show process “Disk read” column on startup"
+msgstr "Başlanğanda jarayonnıng “Diskdän oqış” ustunını görsätiş"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:606
+msgid "Width of process “Disk write” column"
+msgstr "Jarayonnıng “Diskgä yazış” ustunı engi"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:613
+msgid "Show process “Disk write” column on startup"
+msgstr "Başlanğanda jarayonnıng “Diskgä yazış” ustunını görsätiş"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:620
+msgid "Width of process “Priority” column"
+msgstr "Jarayonnıng “Ustuvorlıq” ustunı engi"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:627
+msgid "Show process “Priority” column on startup"
+msgstr "Başlanğanda jarayonnıng “Ustuvorlıq” ustunını görsätiş"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:638
+msgid "Disk view sort column"
+msgstr "Disk körinişining tartiblaş ustunı"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:645
+msgid "Disk view sort order"
+msgstr "Disk körinişining tartiblaş yönälişi"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:652
+msgid "Disk view columns order"
+msgstr "Disk körinişi ustunları tartibi"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:659
+msgid "Width of disk view “Device” column"
+msgstr "Disk körinişining “Qurılma” ustunı engi"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:666
+msgid "Show disk view “Device” column on startup"
+msgstr "Başlanğanda Disk körinişining “Qurılma” ustunını görsätiş"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:673
+msgid "Width of disk view “Directory” column"
+msgstr "Disk körinişining “Papka” ustunı engi"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:680
+msgid "Show disk view “Directory” column on startup"
+msgstr "Başlanğanda Disk körinişining “Papka” ustunını görsätiş"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:687
+msgid "Width of disk view “Type” column"
+msgstr "Disk körinişining “Turi” ustunı engi"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:694
+msgid "Show disk view “Type” column on startup"
+msgstr "Başlanğanda Disk körinişining “Turi” ustunını görsätiş"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:701
+msgid "Width of disk view “Total” column"
+msgstr "Disk körinişining “Jami” ustunı engi"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:708
+msgid "Show disk view “Total” column on startup"
+msgstr "Başlanğanda Disk körinişining “Jami” ustunını görsätiş"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:715
+msgid "Width of disk view “Free” column"
+msgstr "Disk körinişining “Boş” ustunı engi"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:722
+msgid "Show disk view “Free” column on startup"
+msgstr "Başlanğanda Disk körinişining “Boş” ustunını görsätiş"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:729
+msgid "Width of disk view “Available” column"
+msgstr "Disk körinişining “Mavjud” ustunı engi"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:736
+msgid "Show disk view “Available” column on startup"
+msgstr "Başlanğanda Disk körinişining “Mavjud” ustunını görsätiş"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:743
+msgid "Width of disk view “Used” column"
+msgstr "Disk körinişining “Işlätilgän” ustunı engi"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:750
+msgid "Show disk view “Used” column on startup"
+msgstr "Başlanğanda Disk körinişining “Işlätilgän” ustunını görsätiş"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:760
+msgid "Memory map sort column"
+msgstr "Xotira xaritası tartiblaş ustunı"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:767
+msgid "Memory map sort order"
+msgstr "Xotira xaritası tartiblaş yönälişi"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:776
+msgid "Open files sort column"
+msgstr "Açıq faylla tartiblaş ustunı"
+
+#: src/org.gnome.gnome-system-monitor.gschema.xml.in:783
+msgid "Open files sort order"
+msgstr "Açıq faylla tartiblaş yönälişi"
+
+#: src/prefsdialog.cpp:72 src/prefsdialog.cpp:124
+msgid "Icon"
+msgstr "Belgi"
+
+#: src/procactions.cpp:81
+#, c-format
+msgid ""
+"Cannot change the priority of process with PID %d to %d.\n"
+"%s"
+msgstr ""
+"PID %d bolğan jarayon ustuvorlığını %d gä özgärtip bolmaydır.\n"
+"%s"
+
+#: src/procactions.cpp:91 src/procactions.cpp:167
+msgid "_OK"
+msgstr "_Yaxşı"
+
+#: src/procactions.cpp:157
+#, c-format
+msgid ""
+"Cannot kill process with PID %d with signal %d.\n"
+"%s"
+msgstr ""
+"PID %d bolğan jarayonnı %d signalı bilän öldirip bolmaydır.\n"
+"%s"
+
+#. xgettext: primary alert message for killing single process
+#: src/procdialogs.cpp:119
+#, c-format
+msgid "Force Stop %s?"
+msgstr "%s mäjburiy toxtatılsınmı?"
+
+#. xgettext: primary alert message for ending single process
+#: src/procdialogs.cpp:125
+#, c-format
+msgid "End %s?"
+msgstr "%s tugatılsınmı?"
+
+#. SIGSTOP
+#. xgettext: primary alert message for stopping single process
+#: src/procdialogs.cpp:131
+#, c-format
+msgid "Stop %s?"
+msgstr "%s toxtatıp turılsınmı?"
+
+#. xgettext: primary alert message for killing multiple processes
+#: src/procdialogs.cpp:142
+#, c-format
+msgid "Force Stop Selected Process?"
+msgid_plural "Force Stop %d Selected Processes?"
+msgstr[0] "Saylanğan %d jarayon mäjburiy toxtatılsınmı?"
+
+#. xgettext: primary alert message for ending multiple processes
+#: src/procdialogs.cpp:149
+#, c-format
+msgid "End Selected Process?"
+msgid_plural "End %d Selected Processes?"
+msgstr[0] "Saylanğan %d jarayon tugatılsınmı?"
+
+#. SIGSTOP
+#. xgettext: primary alert message for stopping multiple processes
+#: src/procdialogs.cpp:156
+#, c-format
+msgid "Stop Selected Process?"
+msgid_plural "Stop %d Selected Processes?"
+msgstr[0] "Saylanğan %d jarayon toxtatıp turılsınmı?"
+
+#. xgettext: secondary alert message
+#: src/procdialogs.cpp:167
+msgid ""
+"Force stopping processes can result in data loss, crashes, and system "
+"failures"
+msgstr ""
+"Jarayonlanı mäjburiy toxtatış maʼlumat yoqoluvı, çöküşlä va dizim "
+"nosozlığıgä olıp kelişi mumkin"
+
+#: src/procdialogs.cpp:169
+msgid "_Force Stop"
+msgstr "_Mäjburiy toxtatış"
+
+#. xgettext: secondary alert message
+#: src/procdialogs.cpp:174
+msgid "Ending processes can result in data loss, crashes, and system failures"
+msgstr ""
+"Jarayonlanı tugatış maʼlumat yoqoluvı, çöküşlä va dizim nosozlığıgä olıp "
+"kelişi mumkin"
+
+#: src/procdialogs.cpp:176
+msgid "_End"
+msgstr "_Tugatış"
+
+#. SIGSTOP
+#. xgettext: secondary alert message
+#: src/procdialogs.cpp:181
+msgid ""
+"Stopping processes can result in data loss, crashes, and system failures"
+msgstr ""
+"Jarayonlanı toxtatıp turış maʼlumat yoqoluvı, çöküşlä va dizim nosozlığıgä "
+"olıp kelişi mumkin"
+
+#: src/procdialogs.cpp:183
+msgid "_Stop"
+msgstr "_Toxtatıp turış"
+
+#: src/procdialogs.cpp:275
+#, c-format
+msgid "Change Priority of %s (PID %u)"
+msgstr "%s (PID %u) ustuvorlığını özgärtiş"
+
+#: src/procdialogs.cpp:278
+#, c-format
+msgid "Change Priority of the Selected Process"
+msgid_plural "Change Priority of %d Selected Processes"
+msgstr[0] "Saylanğan %d jarayon ustuvorlığını özgärtiş"
+
+#: src/proctable.cpp:129
+msgid "_End Process…"
+msgid_plural "_End Processes…"
+msgstr[0] "Jarayonlanı _tugatış…"
+
+#: src/proctable.cpp:337
+msgid "Name"
+msgstr "Atı"
+
+#: src/proctable.cpp:344
+msgid "X Server Memory"
+msgstr "X server xotirası"
+
+#: src/proctable.cpp:348
+msgid "Nice"
+msgstr "Nice"
+
+#: src/proctable.cpp:349
+msgid "ID"
+msgstr "ID"
+
+#: src/proctable.cpp:356
+msgid "Unit"
+msgstr "Birlik"
+
+#: src/proctable.cpp:357
+msgid "Session"
+msgstr "Seans"
+
+#. TRANSLATORS: Seat = i.e. the physical seat the session of the process
+#. belongs to, only
+#. for multi-seat environments. See
+#. http://en.wikipedia.org/wiki/Multiseat_configuration
+#: src/proctable.cpp:360
+msgid "Seat"
+msgstr "Jay"
+
+#: src/proctable.cpp:361
+msgid "Owner"
+msgstr "Egäsi"
+
+#: src/proctable.cpp:362
+msgid "Disk Read Total"
+msgstr "Diskdän jami oqılğan"
+
+#: src/proctable.cpp:363
+msgid "Disk Write Total"
+msgstr "Diskgä jami yazılğan"
+
+#: src/proctable.cpp:364
+msgid "Disk Read"
+msgstr "Diskdän oqış"
+
+#: src/proctable.cpp:365
+msgid "Disk Write"
+msgstr "Diskgä yazış"
+
+#. Create error alert dialog
+#: src/setaffinity.cpp:128
+msgid "GNU CPU Affinity error"
+msgstr "GNU CPU bağlanış xatası"
+
+#: src/setaffinity.cpp:133
+msgid "_Close"
+msgstr "_Yapış"
+
+#: src/util.cpp:34
+msgid "Running"
+msgstr "Işläydir"
+
+#: src/util.cpp:38
+msgid "Stopped"
+msgstr "Toxtatıp turıldı"
+
+#: src/util.cpp:42
+msgid "Zombie"
+msgstr "Zombi"
+
+#: src/util.cpp:46
+msgid "Uninterruptible"
+msgstr "Üzilmäydigän"
+
+#: src/util.cpp:50
+msgid "Sleeping"
+msgstr "Uxlaydır"
+
+#. xgettext: weeks, days
+#: src/util.cpp:85
+#, c-format
+msgid "%uw%ud"
+msgstr "%uh%uk"
+
+#. xgettext: days, hours (0 -> 23)
+#: src/util.cpp:89
+#, c-format
+msgid "%ud%02uh"
+msgstr "%uk%02us"
+
+#. xgettext: hours (0 -> 23), minutes, seconds
+#: src/util.cpp:93
+#, c-format
+msgid "%u:%02u:%02u"
+msgstr "%u:%02u:%02u"
+
+#. xgettext: minutes, seconds, centiseconds
+#: src/util.cpp:96
+#, c-format
+msgid "%u:%02u.%02u"
+msgstr "%u:%02u.%02u"
+
+#: src/util.cpp:126
+msgid "Very High"
+msgstr "Juda yuqarı"
+
+#: src/util.cpp:128
+msgid "High"
+msgstr "Yuqarı"
+
+#: src/util.cpp:130
+msgid "Normal"
+msgstr "Odatiy"
+
+#: src/util.cpp:132
+msgid "Low"
+msgstr "Past"
+
+#: src/util.cpp:134
+msgid "Very Low"
+msgstr "Juda past"
+
+#: src/util.cpp:141
+msgid "Very High Priority"
+msgstr "Juda yuqarı ustuvorlıq"
+
+#: src/util.cpp:143
+msgid "High Priority"
+msgstr "Yuqarı ustuvorlıq"
+
+#: src/util.cpp:145
+msgid "Normal Priority"
+msgstr "Odatiy ustuvorlıq"
+
+#: src/util.cpp:147
+msgid "Low Priority"
+msgstr "Past ustuvorlıq"
+
+#: src/util.cpp:149
+msgid "Very Low Priority"
+msgstr "Juda past ustuvorlıq"
+
+#. xgettext: rate, 10MiB/s or 10Mbit/s
+#: src/util.cpp:742
+#, c-format
+msgid "%s/s"
+msgstr "%s/s"

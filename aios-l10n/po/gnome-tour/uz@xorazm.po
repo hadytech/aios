@@ -1,0 +1,131 @@
+# Khorezmian (Oghuz, AIOS draft standard) translation for gnome-tour, made for AIOS.
+# This file is distributed under the same license as the gnome-tour package.
+# Draft: machine-assisted by Claude, needs review by native speakers; follows the AIOS Khorezmian standard approved by Hidaayah for v1.
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-tour main\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-tour/issues/\n"
+"POT-Creation-Date: 2025-03-17 14:11+0000\n"
+"PO-Revision-Date: 2026-12-29 07:23+0000\n"
+"Last-Translator: AIOS translation team\n"
+"Language-Team: AIOS Xorazm tili\n"
+"Language: uz@xorazm\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: AIOS build_po.py\n"
+
+#: data/org.gnome.Tour.desktop.in.in:3
+#: data/org.gnome.Tour.metainfo.xml.in.in:7 src/main.rs:27
+msgid "Tour"
+msgstr "Tanışuv"
+
+#: data/org.gnome.Tour.desktop.in.in:4
+msgid "Greeter & Tour"
+msgstr "Kutib alış va tanışuv"
+
+#: data/org.gnome.Tour.desktop.in.in:9
+msgid "Gnome;GTK;"
+msgstr "Gnome;GTK;"
+
+#: data/org.gnome.Tour.metainfo.xml.in.in:8
+msgid "GNOME Tour and Greeter"
+msgstr "GNOME tanışuvı va kutib alışı"
+
+#: data/org.gnome.Tour.metainfo.xml.in.in:10
+msgid "A guided tour and greeter for GNOME."
+msgstr "GNOME üçün yol körsätuvçi tanışuv va kutib alış."
+
+#. developer_name tag deprecated with Appstream 1.0
+#: data/org.gnome.Tour.metainfo.xml.in.in:53
+msgid "The GNOME Project"
+msgstr "GNOME loyihası"
+
+#: data/resources/ui/paginator.ui:25
+msgid "Previous"
+msgstr "Aldıngı"
+
+#: data/resources/ui/paginator.ui:38
+msgid "Next"
+msgstr "Keyingi"
+
+#: data/resources/ui/paginator.ui:51
+msgid "Start"
+msgstr "Başlaş"
+
+#: data/resources/ui/window.ui:11
+msgid "Let's Begin"
+msgstr "Başlaylıq"
+
+#: data/resources/ui/window.ui:17
+msgid "Get an Overview"
+msgstr "Umumiy köriniş"
+
+#. Translators: 'Windows' is referring to the operating system and should not
+#. be translated
+#: data/resources/ui/window.ui:18
+msgid ""
+"The overview shows all your apps and windows. Press the Super (Windows) key "
+"to open it."
+msgstr ""
+"Umumiy köriniş bütün ilava va aynalarıngıznı körsätädir. Unı açış üçün Super"
+" (Windows) tugmasını basıng."
+
+#: data/resources/ui/window.ui:24
+msgid "Powerful Search"
+msgstr "Kuçli qıdırış"
+
+#: data/resources/ui/window.ui:25
+msgid ""
+"To search, just start typing in the overview. You can use search to launch "
+"apps, find files, perform calculations, and more."
+msgstr ""
+"Qıdırış üçün umumiy körinişdä yazışnı başlang. Qıdırış bilän ilavalanı aça, "
+"fayllanı tapa, hisoblaş qıla va yänä köp narsa qıla alasız."
+
+#: data/resources/ui/window.ui:31
+msgid "Stay Organized With Workspaces"
+msgstr "Iş maydanları bilän tartibli bolıng"
+
+#: data/resources/ui/window.ui:32
+msgid ""
+"Organize your windows by moving them into different workspaces. This can be "
+"done by dragging them in the overview."
+msgstr ""
+"Aynalarıngıznı har xil iş maydanlarıgä köçirip tartiblang. Bunı umumiy "
+"körinişdä ulanı sürip qılıp boladır."
+
+#: data/resources/ui/window.ui:38
+msgid "Swipe Up and Down"
+msgstr "Yuqarı va pastqa sürıng"
+
+#: data/resources/ui/window.ui:39
+msgid ""
+"To quickly open the overview with a touchpad, swipe up with three fingers."
+msgstr ""
+"Sensor panel bilän umumiy körinişni tez açış üçün üç barmaq bilän yuqarığa "
+"sürıng."
+
+#: data/resources/ui/window.ui:45
+msgid "Swipe Left and Right"
+msgstr "Çapqa va ongğa sürıng"
+
+#: data/resources/ui/window.ui:46
+msgid "To move between workspaces, swipe three fingers horizontally."
+msgstr "Iş maydanları arasıda ötiş üçün üç barmaqnı gorizontal sürıng."
+
+#: data/resources/ui/window.ui:52
+msgid "That's It!"
+msgstr "Boldı!"
+
+#: data/resources/ui/window.ui:53
+msgid "To get more advice and tips, see the Help app."
+msgstr "Köpräk maslahat va foydalı kengäşlä üçün Yardam ilavasını köring."
+
+#. Translators: The following string is formatted as "Learn about new and
+#. essential
+#. features in GNOME 3.36" for example
+#: src/widgets/window.rs:69
+msgid "Learn about the key features in {name} {version}."
+msgstr "{name} {version} nıng asosiy imkaniyatları bilän tanışıng."

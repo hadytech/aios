@@ -1,0 +1,14 @@
+#!/bin/sh
+set -e
+if [ "$1" = configure ]; then
+    systemd-sysusers aios-assistant.conf >/dev/null 2>&1 || true
+    glib-compile-schemas /usr/share/glib-2.0/schemas >/dev/null 2>&1 || true
+    dconf update >/dev/null 2>&1 || true
+    if [ -d /run/systemd/system ]; then
+        systemctl daemon-reload >/dev/null 2>&1 || true
+        systemctl reload dbus >/dev/null 2>&1 || true
+    fi
+    systemctl enable aiosd.service >/dev/null 2>&1 || true
+    systemctl --global enable aios-voice.service >/dev/null 2>&1 || true
+fi
+exit 0

@@ -1,0 +1,418 @@
+{
+"0": [
+"Konsol",
+"Konsol"
+],
+"1": [
+"buýruk;setir;cmd;buýruk setiri;işlet;shell;terminal;kgx;kings cross;",
+"buyruq;satr;cmd;buyruq satrı;işlätiş;shell;terminal;kgx;kings cross;"
+],
+"2": [
+"Täze penjire",
+"Yangı ayna"
+],
+"3": [
+"Täze goýma",
+"Yangı varaq"
+],
+"4": [
+"Terminal emulýatory",
+"Terminal emulyatorı"
+],
+"5": [
+"GNOME iş stoly üçin ýönekeý we ulanmaga amatly terminal emulýatory.",
+"GNOME iş stoli üçün oddiy va işlätişgä qulay terminal emulyatorı."
+],
+"6": [
+"Terminal penjiresi",
+"Terminal aynası"
+],
+"7": [
+"GNOME taslamasy",
+"GNOME layihası"
+],
+"8": [
+"Programma",
+"Ilava"
+],
+"9": [
+"Täze penjire",
+"Yangı ayna"
+],
+"10": [
+"Terminal",
+"Terminal"
+],
+"11": [
+"Tap",
+"Tapış"
+],
+"12": [
+"Göçür",
+"Nusxalaş"
+],
+"13": [
+"Goý",
+"Qoyış"
+],
+"14": [
+"Goýmalar",
+"Varaqla"
+],
+"15": [
+"Täze goýma",
+"Yangı varaq"
+],
+"16": [
+"Goýmany ýap",
+"Varaqnı yapış"
+],
+"17": [
+"Ähli goýmalary görkez",
+"Bütün varaqlanı görsätiş"
+],
+"18": [
+"Indiki goýma",
+"Keyingi varaq"
+],
+"19": [
+"Öňki goýma",
+"Aldıngı varaq"
+],
+"20": [
+"Goýmany saga süýşür",
+"Varaqnı ongqa sürış"
+],
+"21": [
+"Goýmany çepe süýşür",
+"Varaqnı çapqa sürış"
+],
+"22": [
+"1–9 goýma geç",
+"1–9 varaqqa ötiş"
+],
+"23": [
+"10-njy goýma geç",
+"10-varaqqa ötiş"
+],
+"24": [
+"© %s Zander Brown",
+"© %s Zander Brown"
+],
+"25": [
+"GPL 3.0 ýa-da soňky wersiýa",
+"GPL 3.0 yaki songgı versiya"
+],
+"26": [
+"# KGX %s, VTE %u.%u.%u %s ulanýar\n",
+"# KGX %s, VTE %u.%u.%u %s işlätädir\n"
+],
+"27": [
+"--working-directory we ýerleşiş parametrlerini bilelikde ulanyp bolmaýar",
+"--working-directory va pozitsion parametrlanı birgä işlätip bolmaydır"
+],
+"28": [
+"Bu opsiýanyň argumentini terminalyň içinde ýerine ýetir",
+"Bu variant argumentini terminal içidä bajarış"
+],
+"29": [
+"COMMAND",
+"COMMAND"
+],
+"30": [
+"Iş bukjasyny belle",
+"Iş papkasını belgiläş"
+],
+"31": [
+"DIRNAME",
+"DIRNAME"
+],
+"32": [
+"Çagalyk prosesi tamamlanýança garaş (TODO)",
+"Bala jarayon tugağunçä kutiş (TODO)"
+],
+"33": [
+"Penjiräniň başlangyç adyny belle",
+"Aynanıng dastlabki sarlavhasını belgiläş"
+],
+"34": [
+"TITLE",
+"TITLE"
+],
+"35": [
+"GIŇIŞLEÝIN: Işlediljek shell-i belle",
+"KENGÄYTILGÄN: Işgä tüşädigän shell nı belgiläş"
+],
+"36": [
+"SHELL",
+"SHELL"
+],
+"37": [
+"GIŇIŞLEÝIN: Yza aýlaw uzynlygyny belle",
+"KENGÄYTILGÄN: Arqağa aylantırış uzunlığını belgiläş"
+],
+"38": [
+"LINES",
+"LINES"
+],
+"39": [
+"KGX %s — Terminal emulýatory",
+"KGX %s — Terminal emulyatorı"
+],
+"40": [
+"[-e|-- BUÝRUK [ARGUMENT...]]",
+"[-e|-- BUYRUQ [ARGUMENT...]]"
+],
+"41": [
+"Penjire ýapylsynmy?",
+"Ayna yapılsınmı?"
+],
+"42": [
+"Buýruklar henizem işleýär, bu penjiräni ýapmak olary bes eder we garaşylmadyk netijelere getirip biler",
+"Buyruqla hali häm işläp turıptı, bu aynanı yapış ulanı toxtatadır va kutilmägän natijalarğa olıp kelişi mumkin"
+],
+"43": [
+"Goýma ýapylsynmy?",
+"Varaq yapılsınmı?"
+],
+"44": [
+"Buýruklar henizem işleýär, bu goýmany ýapmak olary bes eder we garaşylmadyk netijelere getirip biler",
+"Buyruqla hali häm işläp turıptı, bu varaqnı yapış ulanı toxtatadır va kutilmägän natijalarğa olıp kelişi mumkin"
+],
+"45": [
+"Prosesler sanawy",
+"Jarayonla ruyxatı"
+],
+"46": [
+"_Ýatyr",
+"_Bekar qılış"
+],
+"47": [
+"_Ýap",
+"_Yapış"
+],
+"48": [
+"Reňk setiriniň uzynlygy nädogry",
+"Rang satrınıng uzunlığı notoğrı"
+],
+"49": [
+"Linux",
+"Linux"
+],
+"50": [
+"XTerm",
+"XTerm"
+],
+"51": [
+"Goýma %i",
+"Varaq %i"
+],
+"52": [
+"Goýmany _aýyr",
+"Varaqnı _ayırış"
+],
+"53": [
+"_Ýap",
+"_Yapış"
+],
+"54": [
+"Buýrugyň näme edýändigini bilýändigiňize göz ýetiriň:\n%s",
+"Buyruq nimä qılışını bilişingızgä işonç hosil qılıng:\n%s"
+],
+"55": [
+"Administrator hökmünde işleýän buýrugy goýýarsyňyz",
+"Administrator sifatıda işläydigän buyruqnı qoyıp turıpsız"
+],
+"56": [
+"_Goý",
+"_Qoyış"
+],
+"57": [
+"Proses %d",
+"Jarayon %d"
+],
+"58": [
+"<b>Başlap bolmady</b> — %s",
+"<b>Başlanmadı</b> — %s"
+],
+"59": [
+"<b>Diňe okamak</b> — Buýruk %i kody bilen tamamlandy",
+"<b>Tek oqış</b> — Buyruq %i kodı bilän tugadı"
+],
+"60": [
+"<b>Diňe okamak</b> — Buýruk tamamlandy",
+"<b>Tek oqış</b> — Buyruq tugadı"
+],
+"61": [
+"Buýruk tamamlandy",
+"Buyruq tugadı"
+],
+"62": [
+"Tekst tap",
+"Matn tapış"
+],
+"63": [
+"Öňki gabat gelme",
+"Aldıngı moslik"
+],
+"64": [
+"Indiki gabat gelme",
+"Keyingi moslik"
+],
+"65": [
+"Açmak üçin Ctrl basyp saklap basyň:\n%s",
+"Açış üçün Ctrl basıp turıp basıng:\n%s"
+],
+"66": [
+"Salgylanmany _aç",
+"Havolanı _açış"
+],
+"67": [
+"_Salgylanmany göçür",
+"_Havolanı nusxalaş"
+],
+"68": [
+"_Göçür",
+"_Nusxalaş"
+],
+"69": [
+"_Hemmesini saýla",
+"_Hämmäsini saylaş"
+],
+"70": [
+"_Faýllarda görkez",
+"_Fayllada görsätiş"
+],
+"71": [
+"Ulgam stiline eýer",
+"Dizim uslubıgä ergäşiş"
+],
+"72": [
+"Ýagty stil",
+"Yarıq uslub"
+],
+"73": [
+"Garaňky stil",
+"Qaranğı uslub"
+],
+"74": [
+"--command üçin argument ýok",
+"--command üçün argument yoq"
+],
+"75": [
+"--command we ýerleşiş parametrlerini bilelikde ulanyp bolmaýar",
+"--command va pozitsion parametrlanı birgä işlätip bolmaydır"
+],
+"76": [
+"AIOS terjime topary",
+"AIOS tarjima jamaası"
+],
+"77": [
+"Täze _penjire",
+"Yangı _ayna"
+],
+"78": [
+"Ähli goýmalary _görkez",
+"Bütün varaqlanı _görsätiş"
+],
+"79": [
+"_Sazlamalar",
+"_Sazlamala"
+],
+"80": [
+"_Klawiatura gysga ýollary",
+"_Tez tugmala"
+],
+"81": [
+"Konsol _hakynda",
+"Konsol _haqıda"
+],
+"82": [
+"Terminalda tap",
+"Terminalda tapış"
+],
+"83": [
+"Esasy menýu",
+"Asosiy menyu"
+],
+"84": [
+"Teksti kiçelt",
+"Matnnı kiçiraytış"
+],
+"85": [
+"Ölçegi başlangyç ýagdaýa getir",
+"Ölçämni dastlabki holatgä qaytarış"
+],
+"86": [
+"Teksti ulalt",
+"Matnnı kattalaştırış"
+],
+"87": [
+"Terminal şrifti",
+"Terminal şrifti"
+],
+"88": [
+"_Saýla",
+"_Saylaş"
+],
+"89": [
+"Şriftiň ady",
+"Şrift atı"
+],
+"90": [
+"Şrift maşgalasy",
+"Şrift oilası"
+],
+"91": [
+"Şriftiň deslapky syny",
+"Şrift aldındän körinişi"
+],
+"92": [
+"Şriftiň ölçegi",
+"Şrift ölçämi"
+],
+"93": [
+"Şrift bellenmedik",
+"Şrift belgilänmägän"
+],
+"94": [
+"Umumy",
+"Umumiy"
+],
+"95": [
+"Şrift",
+"Şrift"
+],
+"96": [
+"_Ulgamyň deslapkysyny ulan",
+"_Dizim dastlabkisini işlätiş"
+],
+"97": [
+"Aýratyn _şrift",
+"Maxsus _şrift"
+],
+"98": [
+"Özüni alyp barşy",
+"Özini tutışı"
+],
+"99": [
+"_Çäksiz yza aýlaw",
+"_Çäksiz arqağa aylantırış"
+],
+"100": [
+"Yza aýlaw _setirleri",
+"Arqağa aylantırış _satrları"
+],
+"101": [
+"Terminal jaňy",
+"Terminal zängi"
+],
+"102": [
+"_Ses çal",
+"_Avaz çalış"
+],
+"103": [
+"_Görüş effektleri",
+"_Körüv effektläri"
+]
+}

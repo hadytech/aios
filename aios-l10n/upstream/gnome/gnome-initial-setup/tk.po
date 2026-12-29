@@ -1,0 +1,698 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-initial-setup master\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-initial-setup/issues/\n"
+"POT-Creation-Date: 2025-03-14 10:42+0000\n"
+"PO-Revision-Date: 2026-12-29 09:18+0000\n"
+"Last-Translator: AIOS translation team\n"
+"Language-Team: AIOS Türkmen dili\n"
+"Language: tk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: AIOS translation (AI-made, review by a native speaker before submitting)\n"
+
+#: data/gnome-initial-setup-first-login.desktop.in.in:3
+#: data/gnome-initial-setup.desktop.in.in:3
+#: gnome-initial-setup/gis-driver.c:869
+msgid "Initial Setup"
+msgstr "Dastlabki sazlama"
+
+#: gnome-initial-setup/gis-assistant.c:401
+msgid "_Next"
+msgstr "_Indiki"
+
+#: gnome-initial-setup/gis-assistant.c:402
+msgid "_Accept"
+msgstr "_Kabul et"
+
+#: gnome-initial-setup/gis-assistant.c:403
+msgid "_Skip"
+msgstr "_Geç"
+
+#: gnome-initial-setup/gis-assistant.c:404
+msgid "_Previous"
+msgstr "_Öňki"
+
+#: gnome-initial-setup/gis-assistant.c:405
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.ui:254
+msgid "_Cancel"
+msgstr "_Ýatyr"
+
+#: gnome-initial-setup/gnome-initial-setup.c:280
+msgid "Force existing user mode"
+msgstr "Bar bolan ulanyjy tertibini mejbury ulan"
+
+#: gnome-initial-setup/gnome-initial-setup.c:294
+msgid "— GNOME initial setup"
+msgstr "— GNOME ilkinji sazlamasy"
+
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.c:181
+msgid "Failed to cache account"
+msgstr "Hasaby keşläp bolmady"
+
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.c:231
+msgid "Failed to register account"
+msgstr "Hasaby hasaba alyp bolmady"
+
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.c:420
+msgid "No supported way to authenticate with this domain"
+msgstr "Bu domen bilen tanamagyň goldanýan usuly ýok"
+
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.c:459
+msgid "Failed to join domain"
+msgstr "Domene goşulyp bolmady"
+
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.c:526
+msgid "Failed to log into domain"
+msgstr "Domene girip bolmady"
+
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.ui:12
+msgid "Enterprise Login"
+msgstr "Kärhana girişi"
+
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.ui:13
+msgid ""
+"Enterprise login allows an existing centrally managed user account to be "
+"used on this device. You can also use this account to access company "
+"resources on the internet."
+msgstr ""
+"Kärhana girişi merkezden dolandyrylýan bar bolan ulanyjy hasabyny bu enjamda"
+" ulanmaga mümkinçilik berýär. Bu hasap bilen internetdäki kompaniýa "
+"çeşmelerine hem girip bilersiňiz."
+
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.ui:27
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.ui:153
+msgid "_Domain"
+msgstr "_Domen"
+
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.ui:40
+#: gnome-initial-setup/pages/account/gis-account-page-local.ui:100
+msgid "_Username"
+msgstr "_Ulanyjy ady"
+
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.ui:53
+#: gnome-initial-setup/pages/password/gis-password-page.ui:31
+msgid "_Password"
+msgstr "_Açarsöz"
+
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.ui:99
+msgid "Enterprise domain or realm name"
+msgstr "Kärhana domeni ýa-da realm ady"
+
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.ui:126
+msgid "Domain Administrator Login"
+msgstr "Domen administratorynyň girişi"
+
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.ui:141
+msgid ""
+"In order to use enterprise logins, this computer needs to be enrolled in a "
+"domain. Please have your network administrator type the domain password "
+"here, and choose a unique computer name for your computer."
+msgstr ""
+"Kärhana girişlerini ulanmak üçin bu kompýuter domene ýazylmaly. Tor "
+"administratoryňyz domen açarsözüni şu ýere girizsin we kompýuteriňiz üçin "
+"gaýtalanmaýan at saýlaň."
+
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.ui:179
+msgid "_Computer"
+msgstr "_Kompýuter"
+
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.ui:203
+msgid "Administrator _Name"
+msgstr "Administrator _ady"
+
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.ui:227
+msgid "Administrator Password"
+msgstr "Administrator açarsözi"
+
+#: gnome-initial-setup/pages/account/gis-account-page-enterprise.ui:260
+msgid "C_ontinue"
+msgstr "_Dowam et"
+
+#: gnome-initial-setup/pages/account/gis-account-page-local.c:319
+msgid "We need a few details to complete setup."
+msgstr "Sazlamany tamamlamak üçin birnäçe maglumat gerek."
+
+#: gnome-initial-setup/pages/account/gis-account-page-local.c:474
+msgid "Administrator"
+msgstr "Administrator"
+
+#: gnome-initial-setup/pages/account/gis-account-page-local.c:480
+#: gnome-initial-setup/pages/account/gis-account-page-local.c:523
+#, c-format
+msgid "Failed to create user '%s': "
+msgstr "'%s' ulanyjysyny döredip bolmady: "
+
+#: gnome-initial-setup/pages/account/gis-account-page-local.ui:28
+msgid "Change Avatar"
+msgstr "Awatary üýtget"
+
+#: gnome-initial-setup/pages/account/gis-account-page-local.ui:46
+msgid "Remove Avatar"
+msgstr "Awatary aýyr"
+
+#: gnome-initial-setup/pages/account/gis-account-page-local.ui:64
+#: gnome-initial-setup/pages/account/gis-account-page.c:274
+msgid "About You"
+msgstr "Siz barada"
+
+#: gnome-initial-setup/pages/account/gis-account-page-local.ui:65
+msgid "Please provide a name and username. You can choose a picture too."
+msgstr "At we ulanyjy adyny giriziň. Surat hem saýlap bilersiňiz."
+
+#: gnome-initial-setup/pages/account/gis-account-page-local.ui:77
+msgid "_Full Name"
+msgstr "_Doly ady"
+
+#: gnome-initial-setup/pages/account/gis-account-page-local.ui:152
+msgid "Set up _parental controls for this user"
+msgstr "Bu ulanyjy üçin _ene-atanyň gözegçiligini sazla"
+
+#: gnome-initial-setup/pages/account/gis-account-page-local.ui:158
+msgid "For use by a parent or supervisor, who must set up their own password."
+msgstr "Öz açarsözüni bellemeli ene-ata ýa-da gözegçi üçin."
+
+#: gnome-initial-setup/pages/account/gis-account-page.ui:32
+msgid "_Enterprise Login"
+msgstr "_Kärhana girişi"
+
+#: gnome-initial-setup/pages/account/gis-account-page.ui:41
+msgid "Go online to set up Enterprise Login."
+msgstr "Kärhana girişini sazlamak üçin internete birigiň."
+
+#: gnome-initial-setup/pages/account/um-realm-manager.c:310
+msgid "Cannot automatically join this type of domain"
+msgstr "Bu görnüşli domene awtomatik goşulyp bolmaýar"
+
+#: gnome-initial-setup/pages/account/um-realm-manager.c:373
+#, c-format
+msgid "No such domain or realm found"
+msgstr "Şeýle domen ýa-da realm tapylmady"
+
+#: gnome-initial-setup/pages/account/um-realm-manager.c:782
+#: gnome-initial-setup/pages/account/um-realm-manager.c:796
+#, c-format
+msgid "Cannot log in as %s at the %s domain"
+msgstr "%2$s domeninde %1$s hökmünde girip bolmaýar"
+
+#: gnome-initial-setup/pages/account/um-realm-manager.c:788
+msgid "Invalid password, please try again"
+msgstr "Açarsöz nädogry, täzeden synanyşyň"
+
+#: gnome-initial-setup/pages/account/um-realm-manager.c:801
+#, c-format
+msgid "Couldn’t connect to the %s domain: %s"
+msgstr "%s domenine birigip bolmady: %s"
+
+#: gnome-initial-setup/pages/account/um-utils.c:153
+msgid "Sorry, that user name isn’t available. Please try another."
+msgstr "Bagyşlaň, bu ulanyjy ady elýeterli däl. Başgasyny synap görüň."
+
+#: gnome-initial-setup/pages/account/um-utils.c:156
+#, c-format
+msgid "The username is too long."
+msgstr "Ulanyjy ady gaty uzyn."
+
+#: gnome-initial-setup/pages/account/um-utils.c:159
+msgid "The username must start with a lower case letter from a-z."
+msgstr "Ulanyjy ady a-z aralygyndaky kiçi harp bilen başlanmaly."
+
+#: gnome-initial-setup/pages/account/um-utils.c:162
+msgid "That username isn’t available. Please try another."
+msgstr "Bu ulanyjy ady elýeterli däl. Başgasyny synap görüň."
+
+#: gnome-initial-setup/pages/account/um-utils.c:165
+msgid ""
+"The username should only consist of lower case letters from a-z, digits, and"
+" the following characters: - _"
+msgstr ""
+"Ulanyjy ady diňe a-z aralygyndaky kiçi harplardan, sanlardan we şu "
+"belgilerden ybarat bolmaly: - _"
+
+#: gnome-initial-setup/pages/account/um-utils.c:169
+msgid "This will be used to name your home folder and can’t be changed."
+msgstr "Bu öý bukjaňyzyň adyna ulanylar we soň üýtgedip bolmaýar."
+
+#: gnome-initial-setup/pages/keyboard/cc-input-chooser.c:243
+msgid "Preview"
+msgstr "Öňünden gör"
+
+#: gnome-initial-setup/pages/keyboard/cc-input-chooser.c:307
+#: gnome-initial-setup/pages/language/cc-language-chooser.c:222
+msgid "More…"
+msgstr "Ýene…"
+
+#: gnome-initial-setup/pages/keyboard/cc-input-chooser.c:329
+msgid "No inputs found"
+msgstr "Giriş usuly tapylmady"
+
+#: gnome-initial-setup/pages/keyboard/gis-keyboard-page.c:502
+#: gnome-initial-setup/pages/keyboard/gis-keyboard-page.ui:15
+msgid "Typing"
+msgstr "Ýazmak"
+
+#: gnome-initial-setup/pages/keyboard/gis-keyboard-page.ui:16
+msgid "Select your keyboard layout or an input method."
+msgstr "Klawiatura ýerleşişini ýa-da giriş usulyny saýlaň."
+
+#: gnome-initial-setup/pages/keyboard/input-chooser.ui:8
+msgid "Search keyboards and input methods"
+msgstr "Klawiaturalary we giriş usullaryny gözle"
+
+#: gnome-initial-setup/pages/language/cc-language-chooser.c:242
+msgid "No languages found"
+msgstr "Dil tapylmady"
+
+#: gnome-initial-setup/pages/language/gis-language-page.c:261
+msgid "Welcome"
+msgstr "Hoş geldiňiz"
+
+#: gnome-initial-setup/pages/language/gis-welcome-widget.c:132
+msgid "Welcome!"
+msgstr "Hoş geldiňiz!"
+
+#: gnome-initial-setup/pages/network/gis-network-page.c:297
+msgctxt "Wireless access point"
+msgid "Other…"
+msgstr "Başga…"
+
+#: gnome-initial-setup/pages/network/gis-network-page.c:379
+msgid "Wireless networking is disabled"
+msgstr "Simsiz tor öçürilen"
+
+#: gnome-initial-setup/pages/network/gis-network-page.c:386
+msgid "Checking for available wireless networks"
+msgstr "Elýeterli simsiz torlar barlanýar"
+
+#: gnome-initial-setup/pages/network/gis-network-page.c:781
+msgid "Network"
+msgstr "Tor"
+
+#: gnome-initial-setup/pages/network/gis-network-page.ui:15
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+#: gnome-initial-setup/pages/network/gis-network-page.ui:16
+msgid ""
+"Connecting to the internet helps you get new apps, information, and other "
+"upgrades. It also helps set the time and your location automatically."
+msgstr ""
+"Internete birikmek täze programmalary, maglumatlary we beýleki täzelenmeleri"
+" almaga kömek edýär. Wagty we ýerleşýän ýeriňizi awtomatik bellemäge hem "
+"kömek edýär."
+
+#: gnome-initial-setup/pages/network/gis-network-page.ui:57
+msgid "No wireless available"
+msgstr "Simsiz tor ýok"
+
+#: gnome-initial-setup/pages/network/gis-network-page.ui:70
+msgid "Turn On"
+msgstr "Aç"
+
+#: gnome-initial-setup/pages/parental-controls/gis-parental-controls-page.c:106
+#, c-format
+msgid "Parental Controls for %s"
+msgstr "%s üçin ene-atanyň gözegçiligi"
+
+#: gnome-initial-setup/pages/parental-controls/gis-parental-controls-page.c:108
+msgid "Set restrictions on what this user can run or install."
+msgstr ""
+"Bu ulanyjynyň näme işledip ýa-da gurnap biljekdigine çäklendirme goýuň."
+
+#: gnome-initial-setup/pages/parental-controls/gis-parental-controls-page.c:209
+msgid "Parental Controls"
+msgstr "Ene-atanyň gözegçiligi"
+
+#: gnome-initial-setup/pages/password/gis-password-page.c:94
+#, c-format
+msgid "Set a Password for %s"
+msgstr "%s üçin açarsöz belläň"
+
+#: gnome-initial-setup/pages/password/gis-password-page.c:96
+msgid "Be careful not to lose your password."
+msgstr "Açarsözüňizi ýitirmezlige seresap boluň."
+
+#: gnome-initial-setup/pages/password/gis-password-page.c:101
+msgid "Set a Parent Password"
+msgstr "Ene-ata açarsözüni belläň"
+
+#: gnome-initial-setup/pages/password/gis-password-page.c:103
+#, c-format
+msgid "This password will control access to the parental controls for %s."
+msgstr "Bu açarsöz %s üçin ene-atanyň gözegçiligine girişi dolandyrar."
+
+#: gnome-initial-setup/pages/password/gis-password-page.c:246
+msgid "The passwords do not match."
+msgstr "Açarsözler gabat gelmeýär."
+
+#: gnome-initial-setup/pages/password/gis-password-page.c:421
+msgid "Password"
+msgstr "Açarsöz"
+
+#: gnome-initial-setup/pages/password/gis-password-page.ui:68
+msgid "_Confirm Password"
+msgstr "Açarsözi _tassykla"
+
+#: gnome-initial-setup/pages/password/gis-password-page.ui:92
+msgid "Password _Hint"
+msgstr "Açarsöz _ýatlatmasy"
+
+#: gnome-initial-setup/pages/password/gis-password-page.ui:103
+msgid "Password hint will be shown in case you forget your password."
+msgstr "Açarsözüňizi ýatdan çykarsaňyz, açarsöz ýatlatmasy görkeziler."
+
+#: gnome-initial-setup/pages/password/pw-utils.c:81
+msgctxt "Password hint"
+msgid "The new password needs to be different from the old one."
+msgstr "Täze açarsöz köne açarsözden tapawutly bolmaly."
+
+#: gnome-initial-setup/pages/password/pw-utils.c:83
+msgctxt "Password hint"
+msgid ""
+"This password is very similar to your last one. Try changing some letters "
+"and numbers."
+msgstr ""
+"Bu açarsöz soňky açarsözüňize gaty meňzeýär. Käbir harplary we sanlary "
+"üýtgedip görüň."
+
+#: gnome-initial-setup/pages/password/pw-utils.c:85
+#: gnome-initial-setup/pages/password/pw-utils.c:93
+msgctxt "Password hint"
+msgid ""
+"This password is very similar to your last one. Try changing the password a "
+"bit more."
+msgstr ""
+"Bu açarsöz soňky açarsözüňize gaty meňzeýär. Açarsözi has köp üýtgedip "
+"görüň."
+
+#: gnome-initial-setup/pages/password/pw-utils.c:87
+msgctxt "Password hint"
+msgid ""
+"This is a weak password. A password without your user name would be "
+"stronger."
+msgstr "Bu gowşak açarsöz. Ulanyjy adyňyz bolmadyk açarsöz has berk bolar."
+
+#: gnome-initial-setup/pages/password/pw-utils.c:89
+msgctxt "Password hint"
+msgid "This is a weak password. Try to avoid using your name in the password."
+msgstr "Bu gowşak açarsöz. Açarsözde adyňyzy ulanmazlyga çalşyň."
+
+#: gnome-initial-setup/pages/password/pw-utils.c:91
+msgctxt "Password hint"
+msgid ""
+"This is a weak password. Try to avoid some of the words included in the "
+"password."
+msgstr "Bu gowşak açarsöz. Açarsözdäki käbir sözlerden gaça duruň."
+
+#: gnome-initial-setup/pages/password/pw-utils.c:95
+msgctxt "Password hint"
+msgid "This is a weak password. Try to avoid common words."
+msgstr "Bu gowşak açarsöz. Umumy sözlerden gaça duruň."
+
+#: gnome-initial-setup/pages/password/pw-utils.c:97
+msgctxt "Password hint"
+msgid "This is a weak password. Try to avoid reordering existing words."
+msgstr ""
+"Bu gowşak açarsöz. Bar bolan sözleriň tertibini çalyşmakdan gaça duruň."
+
+#: gnome-initial-setup/pages/password/pw-utils.c:99
+msgctxt "Password hint"
+msgid "This is a weak password. Try to use more numbers."
+msgstr "Bu gowşak açarsöz. Has köp san ulanyň."
+
+#: gnome-initial-setup/pages/password/pw-utils.c:101
+msgctxt "Password hint"
+msgid "This is a weak password. Try to use more uppercase letters."
+msgstr "Bu gowşak açarsöz. Has köp baş harp ulanyň."
+
+#: gnome-initial-setup/pages/password/pw-utils.c:103
+msgctxt "Password hint"
+msgid "This is a weak password. Try to use more lowercase letters."
+msgstr "Bu gowşak açarsöz. Has köp kiçi harp ulanyň."
+
+#: gnome-initial-setup/pages/password/pw-utils.c:105
+msgctxt "Password hint"
+msgid ""
+"This is a weak password. Try to use more special characters, like "
+"punctuation."
+msgstr "Bu gowşak açarsöz. Dyngy belgileri ýaly has köp ýörite belgi ulanyň."
+
+#: gnome-initial-setup/pages/password/pw-utils.c:107
+msgctxt "Password hint"
+msgid ""
+"This is a weak password. Try to use a mixture of letters, numbers and "
+"punctuation."
+msgstr ""
+"Bu gowşak açarsöz. Harplaryň, sanlaryň we dyngy belgileriniň garyndysyny "
+"ulanyň."
+
+#: gnome-initial-setup/pages/password/pw-utils.c:109
+msgctxt "Password hint"
+msgid "This is a weak password. Try to avoid repeating the same character."
+msgstr "Bu gowşak açarsöz. Şol bir belgini gaýtalamakdan gaça duruň."
+
+#: gnome-initial-setup/pages/password/pw-utils.c:111
+msgctxt "Password hint"
+msgid ""
+"This is a weak password. Try to avoid repeating the same type of character: "
+"you need to mix up letters, numbers and punctuation."
+msgstr ""
+"Bu gowşak açarsöz. Şol bir görnüşli belgileri gaýtalamakdan gaça duruň: "
+"harplary, sanlary we dyngy belgilerini garyşdyrmaly."
+
+#: gnome-initial-setup/pages/password/pw-utils.c:113
+msgctxt "Password hint"
+msgid "This is a weak password. Try to avoid sequences like 1234 or abcd."
+msgstr "Bu gowşak açarsöz. 1234 ýa-da abcd ýaly yzygiderliklerden gaça duruň."
+
+#: gnome-initial-setup/pages/password/pw-utils.c:115
+msgctxt "Password hint"
+msgid ""
+"This is a weak password. Try to add more letters, numbers and punctuation."
+msgstr "Bu gowşak açarsöz. Has köp harp, san we dyngy belgisini goşuň."
+
+#: gnome-initial-setup/pages/password/pw-utils.c:117
+msgctxt "Password hint"
+msgid "Mix uppercase and lowercase and try to use a number or two."
+msgstr "Baş we kiçi harplary garyşdyryň we bir-iki san ulanyň."
+
+#: gnome-initial-setup/pages/password/pw-utils.c:119
+msgctxt "Password hint"
+msgid ""
+"Adding more letters, numbers and punctuation will make the password "
+"stronger."
+msgstr "Has köp harp, san we dyngy belgisini goşmak açarsözi berkleşdirer."
+
+#: gnome-initial-setup/pages/privacy/gis-privacy-page.c:70
+#, c-format
+msgid ""
+"Sends technical reports that do not contain personal information. Data is "
+"collected by %1$s (<a href='%2$s'>privacy policy</a>)."
+msgstr ""
+"Şahsy maglumat saklamaýan tehniki hasabatlary iberýär. Maglumatlary %1$s "
+"ýygnaýar (<a href='%2$s'>gizlinlik syýasaty</a>)."
+
+#: gnome-initial-setup/pages/privacy/gis-privacy-page.c:82
+#, c-format
+msgid ""
+"Sends technical reports that do not contain personal information. Data is "
+"collected by %s."
+msgstr ""
+"Şahsy maglumat saklamaýan tehniki hasabatlary iberýär. Maglumatlary %s "
+"ýygnaýar."
+
+#: gnome-initial-setup/pages/privacy/gis-privacy-page.c:125
+msgid "Allows apps to determine your geographical location."
+msgstr ""
+"Programmalara geografik ýerleşýän ýeriňizi kesgitlemäge rugsat berýär."
+
+#: gnome-initial-setup/pages/privacy/gis-privacy-page.c:171
+#: gnome-initial-setup/pages/privacy/gis-privacy-page.ui:14
+msgid "Privacy"
+msgstr "Gizlinlik"
+
+#: gnome-initial-setup/pages/privacy/gis-privacy-page.ui:27
+msgid "Location Services"
+msgstr "Ýerleşiş hyzmatlary"
+
+#: gnome-initial-setup/pages/privacy/gis-privacy-page.ui:59
+msgid "Automatic Problem Reporting"
+msgstr "Meseleler barada awtomatik habar bermek"
+
+#: gnome-initial-setup/pages/privacy/gis-privacy-page.ui:91
+msgid "Privacy controls can be changed at any time from the Settings app."
+msgstr ""
+"Gizlinlik sazlamalaryny islän wagtyňyz Sazlamalar programmasyndan üýtgedip "
+"bilersiňiz."
+
+#: gnome-initial-setup/pages/software/gis-software-page.c:127
+#: gnome-initial-setup/pages/software/gis-software-page.ui:11
+msgid "Third-Party Repositories"
+msgstr "Üçünji tarap ammarlary"
+
+#: gnome-initial-setup/pages/software/gis-software-page.c:129
+#, c-format
+msgid ""
+"Third-party repositories provide access to additional software from selected"
+" <a href='%s'>external sources</a>, including popular apps and drivers that "
+"are important for some devices. Some proprietary software is included."
+msgstr ""
+"Üçünji tarap ammarlary saýlanan <a href='%s'>daşky çeşmelerden</a> goşmaça "
+"programmalara, şol sanda meşhur programmalara we käbir enjamlar üçin möhüm "
+"draýwerlere girişi üpjün edýär. Käbir eýeçilikli programmalar hem bar."
+
+#: gnome-initial-setup/pages/software/gis-software-page.c:131
+msgid ""
+"Third-party repositories provide access to additional software from selected"
+" external sources, including popular apps and drivers that are important for"
+" some devices. Some proprietary software is included."
+msgstr ""
+"Üçünji tarap ammarlary saýlanan daşky çeşmelerden goşmaça programmalara, şol"
+" sanda meşhur programmalara we käbir enjamlar üçin möhüm draýwerlere girişi "
+"üpjün edýär. Käbir eýeçilikli programmalar hem bar."
+
+#: gnome-initial-setup/pages/software/gis-software-page.c:143
+msgid "_Disable Third-Party Repositories"
+msgstr "Üçünji tarap ammarlaryny _öçür"
+
+#: gnome-initial-setup/pages/software/gis-software-page.c:148
+msgid "_Enable Third-Party Repositories"
+msgstr "Üçünji tarap ammarlaryny _aç"
+
+#: gnome-initial-setup/pages/summary/gis-summary-page.c:211
+msgid "Setup Failed"
+msgstr "Sazlama şowsuz boldy"
+
+#: gnome-initial-setup/pages/summary/gis-summary-page.c:213
+msgid "Close"
+msgstr "Ýap"
+
+#: gnome-initial-setup/pages/summary/gis-summary-page.c:239
+#, c-format
+msgid "_Start Using %s"
+msgstr "%s ulanyp _başla"
+
+#: gnome-initial-setup/pages/summary/gis-summary-page.c:246
+#, c-format
+msgid "%s is ready to be used."
+msgstr "%s ulanmaga taýýar."
+
+#: gnome-initial-setup/pages/summary/gis-summary-page.c:270
+msgid "Setup Complete"
+msgstr "Sazlama tamamlandy"
+
+#: gnome-initial-setup/pages/summary/gis-summary-page.ui:7
+msgid "All done!"
+msgstr "Hemmesi taýýar!"
+
+#: gnome-initial-setup/pages/timezone/gis-location-entry.c:117
+msgid "Search cities"
+msgstr "Şäherleri gözle"
+
+#: gnome-initial-setup/pages/timezone/gis-location-entry.c:549
+#: gnome-initial-setup/pages/timezone/gis-location-entry.c:581
+#, c-format
+msgid "%s, %s"
+msgstr "%s, %s"
+
+#: gnome-initial-setup/pages/timezone/gis-timezone-page.c:260
+#, c-format
+msgctxt "timezone loc"
+msgid "%s, %s"
+msgstr "%s, %s"
+
+#: gnome-initial-setup/pages/timezone/gis-timezone-page.c:296
+msgid "UTC%:::z"
+msgstr "UTC%:::z"
+
+#: gnome-initial-setup/pages/timezone/gis-timezone-page.c:300
+msgid "%l:%M %p"
+msgstr "%l:%M %p"
+
+#: gnome-initial-setup/pages/timezone/gis-timezone-page.c:303
+msgid "%R"
+msgstr "%R"
+
+#: gnome-initial-setup/pages/timezone/gis-timezone-page.c:306
+#, c-format
+msgctxt "timezone map"
+msgid "%s (%s)"
+msgstr "%s (%s)"
+
+#: gnome-initial-setup/pages/timezone/gis-timezone-page.c:467
+#: gnome-initial-setup/pages/timezone/gis-timezone-page.ui:12
+msgid "Time Zone"
+msgstr "Sagat guşagy"
+
+#: gnome-initial-setup/pages/timezone/gis-timezone-page.ui:13
+msgid ""
+"The time zone will be set automatically if your location can be found. You "
+"can also search for a city to set it yourself."
+msgstr ""
+"Ýerleşýän ýeriňiz tapylsa, sagat guşagy awtomatik bellener. Ony özüňiz "
+"bellemek üçin şäher hem gözläp bilersiňiz."
+
+#: gnome-initial-setup/pages/timezone/gis-timezone-page.ui:44
+msgid "Please search for a nearby city"
+msgstr "Golaýdaky şäheri gözläň"
+
+#: gnome-initial-setup/pages/welcome/gis-welcome-page.c:62
+#, c-format
+msgid "Welcome to %s !"
+msgstr "%s  hoş geldiňiz!"
+
+#: gnome-initial-setup/pages/welcome/gis-welcome-page.ui:4
+msgid "Setup"
+msgstr "Sazlama"
+
+#: gnome-initial-setup/pages/welcome/gis-welcome-page.ui:32
+msgid ""
+"Setup will guide you through making an account and enabling some features. "
+"We’ll have you up and running in no time."
+msgstr ""
+"Sazlama size hasap döretmekde we käbir aýratynlyklary açmakda ýol görkezer. "
+"Gysga wagtda işe başlarsyňyz."
+
+#: gnome-initial-setup/pages/welcome/gis-welcome-page.ui:36
+msgid "_Start Setup"
+msgstr "Sazlamany _başla"
+
+#: po/EXTRA_STRINGS.sh:1
+msgid "Force live user mode"
+msgstr "Göni ulanyjy tertibini mejbury ulan"
+
+#: po/EXTRA_STRINGS.sh:2
+msgid "Force OEM mode"
+msgstr "OEM tertibini mejbury ulan"
+
+#: po/EXTRA_STRINGS.sh:3
+msgid "Try or Install?"
+msgstr "Synap görmek ýa-da gurnamak?"
+
+#: po/EXTRA_STRINGS.sh:4
+#, sh-format
+msgid ""
+"You can try a temporary version of ${NAME} without making changes to the computer. If you decide to install later, just launch the installer from the Activities view.\n"
+"\n"
+"        Alternatively, choose install to launch the installer."
+msgstr ""
+"${NAME}-yň wagtlaýyn görnüşini kompýuterde üýtgeşme etmezden synap görüp bilersiňiz. Soňra gurnamak isleseňiz, gurnaýjyny Işjeňlikler görnüşinden açyň.\n"
+"\n"
+"        Ýa-da gurnaýjyny açmak üçin gurnamagy saýlaň."
+
+#: po/EXTRA_STRINGS.sh:7
+msgid "Install to Disk…"
+msgstr "Diske gurna…"
+
+#: po/EXTRA_STRINGS.sh:8
+#, sh-format
+msgid "Try ${NAME}"
+msgstr "${NAME} synap gör"
+
+#: po/EXTRA_STRINGS.sh:9
+#, sh-format
+msgid "Install ${PRETTY_NAME}"
+msgstr "${PRETTY_NAME} gurna"

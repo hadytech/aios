@@ -1,0 +1,566 @@
+{
+"0": [
+"GNU General Public License, 2-nji wersiýa ýa-da soňrakysy",
+"GNU General Public License, 2-versiya yaki songraqı"
+],
+"1": [
+"GNU General Public License, 3-nji wersiýa ýa-da soňrakysy",
+"GNU General Public License, 3-versiya yaki songraqı"
+],
+"2": [
+"GNU Lesser General Public License, 2.1 wersiýa ýa-da soňrakysy",
+"GNU Lesser General Public License, 2.1 versiya yaki songraqı"
+],
+"3": [
+"GNU Lesser General Public License, 3-nji wersiýa ýa-da soňrakysy",
+"GNU Lesser General Public License, 3-versiya yaki songraqı"
+],
+"4": [
+"BSD 2-Clause License",
+"BSD 2-Clause License"
+],
+"5": [
+"The MIT License (MIT)",
+"The MIT License (MIT)"
+],
+"6": [
+"Artistic License 2.0",
+"Artistic License 2.0"
+],
+"7": [
+"GNU General Public License, diňe 2-nji wersiýa",
+"GNU General Public License, tek 2-versiya"
+],
+"8": [
+"GNU General Public License, diňe 3-nji wersiýa",
+"GNU General Public License, tek 3-versiya"
+],
+"9": [
+"GNU Lesser General Public License, diňe 2.1 wersiýa",
+"GNU Lesser General Public License, tek 2.1 versiya"
+],
+"10": [
+"GNU Lesser General Public License, diňe 3-nji wersiýa",
+"GNU Lesser General Public License, tek 3-versiya"
+],
+"11": [
+"GNU Affero General Public License, 3-nji wersiýa ýa-da soňrakysy",
+"GNU Affero General Public License, 3-versiya yaki songraqı"
+],
+"12": [
+"GNU Affero General Public License, diňe 3-nji wersiýa",
+"GNU Affero General Public License, tek 3-versiya"
+],
+"13": [
+"BSD 3-Clause License",
+"BSD 3-Clause License"
+],
+"14": [
+"Apache License, Version 2.0",
+"Apache License, Version 2.0"
+],
+"15": [
+"Mozilla Public License 2.0",
+"Mozilla Public License 2.0"
+],
+"16": [
+"BSD Zero-Clause License",
+"BSD Zero-Clause License"
+],
+"17": [
+"Kod awtory",
+"Kod avtorı"
+],
+"18": [
+"Dizaýn awtory",
+"Dizayn avtorı"
+],
+"19": [
+"Çeperçilik işiniň awtory",
+"Bezäk işi avtorı"
+],
+"20": [
+"Resminamalaryň awtory",
+"Hujjatla avtorı"
+],
+"21": [
+"Terjime eden",
+"Tarjima qılğan"
+],
+"22": [
+"Bu programma hiç hili kepilliksiz berilýär. Jikme-jiklikler üçin <a href=\"%s\">%s</a> serediň.",
+"Bu ilava heç qanday kafalatsız berilädir. Tafsilatla üçün <a href=\"%s\">%s</a> gä qarang."
+],
+"23": [
+"Bu programma",
+"Bu ilava"
+],
+"24": [
+"Wersiýa %s",
+"Versiya %s"
+],
+"25": [
+"Çykyş bellikleri derňelip bilinmedi:",
+"Reliz eslätmälärini tahlil qılıp bolmadı:"
+],
+"26": [
+"Setir: %d, belgi: %d",
+"Qator: %d, belgi: %d"
+],
+"27": [
+"Alyş-çalyş buferine göçürildi",
+"Almaşuv buferigä nusxalandı"
+],
+"28": [
+"Näsazlyk maglumatyny saklap bolmady",
+"Nasazlıq maʼlumatını saqlap bolmadı"
+],
+"29": [
+"Ýap",
+"Yapış"
+],
+"30": [
+"Näsazlyk maglumatyny sakla",
+"Nasazlıq maʼlumatını saqlaş"
+],
+"31": [
+"%s tarapyndan beýleki programmalar",
+"%s tärepidän başqa ilavala"
+],
+"32": [
+"Beýleki programmalar",
+"Başqa ilavala"
+],
+"33": [
+"Barada",
+"Haqıda"
+],
+"34": [
+"Näme _täze",
+"Nemä _yangı"
+],
+"35": [
+"_Jikme-jiklikler",
+"_Tafsilatla"
+],
+"36": [
+"_Web sahypa",
+"_Veb sayt"
+],
+"37": [
+"_Goldaw soraglary",
+"_Yardam savalları"
+],
+"38": [
+"Mesele barada _habar ber",
+"Muammo haqıda _xabar beriş"
+],
+"39": [
+"_Näsazlyklary düzetmek",
+"_Nasazlıqlanı tüzätiş"
+],
+"40": [
+"_Minnetdarlyk",
+"_Minnatdarlıq"
+],
+"41": [
+"_Hukuk",
+"_Huquqiy"
+],
+"42": [
+"_Sag bolsunlar",
+"_Rahmatla"
+],
+"43": [
+"Näme täze",
+"Nemä yangı"
+],
+"44": [
+"Jikme-jiklikler",
+"Tafsilatla"
+],
+"45": [
+"Näsazlyklary düzetmek",
+"Nasazlıqlanı tüzätiş"
+],
+"46": [
+"Näsazlyklary düzetmäge kömek üçin näsazlyk maglumatyňyzy görüp bilersiňiz. Mesele barada habar bereniňizde bu maglumaty programma işläp düzüjilerine bermek duş gelen meseleleriňizi anyklamaga kömek edip biler.",
+"Nasazlıqlanı tüzätişgä yardam üçün nasazlıq maʼlumatınggıznı körä alasız. Muammo haqıda xabar bergäningizdä bu maʼlumatnı ilava işläp çıquvçılarıgä beriş duç kelgän muammolanı aniqlaşgä yardam berişi mumkin."
+],
+"47": [
+"_Näsazlyk maglumaty",
+"_Nasazlıq maʼlumatı"
+],
+"48": [
+"Näsazlyk maglumaty",
+"Nasazlıq maʼlumatı"
+],
+"49": [
+"Teksti _göçür",
+"Matnnı _nusxalaş"
+],
+"50": [
+"Başga at bilen _sakla…",
+"Başqa at bilän _saqlaş…"
+],
+"51": [
+"Minnetdarlyk",
+"Minnatdarlıq"
+],
+"52": [
+"Hukuk",
+"Huquqiy"
+],
+"53": [
+"Sag bolsunlar",
+"Rahmatla"
+],
+"54": [
+"Ekran suraty alyş-çalyş buferine göçürildi",
+"Ekran suratı almaşuv buferigä nusxalandı"
+],
+"55": [
+"Uýgunlaşýan öňünden görmek",
+"Moslaşuvçan aldındän körüş"
+],
+"56": [
+"Displeý",
+"Displey"
+],
+"57": [
+"Enjam",
+"Qurılma"
+],
+"58": [
+"Ini",
+"Eni"
+],
+"59": [
+"Beýikligi",
+"Bälandligi"
+],
+"60": [
+"Öwür",
+"Aylantırış"
+],
+"61": [
+"Çepe öwür",
+"Çapqa aylantırış"
+],
+"62": [
+"Saga öwür",
+"Ongğa aylantırış"
+],
+"63": [
+"Gabyk",
+"Qabıq"
+],
+"64": [
+"Taýýar sazlama",
+"Tayyar sazlama"
+],
+"65": [
+"Ýokarky panel",
+"Yuqarı panel"
+],
+"66": [
+"Aşaky panel",
+"Astqı panel"
+],
+"67": [
+"Penjire dolandyryşlary",
+"Ayna başqaruvları"
+],
+"68": [
+"Görnüş",
+"Köriniş"
+],
+"69": [
+"Sygdyrmak üçin ölçegle",
+"Siğdırış üçün masştabla"
+],
+"70": [
+"Gyrasyny bellet",
+"Çetini belgilä"
+],
+"71": [
+"Gapdal paneli aç/ýap",
+"Yan panelni açış/yapış"
+],
+"72": [
+"Çyk",
+"Çıqış"
+],
+"73": [
+"Ekran suratyny al",
+"Ekran suratı alış"
+],
+"74": [
+"Iş stoly gabygy",
+"Iş stoli qabığı"
+],
+"75": [
+"Mobil gabyk",
+"Mobil qabıq"
+],
+"76": [
+"Phosh",
+"Phosh"
+],
+"77": [
+"Doly ekran",
+"Toliq ekran"
+],
+"78": [
+"Ýörite",
+"Maxsus"
+],
+"79": [
+"Umumy telefon",
+"Umumiy telefon"
+],
+"80": [
+"Umumy planşet",
+"Umumiy planşet"
+],
+"81": [
+"OnePlus 6",
+"OnePlus 6"
+],
+"82": [
+"OnePlus 6T",
+"OnePlus 6T"
+],
+"83": [
+"Ýörite",
+"Maxsus"
+],
+"84": [
+"%s awatary",
+"%s avatarı"
+],
+"85": [
+"Yza",
+"Arqagä"
+],
+"86": [
+"Gözle",
+"Izläş"
+],
+"87": [
+"Ulan",
+"Qollaş"
+],
+"88": [
+"Saýlaw ýok",
+"Saylav yoq"
+],
+"89": [
+"Garaňkyny saýla",
+"Qaranğını saylaş"
+],
+"90": [
+"Ýagtyny saýla",
+"Yarığını saylaş"
+],
+"91": [
+"Gök",
+"Kök"
+],
+"92": [
+"Mämişi gök",
+"Firuza"
+],
+"93": [
+"Ýaşyl",
+"Yaşıl"
+],
+"94": [
+"Sary",
+"Sarı"
+],
+"95": [
+"Mämişi",
+"Narınçı"
+],
+"96": [
+"Gyzyl",
+"Qızıl"
+],
+"97": [
+"Gülgüne",
+"Pumbä"
+],
+"98": [
+"Benewşe",
+"Binafşa"
+],
+"99": [
+"Çal",
+"Kül rang"
+],
+"100": [
+"Adwaita",
+"Adwaita"
+],
+"101": [
+"Ulgam daşky görnüşi",
+"Tizim körinişi"
+],
+"102": [
+"Bu programma üçin sazlamalary üýtget. Inspektor ýapylanda olar dikeldiler.",
+"Bu ilava üçün sazlamalanı özgärting. Inspektor yapılğanda ula asılıgä qaytadır."
+],
+"103": [
+"Ulgam reňk shemalaryny goldaýar",
+"Tizim rang sxemaların qollaydır"
+],
+"104": [
+"Saýlanan reňk shemasy",
+"Saylanğan rang sxeması"
+],
+"105": [
+"Esasy reňk",
+"Urğu rangi"
+],
+"106": [
+"Ulgam esasy reňkleri goldaýar",
+"Tizim urğu ranglarını qollaydır"
+],
+"107": [
+"Saýlanan esasy reňk",
+"Saylanğan urğu rangi"
+],
+"108": [
+"Elýeterlilik",
+"Maxsus imkaniyatla"
+],
+"109": [
+"Ýokary kontrast",
+"Yuqarı kontrast"
+],
+"110": [
+"Mobil gurşawy simulirlemek üçin programmany belli ekran ölçeglerinde synap görüň. Öňünden görkezişi goldanylýan islendik penjirede göni Shift+Ctrl+M arkaly açyň",
+"Mobil muhitni simulyatsiya qılış üçün ilavanı maʼlum ekran ölçämläridä sınap köring. Aldındän körüşni qollanadığan istälgän aynada toğrıdan-toğrı Shift+Ctrl+M bilän açıng"
+],
+"111": [
+"Paroly gizle",
+"Parolnı yaşırış"
+],
+"112": [
+"Paroly görkez",
+"Parolnı körsätiş"
+],
+"113": [
+"Caps Lock açyk",
+"Caps Lock yaqıq"
+],
+"114": [
+"Paroly _görkez",
+"Parolnı _körsätiş"
+],
+"115": [
+"Atsyz sahypa",
+"Atsız sahifa"
+],
+"116": [
+"Saýlawlar",
+"Sazlamala"
+],
+"117": [
+"Saýlawlary gözle",
+"Sazlamalanı izläş"
+],
+"118": [
+"Netije tapylmady",
+"Natija tapılmadı"
+],
+"119": [
+"Başga gözleg synap görüň",
+"Başqa izläşni sınap köring"
+],
+"120": [
+"Başga gözleg synap görüň.",
+"Başqa izläşni sınap köring."
+],
+"121": [
+"Penjiräni ýap",
+"Aynanı yapış"
+],
+"122": [
+"Ç",
+"Ç"
+],
+"123": [
+"S",
+"O"
+],
+"124": [
+"Klawiatura gysga ýollary",
+"Klaviatura qısqa yolları"
+],
+"125": [
+"Gysga ýollary gözle",
+"Qısqa yollanı izläş"
+],
+"126": [
+"Gysga ýol ýok",
+"Qısqa yol yoq"
+],
+"127": [
+"Goşmaça opsiýalar",
+"Qoşımça variantla"
+],
+"128": [
+"Açyk goýmalary gör",
+"Açıq tablanı körüş"
+],
+"129": [
+"%u goýma",
+"%u tab"
+],
+"130": [
+"Goýmalary gözle",
+"Tablanı izläş"
+],
+"131": [
+"Goýmalary gözle",
+"Tablanı izläş"
+],
+"132": [
+"Açyk goýma ýok",
+"Açıq tab yoq"
+],
+"133": [
+"Goýma tapylmady",
+"Tab tapılmadı"
+],
+"134": [
+"Täze _goýma",
+"Yangı _tab"
+],
+"135": [
+"Goýmany ýap",
+"Tabnı yapış"
+],
+"136": [
+"Habarnama peýda boldy: %s, düwmesi bar: %s",
+"Bildiriş payda boldı: %s, tugması bar: %s"
+],
+"137": [
+"Habarnama peýda boldy: %s",
+"Bildiriş payda boldı: %s"
+],
+"138": [
+"Habarnama peýda boldy, düwmesi bar: %s",
+"Bildiriş payda boldı, tugması bar: %s"
+],
+"139": [
+"Habarnama peýda boldy",
+"Bildiriş payda boldı"
+],
+"140": [
+"Ýap",
+"Yapış"
+]
+}

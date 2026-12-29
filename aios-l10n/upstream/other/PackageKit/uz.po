@@ -1,0 +1,1898 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PackageKit\n"
+"Report-Msgid-Bugs-To: packagekit@lists.freedesktop.org\n"
+"POT-Creation-Date: 2026-12-20 09:53+0100\n"
+"PO-Revision-Date: 2026-11-13 05:51+0000\n"
+"Last-Translator: AIOS translation team\n"
+"Language-Team: Uzbek (AIOS)\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: AIOS translation (AI-made, review by a native speaker before submitting)\n"
+
+#: client/pk-offline-update.c:167
+#, c-format
+msgid "%i%%"
+msgstr "%i%%"
+
+#: client/pk-offline-update.c:173
+msgid "Installing System Upgrade"
+msgstr "Tizim yangilanishi oʻrnatilmoqda"
+
+#: client/pk-offline-update.c:177
+msgid "Installing Updates"
+msgstr "Yangilanishlar oʻrnatilmoqda"
+
+#: client/pk-offline-update.c:214
+msgid "Shutting down after installing updates…"
+msgstr "Yangilanishlar oʻrnatilgach oʻchirilmoqda…"
+
+#: client/pk-offline-update.c:217
+msgid "Rebooting after installing updates…"
+msgstr "Yangilanishlar oʻrnatilgach qayta ishga tushirilmoqda…"
+
+#: client/pk-offline-update.c:434
+msgid "Installing updates; this could take a while..."
+msgstr "Yangilanishlar oʻrnatilmoqda; bu biroz vaqt olishi mumkin..."
+
+#: client/pk-offline-update.c:465
+msgid "Installing operating system upgrade; this could take a while..."
+msgstr ""
+"Operatsion tizim yangilanishi oʻrnatilmoqda; bu biroz vaqt olishi mumkin..."
+
+#: client/pkgc-context.c:130
+msgid "The daemon crashed mid-transaction!"
+msgstr "Xizmat tranzaksiya oʻrtasida ishdan chiqdi!"
+
+#: client/pkgc-manage.c:83
+msgid "Only download the packages, do not change anything"
+msgstr "Faqat paketlarni yuklab olish, hech narsani oʻzgartirmaslik"
+
+#: client/pkgc-manage.c:90
+msgid ""
+"Download everything and schedule it to be applied offline, while the system "
+"restarts"
+msgstr ""
+"Hammasini yuklab olish va tizim qayta ishga tushganda oflayn qoʻllashni "
+"rejalashtirish"
+
+#: client/pkgc-manage.c:97
+msgid "Allow package downgrades"
+msgstr "Paketlarni eski versiyaga qaytarishga ruxsat berish"
+
+#: client/pkgc-manage.c:104
+msgid "Allow package re-installations"
+msgstr "Paketlarni qayta oʻrnatishga ruxsat berish"
+
+#: client/pkgc-manage.c:111
+msgid "Allow installation of untrusted packages"
+msgstr "Ishonchsiz paketlarni oʻrnatishga ruxsat berish"
+
+#: client/pkgc-manage.c:118
+msgid "Do not automatically remove unused dependencies"
+msgstr "Ishlatilmagan bogʻliqliklarni avtomatik olib tashlamaslik"
+
+#: client/pkgc-manage.c:125
+msgid ""
+"Also remove residual data (config files, databases, etc.) when removing "
+"packages"
+msgstr ""
+"Paketlarni olib tashlaganda qoldiq maʼlumotlarni (sozlama fayllari, "
+"maʼlumotlar bazalari va h.k.) ham olib tashlash"
+
+#: client/pkgc-manage.c:132
+msgid "Maximum metadata cache age in seconds (default: 3 days)"
+msgstr "Metamaʼlumotlar keshining maksimal yoshi, soniyada (standart: 3 kun)"
+
+#: client/pkgc-manage.c:132
+msgid "SECONDS"
+msgstr "SECONDS"
+
+#: client/pkgc-manage.c:204
+msgid "A system restart is required to complete the changes."
+msgstr "Oʻzgarishlarni yakunlash uchun tizimni qayta ishga tushirish kerak."
+
+#: client/pkgc-manage.c:209
+msgid "You need to log out and back in to complete the changes."
+msgstr ""
+"Oʻzgarishlarni yakunlash uchun tizimdan chiqib, qayta kirishingiz kerak."
+
+#: client/pkgc-manage.c:215
+msgid "Affected applications need to be restarted to complete the changes."
+msgstr ""
+"Oʻzgarishlarni yakunlash uchun taʼsirlangan ilovalarni qayta ishga tushirish"
+" kerak."
+
+#: client/pkgc-manage.c:298
+msgid "Refresh the package metadata cache."
+msgstr "Paket metamaʼlumotlari keshini yangilash."
+
+#: client/pkgc-manage.c:324
+msgid "Package metadata refreshed"
+msgstr "Paket metamaʼlumotlari yangilandi"
+
+#: client/pkgc-manage.c:349
+msgid "Install one or more packages or local package files."
+msgstr "Bir yoki bir nechta paket yoki mahalliy paket faylini oʻrnatish."
+
+#: client/pkgc-manage.c:411 client/pkgc-manage.c:425
+#, c-format
+msgid "Could not find any available package: %s"
+msgstr "Mavjud paket topilmadi: %s"
+
+#: client/pkgc-manage.c:430
+msgid "The selected package is already installed."
+msgstr "Tanlangan paket allaqachon oʻrnatilgan."
+
+#: client/pkgc-manage.c:486 client/pkgc-util.c:1702
+#, c-format
+msgid "Package not found: %s"
+msgstr "Paket topilmadi: %s"
+
+#: client/pkgc-manage.c:527
+msgid "Remove one or more packages from the system."
+msgstr "Tizimdan bir yoki bir nechta paketni olib tashlash."
+
+#: client/pkgc-manage.c:548
+#, c-format
+msgid "Could not find installed packages: %s"
+msgstr "Oʻrnatilgan paketlar topilmadi: %s"
+
+#: client/pkgc-manage.c:590
+msgid "Download packages to the specified directory without installing."
+msgstr "Paketlarni oʻrnatmasdan koʻrsatilgan jildga yuklab olish."
+
+#: client/pkgc-manage.c:603 client/pkgc-query.c:545 client/pkgc-query.c:889
+#, c-format
+msgid "Could not find packages: %s"
+msgstr "Paketlar topilmadi: %s"
+
+#: client/pkgc-manage.c:611
+#, c-format
+msgid "Directory does not exist: %s"
+msgstr "Jild mavjud emas: %s"
+
+#: client/pkgc-manage.c:655
+msgid "Update all packages or specific packages to their latest versions."
+msgstr ""
+"Barcha paketlarni yoki maʼlum paketlarni eng soʻnggi versiyalariga "
+"yangilash."
+
+#: client/pkgc-manage.c:678
+#, c-format
+msgid "Could not find packages to update: %s"
+msgstr "Yangilanadigan paketlar topilmadi: %s"
+
+#: client/pkgc-manage.c:708 client/pkgc-manage.c:1035
+#, c-format
+msgid "Failed to get updates: %s"
+msgstr "Yangilanishlarni olib boʻlmadi: %s"
+
+#: client/pkgc-manage.c:720 client/pkgc-manage.c:1043
+msgid "No packages require updating"
+msgstr "Hech bir paket yangilanishni talab qilmaydi"
+
+#: client/pkgc-manage.c:758 client/pkgc-manage.c:895
+msgid "No offline update is scheduled."
+msgstr "Oflayn yangilanish rejalashtirilmagan."
+
+#: client/pkgc-manage.c:761
+#, c-format
+msgid "Failed to trigger offline update: %s"
+msgstr "Oflayn yangilanishni ishga tushirib boʻlmadi: %s"
+
+#: client/pkgc-manage.c:765
+msgid "Offline update triggered. It is applied on the next boot."
+msgstr "Oflayn yangilanish ishga tushirildi. U keyingi yuklashda qoʻllanadi."
+
+#: client/pkgc-manage.c:786
+msgid ""
+"The offline update is scheduled, but the next boot does not apply it. Run "
+"'offline-update trigger' to change that."
+msgstr ""
+"Oflayn yangilanish rejalashtirilgan, lekin keyingi yuklashda qoʻllanmaydi. "
+"Buni oʻzgartirish uchun 'offline-update trigger' ni ishga tushiring."
+
+#: client/pkgc-manage.c:792
+msgid ""
+"Offline update scheduled. To apply it, shut down or reboot with the option "
+"to install updates, e.g. with 'systemctl reboot --apply-offline-update'."
+msgstr ""
+"Oflayn yangilanish rejalashtirildi. Uni qoʻllash uchun yangilanishlarni "
+"oʻrnatish varianti bilan oʻchiring yoki qayta ishga tushiring, masalan "
+"'systemctl reboot --apply-offline-update' bilan."
+
+#: client/pkgc-manage.c:816
+msgid ""
+"Upgrade the operating system to the release with the given upgrade ID.\n"
+"The available upgrade IDs are shown by `list-os-upgrades`.\n"
+"This command does not update packages within the current release, use `update` for that."
+msgstr ""
+"Operatsion tizimni berilgan yangilanish ID siga ega relizga yangilash.\n"
+"Mavjud yangilanish ID lari `list-os-upgrades' bilan koʻrsatiladi.\n"
+"Bu buyruq joriy relizdagi paketlarni yangilamaydi, buning uchun `update' dan foydalaning."
+
+#: client/pkgc-manage.c:829
+#, c-format
+msgid "The options %s and %s can not be used together."
+msgstr "%s va %s variantlarini birga ishlatib boʻlmaydi."
+
+#: client/pkgc-manage.c:876
+#, c-format
+msgid "Failed to read the offline update status: %s"
+msgstr "Oflayn yangilanish holatini oʻqib boʻlmadi: %s"
+
+#: client/pkgc-manage.c:885
+#, c-format
+msgid "Offline update is triggered. Action after update: %s"
+msgstr "Oflayn yangilanish ishga tushirilgan. Yangilanishdan keyingi amal: %s"
+
+#: client/pkgc-manage.c:888
+msgid ""
+"Offline update is scheduled. It is applied on request, when the system is "
+"shut down or rebooted."
+msgstr ""
+"Oflayn yangilanish rejalashtirilgan. U soʻrov boʻyicha, tizim oʻchirilganda "
+"yoki qayta ishga tushirilganda qoʻllanadi."
+
+#: client/pkgc-manage.c:892
+msgid "Offline update is scheduled, but not triggered."
+msgstr "Oflayn yangilanish rejalashtirilgan, lekin ishga tushirilmagan."
+
+#: client/pkgc-manage.c:909
+msgid "Scheduled packages:"
+msgstr "Rejalashtirilgan paketlar:"
+
+#: client/pkgc-manage.c:925
+#, c-format
+msgid "Scheduled system upgrade: %s"
+msgstr "Rejalashtirilgan tizim yangilanishi: %s"
+
+#: client/pkgc-manage.c:931
+msgid "No results from last offline update available."
+msgstr "Oxirgi oflayn yangilanish natijalari mavjud emas."
+
+#: client/pkgc-manage.c:938
+#, c-format
+msgid "Last offline update failed: %s: %s"
+msgstr "Oxirgi oflayn yangilanish muvaffaqiyatsiz: %s: %s"
+
+#: client/pkgc-manage.c:945
+msgid "Last offline update completed successfully"
+msgstr "Oxirgi oflayn yangilanish muvaffaqiyatli yakunlandi"
+
+#: client/pkgc-manage.c:955
+#, c-format
+msgid "Updated: %s"
+msgstr "Yangilandi: %s"
+
+#: client/pkgc-manage.c:979
+msgid ""
+"Trigger & manage offline system updates.\n"
+"\n"
+"You can select one of these requests:\n"
+"  prepare - download all updates and schedule them as offline update (default)\n"
+"  trigger - make the next boot apply the scheduled offline update\n"
+"  cancel  - cancel the scheduled offline update\n"
+"  status  - show status information about a scheduled or finished offline update"
+msgstr ""
+"Oflayn tizim yangilanishlarini ishga tushirish va boshqarish.\n"
+"\n"
+"Quyidagi soʻrovlardan birini tanlashingiz mumkin:\n"
+"  prepare - barcha yangilanishlarni yuklab olish va oflayn yangilanish sifatida rejalashtirish (standart)\n"
+"  trigger - keyingi yuklashda rejalashtirilgan oflayn yangilanishni qoʻllash\n"
+"  cancel  - rejalashtirilgan oflayn yangilanishni bekor qilish\n"
+"  status  - rejalashtirilgan yoki yakunlangan oflayn yangilanish holatini koʻrsatish"
+
+#: client/pkgc-manage.c:1006
+#, c-format
+msgid "Failed to cancel offline update: %s"
+msgstr "Oflayn yangilanishni bekor qilib boʻlmadi: %s"
+
+#: client/pkgc-manage.c:1010
+msgid "Offline update cancelled"
+msgstr "Oflayn yangilanish bekor qilindi"
+
+#: client/pkgc-manage.c:1064
+#, c-format
+msgid "Unknown offline-update request: %s"
+msgstr "Nomaʼlum offline-update soʻrovi: %s"
+
+#: client/pkgc-manage.c:1085
+msgid "Trust the signing key with the given ID for verifying packages."
+msgstr "Paketlarni tekshirish uchun berilgan ID li imzo kalitiga ishonish."
+
+#: client/pkgc-manage.c:1120
+msgid "Attempt to repair the package management system."
+msgstr "Paketlarni boshqarish tizimini tuzatishga urinish."
+
+#: client/pkgc-manage.c:1136
+msgid "System repaired successfully"
+msgstr "Tizim muvaffaqiyatli tuzatildi"
+
+#: client/pkgc-manage.c:1158
+msgid ""
+"Cancel all queued package management tasks of all users and make the daemon "
+"quit as soon as the running tasks are done."
+msgstr ""
+"Barcha foydalanuvchilarning navbatdagi paket boshqaruvi vazifalarini bekor "
+"qilish va ishlayotgan vazifalar tugagach xizmatni toʻxtatish."
+
+#: client/pkgc-manage.c:1168
+#, c-format
+msgid "Failed to make the daemon yield: %s"
+msgstr "Xizmatni boʻshatib boʻlmadi: %s"
+
+#: client/pkgc-manage.c:1188
+msgid "Refresh package metadata"
+msgstr "Paket metamaʼlumotlarini yangilash"
+
+#: client/pkgc-manage.c:1195
+msgid "Install packages"
+msgstr "Paketlarni oʻrnatish"
+
+#: client/pkgc-manage.c:1202
+msgid "Remove packages"
+msgstr "Paketlarni olib tashlash"
+
+#: client/pkgc-manage.c:1209
+msgid "Update packages"
+msgstr "Paketlarni yangilash"
+
+#: client/pkgc-manage.c:1216
+msgid "Upgrade the operating system to a new release"
+msgstr "Operatsion tizimni yangi relizga yangilash"
+
+#: client/pkgc-manage.c:1223
+msgid "Download packages"
+msgstr "Paketlarni yuklab olish"
+
+#: client/pkgc-manage.c:1230
+msgid "Manage offline system updates"
+msgstr "Oflayn tizim yangilanishlarini boshqarish"
+
+#: client/pkgc-manage.c:1237
+msgid "Trust a package signing key"
+msgstr "Paket imzo kalitiga ishonish"
+
+#: client/pkgc-manage.c:1244
+msgid "Repair package system"
+msgstr "Paket tizimini tuzatish"
+
+#: client/pkgc-manage.c:1251
+msgid "Stop all pending tasks and quit the daemon"
+msgstr "Kutilayotgan barcha vazifalarni toʻxtatish va xizmatdan chiqish"
+
+#: client/pkgc-monitor.c:384
+msgid "Failed to get daemon state"
+msgstr "Xizmat holatini olib boʻlmadi"
+
+#: client/pkgc-monitor.c:454
+msgid "Failed to get properties"
+msgstr "Xususiyatlarni olib boʻlmadi"
+
+#: client/pkgc-monitor.c:476
+msgid "Monitor PackageKit D-Bus events"
+msgstr "PackageKit D-Bus hodisalarini kuzatish"
+
+#: client/pkgc-monitor.c:594
+msgid "Monitor PackageKit bus events"
+msgstr "PackageKit shina hodisalarini kuzatish"
+
+#: client/pkgc-query.c:127
+msgid "There are no OS upgrades available."
+msgstr "Mavjud OT yangilanishlari yoʻq."
+
+#: client/pkgc-query.c:256
+msgid "Show PackageKit backend information."
+msgstr "PackageKit backend maʼlumotini koʻrsatish."
+
+#: client/pkgc-query.c:300
+#, c-format
+msgid "Backend: %s"
+msgstr "Backend: %s"
+
+#: client/pkgc-query.c:303
+#, c-format
+msgid "Description: %s"
+msgstr "Tavsif: %s"
+
+#: client/pkgc-query.c:306
+#, c-format
+msgid "Author: %s"
+msgstr "Muallif: %s"
+
+#: client/pkgc-query.c:312
+#, c-format
+msgid "Roles: %s"
+msgstr "Rollar: %s"
+
+#: client/pkgc-query.c:335
+msgid "Show all details of every transaction"
+msgstr "Har bir tranzaksiyaning barcha tafsilotlarini koʻrsatish"
+
+#: client/pkgc-query.c:346
+msgid "Show recent package management transactions."
+msgstr "Soʻnggi paket boshqaruvi tranzaksiyalarini koʻrsatish."
+
+#: client/pkgc-query.c:390
+msgid ""
+"Search for packages matching the given patterns. If MODE is not specified, \n"
+"'details' search is performed.\n"
+"Possible search MODEs are:\n"
+"  name    - search by package name\n"
+"  details - search by package details (default)\n"
+"  file    - search by file name\n"
+"  group   - search by package group"
+msgstr ""
+"Berilgan namunalarga mos paketlarni qidirish. Agar REJIM koʻrsatilmasa, \n"
+"'details' qidiruvi bajariladi.\n"
+"Mumkin boʻlgan qidiruv REJIMlari:\n"
+"  name    - paket nomi boʻyicha qidirish\n"
+"  details - paket tafsilotlari boʻyicha qidirish (standart)\n"
+"  file    - fayl nomi boʻyicha qidirish\n"
+"  group   - paket guruhi boʻyicha qidirish"
+
+#: client/pkgc-query.c:418
+msgid "No search pattern specified"
+msgstr "Qidiruv namunasi koʻrsatilmagan"
+
+#: client/pkgc-query.c:479
+msgid "List all packages or those matching a pattern."
+msgstr "Barcha paketlar yoki namunaga mos paketlar roʻyxati."
+
+#: client/pkgc-query.c:524
+msgid "Show information about one or more packages."
+msgstr "Bir yoki bir nechta paket haqida maʼlumot koʻrsatish."
+
+#: client/pkgc-query.c:583 client/pkgc-query.c:869
+msgid "Check dependencies recursively"
+msgstr "Bogʻliqliklarni rekursiv tekshirish"
+
+#: client/pkgc-query.c:594
+msgid "Show dependencies for one or more packages."
+msgstr "Bir yoki bir nechta paket bogʻliqliklarini koʻrsatish."
+
+#: client/pkgc-query.c:602 client/pkgc-query.c:686 client/pkgc-query.c:800
+#, c-format
+msgid "Could not resolve packages: %s"
+msgstr "Paketlarni aniqlab boʻlmadi: %s"
+
+#: client/pkgc-query.c:635
+msgid "Show which packages provide the specified capability."
+msgstr "Koʻrsatilgan imkoniyatni qaysi paketlar taʼminlashini koʻrsatish."
+
+#: client/pkgc-query.c:667
+msgid "List all files contained in one or more packages."
+msgstr "Bir yoki bir nechta paketdagi barcha fayllar roʻyxati."
+
+#: client/pkgc-query.c:760
+msgid "List all currently available package updates."
+msgstr "Hozirda mavjud barcha paket yangilanishlari roʻyxati."
+
+#: client/pkgc-query.c:793
+msgid "Show detailed information about the specified package update."
+msgstr "Koʻrsatilgan paket yangilanishi haqida batafsil maʼlumot koʻrsatish."
+
+#: client/pkgc-query.c:832
+msgid "Resolve package names to package IDs."
+msgstr "Paket nomlarini paket ID lariga aylantirish."
+
+#: client/pkgc-query.c:880
+msgid "Show which packages require the specified packages."
+msgstr "Koʻrsatilgan paketlarni qaysi paketlar talab qilishini koʻrsatish."
+
+#: client/pkgc-query.c:924
+msgid "List all available filters and groups for package organization."
+msgstr "Paketlarni tartiblash uchun barcha mavjud filtr va guruhlar roʻyxati."
+
+#: client/pkgc-query.c:932
+msgid "Filters:"
+msgstr "Filtrlar:"
+
+#: client/pkgc-query.c:944
+msgid "Groups:"
+msgstr "Guruhlar:"
+
+#: client/pkgc-query.c:967
+msgid "List the operating system releases this system can be upgraded to."
+msgstr ""
+"Bu tizim yangilanishi mumkin boʻlgan operatsion tizim relizlari roʻyxati."
+
+#: client/pkgc-query.c:999
+msgid "Failed to get the time since this action was last completed"
+msgstr "Bu amal oxirgi marta bajarilganidan beri oʻtgan vaqtni olib boʻlmadi"
+
+#: client/pkgc-query.c:1012
+msgid "Elapsed time"
+msgstr "Oʻtgan vaqt"
+
+#: client/pkgc-query.c:1037
+msgid "Get time in seconds since the last specified action."
+msgstr "Koʻrsatilgan oxirgi amaldan beri oʻtgan vaqtni soniyalarda olish."
+
+#: client/pkgc-query.c:1048
+msgid "An action, e.g. 'update-packages' is required"
+msgstr "Amal kerak, masalan 'update-packages'"
+
+#: client/pkgc-query.c:1056
+msgid "A correct role is required"
+msgstr "Toʻgʻri rol kerak"
+
+#: client/pkgc-query.c:1080
+msgid "Show backend information"
+msgstr "Backend maʼlumotini koʻrsatish"
+
+#: client/pkgc-query.c:1087
+msgid "Show transaction history"
+msgstr "Tranzaksiyalar tarixini koʻrsatish"
+
+#: client/pkgc-query.c:1094
+msgid "Search for packages"
+msgstr "Paketlarni qidirish"
+
+#: client/pkgc-query.c:1101
+msgid "List packages"
+msgstr "Paketlar roʻyxati"
+
+#: client/pkgc-query.c:1108
+msgid "Show package information"
+msgstr "Paket maʼlumotini koʻrsatish"
+
+#: client/pkgc-query.c:1115
+msgid "List dependencies of the specified package(s)"
+msgstr "Koʻrsatilgan paket(lar) bogʻliqliklari roʻyxati"
+
+#: client/pkgc-query.c:1123
+msgid "List other packages requiring the specified package(s)"
+msgstr "Koʻrsatilgan paket(lar)ni talab qiladigan boshqa paketlar roʻyxati"
+
+#: client/pkgc-query.c:1131
+msgid "List packages providing a capability"
+msgstr "Imkoniyatni taʼminlovchi paketlar roʻyxati"
+
+#: client/pkgc-query.c:1138
+msgid "Show files in package"
+msgstr "Paketdagi fayllarni koʻrsatish"
+
+#: client/pkgc-query.c:1145
+msgid "Get available updates"
+msgstr "Mavjud yangilanishlarni olish"
+
+#: client/pkgc-query.c:1152
+msgid "Get update details"
+msgstr "Yangilanish tafsilotlarini olish"
+
+#: client/pkgc-query.c:1159
+msgid "Resolve package names"
+msgstr "Paket nomlarini aniqlash"
+
+#: client/pkgc-query.c:1166
+msgid "List available filters and groups"
+msgstr "Mavjud filtr va guruhlar roʻyxati"
+
+#: client/pkgc-query.c:1173
+msgid "List available operating system upgrades"
+msgstr "Mavjud operatsion tizim yangilanishlari roʻyxati"
+
+#: client/pkgc-query.c:1180
+msgid "Get time since last action"
+msgstr "Oxirgi amaldan beri oʻtgan vaqtni olish"
+
+#: client/pkgc-repo.c:79
+msgid "List all configured package repositories."
+msgstr "Barcha sozlangan paket omborlari roʻyxati."
+
+#: client/pkgc-repo.c:113
+msgid "Enable the specified repository."
+msgstr "Koʻrsatilgan omborni yoqish."
+
+#: client/pkgc-repo.c:132
+#, c-format
+msgid "Repository '%s' enabled"
+msgstr "'%s' ombori yoqildi"
+
+#: client/pkgc-repo.c:154
+msgid "Disable the specified repository."
+msgstr "Koʻrsatilgan omborni oʻchirish."
+
+#: client/pkgc-repo.c:173
+#, c-format
+msgid "Repository '%s' disabled"
+msgstr "'%s' ombori oʻchirildi"
+
+#: client/pkgc-repo.c:196
+msgid "Automatically remove orphaned packages"
+msgstr "Yetim paketlarni avtomatik olib tashlash"
+
+#: client/pkgc-repo.c:208
+msgid "Remove the specified repository."
+msgstr "Koʻrsatilgan omborni olib tashlash."
+
+#: client/pkgc-repo.c:228
+#, c-format
+msgid "Repository '%s' removed"
+msgstr "'%s' ombori olib tashlandi"
+
+#: client/pkgc-repo.c:246
+msgid "List repositories"
+msgstr "Omborlar roʻyxati"
+
+#: client/pkgc-repo.c:253
+msgid "Enable a repository"
+msgstr "Omborni yoqish"
+
+#: client/pkgc-repo.c:260
+msgid "Disable a repository"
+msgstr "Omborni oʻchirish"
+
+#: client/pkgc-repo.c:267
+msgid "Remove a repository"
+msgstr "Omborni olib tashlash"
+
+#: client/pkgc-util.c:110
+msgid "Not connected to PackageKit daemon"
+msgstr "PackageKit xizmatiga ulanmagan"
+
+#: client/pkgc-util.c:209
+#, c-format
+msgid "%u seconds"
+msgstr "%u soniya"
+
+#: client/pkgc-util.c:215
+#, c-format
+msgid "%u min %u sec"
+msgstr "%u daq %u son"
+
+#: client/pkgc-util.c:218
+#, c-format
+msgid "%u min"
+msgstr "%u daq"
+
+#: client/pkgc-util.c:225
+#, c-format
+msgid "%u h %u min"
+msgstr "%u soat %u daq"
+
+#: client/pkgc-util.c:228
+#, c-format
+msgid "%u h"
+msgstr "%u soat"
+
+#: client/pkgc-util.c:235
+#, c-format
+msgid "%u days %u h"
+msgstr "%u kun %u soat"
+
+#: client/pkgc-util.c:238
+#, c-format
+msgid "%u days"
+msgstr "%u kun"
+
+#: client/pkgc-util.c:362
+msgid "Error"
+msgstr "Xato"
+
+#: client/pkgc-util.c:394
+msgid "Warning:"
+msgstr "Ogohlantirish:"
+
+#: client/pkgc-util.c:493
+#, c-format
+msgid "Alias: %s"
+msgstr "Taxallus: %s"
+
+#: client/pkgc-util.c:527 client/pkgcli.c:194
+#, c-format
+msgid "Failed to parse options: %s"
+msgstr "Variantlarni tahlil qilib boʻlmadi: %s"
+
+#: client/pkgc-util.c:535
+#, c-format
+msgid "Usage: %s %s %s"
+msgstr "Ishlatilishi: %s %s %s"
+
+#: client/pkgc-util.c:635
+msgid "high"
+msgstr "yuqori"
+
+#: client/pkgc-util.c:640
+msgid "critical"
+msgstr "jiddiy"
+
+#: client/pkgc-util.c:813 client/pkgc-util.c:994
+msgid "Package:"
+msgstr "Paket:"
+
+#: client/pkgc-util.c:817 client/pkgc-util.c:1185
+msgid "Version:"
+msgstr "Versiya:"
+
+#: client/pkgc-util.c:823 client/pkgc-util.c:1206
+msgid "Summary:"
+msgstr "Qisqacha:"
+
+#: client/pkgc-util.c:835
+msgid "Description:"
+msgstr "Tavsif:"
+
+#: client/pkgc-util.c:846
+msgid "License:"
+msgstr "Litsenziya:"
+
+#: client/pkgc-util.c:853 client/pkgc-util.c:1201
+msgid "URL:"
+msgstr "URL:"
+
+#: client/pkgc-util.c:860
+msgid "Group:"
+msgstr "Guruh:"
+
+#: client/pkgc-util.c:870
+msgid "Installed Size:"
+msgstr "Oʻrnatilgan hajmi:"
+
+#: client/pkgc-util.c:879
+msgid "Download Size:"
+msgstr "Yuklab olish hajmi:"
+
+#: client/pkgc-util.c:990
+msgid "Update Details:"
+msgstr "Yangilanish tafsilotlari:"
+
+#: client/pkgc-util.c:1001
+msgid "Updates:"
+msgstr "Yangilanishlar:"
+
+#: client/pkgc-util.c:1010
+msgid "Obsoletes:"
+msgstr "Eskirtiradi:"
+
+#: client/pkgc-util.c:1021
+msgid "Issues:"
+msgstr "Muammolar:"
+
+#: client/pkgc-util.c:1023
+msgid "CVEs:"
+msgstr "CVE lar:"
+
+#: client/pkgc-util.c:1025
+msgid "Advisory:"
+msgstr "Tavsiyanoma:"
+
+#: client/pkgc-util.c:1027
+msgid "References:"
+msgstr "Havolalar:"
+
+#: client/pkgc-util.c:1064
+msgid "Restart:"
+msgstr "Qayta ishga tushirish:"
+
+#: client/pkgc-util.c:1080
+msgid "Update text:"
+msgstr "Yangilanish matni:"
+
+#: client/pkgc-util.c:1098
+msgid "Changes:"
+msgstr "Oʻzgarishlar:"
+
+#: client/pkgc-util.c:1109
+msgid "State:"
+msgstr "Holat:"
+
+#: client/pkgc-util.c:1118
+msgid "Issued:"
+msgstr "Chiqarilgan:"
+
+#: client/pkgc-util.c:1167
+msgid "Upgrade:"
+msgstr "Yangilanish:"
+
+#: client/pkgc-util.c:1173
+msgid "Name:"
+msgstr "Nom:"
+
+#: client/pkgc-util.c:1179
+msgid "Operating system:"
+msgstr "Operatsion tizim:"
+
+#: client/pkgc-util.c:1189
+msgid "Kind:"
+msgstr "Turi:"
+
+#: client/pkgc-util.c:1195
+msgid "Download size:"
+msgstr "Yuklab olish hajmi:"
+
+#: client/pkgc-util.c:1282
+msgid "enabled"
+msgstr "yoqilgan"
+
+#: client/pkgc-util.c:1285
+msgid "disabled"
+msgstr "oʻchirilgan"
+
+#: client/pkgc-util.c:1401
+msgid "Transaction:"
+msgstr "Tranzaksiya:"
+
+#: client/pkgc-util.c:1405
+msgid "System time:"
+msgstr "Tizim vaqti:"
+
+#: client/pkgc-util.c:1409
+msgid "Succeeded:"
+msgstr "Muvaffaqiyatli:"
+
+#: client/pkgc-util.c:1413
+msgid "True"
+msgstr "Ha"
+
+#: client/pkgc-util.c:1414
+msgid "False"
+msgstr "Yoʻq"
+
+#: client/pkgc-util.c:1418
+msgid "Role:"
+msgstr "Rol:"
+
+#: client/pkgc-util.c:1425
+msgid "Duration:"
+msgstr "Davomiyligi:"
+
+#: client/pkgc-util.c:1432
+msgid "Command line:"
+msgstr "Buyruq qatori:"
+
+#: client/pkgc-util.c:1438
+msgid "User ID:"
+msgstr "Foydalanuvchi ID si:"
+
+#: client/pkgc-util.c:1447
+msgid "Username:"
+msgstr "Foydalanuvchi nomi:"
+
+#: client/pkgc-util.c:1453
+msgid "Real name:"
+msgstr "Haqiqiy ismi:"
+
+#: client/pkgc-util.c:1465
+msgid "Affected packages:"
+msgstr "Taʼsirlangan paketlar:"
+
+#: client/pkgc-util.c:1506
+msgid "Date"
+msgstr "Sana"
+
+#: client/pkgc-util.c:1508
+msgid "Action"
+msgstr "Amal"
+
+#: client/pkgc-util.c:1511
+msgid "Packages"
+msgstr "Paketlar"
+
+#: client/pkgc-util.c:1513
+msgid "Duration"
+msgstr "Davomiyligi"
+
+#: client/pkgc-util.c:1515
+msgid "User"
+msgstr "Foydalanuvchi"
+
+#: client/pkgc-util.c:1646
+msgid "More than one package matches:"
+msgstr "Bir nechta paket mos keladi:"
+
+#: client/pkgc-util.c:1658
+#, c-format
+msgid "Please choose the correct package: "
+msgstr "Toʻgʻri paketni tanlang: "
+
+#: client/pkgcli.c:79
+msgid "Show pkgcli version"
+msgstr "pkcli versiyasini koʻrsatish"
+
+#: client/pkgcli.c:81
+msgid "Show help"
+msgstr "Yordamni koʻrsatish"
+
+#: client/pkgcli.c:83
+msgid "Only provide minimal output"
+msgstr "Faqat minimal chiqish"
+
+#: client/pkgcli.c:85
+msgid "Show more detailed output"
+msgstr "Batafsilroq chiqish"
+
+#: client/pkgcli.c:87
+msgid "Output in JSON format"
+msgstr "JSON formatida chiqish"
+
+#: client/pkgcli.c:89
+msgid "Disable colored output"
+msgstr "Rangli chiqishni oʻchirish"
+
+#: client/pkgcli.c:92
+msgid "Answer 'yes' to all questions"
+msgstr "Barcha savollarga 'ha' deb javob berish"
+
+#: client/pkgcli.c:95
+msgid "FILTER"
+msgstr "FILTER"
+
+#: client/pkgcli.c:95
+msgid "Filter packages (installed, available, etc.)"
+msgstr "Paketlarni filtrlash (oʻrnatilgan, mavjud va h.k.)"
+
+#: client/pkgcli.c:98
+msgid "Run the command using idle network bandwidth and also using less power"
+msgstr ""
+"Buyruqni boʻsh tarmoq kengligidan foydalanib va kamroq quvvat sarflab "
+"bajarish"
+
+#: client/pkgcli.c:122
+msgid "No command specified. Use --help for usage information."
+msgstr ""
+"Buyruq koʻrsatilmagan. Ishlatish haqida maʼlumot uchun --help dan "
+"foydalaning."
+
+#: client/pkgcli.c:130
+#, c-format
+msgid "Unknown command: %s"
+msgstr "Nomaʼlum buyruq: %s"
+
+#: client/pkgcli.c:140
+#, c-format
+msgid "Failed to connect to PackageKit: %s"
+msgstr "PackageKit ga ulanib boʻlmadi: %s"
+
+#: client/pkgcli.c:202
+#, c-format
+msgid "Version: %s"
+msgstr "Versiya: %s"
+
+#: client/pkgcli.c:217
+msgid "Available Commands:"
+msgstr "Mavjud buyruqlar:"
+
+#: client/pkgcli.c:223
+msgid "Use 'pkgcli COMMAND --help' for command-specific help."
+msgstr "Buyruqqa oid yordam uchun 'pkgcli BUYRUQ --help' dan foydalaning."
+
+#: client/pkgcli.c:261
+msgid "The filter specified was invalid"
+msgstr "Koʻrsatilgan filtr notoʻgʻri"
+
+#: contrib/command-not-found/pk-command-not-found.c:425
+msgid "Downloading details about the software repositories."
+msgstr "Dastur omborlari haqidagi maʼlumotlar yuklab olinmoqda."
+
+#: contrib/command-not-found/pk-command-not-found.c:429
+msgid "Downloading filelists (this may take some time to complete)."
+msgstr "Fayllar roʻyxatlari yuklab olinmoqda (bu biroz vaqt olishi mumkin)."
+
+#: contrib/command-not-found/pk-command-not-found.c:433
+msgid "Waiting for package manager lock."
+msgstr "Paket boshqaruvchisi qulfi kutilmoqda."
+
+#: contrib/command-not-found/pk-command-not-found.c:437
+msgid "Loading list of packages."
+msgstr "Paketlar roʻyxati yuklanmoqda."
+
+#: contrib/command-not-found/pk-command-not-found.c:501
+msgid "Failed to search for file"
+msgstr "Faylni qidirib boʻlmadi"
+
+#: contrib/command-not-found/pk-command-not-found.c:515
+msgid "Getting the list of files failed"
+msgstr "Fayllar roʻyxatini olib boʻlmadi"
+
+#: contrib/command-not-found/pk-command-not-found.c:668
+msgid "Failed to launch:"
+msgstr "Ishga tushirib boʻlmadi:"
+
+#: contrib/command-not-found/pk-command-not-found.c:695
+msgid "Failed to install packages"
+msgstr "Paketlarni oʻrnatib boʻlmadi"
+
+#: contrib/command-not-found/pk-command-not-found.c:704
+msgid "The transaction failed"
+msgstr "Tranzaksiya muvaffaqiyatsiz"
+
+#: contrib/command-not-found/pk-command-not-found.c:820
+msgid "command not found"
+msgstr "buyruq topilmadi"
+
+#: contrib/command-not-found/pk-command-not-found.c:840
+msgid "Similar command is:"
+msgstr "Oʻxshash buyruq:"
+
+#: contrib/command-not-found/pk-command-not-found.c:853
+msgid "Run similar command:"
+msgstr "Oʻxshash buyruqni ishga tushirish:"
+
+#: contrib/command-not-found/pk-command-not-found.c:865
+#: contrib/command-not-found/pk-command-not-found.c:874
+msgid "Similar commands are:"
+msgstr "Oʻxshash buyruqlar:"
+
+#: contrib/command-not-found/pk-command-not-found.c:881
+msgid "Please choose a command to run"
+msgstr "Ishga tushiriladigan buyruqni tanlang"
+
+#: contrib/command-not-found/pk-command-not-found.c:903
+msgid "The package providing this file is:"
+msgstr "Bu faylni taʼminlovchi paket:"
+
+#: contrib/command-not-found/pk-command-not-found.c:912
+#, c-format
+msgid "Install package '%s' to provide command '%s'?"
+msgstr "'%2$s' buyrugʻini taʼminlash uchun '%1$s' paketi oʻrnatilsinmi?"
+
+#: contrib/command-not-found/pk-command-not-found.c:939
+msgid "Packages providing this file are:"
+msgstr "Bu faylni taʼminlovchi paketlar:"
+
+#: contrib/command-not-found/pk-command-not-found.c:949
+msgid "Suitable packages are:"
+msgstr "Mos paketlar:"
+
+#: contrib/command-not-found/pk-command-not-found.c:957
+msgid "Please choose a package to install"
+msgstr "Oʻrnatiladigan paketni tanlang"
+
+#: contrib/command-not-found/pk-command-not-found.c:960
+msgid "User aborted selection"
+msgstr "Foydalanuvchi tanlovni bekor qildi"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:25
+msgid "Stop all software tasks and quit"
+msgstr "Barcha dastur vazifalarini toʻxtatish va chiqish"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:26
+msgid ""
+"Authentication is required to stop all pending package management tasks of "
+"all users and quit the management daemon"
+msgstr ""
+"Barcha foydalanuvchilarning kutilayotgan paket boshqaruvi vazifalarini "
+"toʻxtatish va boshqaruv xizmatidan chiqish uchun autentifikatsiya talab "
+"qilinadi"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:42
+msgid "Install signed package"
+msgstr "Imzolangan paketni oʻrnatish"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:43
+msgid "Authentication is required to install software"
+msgstr "Dastur oʻrnatish uchun autentifikatsiya talab qilinadi"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:60
+msgid "Install untrusted package"
+msgstr "Ishonchsiz paketni oʻrnatish"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:61
+msgid "Authentication is required to install untrusted software"
+msgstr "Ishonchsiz dastur oʻrnatish uchun autentifikatsiya talab qilinadi"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:81
+msgid "Install local package file"
+msgstr "Mahalliy paket faylini oʻrnatish"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:82
+msgid "Authentication is required to install a local package file"
+msgstr ""
+"Mahalliy paket faylini oʻrnatish uchun autentifikatsiya talab qilinadi"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:99
+msgid "Install untrusted local package file"
+msgstr "Ishonchsiz mahalliy paket faylini oʻrnatish"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:100
+msgid "Authentication is required to install an untrusted local package file"
+msgstr ""
+"Ishonchsiz mahalliy paket faylini oʻrnatish uchun autentifikatsiya talab "
+"qilinadi"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:118
+msgid "Install already installed package again"
+msgstr "Oʻrnatilgan paketni qayta oʻrnatish"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:119
+msgid "Authentication is required to reinstall software"
+msgstr "Dasturni qayta oʻrnatish uchun autentifikatsiya talab qilinadi"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:136
+msgid "Install older version of installed package"
+msgstr "Oʻrnatilgan paketning eski versiyasini oʻrnatish"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:137
+msgid "Authentication is required to downgrade software"
+msgstr ""
+"Dasturni eski versiyaga qaytarish uchun autentifikatsiya talab qilinadi"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:154
+msgid "Trust a key used for signing software"
+msgstr "Dasturni imzolash uchun ishlatiladigan kalitga ishonish"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:155
+msgid ""
+"Authentication is required to consider a key used for signing software as "
+"trusted"
+msgstr ""
+"Dasturni imzolash uchun ishlatiladigan kalitni ishonchli deb hisoblash uchun"
+" autentifikatsiya talab qilinadi"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:171
+msgid "Accept EULA"
+msgstr "EULA ni qabul qilish"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:172
+msgid "Authentication is required to accept a EULA"
+msgstr "EULA ni qabul qilish uchun autentifikatsiya talab qilinadi"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:195 src/pk-direct.c:464
+msgid "Remove package"
+msgstr "Paketni olib tashlash"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:196
+msgid "Authentication is required to remove software"
+msgstr "Dasturni olib tashlash uchun autentifikatsiya talab qilinadi"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:214
+msgid "Update software"
+msgstr "Dasturni yangilash"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:215
+msgid "Authentication is required to update software"
+msgstr "Dasturni yangilash uchun autentifikatsiya talab qilinadi"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:230
+msgid "Change software repository parameters"
+msgstr "Dastur ombori parametrlarini oʻzgartirish"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:231
+msgid "Authentication is required to change software repository parameters"
+msgstr ""
+"Dastur ombori parametrlarini oʻzgartirish uchun autentifikatsiya talab "
+"qilinadi"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:245
+msgid "Refresh system repositories"
+msgstr "Tizim omborlarini yangilash"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:246
+msgid "Authentication is required to refresh the system repositories"
+msgstr "Tizim omborlarini yangilash uchun autentifikatsiya talab qilinadi"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:260
+msgid "Set network proxy"
+msgstr "Tarmoq proksisini oʻrnatish"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:261
+msgid ""
+"Authentication is required to set the network proxy used for downloading "
+"software"
+msgstr ""
+"Dastur yuklab olish uchun ishlatiladigan tarmoq proksisini oʻrnatish uchun "
+"autentifikatsiya talab qilinadi"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:278
+msgid "Upgrade the operating system"
+msgstr "Operatsion tizimni yangilash"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:279
+msgid "Authentication is required to upgrade the operating system"
+msgstr "Operatsion tizimni yangilash uchun autentifikatsiya talab qilinadi"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:296
+msgid "Repair System"
+msgstr "Tizimni tuzatish"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:297
+msgid "Authentication is required to repair the installed software"
+msgstr ""
+"Oʻrnatilgan dasturlarni tuzatish uchun autentifikatsiya talab qilinadi"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:311
+msgid "Schedule or cancel offline updates"
+msgstr "Oflayn yangilanishlarni rejalashtirish yoki bekor qilish"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:312
+msgid "Authentication is required to schedule or cancel offline updates"
+msgstr ""
+"Oflayn yangilanishlarni rejalashtirish yoki bekor qilish uchun "
+"autentifikatsiya talab qilinadi"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:328
+msgid "Schedule or cancel an offline upgrade of the operating system"
+msgstr ""
+"Operatsion tizimning oflayn yangilanishini rejalashtirish yoki bekor qilish"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:329
+msgid ""
+"Authentication is required to schedule or cancel an offline upgrade of the "
+"operating system"
+msgstr ""
+"Operatsion tizimning oflayn yangilanishini rejalashtirish yoki bekor qilish "
+"uchun autentifikatsiya talab qilinadi"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:343
+msgid "Clear the results of offline updates"
+msgstr "Oflayn yangilanishlar natijalarini tozalash"
+
+#: data/policy/org.freedesktop.packagekit.policy.in:344
+msgid "Authentication is required to clear the results of offline updates"
+msgstr ""
+"Oflayn yangilanishlar natijalarini tozalash uchun autentifikatsiya talab "
+"qilinadi"
+
+#: lib/pk-console-private.c:737
+#, c-format
+msgid "Please enter a number from 1 to %i: "
+msgstr "1 dan %i gacha raqam kiriting: "
+
+#: lib/pk-console-private.c:844
+msgid "[N/y]"
+msgstr "[Y/h]"
+
+#: lib/pk-console-private.c:844
+msgid "[Y/n]"
+msgstr "[H/y]"
+
+#: lib/pk-console-private.c:861
+msgctxt "Answer"
+msgid "y"
+msgstr "h"
+
+#: lib/pk-console-private.c:865
+msgctxt "Answer"
+msgid "yes"
+msgstr "ha"
+
+#: lib/pk-console-private.c:872
+msgctxt "Answer"
+msgid "n"
+msgstr "y"
+
+#: lib/pk-console-private.c:876
+msgctxt "Answer"
+msgid "no"
+msgstr "yoʻq"
+
+#: lib/pk-console-private.c:901
+msgid "Unknown state"
+msgstr "Nomaʼlum holat"
+
+#: lib/pk-console-private.c:905
+msgid "Starting"
+msgstr "Boshlanmoqda"
+
+#: lib/pk-console-private.c:909
+msgid "Waiting in queue"
+msgstr "Navbatda kutmoqda"
+
+#: lib/pk-console-private.c:913
+msgid "Running"
+msgstr "Ishlamoqda"
+
+#: lib/pk-console-private.c:917
+msgid "Querying"
+msgstr "Soʻralmoqda"
+
+#: lib/pk-console-private.c:921
+msgid "Getting information"
+msgstr "Maʼlumot olinmoqda"
+
+#: lib/pk-console-private.c:925
+msgid "Removing packages"
+msgstr "Paketlar olib tashlanmoqda"
+
+#: lib/pk-console-private.c:929 lib/pk-enum.c:1205
+msgid "Downloading packages"
+msgstr "Paketlar yuklab olinmoqda"
+
+#: lib/pk-console-private.c:933
+msgid "Installing packages"
+msgstr "Paketlar oʻrnatilmoqda"
+
+#: lib/pk-console-private.c:937
+msgid "Refreshing software list"
+msgstr "Dasturlar roʻyxati yangilanmoqda"
+
+#: lib/pk-console-private.c:941
+msgid "Installing updates"
+msgstr "Yangilanishlar oʻrnatilmoqda"
+
+#: lib/pk-console-private.c:945
+msgid "Cleaning up packages"
+msgstr "Paketlar tozalanmoqda"
+
+#: lib/pk-console-private.c:949
+msgid "Obsoleting packages"
+msgstr "Paketlar eskirtirilmoqda"
+
+#: lib/pk-console-private.c:953
+msgid "Resolving dependencies"
+msgstr "Bogʻliqliklar aniqlanmoqda"
+
+#: lib/pk-console-private.c:957
+msgid "Checking signatures"
+msgstr "Imzolar tekshirilmoqda"
+
+#: lib/pk-console-private.c:961
+msgid "Testing changes"
+msgstr "Oʻzgarishlar sinovdan oʻtkazilmoqda"
+
+#: lib/pk-console-private.c:965
+msgid "Committing changes"
+msgstr "Oʻzgarishlar qoʻllanmoqda"
+
+#: lib/pk-console-private.c:969
+msgid "Requesting data"
+msgstr "Maʼlumotlar soʻralmoqda"
+
+#: lib/pk-console-private.c:973
+msgid "Finished"
+msgstr "Tugadi"
+
+#: lib/pk-console-private.c:977
+msgid "Cancelling"
+msgstr "Bekor qilinmoqda"
+
+#: lib/pk-console-private.c:981
+msgid "Downloading repository information"
+msgstr "Ombor maʼlumotlari yuklab olinmoqda"
+
+#: lib/pk-console-private.c:985
+msgid "Downloading list of packages"
+msgstr "Paketlar roʻyxati yuklab olinmoqda"
+
+#: lib/pk-console-private.c:989
+msgid "Downloading file lists"
+msgstr "Fayllar roʻyxatlari yuklab olinmoqda"
+
+#: lib/pk-console-private.c:993
+msgid "Downloading lists of changes"
+msgstr "Oʻzgarishlar roʻyxatlari yuklab olinmoqda"
+
+#: lib/pk-console-private.c:997
+msgid "Downloading update information"
+msgstr "Yangilanish maʼlumotlari yuklab olinmoqda"
+
+#: lib/pk-console-private.c:1001
+msgid "Repackaging files"
+msgstr "Fayllar qayta paketlanmoqda"
+
+#: lib/pk-console-private.c:1005
+msgid "Loading cache"
+msgstr "Kesh yuklanmoqda"
+
+#: lib/pk-console-private.c:1009
+msgid "Waiting for package manager lock"
+msgstr "Paket boshqaruvchisi qulfi kutilmoqda"
+
+#: lib/pk-console-private.c:1013
+msgid "Waiting for authentication"
+msgstr "Autentifikatsiya kutilmoqda"
+
+#: lib/pk-console-private.c:1017
+msgid "Copying files"
+msgstr "Fayllar nusxalanmoqda"
+
+#: lib/pk-console-private.c:1021
+msgid "Running hooks"
+msgstr "Hooklar ishga tushirilmoqda"
+
+#: lib/pk-debug.c:148
+msgid "Show debugging information for all files"
+msgstr "Barcha fayllar uchun disk raskadka maʼlumotini koʻrsatish"
+
+#: lib/pk-debug.c:229
+msgid "Debugging Options"
+msgstr "Disk raskadka variantlari"
+
+#: lib/pk-debug.c:230
+msgid "Show debugging options"
+msgstr "Disk raskadka variantlarini koʻrsatish"
+
+#: lib/pk-enum.c:936
+msgid "Blocked"
+msgstr "Bloklangan"
+
+#: lib/pk-enum.c:940 lib/pk-enum.c:1058
+msgid "Installed"
+msgstr "Oʻrnatilgan"
+
+#: lib/pk-enum.c:944
+msgid "Available"
+msgstr "Mavjud"
+
+#: lib/pk-enum.c:948
+msgid "Install"
+msgstr "Oʻrnatish"
+
+#: lib/pk-enum.c:952
+msgid "Remove"
+msgstr "Olib tashlash"
+
+#: lib/pk-enum.c:956
+msgid "Reinstall"
+msgstr "Qayta oʻrnatish"
+
+#: lib/pk-enum.c:960
+msgid "Obsolete"
+msgstr "Eskirgan"
+
+#: lib/pk-enum.c:964
+msgid "Downgrade"
+msgstr "Eski versiyaga qaytarish"
+
+#: lib/pk-enum.c:968
+msgid "Update"
+msgstr "Yangilash"
+
+#: lib/pk-enum.c:972
+msgid "Security update"
+msgstr "Xavfsizlik yangilanishi"
+
+#: lib/pk-enum.c:976
+msgid "Enhancement update"
+msgstr "Yaxshilash yangilanishi"
+
+#: lib/pk-enum.c:1001
+msgid "Downloading"
+msgstr "Yuklab olinmoqda"
+
+#: lib/pk-enum.c:1005
+msgid "Updating"
+msgstr "Yangilanmoqda"
+
+#: lib/pk-enum.c:1009 lib/pk-enum.c:1144
+msgid "Installing"
+msgstr "Oʻrnatilmoqda"
+
+#: lib/pk-enum.c:1013 lib/pk-enum.c:1140
+msgid "Removing"
+msgstr "Olib tashlanmoqda"
+
+#: lib/pk-enum.c:1017
+msgid "Cleaning up"
+msgstr "Tozalanmoqda"
+
+#: lib/pk-enum.c:1021
+msgid "Obsoleting"
+msgstr "Eskirtirilmoqda"
+
+#: lib/pk-enum.c:1025
+msgid "Reinstalling"
+msgstr "Qayta oʻrnatilmoqda"
+
+#: lib/pk-enum.c:1050
+msgid "Downloaded"
+msgstr "Yuklab olindi"
+
+#: lib/pk-enum.c:1054
+msgid "Updated"
+msgstr "Yangilandi"
+
+#: lib/pk-enum.c:1062
+msgid "Removed"
+msgstr "Olib tashlandi"
+
+#: lib/pk-enum.c:1066
+msgid "Cleaned up"
+msgstr "Tozalandi"
+
+#: lib/pk-enum.c:1070
+msgid "Obsoleted"
+msgstr "Eskirtirildi"
+
+#: lib/pk-enum.c:1074
+msgid "Reinstalled"
+msgstr "Qayta oʻrnatildi"
+
+#: lib/pk-enum.c:1099
+msgid "Unknown role type"
+msgstr "Nomaʼlum rol turi"
+
+#: lib/pk-enum.c:1103
+msgid "Getting dependencies"
+msgstr "Bogʻliqliklar olinmoqda"
+
+#: lib/pk-enum.c:1107
+msgid "Getting update details"
+msgstr "Yangilanish tafsilotlari olinmoqda"
+
+#: lib/pk-enum.c:1112
+msgid "Getting details"
+msgstr "Tafsilotlar olinmoqda"
+
+#: lib/pk-enum.c:1116
+msgid "Getting dependents"
+msgstr "Bogʻliq paketlar olinmoqda"
+
+#: lib/pk-enum.c:1120
+msgid "Getting updates"
+msgstr "Yangilanishlar olinmoqda"
+
+#: lib/pk-enum.c:1124
+msgid "Searching by details"
+msgstr "Tafsilotlar boʻyicha qidirilmoqda"
+
+#: lib/pk-enum.c:1128
+msgid "Searching by file"
+msgstr "Fayl boʻyicha qidirilmoqda"
+
+#: lib/pk-enum.c:1132
+msgid "Searching groups"
+msgstr "Guruhlar qidirilmoqda"
+
+#: lib/pk-enum.c:1136
+msgid "Searching by name"
+msgstr "Nom boʻyicha qidirilmoqda"
+
+#: lib/pk-enum.c:1148
+msgid "Installing files"
+msgstr "Fayllar oʻrnatilmoqda"
+
+#: lib/pk-enum.c:1152
+msgid "Refreshing cache"
+msgstr "Kesh yangilanmoqda"
+
+#: lib/pk-enum.c:1156
+msgid "Updating packages"
+msgstr "Paketlar yangilanmoqda"
+
+#: lib/pk-enum.c:1160
+msgid "Canceling"
+msgstr "Bekor qilinmoqda"
+
+#: lib/pk-enum.c:1164
+msgid "Getting repositories"
+msgstr "Omborlar olinmoqda"
+
+#: lib/pk-enum.c:1168
+msgid "Modifying repository"
+msgstr "Ombor oʻzgartirilmoqda"
+
+#: lib/pk-enum.c:1172
+msgid "Setting data"
+msgstr "Maʼlumotlar oʻrnatilmoqda"
+
+#: lib/pk-enum.c:1176
+msgid "Removing repository"
+msgstr "Ombor olib tashlanmoqda"
+
+#: lib/pk-enum.c:1180
+msgid "Resolving"
+msgstr "Aniqlanmoqda"
+
+#: lib/pk-enum.c:1185
+msgid "Getting file list"
+msgstr "Fayllar roʻyxati olinmoqda"
+
+#: lib/pk-enum.c:1189
+msgid "Getting provides"
+msgstr "Taʼminlovchilar olinmoqda"
+
+#: lib/pk-enum.c:1193
+msgid "Trusting signing key"
+msgstr "Imzo kalitiga ishonilmoqda"
+
+#: lib/pk-enum.c:1197
+msgid "Getting packages"
+msgstr "Paketlar olinmoqda"
+
+#: lib/pk-enum.c:1201
+msgid "Accepting EULA"
+msgstr "EULA qabul qilinmoqda"
+
+#: lib/pk-enum.c:1209
+msgid "Getting system upgrades"
+msgstr "Tizim yangilanishlari olinmoqda"
+
+#: lib/pk-enum.c:1213
+msgid "Getting transaction history"
+msgstr "Tranzaksiyalar tarixi olinmoqda"
+
+#: lib/pk-enum.c:1217
+msgid "Upgrading the system"
+msgstr "Tizim yangilanmoqda"
+
+#: lib/pk-enum.c:1221
+msgid "Repairing system"
+msgstr "Tizim tuzatilmoqda"
+
+#: lib/pk-task-text.c:52
+msgid "Do you want to allow installing of unsigned software?"
+msgstr "Imzolanmagan dasturlarni oʻrnatishga ruxsat berasizmi?"
+
+#: lib/pk-task-text.c:58
+msgid "The unsigned software will not be installed."
+msgstr "Imzolanmagan dastur oʻrnatilmaydi."
+
+#: lib/pk-task-text.c:110
+msgid "Software source signature required"
+msgstr "Dastur manbasi imzosi talab qilinadi"
+
+#: lib/pk-task-text.c:116 lib/pk-task-text.c:194
+msgid "Package"
+msgstr "Paket"
+
+#: lib/pk-task-text.c:120
+msgid "Software source ID"
+msgstr "Dastur manbasi ID si"
+
+#: lib/pk-task-text.c:124
+msgid "Key URL"
+msgstr "Kalit URL i"
+
+#: lib/pk-task-text.c:128
+msgid "Key user"
+msgstr "Kalit foydalanuvchisi"
+
+#: lib/pk-task-text.c:132
+msgid "Key ID"
+msgstr "Kalit ID si"
+
+#: lib/pk-task-text.c:136
+msgid "Key fingerprint"
+msgstr "Kalit barmoq izi"
+
+#: lib/pk-task-text.c:140
+msgid "Key Timestamp"
+msgstr "Kalit vaqt belgisi"
+
+#: lib/pk-task-text.c:154
+msgid "Do you accept this signature?"
+msgstr "Bu imzoni qabul qilasizmi?"
+
+#: lib/pk-task-text.c:159
+msgid "The signature was not accepted."
+msgstr "Imzo qabul qilinmadi."
+
+#: lib/pk-task-text.c:191
+msgid "End user licence agreement required"
+msgstr "Oxirgi foydalanuvchi litsenziya shartnomasi talab qilinadi"
+
+#: lib/pk-task-text.c:197
+msgid "Vendor"
+msgstr "Ishlab chiqaruvchi"
+
+#: lib/pk-task-text.c:201
+msgid "Agreement"
+msgstr "Shartnoma"
+
+#: lib/pk-task-text.c:205
+msgid "Do you accept this agreement?"
+msgstr "Bu shartnomani qabul qilasizmi?"
+
+#: lib/pk-task-text.c:210
+msgid "The agreement was not accepted."
+msgstr "Shartnoma qabul qilinmadi."
+
+#: lib/pk-task-text.c:226
+msgid ""
+"The following packages have to be removed, including their configuration "
+"files and data:"
+msgstr ""
+"Quyidagi paketlar sozlama fayllari va maʼlumotlari bilan birga olib "
+"tashlanishi kerak:"
+
+#: lib/pk-task-text.c:229
+msgid "The following packages have to be removed:"
+msgstr "Quyidagi paketlar olib tashlanishi kerak:"
+
+#: lib/pk-task-text.c:234
+msgid "The following packages have to be installed:"
+msgstr "Quyidagi paketlar oʻrnatilishi kerak:"
+
+#: lib/pk-task-text.c:239
+msgid "The following packages have to be updated:"
+msgstr "Quyidagi paketlar yangilanishi kerak:"
+
+#: lib/pk-task-text.c:244
+msgid "The following packages have to be reinstalled:"
+msgstr "Quyidagi paketlar qayta oʻrnatilishi kerak:"
+
+#: lib/pk-task-text.c:249
+msgid "The following packages have to be downgraded:"
+msgstr "Quyidagi paketlar eski versiyaga qaytarilishi kerak:"
+
+#: lib/pk-task-text.c:255
+msgid ""
+"The following packages have to be obsoleted, including their configuration "
+"files and data:"
+msgstr ""
+"Quyidagi paketlar sozlama fayllari va maʼlumotlari bilan birga "
+"eskirtirilishi kerak:"
+
+#: lib/pk-task-text.c:258
+msgid "The following packages have to be obsoleted:"
+msgstr "Quyidagi paketlar eskirtirilishi kerak:"
+
+#: lib/pk-task-text.c:263
+msgid "The following packages are untrusted:"
+msgstr "Quyidagi paketlar ishonchsiz:"
+
+#: lib/pk-task-text.c:311
+#, c-format
+msgid "%u to install"
+msgid_plural "%u to install"
+msgstr[0] "%u ta oʻrnatiladi"
+msgstr[1] "%u ta oʻrnatiladi"
+
+#: lib/pk-task-text.c:315
+#, c-format
+msgid "%u to update"
+msgid_plural "%u to update"
+msgstr[0] "%u ta yangilanadi"
+msgstr[1] "%u ta yangilanadi"
+
+#: lib/pk-task-text.c:319
+#, c-format
+msgid "%u to remove"
+msgid_plural "%u to remove"
+msgstr[0] "%u ta olib tashlanadi"
+msgstr[1] "%u ta olib tashlanadi"
+
+#: lib/pk-task-text.c:324
+#, c-format
+msgid "%u to downgrade"
+msgid_plural "%u to downgrade"
+msgstr[0] "%u ta eski versiyaga qaytariladi"
+msgstr[1] "%u ta eski versiyaga qaytariladi"
+
+#: lib/pk-task-text.c:331
+#, c-format
+msgid "%u to reinstall"
+msgid_plural "%u to reinstall"
+msgstr[0] "%u ta qayta oʻrnatiladi"
+msgstr[1] "%u ta qayta oʻrnatiladi"
+
+#: lib/pk-task-text.c:337
+msgid ", "
+msgstr ", "
+
+#: lib/pk-task-text.c:449
+msgid "Proceed with changes?"
+msgstr "Oʻzgarishlar bilan davom etilsinmi?"
+
+#: lib/pk-task-text.c:454
+msgid "The transaction did not proceed."
+msgstr "Tranzaksiya davom etmadi."
+
+#: src/pk-direct.c:99
+#, c-format
+msgid "Alias to %s"
+msgstr "%s ga taxallus"
+
+#: src/pk-direct.c:166
+msgid "Command not found, valid commands are:"
+msgstr "Buyruq topilmadi, toʻgʻri buyruqlar:"
+
+#: src/pk-direct.c:412 src/pk-main.c:122
+msgid "Packaging backend to use, e.g. dummy"
+msgstr "Ishlatiladigan paketlash backendi, masalan dummy"
+
+#: src/pk-direct.c:415 src/pk-main.c:140
+msgid "FILE"
+msgstr "FILE"
+
+#: src/pk-direct.c:415 src/pk-main.c:140
+msgid "Use this configuration file instead of the default"
+msgstr "Standart oʻrniga ushbu sozlama faylidan foydalanish"
+
+#: src/pk-direct.c:434
+msgid "Refresh the cache"
+msgstr "Keshni yangilash"
+
+#: src/pk-direct.c:439
+msgid "Refresh the cache (forced)"
+msgstr "Keshni yangilash (majburiy)"
+
+#: src/pk-direct.c:444
+msgid "Search by names"
+msgstr "Nomlar boʻyicha qidirish"
+
+#: src/pk-direct.c:449
+msgid "Search by details"
+msgstr "Tafsilotlar boʻyicha qidirish"
+
+#: src/pk-direct.c:454
+msgid "Search by files"
+msgstr "Fayllar boʻyicha qidirish"
+
+#: src/pk-direct.c:459
+msgid "Install package"
+msgstr "Paketni oʻrnatish"
+
+#: src/pk-direct.c:469
+msgid "Set repository options"
+msgstr "Ombor variantlarini oʻrnatish"
+
+#: src/pk-direct.c:480
+msgid "PackageKit"
+msgstr "PackageKit"
+
+#: src/pk-direct.c:486
+msgid "Failed to parse arguments"
+msgstr "Argumentlarni tahlil qilib boʻlmadi"
+
+#: src/pk-direct.c:495
+msgid "Failed to load the config file"
+msgstr "Sozlama faylini yuklab boʻlmadi"
+
+#: src/pk-direct.c:531
+msgid "Failed to load the backend"
+msgstr "Backendni yuklab boʻlmadi"
+
+#: src/pk-direct.c:582
+msgid "Failed to unload the backend"
+msgstr "Backendni xotiradan chiqarib boʻlmadi"
+
+#: src/pk-main.c:125
+msgid "Disable the idle timer"
+msgstr "Boʻsh turish taymerini oʻchirish"
+
+#: src/pk-main.c:128
+msgid "Show version and exit"
+msgstr "Versiyani koʻrsatish va chiqish"
+
+#: src/pk-main.c:131
+msgid "Exit after a small delay"
+msgstr "Qisqa kechikishdan keyin chiqish"
+
+#: src/pk-main.c:134
+msgid "Exit after the engine has loaded"
+msgstr "Dvigatel yuklangandan keyin chiqish"
+
+#: src/pk-main.c:137
+msgid "Don't clear environment on startup"
+msgstr "Ishga tushishda muhitni tozalamaslik"
+
+#: src/pk-main.c:162
+msgid "PackageKit service"
+msgstr "PackageKit xizmati"
+
+#: src/pk-main.c:191
+#, c-format
+msgid "Failed to load config file: %s"
+msgstr "Sozlama faylini yuklab boʻlmadi: %s"
+
+#: src/pk-main.c:239
+#, c-format
+msgid "Failed to resolve auto: %s"
+msgstr "auto ni aniqlab boʻlmadi: %s"
+
+#: src/pk-main.c:258
+#, c-format
+msgid "Failed to load the backend: %s"
+msgstr "Backendni yuklab boʻlmadi: %s"
+
+#: src/pk-transaction.c:2758
+msgid "The software is not from a trusted source."
+msgstr "Dastur ishonchli manbadan emas."
+
+#: src/pk-transaction.c:2766
+msgid "Do not update this package unless you are sure it is safe to do so."
+msgstr "Xavfsiz ekaniga ishonchingiz komil boʻlmasa, bu paketni yangilamang."
+
+#: src/pk-transaction.c:2768
+msgid "Do not update these packages unless you are sure it is safe to do so."
+msgstr ""
+"Xavfsiz ekaniga ishonchingiz komil boʻlmasa, bu paketlarni yangilamang."
+
+#: src/pk-transaction.c:2779
+msgid "Do not install this package unless you are sure it is safe to do so."
+msgstr "Xavfsiz ekaniga ishonchingiz komil boʻlmasa, bu paketni oʻrnatmang."
+
+#: src/pk-transaction.c:2781
+msgid "Do not install these packages unless you are sure it is safe to do so."
+msgstr ""
+"Xavfsiz ekaniga ishonchingiz komil boʻlmasa, bu paketlarni oʻrnatmang."

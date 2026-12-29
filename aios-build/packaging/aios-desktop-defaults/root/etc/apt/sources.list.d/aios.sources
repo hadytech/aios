@@ -1,0 +1,8 @@
+# AIOS's own packages: translations, look, assistant, tools and AIOS security fixes.
+# Turned on by the build when AIOS's public signing key is in packaging/keys/.
+Types: deb
+URIs: https://aios.orqoyin.uz/debian
+Suites: trixie trixie-security
+Components: main
+Signed-By: /usr/share/keyrings/aios-archive-keyring.gpg
+Enabled: no

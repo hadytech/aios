@@ -1,0 +1,19 @@
+// AIOS-BEGIN aios variant (added by aios-desktop-defaults)
+// Uzbek and Khorezmian in the AIOS new Latin alphabet: QWERTY, extra letters on AltGr.
+// AltGr+o Ö  AltGr+g Ğ  AltGr+s Ş  AltGr+c Ç  AltGr+a Ä  AltGr+u Ü  AltGr+i ı  AltGr+n Ñ  AltGr+' ʼ
+partial alphanumeric_keys
+xkb_symbols "aios" {
+    include "us(basic)"
+    name[Group1]= "Özbek (AIOS)";
+    key <AD09> { [ o, O, odiaeresis, Odiaeresis ] };
+    key <AC05> { [ g, G, gbreve,     Gbreve     ] };
+    key <AC02> { [ s, S, scedilla,   Scedilla   ] };
+    key <AB03> { [ c, C, ccedilla,   Ccedilla   ] };
+    key <AC01> { [ a, A, adiaeresis, Adiaeresis ] };
+    key <AD07> { [ u, U, udiaeresis, Udiaeresis ] };
+    key <AD08> { [ i, I, idotless,   I          ] };
+    key <AB06> { [ n, N, ntilde,     Ntilde     ] };
+    key <AC11> { [ apostrophe, quotedbl, U02BC, U02BB ] };
+    include "level3(ralt_switch)"
+};
+// AIOS-END

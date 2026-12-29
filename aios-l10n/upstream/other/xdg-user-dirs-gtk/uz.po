@@ -1,0 +1,60 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: xdg-user-dirs-gtk\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: AIOS translation (AI-made, review by a native speaker before submitting)\n"
+
+#: ../update.c:186
+msgid "Update standard folders to current language?"
+msgstr "Standart papkalar joriy tilga yangilansinmi?"
+
+#: ../update.c:188
+msgid ""
+"You have logged in in a new language. You can automatically update the names"
+" of some standard folders in your home folder to match this language. The "
+"update would change the following folders:"
+msgstr ""
+"Siz yangi tilda tizimga kirdingiz. Uy papkangizdagi baʼzi standart papkalar "
+"nomini shu tilga moslab avtomatik yangilashingiz mumkin. Yangilash quyidagi "
+"papkalarni oʻzgartiradi:"
+
+#: ../update.c:191
+msgid "_Keep Old Names"
+msgstr "Eski nomlarni _saqlash"
+
+#: ../update.c:192
+msgid "_Update Names"
+msgstr "Nomlarni _yangilash"
+
+#: ../update.c:218
+msgid "Current folder name"
+msgstr "Joriy papka nomi"
+
+#: ../update.c:223
+msgid "New folder name"
+msgstr "Yangi papka nomi"
+
+#: ../update.c:233
+msgid "Note that existing content will not be moved."
+msgstr "Mavjud tarkib koʻchirilmasligini unutmang."
+
+#: ../update.c:240
+msgid "_Don't ask me this again"
+msgstr "Buni _boshqa soʻramaslik"
+
+#: ../update.c:257
+msgid "There was an error updating the folders"
+msgstr "Papkalarni yangilashda xato yuz berdi"
+
+#: ../user-dirs-update-gtk.desktop.in.h:1
+msgid "User folders update"
+msgstr "Foydalanuvchi papkalarini yangilash"
+
+#: ../user-dirs-update-gtk.desktop.in.h:2
+msgid "Update common folders names to match current locale"
+msgstr "Umumiy papkalar nomini joriy tilga moslash"

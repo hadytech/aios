@@ -1,0 +1,155 @@
+key	uzbek_new	khorezmian	turkmen	note
+hacker	Haker	Haker	Haker	fixed term (Hidaayah)
+hash	haş	haş	heş	fixed for Uzbek and Khorezmian (Hidaayah); Turkmen needs review
+threat actor	muhaddid	muhaddid	howp salyjy	fixed for Uzbek and Khorezmian (Hidaayah)
+operating system	operatsion tizim	operatsion dizim	operasion ulgam
+system	tizim	dizim	ulgam
+application	ilova	ilava	programma
+window	oyna	ayna	penjire
+workspace	iş maydoni	iş maydanı	iş meýdany
+desktop	iş stoli	iş stoli	iş stoly
+top bar	yuqori panel	yuqarı panel	ýokarky panel
+dock	panel	panel	panel
+overview	umumiy köriniş	umumiy göriniş	umumy syn
+settings	sozlamalar	sazlamala	sazlamalar
+quick settings	tez sozlamalar	tez sazlamala	çalt sazlamalar
+notification	bildiriş	bildiriş	bildiriş
+extension	kengaytma	qoşımça	giňeltme
+file	fayl	fayl	faýl
+folder	papka	papka	bukja
+name	nom	at	at
+description	tavsif	tavsif	düşündiriş
+version	versiya	versiya	wersiýa
+user	foydalanuvçi	faydalanuvçı	ulanyjy
+username	foydalanuvçi nomi	faydalanuvçı atı	ulanyjy ady
+password	parol	parol	açar söz
+administrator	administrator	administrator	administrator
+session	seans	seans	sessiýa
+log in	kiriş	giriş	giriş
+log out	çiqiş	çıqış	çykyş
+lock screen	ekranni qulflaş	ekrannı qulflaş	ekrany gulpla
+unlock	qulfni oçiş	qulfnı açış	gulpy aç
+power off	öçiriş	öçüriş	öçür
+restart	qayta işga tuşiriş	qayta başlaş	täzeden başla
+suspend	uyqu rejimi	uyqu rejimi	uky ýagdaýy
+switch user	foydalanuvçini almaştiriş	faydalanuvçını almaştırış	ulanyjyny çalyş
+open	oçiş	açış	aç
+close	yopiş	yapış	ýap
+save	saqlaş	saqlaş	sakla
+cancel	bekor qiliş	bekar qılış	ýatyr
+delete	öçiriş	öçüriş	poz
+remove	olib taşlaş	alıp daşlaş	aýyr
+copy	nusxalaş	nusxalaş	göçür
+paste	qöyiş	qoyış	goý
+undo	bekor qiliş	bekar qılış	yzyna al
+search	qidiruv	qıdırış	gözleg
+search results	qidiruv natijalari	qıdırış natijası	gözleg netijeleri
+show	körsatiş	görsätiş	görkez
+hide	yaşiriş	yaşırış	gizle
+enable	yoqiş	yaqış	aç
+disable	öçirib qöyiş	öçüriş	öçür
+allow	ruxsat beriş	ruxsat beriş	rugsat ber
+deny	rad etiş	rad etiş	ret et
+install	örnatiş	ornatış	gurna
+update	yangilaş	yangılaş	täzele
+updates	yangilanişlar	yangılanışla	täzelenmeler
+download	yuklab oliş	yüklap alış	ýükläp al
+loading	yuklanmoqda	yükläniş	ýüklenýär
+error	xato	xata	ýalňyşlyk
+details	tafsilotlar	tafsilatla	jikme-jiklikler
+help	yordam	yardam	kömek
+done	bajarildi	tayyar	taýýar
+yes	ha	ha	hawa
+no	yöq	yoq	ýok
+today	bugun	bügün	şu gün
+yesterday	keça	dün	düýn
+tomorrow	ertaga	ertägä	ertir
+minute	daqiqa	daqiqa	minut
+hour	soat	saat	sagat
+day	kun	gün	gün
+week	hafta	hafta	hepde
+month	oy	ay	aý
+year	yil	yıl	ýyl
+ago	oldin	aldın	öň
+clock	soat	saat	sagat
+calendar	taqvim	taqvim	senenama
+weather	ob-havo	ab-hava	howa
+location	joylaşuv	jaylaşuv	ýerleşiş
+network	tarmoq	tarmaq	tor
+wireless	simsiz	simsiz	simsiz
+wired	simli	simli	simli
+connect	ulaniş	ulaş	birikdir
+disconnect	uziş	uzış	aýyr
+connected	ulangan	ulanğan	birikdirilen
+hotspot	kiriş nuqtasi	giriş nuqtası	giriş nokady
+airplane mode	parvoz rejimi	parvaz rejimi	uçar tertibi
+sound	ovoz	avaz	ses
+volume	ovoz balandligi	avaz balandlığı	ses güýji
+mute	ovozsiz	avazsız	sesi öçür
+microphone	mikrofon	mikrofon	mikrofon
+headphones	quloqçinlar	qulaqçınla	gulaklyklar
+brightness	yorqinlik	yarıqlıq	ýagtylyk
+night light	tungi yoruğlik	geçä yarıqlığı	gijeki ýagtylyk
+dark style	qoronğu uslub	qarangğı uslub	garaňky stil
+battery	batareya	batareya	batareýa
+power	quvvat	quvvat	kuwwat
+power mode	quvvat rejimi	quvvat rejimi	kuwwat tertibi
+performance	unumdorlik	unumdarlıq	öndürijilik
+balanced	muvozanatli	muvazanatlı	deňagramly
+power saver	quvvat tejaş	quvvat tejäş	kuwwat tygşytlaýjy
+keyboard	klaviatura	klaviatura	klawiatura
+keyboard shortcut	tez tugma	tez tugma	gysga ýol
+key (button)	tugma	tugma	düwme
+mouse	siçqonça	sıçqança	syçan
+screen	ekran	ekran	ekran
+display	displey	displey	displeý
+screenshot	ekran surati	ekran suratı	ekran suraty
+screen recording	ekran yozuvi	ekran yazuvı	ekran ýazgysy
+accessibility	maxsus imkoniyatlar	maxsus imkaniyatla	elýeterlilik
+screen reader	ekran öquvçisi	ekran oquvçısı	ekran okaýjy
+do not disturb	bezovta qilmang	bezavta qılmang	biynjalyk etme
+device	qurilma	qurılma	enjam
+external drive	taşqi disk	taşqı disk	daşky disk
+fingerprint	barmoq izi	barmaq izi	barmak yzy
+security	xavfsizlik	xavfsizlik	howpsuzlyk
+secure	xavfsiz	xavfsiz	howpsuz
+not secure	xavfsiz emas	xavfsiz emas	howpsuz däl
+privacy	maxfiylik	maxfiylik	gizlinlik
+encryption	şifrlaş	şifrläş	şifrleme
+encrypted	şifrlangan	şifrlängän	şifrlenen
+key (crypto)	kalit	kalit	açar
+private key	şaxsiy kalit	şaxsiy kalit	şahsy açar
+authentication	autentifikatsiya	şaxsnı tasdiqlaş	şahsyýeti tassyklamak
+permission	ruxsat	ruxsat	rugsat
+firewall	tarmoqlararo ekran	tarmaq devarı	tor diwary	Khorezmian and Turkmen terms are new coinages, need approval
+vulnerability	zaiflik	zaiflik	gowşaklyk
+exploit	ekspluyt	ekspluyt	ekspluýt
+attack	hujum	hujum	hüjüm
+penetration test	kirib borib sinaş	girip sınaş	girip synag	new coinage, needs approval
+scan	skanerlaş	skanerläş	skanirle
+port	port	port	port
+packet	paket	paket	paket
+malware	zararli dastur	zararlı dastur	zyýanly programma
+virus	virus	virus	wirus
+backdoor	orqa eşik	arqa işik	arka gapy	calque, needs approval
+phishing	fişing	fişing	fişing
+brute force	parol tanlaş hujumi	parol saylaş hujumı	açar söz saýlap hüjüm
+reverse engineering	teskari muhandislik	teskari muhandislik	ters inženerçilik
+forensics	kriminalistik tahlil	kriminalistik tahlil	kriminalistik derňew
+log (record)	jurnal	jurnal	žurnal
+terminal	terminal	terminal	terminal
+command	buyruq	buyruq	buýruk
+server	server	server	serwer
+assistant	yordamçi	yardamçı	kömekçi
+voice assistant	ovozli yordamçi	avazlı yardamçı	sesli kömekçi
+voice match	ovozni tanib oliş	avaznı tanıp alış	sesi tanamak
+wake word	uyğotuvçi söz	uyğatıvçı söz	oýaryjy söz	new coinage, needs approval
+offline	oflayn	oflayn	oflaýn
+lab mode	laboratoriya rejimi	laboratoriya rejimi	laboratoriýa tertibi
+sunday	yakşanba	bazar gün	ýekşenbe	Khorezmian from Hidaayah, 29 Dec 2026
+monday	duşanba	birinji gün	duşenbe	Khorezmian from Hidaayah, 29 Dec 2026
+tuesday	seşanba	ikkinji gün	sişenbe	Khorezmian from Hidaayah, 29 Dec 2026
+wednesday	çorşanba	uçinji gün	çarşenbe	Khorezmian from Hidaayah, 29 Dec 2026
+thursday	payşanba	dördünji gün	penşenbe	Khorezmian from Hidaayah, 29 Dec 2026
+friday	juma	jumʼa	anna	Khorezmian from Hidaayah, 29 Dec 2026
+saturday	şanba	altınjı gün	şenbe	Khorezmian from Hidaayah, 29 Dec 2026

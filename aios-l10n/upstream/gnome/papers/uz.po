@@ -1,0 +1,62 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: papers gnome-47\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/Incubator/papers/issues/\n"
+"POT-Creation-Date: 2025-03-21 19:33+0000\n"
+"PO-Revision-Date: 2025-04-05 20:14+0500\n"
+"Last-Translator: \n"
+"Language-Team: Uzbek (Latin) <uz@li.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: AIOS translation (AI-made, review by a native speaker before submitting)\n"
+
+#: libdocument/backend/pdf/pps-poppler.c:1022
+#, c-format
+msgid ""
+"%s%s\n"
+"Encoding: %s\n"
+"%s"
+msgstr ""
+"%s%s\n"
+"Kodlash: %s\n"
+"%s"
+
+#: shell/pps-document-view.c:2016 shell/pps-loader-view.ui:45
+msgid "C_ancel"
+msgstr "_Bekor qilish"
+
+#: shell/pps-document-view.ui:653
+msgid "Ni_ght Mode"
+msgstr "_Tungi rejim"
+
+#: shell/pps-document-view.ui:695
+msgid "Open a C_opy"
+msgstr "_Nusxasini ochish"
+
+#: shell/pps-document-view.ui:808
+msgid "Annotation _Properties…"
+msgstr "Izoh _xususiyatlari…"
+
+#: shell/pps-document-view.ui:813
+msgid "R_emove Annotation"
+msgstr "Izohni _olib tashlash"
+
+#: shell/pps-search-box.ui:47
+msgid "C_ase Sensitive"
+msgstr "_Harf kattaligiga sezgir"
+
+#: shell-rs/src/application.rs:303
+msgid "PAGE"
+msgstr "PAGE"
+
+#: shell-rs/src/application.rs:312
+msgid "NUMBER"
+msgstr "NUMBER"
+
+#: shell-rs/src/application.rs:321
+msgid "DEST"
+msgstr "DEST"

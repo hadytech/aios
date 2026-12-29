@@ -1,0 +1,12 @@
+# USB: AIOS's own rules (USBGuard + aios-usb-agent) replace GNOME's lock-screen mode.
+[org.gnome.desktop.privacy]
+usb-protection=false
+
+# Sandboxed apps update themselves too.
+[org.gnome.software]
+download-updates=true
+download-updates-notify=true
+
+# Dock on the installed system
+[org.gnome.shell]
+favorite-apps=['org.mozilla.firefox.desktop', 'org.gnome.Nautilus.desktop', 'org.gnome.Console.desktop', 'org.aios.Assistant.desktop', 'org.gnome.Settings.desktop']

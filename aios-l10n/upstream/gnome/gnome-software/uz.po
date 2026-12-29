@@ -1,0 +1,27 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-software gnome-48\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-software/issues\n"
+"POT-Creation-Date: 2025-04-02 14:26+0000\n"
+"PO-Revision-Date: 2025-04-04 21:19+0500\n"
+"Last-Translator: \n"
+"Language-Team: Uzbek (Latin) <uz@li.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: AIOS translation (AI-made, review by a native speaker before submitting)\n"
+
+#: src/gs-details-page.ui:956
+msgid "Contribute _Translations"
+msgstr "_Tarjimaga hissa qoʻshish"
+
+#: src/gs-details-page.ui:1085
+msgid "Write R_eview"
+msgstr "_Fikr yozish"
+
+#: src/gs-updates-section.c:326
+msgid "U_pdate All"
+msgstr "_Hammasini yangilash"

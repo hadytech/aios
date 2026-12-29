@@ -1,0 +1,473 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-connections gnome-48\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-connections/issues\n"
+"POT-Creation-Date: 2025-03-28 12:56+0000\n"
+"PO-Revision-Date: 2026-12-29 07:23+0000\n"
+"Last-Translator: AIOS translation team\n"
+"Language-Team: AIOS Türkmen dili\n"
+"Language: tk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: AIOS translation (AI-made, review by a native speaker before submitting)\n"
+
+#: data/org.gnome.Connections.desktop.in:3
+#: data/org.gnome.Connections.metainfo.xml.in:7 src/application.vala:92
+#: src/ui/topbar.ui:9 src/ui/window.ui:5 src/window.vala:115
+msgid "Connections"
+msgstr "Birikmeler"
+
+#: data/org.gnome.Connections.desktop.in:8
+msgid "vnc;rdp;remote;desktop;windows;support;access;view"
+msgstr "vnc;rdp;uzakdan;iş stoly;windows;goldaw;elýeterlilik;görmek"
+
+#: data/org.gnome.Connections.metainfo.xml.in:8
+msgid "View and use other desktops"
+msgstr "Beýleki iş stollaryny gör we ulan"
+
+#: data/org.gnome.Connections.metainfo.xml.in:10
+msgid ""
+"Connections allows you to connect to and use other desktops. This can be a "
+"great way to access content or software on a different desktop operating "
+"system. It can also be used as a way to provide support to users who might "
+"need help."
+msgstr ""
+"Birikmeler beýleki iş stollaryna birikmäge we olary ulanmaga mümkinçilik "
+"berýär. Bu başga operasiýa ulgamyndaky mazmuna ýa-da programma üpjünçiligine"
+" girmegiň gowy usuly. Şeýle hem kömege mätäç ulanyjylara goldaw bermek üçin "
+"ulanylyp bilner."
+
+#: data/org.gnome.Connections.metainfo.xml.in:13
+msgid ""
+"A range of different operating systems can be connected to, including Linux "
+"and Windows desktops. You can also connect to virtual machines."
+msgstr ""
+"Linux we Windows iş stollary ýaly dürli operasiýa ulgamlaryna birikip "
+"bolýar. Wirtual maşynlara hem birikip bilersiňiz."
+
+#: data/org.gnome.Connections.metainfo.xml.in:16
+msgid ""
+"Connections uses the widely supported VNC and RDP protocols, and one of "
+"these must be enabled on the desktop that you want to connect to."
+msgstr ""
+"Birikmeler giňden goldanylýan VNC we RDP protokollaryny ulanýar, birikmek "
+"isleýän iş stoluňyzda olaryň biri işjeň bolmaly."
+
+#: data/org.gnome.Connections.metainfo.xml.in:41
+msgid "The GNOME Project"
+msgstr "GNOME taslamasy"
+
+#: data/org.gnome.Connections.xml:5
+msgid "Remote Desktop (VNC) file"
+msgstr "Uzakdaky iş stoly (VNC) faýly"
+
+#: src/actions-popover.vala:44
+msgid "Delete"
+msgstr "Poz"
+
+#: src/actions-popover.vala:48 src/topbar.vala:66 src/ui/topbar.ui:241
+msgid "Properties"
+msgstr "Häsiýetler"
+
+#: src/application.vala:88
+msgid "translator-credits"
+msgstr "AIOS terjime topary"
+
+#: src/application.vala:89 src/application.vala:242
+msgid "A remote desktop client for the GNOME desktop environment"
+msgstr "GNOME iş stoly gurşawy üçin uzakdaky iş stoly müşderisi"
+
+#: src/application.vala:151
+#, c-format
+msgid "Couldn’t open file of unknown mime type %s"
+msgstr "Näbelli %s MIME görnüşli faýly açyp bolmady"
+
+#: src/application.vala:182
+#, c-format
+msgid "Connection to “%s” has been deleted"
+msgstr "“%s” birikmesi pozuldy"
+
+#: src/application.vala:185
+msgid "Undo"
+msgstr "Yzyna al"
+
+#: src/application.vala:232
+msgid "URL to connect"
+msgstr "Birikmek üçin URL"
+
+#: src/application.vala:233
+msgid "Open .vnc or .rdp file at the given PATH"
+msgstr "Berlen ÝOL boýunça .vnc ýa-da .rdp faýlyny aç"
+
+#: src/application.vala:233
+msgid "PATH"
+msgstr "PATH"
+
+#: src/application.vala:234
+msgid "Open in full screen"
+msgstr "Doly ekranda aç"
+
+#: src/application.vala:257
+msgid "Too many command-line arguments specified.\n"
+msgstr "Buýruk setiri argumentleri gaty köp.\n"
+
+#: src/connection.vala:70
+#, c-format
+msgid "Screenshot from %s"
+msgstr "%s-dan ekran suraty"
+
+#: src/connection.vala:85
+msgid "Screenshot taken"
+msgstr "Ekran suraty alyndy"
+
+#: src/connection.vala:88
+msgid "Open"
+msgstr "Aç"
+
+#: src/connection.vala:205
+#, c-format
+msgid "Authentication failed: %s"
+msgstr "Tanamak şowsuz: %s"
+
+#: src/dialogs.vala:167
+#, c-format
+msgid ""
+"Connecting to “%s” for the first time. To be sure you're connecting to the "
+"machine it claims to be, please verify the fingerprints match. This process "
+"is only done once."
+msgstr ""
+"“%s” bilen ilkinji gezek birikilýär. Özüni tanadýan maşyna birikýändigiňize "
+"göz ýetirmek üçin barmak yzlarynyň gabat gelýändigini barlaň. Bu diňe bir "
+"gezek edilýär."
+
+#: src/dialogs.vala:201
+#, c-format
+msgid ""
+"The remote server “%s” certificate doesn't match local copy. It may be "
+"someone's pretending to be the server."
+msgstr ""
+"“%s” uzakdaky serweriň sertifikaty ýerli nusga gabat gelmeýär. Kimdir biri "
+"özüni serwer hökmünde görkezýän bolmagy mümkin."
+
+#: src/dialogs.vala:241
+#, c-format
+msgid ""
+"The remote server “%s” requires a username and password to continue to "
+"connect."
+msgstr ""
+"“%s” uzakdaky serwer birikmegi dowam etmek üçin ulanyjy adyny we açar sözi "
+"talap edýär."
+
+#: src/display-view.vala:156
+#, c-format
+msgid "%d×%d"
+msgstr "%d×%d"
+
+#: src/onboarding-dialog.vala:96 src/ui/onboarding-dialog.ui:148
+msgid "_No Thanks"
+msgstr "_Ýok, sag boluň"
+
+#: src/onboarding-dialog.vala:96
+msgid "_Close"
+msgstr "_Ýap"
+
+#: src/rdp-preferences-window.vala:49 src/ui/vnc-preferences.ui:107
+msgid "Resize desktop"
+msgstr "Iş stolunyň ölçegini üýtget"
+
+#: src/topbar.vala:58 src/ui/topbar.ui:237
+msgid "Take Screenshot"
+msgstr "Ekran suratyny al"
+
+#: src/topbar.vala:62 src/ui/topbar.ui:199
+msgid "Fullscreen"
+msgstr "Doly ekran"
+
+#: src/ui/assistant.ui:26
+msgid "Enter the network identifier of the remote desktop to connect to:"
+msgstr "Birikmeli uzakdaky iş stolunyň tor kesgitleýjisini giriziň:"
+
+#: src/ui/assistant.ui:53
+msgid "Connection Type"
+msgstr "Birikme görnüşi"
+
+#: src/ui/assistant.ui:63
+msgid "RDP (standard for connecting to Windows)"
+msgstr "RDP (Windows-a birikmek üçin standart)"
+
+#: src/ui/assistant.ui:72
+msgid "VNC (standard for connecting to Linux)"
+msgstr "VNC (Linux-a birikmek üçin standart)"
+
+#: src/ui/assistant.ui:90 src/ui/topbar.ui:226
+msgid "Help"
+msgstr "Kömek"
+
+#: src/ui/assistant.ui:100 src/ui/dialog.ui:68 src/ui/dialog.ui:74
+msgid "Connect"
+msgstr "Birik"
+
+#: src/ui/auth-notification.ui:39
+msgid "_Username"
+msgstr "_Ulanyjy ady"
+
+#: src/ui/auth-notification.ui:71
+msgid "_Password"
+msgstr "_Açar söz"
+
+#: src/ui/auth-notification.ui:108
+msgid "Sign In"
+msgstr "Gir"
+
+#: src/ui/dialog.ui:18
+msgid "Open Connection"
+msgstr "Birikmäni aç"
+
+#: src/ui/dialog.ui:37 src/ui/dialog.ui:43
+msgid "Verify"
+msgstr "Tassykla"
+
+#: src/ui/dialog.ui:105 src/ui/dialog.ui:613
+msgid "Cancel"
+msgstr "Ýatyr"
+
+#: src/ui/dialog.ui:144
+msgid "Verify Fingerprint"
+msgstr "Barmak yzyny tassykla"
+
+#: src/ui/dialog.ui:211
+msgid ""
+"On Windows run certlm.msc or certmgr.msc\n"
+"and copy the certificate from\n"
+"<b>Remote Desktop>Certificates</b> to a file.\n"
+"Then obtain its fingerprint via\n"
+"\"certutil.exe -hashfile file SHA256\".\n"
+"\n"
+"If GNOME is used on the connected endpoint,\n"
+"the fingerprint can be verified in the <b>Settings>Sharing</b>\n"
+"panel or <b>Settings>System</b> panel under\n"
+"<b>Remote Desktop>Verify Encryption</b>."
+msgstr ""
+"Windows-da certlm.msc ýa-da certmgr.msc işlediň\n"
+"we sertifikaty\n"
+"<b>Remote Desktop>Certificates</b> bölüminden faýla göçüriň.\n"
+"Soňra onuň barmak yzyny\n"
+"\"certutil.exe -hashfile file SHA256\" arkaly alyň.\n"
+"\n"
+"Birikdirilen tarapda GNOME ulanylýan bolsa,\n"
+"barmak yzyny <b>Sazlamalar>Paýlaşmak</b>\n"
+"panelinde ýa-da <b>Sazlamalar>Ulgam</b> panelinde\n"
+"<b>Uzakdaky iş stoly>Şifrlemäni barla</b> bölüminde barlap bolýar."
+
+#: src/ui/dialog.ui:292
+msgid "Unexpected Certificate"
+msgstr "Garaşylmadyk sertifikat"
+
+#: src/ui/dialog.ui:334
+msgid "Delete Local Certificate"
+msgstr "Ýerli sertifikaty poz"
+
+#: src/ui/dialog.ui:387
+msgid "Authentication Required"
+msgstr "Tanamak gerek"
+
+#: src/ui/dialog.ui:438
+msgid "Username…"
+msgstr "Ulanyjy ady…"
+
+#: src/ui/dialog.ui:466
+msgid "Password…"
+msgstr "Açar söz…"
+
+#: src/ui/dialog.ui:516
+msgid "Domain…"
+msgstr "Domen…"
+
+#: src/ui/dialog.ui:537
+msgid ""
+"Domain field is commonly optional and can be\n"
+"left empty."
+msgstr ""
+"Domen meýdançasy köplenç hökmany däl we\n"
+"boş galdyrylyp bilner."
+
+#: src/ui/dialog.ui:639
+msgid "Authenticate"
+msgstr "Tanat"
+
+#: src/ui/onboarding-dialog.ui:42 src/ui/window.ui:51
+msgid "Welcome to Connections"
+msgstr "Birikmeler programmasyna hoş geldiňiz"
+
+#: src/ui/onboarding-dialog.ui:43
+msgid "Click next to learn about remote desktop."
+msgstr "Uzakdaky iş stoly barada öwrenmek üçin indiki basyň."
+
+#: src/ui/onboarding-dialog.ui:50
+msgid "Access other desktops"
+msgstr "Beýleki iş stollaryna gir"
+
+#: src/ui/onboarding-dialog.ui:51
+msgid ""
+"Connections allows viewing the screens of other desktops. They can also be "
+"controlled using the pointer and keyboard."
+msgstr ""
+"Birikmeler beýleki iş stollarynyň ekranlaryny görmäge mümkinçilik berýär. "
+"Olary kursor we klawiatura bilen dolandyryp hem bolýar."
+
+#: src/ui/onboarding-dialog.ui:58
+msgid "Connect to different operating systems"
+msgstr "Dürli operasiýa ulgamlaryna birik"
+
+#: src/ui/onboarding-dialog.ui:59
+msgid "You can access Linux, Mac, and Windows desktops."
+msgstr "Linux, Mac we Windows iş stollaryna girip bilersiňiz."
+
+#: src/ui/onboarding-dialog.ui:66
+msgid "Setup is required"
+msgstr "Sazlama gerek"
+
+#: src/ui/onboarding-dialog.ui:67
+msgid ""
+"Remote desktop typically needs to be enabled on the computer you want to "
+"connect to."
+msgstr ""
+"Adatça birikmek isleýän kompýuteriňizde uzakdaky iş stoly işjeňleşdirilmeli."
+
+#: src/ui/onboarding-dialog.ui:74
+msgid "Start by creating your first connection"
+msgstr "Ilkinji birikmäňizi döretmekden başlaň"
+
+#: src/ui/onboarding-dialog.ui:75
+msgid ""
+"To begin, you will need the address of the computer you want to connect to."
+msgstr "Başlamak üçin birikmek isleýän kompýuteriňiziň salgysy gerek."
+
+#: src/ui/rdp-preferences.ui:9 src/ui/vnc-preferences.ui:9
+msgid "Connection preferences"
+msgstr "Birikme ileri tutmalary"
+
+#: src/ui/rdp-preferences.ui:22 src/ui/vnc-preferences.ui:22
+msgid "Address"
+msgstr "Salgy"
+
+#: src/ui/rdp-preferences.ui:37 src/ui/vnc-preferences.ui:37
+msgid "Name"
+msgstr "Ady"
+
+#: src/ui/rdp-preferences.ui:53 src/ui/vnc-preferences.ui:108
+msgid "Fit window"
+msgstr "Penjirä laýyklaşdyr"
+
+#: src/ui/rdp-preferences.ui:54 src/ui/vnc-preferences.ui:109
+msgid "Original size"
+msgstr "Asyl ölçeg"
+
+#: src/ui/topbar.ui:21
+msgid "New"
+msgstr "Täze"
+
+#: src/ui/topbar.ui:42
+msgid "Application Menu"
+msgstr "Programma menýusy"
+
+#: src/ui/topbar.ui:70
+msgid "Search"
+msgstr "Gözleg"
+
+#: src/ui/topbar.ui:104
+msgid "Go Back"
+msgstr "Yza gaýt"
+
+#: src/ui/topbar.ui:125
+msgid "Display Menu"
+msgstr "Ekran menýusy"
+
+#: src/ui/topbar.ui:149
+msgid "Disconnect"
+msgstr "Birikmäni kes"
+
+#: src/ui/topbar.ui:174
+msgid "Keyboard shortcuts"
+msgstr "Klawiatura gysga ýollary"
+
+#: src/ui/topbar.ui:222
+msgid "Keyboard Shortcuts"
+msgstr "Klawiatura gysga ýollary"
+
+#: src/ui/topbar.ui:230
+msgid "About Connections"
+msgstr "Birikmeler hakynda"
+
+#: src/ui/topbar.ui:255
+msgid "Ctrl + Alt + Backspace"
+msgstr "Ctrl + Alt + Backspace"
+
+#: src/ui/topbar.ui:262
+msgid "Ctrl + Alt + Del"
+msgstr "Ctrl + Alt + Del"
+
+#: src/ui/topbar.ui:269
+msgid "Ctrl + Alt + F1"
+msgstr "Ctrl + Alt + F1"
+
+#: src/ui/topbar.ui:276
+msgid "Ctrl + Alt + F2"
+msgstr "Ctrl + Alt + F2"
+
+#: src/ui/topbar.ui:283
+msgid "Ctrl + Alt + F3"
+msgstr "Ctrl + Alt + F3"
+
+#: src/ui/topbar.ui:290
+msgid "Ctrl + Alt + F7"
+msgstr "Ctrl + Alt + F7"
+
+#: src/ui/vnc-preferences.ui:54
+msgid "Display"
+msgstr "Ekran"
+
+#: src/ui/vnc-preferences.ui:59
+msgid "View only"
+msgstr "Diňe görmek"
+
+#: src/ui/vnc-preferences.ui:66
+msgid "Show local pointer"
+msgstr "Ýerli kursory görkez"
+
+#: src/ui/vnc-preferences.ui:73
+msgid "Enable audio"
+msgstr "Sesi işjeňleşdir"
+
+#: src/ui/vnc-preferences.ui:81
+msgid "Bandwidth"
+msgstr "Geçirijilik"
+
+#: src/ui/vnc-preferences.ui:88
+msgid "High quality"
+msgstr "Ýokary hil"
+
+#: src/ui/vnc-preferences.ui:89
+msgid "Fast refresh"
+msgstr "Çalt täzelenme"
+
+#: src/ui/vnc-preferences.ui:100
+msgid "Scale mode"
+msgstr "Masştab tertibi"
+
+#: src/ui/window.ui:52
+msgid "Click the add button to create your first connection"
+msgstr "Ilkinji birikmäňizi döretmek üçin goş düwmesine basyň"
+
+#: src/vnc-connection.vala:150
+msgid "Couldn’t parse the file"
+msgstr "Faýly derňäp bolmady"
+
+#: src/vnc-connection.vala:158 src/vnc-connection.vala:163
+#: src/vnc-connection.vala:168 src/vnc-connection.vala:173
+#, c-format
+msgid "VNC File is missing key “%s”"
+msgstr "VNC faýlynda “%s” açary ýok"

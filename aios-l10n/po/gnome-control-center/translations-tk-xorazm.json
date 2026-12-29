@@ -1,0 +1,8478 @@
+{
+ "0": [
+  "Klawiatura gysga ýollaryny goş",
+  "Tez tugmala qoşış"
+ ],
+ "1": [
+  "_Ýatyr",
+  "_Bekar qılış"
+ ],
+ "2": [
+  "_Goş",
+  "_Qoşış"
+ ],
+ "3": [
+  "Goşulan klawiatura gysga ýollary ähli ýerde işlär we olary Sazlamalardaky programmanyň panelinde üýtgedip bolar",
+  "Qoşılğan tez tugmala hämmä jayda işläydir va ulanı Sazlamaladagı ilava panelidä özgärtip bolädir"
+ ],
+ "4": [
+  "Ähli gysga ýollar aýrylsynmy?",
+  "Bütün tez tugmala alınsınmı?"
+ ],
+ "5": [
+  "%s programmasynyň umumy gysga ýollar üçin bellige alnan ähli hereketleri aýrylar.",
+  "%s ilavasınıng umumiy tez tugmala üçün qayd qılınğan bütün amalları alınadır."
+ ],
+ "6": [
+  "_Aýyr",
+  "_Alış"
+ ],
+ "7": [
+  "_Ähli gysga ýollary aýyr",
+  "_Bütün tez tugmalanı alış"
+ ],
+ "8": [
+  "%s aşakdaky umumy gysga ýollary bellige aldy",
+  "%s aşağıdagı umumiy tez tugmalanı qayd qıldı"
+ ],
+ "9": [
+  "Umumy gysga ýollar",
+  "Umumiy tez tugmala"
+ ],
+ "10": [
+  "Ulgam şinasy",
+  "Dizim şinası"
+ ],
+ "11": [
+  "Doly giriş",
+  "Toliq kiriş"
+ ],
+ "12": [
+  "Sessiýa şinasy",
+  "Seans şinası"
+ ],
+ "13": [
+  "Enjamlar",
+  "Qurılmala"
+ ],
+ "14": [
+  "/dev bukjasyna doly giriş",
+  "/dev papkasıgä toliq kiriş"
+ ],
+ "15": [
+  "Tor",
+  "Tarmaq"
+ ],
+ "16": [
+  "Tora girip bilýär",
+  "Tarmaqqa kirä aladır"
+ ],
+ "17": [
+  "Öý bukjasy",
+  "Uy papkası"
+ ],
+ "18": [
+  "Diňe okamak",
+  "Tek oqış"
+ ],
+ "19": [
+  "Faýl ulgamy",
+  "Fayl dizimi"
+ ],
+ "20": [
+  "Sazlamalar",
+  "Sazlamala"
+ ],
+ "21": [
+  "Sazlamalary üýtgedip bilýär",
+  "Sazlamalanı özgärtä aladır"
+ ],
+ "22": [
+  "<b>%s</b> aşakdaky ulgam serişdelerine girmegi talap edýär. Bu girişi bes etmek üçin programmany aýyrmaly.",
+  "<b>%s</b> aşağıdagı dizim resurslarıgä kirişni talab qıladır. Bu kirişni toxtatış üçün ilavanı öçüriş gäräk."
+ ],
+ "23": [
+  "%u rugsat",
+  "%u ruxsat"
+ ],
+ "24": [
+  "Salgylanma görnüşini aýyr",
+  "Havola turini alış"
+ ],
+ "25": [
+  "Faýl görnüşini aýyr",
+  "Fayl turini alış"
+ ],
+ "26": [
+  "%u görnüş",
+  "%u tur"
+ ],
+ "27": [
+  "<b>%s</b> aşakdaky faýl we salgylanma görnüşlerini açmak üçin ulanylýar",
+  "<b>%s</b> aşağıdagı fayl va havola turlarını açış üçün işlätilädir"
+ ],
+ "28": [
+  "<b>%s</b> programma maglumatlary we keş bilen diskde näçe ýer eýeleýär",
+  "<b>%s</b> ilava maʼlumatı va keş bilän diskdä qançä jay egällägän"
+ ],
+ "29": [
+  "Programmalar",
+  "Ilavala"
+ ],
+ "30": [
+  "Programmalary gözle",
+  "Ilavalanı qıdırış"
+ ],
+ "31": [
+  "_Deslapky programmalar",
+  "_Dastlabki ilavala"
+ ],
+ "32": [
+  "Salgylanmalary, faýllary we medialary haýsy programmalaryň açjakdygyny belläň",
+  "Havola, fayl va medianı qaysı ilavala açışını belgiläng"
+ ],
+ "33": [
+  "Netije tapylmady",
+  "Natija tapılmadı"
+ ],
+ "34": [
+  "Başga gözleg synanyşyň",
+  "Başqaça qıdırıp göring"
+ ],
+ "35": [
+  "Programma tapylmady",
+  "Ilava tapılmadı"
+ ],
+ "36": [
+  "Programmalar dükanynda _tap",
+  "Dastur dükanıda _tapış"
+ ],
+ "37": [
+  "Programmalaryň sanawyny alyp bolmady",
+  "Ilavala ruyxatını alıp bolmadı"
+ ],
+ "38": [
+  "Ýalňyşlyk ýüze çykdy we programmalaryň sanawyny alyp bolmaýar.\nÝalňyşlyk jikme-jiklikleri: Ene-ata gözegçiligi gurnalmadyk.",
+  "Xata çıqtı va ilavala ruyxatını alıp bolmaydır.\nXata tafsilatları: Ata-ana nazoratı ornatılmağan."
+ ],
+ "39": [
+  "Deslapky programmalar",
+  "Dastlabki ilavala"
+ ],
+ "40": [
+  "Aýrylýan göterijiler",
+  "Çıqarılädigän saqlağıçla"
+ ],
+ "41": [
+  "Medianyň _awtomatik başlamagy",
+  "Media _avtomatik başlanışı"
+ ],
+ "42": [
+  "Media birikdirilende programmany başlat ýa-da sora",
+  "Media ulanğanda ilavanı başlaş yaki soraş"
+ ],
+ "43": [
+  "Programma sazlamalary",
+  "Ilava sazlamaları"
+ ],
+ "44": [
+  "Programma gum sandygynda däl",
+  "Ilava qum sandıqıda emas"
+ ],
+ "45": [
+  "Gum sandygynda bolmadyk programmalar üçin sazlamalary doly ýerine ýetirip bolmaýar. Bu programmalar görkezilmeýän rugsatlary ulanyp biler.",
+  "Qum sandıqıda bolmağan ilavala üçün sazlamalanı toliq qollap bolmaydır. Bu ilavala görsätilmägän ruxsatlanı işlätişi mumkin."
+ ],
+ "46": [
+  "_Aç",
+  "_Açış"
+ ],
+ "47": [
+  "Programma _jikme-jiklikleri",
+  "Ilava _tafsilatları"
+ ],
+ "48": [
+  "Rugsatlar",
+  "Ruxsatla"
+ ],
+ "49": [
+  "_Gözleg",
+  "_Qıdırış"
+ ],
+ "50": [
+  "Ulgam gözleglerini kabul et we netijeleri iber",
+  "Dizim qıdırışlarını qabul qılış va natijalarnı yuboriş"
+ ],
+ "51": [
+  "Öçürilen",
+  "Öçirilgän"
+ ],
+ "52": [
+  "_Bildirişler",
+  "_Bildirişlä"
+ ],
+ "53": [
+  "Ulgam bildirişlerini görkez",
+  "Dizim bildirişlärini görsätiş"
+ ],
+ "54": [
+  "_Fonda işle",
+  "_Fonda işläş"
+ ],
+ "55": [
+  "Programma ýapylanda işjeňlige rugsat ber",
+  "Ilava yapılğanda faollıqqa ruxsat beriş"
+ ],
+ "56": [
+  "_Ekran suratlary",
+  "_Ekran suratları"
+ ],
+ "57": [
+  "Islendik wagt ekranyň suratyny al",
+  "Har qanday vaqt ekran suratını alış"
+ ],
+ "58": [
+  "_Fony üýtget",
+  "_Fonnı özgärtiş"
+ ],
+ "59": [
+  "Iş stolunyň fonuny üýtget",
+  "Iş stoli fonını özgärtiş"
+ ],
+ "60": [
+  "_Sesler",
+  "_Avazla"
+ ],
+ "61": [
+  "Sesleri çal",
+  "Avazlanı çalış"
+ ],
+ "62": [
+  "Sesler",
+  "Avazla"
+ ],
+ "63": [
+  "Gysga ýollary _böwetle",
+  "Tez tugmalanı _bekitiş"
+ ],
+ "64": [
+  "Adaty klawiatura gysga ýollaryny böwetle",
+  "Standart tez tugmalanı bekitiş"
+ ],
+ "65": [
+  "_Kamera",
+  "_Kamera"
+ ],
+ "66": [
+  "Kamera bilen surata al",
+  "Kamera bilän surat alış"
+ ],
+ "67": [
+  "Kamera",
+  "Kamera"
+ ],
+ "68": [
+  "_Mikrofon",
+  "_Mikrofon"
+ ],
+ "69": [
+  "Mikrofon bilen ses ýazgy et",
+  "Mikrofon bilän avaz yazış"
+ ],
+ "70": [
+  "Mikrofon",
+  "Mikrofon"
+ ],
+ "71": [
+  "_Ýerleşiş hyzmatlary",
+  "_Jaylaşuv xizmatları"
+ ],
+ "72": [
+  "Enjamyň ýerleşiş maglumatlaryna gir",
+  "Qurılma jaylaşuv maʼlumatıgä kiriş"
+ ],
+ "73": [
+  "Ýerleşiş hyzmatlary",
+  "Jaylaşuv xizmatları"
+ ],
+ "74": [
+  "_Zerur rugsatlar",
+  "_Zarur ruxsatla"
+ ],
+ "75": [
+  "Programmanyň talap edýän ulgam rugsatlary",
+  "Ilava talab qıladığan dizim ruxsatları"
+ ],
+ "76": [
+  "Umumy _gysga ýollar",
+  "Umumiy _tez tugmala"
+ ],
+ "77": [
+  "Ulanmak üçin bellige alnan umumy hereketler",
+  "Işlätiş üçün qayd qılınğan umumiy amalla"
+ ],
+ "78": [
+  "Umumy",
+  "Umumiy"
+ ],
+ "79": [
+  "_Faýllar we salgylanmalar",
+  "_Faylla va havolala"
+ ],
+ "80": [
+  "Programmanyň açýan faýl we salgylanma görnüşleri",
+  "Ilava açadığan fayl va havola turları"
+ ],
+ "81": [
+  "_Ammar",
+  "_Xotira"
+ ],
+ "82": [
+  "Ulanylýan disk ýeri",
+  "Işlätiladigän disk jayı"
+ ],
+ "83": [
+  "Zerur rugsatlar",
+  "Zarur ruxsatla"
+ ],
+ "84": [
+  "Faýllar we salgylanmalar",
+  "Faylla va havolala"
+ ],
+ "85": [
+  "Faýl görnüşleri",
+  "Fayl turları"
+ ],
+ "86": [
+  "Salgylanma görnüşleri",
+  "Havola turları"
+ ],
+ "87": [
+  "_Başlangyç ýagdaýa getir",
+  "_Dastlabki holatgä qaytarış"
+ ],
+ "88": [
+  "Ammar",
+  "Xotira"
+ ],
+ "89": [
+  "Programma",
+  "Ilava"
+ ],
+ "90": [
+  "Maglumatlar",
+  "Maʼlumat"
+ ],
+ "91": [
+  "Keş",
+  "Keş"
+ ],
+ "92": [
+  "Jemi",
+  "Jami"
+ ],
+ "93": [
+  "Keşi _arassala",
+  "Keşni _tazalaş"
+ ],
+ "94": [
+  "_Web",
+  "_Veb"
+ ],
+ "95": [
+  "_Poçta",
+  "_Poçta"
+ ],
+ "96": [
+  "_Senenama",
+  "_Taqvim"
+ ],
+ "97": [
+  "_Saz",
+  "_Muzıka"
+ ],
+ "98": [
+  "_Wideo",
+  "_Video"
+ ],
+ "99": [
+  "_Suratlar",
+  "_Suratla"
+ ],
+ "100": [
+  "_Jaňlar",
+  "_Zängla"
+ ],
+ "101": [
+  "_SMS",
+  "_SMS"
+ ],
+ "102": [
+  "Elýeterli programma ýok",
+  "Mavjud ilava yoq"
+ ],
+ "103": [
+  "Näme etmelidigini sora",
+  "Nimä qılışnı soraş"
+ ],
+ "104": [
+  "Hiç zat etme",
+  "Heç nimä qılmaş"
+ ],
+ "105": [
+  "Bukjany aç",
+  "Papkanı açış"
+ ],
+ "106": [
+  "Ses CD-leri üçin programma saýlaň",
+  "Audio CD üçün ilava saylang"
+ ],
+ "107": [
+  "Wideo DVD-leri üçin programma saýlaň",
+  "Video DVD üçün ilava saylang"
+ ],
+ "108": [
+  "Saz pleýeri birikdirilende işledilmeli programmany saýlaň",
+  "Muzıka pleyeri ulanğanda işlätiladigän ilavanı saylang"
+ ],
+ "109": [
+  "Kamera birikdirilende işledilmeli programmany saýlaň",
+  "Kamera ulanğanda işlätiladigän ilavanı saylang"
+ ],
+ "110": [
+  "Programma CD-leri üçin programma saýlaň",
+  "Dastur CD üçün ilava saylang"
+ ],
+ "111": [
+  "ses DVD",
+  "audio DVD"
+ ],
+ "112": [
+  "boş Blu-ray disk",
+  "boş Blu-ray disk"
+ ],
+ "113": [
+  "boş CD disk",
+  "boş CD disk"
+ ],
+ "114": [
+  "boş DVD disk",
+  "boş DVD disk"
+ ],
+ "115": [
+  "boş HD DVD disk",
+  "boş HD DVD disk"
+ ],
+ "116": [
+  "Blu-ray wideo disk",
+  "Blu-ray video disk"
+ ],
+ "117": [
+  "elektron kitap okaýjy",
+  "elektron kitap oquvçı"
+ ],
+ "118": [
+  "HD DVD wideo disk",
+  "HD DVD video disk"
+ ],
+ "119": [
+  "Surat CD",
+  "Surat CD"
+ ],
+ "120": [
+  "Super Wideo CD",
+  "Super Video CD"
+ ],
+ "121": [
+  "Wideo CD",
+  "Video CD"
+ ],
+ "122": [
+  "Windows programmasy",
+  "Windows dasturı"
+ ],
+ "123": [
+  "CD _ses",
+  "CD _audio"
+ ],
+ "124": [
+  "_DVD wideo",
+  "_DVD video"
+ ],
+ "125": [
+  "Saz _pleýeri",
+  "Muzıka _pleyeri"
+ ],
+ "126": [
+  "_Suratlar",
+  "_Suratla"
+ ],
+ "127": [
+  "_Programma üpjünçiligi",
+  "_Dasturla"
+ ],
+ "128": [
+  "_Beýleki media görnüşleri",
+  "_Başqa media turları"
+ ],
+ "129": [
+  "Beýleki media görnüşleri",
+  "Başqa media turları"
+ ],
+ "130": [
+  "_Görnüş",
+  "_Tur"
+ ],
+ "131": [
+  "_Hereket",
+  "_Amal"
+ ],
+ "132": [
+  "Ulanyjy hasaplaryny goş we açar sözleri üýtget",
+  "Faydalanuvçı hisabları qoşış va parollanı özgärtiş"
+ ],
+ "133": [
+  "Ses çal we ýazgy et",
+  "Avaz çalış va yazış"
+ ],
+ "134": [
+  "Ses çal",
+  "Avaz çalış"
+ ],
+ "135": [
+  "Ses ýazgy et",
+  "Avaz yazış"
+ ],
+ "136": [
+  "mDNS/DNS-SD (Bonjour/zeroconf) arkaly tor enjamlaryny tap",
+  "mDNS/DNS-SD (Bonjour/zeroconf) arqalı tarmaq qurılmalarını tapış"
+ ],
+ "137": [
+  "Bluetooth enjamlaryna gönüden-göni gir",
+  "Bluetooth qurılmasıgä doğrıdan-doğrı kiriş"
+ ],
+ "138": [
+  "Bluetooth enjamlaryny ulan",
+  "Bluetooth qurılmalarını işlätiş"
+ ],
+ "139": [
+  "Kameraňyzy ulan",
+  "Kamerangıznı işlätiş"
+ ],
+ "140": [
+  "Resminamalary çap et",
+  "Hujjatlanı çap qılış"
+ ],
+ "141": [
+  "Islendik birikdirilen joýstigi ulan",
+  "Har qanday ulanğan joystiknı işlätiş"
+ ],
+ "142": [
+  "Docker hyzmatyna birikmäge rugsat ber",
+  "Docker xizmatıgä ulanışgä ruxsat beriş"
+ ],
+ "143": [
+  "Tor diwaryny sazla",
+  "Tarmaq devarını sazlaş"
+ ],
+ "144": [
+  "Ýörite hukukly FUSE faýl ulgamlaryny gur we ulan",
+  "Imtiyazlı FUSE fayl dizimlärini sazlaş va işlätiş"
+ ],
+ "145": [
+  "Bu enjamyň programma üpjünçiligini (firmware) täzele",
+  "Bu qurılma mikrodasturını yangılaş"
+ ],
+ "146": [
+  "Enjam maglumatlaryna gir",
+  "Apparat maʼlumatıgä kiriş"
+ ],
+ "147": [
+  "Enjam tötänleýin san generatoryna entropiýa ber",
+  "Apparat tasodifiy san generatorıgä entropiya beriş"
+ ],
+ "148": [
+  "Enjamyň döreden tötänleýin sanlaryny ulan",
+  "Apparat yaratğan tasodifiy sanlanı işlätiş"
+ ],
+ "149": [
+  "Öý bukjaňyzdaky faýllara gir",
+  "Uy papkangızdagı fayllarğa kiriş"
+ ],
+ "150": [
+  "libvirt hyzmatyna gir",
+  "libvirt xizmatıgä kiriş"
+ ],
+ "151": [
+  "Ulgamyň dil we sebit sazlamalaryny üýtget",
+  "Dizim til va mintaqa sazlamalarını özgärtiş"
+ ],
+ "152": [
+  "Ýerleşiş sazlamalaryny we üpjün edijileri üýtget",
+  "Jaylaşuv sazlamaları va taʼminotçılarnı özgärtiş"
+ ],
+ "153": [
+  "Ýerleşişiňize gir",
+  "Jaylaşuvıngızgä kiriş"
+ ],
+ "154": [
+  "Ulgam we programma žurnallaryny oka",
+  "Dizim va ilava jurnallarını oqış"
+ ],
+ "155": [
+  "LXD hyzmatyna gir",
+  "LXD xizmatıgä kiriş"
+ ],
+ "156": [
+  "Modemleri ulan we sazla",
+  "Modemlanı işlätiş va sazlaş"
+ ],
+ "157": [
+  "Ulgamyň birikdiriş maglumatlaryny we disk kwotalaryny oka",
+  "Dizim ulaş maʼlumatı va disk kvotalarını oqış"
+ ],
+ "158": [
+  "Saz we wideo pleýerlerini dolandyr",
+  "Muzıka va video pleyerlarını başqarış"
+ ],
+ "159": [
+  "Pes derejeli tor sazlamalaryny üýtget",
+  "Past darajali tarmaq sazlamalarını özgärtiş"
+ ],
+ "160": [
+  "Tor sazlamalaryny okamak we üýtgetmek üçin NetworkManager hyzmatyna gir",
+  "Tarmaq sazlamalarını oqış va özgärtiş üçün NetworkManager xizmatıgä kiriş"
+ ],
+ "161": [
+  "Tor sazlamalaryny okamaga giriş",
+  "Tarmaq sazlamalarını oqışqa kiriş"
+ ],
+ "162": [
+  "Tor sazlamalaryny üýtget",
+  "Tarmaq sazlamalarını özgärtiş"
+ ],
+ "163": [
+  "Tor sazlamalaryny oka",
+  "Tarmaq sazlamalarını oqış"
+ ],
+ "164": [
+  "Mobil telefon aragatnaşygynyň tor sazlamalaryny okamak we üýtgetmek üçin ofono hyzmatyna gir",
+  "Mobil aloqa tarmaq sazlamalarını oqış va özgärtiş üçün ofono xizmatıgä kiriş"
+ ],
+ "165": [
+  "Open vSwitch enjamyny dolandyr",
+  "Open vSwitch apparatını başqarış"
+ ],
+ "166": [
+  "CD/DVD-den oka",
+  "CD/DVD dan oqış"
+ ],
+ "167": [
+  "Saklanan açar sözleri oka, goş, üýtget ýa-da aýyr",
+  "Saqlanğan parollanı oqış, qoşış, özgärtiş yaki öçüriş"
+ ],
+ "168": [
+  "Nokatdan-nokada protokol birikmelerini sazlamak üçin pppd we ppp enjamlaryna gir",
+  "Nuqtadan-nuqtağa protokol ulanışlarını sazlaş üçün pppd va ppp qurılmalarıgä kiriş"
+ ],
+ "169": [
+  "Ulgamdaky islendik prosesi saklat ýa-da tamamla",
+  "Dizimdägi har qanday jarayonnı toxtatıp turış yaki tugatış"
+ ],
+ "170": [
+  "USB enjamlaryna gönüden-göni gir",
+  "USB qurılmalarıgä doğrıdan-doğrı kiriş"
+ ],
+ "171": [
+  "Aýrylýan göterijilerdäki faýllary oka/ýaz",
+  "Çıqarılädigän saqlağıçlardagı fayllanı oqış/yazış"
+ ],
+ "172": [
+  "Ekranyň uklamagynyň/gulplanmagynyň öňüni al",
+  "Ekran uyqusı/qulflanışını bekitiş"
+ ],
+ "173": [
+  "Yzygider port enjamyna gir",
+  "Ketma-ket port apparatıgä kiriş"
+ ],
+ "174": [
+  "Enjamy täzeden başlat ýa-da öçür",
+  "Qurılmanı qayta başlaş yaki öçüriş"
+ ],
+ "175": [
+  "Programma üpjünçiligini gurna, aýyr we sazla",
+  "Dasturlanı ornatış, öçüriş va sazlaş"
+ ],
+ "176": [
+  "Storage Framework hyzmatyna gir",
+  "Storage Framework xizmatıgä kiriş"
+ ],
+ "177": [
+  "Proses we ulgam maglumatlaryny oka",
+  "Jarayon va dizim maʼlumatını oqış"
+ ],
+ "178": [
+  "Işleýän islendik programmany gözegçilikde sakla we dolandyr",
+  "Işläp turğan har qanday dasturnı kuzatış va başqarış"
+ ],
+ "179": [
+  "Senäni we wagty üýtget",
+  "Sana va vaqtnı özgärtiş"
+ ],
+ "180": [
+  "Wagt serweriniň sazlamalaryny üýtget",
+  "Vaqt serveri sazlamalarını özgärtiş"
+ ],
+ "181": [
+  "Sagat guşagyny üýtget",
+  "Vaqt mintaqasını özgärtiş"
+ ],
+ "182": [
+  "Diskleri we aýrylýan göterijileri sazlamak üçin UDisks2 hyzmatyna gir",
+  "Diskla va çıqarılädigän saqlağıçlanı sazlaş üçün UDisks2 xizmatıgä kiriş"
+ ],
+ "183": [
+  "Energiýa sarp edilişi maglumatlaryna gir",
+  "Energiya sarfı maʼlumatıgä kiriş"
+ ],
+ "184": [
+  "Açyk U2F enjamlaryna okamak/ýazmak girişi",
+  "Açıq U2F qurılmalarıgä oqış/yazış kirişi"
+ ],
+ "185": [
+  "Dürli programma rugsatlaryny we sazlamalaryny dolandyr",
+  "Har xil ilava ruxsatları va sazlamalarını başqarış"
+ ],
+ "186": [
+  "programma;flatpak;rugsat;sazlama;deslapky;saýlanan;media;awtoişletme;cd;dvd;usb;ses;wideo;disk;aýrylýan;enjam;ulgam;",
+  "ilava;flatpak;ruxsat;sazlama;dastlabki;saylanğan;media;avtoişlätiş;cd;dvd;usb;avaz;video;disk;çıqarılädigän;qurılma;dizim;"
+ ],
+ "187": [
+  "Fon aýryldy",
+  "Fon alındı"
+ ],
+ "188": [
+  "_Yzyna al",
+  "_Bekar qılış"
+ ],
+ "189": [
+  "%d fon aýryldy",
+  "%d fon alındı"
+ ],
+ "190": [
+  "Fony aýyr",
+  "Fonnı alış"
+ ],
+ "191": [
+  "Surat saýla",
+  "Surat saylaş"
+ ],
+ "192": [
+  "birnäçe ölçeg",
+  "bir neçä ölçäm"
+ ],
+ "193": [
+  "%d × %d",
+  "%d × %d"
+ ],
+ "194": [
+  "Iş stolunyň fony ýok",
+  "Iş stoli fonı yoq"
+ ],
+ "195": [
+  "Gök",
+  "Kök"
+ ],
+ "196": [
+  "Ýaşylymtyl gök",
+  "Yaşıl-kök"
+ ],
+ "197": [
+  "Ýaşyl",
+  "Yaşıl"
+ ],
+ "198": [
+  "Sary",
+  "Sarı"
+ ],
+ "199": [
+  "Mämişi",
+  "Apelsin"
+ ],
+ "200": [
+  "Gyzyl",
+  "Qızıl"
+ ],
+ "201": [
+  "Gülgüne",
+  "Gülgün"
+ ],
+ "202": [
+  "Benewşe",
+  "Binafşa"
+ ],
+ "203": [
+  "Çal",
+  "Kül rang"
+ ],
+ "204": [
+  "Häzirki fon",
+  "Joriy fon"
+ ],
+ "205": [
+  "Stil",
+  "Uslub"
+ ],
+ "206": [
+  "_Deslapky",
+  "_Dastlabki"
+ ],
+ "207": [
+  "_Garaňky",
+  "_Qaranğı"
+ ],
+ "208": [
+  "Urgy reňki",
+  "Urğu rangi"
+ ],
+ "209": [
+  "Fon",
+  "Fon"
+ ],
+ "210": [
+  "Surat _goş…",
+  "Surat _qoşış…"
+ ],
+ "211": [
+  "Daş görnüş",
+  "Taşqı köriniş"
+ ],
+ "212": [
+  "Fon suratyny ýa-da interfeýs reňklerini üýtgediň",
+  "Fon suratı yaki interfeys ranglarını özgärting"
+ ],
+ "213": [
+  "Fon;Oboý;Ekran;Iş stoly;Stil;Ýagty;Garaňky;Daş görnüş;",
+  "Fon;Oboy;Ekran;Iş stoli;Uslub;Yarıq;Qaranğı;Taşqı köriniş;"
+ ],
+ "214": [
+  "Işlet",
+  "Yaqış"
+ ],
+ "215": [
+  "Bluetooth tapylmady",
+  "Bluetooth tapılmadı"
+ ],
+ "216": [
+  "Bluetooth ulanmak üçin adapter dakyň",
+  "Bluetooth işlätiş üçün adapter taqıng"
+ ],
+ "217": [
+  "Bluetooth öçürilen",
+  "Bluetooth öçirilgän"
+ ],
+ "218": [
+  "Enjamlary birikdirmek we faýl kabul etmek üçin ýakyň",
+  "Qurılma ulaş va fayl qabul qılış üçün yaqıng"
+ ],
+ "219": [
+  "Uçar tertibi açyk",
+  "Uçaq rejimi yaqıq"
+ ],
+ "220": [
+  "Uçar tertibi açyk wagty Bluetooth öçürilýär",
+  "Uçaq rejimi yaqıq vaqtda Bluetooth öçädir"
+ ],
+ "221": [
+  "Uçar tertibini _öçür",
+  "Uçaq rejimini _öçüriş"
+ ],
+ "222": [
+  "Enjamyň uçar tertibi açyk",
+  "Apparat uçaq rejimi yaqıq"
+ ],
+ "223": [
+  "Bluetooth-y işletmek üçin uçar tertibi düwmesini öçüriň",
+  "Bluetooth yaqış üçün uçaq rejimi tugmasını öçüring"
+ ],
+ "224": [
+  "Bluetooth",
+  "Bluetooth"
+ ],
+ "225": [
+  "Bluetooth-y ýakyň we öçüriň, enjamlaryňyzy birikdiriň",
+  "Bluetooth yaqıng va öçüring, qurılmalarıngıznı ulang"
+ ],
+ "226": [
+  "paýlaş;paýlaşmak;bluetooth;obex;",
+  "bölüşiş;ulaşış;bluetooth;obex;"
+ ],
+ "227": [
+  "Kalibrlemek enjamyňyzy inedördülüň üstünde goýuň we “Başla” düwmesine basyň",
+  "Kalibrläş qurılmangıznı kvadrat üstigä qoyıp, “Başlaş” tugmasını basıng"
+ ],
+ "228": [
+  "Kalibrlemek enjamyňyzy kalibrlemek ýagdaýyna geçiriň we “Dowam et” düwmesine basyň",
+  "Kalibrläş qurılmangıznı kalibrläş holatıgä köçirip, “Davam ätiş” tugmasını basıng"
+ ],
+ "229": [
+  "Kalibrlemek enjamyňyzy üst ýagdaýyna geçiriň we “Dowam et” düwmesine basyň",
+  "Kalibrläş qurılmangıznı sirt holatıgä köçirip, “Davam ätiş” tugmasını basıng"
+ ],
+ "230": [
+  "Noutbugyň gapagyny ýapyň",
+  "Noutbuk qapağını yaping"
+ ],
+ "231": [
+  "Dikeldip bolmaýan içki ýalňyşlyk ýüze çykdy.",
+  "Tiklap bolmaydığan içki xata çıqtı."
+ ],
+ "232": [
+  "Kalibrlemek üçin zerur gurallar gurnalmadyk.",
+  "Kalibrläş üçün zarur qurolla ornatılmağan."
+ ],
+ "233": [
+  "Profili döredip bolmady.",
+  "Profilni yaratıp bolmadı."
+ ],
+ "234": [
+  "Maksat ak nokadyny alyp bolmady.",
+  "Maqsad aq nuqtasını alıp bolmadı."
+ ],
+ "235": [
+  "Tamamlandy!",
+  "Tugadı!"
+ ],
+ "236": [
+  "Kalibrlemek şowsuz boldy!",
+  "Kalibrläş muvaffaqiyatsız boldı!"
+ ],
+ "237": [
+  "Kalibrlemek enjamyny aýyryp bilersiňiz.",
+  "Kalibrläş qurılmasını alıp bilasız."
+ ],
+ "238": [
+  "Kalibrlemek dowam edýärkä enjamy gozgamaň",
+  "Kalibrläş davam ätädigän vaqtda qurılmanı qımırlatmang"
+ ],
+ "239": [
+  "Displeýi kalibrlemek",
+  "Displey kalibrläşi"
+ ],
+ "240": [
+  "_Başla",
+  "_Başlaş"
+ ],
+ "241": [
+  "_Dowam et",
+  "_Davam ätiş"
+ ],
+ "242": [
+  "_Taýýar",
+  "_Tayyar"
+ ],
+ "243": [
+  "Içki ekran",
+  "Içki ekran"
+ ],
+ "244": [
+  "Içki web kamera",
+  "Içki veb-kamera"
+ ],
+ "245": [
+  "%s monitor",
+  "%s monitor"
+ ],
+ "246": [
+  "%s skaner",
+  "%s skaner"
+ ],
+ "247": [
+  "%s kamera",
+  "%s kamera"
+ ],
+ "248": [
+  "%s printer",
+  "%s printer"
+ ],
+ "249": [
+  "%s web kamera",
+  "%s veb-kamera"
+ ],
+ "250": [
+  "%s üçin reňk dolandyryşyny işlet",
+  "%s üçün rang başqaruvını yaqış"
+ ],
+ "251": [
+  "%s üçin reňk profillerini görkez",
+  "%s üçün rang profillärini görsätiş"
+ ],
+ "252": [
+  "Kalibrlenmedik",
+  "Kalibrläşmägän"
+ ],
+ "253": [
+  "Deslapky: ",
+  "Dastlabki: "
+ ],
+ "254": [
+  "Reňk giňişligi: ",
+  "Rang fazosı: "
+ ],
+ "255": [
+  "Synag profili: ",
+  "Sınav profili: "
+ ],
+ "256": [
+  "ICC profil faýlyny saýlaň",
+  "ICC profil faylını saylang"
+ ],
+ "257": [
+  "Import et",
+  "Import qılış"
+ ],
+ "258": [
+  "Goldanylýan ICC profilleri",
+  "Qollanadığan ICC profillär"
+ ],
+ "259": [
+  "Ähli faýllar",
+  "Bütün faylla"
+ ],
+ "260": [
+  "Ekran",
+  "Ekran"
+ ],
+ "261": [
+  "Profili sakla",
+  "Profilni saqlaş"
+ ],
+ "262": [
+  "Saýlanan enjam üçin reňk profilini döret",
+  "Saylanğan qurılma üçün rang profili yaratış"
+ ],
+ "263": [
+  "Ölçeg enjamy tapylmady. Onuň ýakylandygyny we dogry birikdirilendigini barlaň.",
+  "Ölçäv qurılması tapılmadı. Uning yaqılğanını va toğrı ulanğanını tekşiring."
+ ],
+ "264": [
+  "Ölçeg enjamy printer profillemegi goldamaýar.",
+  "Ölçäv qurılması printer profillärini qollamaydır."
+ ],
+ "265": [
+  "Bu enjam görnüşi häzirki wagtda goldanmaýar.",
+  "Bu qurılma turi hozırda qollanmaydır."
+ ],
+ "266": [
+  "has köp öwreniň",
+  "köpräk bilip alıng"
+ ],
+ "267": [
+  "Reňk dolandyryşy üçin her enjamyň täzelenen reňk profili bolmaly — %s.",
+  "Rang başqaruvı üçün har bir qurılmanıng yangılanğan rang profili bolışı gäräk — %s."
+ ],
+ "268": [
+  "Ekrany kalibrlemek",
+  "Ekran kalibrläşi"
+ ],
+ "269": [
+  "Kalibrlemegiň hili",
+  "Kalibrläş sifatı"
+ ],
+ "270": [
+  "Kalibrleme ekranyňyzyň reňkini dolandyrmak üçin ulanyp boljak profil döreder. Kalibrlemä näçe köp wagt sarp etseňiz, reňk profiliniň hili şonça gowy bolar.",
+  "Kalibrläş ekranıngız rangini başqarış üçün işlätip bolädigän profil yaratadır. Kalibrläşgä qançä köp vaqt sarflasangız, rang profili sifatı şunçä yaxşı boladır."
+ ],
+ "271": [
+  "Kalibrleme dowam edýärkä enjamyňyzy ulanyp bilmersiňiz.",
+  "Kalibrläş davam ätädigän vaqtda qurılmangıznı işlätä almaysız."
+ ],
+ "272": [
+  "Hil",
+  "Sifat"
+ ],
+ "273": [
+  "Takmynan wagt",
+  "Taxminiy vaqt"
+ ],
+ "274": [
+  "Kalibrlemek enjamy",
+  "Kalibrläş qurılması"
+ ],
+ "275": [
+  "Kalibrlemek üçin ulanmak isleýän datçik enjamyňyzy saýlaň.",
+  "Kalibrläş üçün işlätmäkçi bolğan datçik qurılmangıznı saylang."
+ ],
+ "276": [
+  "Displeý görnüşi",
+  "Displey turi"
+ ],
+ "277": [
+  "Birikdirilen displeýiň görnüşini saýlaň.",
+  "Ulanğan displey turini saylang."
+ ],
+ "278": [
+  "Profiliň ak nokady",
+  "Profil aq nuqtası"
+ ],
+ "279": [
+  "Displeý üçin maksat ak nokady saýlaň. Displeýleriň köpüsi D65 ýagtylandyryjysyna kalibrlenmeli.",
+  "Displey üçün maqsad aq nuqtasını saylang. Köpçilik displeyla D65 yarıtqıçıgä kalibrläşişi gäräk."
+ ],
+ "280": [
+  "Displeýiň ýagtylygy",
+  "Displey yarıqlığı"
+ ],
+ "281": [
+  "Displeýi özüňiz üçin adaty ýagtylyga goýuň. Reňk dolandyryşy şu ýagtylyk derejesinde iň takyk bolar.",
+  "Displeyni özingiz üçün odatiy yarıqlıqqa qoyıng. Rang başqaruvı şu yarıqlıq darajasıda ing aniq boladır."
+ ],
+ "282": [
+  "Ýa-da bu enjamyň beýleki profilleriniň biri bilen ulanylan ýagtylyk derejesini ulanyp bilersiňiz.",
+  "Yaki bu qurılmanıng başqa profillärindän biri bilän işlätilgän yarıqlıq darajasını işlätip bilasız."
+ ],
+ "283": [
+  "Profiliň ady",
+  "Profil atı"
+ ],
+ "284": [
+  "Reňk profilini dürli enjamlarda ulanyp, hatda dürli ýagtylyk şertleri üçin profiller döredip bilersiňiz.",
+  "Rang profilini har xil qurılmalarda işlätip, hattä har xil yarıqlıq şaroitläri üçün profillär yaratıp bilasız."
+ ],
+ "285": [
+  "Profiliň ady:",
+  "Profil atı:"
+ ],
+ "286": [
+  "Jemleme",
+  "Xulasa"
+ ],
+ "287": [
+  "Profil üstünlikli döredildi!",
+  "Profil muvaffaqiyatlı yaratıldı!"
+ ],
+ "288": [
+  "Profili göçür",
+  "Profilni nusxalaş"
+ ],
+ "289": [
+  "Ýazyp bolýan göteriji gerek",
+  "Yazıp bolädigän saqlağıç gäräk"
+ ],
+ "290": [
+  "Profili <a href=\"linux\">GNU/Linux</a>, <a href=\"osx\">Apple OS X</a> we <a href=\"windows\">Microsoft Windows</a> ulgamlarynda ulanmak barada bu gollanmalar size peýdaly bolup biler.",
+  "Profilni <a href=\"linux\">GNU/Linux</a>, <a href=\"osx\">Apple OS X</a> va <a href=\"windows\">Microsoft Windows</a> dizimläridä işlätiş haqıdagı bu qollanmala sizgä foydalı bolışı mumkin."
+ ],
+ "291": [
+  "Profil goş",
+  "Profil qoşış"
+ ],
+ "292": [
+  "Faýl _import et…",
+  "Fayl _import qılış…"
+ ],
+ "293": [
+  "Meseleler tapyldy. Profil dogry işlemezligi mümkin. <a href=\"\">Jikme-jiklikleri görkez.</a>",
+  "Muammola tapıldı. Profil toğrı işlämäsligi mumkin. <a href=\"\">Tafsilatlanı görsätiş.</a>"
+ ],
+ "294": [
+  "Ähli ulanyjylar üçin _belle",
+  "Bütün faydalanuvçıla üçün _belgiläş"
+ ],
+ "295": [
+  "Bu profili bu enjamdaky ähli ulanyjylar üçin belle",
+  "Bu profilni bu qurılmadagı bütün faydalanuvçıla üçün belgiläş"
+ ],
+ "296": [
+  "_Işlet",
+  "_Yaqış"
+ ],
+ "297": [
+  "Profili işlet",
+  "Profilni yaqış"
+ ],
+ "298": [
+  "Profil _goş",
+  "Profil _qoşış"
+ ],
+ "299": [
+  "_Kalibrle…",
+  "_Kalibrläş…"
+ ],
+ "300": [
+  "Enjamy kalibrle",
+  "Qurılmanı kalibrläş"
+ ],
+ "301": [
+  "Profili _aýyr",
+  "Profilni _alış"
+ ],
+ "302": [
+  "Jikme-jiklikleri _gör",
+  "Tafsilatlanı _köriş"
+ ],
+ "303": [
+  "Enjam ýok",
+  "Qurılma yoq"
+ ],
+ "304": [
+  "Reňki dolandyrylyp bilinjek enjam tapylmady",
+  "Rangini başqarıp bolädigän qurılma tapılmadı"
+ ],
+ "305": [
+  "LCD",
+  "LCD"
+ ],
+ "306": [
+  "LED",
+  "LED"
+ ],
+ "307": [
+  "CRT",
+  "CRT"
+ ],
+ "308": [
+  "Proýektor",
+  "Proyektor"
+ ],
+ "309": [
+  "Plazma",
+  "Plazma"
+ ],
+ "310": [
+  "LCD (CCFL yşyklandyryş)",
+  "LCD (CCFL yarıtış)"
+ ],
+ "311": [
+  "LCD (RGB LED yşyklandyryş)",
+  "LCD (RGB LED yarıtış)"
+ ],
+ "312": [
+  "LCD (ak LED yşyklandyryş)",
+  "LCD (aq LED yarıtış)"
+ ],
+ "313": [
+  "Giň reňk gerimli LCD (CCFL yşyklandyryş)",
+  "Keng rang qamrovlı LCD (CCFL yarıtış)"
+ ],
+ "314": [
+  "Giň reňk gerimli LCD (RGB LED yşyklandyryş)",
+  "Keng rang qamrovlı LCD (RGB LED yarıtış)"
+ ],
+ "315": [
+  "Ýokary",
+  "Yuqarı"
+ ],
+ "316": [
+  "40 minut",
+  "40 minut"
+ ],
+ "317": [
+  "Orta",
+  "Orta"
+ ],
+ "318": [
+  "30 minut",
+  "30 minut"
+ ],
+ "319": [
+  "Pes",
+  "Past"
+ ],
+ "320": [
+  "15 minut",
+  "15 minut"
+ ],
+ "321": [
+  "Displeýiň öz",
+  "Displeyning özi"
+ ],
+ "322": [
+  "D50 (Çap we neşir)",
+  "D50 (Çap va naşr)"
+ ],
+ "323": [
+  "D55",
+  "D55"
+ ],
+ "324": [
+  "D65 (Surat we grafika)",
+  "D65 (Surat va grafika)"
+ ],
+ "325": [
+  "D75",
+  "D75"
+ ],
+ "326": [
+  "Standart giňişlik",
+  "Standart fazo"
+ ],
+ "327": [
+  "Synag profili",
+  "Sınav profili"
+ ],
+ "328": [
+  "Awtomatik",
+  "Avtomatik"
+ ],
+ "329": [
+  "Pes hilli",
+  "Past sifatlı"
+ ],
+ "330": [
+  "Orta hilli",
+  "Orta sifatlı"
+ ],
+ "331": [
+  "Ýokary hilli",
+  "Yuqarı sifatlı"
+ ],
+ "332": [
+  "Deslapky RGB",
+  "Dastlabki RGB"
+ ],
+ "333": [
+  "Deslapky CMYK",
+  "Dastlabki CMYK"
+ ],
+ "334": [
+  "Deslapky çal",
+  "Dastlabki kül rang"
+ ],
+ "335": [
+  "Öndürijiniň beren zawod kalibrleme maglumatlary",
+  "Işlab çıqaruvçı bergän zavod kalibrläş maʼlumatı"
+ ],
+ "336": [
+  "Bu profil bilen doly ekranly displeý düzedişi mümkin däl",
+  "Bu profil bilän toliq ekranlı displey tuzatışı mumkin emas"
+ ],
+ "337": [
+  "Bu profil indi takyk bolmazlygy mümkin",
+  "Bu profil endi aniq bolmasligi mumkin"
+ ],
+ "338": [
+  "Reňk dolandyryşy",
+  "Rang başqaruvı"
+ ],
+ "339": [
+  "Displeýler, kameralar ýa-da printerler ýaly enjamlaryňyzyň reňkini kalibrläň",
+  "Displey, kamera yaki printer kibi qurılmalarıngız rangini kalibrläng"
+ ],
+ "340": [
+  "Reňk;ICC;Profil;Kalibrle;Printer;Displeý;",
+  "Rang;ICC;Profil;Kalibrläş;Printer;Displey;"
+ ],
+ "341": [
+  "Başga…",
+  "Başqa…"
+ ],
+ "342": [
+  "Dil saýlaň",
+  "Til saylang"
+ ],
+ "343": [
+  "_Saýla",
+  "_Saylaş"
+ ],
+ "344": [
+  "Dil ýa-da ýurt",
+  "Til yaki mamlakat"
+ ],
+ "345": [
+  "Dil tapylmady",
+  "Til tapılmadı"
+ ],
+ "346": [
+  "Has köp…",
+  "Köpräk…"
+ ],
+ "347": [
+  "Goşmaça maglumat",
+  "Qoşımça maʼlumat"
+ ],
+ "348": [
+  "%d gün",
+  "%d gün"
+ ],
+ "349": [
+  "Käbir sazlamalar gulply",
+  "Baʼzi sazlamala qulflanğan"
+ ],
+ "350": [
+  "Gulpy _aç…",
+  "Qulfnı _açış…"
+ ],
+ "351": [
+  "Ýalňyşlyk — käbir sazlamalaryň gulpuny açyp bolmaýar",
+  "Xata — baʼzi sazlamalanıng qulfını açıp bolmaydır"
+ ],
+ "352": [
+  "Sagady artdyr",
+  "Saatnı arttırış"
+ ],
+ "353": [
+  "Minudy artdyr",
+  "Minutnı arttırış"
+ ],
+ "354": [
+  "Wagt",
+  "Vaqt"
+ ],
+ "355": [
+  "Sagady azalt",
+  "Saatnı azaytış"
+ ],
+ "356": [
+  "Minudy azalt",
+  "Minutnı azaytış"
+ ],
+ "357": [
+  "Şu gün",
+  "Bugün"
+ ],
+ "358": [
+  "Düýn",
+  "Düynägün"
+ ],
+ "359": [
+  "%e %b",
+  "%e %b"
+ ],
+ "360": [
+  "%e %b, %Y",
+  "%e %b, %Y"
+ ],
+ "361": [
+  "%1$s, %2$s",
+  "%1$s, %2$s"
+ ],
+ "362": [
+  "%d sagat",
+  "%d saat"
+ ],
+ "363": [
+  "%d minut",
+  "%d minut"
+ ],
+ "364": [
+  "%d sekunt",
+  "%d sekund"
+ ],
+ "365": [
+  "%s %s %s",
+  "%s %s %s"
+ ],
+ "366": [
+  "%s %s",
+  "%s %s"
+ ],
+ "367": [
+  "%s",
+  "%s"
+ ],
+ "368": [
+  "%s %s",
+  "%s %s"
+ ],
+ "369": [
+  "%s",
+  "%s"
+ ],
+ "370": [
+  "0 sekunt",
+  "0 sekund"
+ ],
+ "371": [
+  "Hotspot",
+  "Hotspot"
+ ],
+ "372": [
+  "Açyk",
+  "Yaqıq"
+ ],
+ "373": [
+  "Ýapyk",
+  "Öçiq"
+ ],
+ "374": [
+  "Üýtgeşmeler ulanylsynmy?",
+  "Özgärişlä qollansınmı?"
+ ],
+ "375": [
+  "Üýtgeşmeleri ulanyp bolmaýar",
+  "Özgärişlänı qollap bolmaydır"
+ ],
+ "376": [
+  "Bu enjamyň çäklendirmeleri sebäpli bolup biler.",
+  "Bu apparat çäklärigä bağlı bolışı mumkin."
+ ],
+ "377": [
+  "Displeýler",
+  "Displeyla"
+ ],
+ "378": [
+  "_Ulan",
+  "_Qollaş"
+ ],
+ "379": [
+  "Displeý sazlamalary öçürilen",
+  "Displey sazlamaları öçirilgän"
+ ],
+ "380": [
+  "Birnäçe displeý",
+  "Bir neçä displey"
+ ],
+ "381": [
+  "_Birleşdir",
+  "_Birläştırış"
+ ],
+ "382": [
+  "_Aýna",
+  "_Ayna kibi"
+ ],
+ "383": [
+  "Ýokarky zolagy we Işjeňlikleri öz içine alýar",
+  "Yuqarı panel va Faollıqlanı öz içigä aladır"
+ ],
+ "384": [
+  "_Esasy displeý",
+  "_Asosiy displey"
+ ],
+ "385": [
+  "_Gijeki ýagtylyk",
+  "_Kecä yarıqlığı"
+ ],
+ "386": [
+  "Gijeki ýagtylyk",
+  "Kecä yarıqlığı"
+ ],
+ "387": [
+  "Keseligine",
+  "Yatıq"
+ ],
+ "388": [
+  "Dikligine sag",
+  "Tik ong"
+ ],
+ "389": [
+  "Dikligine çep",
+  "Tik çap"
+ ],
+ "390": [
+  "Keseligine (agdarylan)",
+  "Yatıq (tärs)"
+ ],
+ "391": [
+  "Dikligine",
+  "Tik"
+ ],
+ "392": [
+  "Keseligine sag",
+  "Yatıq ong"
+ ],
+ "393": [
+  "Keseligine çep",
+  "Yatıq çap"
+ ],
+ "394": [
+  "Dikligine (agdarylan)",
+  "Tik (tärs)"
+ ],
+ "395": [
+  "Göni",
+  "Doğrı"
+ ],
+ "396": [
+  "Sag",
+  "Ong"
+ ],
+ "397": [
+  "Çep",
+  "Çap"
+ ],
+ "398": [
+  "Agdarylan",
+  "Tärs"
+ ],
+ "399": [
+  "%.2lf Hs",
+  "%.2lf Gs"
+ ],
+ "400": [
+  "Üýtgeýän (%d–%.2lf Hs)",
+  "Özgärüvçän (%d–%.2lf Gs)"
+ ],
+ "401": [
+  "Üýtgeýän (%.2lf Hs çenli)",
+  "Özgärüvçän (%.2lf Gs gäçä)"
+ ],
+ "402": [
+  "_Ugry",
+  "_Yönälişi"
+ ],
+ "403": [
+  "_Çözgüdi",
+  "_Ölçämi"
+ ],
+ "404": [
+  "_Täzeleniş ýygylygy",
+  "_Yangılanış çastotası"
+ ],
+ "405": [
+  "_Üýtgeýän täzeleniş ýygylygy",
+  "_Özgärüvçän yangılanış çastotası"
+ ],
+ "406": [
+  "Täzeleniş _ýygylygy",
+  "Yangılanış _çastotası"
+ ],
+ "407": [
+  "_HDR (Ýokary dinamiki diapazon)",
+  "_HDR (Yuqarı dinamik diapazon)"
+ ],
+ "408": [
+  "HDR _ýagtylygy",
+  "HDR _yarıqlığı"
+ ],
+ "409": [
+  "_Telewizor üçin sazla",
+  "_Televizor üçün sazlaş"
+ ],
+ "410": [
+  "_Masştab",
+  "_Masştab"
+ ],
+ "411": [
+  "Gijeki ýagtylygy wirtual maşynda ulanyp bolmaýar",
+  "Kecä yarıqlığını virtual maşinada işlätip bolmaydır"
+ ],
+ "412": [
+  "Bu ulanylýan grafika draýweri ýa-da iş stolunyň uzakdan ulanylmagy sebäpli bolup biler.",
+  "Bu işlätilädigän grafika drayveri yaki iş stoli masafadan işlätilişi sababı bolışı mumkin."
+ ],
+ "413": [
+  "Gijeki ýagtylyk elýeterli däl",
+  "Kecä yarıqlığı mavjud emas"
+ ],
+ "414": [
+  "Ertä çenli wagtlaýyn öçürildi",
+  "Ertägä gäçä vaqtinçä öçirildi"
+ ],
+ "415": [
+  "Süzgüçi täzeden başlat",
+  "Süzgiçni qayta başlaş"
+ ],
+ "416": [
+  "Gijeki ýagtylyk ekranyň reňkini has ýyly edýär. Bu gözüň ýadamagynyň we ukusyzlygyň öňüni almaga kömek edip biler.",
+  "Kecä yarıqlığı ekran rangini ilıqraq qıladır. Bu köz çarçaşı va uyqusızlıqnıng aldını alışqa yardam beriši mumkin."
+ ],
+ "417": [
+  "_Tertip",
+  "_Jadval"
+ ],
+ "418": [
+  "Gün ýaşandan gün dogýança",
+  "Kün batışdan kün çıqışgä gäçä"
+ ],
+ "419": [
+  "El bilen tertip",
+  "Qol bilän jadval"
+ ],
+ "420": [
+  "_Wagtlar",
+  "_Vaqtla"
+ ],
+ "421": [
+  "Başy",
+  "Başlanışı"
+ ],
+ "422": [
+  "Sagat",
+  "Saat"
+ ],
+ "423": [
+  ":",
+  ":"
+ ],
+ "424": [
+  "Minut",
+  "Minut"
+ ],
+ "425": [
+  "G.Ö.",
+  "T.A."
+ ],
+ "426": [
+  "G.S.",
+  "T.S."
+ ],
+ "427": [
+  "Soňy",
+  "Ahırı"
+ ],
+ "428": [
+  "_Reňk temperaturasy",
+  "_Rang temperaturası"
+ ],
+ "429": [
+  "Gijeki ýagtylygy ulanyň we birikdirilen monitorlaryň we proýektorlaryň nähili ulanyljakdygyny saýlaň",
+  "Kecä yarıqlığını işläting va ulanğan monitor va proyektorlanı qanday işlätişni saylang"
+ ],
+ "430": [
+  "Panel;Proýektor;xrandr;Ekran;Çözgüt;Täzeleniş;Monitor;Gije;Ýagtylyk;Gök;redshift;reňk;gün ýaşmak;gün dogmak;",
+  "Panel;Proyektor;xrandr;Ekran;Ölçäm;Yangılanış;Monitor;Kecä;Yarıqlıq;Kök;redshift;rang;kün batış;kün çıqış;"
+ ],
+ "431": [
+  "Ses we media",
+  "Avaz va media"
+ ],
+ "432": [
+  "Sesi ýap/aç",
+  "Avaznı öçüriş/yaqış"
+ ],
+ "433": [
+  "Sesi peselt",
+  "Avaznı pasaytış"
+ ],
+ "434": [
+  "Sesi ýokarlandyr",
+  "Avaznı kötäriş"
+ ],
+ "435": [
+  "Mikrofony ýap/aç",
+  "Mikrofonnı öçüriş/yaqış"
+ ],
+ "436": [
+  "Media pleýerini başlat",
+  "Media pleyerini başlaş"
+ ],
+ "437": [
+  "Çal (ýa-da çal/saklat)",
+  "Çalış (yaki çalış/pauza)"
+ ],
+ "438": [
+  "Çalşy saklat",
+  "Çalışnı pauza qılış"
+ ],
+ "439": [
+  "Çalşy togtat",
+  "Çalışnı toxtatış"
+ ],
+ "440": [
+  "Öňki aýdym",
+  "Aldıngı trek"
+ ],
+ "441": [
+  "Indiki aýdym",
+  "Keyingi trek"
+ ],
+ "442": [
+  "Çykar",
+  "Çıqarış"
+ ],
+ "443": [
+  "Ýazmak",
+  "Yazış"
+ ],
+ "444": [
+  "Indiki giriş çeşmesine geç",
+  "Keyingi kiriş manbasıgä ötiş"
+ ],
+ "445": [
+  "Öňki giriş çeşmesine geç",
+  "Aldıngı kiriş manbasıgä ötiş"
+ ],
+ "446": [
+  "Işlediji gysga ýollar",
+  "Işgä tüşiriş tugmaları"
+ ],
+ "447": [
+  "Kömek brauzerini başlat",
+  "Yardam brauzerini başlaş"
+ ],
+ "448": [
+  "Kalkulýatory başlat",
+  "Kalkulyatornı başlaş"
+ ],
+ "449": [
+  "E-poçta programmasyny başlat",
+  "Elektron poçta ilavasını başlaş"
+ ],
+ "450": [
+  "Web brauzerini başlat",
+  "Veb-brauzernı başlaş"
+ ],
+ "451": [
+  "Öý bukjasy",
+  "Uy papkası"
+ ],
+ "452": [
+  "Gözleg",
+  "Qıdırış"
+ ],
+ "453": [
+  "Gözleg",
+  "Qıdırış"
+ ],
+ "454": [
+  "Ulgam",
+  "Dizim"
+ ],
+ "455": [
+  "Çyk",
+  "Çıqış"
+ ],
+ "456": [
+  "Täzeden başlat",
+  "Qayta başlaş"
+ ],
+ "457": [
+  "Öçür",
+  "Öçüriş"
+ ],
+ "458": [
+  "Ekrany gulpla",
+  "Ekrannı qulflaş"
+ ],
+ "459": [
+  "Elýeterlilik",
+  "Maxsus imkaniyatla"
+ ],
+ "460": [
+  "Ulaltmagy aç ýa-da ýap",
+  "Kattalaştırışnı yaqış yaki öçüriş"
+ ],
+ "461": [
+  "Ulalt",
+  "Kattalaştırış"
+ ],
+ "462": [
+  "Kiçelt",
+  "Kiçiraytış"
+ ],
+ "463": [
+  "Ekran okaýjyny aç ýa-da ýap",
+  "Ekran oquvçısını yaqış yaki öçüriş"
+ ],
+ "464": [
+  "Ekran klawiaturasyny aç ýa-da ýap",
+  "Ekran klaviaturasını yaqış yaki öçüriş"
+ ],
+ "465": [
+  "Tekstiň ölçegini ulalt",
+  "Matn ölçämini kattalaştırış"
+ ],
+ "466": [
+  "Tekstiň ölçegini kiçelt",
+  "Matn ölçämini kiçiraytış"
+ ],
+ "467": [
+  "Ýokary kontrasty aç ýa-da ýap",
+  "Yuqarı kontrastnı yaqış yaki öçüriş"
+ ],
+ "468": [
+  "Giriş çeşmesi tapylmady",
+  "Kiriş manbası tapılmadı"
+ ],
+ "469": [
+  "Klawiatura ýerleşişini gör",
+  "Klaviatura jaylaşuvını köriş"
+ ],
+ "470": [
+  "Başga",
+  "Başqa"
+ ],
+ "471": [
+  "Giriş çeşmesini goş",
+  "Kiriş manbasını qoşış"
+ ],
+ "472": [
+  "Dilleri we ýurtlary gözle",
+  "Til va mamlakatlanı qıdırış"
+ ],
+ "473": [
+  "Giriş çeşmesini _goş",
+  "Kiriş manbasını _qoşış"
+ ],
+ "474": [
+  "Has köp gör",
+  "Köpräk köriş"
+ ],
+ "475": [
+  "Ýokary süýşür",
+  "Yuqarığa sürış"
+ ],
+ "476": [
+  "Aşak süýşür",
+  "Pastqa sürış"
+ ],
+ "477": [
+  "Saýlawlar",
+  "Afzalliklä"
+ ],
+ "478": [
+  "Aýyr",
+  "Alış"
+ ],
+ "479": [
+  "Aýratyn gysga ýollar",
+  "Maxsus tez tugmala"
+ ],
+ "480": [
+  "Goşmaça nyşanlar düwmesi",
+  "Qoşımça belgilä tugması"
+ ],
+ "481": [
+  "Goşmaça nyşanlar düwmesi goşmaça nyşanlary girizmek üçin ulanylyp bilner. Olar käwagt klawiaturaňyzda üçünji wariant hökmünde çap edilýär.",
+  "Qoşımça belgilä tugması qoşımça belgilä giritiş üçün işlätilişi mumkin. Ula baʼzan klaviaturangızda üçinçi variant sifatıda yazılğan boladır."
+ ],
+ "482": [
+  "Çep Alt",
+  "Çap Alt"
+ ],
+ "483": [
+  "Sag Alt",
+  "Ong Alt"
+ ],
+ "484": [
+  "Çep Super",
+  "Çap Super"
+ ],
+ "485": [
+  "Sag Super",
+  "Ong Super"
+ ],
+ "486": [
+  "Menýu düwmesi",
+  "Menyu tugması"
+ ],
+ "487": [
+  "Sag Ctrl",
+  "Ong Ctrl"
+ ],
+ "488": [
+  "Düzüş düwmesi",
+  "Tuzuv tugması"
+ ],
+ "489": [
+  "Düzüş düwmesi köp dürli nyşanlary girizmäge mümkinçilik berýär. Ony ulanmak üçin düzüş düwmesine, soňra nyşanlaryň yzygiderliligine basyň.  Mysal üçin, düzüş düwmesinden soň <b>o</b> we <b>c</b> basylsa <b>©</b>, <b>a</b> we <b>'</b> basylsa <b>á</b> girizilýär.",
+  "Tuzuv tugması köp xil belgilänı giritişgä imkan beredir. Uni işlätiş üçün tuzuv tugmasını, songra belgilä ketma-ketligini basıng.  Masalan, tuzuv tugmasıdan song <b>o</b> va <b>c</b> basılsa <b>©</b>, <b>a</b> va <b>'</b> basılsa <b>á</b> giritilädir."
+ ],
+ "490": [
+  "Çep Ctrl",
+  "Çap Ctrl"
+ ],
+ "491": [
+  "Caps Lock",
+  "Caps Lock"
+ ],
+ "492": [
+  "Scroll Lock",
+  "Scroll Lock"
+ ],
+ "493": [
+  "Print Screen",
+  "Print Screen"
+ ],
+ "494": [
+  "Insert",
+  "Insert"
+ ],
+ "495": [
+  "Giriş çeşmelerini %s klawiatura gysga ýoly bilen çalşyp bolýar.\nMuny klawiatura gysga ýollary sazlamalarynda üýtgedip bolýar.",
+  "Kiriş manbalarını %s tez tugması bilän almaştırıp bolädir.\nBuni tez tugmala sazlamalarıda özgärtip bolädir."
+ ],
+ "496": [
+  "Klawiatura",
+  "Klaviatura"
+ ],
+ "497": [
+  "Giriş çeşmeleri",
+  "Kiriş manbaları"
+ ],
+ "498": [
+  "Klawiatura ýerleşişlerini we giriş usullaryny öz içine alýar",
+  "Klaviatura jaylaşuvları va kiriş usullarını öz içigä aladır"
+ ],
+ "499": [
+  "Giriş çeşmesini çalyşmak",
+  "Kiriş manbasını almaştırış"
+ ],
+ "500": [
+  "Ähli penjireler üçin _şol bir çeşmäni ulan",
+  "Bütün aynala üçün _bir xil manbanı işlätiş"
+ ],
+ "501": [
+  "Giriş çeşmelerini her penjire üçin _aýratyn çalyş",
+  "Kiriş manbalarını har bir ayna üçün _alohida almaştırış"
+ ],
+ "502": [
+  "Aýratyn nyşanlary girizmek",
+  "Maxsus belgilä giritiş"
+ ],
+ "503": [
+  "Klawiatura bilen nyşanlary we harp görnüşlerini girizmegiň usullary",
+  "Klaviatura bilän belgilä va harf variantlarını giritiş usulları"
+ ],
+ "504": [
+  "_Goşmaça nyşanlar düwmesi",
+  "_Qoşımça belgilä tugması"
+ ],
+ "505": [
+  "_Düzüş düwmesi",
+  "_Tuzuv tugması"
+ ],
+ "506": [
+  "Klawiatura gysga ýollary",
+  "Tez tugmala"
+ ],
+ "507": [
+  "Gysga ýollary _gör we sazla",
+  "Tez tugmalanı _köriş va sazlaş"
+ ],
+ "508": [
+  "Gysga ýollary gözle",
+  "Tez tugmalanı qıdırış"
+ ],
+ "509": [
+  "Gysga ýollary gözle",
+  "Tez tugmalanı qıdırış"
+ ],
+ "510": [
+  "Hemmesini başlangyç ýagdaýa _getir…",
+  "Hämmäsini dastlabki holatgä _qaytarış…"
+ ],
+ "511": [
+  "Aýratyn gysga ýollary goş",
+  "Maxsus tez tugmala qoşış"
+ ],
+ "512": [
+  "Programmalary başlatmak, skriptleri işletmek we beýlekiler üçin aýratyn gysga ýollary sazlaň",
+  "Ilavalanı başlaş, skriptlanı işlätiş va başqala üçün maxsus tez tugmalanı sazlang"
+ ],
+ "513": [
+  "Gysga ýol _goş…",
+  "Tez tugma _qoşış…"
+ ],
+ "514": [
+  "Ähli gysga ýollar başlangyç ýagdaýa getirilsinmi?",
+  "Bütün tez tugmala dastlabki holatgä qaytarılsınmı?"
+ ],
+ "515": [
+  "Klawiatura gysga ýollaryna girizilen ähli üýtgeşmeler ýiter",
+  "Tez tugmalarğa kiritilgän bütün özgärişlä yoqoladır"
+ ],
+ "516": [
+  "Hemmesini başlangyç ýagdaýa _getir",
+  "Hämmäsini dastlabki holatgä _qaytarış"
+ ],
+ "517": [
+  "<b>%s</b> eýýäm %s üçin ulanylýar. Ony çalşsaňyz, %s öçüriler",
+  "<b>%s</b> allaqaçan %s üçün işlätilädir. Uni almaştırsangız, %s öçiriladir"
+ ],
+ "518": [
+  "Täze gysga ýoly giriziň",
+  "Yangı tez tugmanı giriting"
+ ],
+ "519": [
+  "Aýratyn gysga ýoly belle",
+  "Maxsus tez tugmanı belgiläş"
+ ],
+ "520": [
+  "Gysga ýoly belle",
+  "Tez tugmanı belgiläş"
+ ],
+ "521": [
+  "<b>%s</b> üýtgetmek üçin täze gysga ýoly giriziň",
+  "<b>%s</b> nı özgärtiş üçün yangı tez tugmanı giriting"
+ ],
+ "522": [
+  "Aýratyn gysga ýol goş",
+  "Maxsus tez tugma qoşış"
+ ],
+ "523": [
+  "_Çalyş",
+  "_Almaştırış"
+ ],
+ "524": [
+  "_Belle",
+  "_Belgiläş"
+ ],
+ "525": [
+  "Ýatyrmak üçin Esc, klawiatura gysga ýoluny öçürmek üçin Backspace basyň",
+  "Bekar qılış üçün Esc, tez tugmanı öçüriş üçün Backspace basıng"
+ ],
+ "526": [
+  "Gysga ýoly başlangyç ýagdaýa getir",
+  "Tez tugmanı dastlabki holatgä qaytarış"
+ ],
+ "527": [
+  "Ady",
+  "Atı"
+ ],
+ "528": [
+  "Buýruk",
+  "Buyruq"
+ ],
+ "529": [
+  "Gysga ýol",
+  "Tez tugma"
+ ],
+ "530": [
+  "Başlangyç ýagdaýa getir",
+  "Dastlabki holatgä qaytarış"
+ ],
+ "531": [
+  "Hiç biri",
+  "Heç biri"
+ ],
+ "532": [
+  "Gysga ýoly _belle…",
+  "Tez tugmanı _belgiläş…"
+ ],
+ "533": [
+  "%d üýtgedilen",
+  "%d özgärtilgän"
+ ],
+ "534": [
+  "Gysga ýol goş",
+  "Tez tugma qoşış"
+ ],
+ "535": [
+  "Klawiatura gysga ýollaryny üýtgediň we ýazuw saýlawlaryňyzy, klawiatura ýerleşişlerini we giriş çeşmelerini belläň",
+  "Tez tugmalanı özgärting va yazuv afzalliklärini, klaviatura jaylaşuvları va kiriş manbalarını belgiläng"
+ ],
+ "536": [
+  "Gysga ýol;Iş meýdany;Penjire;Ölçeg;Ulaltmak;Kontrast;Giriş;Çeşme;Gulp;Ses;Gyzgyn düwme;Düzüş;Nyşan;",
+  "Tez tugma;Iş maydanı;Ayna;Ölçäm;Kattalaştırış;Kontrast;Kiriş;Manba;Qulf;Avaz;Issıq tugma;Tuzuv;Belgi;"
+ ],
+ "537": [
+  "_Syçan",
+  "_Sıçqança"
+ ],
+ "538": [
+  "Esasy düwme",
+  "Asosiy tugma"
+ ],
+ "539": [
+  "Syçanlardaky we sensor panellerdäki fiziki düwmeleriň tertibi",
+  "Sıçqança va sensor panellärdägi fizik tugmala tartibi"
+ ],
+ "540": [
+  "_Çep",
+  "_Çap"
+ ],
+ "541": [
+  "_Sag",
+  "_Ong"
+ ],
+ "542": [
+  "Syçan",
+  "Sıçqança"
+ ],
+ "543": [
+  "_Görkezijiniň tizligi",
+  "_Körsätkiç tezligi"
+ ],
+ "544": [
+  "Haýal",
+  "Sekin"
+ ],
+ "545": [
+  "Çalt",
+  "Tez"
+ ],
+ "546": [
+  "Syçanyň _tizlenmesi",
+  "Sıçqança _tezlänişi"
+ ],
+ "547": [
+  "Ulanyjylaryň we programmalaryň köpüsi üçin maslahat berilýär",
+  "Köpçilik faydalanuvçı va ilavala üçün tavsiya qılınadır"
+ ],
+ "548": [
+  "Syçanyň tizlenmesini öçürmek has çalt we takyk hereketlere mümkinçilik berip biler, ýöne syçany ulanmagy kynlaşdyryp hem biler.",
+  "Sıçqança tezlänişini öçüriş tezraq va aniqraq harakatlarğa imkan beriši mumkin, lekin sıçqançanı işlätişni qıyınlaştırışı häm mumkin."
+ ],
+ "549": [
+  "Aýlaw ugry",
+  "Aylantırış yönälişi"
+ ],
+ "550": [
+  "_Adaty",
+  "_Anʼanaviy"
+ ],
+ "551": [
+  "Aýlamak görnüşi süýşürýär",
+  "Aylantırış körinişni sürädir"
+ ],
+ "552": [
+  "_Tebigy",
+  "_Tabiiy"
+ ],
+ "553": [
+  "Aýlamak mazmuny süýşürýär",
+  "Aylantırış mazmunnı sürädir"
+ ],
+ "554": [
+  "Sazlamalary _synap gör",
+  "Sazlamalanı _sınap köriş"
+ ],
+ "555": [
+  "_Sensor panel",
+  "_Sensor panel"
+ ],
+ "556": [
+  "_Sensor panel",
+  "_Sensor panel"
+ ],
+ "557": [
+  "Ýazanyňyzda sensor paneli _öçür",
+  "Yazğanda sensor panelni _öçüriş"
+ ],
+ "558": [
+  "Basmak",
+  "Basış"
+ ],
+ "559": [
+  "Ikinji basyş",
+  "Ikkinçi basış"
+ ],
+ "560": [
+  "Iki _barmak bilen basmak",
+  "Ikki _barmaq bilän basış"
+ ],
+ "561": [
+  "Islendik ýerde 2 barmak bilen basyň",
+  "Har qanday jayda 2 barmaq bilän basıng"
+ ],
+ "562": [
+  "_Burç basyşy",
+  "_Burçaq basışı"
+ ],
+ "563": [
+  "Burçda bir barmak bilen basyň",
+  "Burçaqda bir barmaq bilän basıng"
+ ],
+ "564": [
+  "Basmak üçin _degmek",
+  "Basış üçün _tegiş"
+ ],
+ "565": [
+  "Basmak üçin sensor panele çalt degiň",
+  "Basış üçün sensor panelgä tez tegıng"
+ ],
+ "566": [
+  "Aýlamak",
+  "Aylantırış"
+ ],
+ "567": [
+  "Aýlaw usuly",
+  "Aylantırış usulı"
+ ],
+ "568": [
+  "_Iki barmak",
+  "_Ikki barmaq"
+ ],
+ "569": [
+  "Sensor panelde iki barmagy süýşüriň",
+  "Sensor paneldä ikki barmaqnı süring"
+ ],
+ "570": [
+  "_Gyrasy",
+  "_Çetı"
+ ],
+ "571": [
+  "Gyrasynda bir barmagy süýşüriň",
+  "Çetidä bir barmaqnı süring"
+ ],
+ "572": [
+  "_Adaty",
+  "_Anʼanaviy"
+ ],
+ "573": [
+  "Syçany we sensor paneli synap gör",
+  "Sıçqança va sensor panelni sınap köriş"
+ ],
+ "574": [
+  "_Basmak",
+  "_Basış"
+ ],
+ "575": [
+  "Şu ýere basyň",
+  "Bu jaygä basıng"
+ ],
+ "576": [
+  "Esasy basyş",
+  "Asosiy basış"
+ ],
+ "577": [
+  "Goşa basyş",
+  "Ikki marta basış"
+ ],
+ "578": [
+  "_Aýlamak",
+  "_Aylantırış"
+ ],
+ "579": [
+  "Syçan we sensor panel",
+  "Sıçqança va sensor panel"
+ ],
+ "580": [
+  "Syçanyň ýa-da sensor paneliň duýgurlygyny üýtgediň we sag ýa-da çep elli saýlaň",
+  "Sıçqança yaki sensor panel sezgirligini özgärting va ong yaki çap qollı saylang"
+ ],
+ "581": [
+  "Sensor panel;Görkeziji;Basmak;Degmek;Goşa;Düwme;Trekbol;Aýlamak;",
+  "Sensor panel;Körsätkiç;Basış;Tegiş;Ikki marta;Tugma;Trekbol;Aylantırış;"
+ ],
+ "582": [
+  "_Işjeň burç",
+  "_Faol burçaq"
+ ],
+ "583": [
+  "Işjeňlikler synyny açmak üçin ýokarky çep burça degiň",
+  "Faollıqla körinişini açış üçün yuqarı çap burçaqqa tegıng"
+ ],
+ "584": [
+  "_Işjeň ekran gyralary",
+  "_Faol ekran çetläri"
+ ],
+ "585": [
+  "Penjireleriň ölçegini üýtgetmek üçin olary ekranyň ýokarky, çep we sag gyralaryna süýşüriň",
+  "Aynala ölçämini özgärtiş üçün ulanı ekran yuqarı, çap va ong çetlärigä süring"
+ ],
+ "586": [
+  "Iş meýdanlary",
+  "Iş maydanları"
+ ],
+ "587": [
+  "_Dinamiki iş meýdanlary",
+  "_Dinamik iş maydanları"
+ ],
+ "588": [
+  "Boş iş meýdanlaryny awtomatik aýyrýar",
+  "Boş iş maydanlarını avtomatik alädir"
+ ],
+ "589": [
+  "Iş meýdanlarynyň _kesgitli sany",
+  "Iş maydanlarınıng _belgili sanı"
+ ],
+ "590": [
+  "Hemişelik iş meýdanlarynyň sanyny görkeziň",
+  "Doimiy iş maydanları sanını körsäting"
+ ],
+ "591": [
+  "Iş meýdanlarynyň _sany",
+  "Iş maydanları _sanı"
+ ],
+ "592": [
+  "Köp monitor",
+  "Köp monitor"
+ ],
+ "593": [
+  "Iş meýdanlary diňe _esasy displeýde",
+  "Iş maydanları tek _asosiy displeydä"
+ ],
+ "594": [
+  "Iş meýdanlary ähli _displeýlerde",
+  "Iş maydanları bütün _displeylarda"
+ ],
+ "595": [
+  "Programmalary çalyşmak",
+  "Ilavalanı almaştırış"
+ ],
+ "596": [
+  "Ähli _iş meýdanlaryndaky programmalary goş",
+  "Bütün _iş maydanlarıdagı ilavalanı qoşış"
+ ],
+ "597": [
+  "Diňe _häzirki iş meýdanyndaky programmalary goş",
+  "Tek _joriy iş maydanıdagı ilavalanı qoşış"
+ ],
+ "598": [
+  "Köp işlilik",
+  "Köp vazifalıq"
+ ],
+ "599": [
+  "Öndürijilik we köp işlilik saýlawlaryny dolandyryň",
+  "Unumdarlıq va köp vazifalıq afzalliklärini başqarıng"
+ ],
+ "600": [
+  "Köp işlilik;Köp iş;Öndürijilik;Sazlamak;Iş stoly;Işjeň;Burç;Iş meýdanlary;",
+  "Köp vazifalıq;Köp vazifa;Unumdarlıq;Sazlaş;Iş stoli;Faol;Burçaq;Iş maydanları;"
+ ],
+ "601": [
+  "Awtomatik",
+  "Avtomatik"
+ ],
+ "602": [
+  "El bilen",
+  "Qol bilän"
+ ],
+ "603": [
+  "Proksi",
+  "Proksi"
+ ],
+ "604": [
+  "_Sakla",
+  "_Saqlaş"
+ ],
+ "605": [
+  "_Tor proksisi",
+  "_Tarmaq proksisi"
+ ],
+ "606": [
+  "_Konfigurasiýa",
+  "_Konfiguratsiya"
+ ],
+ "607": [
+  "Konfigurasiýa _URL-i",
+  "Konfiguratsiya _URL manzili"
+ ],
+ "608": [
+  "Konfigurasiýa URL-i berilmedik ýagdaýynda Web proksi awtomatik tapyşy ulanylýar. Bu ynamsyz jemgyýetçilik torlary üçin maslahat berilmeýär.",
+  "Konfiguratsiya URL manzili berilmägändä veb-proksi avtomatik tapılışı işlätilädir. Bu işonçsız umumiy tarmaqla üçün tavsiya qılınmaydır."
+ ],
+ "609": [
+  "HTTP proksi",
+  "HTTP proksi"
+ ],
+ "610": [
+  "URL",
+  "URL"
+ ],
+ "611": [
+  "Port",
+  "Port"
+ ],
+ "612": [
+  "HTTPS proksi",
+  "HTTPS proksi"
+ ],
+ "613": [
+  "FTP proksi",
+  "FTP proksi"
+ ],
+ "614": [
+  "SOCKS host",
+  "SOCKS host"
+ ],
+ "615": [
+  "Hasaba alynmaýan hostlar",
+  "Hisabgä alınmaydığan hostla"
+ ],
+ "616": [
+  "Tor elýeterli däl",
+  "Tarmaq mavjud emas"
+ ],
+ "617": [
+  "Ýalňyşlyk ýüze çykdy we tory ulanyp bolmaýar.\nÝalňyşlyk jikme-jiklikleri: NetworkManager işlemeýär.",
+  "Xata çıqtı va tarmaqnı işlätip bolmaydır.\nXata tafsilatları: NetworkManager işlämäydir."
+ ],
+ "618": [
+  "VPN",
+  "VPN"
+ ],
+ "619": [
+  "VPN goş",
+  "VPN qoşış"
+ ],
+ "620": [
+  "Sazlanmadyk",
+  "Sazlanmağan"
+ ],
+ "621": [
+  "_Proksi",
+  "_Proksi"
+ ],
+ "622": [
+  "Tory paýlaş",
+  "Tarmaqnı bölüşiş"
+ ],
+ "623": [
+  "QR kody",
+  "QR kod"
+ ],
+ "624": [
+  "Birikmek üçin skanirläň",
+  "Ulanış üçün skanerläng"
+ ],
+ "625": [
+  "Toruň ady",
+  "Tarmaq atı"
+ ],
+ "626": [
+  "Açar söz",
+  "Parol"
+ ],
+ "627": [
+  "%s (SSID: %s)",
+  "%s (SSID: %s)"
+ ],
+ "628": [
+  "Howpsuz däl tor (WEP)",
+  "Xavfsiz bolmağan tarmaq (WEP)"
+ ],
+ "629": [
+  "Howpsuz tor (WPA)",
+  "Xavfsiz tarmaq (WPA)"
+ ],
+ "630": [
+  "Howpsuz tor (WPA2)",
+  "Xavfsiz tarmaq (WPA2)"
+ ],
+ "631": [
+  "Howpsuz tor (WPA3)",
+  "Xavfsiz tarmaq (WPA3)"
+ ],
+ "632": [
+  "Howpsuz tor",
+  "Xavfsiz tarmaq"
+ ],
+ "633": [
+  "Signalyň güýji %d%%",
+  "Signal kuçi %d%%"
+ ],
+ "634": [
+  "Birikdi",
+  "Ulandı"
+ ],
+ "635": [
+  "Tor opsiýalary",
+  "Tarmaq variantları"
+ ],
+ "636": [
+  "Tory ýatdan çykar",
+  "Tarmaqnı unutış"
+ ],
+ "637": [
+  "Hotspoty ýakmak %s bilen birikmäni keser we Wi-Fi arkaly internete girip bolmaz.",
+  "Hotspotnı yaqış %s bilän ulanışnı uzädir va Wi-Fi arqalı internetgä kirip bolmaydır."
+ ],
+ "638": [
+  "Toruň ady boş bolup bilmez",
+  "Tarmaq atı boş bolışı mumkin emas"
+ ],
+ "639": [
+  "Toruň ady örän uzyn",
+  "Tarmaq atı juda uzun"
+ ],
+ "640": [
+  "Azyndan 8 nyşan bolmaly",
+  "Kamida 8 belgi bolışı gäräk"
+ ],
+ "641": [
+  "Iň köp %d nyşan bolmaly",
+  "Ing köpi %d belgi bolışı gäräk"
+ ],
+ "642": [
+  "Wi-Fi hotspot ýakylsynmy?",
+  "Wi-Fi hotspot yaqılsınmı?"
+ ],
+ "643": [
+  "Wi-Fi hotspot başgalaryň birigip biljek Wi-Fi toruny döredip, internet birikmäňizi paýlaşmaga mümkinçilik berýär. Munuň üçin Wi-Fi-dan başga çeşme arkaly internet birikmäňiz bolmaly.",
+  "Wi-Fi hotspot başqala ulana aladığan Wi-Fi tarmağını yaratıp, internet ulanışıngıznı bölüşişgä imkan beredir. Buning üçün Wi-Fi dan başqa manba arqalı internet ulanışıngız bolışı gäräk."
+ ],
+ "644": [
+  "Tötänleýin açar söz döret",
+  "Tasodifiy parol yaratış"
+ ],
+ "645": [
+  "Açar sözi awtomatik döret",
+  "Parolnı avtomatik yaratış"
+ ],
+ "646": [
+  "_Ýak",
+  "_Yaqış"
+ ],
+ "647": [
+  "Wi-Fi",
+  "Wi-Fi"
+ ],
+ "648": [
+  "Uçar tertibi",
+  "Uçaq rejimi"
+ ],
+ "649": [
+  "Wi-Fi, Bluetooth we mobil giň zolakly aragatnaşygy öçürýär",
+  "Wi-Fi, Bluetooth va mobil internetnı öçürädir"
+ ],
+ "650": [
+  "Wi-Fi öçük",
+  "Wi-Fi öçiq"
+ ],
+ "651": [
+  "Wi-Fi ulanmak üçin ýakyň",
+  "Wi-Fi işlätiş üçün yaqıng"
+ ],
+ "652": [
+  "Wi-Fi adapteri tapylmady",
+  "Wi-Fi adapteri tapılmadı"
+ ],
+ "653": [
+  "Wi-Fi adapteriňiziň dakylandygyna we ýakylandygyna göz ýetiriň",
+  "Wi-Fi adapteringız taqılğanını va yaqılğanını tekşiring"
+ ],
+ "654": [
+  "Uçar tertibi açyk",
+  "Uçaq rejimi yaqıq"
+ ],
+ "655": [
+  "Wi-Fi ulanmak üçin öçüriň",
+  "Wi-Fi işlätiş üçün öçüring"
+ ],
+ "656": [
+  "Wi-Fi hotspot işjeň",
+  "Wi-Fi hotspot faol"
+ ],
+ "657": [
+  "Hotspota birikmek üçin başga enjam bilen skanirläň.\nBu enjamda Wi-Fi ulanmak üçin hotspoty öçüriň.",
+  "Hotspotqa ulanış üçün başqa qurılma bilän skanerläng.\nBu qurılmada Wi-Fi işlätiş üçün hotspotnı öçüring."
+ ],
+ "658": [
+  "Hotspoty _öçür…",
+  "Hotspotnı _öçüriş…"
+ ],
+ "659": [
+  "Görünýän torlar",
+  "Körinädigän tarmaqla"
+ ],
+ "660": [
+  "Wi-Fi elýeterli däl",
+  "Wi-Fi mavjud emas"
+ ],
+ "661": [
+  "Ýalňyşlyk ýüze çykdy we Wi-Fi ulanyp bolmaýar.\nÝalňyşlyk jikme-jiklikleri: NetworkManager işlemeýär.",
+  "Xata çıqtı va Wi-Fi işlätip bolmaydır.\nXata tafsilatları: NetworkManager işlämäydir."
+ ],
+ "662": [
+  "Hotspot öçürilsinmi?",
+  "Hotspot öçürilsinmi?"
+ ],
+ "663": [
+  "Öçürmek hotspoty ulanýan ähli enjamlaryň birikmesini keser.",
+  "Öçüriş hotspotnı işlätädigän bütün qurılmalanı uzädir."
+ ],
+ "664": [
+  "_Öçür",
+  "_Öçüriş"
+ ],
+ "665": [
+  "802.1x _howpsuzlygy",
+  "802.1x _xavfsizligi"
+ ],
+ "666": [
+  "_Ady",
+  "_Atı"
+ ],
+ "667": [
+  "Howpsuzlyk",
+  "Xavfsizlik"
+ ],
+ "668": [
+  "Şahsyýet",
+  "Şaxsiyat"
+ ],
+ "669": [
+  "Sakla",
+  "Saqlaş"
+ ],
+ "670": [
+  "Hemişelik",
+  "Doimiy"
+ ],
+ "671": [
+  "Tötänleýin",
+  "Tasodifiy"
+ ],
+ "672": [
+  "Durnukly",
+  "Barqaror"
+ ],
+ "673": [
+  "Her SSID üçin durnukly",
+  "Har bir SSID üçün barqaror"
+ ],
+ "674": [
+  "Şu ýerde girizilen MAC salgysy bu birikmäniň işjeňleşdirilen tor enjamynyň enjam salgysy hökmünde ulanylar. Bu aýratynlyk MAC klonlamak ýa-da galplamak diýlip atlandyrylýar. Mysal: 00:11:22:33:44:55",
+  "Bu jaygä giritilgän MAC manzili bu ulanış faollaşğan tarmaq qurılmasınıng apparat manzili sifatıda işlätilädir. Bu imkaniyat MAC klonlaş yaki soxtalaş dep ataladır. Misal: 00:11:22:33:44:55"
+ ],
+ "675": [
+  "Profil %d",
+  "Profil %d"
+ ],
+ "676": [
+  "“%s” üçin saklanan maglumatlar hemişelik ýiter. Bu açar sözleri we ähli tor üýtgeşmelerini öz içine alýar.",
+  "“%s” üçün saqlanğan maʼlumat butunläy yoqoladır. Buning içidä parolla va bütün tarmaq özgärişläri bar."
+ ],
+ "677": [
+  "Birikme ýatdan çykarylsynmy?",
+  "Ulanış unutılsınmı?"
+ ],
+ "678": [
+  "_Ýatdan çykar",
+  "_Unutış"
+ ],
+ "679": [
+  "WEP",
+  "WEP"
+ ],
+ "680": [
+  "WPA",
+  "WPA"
+ ],
+ "681": [
+  "WPA3",
+  "WPA3"
+ ],
+ "682": [
+  "Kämilleşdirilen açyk",
+  "Kuçäytilgän açıq"
+ ],
+ "683": [
+  "WPA2",
+  "WPA2"
+ ],
+ "684": [
+  "Kärhana",
+  "Korxona"
+ ],
+ "685": [
+  "Ýok",
+  "Yoq"
+ ],
+ "686": [
+  "Hiç haçan",
+  "Heç qaçan"
+ ],
+ "687": [
+  "%i gün öň",
+  "%i gün aldın"
+ ],
+ "688": [
+  "%d Mbit/s (%1.1f GHs)",
+  "%d Mbit/s (%1.1f GGs)"
+ ],
+ "689": [
+  "%d Mbit/s",
+  "%d Mbit/s"
+ ],
+ "690": [
+  "2.4 GHs / 5 GHs / 6 GHs",
+  "2.4 GGs / 5 GGs / 6 GGs"
+ ],
+ "691": [
+  "5 GHs / 6 GHs",
+  "5 GGs / 6 GGs"
+ ],
+ "692": [
+  "2.4 GHs / 5 GHs",
+  "2.4 GGs / 5 GGs"
+ ],
+ "693": [
+  "2.4 GHs",
+  "2.4 GGs"
+ ],
+ "694": [
+  "5 GHs",
+  "5 GGs"
+ ],
+ "695": [
+  "Ýok",
+  "Yoq"
+ ],
+ "696": [
+  "Gowşak",
+  "Kuçsiz"
+ ],
+ "697": [
+  "Kadaly",
+  "Normal"
+ ],
+ "698": [
+  "Gowy",
+  "Yaxşı"
+ ],
+ "699": [
+  "Ajaýyp",
+  "Aʼlo"
+ ],
+ "700": [
+  "IPv4 salgysy",
+  "IPv4 manzili"
+ ],
+ "701": [
+  "IPv6 salgysy",
+  "IPv6 manzili"
+ ],
+ "702": [
+  "IP salgysy",
+  "IP manzili"
+ ],
+ "703": [
+  "DNS4",
+  "DNS4"
+ ],
+ "704": [
+  "DNS6",
+  "DNS6"
+ ],
+ "705": [
+  "DNS",
+  "DNS"
+ ],
+ "706": [
+  "Birikmäni ýatdan çykar…",
+  "Ulanışnı unutış…"
+ ],
+ "707": [
+  "Birikme profilini aýyr…",
+  "Ulanış profilini öçüriş…"
+ ],
+ "708": [
+  "Birikmäni aýyr…",
+  "Ulanışnı öçüriş…"
+ ],
+ "709": [
+  "VPN-i aýyr…",
+  "VPN nı öçüriş…"
+ ],
+ "710": [
+  "Jikme-jiklikler",
+  "Tafsilatla"
+ ],
+ "711": [
+  "awtomatik",
+  "avtomatik"
+ ],
+ "712": [
+  "Awtomatik DNS işjeň. Awtomatik DNS-i öçürmek isleýärdiňizmi?",
+  "Avtomatik DNS yaqıq. Avtomatik DNS nı öçürmäkçimidingiz?"
+ ],
+ "713": [
+  "Salgyny poz",
+  "Manzilni öçüriş"
+ ],
+ "714": [
+  "Ugry poz",
+  "Marşrutnı öçüriş"
+ ],
+ "715": [
+  "IPv4",
+  "IPv4"
+ ],
+ "716": [
+  "IPv6",
+  "IPv6"
+ ],
+ "717": [
+  "Ýok",
+  "Yoq"
+ ],
+ "718": [
+  "WEP 40/128 bitlik açar (Hex ýa-da ASCII)",
+  "WEP 40/128 bitli kalit (Hex yaki ASCII)"
+ ],
+ "719": [
+  "WEP 128 bitlik parol söz düzümi",
+  "WEP 128 bitli parol ibarası"
+ ],
+ "720": [
+  "LEAP",
+  "LEAP"
+ ],
+ "721": [
+  "Dinamiki WEP (802.1x)",
+  "Dinamik WEP (802.1x)"
+ ],
+ "722": [
+  "WPA we WPA2 şahsy",
+  "WPA va WPA2 şaxsiy"
+ ],
+ "723": [
+  "WPA we WPA2 kärhana",
+  "WPA va WPA2 korxona"
+ ],
+ "724": [
+  "WPA3 şahsy",
+  "WPA3 şaxsiy"
+ ],
+ "725": [
+  "WireGuard",
+  "WireGuard"
+ ],
+ "726": [
+  "Näbelli",
+  "Nomaʼlum"
+ ],
+ "727": [
+  "Saklanmadyk deň-duş",
+  "Saqlanmağan peer"
+ ],
+ "728": [
+  "Signalyň güýji",
+  "Signal kuçi"
+ ],
+ "729": [
+  "Gowşak",
+  "Kuçsiz"
+ ],
+ "730": [
+  "Baglanyşyk tizligi",
+  "Ulanış tezligi"
+ ],
+ "731": [
+  "1 Mbit/s",
+  "1 Mbit/s"
+ ],
+ "732": [
+  "Enjam salgysy",
+  "Apparat manzili"
+ ],
+ "733": [
+  "Goldanylýan ýygylyklar",
+  "Qollanadığan çastotala"
+ ],
+ "734": [
+  "Deslapky ugur",
+  "Dastlabki marşrut"
+ ],
+ "735": [
+  "Soňky ulanylan",
+  "Songgı işlätilgän"
+ ],
+ "736": [
+  "_Awtomatik birikdir",
+  "_Avtomatik ulaş"
+ ],
+ "737": [
+  "_Beýleki ulanyjylar üçin elýeterli et",
+  "_Başqa faydalanuvçıla üçün mavjud qılış"
+ ],
+ "738": [
+  "_Ölçegli birikme: maglumat çägi bar ýa-da töleg alyp biler",
+  "_Ölçävli ulanış: maʼlumat çägi bar yaki tölov alışı mumkin"
+ ],
+ "739": [
+  "Programma täzelenmeleri we beýleki uly ýüklemeler awtomatik başlamaz.",
+  "Dastur yangılanışları va başqa katta yükläşlä avtomatik başlanmaydır."
+ ],
+ "740": [
+  "_MAC salgysy",
+  "_MAC manzili"
+ ],
+ "741": [
+  "_MTU",
+  "_MTU"
+ ],
+ "742": [
+  "_Klonlanan salgy",
+  "_Klonlanğan manzil"
+ ],
+ "743": [
+  "baýt",
+  "bayt"
+ ],
+ "744": [
+  "IPv_4 usuly",
+  "IPv_4 usulı"
+ ],
+ "745": [
+  "Awtomatik (DHCP)",
+  "Avtomatik (DHCP)"
+ ],
+ "746": [
+  "Diňe ýerli baglanyşyk",
+  "Tek mahalliy ulanış"
+ ],
+ "747": [
+  "Öçür",
+  "Öçüriş"
+ ],
+ "748": [
+  "Beýleki kompýuterler bilen paýlaşylan",
+  "Başqa kompyuterla bilän bölüşilgän"
+ ],
+ "749": [
+  "Salgylar",
+  "Manzilla"
+ ],
+ "750": [
+  "Salgy",
+  "Manzil"
+ ],
+ "751": [
+  "Tor maskasy",
+  "Tarmaq maskası"
+ ],
+ "752": [
+  "Şlýuz",
+  "Şlyuz"
+ ],
+ "753": [
+  "Awtomatik DNS",
+  "Avtomatik DNS"
+ ],
+ "754": [
+  "DNS serweriniň salgysy (salgylary)",
+  "DNS server manzili (manzilläri)"
+ ],
+ "755": [
+  "IP salgylaryny otur bilen bölüň",
+  "IP manzillärini vergul bilän ayırıng"
+ ],
+ "756": [
+  "Ugurlar",
+  "Marşrutla"
+ ],
+ "757": [
+  "Awtomatik ugurlar",
+  "Avtomatik marşrutla"
+ ],
+ "758": [
+  "Metrika",
+  "Metrika"
+ ],
+ "759": [
+  "Bu birikmäni _diňe öz toryndaky serişdeler üçin ulan",
+  "Bu ulanışnı _tek öz tarmağıdagı resursla üçün işlätiş"
+ ],
+ "760": [
+  "IPv_6 usuly",
+  "IPv_6 usulı"
+ ],
+ "761": [
+  "Awtomatik, diňe DHCP",
+  "Avtomatik, tek DHCP"
+ ],
+ "762": [
+  "Beýleki enjamlar bilen paýlaşylan",
+  "Başqa qurılmala bilän bölüşilgän"
+ ],
+ "763": [
+  "Prefiks",
+  "Prefiks"
+ ],
+ "764": [
+  "Birikme redaktoryny açyp bolmady: %s",
+  "Ulanış tahrirlägiçini açıp bolmadı: %s"
+ ],
+ "765": [
+  "Täze profil",
+  "Yangı profil"
+ ],
+ "766": [
+  "Nädogry sazlama %s: %s",
+  "Notoğrı sazlama %s: %s"
+ ],
+ "767": [
+  "Nädogry sazlama %s",
+  "Notoğrı sazlama %s"
+ ],
+ "768": [
+  "Nädogry VPN konfigurasiýa faýly",
+  "Notoğrı VPN konfiguratsiya faylı"
+ ],
+ "769": [
+  "Ulanmagyň aňsatlygy, ýokary tizlik we pes hüjüm meýdany üçin döredilen erkin we açyk çeşmeli VPN çözgüdi.",
+  "Işlätişi oson, tezligi yuqarı va hujum maydanı kiçik bolışı üçün yaratılğan erkin va açıq manbalı VPN yeçimi."
+ ],
+ "770": [
+  "Faýldan import et…",
+  "Fayldan import qılış…"
+ ],
+ "771": [
+  "_Howpsuzlyk",
+  "_Xavfsizlik"
+ ],
+ "772": [
+  "VPN birikmesini import edip bolmaýar",
+  "VPN ulanışını import qılıp bolmaydır"
+ ],
+ "773": [
+  "“%s” faýlyny okap bolmady ýa-da onda tanalýan VPN birikme maglumaty ýok\n\nÝalňyşlyk: %s.",
+  "“%s” faylını oqıp bolmadı yaki unda tanılğan VPN ulanış maʼlumatı yoq\n\nXata: %s."
+ ],
+ "774": [
+  "_Bolýar",
+  "_Yaxşı"
+ ],
+ "775": [
+  "Import etmek üçin faýl saýlaň",
+  "Import qılış üçün fayl saylang"
+ ],
+ "776": [
+  "(Ýalňyşlyk: VPN birikme redaktoryny ýükläp bolmady)",
+  "(Xata: VPN ulanış tahrirlägiçini yüklap bolmadı)"
+ ],
+ "777": [
+  "_SSID",
+  "_SSID"
+ ],
+ "778": [
+  "_BSSID",
+  "_BSSID"
+ ],
+ "779": [
+  "_Birikmäniň ady",
+  "_Ulanış atı"
+ ],
+ "780": [
+  "_Interfeýsiň ady",
+  "_Interfeys atı"
+ ],
+ "781": [
+  "Dörediljek wireguard interfeýsiniň ady.",
+  "Yaratiladigän wireguard interfeysi atı."
+ ],
+ "782": [
+  "_Şahsy açar",
+  "_Şaxsiy kalit"
+ ],
+ "783": [
+  "base64 kodlamasyndaky 256 bitlik şahsy açar",
+  "base64 kodlaşdagı 256 bitli şaxsiy kalit"
+ ],
+ "784": [
+  "Şahsy açary görkez/gizle",
+  "Şaxsiy kalitni görsätiş/yaşırış"
+ ],
+ "785": [
+  "_Diňleýän port",
+  "_Tinglaydığan port"
+ ],
+ "786": [
+  "Diňlemek üçin port. 'automatic' diýlip bellenen bolsa, interfeýs işjeňleşende port tötänleýin saýlanar.",
+  "Tingläş üçün port. 'automatic' dep belgilängän bolsa, interfeys faollaşğanda port tasodifiy saylanadır."
+ ],
+ "787": [
+  "0",
+  "0"
+ ],
+ "788": [
+  "_fwmark",
+  "_fwmark"
+ ],
+ "789": [
+  "Çykýan paketler üçin 32 bitlik fwmark. fwmark-y öçürmek üçin 'off' goýuň.",
+  "Çıqadığan paketla üçün 32 bitli fwmark. fwmark nı öçüriş üçün 'off' qoldıring."
+ ],
+ "790": [
+  "_MTU",
+  "_MTU"
+ ],
+ "791": [
+  "Deň-duş ugurlaryny _goş",
+  "Peer marşrutlarını _qoşış"
+ ],
+ "792": [
+  "_Deň-duşlar",
+  "_Peerla"
+ ],
+ "793": [
+  "WireGuard deň-duşuny goş",
+  "WireGuard peer qoşış"
+ ],
+ "794": [
+  "Sazlanan deň-duş ýok",
+  "Sazlanğan peer yoq"
+ ],
+ "795": [
+  "Opsiýalar…",
+  "Variantla…"
+ ],
+ "796": [
+  "_Ahyrky nokat",
+  "_Songgı nuqta"
+ ],
+ "797": [
+  "Ahyrky nokadyň IP-si ýa-da host ady, soňra iki nokat, soňra port belgisi.",
+  "Songgı nuqta IP manzili yaki host atı, songra ikki nuqta, songra port raqamı."
+ ],
+ "798": [
+  "_Açyk açar",
+  "_Açıq kalit"
+ ],
+ "799": [
+  "'wg pubkey' bilen şahsy açardan hasaplanan base64 açyk açar.",
+  "'wg pubkey' bilän şaxsiy kalitdän hisablanğan base64 açıq kalit."
+ ],
+ "800": [
+  "_Öňünden paýlaşylan açar",
+  "_Aldındän bölüşilgän kalit"
+ ],
+ "801": [
+  "'wg genpsk' bilen döredilen base64 öňünden paýlaşylan açar. Hökman däl we taşlanyp bilner. Kwant kompýuterlerinden soňky durnuklylyk üçin bar bolan açyk açarly kriptografiýa goşmaça simmetrik açarly kriptografiýa gatlagyny goşýar.",
+  "'wg genpsk' bilän yaratılğan base64 aldındän bölüşilgän kalit. Mäjburiy emas va qoldırılışı mumkin. Kvant kompyuterlarıgä çıdamlılıq üçün bar açıq kalitli kriptografiyağa qoşımça simmetrik kalitli kriptografiya qatlamını qoşadır."
+ ],
+ "802": [
+  "Rugsat berlen _IP salgylary",
+  "Ruxsat berilgän _IP manzilläri"
+ ],
+ "803": [
+  "Bu deň-duş üçin gelýän trafige rugsat berilýän we bu deň-duş üçin çykýan trafigiň ugrukdyrylýan CIDR maskaly IP (v4 ýa-da v6) salgylarynyň otur bilen bölünen sanawy.",
+  "Bu peer üçün kelädigän trafikgä ruxsat berilädigän va bu peer üçün çıqadığan trafik yönältiladigän CIDR maskalı IP (v4 yaki v6) manzillärinıng vergul bilän ayrılğan ruyxatı."
+ ],
+ "804": [
+  "_Hemişelik keepalive",
+  "_Doimiy keepalive"
+ ],
+ "805": [
+  "Ýagdaýly tor diwaryny ýa-da NAT kartalaşdyrmasyny işjeň saklamak üçin deň-duşa tassyklanan boş paketi näçe ýygy ibermeli. Bu hökman däl we aýratyn sazlamalardan daşary maslahat berilmeýär.",
+  "Holatlı tarmaq devarı yaki NAT xaritasını faol saqlaş üçün peerga tasdiqlanğan boş paketnı qançä tez-tez yuboriş. Bu mäjburiy emas va maxsus sazlamaladan taşqarı tavsiya qılınmaydır."
+ ],
+ "806": [
+  "sekunt",
+  "sekund"
+ ],
+ "807": [
+  "Ulan",
+  "Qollaş"
+ ],
+ "808": [
+  "Internete nähili birikýändigiňizi dolandyryň",
+  "Internetgä qanday ulanışıngıznı başqarıng"
+ ],
+ "809": [
+  "Tor;IP;LAN;Proksi;WAN;Giň zolak;Modem;Bluetooth;vpn;DNS;",
+  "Tarmaq;IP;LAN;Proksi;WAN;Keng polosalı;Modem;Bluetooth;vpn;DNS;"
+ ],
+ "810": [
+  "Wi-Fi torlaryna nähili birikýändigiňizi dolandyryň",
+  "Wi-Fi tarmaqlarıgä qanday ulanışıngıznı başqarıng"
+ ],
+ "811": [
+  "Tor;Simsiz;Wi-Fi;Wifi;IP;LAN;Giň zolak;DNS;Hotspot;",
+  "Tarmaq;Simsiz;Wi-Fi;Wifi;IP;LAN;Keng polosalı;DNS;Hotspot;"
+ ],
+ "812": [
+  "hiç haçan",
+  "heç qaçan"
+ ],
+ "813": [
+  "şu gün",
+  "bugün"
+ ],
+ "814": [
+  "düýn",
+  "düynägün"
+ ],
+ "815": [
+  "Soňky ulanylan",
+  "Songgı işlätilgän"
+ ],
+ "816": [
+  "%'d Mbit/s",
+  "%'d Mbit/s"
+ ],
+ "817": [
+  "Simli",
+  "Simli"
+ ],
+ "818": [
+  "Täze birikme goş",
+  "Yangı ulanış qoşış"
+ ],
+ "819": [
+  "Tor pozuldy",
+  "Tarmaq öçirildi"
+ ],
+ "820": [
+  "%d tor pozuldy",
+  "%d tarmaq öçirildi"
+ ],
+ "821": [
+  "Ulgam syýasaty hotspot hökmünde ulanmagy gadagan edýär",
+  "Dizim siyasatı hotspot sifatıda işlätişni taqiqläydir"
+ ],
+ "822": [
+  "Simsiz enjam hotspot tertibini goldamaýar",
+  "Simsiz qurılma hotspot rejimini qollamaydır"
+ ],
+ "823": [
+  "Torlar gözlenýär…",
+  "Tarmaqla qıdırılış…"
+ ],
+ "824": [
+  "Saklanan tor ýok",
+  "Saqlanğan tarmaq yoq"
+ ],
+ "825": [
+  "Ethernet birikmesini goş",
+  "Ethernet ulanışı qoşış"
+ ],
+ "826": [
+  "IMEI",
+  "IMEI"
+ ],
+ "827": [
+  "Üpjün ediji",
+  "Provayder"
+ ],
+ "828": [
+  "Mobil giň zolak",
+  "Mobil internet"
+ ],
+ "829": [
+  "Birikdirilmedik",
+  "Ulanmağan"
+ ],
+ "830": [
+  "Işjeň",
+  "Faol"
+ ],
+ "831": [
+  "VPN opsiýalary",
+  "VPN variantları"
+ ],
+ "832": [
+  "Toruň ady",
+  "Tarmaq atı"
+ ],
+ "833": [
+  "Howpsuzlyk görnüşi",
+  "Xavfsizlik turi"
+ ],
+ "834": [
+  "Açar söz",
+  "Parol"
+ ],
+ "835": [
+  "Saklanan torlar",
+  "Saqlanğan tarmaqla"
+ ],
+ "836": [
+  "Gizlin tora _birikdir…",
+  "Yaşırın tarmaqqa _ulaş…"
+ ],
+ "837": [
+  "Wi-Fi hotspoty _ýak…",
+  "Wi-Fi hotspotnı _yaqış…"
+ ],
+ "838": [
+  "Saklanan Wi-Fi torlary",
+  "Saqlanğan Wi-Fi tarmaqları"
+ ],
+ "839": [
+  "Ýagdaýy näbelli",
+  "Holatı nomaʼlum"
+ ],
+ "840": [
+  "Dolandyrylmaýan",
+  "Başqarılmaydığan"
+ ],
+ "841": [
+  "Elýeterli däl",
+  "Mavjud emas"
+ ],
+ "842": [
+  "Birikdirilýär",
+  "Ulanış"
+ ],
+ "843": [
+  "Tassyklama gerek",
+  "Tasdiqlaş gäräk"
+ ],
+ "844": [
+  "Birikme kesilýär",
+  "Uzılış"
+ ],
+ "845": [
+  "Birikme şowsuz",
+  "Ulanış muvaffaqiyatsız"
+ ],
+ "846": [
+  "Ýagdaýy näbelli (ýok)",
+  "Holatı nomaʼlum (yoq)"
+ ],
+ "847": [
+  "Konfigurasiýa şowsuz",
+  "Konfiguratsiya muvaffaqiyatsız"
+ ],
+ "848": [
+  "IP konfigurasiýasy şowsuz",
+  "IP konfiguratsiyası muvaffaqiyatsız"
+ ],
+ "849": [
+  "IP konfigurasiýasynyň möhleti geçdi",
+  "IP konfiguratsiyası muddatı ötti"
+ ],
+ "850": [
+  "Gizlin maglumatlar gerekdi, ýöne berilmedi",
+  "Maxfiy maʼlumat gäräk edi, lekin berilmädi"
+ ],
+ "851": [
+  "802.1x supplicant birikmäni kesdi",
+  "802.1x supplicant uzıldı"
+ ],
+ "852": [
+  "802.1x supplicant konfigurasiýasy şowsuz",
+  "802.1x supplicant konfiguratsiyası muvaffaqiyatsız"
+ ],
+ "853": [
+  "802.1x supplicant şowsuz",
+  "802.1x supplicant muvaffaqiyatsız"
+ ],
+ "854": [
+  "802.1x supplicant tassyklamak üçin gaty köp wagt aldy",
+  "802.1x supplicant tasdiqlaşqa juda köp vaqt aldı"
+ ],
+ "855": [
+  "PPP hyzmaty başlap bilmedi",
+  "PPP xizmatı başlanmadı"
+ ],
+ "856": [
+  "PPP hyzmaty birikmäni kesdi",
+  "PPP xizmatı uzıldı"
+ ],
+ "857": [
+  "PPP şowsuz",
+  "PPP muvaffaqiyatsız"
+ ],
+ "858": [
+  "DHCP müşderisi başlap bilmedi",
+  "DHCP mijozı başlanmadı"
+ ],
+ "859": [
+  "DHCP müşderisiniň ýalňyşlygy",
+  "DHCP mijozı xatası"
+ ],
+ "860": [
+  "DHCP müşderisi şowsuz",
+  "DHCP mijozı muvaffaqiyatsız"
+ ],
+ "861": [
+  "Paýlaşylan birikme hyzmaty başlap bilmedi",
+  "Bölüşilgän ulanış xizmatı başlanmadı"
+ ],
+ "862": [
+  "Paýlaşylan birikme hyzmaty şowsuz",
+  "Bölüşilgän ulanış xizmatı muvaffaqiyatsız"
+ ],
+ "863": [
+  "AutoIP hyzmaty başlap bilmedi",
+  "AutoIP xizmatı başlanmadı"
+ ],
+ "864": [
+  "AutoIP hyzmatynyň ýalňyşlygy",
+  "AutoIP xizmatı xatası"
+ ],
+ "865": [
+  "AutoIP hyzmaty şowsuz",
+  "AutoIP xizmatı muvaffaqiyatsız"
+ ],
+ "866": [
+  "Liniýa meşgul",
+  "Liniya band"
+ ],
+ "867": [
+  "Jaň sesi ýok",
+  "Ulanış avazı yoq"
+ ],
+ "868": [
+  "Daşaýjy gurup bolmady",
+  "Taşuvçı signal ornatılmadı"
+ ],
+ "869": [
+  "Jaň etmek haýyşynyň wagty geçdi",
+  "Çaqırış soravınıng vaqtı ötti"
+ ],
+ "870": [
+  "Jaň etmek synanyşygy şowsuz",
+  "Çaqırış urınışı muvaffaqiyatsız"
+ ],
+ "871": [
+  "Modemi başlatmak şowsuz",
+  "Modemni başlaş muvaffaqiyatsız"
+ ],
+ "872": [
+  "Görkezilen APN-i saýlap bolmady",
+  "Körsätilgän APN nı saylap bolmadı"
+ ],
+ "873": [
+  "Torlar gözlenmeýär",
+  "Tarmaqla qıdırılmaydır"
+ ],
+ "874": [
+  "Torda hasaba alynmak ret edildi",
+  "Tarmaqda royxatdan ötiş rad etildi"
+ ],
+ "875": [
+  "Torda hasaba alynmagyň wagty geçdi",
+  "Tarmaqda royxatdan ötiş vaqtı ötti"
+ ],
+ "876": [
+  "Soralan torda hasaba alnyp bolmady",
+  "Soralğan tarmaqda royxatdan ötip bolmadı"
+ ],
+ "877": [
+  "PIN barlagy şowsuz",
+  "PIN tekşiruvı muvaffaqiyatsız"
+ ],
+ "878": [
+  "Enjamyň mikroprogrammasy ýok bolmagy mümkin",
+  "Qurılma mikrodasturı yoq bolışı mumkin"
+ ],
+ "879": [
+  "Birikme ýitdi",
+  "Ulanış yoqoldı"
+ ],
+ "880": [
+  "Bar bolan birikme kabul edildi",
+  "Bar ulanış qabul qılındı"
+ ],
+ "881": [
+  "Modem tapylmady",
+  "Modem tapılmadı"
+ ],
+ "882": [
+  "Bluetooth birikmesi şowsuz",
+  "Bluetooth ulanışı muvaffaqiyatsız"
+ ],
+ "883": [
+  "SIM kart salynmadyk",
+  "SIM karta salınmağan"
+ ],
+ "884": [
+  "SIM PIN gerek",
+  "SIM PIN gäräk"
+ ],
+ "885": [
+  "SIM PUK gerek",
+  "SIM PUK gäräk"
+ ],
+ "886": [
+  "SIM nädogry",
+  "SIM notoğrı"
+ ],
+ "887": [
+  "Birikmäniň baglylygy şowsuz",
+  "Ulanış bağlılığı muvaffaqiyatsız"
+ ],
+ "888": [
+  "Mikroprogramma ýok",
+  "Mikrodastur yoq"
+ ],
+ "889": [
+  "Kabel aýryldy",
+  "Kabel uzıldı"
+ ],
+ "890": [
+  "_Bildirişler",
+  "_Bildirişlä"
+ ],
+ "891": [
+  "Bildirişler sanawynda görkez",
+  "Bildirişlä ruyxatıda görsätiş"
+ ],
+ "892": [
+  "_Ses",
+  "_Avaz"
+ ],
+ "893": [
+  "Programmanyň bildiriş seslerine rugsat ber",
+  "Ilava bildiriş avazlarıgä ruxsat beriş"
+ ],
+ "894": [
+  "Bannerler",
+  "Bannerla"
+ ],
+ "895": [
+  "_Bannerleri görkez",
+  "_Bannerlanı görsätiş"
+ ],
+ "896": [
+  "Bildirişleri programmalaryň üstünde görkez",
+  "Bildirişlänı ilavala üstidä görsätiş"
+ ],
+ "897": [
+  "_Mazmuny görkez",
+  "_Mazmunnı görsätiş"
+ ],
+ "898": [
+  "Bildiriş bannerlerine habaryň jikme-jikliklerini goş",
+  "Bildiriş bannerlarıgä xabar tafsilatlarını qoşış"
+ ],
+ "899": [
+  "Gulp ekrany",
+  "Qulf ekranı"
+ ],
+ "900": [
+  "_Bannerleri görkez",
+  "_Bannerlanı görsätiş"
+ ],
+ "901": [
+  "Bildirişleri gulp ekranynda görkez",
+  "Bildirişlänı qulf ekranıda görsätiş"
+ ],
+ "902": [
+  "_Mazmuny görkez",
+  "_Mazmunnı görsätiş"
+ ],
+ "903": [
+  "Gulp ekranynda habaryň jikme-jikliklerini görkez",
+  "Qulf ekranıda xabar tafsilatlarını görsätiş"
+ ],
+ "904": [
+  "Bildirişler",
+  "Bildirişlä"
+ ],
+ "905": [
+  "_Biynjalyk etme",
+  "_Bezovtä qılmaş"
+ ],
+ "906": [
+  "_Gulp ekranyndaky bildirişler",
+  "_Qulf ekranıdagı bildirişlä"
+ ],
+ "907": [
+  "Programma bildirişleri",
+  "Ilava bildirişläri"
+ ],
+ "908": [
+  "Haýsy bildirişleriň görkezilýändigini we olaryň nämäni görkezýändigini dolandyryň",
+  "Qaysı bildirişlä görsätilişini va ula nimä görsätişini başqarıng"
+ ],
+ "909": [
+  "Bildirişler;Banner;Habar;Tekje;Açylýan penjire;",
+  "Bildirişlä;Banner;Xabar;Tokça;Qalqıp çıqadığan ayna;"
+ ],
+ "910": [
+  "Nextcloud",
+  "Nextcloud"
+ ],
+ "911": [
+  "Senenama, kontaktlar, faýllar",
+  "Taqvim, kontaktla, faylla"
+ ],
+ "912": [
+  "Google",
+  "Google"
+ ],
+ "913": [
+  "E-poçta, senenama, kontaktlar, faýllar",
+  "Elektron poçta, taqvim, kontaktla, faylla"
+ ],
+ "914": [
+  "Microsoft",
+  "Microsoft"
+ ],
+ "915": [
+  "E-poçta",
+  "Elektron poçta"
+ ],
+ "916": [
+  "Microsoft 365",
+  "Microsoft 365"
+ ],
+ "917": [
+  "Microsoft Exchange",
+  "Microsoft Exchange"
+ ],
+ "918": [
+  "E-poçta, senenama, kontaktlar",
+  "Elektron poçta, taqvim, kontaktla"
+ ],
+ "919": [
+  "Fedora",
+  "Fedora"
+ ],
+ "920": [
+  "Kärhana tassyklamasy",
+  "Korxona tasdiqlaşı"
+ ],
+ "921": [
+  "E-poçta serweri",
+  "Elektron poçta serveri"
+ ],
+ "922": [
+  "IMAP/SMTP",
+  "IMAP/SMTP"
+ ],
+ "923": [
+  "Senenama, kontaktlar we faýllar",
+  "Taqvim, kontaktla va faylla"
+ ],
+ "924": [
+  "WebDAV",
+  "WebDAV"
+ ],
+ "925": [
+  "Kärhana tassyklamasy",
+  "Korxona tasdiqlaşı"
+ ],
+ "926": [
+  "Kerberos",
+  "Kerberos"
+ ],
+ "927": [
+  "Başga",
+  "Başqa"
+ ],
+ "928": [
+  "Ýalňyşlyk",
+  "Xata"
+ ],
+ "929": [
+  "Awtonom — hasaplary birikdirip bolmaýar",
+  "Oflayn — hisablanı ulap bolmaydır"
+ ],
+ "930": [
+  "Bulut hasaplaryňyzy birikdirip, programmalara onlaýn hyzmatlara girmäge rugsat beriň",
+  "Bulut hisablarıngıznı ulap, ilavalarğa onlayn xizmatlarğa kirişgä ruxsat bering"
+ ],
+ "931": [
+  "Hasaplaryňyz",
+  "Hisablarıngız"
+ ],
+ "932": [
+  "Hasap birikdir",
+  "Hisab ulaş"
+ ],
+ "933": [
+  "Onlaýn hasaplar",
+  "Onlayn hisabla"
+ ],
+ "934": [
+  "Onlaýn hasaplaryňyza birikiň we olary näme üçin ulanjakdygyňyzy saýlaň",
+  "Onlayn hisablarıngızgä ulanıng va ulanı nimä üçün işlätişni saylang"
+ ],
+ "935": [
+  "Google;Facebook;Twitter;Yahoo;Web;Onlaýn;Söhbet;Senenama;Poçta;Kontakt;ownCloud;Kerberos;IMAP;SMTP;Pocket;ReadItLater;",
+  "Google;Facebook;Twitter;Yahoo;Veb;Onlayn;Suhbat;Taqvim;Poçta;Kontakt;ownCloud;Kerberos;IMAP;SMTP;Pocket;ReadItLater;"
+ ],
+ "936": [
+  "Näbelli wagt",
+  "Nomaʼlum vaqt"
+ ],
+ "937": [
+  "%i minut",
+  "%i minut"
+ ],
+ "938": [
+  "%i sagat",
+  "%i saat"
+ ],
+ "939": [
+  "%i %s %i %s",
+  "%i %s %i %s"
+ ],
+ "940": [
+  "sagat",
+  "saat"
+ ],
+ "941": [
+  "minut",
+  "minut"
+ ],
+ "942": [
+  "Doly zarýad alynýança %s",
+  "Toliq zaryadlanışgä %s"
+ ],
+ "943": [
+  "Üns beriň: %s galdy",
+  "Diqqat: %s qaldı"
+ ],
+ "944": [
+  "%s galdy",
+  "%s qaldı"
+ ],
+ "945": [
+  "Doly zarýadly",
+  "Toliq zaryadlanğan"
+ ],
+ "946": [
+  "Zarýad alynmaýar",
+  "Zaryadlanmaydır"
+ ],
+ "947": [
+  "Boş",
+  "Boş"
+ ],
+ "948": [
+  "Zarýad alynýar",
+  "Zaryadlanış"
+ ],
+ "949": [
+  "Zarýad gidýär",
+  "Zaryad sarflanış"
+ ],
+ "950": [
+  "Simsiz syçan",
+  "Simsiz sıçqança"
+ ],
+ "951": [
+  "Simsiz klawiatura",
+  "Simsiz klaviatura"
+ ],
+ "952": [
+  "Kesilmez energiýa üpjünçiligi",
+  "Uzluksiz quvvat manbası"
+ ],
+ "953": [
+  "Şahsy sanly kömekçi",
+  "Şaxsiy raqamlı yardamçı"
+ ],
+ "954": [
+  "Mobil telefon",
+  "Mobil telefon"
+ ],
+ "955": [
+  "Media pleýeri",
+  "Media pleyeri"
+ ],
+ "956": [
+  "Planşet",
+  "Planşet"
+ ],
+ "957": [
+  "Kompýuter",
+  "Kompyuter"
+ ],
+ "958": [
+  "Oýun giriş enjamy",
+  "Oyın kiriş qurılması"
+ ],
+ "959": [
+  "Batareýa",
+  "Batareya"
+ ],
+ "960": [
+  "Esasy",
+  "Asosiy"
+ ],
+ "961": [
+  "Goşmaça",
+  "Qoşımça"
+ ],
+ "962": [
+  "%d %%",
+  "%d %%"
+ ],
+ "963": [
+  "Energiýa tygşytlamak",
+  "Energiya tejäş"
+ ],
+ "964": [
+  "Batareýa derejeleri",
+  "Batareya darajaları"
+ ],
+ "965": [
+  "UPS",
+  "UPS"
+ ],
+ "966": [
+  "Batareýa derejesi",
+  "Batareya darajası"
+ ],
+ "967": [
+  "Ukyda goý",
+  "Uyqu rejimi"
+ ],
+ "968": [
+  "Öçür",
+  "Öçüriş"
+ ],
+ "969": [
+  "Gyş ukusy",
+  "Qış uyqusı"
+ ],
+ "970": [
+  "Hiç zat",
+  "Heç nimä"
+ ],
+ "971": [
+  "Ýokary iş temperaturasy sebäpli öndürijilik tertibi wagtlaýyn öçürildi",
+  "Yuqarı işläş temperaturası sababı unumdarlıq rejimi vaqtinçä öçirildi"
+ ],
+ "972": [
+  "Dyz ýagdaýy tapyldy: öndürijilik tertibi wagtlaýyn elýeterli däl. Dikeltmek üçin enjamy durnukly üste goýuň.",
+  "Tizza holatı tapıldı: unumdarlıq rejimi vaqtinçä mavjud emas. Tiklaş üçün qurılmanı barqaror sirtgä qoyıng."
+ ],
+ "973": [
+  "Öndürijilik tertibi wagtlaýyn öçürildi",
+  "Unumdarlıq rejimi vaqtinçä öçirildi"
+ ],
+ "974": [
+  "Batareýa az bolany üçin energiýa tygşytlaýjy işledildi. Batareýa zarýad alanda öňki tertip dikeldiler.",
+  "Batareya az bolğanı üçün energiya tejäş yaqıldı. Batareya zaryadlanğanda aldıngı rejim tiklänädir."
+ ],
+ "975": [
+  "Energiýa tygşytlaýjy tertibi “%s” tarapyndan işledildi",
+  "Energiya tejäş rejimini “%s” yaqtı"
+ ],
+ "976": [
+  "Öndürijilik tertibi “%s” tarapyndan işledildi",
+  "Unumdarlıq rejimini “%s” yaqtı"
+ ],
+ "977": [
+  "_Umumy",
+  "_Umumiy"
+ ],
+ "978": [
+  "Batareýanyň zarýad alyşy",
+  "Batareya zaryadlanışı"
+ ],
+ "979": [
+  "Zarýady _iň ýokary et",
+  "Zaryadnı _maksimal qılış"
+ ],
+ "980": [
+  "Batareýanyň ähli kuwwatyny ulanýar. Batareýany has çalt köneldýär.",
+  "Batareyanıng bütün sığımını işlätädir. Batareyanı tezraq eskirtädir."
+ ],
+ "981": [
+  "Batareýanyň _saglygyny sakla",
+  "Batareya _sağlığını saqlaş"
+ ],
+ "982": [
+  "Zarýad derejesini pes saklap, batareýanyň ömrüni uzaldýar",
+  "Zaryad darajasını pastraq saqlap, batareya ömrini uzaytadır"
+ ],
+ "983": [
+  "Birikdirilen enjamlar",
+  "Ulanğan qurılmala"
+ ],
+ "984": [
+  "Energiýa tertibi",
+  "Energiya rejimi"
+ ],
+ "985": [
+  "Öçürmek _düwmesiniň hereketi",
+  "Öçüriş _tugmasınıng amalı"
+ ],
+ "986": [
+  "Batareýanyň _göterimini görkez",
+  "Batareya _foizini görsätiş"
+ ],
+ "987": [
+  "Ýokarky zolakda takyk zarýad derejesini görkez",
+  "Yuqarı paneldä aniq zaryad darajasını görsätiş"
+ ],
+ "988": [
+  "_Energiýa tygşytlamak",
+  "_Energiya tejäş"
+ ],
+ "989": [
+  "_Awtomatik ekran ýagtylygy",
+  "_Avtomatik ekran yarıqlığı"
+ ],
+ "990": [
+  "Ekranyň ýagtylygyny daşky ýagtylyga görä sazla",
+  "Ekran yarıqlığını atrofdagı yarıqlıqqa körä sazlaş"
+ ],
+ "991": [
+  "Ekrany _garalt",
+  "Ekrannı _xiralaştırış"
+ ],
+ "992": [
+  "Enjam işjeň däl wagty ekranyň ýagtylygyny azalt",
+  "Qurılma faol bolmağanda ekran yarıqlığını azaytış"
+ ],
+ "993": [
+  "Awtomatik energiýa _tygşytlaýjy",
+  "Avtomatik energiya _tejäş"
+ ],
+ "994": [
+  "Batareýa az bolanda energiýa tygşytlaýjy tertibi ýak",
+  "Batareya az bolğanda energiya tejäş rejimini yaqış"
+ ],
+ "995": [
+  "Ekrany awtomatik _öçür",
+  "Ekrannı avtomatik _öçüriş"
+ ],
+ "996": [
+  "Belli wagt işjeňsizlikden soň ekrany öçür",
+  "Bir muddat faolsızlıqdan song ekrannı öçüriş"
+ ],
+ "997": [
+  "_Gijikme",
+  "_Keçikiş"
+ ],
+ "998": [
+  "Awtomatik uky",
+  "Avtomatik uyqu"
+ ],
+ "999": [
+  "_Batareýadan işlände",
+  "_Batareyadan işläğändä"
+ ],
+ "1000": [
+  "_Gijikme",
+  "_Keçikiş"
+ ],
+ "1001": [
+  "_Tok çeşmesine dakylanda",
+  "_Tokqa ulanğanda"
+ ],
+ "1002": [
+  "_Gijikme",
+  "_Keçikiş"
+ ],
+ "1003": [
+  "Awtomatik ukyny öçürmek has köp energiýa sarp edilmegine getirer. Awtomatik ukyny işjeň saklamak maslahat berilýär.",
+  "Avtomatik uyqunı öçüriş köpräk energiya sarfıgä olıp kelädir. Avtomatik uyqunı yaqıq saqlaş tavsiya qılınadır."
+ ],
+ "1004": [
+  "_Öndürijilik",
+  "_Unumdarlıq"
+ ],
+ "1005": [
+  "Ýokary öndürijilik we energiýa sarpy",
+  "Yuqarı unumdarlıq va energiya sarfı"
+ ],
+ "1006": [
+  "_Deňagramly",
+  "_Muvozanatlı"
+ ],
+ "1007": [
+  "Adaty öndürijilik we energiýa sarpy",
+  "Standart unumdarlıq va energiya sarfı"
+ ],
+ "1008": [
+  "_Energiýa tygşytlaýjy",
+  "_Energiya tejäş"
+ ],
+ "1009": [
+  "Azaldylan öndürijilik we energiýa sarpy",
+  "Kamaytirilgän unumdarlıq va energiya sarfı"
+ ],
+ "1010": [
+  "Energiýa",
+  "Energiya"
+ ],
+ "1011": [
+  "Batareýanyň ýagdaýyny görüň we energiýa tygşytlamak sazlamalaryny üýtgediň",
+  "Batareya holatını köring va energiya tejäş sazlamalarını özgärting"
+ ],
+ "1012": [
+  "Energiýa;Uky;Ukyda goý;Gyş ukusy;Batareýa;Ýagtylyk;Garaltmak;Öçürmek;Monitor;DPMS;Boş durmak;Energiýa;",
+  "Energiya;Uyqu;Uyqu rejimi;Qış uyqusı;Batareya;Yarıqlıq;Xiralaştırış;Öçüriş;Monitor;DPMS;Bekar turış;Quvvat;"
+ ],
+ "1013": [
+  "“%s” printeri pozuldy",
+  "“%s” printeri öçirildi"
+ ],
+ "1014": [
+  "Täze printeri goşup bolmady.",
+  "Yangı printernı qoşıp bolmadı."
+ ],
+ "1015": [
+  "Printer _goş…",
+  "Printer _qoşış…"
+ ],
+ "1016": [
+  "Printerleri gözle",
+  "Printerlanı qıdırış"
+ ],
+ "1017": [
+  "Printer ýok",
+  "Printer yoq"
+ ],
+ "1018": [
+  "Çap hyzmaty ýok",
+  "Çap xizmatı yoq"
+ ],
+ "1019": [
+  "Ulgamyň çap hyzmaty elýeterli däl ýaly",
+  "Dizim çap xizmatı mavjud emas kibi"
+ ],
+ "1020": [
+  "Printerler",
+  "Printerla"
+ ],
+ "1021": [
+  "Printerleri goşuň, printer işlerini görüň we nähili çap etjekdigiňizi saýlaň",
+  "Printerla qoşıng, printer işlärini köring va qanday çap qılışnı saylang"
+ ],
+ "1022": [
+  "Printer;Nobat;Çap;Kagyz;Syýa;Toner;",
+  "Printer;Navbat;Çap;Qağaz;Siyah;Toner;"
+ ],
+ "1023": [
+  "Laýyk draýwer tapylmady",
+  "Mos drayver tapılmadı"
+ ],
+ "1024": [
+  "Ileri tutulýan draýwerler gözlenýär…",
+  "Afzal drayverla qıdırılış…"
+ ],
+ "1025": [
+  "PostScript printer düşündiriş faýllary (*.ppd, *.PPD, *.ppd.gz, *.PPD.gz, *.PPD.GZ)",
+  "PostScript printer tavsif faylları (*.ppd, *.PPD, *.ppd.gz, *.PPD.gz, *.PPD.GZ)"
+ ],
+ "1026": [
+  "Printeriň jikme-jiklikleri",
+  "Printer tafsilatları"
+ ],
+ "1027": [
+  "Printer atlarynda BOŞLUK, TAB, # ýa-da / bolup bilmez",
+  "Printer atlarıda BOŞLIQ, TAB, # yaki / bolışı mumkin emas"
+ ],
+ "1028": [
+  "_Ýerleşýän ýeri",
+  "_Jaylaşuvı"
+ ],
+ "1029": [
+  "_Salgysy",
+  "_Manzili"
+ ],
+ "1030": [
+  "Salgyny aç",
+  "Manzilni açış"
+ ],
+ "1031": [
+  "Draýwer",
+  "Drayver"
+ ],
+ "1032": [
+  "Draýwerleri _gözle",
+  "Drayverlanı _qıdırış"
+ ],
+ "1033": [
+  "Maglumatlar binasyndan _saýla…",
+  "Maʼlumat bazasıdan _saylaş…"
+ ],
+ "1034": [
+  "PPD faýlyny _gurna…",
+  "PPD faylını _ornatış…"
+ ],
+ "1035": [
+  "JetDirect printeri",
+  "JetDirect printeri"
+ ],
+ "1036": [
+  "LPD printeri",
+  "LPD printeri"
+ ],
+ "1037": [
+  "Bir taraply",
+  "Bir tarafli"
+ ],
+ "1038": [
+  "Uzyn gyra (standart)",
+  "Uzun çet (standart)"
+ ],
+ "1039": [
+  "Gysga gyra (agdarmak)",
+  "Qısqa çet (aylantırış)"
+ ],
+ "1040": [
+  "Dikligine",
+  "Tik"
+ ],
+ "1041": [
+  "Keseligine",
+  "Yatıq"
+ ],
+ "1042": [
+  "Ters keseligine",
+  "Tärs yatıq"
+ ],
+ "1043": [
+  "Ters dikligine",
+  "Tärs tik"
+ ],
+ "1044": [
+  "Dowam et",
+  "Davam ätiş"
+ ],
+ "1045": [
+  "Saklat",
+  "Pauza"
+ ],
+ "1046": [
+  "Garaşylýar",
+  "Kutilädir"
+ ],
+ "1047": [
+  "Saklanan",
+  "Pauzada"
+ ],
+ "1048": [
+  "Tassyklama gerek",
+  "Tasdiqlaş gäräk"
+ ],
+ "1049": [
+  "Işlenýär",
+  "Işlänädir"
+ ],
+ "1050": [
+  "Togtadyldy",
+  "Toxtatıldı"
+ ],
+ "1051": [
+  "Ýatyryldy",
+  "Bekar qılındı"
+ ],
+ "1052": [
+  "Bes edildi",
+  "Üzildi"
+ ],
+ "1053": [
+  "Tamamlandy",
+  "Tugadı"
+ ],
+ "1054": [
+  "Çap işini nobatyň başyna geçir",
+  "Çap işini navbat başıgä köçiriş"
+ ],
+ "1055": [
+  "%u iş tassyklamany talap edýär",
+  "%u iş tasdiqlaşnı talab qıladır"
+ ],
+ "1056": [
+  "%s-den çap etmek üçin hasap maglumatlaryny giriziň",
+  "%s dan çap qılış üçün hisab maʼlumatını giriting"
+ ],
+ "1057": [
+  "_Hemmesini arassala",
+  "_Hämmäsini tazalaş"
+ ],
+ "1058": [
+  "Işjeň işler",
+  "Faol işlä"
+ ],
+ "1059": [
+  "Işjeň printer işi ýok",
+  "Faol printer işi yoq"
+ ],
+ "1060": [
+  "_Tassykla",
+  "_Tasdiqlaş"
+ ],
+ "1061": [
+  "Ähli işjeň işler arassalansynmy?",
+  "Bütün faol işlä tazalansınmı?"
+ ],
+ "1062": [
+  "Işleri arassalamagy yzyna alyp bolmaýar",
+  "Işlänı tazalaşnı bekar qılıp bolmaydır"
+ ],
+ "1063": [
+  "_Hemmesini arassala",
+  "_Hämmäsini tazalaş"
+ ],
+ "1064": [
+  "Domen",
+  "Domen"
+ ],
+ "1065": [
+  "Ulanyjy ady",
+  "Faydalanuvçı atı"
+ ],
+ "1066": [
+  "_Tassykla",
+  "_Tasdiqlaş"
+ ],
+ "1067": [
+  "Awtomatik konfigurasiýa",
+  "Avtomatik konfiguratsiya"
+ ],
+ "1068": [
+  "Printer goş",
+  "Printer qoşış"
+ ],
+ "1069": [
+  "Çap serweriniň gulpuny aç",
+  "Çap serveri qulfını açış"
+ ],
+ "1070": [
+  "%s gulpuny aç.",
+  "%s qulfını açış."
+ ],
+ "1071": [
+  "%s-däki printerleri görmek üçin ulanyjy adyny we açar sözi giriziň.",
+  "%s dagı printerlanı köriş üçün faydalanuvçı atı va parolnı giriting."
+ ],
+ "1072": [
+  "USB",
+  "USB"
+ ],
+ "1073": [
+  "Yzygider port",
+  "Ketma-ket port"
+ ],
+ "1074": [
+  "Parallel port",
+  "Parallel port"
+ ],
+ "1075": [
+  "Ýeri: %s",
+  "Jayı: %s"
+ ],
+ "1076": [
+  "Salgysy: %s",
+  "Manzili: %s"
+ ],
+ "1077": [
+  "Serwer tassyklamany talap edýär",
+  "Server tasdiqlaşnı talab qıladır"
+ ],
+ "1078": [
+  "Yza",
+  "Arqağa"
+ ],
+ "1079": [
+  "_Gulpy aç",
+  "_Qulfnı açış"
+ ],
+ "1080": [
+  "Printer tapylmady",
+  "Printer tapılmadı"
+ ],
+ "1081": [
+  "Printerler gözlenýär",
+  "Printerla qıdırılış"
+ ],
+ "1082": [
+  "Tor salgysyny giriziň ýa-da printer gözläň",
+  "Tarmaq manzilini giriting yaki printer qıdırıng"
+ ],
+ "1083": [
+  "Tassyklama gerek",
+  "Tasdiqlaş gäräk"
+ ],
+ "1084": [
+  "Çap serwerindäki printerleri görmek üçin ulanyjy adyny we açar sözi giriziň",
+  "Çap serveridägi printerlanı köriş üçün faydalanuvçı atı va parolnı giriting"
+ ],
+ "1085": [
+  "Iki taraply",
+  "Ikki tarafli"
+ ],
+ "1086": [
+  "Kagyz görnüşi",
+  "Qağaz turi"
+ ],
+ "1087": [
+  "Kagyz çeşmesi",
+  "Qağaz manbası"
+ ],
+ "1088": [
+  "Çykyş tekjesi",
+  "Çıqış tokçası"
+ ],
+ "1089": [
+  "Çözgüt",
+  "Ölçäm"
+ ],
+ "1090": [
+  "GhostScript deslapky süzgüçlemesi",
+  "GhostScript dastlabki süzgiläşi"
+ ],
+ "1091": [
+  "Sahypany kiçelt",
+  "Varaqnı kiçiraytış"
+ ],
+ "1092": [
+  "Bir tarapdaky sahypalar",
+  "Bir tarafdagı varaqla"
+ ],
+ "1093": [
+  "Iki taraply",
+  "Ikki tarafli"
+ ],
+ "1094": [
+  "Ugry",
+  "Yönälişi"
+ ],
+ "1095": [
+  "Umumy",
+  "Umumiy"
+ ],
+ "1096": [
+  "Sahypa sazlamalary",
+  "Varaq sazlamaları"
+ ],
+ "1097": [
+  "Gurnalýan opsiýalar",
+  "Ornatılädigän variantla"
+ ],
+ "1098": [
+  "Iş",
+  "Iş"
+ ],
+ "1099": [
+  "Suratyň hili",
+  "Surat sifatı"
+ ],
+ "1100": [
+  "Reňk",
+  "Rang"
+ ],
+ "1101": [
+  "Tamamlamak",
+  "Yakunläş"
+ ],
+ "1102": [
+  "Giňişleýin",
+  "Kengäytilgän"
+ ],
+ "1103": [
+  "Synag sahypasy",
+  "Sınav varağı"
+ ],
+ "1104": [
+  "Synag sahypasy",
+  "Sınav varağı"
+ ],
+ "1105": [
+  "Printer opsiýalary",
+  "Printer variantları"
+ ],
+ "1106": [
+  "_Synag sahypasy",
+  "_Sınav varağı"
+ ],
+ "1107": [
+  "Awtomatik saýla",
+  "Avtomatik saylaş"
+ ],
+ "1108": [
+  "Printeriň deslapkysy",
+  "Printer dastlabkisi"
+ ],
+ "1109": [
+  "Diňe GhostScript şriftlerini goş",
+  "Tek GhostScript şriftlarını qoşış"
+ ],
+ "1110": [
+  "PS 1-nji derejä öwür",
+  "PS 1-darajağa aylantırış"
+ ],
+ "1111": [
+  "PS 2-nji derejä öwür",
+  "PS 2-darajağa aylantırış"
+ ],
+ "1112": [
+  "Deslapky süzgüçleme ýok",
+  "Dastlabki süzgiläş yoq"
+ ],
+ "1113": [
+  "Öndüriji",
+  "Işlab çıqaruvçı"
+ ],
+ "1114": [
+  "Printer draýwerini saýlaň",
+  "Printer drayverini saylang"
+ ],
+ "1115": [
+  "Draýwerler ýüklenýär",
+  "Drayverla yüklänış"
+ ],
+ "1116": [
+  "Işjeň iş ýok",
+  "Faol iş yoq"
+ ],
+ "1117": [
+  "%u iş",
+  "%u iş"
+ ],
+ "1118": [
+  "Çap kellelerini arassala",
+  "Çap başçalarını tazalaş"
+ ],
+ "1119": [
+  "Toner az",
+  "Toner az"
+ ],
+ "1120": [
+  "Toner gutardy",
+  "Toner tugadı"
+ ],
+ "1121": [
+  "Proýawitel az",
+  "Proyavitel az"
+ ],
+ "1122": [
+  "Proýawitel gutardy",
+  "Proyavitel tugadı"
+ ],
+ "1123": [
+  "Marker serişdesi az",
+  "Marker zaxırası az"
+ ],
+ "1124": [
+  "Marker serişdesi gutardy",
+  "Marker zaxırası tugadı"
+ ],
+ "1125": [
+  "Gapak açyk",
+  "Qapaq açıq"
+ ],
+ "1126": [
+  "Gapy açyk",
+  "Eşik açıq"
+ ],
+ "1127": [
+  "Kagyz az",
+  "Qağaz az"
+ ],
+ "1128": [
+  "Kagyz gutardy",
+  "Qağaz tugadı"
+ ],
+ "1129": [
+  "Awtonom",
+  "Oflayn"
+ ],
+ "1130": [
+  "Togtadyldy",
+  "Toxtatıldı"
+ ],
+ "1131": [
+  "Galyndy gaby doldy diýen ýaly",
+  "Çıqındı idişi dolayazdı"
+ ],
+ "1132": [
+  "Galyndy gaby doly",
+  "Çıqındı idişi dolu"
+ ],
+ "1133": [
+  "Optiki fotogeçirijiniň ömri gutarmak üzre",
+  "Optik fotoötkäzgiç ömri tugayazdı"
+ ],
+ "1134": [
+  "Optiki fotogeçiriji indi işlemeýär",
+  "Optik fotoötkäzgiç endi işlämäydir"
+ ],
+ "1135": [
+  "Taýýar",
+  "Tayyar"
+ ],
+ "1136": [
+  "Işleri kabul etmeýär",
+  "Işlänı qabul qılmaydır"
+ ],
+ "1137": [
+  "Işlenýär",
+  "Işlänädir"
+ ],
+ "1138": [
+  "Model",
+  "Model"
+ ],
+ "1139": [
+  "Ýeri",
+  "Jayı"
+ ],
+ "1140": [
+  "Ýagdaýy",
+  "Holatı"
+ ],
+ "1141": [
+  "Syýa derejesi",
+  "Siyah darajası"
+ ],
+ "1142": [
+  "Mesele çözülenden soň täzeden başladyň",
+  "Muammo hal bolğandan song qayta başlang"
+ ],
+ "1143": [
+  "Çap opsiýalary",
+  "Çap variantları"
+ ],
+ "1144": [
+  "Printeri deslapky hökmünde ulan",
+  "Printernı dastlabki sifatıda işlätiş"
+ ],
+ "1145": [
+  "Çap kellelerini arassala",
+  "Çap başçalarını tazalaş"
+ ],
+ "1146": [
+  "Printeri aýyr",
+  "Printernı öçüriş"
+ ],
+ "1147": [
+  "Birikdirilmedik",
+  "Ulanmağan"
+ ],
+ "1148": [
+  "Birikdirilýär",
+  "Ulanış"
+ ],
+ "1149": [
+  "Birikdi",
+  "Ulandı"
+ ],
+ "1150": [
+  "Ygtyýarlandyrma ýalňyşlygy",
+  "Avtorizatsiya xatası"
+ ],
+ "1151": [
+  "Ygtyýarlandyrylýar",
+  "Avtorizatsiya"
+ ],
+ "1152": [
+  "Çäklendirilen işleýiş",
+  "Çäklängän işläş"
+ ],
+ "1153": [
+  "Birikdi we ygtyýarlandyryldy",
+  "Ulandı va avtorizatsiyadan ötti"
+ ],
+ "1154": [
+  "Näbelli",
+  "Nomaʼlum"
+ ],
+ "1155": [
+  "Ygtyýarlandyrylan wagty",
+  "Avtorizatsiya vaqtı"
+ ],
+ "1156": [
+  "Birikdirilen wagty",
+  "Ulanğan vaqtı"
+ ],
+ "1157": [
+  "Hasaba alnan wagty",
+  "Qayd qılınğan vaqtı"
+ ],
+ "1158": [
+  "Enjamy ygtyýarlandyryp bolmady: ",
+  "Qurılmanı avtorizatsiya qılıp bolmadı: "
+ ],
+ "1159": [
+  "Enjamy ýatdan çykaryp bolmady: ",
+  "Qurılmanı unutıp bolmadı: "
+ ],
+ "1160": [
+  "%u beýleki enjama bagly",
+  "%u başqa qurılmağa bağlı"
+ ],
+ "1161": [
+  "Enjamyň kesgitleýjisi",
+  "Qurılma identifikatorı"
+ ],
+ "1162": [
+  "UUID",
+  "UUID"
+ ],
+ "1163": [
+  "Wagt belligi",
+  "Vaqt belgisi"
+ ],
+ "1164": [
+  "Beýleki enjamlara bagly",
+  "Başqa qurılmalarğa bağlı"
+ ],
+ "1165": [
+  "Ygtyýarlandyr we birikdir",
+  "Avtorizatsiya qılış va ulaş"
+ ],
+ "1166": [
+  "Enjamy ýatdan çykar",
+  "Qurılmanı unutış"
+ ],
+ "1167": [
+  "Ýalňyşlyk",
+  "Xata"
+ ],
+ "1168": [
+  "Ygtyýarlandyrylan",
+  "Avtorizatsiyadan ötgän"
+ ],
+ "1169": [
+  "Thunderbolt kiçi ulgamy (boltd) gurnalmadyk ýa-da dogry sazlanmadyk.",
+  "Thunderbolt kiçik dizimi (boltd) ornatılmağan yaki toğrı sazlanmağan."
+ ],
+ "1170": [
+  "Dok stansiýalary we daşky GPU ýaly enjamlara gönüden-göni girmäge rugsat ber.",
+  "Dok stansiyası va taşqı GPU kibi qurılmalarğa doğrıdan-doğrı kirişgä ruxsat beriş."
+ ],
+ "1171": [
+  "Diňe USB we Display Port enjamlary birigip biler.",
+  "Tek USB va Display Port qurılmaları ulana aladır."
+ ],
+ "1172": [
+  "Thunderbolt tapylmady.\nUlgamda Thunderbolt goldawy ýok, ol BIOS-da öçürilen ýa-da BIOS-da goldanmaýan howpsuzlyk derejesine goýlan.",
+  "Thunderbolt tapılmadı.\nDizimdä Thunderbolt qollavı yoq, u BIOS da öçirilgän yaki BIOS da qollanmaydığan xavfsizlik darajasıgä qoyılğan."
+ ],
+ "1173": [
+  "Thunderbolt goldawy BIOS-da öçürilen.",
+  "Thunderbolt qollavı BIOS da öçirilgän."
+ ],
+ "1174": [
+  "Thunderbolt howpsuzlyk derejesini kesgitläp bolmady.",
+  "Thunderbolt xavfsizlik darajasını belgiläp bolmadı."
+ ],
+ "1175": [
+  "Göni tertibi çalyşmakda ýalňyşlyk: %s",
+  "Doğrıdan rejimni almaştırışda xata: %s"
+ ],
+ "1176": [
+  "Thunderbolt",
+  "Thunderbolt"
+ ],
+ "1177": [
+  "Thunderbolt goldawy ýok",
+  "Thunderbolt qollavı yoq"
+ ],
+ "1178": [
+  "Thunderbolt kiçi ulgamyna birigip bolmady",
+  "Thunderbolt kiçik dizimigä ulap bolmadı"
+ ],
+ "1179": [
+  "Göni giriş",
+  "Doğrıdan kiriş"
+ ],
+ "1180": [
+  "Dok stansiýalary we daşky GPU ýaly enjamlara gönüden-göni girmäge rugsat ber",
+  "Dok stansiyası va taşqı GPU kibi qurılmalarğa doğrıdan-doğrı kirişgä ruxsat beriş"
+ ],
+ "1181": [
+  "Garaşýan enjamlar",
+  "Kutädigän qurılmala"
+ ],
+ "1182": [
+  "Dakylan enjam ýok",
+  "Ulanğan qurılma yoq"
+ ],
+ "1183": [
+  "Kameralar",
+  "Kamerala"
+ ],
+ "1184": [
+  "_Kamera girişi",
+  "_Kamera kirişi"
+ ],
+ "1185": [
+  "Rugsat berlen programmalara kameralary ulanmaga rugsat ber",
+  "Ruxsat berilgän ilavalarğa kameralanı işlätişgä ruxsat beriş"
+ ],
+ "1186": [
+  "Rugsat berlen programmalar",
+  "Ruxsat berilgän ilavala"
+ ],
+ "1187": [
+  "Aşakdaky gum sandygyndaky programmalara kameralary ulanmaga rugsat berildi. Gum sandygynda bolmadyk programmalar kameralary rugsat soramazdan ulanyp biler.",
+  "Aşağıdagı qum sandıqıdagı ilavalarğa kameralanı işlätişgä ruxsat berildi. Qum sandıqıda bolmağan ilavala kameralanı ruxsat soramay işlätişi mumkin."
+ ],
+ "1188": [
+  "Gum sandygyndaky hiç bir programma kamera girişini soramady",
+  "Qum sandıqıdagı heç bir ilava kamera kirişini soramadı"
+ ],
+ "1189": [
+  "Gizlinlik we howpsuzlyk",
+  "Maxfiylik va xavfsizlik"
+ ],
+ "1190": [
+  "_Ekran gulpy",
+  "_Ekran qulfı"
+ ],
+ "1191": [
+  "Awtomatik ekran gulpy",
+  "Avtomatik ekran qulfı"
+ ],
+ "1192": [
+  "Ýerleşişiňize girişi dolandyryň",
+  "Jaylaşuvıngızgä kirişni başqarıng"
+ ],
+ "1193": [
+  "_Faýl taryhy we zibil sebedi",
+  "_Fayl tarixı va axlat qutısı"
+ ],
+ "1194": [
+  "Saklanan maglumatlary we faýllary aýyr",
+  "Saqlanğan maʼlumat va fayllanı öçüriş"
+ ],
+ "1195": [
+  "_Diagnostika",
+  "_Diagnostika"
+ ],
+ "1196": [
+  "Meseleler barada awtomatik habar bermek",
+  "Muammola haqıda avtomatik xabar beriş"
+ ],
+ "1197": [
+  "_Kameralar",
+  "_Kamerala"
+ ],
+ "1198": [
+  "Kamera girişini dolandyr",
+  "Kamera kirişini başqarış"
+ ],
+ "1199": [
+  "_Thunderbolt",
+  "_Thunderbolt"
+ ],
+ "1200": [
+  "Enjam girişini dolandyr",
+  "Qurılma kirişini başqarış"
+ ],
+ "1201": [
+  "Enjam _howpsuzlygy",
+  "Qurılma _xavfsizligi"
+ ],
+ "1202": [
+  "Enjamyň howpsuzlyk ýagdaýy we maglumaty",
+  "Apparat xavfsizligi holatı va maʼlumatı"
+ ],
+ "1203": [
+  "Tehniki meseleler barada habar ibermek %s-i gowulandyrmaga kömek edýär. Habarlar anonim iberilýär we şahsy maglumatlardan arassalanýar — %s.",
+  "Texnik muammola haqıda xabar yuboriş %s nı yaxşılaşqa yardam beredir. Xabarla anonim yuborılädir va şaxsiy maʼlumatdan tazalanadır — %s."
+ ],
+ "1204": [
+  "Tehniki meseleler barada habar ibermek %s-i gowulandyrmaga kömek edýär. Habarlar anonim iberilýär we şahsy maglumatlardan arassalanýar.",
+  "Texnik muammola haqıda xabar yuboriş %s nı yaxşılaşqa yardam beredir. Xabarla anonim yuborılädir va şaxsiy maʼlumatdan tazalanadır."
+ ],
+ "1205": [
+  "Diagnostika",
+  "Diagnostika"
+ ],
+ "1206": [
+  "Meseleler barada habar bermek",
+  "Muammola haqıda xabar beriş"
+ ],
+ "1207": [
+  "_Awtomatik mesele habary",
+  "_Avtomatik muammo xabarı"
+ ],
+ "1208": [
+  "Howpsuz ýükleme işjeň",
+  "Xavfsiz yükläş faol"
+ ],
+ "1209": [
+  "Howpsuz ýükleme enjam başlanda zyýanly programmalaryň ýüklenmeginiň öňüni alýar. Ol häzir ýakyk we dogry işleýär.",
+  "Xavfsiz yükläş qurılma başlanğanda zararlı dasturla yüklänişining aldını aladır. U hozır yaqıq va toğrı işläydir."
+ ],
+ "1210": [
+  "Howpsuz ýüklemede meseleler bar",
+  "Xavfsiz yükläşdä muammola bar"
+ ],
+ "1211": [
+  "Howpsuz ýükleme enjam başlanda zyýanly programmalaryň ýüklenmeginiň öňüni alýar. Ol häzir ýakyk, ýöne nädogry açar sebäpli işlemez.",
+  "Xavfsiz yükläş qurılma başlanğanda zararlı dasturla yüklänişining aldını aladır. U hozır yaqıq, lekin notoğrı kalit sababı işlämäydir."
+ ],
+ "1212": [
+  "Howpsuz ýükleme meselelerini köplenç enjamyňyzyň UEFI mikroprogramma sazlamalaryndan (BIOS) çözüp bolýar we enjamyňyzyň öndürijisi muny nähili etmelidigi barada maglumat berip biler.",
+  "Xavfsiz yükläş muammolarını köpinçä qurılmangıznıng UEFI mikrodastur sazlamalarıdan (BIOS) hal qılıp bolädir va apparat işlab çıqaruvçısı buni qanday qılış haqıda maʼlumat beriši mumkin."
+ ],
+ "1213": [
+  "Kömek üçin enjamyňyzyň öndürijisine ýa-da IT goldaw üpjün edijisine ýüz tutuň.",
+  "Yardam üçün apparat işlab çıqaruvçısıgä yaki IT qollav xizmatıgä murojaat qılıng."
+ ],
+ "1214": [
+  "Howpsuz ýükleme öçürilen",
+  "Xavfsiz yükläş öçirilgän"
+ ],
+ "1215": [
+  "Howpsuz ýükleme enjam başlanda zyýanly programmalaryň ýüklenmeginiň öňüni alýar. Ol häzir öçürilen.",
+  "Xavfsiz yükläş qurılma başlanğanda zararlı dasturla yüklänişining aldını aladır. U hozır öçirilgän."
+ ],
+ "1216": [
+  "Howpsuz ýüklemäni köplenç enjamyňyzyň UEFI mikroprogramma sazlamalaryndan (BIOS) ýakyp bolýar. Kömek üçin enjamyňyzyň öndürijisine ýa-da IT goldaw üpjün edijisine ýüz tutuň.",
+  "Xavfsiz yükläşni köpinçä qurılmangıznıng UEFI mikrodastur sazlamalarıdan (BIOS) yaqıp bolädir. Yardam üçün apparat işlab çıqaruvçısıgä yaki IT qollav xizmatıgä murojaat qılıng."
+ ],
+ "1217": [
+  "Howpsuz ýükleme enjam başlanda zyýanly programmalaryň ýüklenmeginiň öňüni alýar.\n\nGoşmaça maglumat üçin enjamyň öndürijisine ýa-da IT goldawyna ýüz tutuň.",
+  "Xavfsiz yükläş qurılma başlanğanda zararlı dasturla yüklänişining aldını aladır.\n\nQoşımça maʼlumat üçün apparat işlab çıqaruvçısıgä yaki IT qollavıgä murojaat qılıng."
+ ],
+ "1218": [
+  "Howpsuzlyk barlaglary şowsuz",
+  "Xavfsizlik tekşiruvları muvaffaqiyatsız"
+ ],
+ "1219": [
+  "Enjam barlaglardan geçmeýär. Bu siziň umumy enjam howpsuzlyk meselelerinden goralmaýandygyňyzy aňladýar.\n\nEnjam howpsuzlyk meselelerini mikroprogrammany täzeläp ýa-da enjamyň konfigurasiýa opsiýalaryny üýtgedip çözüp bolmagy mümkin. Emma şowsuzlyklar enjamyň özünden bolup biler we düzedip bolmazlygy mümkin.",
+  "Apparat tekşiruvlardan ötmäydir. Bu siz umumiy apparat xavfsizligi muammolarıdan qorulmağanıngıznı bildiradır.\n\nApparat xavfsizligi muammolarını mikrodasturnı yangılap yaki qurılma konfiguratsiya variantlarını özgärtip hal qılıp bolışı mumkin. Lekin muvaffaqiyatsızlıqla apparatnıng özidän bolışı va tuzatıp bolmasligi mumkin."
+ ],
+ "1220": [
+  "Esasy howpsuzlyk barlaglaryndan geçdi",
+  "Asosiy xavfsizlik tekşiruvlarıdan ötti"
+ ],
+ "1221": [
+  "Bu enjam esasy howpsuzlyk talaplaryna laýyk gelýär we käbir enjam howpsuzlyk howplaryndan goragy bar. Emma oňa beýleki maslahat berilýän goraglar ýetmezçilik edýär.",
+  "Bu qurılma asosiy xavfsizlik talablarıgä mos kelädir va baʼzi apparat xavfsizligi tahdidlarıdan himoyası bar. Lekin unda başqa tavsiya qılınğan himoyala yetişmäydir."
+ ],
+ "1222": [
+  "Goralýar",
+  "Himoyalanğan"
+ ],
+ "1223": [
+  "Bu enjam häzirki howpsuzlyk synaglaryndan geçýär. Ol enjam howpsuzlyk howplarynyň köpüsinden goralýar.",
+  "Bu qurılma joriy xavfsizlik sınavlarıdan ötädir. U köpçilik apparat xavfsizligi tahdidlarıdan himoyalanğan."
+ ],
+ "1224": [
+  "Barlaglar elýeterli däl",
+  "Tekşiruvla mavjud emas"
+ ],
+ "1225": [
+  "Bu enjam üçin howpsuzlyk barlaglary elýeterli däl. Onuň enjam howpsuzlyk talaplaryna laýyk gelýändigini aýdyp bolmaýar.",
+  "Bu qurılma üçün xavfsizlik tekşiruvları mavjud emas. Uning apparat xavfsizligi talablarıgä mos kelişini aytıp bolmaydır."
+ ],
+ "1226": [
+  "Hasabat alyş-çalyş buferine göçürildi",
+  "Hisabat almaşuv buferigä nusxalandı"
+ ],
+ "1227": [
+  "Tehniki hasabaty _göçür",
+  "Texnik hisabatnı _nusxalaş"
+ ],
+ "1228": [
+  "Enjam howpsuzlygy hakynda",
+  "Qurılma xavfsizligi haqıda"
+ ],
+ "1229": [
+  "Enjam howpsuzlygy enjamyňyzyň enjamyň özüne gönükdirilen howpsuzlyk meselelerinden näderejede goralýandygy barada maglumat berýär.\n\nHowpsuzlyga täsir edýän enjam taraplary:\n\n• enjamyň özüne gurlan howpsuzlyk aýratynlyklary;\n• enjamyň howpsuzlyk meselelerinden goramak üçin nähili sazlanandygy;\n• gönüden-göni enjamda işleýän programma üpjünçiliginiň howpsuzlygy.\n\nEnjama täsir edýän howpsuzlyk howplaryna gönüden-göni enjamda işleýän programma üpjünçiligini nyşana alýan zyýanly programmalar we wiruslar degişlidir. Oňa fiziki gatyşmak, meselem maglumatlary okamak we zyýanly programma ornaşdyrmak üçin enjama fiziki birikmek hem degişlidir.\n\nEnjam howpsuzlygy howpsuzlygyň diňe bir tarapy bolup, ulgamyň we programmalaryň umumy howpsuzlyk ýagdaýyny görkezmeýär.",
+  "Qurılma xavfsizligi qurılmangıznıng apparatnıng özigä qaratılğan xavfsizlik muammolarıdan qançä himoyalanğanı haqıda maʼlumat beredir.\n\nXavfsizlikgä taʼsir qıladığan apparat jihatları:\n\n• apparatnıng özigä ornatılğan xavfsizlik imkaniyatları;\n• apparat xavfsizlik muammolarıdan himoyalanış üçün qanday sazlanğanı;\n• doğrıdan-doğrı apparatda işläydigän dasturlanıng xavfsizligi.\n\nApparatqa taʼsir qıladığan xavfsizlik tahdidlarıgä doğrıdan-doğrı apparatda işläydigän dasturlanı nişanğa aladığan zararlı dasturla va viruslar kirädir. Unga fizik aralaşuv, masalan maʼlumatnı oqış va zararlı dastur ornatış üçün apparatqa fizik ulanış häm kirädir.\n\nQurılma xavfsizligi xavfsizlikning tek bir jihatı bolıp, dizim va ilavalanıng umumiy xavfsizlik holatını körsätmäydir."
+ ],
+ "1230": [
+  "Enjam başlanda zyýanly programmalardan goralýar.",
+  "Qurılma başlanğanda zararlı dasturladan himoyalanğan."
+ ],
+ "1231": [
+  "Howpsuz ýüklemede meseleler bar",
+  "Xavfsiz yükläşdä muammola bar"
+ ],
+ "1232": [
+  "Enjam başlanda käbir gorag bar.",
+  "Qurılma başlanğanda baʼzi himoya bar."
+ ],
+ "1233": [
+  "Howpsuz ýükleme öçük",
+  "Xavfsiz yükläş öçiq"
+ ],
+ "1234": [
+  "Enjam başlanda gorag ýok.",
+  "Qurılma başlanğanda himoya yoq."
+ ],
+ "1235": [
+  "Bu mesele UEFI mikroprogramma sazlamalarynyň üýtgemegi, operasion ulgamyň konfigurasiýasynyň üýtgemegi ýa-da bu ulgamdaky zyýanly programma sebäpli ýüze çykan bolmagy mümkin.",
+  "Bu muammo UEFI mikrodastur sazlamaları özgärişi, operatsion dizim konfiguratsiyası özgärişi yaki bu dizimdägi zararlı dastur sababı çıqqan bolışı mumkin."
+ ],
+ "1236": [
+  "Bu mesele UEFI mikroprogramma sazlamalarynyň üýtgemegi ýa-da bu ulgamdaky zyýanly programma sebäpli ýüze çykan bolmagy mümkin.",
+  "Bu muammo UEFI mikrodastur sazlamaları özgärişi yaki bu dizimdägi zararlı dastur sababı çıqqan bolışı mumkin."
+ ],
+ "1237": [
+  "Bu mesele operasion ulgamyň konfigurasiýasynyň üýtgemegi ýa-da bu ulgamdaky zyýanly programma sebäpli ýüze çykan bolmagy mümkin.",
+  "Bu muammo operatsion dizim konfiguratsiyası özgärişi yaki bu dizimdägi zararlı dastur sababı çıqqan bolışı mumkin."
+ ],
+ "1238": [
+  "%1$s",
+  "%1$s"
+ ],
+ "1239": [
+  "Geçdi",
+  "Ötti"
+ ],
+ "1240": [
+  "! Şowsuz",
+  "! Muvaffaqiyatsız"
+ ],
+ "1241": [
+  "(%1$s → %2$s)",
+  "(%1$s → %2$s)"
+ ],
+ "1242": [
+  "Enjam esasy howpsuzlyk barlaglaryndan geçmeýär.",
+  "Apparat asosiy xavfsizlik tekşiruvlarıdan ötmäydir."
+ ],
+ "1243": [
+  "Enjamyň esasy gorag derejesi bar.",
+  "Apparatnıng asosiy himoya darajası bar."
+ ],
+ "1244": [
+  "Enjamyň güýçli gorag derejesi bar.",
+  "Apparatnıng kuçli himoya darajası bar."
+ ],
+ "1245": [
+  "Howpsuzlyk barlaglary elýeterli däl",
+  "Xavfsizlik tekşiruvları mavjud emas"
+ ],
+ "1246": [
+  "Bu enjam üçin howpsuzlyk derejeleri elýeterli däl.",
+  "Bu qurılma üçün xavfsizlik darajaları mavjud emas."
+ ],
+ "1247": [
+  "Enjam howpsuzlygy",
+  "Qurılma xavfsizligi"
+ ],
+ "1248": [
+  "Enjam howpsuzlygy elýeterli däl",
+  "Qurılma xavfsizligi mavjud emas"
+ ],
+ "1249": [
+  "Enjam howpsuzlygy diňe fiziki enjamda elýeterli. Fiziki enjam tapylmady.",
+  "Qurılma xavfsizligi tek fizik apparatda mavjud. Fizik apparat tapılmadı."
+ ],
+ "1250": [
+  "Howpsuzlyk wakalary",
+  "Xavfsizlik hodisaları"
+ ],
+ "1251": [
+  "Waka ýok",
+  "Hodisa yoq"
+ ],
+ "1252": [
+  "Dogry",
+  "Toğrı"
+ ],
+ "1253": [
+  "Dogry däl",
+  "Toğrı emas"
+ ],
+ "1254": [
+  "Işjeň",
+  "Yaqıq"
+ ],
+ "1255": [
+  "Işjeň däl",
+  "Yaqıq emas"
+ ],
+ "1256": [
+  "Gulply",
+  "Qulflanğan"
+ ],
+ "1257": [
+  "Gulply däl",
+  "Qulflanmağan"
+ ],
+ "1258": [
+  "Şifrlenen",
+  "Şifrlänğän"
+ ],
+ "1259": [
+  "Şifrlenmedik",
+  "Şifrlänmägän"
+ ],
+ "1260": [
+  "Hapalanan",
+  "Bulğanğan"
+ ],
+ "1261": [
+  "Hapalanmadyk",
+  "Bulğanmağan"
+ ],
+ "1262": [
+  "Tapyldy",
+  "Tapıldı"
+ ],
+ "1263": [
+  "Tapylmady",
+  "Tapılmadı"
+ ],
+ "1264": [
+  "Goldanylýar",
+  "Qollanadır"
+ ],
+ "1265": [
+  "Goldanmaýar",
+  "Qollanmaydır"
+ ],
+ "1266": [
+  "Maglumatlaryňyza we enjamyňyza girişi, enjam howpsuzlygyny dolandyryň",
+  "Maʼlumatıngız va apparatıngızgä kirişni, qurılma xavfsizligini başqarıng"
+ ],
+ "1267": [
+  "Gizlinlik;Ekran;Gulp;Şahsy;Ulanyş;Soňky;Taryh;Faýllar;Wagtlaýyn;Tmp;Zibil;Arassalamak;Saklamak;Diagnostika;Heläkçilik;Ýerleşiş;Gps;Kamera;Suratlar;Wideo;Web kamera;Ýazgy;Howpsuzlyk;Mikroprogramma;Thunderbolt;",
+  "Maxfiylik;Ekran;Qulf;Şaxsiy;Işlätiliş;Songgı;Tarix;Faylla;Vaqtinçä;Tmp;Axlat;Tazalaş;Saqlaş;Diagnostika;Çöküş;Jaylaşuv;Gps;Kamera;Suratla;Video;Veb-kamera;Yazuv;Xavfsizlik;Mikrodastur;Thunderbolt;"
+ ],
+ "1268": [
+  "Enjamyň _awtomatik ýerleşişi",
+  "Qurılmanıng _avtomatik jaylaşuvı"
+ ],
+ "1269": [
+  "Enjamyň ýerleşişini kesgitlemek üçin GPS we mobil tor ýaly çeşmeleri ulan",
+  "Qurılma jaylaşuvını belgiläş üçün GPS va mobil tarmaq kibi manbalanı işlätiş"
+ ],
+ "1270": [
+  "Aşakdaky gum sandygyndaky programmalara ýerleşiş maglumatlaryna girmäge rugsat berildi. Gum sandygynda bolmadyk programmalar ýerleşiş maglumatlaryna rugsat soramazdan girip biler.",
+  "Aşağıdagı qum sandıqıdagı ilavalarğa jaylaşuv maʼlumatıgä kirişgä ruxsat berildi. Qum sandıqıda bolmağan ilavala jaylaşuv maʼlumatıgä ruxsat soramay kirişi mumkin."
+ ],
+ "1271": [
+  "Gum sandygyndaky hiç bir programma ýerleşiş girişini soramady",
+  "Qum sandıqıdagı heç bir ilava jaylaşuv kirişini soramadı"
+ ],
+ "1272": [
+  "Ekran gulpy",
+  "Ekran qulfı"
+ ],
+ "1273": [
+  "Ekrany awtomatik gulplamak siz ýok wagtyňyz başgalaryň enjama girmeginiň öňüni alýar",
+  "Ekrannı avtomatik qulflaş siz yoqlıqıngızda başqalanıng qurılmağa kirişining aldını aladır"
+ ],
+ "1274": [
+  "_Ekrany öçürmegiň gijikmesi",
+  "_Ekran öçiş keçikişi"
+ ],
+ "1275": [
+  "Ekran öçýänçä işjeňsizlik wagty",
+  "Ekran öçgünçä faolsızlıq muddatı"
+ ],
+ "1276": [
+  "Awtomatik ekran _gulpy",
+  "Avtomatik ekran _qulfı"
+ ],
+ "1277": [
+  "Ekran öçenden soň ony gulplaýar",
+  "Ekran öçgändän song uni qulflaydır"
+ ],
+ "1278": [
+  "Awtomatik _ekran gulpunyň gijikmesi",
+  "Avtomatik _ekran qulfı keçikişi"
+ ],
+ "1279": [
+  "Ekran öçmeginden ekran gulpuna çenli wagt",
+  "Ekran öçişidän ekran qulfıgä gäçä vaqt"
+ ],
+ "1280": [
+  "Ekran öçýär",
+  "Ekran öçädir"
+ ],
+ "1281": [
+  "Gulp ekranyndaky _bildirişler",
+  "Qulf ekranıdagı _bildirişlä"
+ ],
+ "1282": [
+  "Täze _USB enjamlaryny gadagan et",
+  "Yangı _USB qurılmalarını taqiqläş"
+ ],
+ "1283": [
+  "Ekran gulply wagty täze USB enjamlarynyň ulgam bilen täsirleşmeginiň öňüni al",
+  "Ekran qulflanğanda yangı USB qurılmalarınıng dizim bilän işläşişining aldını alış"
+ ],
+ "1284": [
+  "Ekran gizlinligi",
+  "Ekran maxfiyligi"
+ ],
+ "1285": [
+  "Görüş _burçuny çäklendir",
+  "Köriş _burçağını çäkläş"
+ ],
+ "1286": [
+  "Faýl taryhy we zibil sebedi",
+  "Fayl tarixı va axlat qutısı"
+ ],
+ "1287": [
+  "Faýl taryhy",
+  "Fayl tarixı"
+ ],
+ "1288": [
+  "Faýl taryhy ulanan faýllaryňyzyň ýazgysyny saklaýar. Bu maglumat programmalaryň arasynda paýlaşylýar we ulanmak isläp bilýän faýllaryňyzy tapmagy aňsatlaşdyrýar.",
+  "Fayl tarixı işlätgän fayllarıngıznıng qaydını saqlaydır. Bu maʼlumat ilavala arasıda bölüşilädir va işlätmäkçi bolışıngız mumkin bolğan fayllanı tapışnı osonlaştıradır."
+ ],
+ "1289": [
+  "Faýl _taryhy",
+  "Fayl _tarixı"
+ ],
+ "1290": [
+  "Faýl _taryhynyň dowamlylygy",
+  "Fayl _tarixı muddatı"
+ ],
+ "1291": [
+  "Hemişelik",
+  "Doimiy"
+ ],
+ "1292": [
+  "Taryhy _arassala…",
+  "Tarixnı _tazalaş…"
+ ],
+ "1293": [
+  "Zibil sebedi we wagtlaýyn faýllar",
+  "Axlat qutısı va vaqtinçä faylla"
+ ],
+ "1294": [
+  "Zibil sebedi we wagtlaýyn faýllar käwagt şahsy ýa-da duýgur maglumatlary öz içine alyp biler. Olary awtomatik pozmak gizlinligi goramaga kömek edip biler.",
+  "Axlat qutısı va vaqtinçä faylla baʼzan şaxsiy yaki nozik maʼlumatnı öz içigä alışı mumkin. Ulanı avtomatik öçüriş maxfiylikni himoyalaşqa yardam beriši mumkin."
+ ],
+ "1295": [
+  "Zibil sebedini awtomatik _boşat",
+  "Axlat qutısını avtomatik _boşatış"
+ ],
+ "1296": [
+  "Wagtlaýyn _faýllary awtomatik poz",
+  "Vaqtinçä _fayllanı avtomatik öçüriş"
+ ],
+ "1297": [
+  "Awtomatik pozmagyň _döwri",
+  "Avtomatik öçüriş _muddatı"
+ ],
+ "1298": [
+  "1 sagat",
+  "1 saat"
+ ],
+ "1299": [
+  "Zibil sebedini _boşat…",
+  "Axlat qutısını _boşatış…"
+ ],
+ "1300": [
+  "Wagtlaýyn faýllary _poz…",
+  "Vaqtinçä fayllanı _öçüriş…"
+ ],
+ "1301": [
+  "Faýl taryhy arassalansynmy?",
+  "Fayl tarixı tazalansınmı?"
+ ],
+ "1302": [
+  "Arassalanandan soň, soňky ulanylan faýllaryň sanawy boş görüner.",
+  "Tazalanğandan song songgı işlätilgän faylla ruyxatı boş körinädir."
+ ],
+ "1303": [
+  "Taryhy _arassala",
+  "Tarixnı _tazalaş"
+ ],
+ "1304": [
+  "Zibil sebedindäki ähli elementler boşadylsynmy?",
+  "Axlat qutısıdagı bütün elementla boşatılsınmı?"
+ ],
+ "1305": [
+  "Zibil sebedindäki ähli elementler hemişelik pozular.",
+  "Axlat qutısıdagı bütün elementla butunläy öçiriladir."
+ ],
+ "1306": [
+  "Zibil sebedini _boşat",
+  "Axlat qutısını _boşatış"
+ ],
+ "1307": [
+  "Ähli wagtlaýyn faýllar pozulsynmy?",
+  "Bütün vaqtinçä faylla öçirilsinmi?"
+ ],
+ "1308": [
+  "Ähli wagtlaýyn faýllar hemişelik pozular.",
+  "Bütün vaqtinçä faylla butunläy öçiriladir."
+ ],
+ "1309": [
+  "Wagtlaýyn faýllary _arassala",
+  "Vaqtinçä fayllanı _tazalaş"
+ ],
+ "1310": [
+  "Ýer tapylmady",
+  "Jay tapılmadı"
+ ],
+ "1311": [
+  "Bu ýer üçin içki bukjalary el bilen goşmaly",
+  "Bu jay üçün içki papkalanı qol bilän qoşış gäräk"
+ ],
+ "1312": [
+  "Bukjany aç",
+  "Papkanı açış"
+ ],
+ "1313": [
+  "Bukjany aýyr",
+  "Papkanı alış"
+ ],
+ "1314": [
+  "Ýer saýlaň",
+  "Jay saylang"
+ ],
+ "1315": [
+  "Gözleg ýerleri",
+  "Qıdırış jayları"
+ ],
+ "1316": [
+  "Faýllar ýaly ulgam programmalarynyň gözleýän faýl ulgamy ýerleri",
+  "Faylla kibi dizim ilavaları qıdıradığan fayl dizimi jayları"
+ ],
+ "1317": [
+  "Deslapky ýerler",
+  "Dastlabki jayla"
+ ],
+ "1318": [
+  "Bellenen ýerler",
+  "Xatçöpdägi jayla"
+ ],
+ "1319": [
+  "Aýratyn ýerler",
+  "Maxsus jayla"
+ ],
+ "1320": [
+  "Ýer _goş",
+  "Jay _qoşış"
+ ],
+ "1321": [
+  "_Programma gözlegi",
+  "_Ilava qıdırışı"
+ ],
+ "1322": [
+  "Programmalaryň beren gözleg netijelerini goş",
+  "Ilavala bergän qıdırış natijalarını qoşış"
+ ],
+ "1323": [
+  "Gözleg _ýerleri",
+  "Qıdırış _jayları"
+ ],
+ "1324": [
+  "Ulgam programmalarynyň gözleýän faýl ulgamy ýerleri",
+  "Dizim ilavaları qıdıradığan fayl dizimi jayları"
+ ],
+ "1325": [
+  "Gözleg netijeleri",
+  "Qıdırış natijaları"
+ ],
+ "1326": [
+  "Netijeler sanawyň tertibine görä görkezilýär",
+  "Natijala ruyxat tartibigä körä görsätilädir"
+ ],
+ "1327": [
+  "Işjeňlikler synynda haýsy programmalaryň gözleg netijelerini görkezýändigini dolandyryň",
+  "Faollıqla körinişidä qaysı ilavala qıdırış natijalarını görsätişini başqarıng"
+ ],
+ "1328": [
+  "Gözleg;Tapmak;Indeks;Gizlemek;Gizlinlik;Netijeler;",
+  "Qıdırış;Tapış;Indeks;Yaşırış;Maxfiylik;Natijala;"
+ ],
+ "1329": [
+  "Paýlaşmak üçin tor saýlanmady",
+  "Bölüşiş üçün tarmaq saylanmadı"
+ ],
+ "1330": [
+  "Torlar",
+  "Tarmaqla"
+ ],
+ "1331": [
+  "Salgy alyş-çalyş buferine göçürildi",
+  "Manzil almaşuv buferigä nusxalandı"
+ ],
+ "1332": [
+  "Öçük",
+  "Öçiq"
+ ],
+ "1333": [
+  "Işjeň",
+  "Yaqıq"
+ ],
+ "1334": [
+  "Işjeň",
+  "Faol"
+ ],
+ "1335": [
+  "Bukja saýlaň",
+  "Papka saylang"
+ ],
+ "1336": [
+  "Bukja _goş",
+  "Papka _qoşış"
+ ],
+ "1337": [
+  "Faýl paýlaşmak Jemgyýetçilik bukjasyny häzirki tordaky beýleki enjamlar bilen paýlaşmaga mümkinçilik berýär. Bu enjam “%s” hökmünde görüner.",
+  "Fayl bölüşiş Umumiy papkanı joriy tarmaqdagı başqa qurılmala bilän bölüşişgä imkan beredir. Bu qurılma “%s” sifatıda körinädir."
+ ],
+ "1338": [
+  "_Enjamyň ady",
+  "_Qurılma atı"
+ ],
+ "1339": [
+  "Häzirki tordaky beýleki enjamlar bilen faýllary paýlaş",
+  "Joriy tarmaqdagı başqa qurılmala bilän fayl bölüşiş"
+ ],
+ "1340": [
+  "_Faýl paýlaşmak",
+  "_Fayl bölüşiş"
+ ],
+ "1341": [
+  "Häzirki tordaky enjamlara saz, surat we wideo akdyr",
+  "Joriy tarmaqdagı qurılmalarğa muzıka, surat va video uzatış"
+ ],
+ "1342": [
+  "_Media paýlaşmak",
+  "_Media bölüşiş"
+ ],
+ "1343": [
+  "Faýl paýlaşmak",
+  "Fayl bölüşiş"
+ ],
+ "1344": [
+  "Faýl paýlaşmak _salgysy",
+  "Fayl bölüşiş _manzili"
+ ],
+ "1345": [
+  "Göçür",
+  "Nusxalaş"
+ ],
+ "1346": [
+  "Jemgyýetçilik bukjasyny _aç",
+  "Umumiy papkanı _açış"
+ ],
+ "1347": [
+  "Açar söz _talap et",
+  "Parol _talab qılış"
+ ],
+ "1348": [
+  "Paýlaşylan mazmuna girmek isleýän enjamlarda açar söz talap edilýär.\nBu tordaky enjamlar haýsy mazmunyň paýlaşylýandygyny görüp bilmegi mümkin.",
+  "Bölüşilgän mazmunğa kirmäkçi bolğan qurılmalarda parol talab qılınadır.\nBu tarmaqdagı qurılmala qaysı mazmun bölüşilişini körä alışı mumkin."
+ ],
+ "1349": [
+  "_Açar söz",
+  "_Parol"
+ ],
+ "1350": [
+  "Media paýlaşmak",
+  "Media bölüşiş"
+ ],
+ "1351": [
+  "Media paýlaşmak häzirki tordaky DLNA goldaýan enjamlara surat, saz we wideo akdyrmaga mümkinçilik berýär.",
+  "Media bölüşiş joriy tarmaqdagı DLNA qollaydığan qurılmalarğa surat, muzıka va video uzatışqa imkan beredir."
+ ],
+ "1352": [
+  "Bukjalar",
+  "Papkala"
+ ],
+ "1353": [
+  "Paýlaşmak",
+  "Bölüşiş"
+ ],
+ "1354": [
+  "Başgalar bilen näme paýlaşmak isleýändigiňizi dolandyryň",
+  "Başqala bilän nimä bölüşmäkçi ekänıngıznı başqarıng"
+ ],
+ "1355": [
+  "paýlaş;paýlaşmak;host;at;media;ses;wideo;suratlar;fotolar;filmler;serwer;görkeziji;",
+  "bölüşiş;ulaşış;host;at;media;avaz;video;suratla;fotola;filmla;server;körsätkiç;"
+ ],
+ "1356": [
+  "Aýratyn",
+  "Maxsus"
+ ],
+ "1357": [
+  "Şykyrdy",
+  "Çırt"
+ ],
+ "1358": [
+  "Güwleme",
+  "Vızıllaş"
+ ],
+ "1359": [
+  "Tar",
+  "Tor"
+ ],
+ "1360": [
+  "Yrgyldy",
+  "Tebräniş"
+ ],
+ "1361": [
+  "Duýduryş sesi",
+  "Ogohlantırış avazı"
+ ],
+ "1362": [
+  "Deňagramlylyk",
+  "Muvozanat"
+ ],
+ "1363": [
+  "Öňe-yza",
+  "Aldı-arqası"
+ ],
+ "1364": [
+  "Dinamik saýlaň",
+  "Dinamik saylang"
+ ],
+ "1365": [
+  "Dinamikleri synap gör",
+  "Dinamiklanı sınap köriş"
+ ],
+ "1366": [
+  "Ses",
+  "Avaz"
+ ],
+ "1367": [
+  "Çykyş",
+  "Çıqış"
+ ],
+ "1368": [
+  "_Çykyş enjamy",
+  "_Çıqış qurılması"
+ ],
+ "1369": [
+  "_Synap gör…",
+  "_Sınap köriş…"
+ ],
+ "1370": [
+  "_Konfigurasiýa",
+  "_Konfiguratsiya"
+ ],
+ "1371": [
+  "Esasy ses güýji",
+  "Asosiy avaz balandlığı"
+ ],
+ "1372": [
+  "_Çykyş sesiniň güýji",
+  "_Çıqış avaz balandlığı"
+ ],
+ "1373": [
+  "_Deňagramlylyk",
+  "_Muvozanat"
+ ],
+ "1374": [
+  "_Öňe-yza",
+  "_Aldı-arqası"
+ ],
+ "1375": [
+  "_Sabwufer",
+  "_Sabvufer"
+ ],
+ "1376": [
+  "Çykyş enjamy",
+  "Çıqış qurılması"
+ ],
+ "1377": [
+  "Çykyş enjamy ýok",
+  "Çıqış qurılması yoq"
+ ],
+ "1378": [
+  "Giriş",
+  "Kiriş"
+ ],
+ "1379": [
+  "_Giriş enjamy",
+  "_Kiriş qurılması"
+ ],
+ "1380": [
+  "_Konfigurasiýa",
+  "_Konfiguratsiya"
+ ],
+ "1381": [
+  "_Giriş sesiniň güýji",
+  "_Kiriş avaz balandlığı"
+ ],
+ "1382": [
+  "Giriş enjamy",
+  "Kiriş qurılması"
+ ],
+ "1383": [
+  "Giriş enjamy ýok",
+  "Kiriş qurılması yoq"
+ ],
+ "1384": [
+  "Ses _derejeleri",
+  "Avaz _darajaları"
+ ],
+ "1385": [
+  "_Duýduryş sesi",
+  "_Ogohlantırış avazı"
+ ],
+ "1386": [
+  "Sabwufer",
+  "Sabvufer"
+ ],
+ "1387": [
+  "Ses derejeleri",
+  "Avaz darajaları"
+ ],
+ "1388": [
+  "Ses çalynmaýar",
+  "Avaz çalınmaydır"
+ ],
+ "1389": [
+  "Sesi aç",
+  "Avaznı yaqış"
+ ],
+ "1390": [
+  "Sesi ýap",
+  "Avaznı öçüriş"
+ ],
+ "1391": [
+  "100%",
+  "100%"
+ ],
+ "1392": [
+  "Ses güýji",
+  "Avaz balandlığı"
+ ],
+ "1393": [
+  "Ses derejelerini, girişleri, çykyşlary we duýduryş seslerini üýtgediň",
+  "Avaz darajaları, kirişlä, çıqışla va ogohlantırış avazlarını özgärting"
+ ],
+ "1394": [
+  "Kart;Mikrofon;Ses güýji;Öňe-yza;Deňagramlylyk;Bluetooth;Garnitura;Ses;Çykyş;Giriş;",
+  "Karta;Mikrofon;Avaz balandlığı;Aldı-arqası;Muvozanat;Bluetooth;Qulaqçın;Audio;Çıqış;Kiriş;"
+ ],
+ "1395": [
+  "Hakynda",
+  "Haqıda"
+ ],
+ "1396": [
+  "Ulgamyň nyşany",
+  "Dizim logotipi"
+ ],
+ "1397": [
+  "Operasion ulgam",
+  "Operatsion dizim"
+ ],
+ "1398": [
+  "Enjamyň modeli",
+  "Apparat modeli"
+ ],
+ "1399": [
+  "Prosessor",
+  "Protsessor"
+ ],
+ "1400": [
+  "Ýat",
+  "Xotira"
+ ],
+ "1401": [
+  "Diskiň göwrümi",
+  "Disk sığımı"
+ ],
+ "1402": [
+  "Hasaplanýar…",
+  "Hisablanış…"
+ ],
+ "1403": [
+  "_Ulgamyň jikme-jiklikleri",
+  "_Dizim tafsilatları"
+ ],
+ "1404": [
+  "Grafika",
+  "Grafika"
+ ],
+ "1405": [
+  "Grafika %d",
+  "Grafika %d"
+ ],
+ "1406": [
+  "64 bit",
+  "64 bit"
+ ],
+ "1407": [
+  "32 bit",
+  "32 bit"
+ ],
+ "1408": [
+  "X11",
+  "X11"
+ ],
+ "1409": [
+  "Wayland",
+  "Wayland"
+ ],
+ "1410": [
+  "Näbelli",
+  "Nomaʼlum"
+ ],
+ "1411": [
+  "**Penjire ulgamy:**",
+  "**Ayna dizimi:**"
+ ],
+ "1412": [
+  "Jikme-jiklikler alyş-çalyş buferine göçürildi",
+  "Tafsilatla almaşuv buferigä nusxalandı"
+ ],
+ "1413": [
+  "Ulgamyň jikme-jiklikleri",
+  "Dizim tafsilatları"
+ ],
+ "1414": [
+  "_Göçür",
+  "_Nusxalaş"
+ ],
+ "1415": [
+  "Enjam maglumaty",
+  "Apparat maʼlumatı"
+ ],
+ "1416": [
+  "Programma maglumaty",
+  "Dastur maʼlumatı"
+ ],
+ "1417": [
+  "Mikroprogrammanyň wersiýasy",
+  "Mikrodastur versiyası"
+ ],
+ "1418": [
+  "OU ady",
+  "OD atı"
+ ],
+ "1419": [
+  "OU gurluşy",
+  "OD yığılışı"
+ ],
+ "1420": [
+  "OU görnüşi",
+  "OD turi"
+ ],
+ "1421": [
+  "GNOME wersiýasy",
+  "GNOME versiyası"
+ ],
+ "1422": [
+  "Penjire ulgamy",
+  "Ayna dizimi"
+ ],
+ "1423": [
+  "Wirtuallaşdyrma",
+  "Virtualizatsiya"
+ ],
+ "1424": [
+  "Ýadronyň wersiýasy",
+  "Yadro versiyası"
+ ],
+ "1425": [
+  "Ulgamyňyz barada maglumaty görüň",
+  "Dizimingız haqıda maʼlumatnı köring"
+ ],
+ "1426": [
+  "enjam;ulgam;maglumat;host ady;ýat;prosessor;wersiýa;deslapky;programma;saýlanan;cd;dvd;usb;ses;wideo;disk;aýrylýan;media;awtoişletme;",
+  "qurılma;dizim;maʼlumat;host atı;xotira;protsessor;versiya;dastlabki;ilava;saylanğan;cd;dvd;usb;avaz;video;disk;çıqarılädigän;media;avtoişlätiş;"
+ ],
+ "1427": [
+  "_Sebit we dil",
+  "_Mintaqa va til"
+ ],
+ "1428": [
+  "Ulgamyň dili we ýerlileşdirme",
+  "Dizim tili va mahalliyläşüv"
+ ],
+ "1429": [
+  "_Sene we wagt",
+  "_Sana va vaqt"
+ ],
+ "1430": [
+  "Sagat guşagy we sagat sazlamalary",
+  "Vaqt mintaqası va saat sazlamaları"
+ ],
+ "1431": [
+  "_Ulanyjylar",
+  "_Faydalanuvçıla"
+ ],
+ "1432": [
+  "Hasaplary goş we aýyr, açar sözi üýtget",
+  "Hisab qoşış va öçüriş, parolnı özgärtiş"
+ ],
+ "1433": [
+  "_Uzakdan iş stoly",
+  "_Masafaviy iş stoli"
+ ],
+ "1434": [
+  "Bu enjamy uzakdan ulanmaga rugsat ber",
+  "Bu qurılmanı masafadan işlätişgä ruxsat beriş"
+ ],
+ "1435": [
+  "_Howpsuz Shell",
+  "_Xavfsiz Shell"
+ ],
+ "1436": [
+  "SSH tor girişi",
+  "SSH tarmaq kirişi"
+ ],
+ "1437": [
+  "_Hakynda",
+  "_Haqıda"
+ ],
+ "1438": [
+  "Enjam jikme-jiklikleri we programma wersiýalary",
+  "Apparat tafsilatları va dastur versiyaları"
+ ],
+ "1439": [
+  "_Programma täzelenmeleri",
+  "_Dastur yangılanışları"
+ ],
+ "1440": [
+  "%e %B %Y, %l:%M %p",
+  "%e %B %Y, %l:%M %p"
+ ],
+ "1441": [
+  "%e %B %Y, %R",
+  "%e %B %Y, %R"
+ ],
+ "1442": [
+  "%s, %s",
+  "%s, %s"
+ ],
+ "1443": [
+  "%s (%s)",
+  "%s (%s)"
+ ],
+ "1444": [
+  "Sene we wagt",
+  "Sana va vaqt"
+ ],
+ "1445": [
+  "_Ýyl",
+  "_Yıl"
+ ],
+ "1446": [
+  "_Aý",
+  "_Ay"
+ ],
+ "1447": [
+  "_Gün",
+  "_Gün"
+ ],
+ "1448": [
+  "Awtomatik _sene we wagt",
+  "Avtomatik _sana va vaqt"
+ ],
+ "1449": [
+  "Internet girişi gerek",
+  "Internet kirişi gäräk"
+ ],
+ "1450": [
+  "Sene we _wagt",
+  "Sana va _vaqt"
+ ],
+ "1451": [
+  "Awtomatik sagat _guşagy",
+  "Avtomatik vaqt _mintaqası"
+ ],
+ "1452": [
+  "Ýerleşiş hyzmatlarynyň işjeňligi we internet girişi gerek",
+  "Jaylaşuv xizmatları yaqıq bolışı va internet kirişi gäräk"
+ ],
+ "1453": [
+  "Sagat _guşagy",
+  "Vaqt _mintaqası"
+ ],
+ "1454": [
+  "Wagt _formaty",
+  "Vaqt _formatı"
+ ],
+ "1455": [
+  "_24 sagat",
+  "_24 saat"
+ ],
+ "1456": [
+  "G.Ö. / _G.S.",
+  "T.A. / _T.S."
+ ],
+ "1457": [
+  "Sagat we senenama",
+  "Saat va taqvim"
+ ],
+ "1458": [
+  "Ýokarky zolakda wagtyň we senäniň nähili görkezilýändigini dolandyryň",
+  "Yuqarı paneldä vaqt va sana qanday görsätilişini başqarıng"
+ ],
+ "1459": [
+  "_Hepdäniň güni",
+  "_Hafta güni"
+ ],
+ "1460": [
+  "_Sene",
+  "_Sana"
+ ],
+ "1461": [
+  "_Sekuntlar",
+  "_Sekundla"
+ ],
+ "1462": [
+  "Hepde _belgileri",
+  "Hafta _raqamları"
+ ],
+ "1463": [
+  "Açylýan senenamada görkezilýär",
+  "Açılädigän taqvimdä görsätilädir"
+ ],
+ "1464": [
+  "Ýanwar",
+  "Yanvar"
+ ],
+ "1465": [
+  "Fewral",
+  "Fevral"
+ ],
+ "1466": [
+  "Mart",
+  "Mart"
+ ],
+ "1467": [
+  "Aprel",
+  "Aprel"
+ ],
+ "1468": [
+  "Maý",
+  "May"
+ ],
+ "1469": [
+  "Iýun",
+  "Iyun"
+ ],
+ "1470": [
+  "Iýul",
+  "Iyul"
+ ],
+ "1471": [
+  "Awgust",
+  "Avgust"
+ ],
+ "1472": [
+  "Sentýabr",
+  "Sentyabr"
+ ],
+ "1473": [
+  "Oktýabr",
+  "Oktyabr"
+ ],
+ "1474": [
+  "Noýabr",
+  "Noyabr"
+ ],
+ "1475": [
+  "Dekabr",
+  "Dekabr"
+ ],
+ "1476": [
+  "Sagat guşagyny saýlaň",
+  "Vaqt mintaqasını saylang"
+ ],
+ "1477": [
+  "Şäherleri gözle",
+  "Şaharlanı qıdırış"
+ ],
+ "1478": [
+  "Sagat guşagy bilen birlikde senäni we wagty üýtgediň",
+  "Vaqt mintaqası bilän birgä sana va vaqtnı özgärting"
+ ],
+ "1479": [
+  "Sagat;Sagat guşagy;Ýerleşiş;",
+  "Saat;Vaqt mintaqası;Jaylaşuv;"
+ ],
+ "1480": [
+  "Ulgamyň wagt we sene sazlamalaryny üýtget",
+  "Dizim vaqt va sana sazlamalarını özgärtiş"
+ ],
+ "1481": [
+  "Wagt ýa-da sene sazlamalaryny üýtgetmek üçin tassyklamaly.",
+  "Vaqt yaki sana sazlamalarını özgärtiş üçün tasdiqlaş gäräk."
+ ],
+ "1482": [
+  "Dil we wagt sazlamalary, ulgam maglumaty",
+  "Til va vaqt sazlamaları, dizim maʼlumatı"
+ ],
+ "1483": [
+  "enjam;ulgam;maglumat;jikme-jiklikler;host ady;ýat;prosessor;wersiýa;programma;operasion;ou;model;dil;sebit;ýurt;formatlar;sanlar;birlikler;sagat;sagat guşagy;sene;ýerleşiş;uzakdan;iş stoly;rdp;vnc;ssh;",
+  "qurılma;dizim;maʼlumat;tafsilatla;host atı;xotira;protsessor;versiya;dastur;operatsion;od;model;til;mintaqa;mamlakat;formatla;raqamla;birliklä;saat;vaqt mintaqası;sana;jaylaşuv;masafaviy;iş stoli;rdp;vnc;ssh;"
+ ],
+ "1484": [
+  "Deslapky syn",
+  "Aldındän köriş"
+ ],
+ "1485": [
+  "Formatlar",
+  "Formatla"
+ ],
+ "1486": [
+  "Ýerli sazlamalary gözle",
+  "Mahalliy sazlamalanı qıdırış"
+ ],
+ "1487": [
+  "Umumy formatlar",
+  "Umumiy formatla"
+ ],
+ "1488": [
+  "Ähli formatlar",
+  "Bütün formatla"
+ ],
+ "1489": [
+  "Deslapky syny ýap",
+  "Aldındän körişni yapış"
+ ],
+ "1490": [
+  "Imperial",
+  "Imperial"
+ ],
+ "1491": [
+  "Metrik",
+  "Metrik"
+ ],
+ "1492": [
+  "Seneler",
+  "Sanala"
+ ],
+ "1493": [
+  "Wagtlar",
+  "Vaqtla"
+ ],
+ "1494": [
+  "Seneler we wagtlar",
+  "Sanala va vaqtla"
+ ],
+ "1495": [
+  "Sanlar",
+  "Raqamla"
+ ],
+ "1496": [
+  "Ölçeg",
+  "Ölçäv"
+ ],
+ "1497": [
+  "Kagyz",
+  "Qağaz"
+ ],
+ "1498": [
+  "Sebit we dil",
+  "Mintaqa va til"
+ ],
+ "1499": [
+  "Dil we format indiki girişden soň üýtgeder",
+  "Til va format keyingi kirişdän song özgärädir"
+ ],
+ "1500": [
+  "_Çyk…",
+  "_Çıqış…"
+ ],
+ "1501": [
+  "Dil sazlamasy interfeýs teksti we web sahypalary üçin ulanylýar. Formatlar sanlar, seneler we pul birlikleri üçin ulanylýar.",
+  "Til sazlaması interfeys matnı va veb-sahifala üçün işlätilädir. Formatla raqam, sana va valyutala üçün işlätilädir."
+ ],
+ "1502": [
+  "Hasabyňyz",
+  "Hisabıngız"
+ ],
+ "1503": [
+  "_Dil",
+  "_Til"
+ ],
+ "1504": [
+  "_Formatlar",
+  "_Formatla"
+ ],
+ "1505": [
+  "Giriş ekrany",
+  "Giriş ekranı"
+ ],
+ "1506": [
+  "_Dil",
+  "_Til"
+ ],
+ "1507": [
+  "_Formatlar",
+  "_Formatla"
+ ],
+ "1508": [
+  "Görkeziş diliňizi we formatlaryňyzy saýlaň",
+  "Körsätiş tilingız va formatlarıngıznı saylang"
+ ],
+ "1509": [
+  "Dil;Ýerleşiş;Klawiatura;Giriş;",
+  "Til;Jaylaşuv;Klaviatura;Kiriş;"
+ ],
+ "1510": [
+  "Enjamyň salgysy alyş-çalyş buferine göçürildi",
+  "Qurılma manzili almaşuv buferigä nusxalandı"
+ ],
+ "1511": [
+  "Port belgisi alyş-çalyş buferine göçürildi",
+  "Port raqamı almaşuv buferigä nusxalandı"
+ ],
+ "1512": [
+  "Ulanyjy ady alyş-çalyş buferine göçürildi",
+  "Faydalanuvçı atı almaşuv buferigä nusxalandı"
+ ],
+ "1513": [
+  "Açar söz alyş-çalyş buferine göçürildi",
+  "Parol almaşuv buferigä nusxalandı"
+ ],
+ "1514": [
+  "Bar bolan iş stoluňyzy beýleki enjamlar bilen paýlaşyň. Uzakdaky birikme häzirki ekran çözgüdini ulanýar.",
+  "Bar iş stolingıznı başqa qurılmala bilän bölüşing. Masafaviy ulanış joriy ekran ölçämini işlätädir."
+ ],
+ "1515": [
+  "_Iş stoluny paýlaşmak",
+  "_Iş stolini bölüşiş"
+ ],
+ "1516": [
+  "Uzakdan _dolandyryş",
+  "Masafaviy _başqaruv"
+ ],
+ "1517": [
+  "Iş stoluny paýlaşanlara ekrany dolandyrmaga rugsat berýär",
+  "Iş stolini bölüşgänlarğa ekrannı başqarışgä ruxsat beredir"
+ ],
+ "1518": [
+  "Nähili birikmeli",
+  "Qanday ulanış"
+ ],
+ "1519": [
+  "RDP protokoly arkaly birikmek üçin uzakdan iş stoly programmasyny ulanyň. Enjamyň tordaky ýeri barada goşmaça maglumat hem gerek bolup biler.",
+  "RDP protokolı arqalı ulanış üçün masafaviy iş stoli ilavasını işläting. Qurılmanıng tarmaqdagı jayı haqıda qoşımça maʼlumat häm gäräk bolışı mumkin."
+ ],
+ "1520": [
+  "_Host ady",
+  "_Host atı"
+ ],
+ "1521": [
+  "_Port",
+  "_Port"
+ ],
+ "1522": [
+  "Giriş maglumatlary",
+  "Giriş maʼlumatı"
+ ],
+ "1523": [
+  "_Ulanyjy ady",
+  "_Faydalanuvçı atı"
+ ],
+ "1524": [
+  "_Açar söz",
+  "_Parol"
+ ],
+ "1525": [
+  "Täze açar söz _döret",
+  "Yangı parol _yaratış"
+ ],
+ "1526": [
+  "Şifrlemäni _barla",
+  "Şifrläşni _tekşiriş"
+ ],
+ "1527": [
+  "Şifrleme barmak yzy",
+  "Şifrläş barmaq izi"
+ ],
+ "1528": [
+  "Şifrleme barmak yzyny birikýän müşderilerde görüp bolýar we olar birmeňzeş bolmaly",
+  "Şifrläş barmaq izini ulanadığan mijozlarda körip bolädir va ula bir xil bolışı gäräk"
+ ],
+ "1529": [
+  "Uzakdan iş stoly",
+  "Masafaviy iş stoli"
+ ],
+ "1530": [
+  "Iş stoluny _paýlaşmak",
+  "Iş stolini _bölüşiş"
+ ],
+ "1531": [
+  "Uzakdan _giriş",
+  "Masafaviy _giriş"
+ ],
+ "1532": [
+  "Ulanyjy hasabyňyz ulanylmaýan wagty oňa uzakdan birikiň. Displeý çözgüdini uzakdan belläp bolýar.",
+  "Faydalanuvçı hisabıngız işlätilmäyatqanda unga masafadan ulanıng. Displey ölçämini masafadan belgiläp bolädir."
+ ],
+ "1533": [
+  "_Uzakdan giriş",
+  "_Masafaviy giriş"
+ ],
+ "1534": [
+  "Uzakdan sessiýalary işlet ýa-da öçür",
+  "Masafaviy seanslanı yaqış yaki öçüriş"
+ ],
+ "1535": [
+  "Uzakdan sessiýalary işletmek ýa-da öçürmek üçin tassyklama gerek",
+  "Masafaviy seanslanı yaqış yaki öçüriş üçün tasdiqlaş gäräk"
+ ],
+ "1536": [
+  "Buýruk alyş-çalyş buferine göçürildi",
+  "Buyruq almaşuv buferigä nusxalandı"
+ ],
+ "1537": [
+  "Howpsuz Shell",
+  "Xavfsiz Shell"
+ ],
+ "1538": [
+  "Bu enjama Howpsuz Shell (SSH) arkaly giriň",
+  "Bu qurılmağa Xavfsiz Shell (SSH) arqalı kiring"
+ ],
+ "1539": [
+  "_Howpsuz Shell",
+  "_Xavfsiz Shell"
+ ],
+ "1540": [
+  "SSH giriş _buýrugy",
+  "SSH giriş _buyruqı"
+ ],
+ "1541": [
+  "Uzakdan girişi işlet ýa-da öçür",
+  "Masafaviy girişni yaqış yaki öçüriş"
+ ],
+ "1542": [
+  "Uzakdan girişi işletmek ýa-da öçürmek üçin tassyklama gerek",
+  "Masafaviy girişni yaqış yaki öçüriş üçün tasdiqlaş gäräk"
+ ],
+ "1543": [
+  "Hasaby goşup bolmady",
+  "Hisabnı qoşıp bolmadı"
+ ],
+ "1544": [
+  "Açar sözler gabat gelýär",
+  "Parolla mos kelädir"
+ ],
+ "1545": [
+  "Açar sözler gabat gelmeýär",
+  "Parolla mos kelmäydir"
+ ],
+ "1546": [
+  "_Indiki",
+  "_Keyingi"
+ ],
+ "1547": [
+  "Ulanyjy goş",
+  "Faydalanuvçı qoşış"
+ ],
+ "1548": [
+  "Hasabyň görnüşi",
+  "Hisab turi"
+ ],
+ "1549": [
+  "_Administrator",
+  "_Administrator"
+ ],
+ "1550": [
+  "Administratorlaryň ulanyjylary goşmak we aýyrmak, giriş sazlamalaryny üýtgetmek we programmalary aýyrmak ýaly goşmaça mümkinçilikleri bar. Ene-ata gözegçiligini administratorlara ulanyp bolmaýar.",
+  "Administratorlanıng faydalanuvçı qoşış va öçüriş, giriş sazlamalarını özgärtiş va dasturlanı öçüriş kibi qoşımça imkaniyatları bar. Ata-ana nazoratını administratorlarğa qollap bolmaydır."
+ ],
+ "1551": [
+  "Ulanyjynyň maglumatlary",
+  "Faydalanuvçı maʼlumatı"
+ ],
+ "1552": [
+  "_Doly ady",
+  "_Toliq atı"
+ ],
+ "1553": [
+  "Ulanyjy atlarynda diňe kiçi harplar, sanlar, defisler we aşaky çyzyklar bolup biler.",
+  "Faydalanuvçı atlarıda tek kiçik harfla, raqamla, defisla va pastki çiziqla bolışı mumkin."
+ ],
+ "1554": [
+  "Ulanyjy açar sözi _ilkinji girişde belleýär",
+  "Faydalanuvçı parolnı _birinçi kirişdä belgiläydir"
+ ],
+ "1555": [
+  "Açar sözi _häzir belle",
+  "Parolnı _hozır belgiläş"
+ ],
+ "1556": [
+  "Açar söz belle",
+  "Parol belgiläş"
+ ],
+ "1557": [
+  "Gowy açar söz üçin baş harplary, kiçi harplary, sanlary we dyngy belgilerini garyşdyryň.",
+  "Yaxşı parol üçün baş harfla, kiçik harfla, raqamla va tinış belgilärini aralaştırıng."
+ ],
+ "1558": [
+  "Açar sözi _tassykla",
+  "Parolnı _tasdiqlaş"
+ ],
+ "1559": [
+  "Saýla",
+  "Saylaş"
+ ],
+ "1560": [
+  "Has köp surat gözle",
+  "Köpräk surat qıdırış"
+ ],
+ "1561": [
+  "Faýl saýla…",
+  "Fayl saylaş…"
+ ],
+ "1562": [
+  "Hasaby hasaba alyp bolmady",
+  "Hisabnı qayd qılıp bolmadı"
+ ],
+ "1563": [
+  "Domene goşulyp bolmady",
+  "Domengä qoşılıp bolmadı"
+ ],
+ "1564": [
+  "Bu domen bilen tassyklamagyň goldanylýan usuly ýok",
+  "Bu domen bilän tasdiqlaşning qollanadığan usulı yoq"
+ ],
+ "1565": [
+  "Ol giriş ady işlemedi",
+  "U giriş atı işlämädi"
+ ],
+ "1566": [
+  "Ol giriş açar sözi işlemedi",
+  "U giriş parolı işlämädi"
+ ],
+ "1567": [
+  "Ol host ady işlemedi",
+  "U host atı işlämädi"
+ ],
+ "1568": [
+  "Domene girip bolmady",
+  "Domengä kirip bolmadı"
+ ],
+ "1569": [
+  "Kärhana giriş hasabyny goşmak üçin bu enjam <b>%s</b> bilen hasaba alynmaly. Hasaba almak üçin domen administratoryňyz adyny we açar sözüni girizsin.",
+  "Korxona giriş hisabını qoşış üçün bu qurılma <b>%s</b> bilän royxatdan ötişi gäräk. Royxatdan ötiş üçün domen administratorıngız atı va parolını giritsin."
+ ],
+ "1570": [
+  "Dogry domen",
+  "Toğrı domen"
+ ],
+ "1571": [
+  "Domen tapylmady",
+  "Domen tapılmadı"
+ ],
+ "1572": [
+  "Domen barlanýar…",
+  "Domen tekşirilädir…"
+ ],
+ "1573": [
+  "realmd hyzmaty bilen habarlaşyp bolmady",
+  "realmd xizmatı bilän aloqa qılıp bolmadı"
+ ],
+ "1574": [
+  "Kärhana girişini goş",
+  "Korxona girişini qoşış"
+ ],
+ "1575": [
+  "Awtonom",
+  "Oflayn"
+ ],
+ "1576": [
+  "Kärhana giriş hasaplaryny goşmak üçin tor birikmesi gerek.",
+  "Korxona giriş hisablarını qoşış üçün tarmaq ulanışı gäräk."
+ ],
+ "1577": [
+  "Kärhana girişi merkezden dolandyrylýan bar bolan hasaby bu enjamda ulanmaga mümkinçilik berýär.",
+  "Korxona girişi markazdan başqarılädigän bar hisabnı bu qurılmada işlätişgä imkan beredir."
+ ],
+ "1578": [
+  "_Domen",
+  "_Domen"
+ ],
+ "1579": [
+  "Hasap üpjün edijisiniň web domenine gabat gelmeli",
+  "Hisab taʼminotçısınıng veb-domenigä mos kelişi gäräk"
+ ],
+ "1580": [
+  "Enjamy hasaba al",
+  "Qurılmanı royxatdan ötkäziş"
+ ],
+ "1581": [
+  "_Hasaba al",
+  "_Royxatdan ötkäziş"
+ ],
+ "1582": [
+  "Administratoryň _ady",
+  "Administrator _atı"
+ ],
+ "1583": [
+  "Administratoryň _açar sözi",
+  "Administrator _parolı"
+ ],
+ "1584": [
+  "bu amaly ýerine ýetirmek üçin enjam eýelenmeli",
+  "bu amalnı bajarış üçün qurılma band qılınışı gäräk"
+ ],
+ "1585": [
+  "enjam eýýäm başga proses tarapyndan eýelenen",
+  "qurılmanı allaqaçan başqa jarayon band qılğan"
+ ],
+ "1586": [
+  "bu amaly ýerine ýetirmäge rugsadyňyz ýok",
+  "bu amalnı bajarışqa ruxsatıngız yoq"
+ ],
+ "1587": [
+  "hiç bir barmak yzy hasaba alynmady",
+  "heç bir barmaq izi qayd qılınmadı"
+ ],
+ "1588": [
+  "Hasaba alyş wagtynda enjam bilen habarlaşyp bolmady",
+  "Qayd qılış vaqtıda qurılma bilän aloqa qılıp bolmadı"
+ ],
+ "1589": [
+  "Barmak yzy okaýjy bilen habarlaşyp bolmady",
+  "Barmaq izi oquvçısı bilän aloqa qılıp bolmadı"
+ ],
+ "1590": [
+  "Barmak yzy hyzmaty bilen habarlaşyp bolmady",
+  "Barmaq izi xizmatı bilän aloqa qılıp bolmadı"
+ ],
+ "1591": [
+  "Barmak yzlarynyň sanawyny alyp bolmady: %s",
+  "Barmaq izläri ruyxatını alıp bolmadı: %s"
+ ],
+ "1592": [
+  "Saklanan barmak yzlaryny pozup bolmady: %s",
+  "Saqlanğan barmaq izlärini öçürip bolmadı: %s"
+ ],
+ "1593": [
+  "Çep başam barmak",
+  "Çap baş barmaq"
+ ],
+ "1594": [
+  "Çep orta barmak",
+  "Çap orta barmaq"
+ ],
+ "1595": [
+  "_Çep süýem barmak",
+  "_Çap körsätkiç barmaq"
+ ],
+ "1596": [
+  "Çep ala barmak",
+  "Çap atsız barmaq"
+ ],
+ "1597": [
+  "Çep külem barmak",
+  "Çap çinçä barmaq"
+ ],
+ "1598": [
+  "Sag başam barmak",
+  "Ong baş barmaq"
+ ],
+ "1599": [
+  "Sag orta barmak",
+  "Ong orta barmaq"
+ ],
+ "1600": [
+  "_Sag süýem barmak",
+  "_Ong körsätkiç barmaq"
+ ],
+ "1601": [
+  "Sag ala barmak",
+  "Ong atsız barmaq"
+ ],
+ "1602": [
+  "Sag külem barmak",
+  "Ong çinçä barmaq"
+ ],
+ "1603": [
+  "Näbelli barmak",
+  "Nomaʼlum barmaq"
+ ],
+ "1604": [
+  "Tamamlandy",
+  "Tugadı"
+ ],
+ "1605": [
+  "Barmak yzy enjamy aýryldy",
+  "Barmaq izi qurılması uzıldı"
+ ],
+ "1606": [
+  "Barmak yzy enjamynyň ýady doly",
+  "Barmaq izi qurılması xotirası dolu"
+ ],
+ "1607": [
+  "Barmak yzy gaýtalanýar",
+  "Barmaq izi täkrarlanadır"
+ ],
+ "1608": [
+  "Täze barmak yzyny hasaba alyp bolmady",
+  "Yangı barmaq izini qayd qılıp bolmadı"
+ ],
+ "1609": [
+  "Hasaba alşy başlap bolmady: %s",
+  "Qayd qılışnı başlap bolmadı: %s"
+ ],
+ "1610": [
+  "Täze barmak yzyny hasaba alyp bolmady",
+  "Yangı barmaq izini qayd qılıp bolmadı"
+ ],
+ "1611": [
+  "Hasaba alşy togtadyp bolmady: %s",
+  "Qayd qılışnı toxtatıp bolmadı: %s"
+ ],
+ "1612": [
+  "Barmak yzyňyzy hasaba almak üçin barmagyňyzy okaýja birnäçe gezek galdyryp goýuň",
+  "Barmaq izingıznı qayd qılış üçün barmağıngıznı oquvçığa bir neçä marta kötärip qoyıng"
+ ],
+ "1613": [
+  "Bu barmagy _täzeden hasaba al…",
+  "Bu barmaqnı _qayta qayd qılış…"
+ ],
+ "1614": [
+  "Täze barmak yzyny skanirle",
+  "Yangı barmaq izini skanerläş"
+ ],
+ "1615": [
+  "%s barmak yzy enjamyny boşadyp bolmady: %s",
+  "%s barmaq izi qurılmasını boşatıp bolmadı: %s"
+ ],
+ "1616": [
+  "Enjamy okamakda mesele",
+  "Qurılmanı oqışda muammo"
+ ],
+ "1617": [
+  "%s barmak yzy enjamyny eýeläp bolmady: %s",
+  "%s barmaq izi qurılmasını band qılıp bolmadı: %s"
+ ],
+ "1618": [
+  "Barmak yzy enjamlaryny alyp bolmady: %s",
+  "Barmaq izi qurılmalarını alıp bolmadı: %s"
+ ],
+ "1619": [
+  "Ähli barmak yzlary pozulsynmy?",
+  "Bütün barmaq izläri öçirilsinmi?"
+ ],
+ "1620": [
+  "Hasaba alnan ähli barmak yzlaryny pozmak barmak yzy bilen girişi öçürer. Barmak yzy bilen girişi täzeden işletmek üçin azyndan bir barmak yzyny hasaba almaly bolar.",
+  "Qayd qılınğan bütün barmaq izlärini öçüriş barmaq izi bilän girişni öçürädir. Barmaq izi bilän girişni qayta yaqış üçün kamida bitta barmaq izini qayd qılış gäräk boladır."
+ ],
+ "1621": [
+  "_Hemmesini poz",
+  "_Hämmäsini öçüriş"
+ ],
+ "1622": [
+  "Barmak yzy enjamy ýok",
+  "Barmaq izi qurılması yoq"
+ ],
+ "1623": [
+  "Barmak yzy enjamy ýok",
+  "Barmaq izi qurılması yoq"
+ ],
+ "1624": [
+  "Enjamyň dogry birikdirilendigine göz ýetiriň",
+  "Qurılma toğrı ulanğanını tekşiring"
+ ],
+ "1625": [
+  "Barmak yzy enjamy",
+  "Barmaq izi qurılması"
+ ],
+ "1626": [
+  "Sazlamak isleýän barmak yzy enjamyňyzy saýlaň",
+  "Sazlamaqçı bolğan barmaq izi qurılmangıznı saylang"
+ ],
+ "1627": [
+  "Barmak yzy bilen giriş",
+  "Barmaq izi bilän giriş"
+ ],
+ "1628": [
+  "Barmak yzy bilen giriş enjamyňyzy barmagyňyz bilen açmaga we girmäge mümkinçilik berýär",
+  "Barmaq izi bilän giriş qurılmangıznı barmağıngız bilän açış va kirişgä imkan beredir"
+ ],
+ "1629": [
+  "Barmak yzlaryny _poz",
+  "Barmaq izlärini _öçüriş"
+ ],
+ "1630": [
+  "Barmak yzyny hasaba almak",
+  "Barmaq izini qayd qılış"
+ ],
+ "1631": [
+  "Başga açar söz saýlaň.",
+  "Başqa parol saylang."
+ ],
+ "1632": [
+  "Häzirki açar sözüňizi täzeden ýazyň.",
+  "Joriy parolıngıznı qayta yazıng."
+ ],
+ "1633": [
+  "Açar sözi üýtgedip bolmady",
+  "Parolnı özgärtip bolmadı"
+ ],
+ "1634": [
+  "Açar sözi üýtget",
+  "Parolnı özgärtiş"
+ ],
+ "1635": [
+  "_Üýtget",
+  "_Özgärtiş"
+ ],
+ "1636": [
+  "Häzirki açar söz",
+  "Joriy parol"
+ ],
+ "1637": [
+  "Täze açar söz",
+  "Yangı parol"
+ ],
+ "1638": [
+  "Açar sözi tassykla",
+  "Parolnı tasdiqlaş"
+ ],
+ "1639": [
+  "Açar sözler gabat gelmeýär",
+  "Parolla mos kelmäydir"
+ ],
+ "1640": [
+  "Ulanyja indiki girişde açar sözüni üýtgetmäge rugsat ber",
+  "Faydalanuvçığa keyingi kirişdä parolını özgärtişgä ruxsat beriş"
+ ],
+ "1641": [
+  "Açar sözi häzir belle",
+  "Parolnı hozır belgiläş"
+ ],
+ "1642": [
+  "Bu görnüşli domene awtomatik goşulyp bolmaýar",
+  "Bu turdagı domengä avtomatik qoşılıp bolmaydır"
+ ],
+ "1643": [
+  "Beýle domen ýa-da realm tapylmady",
+  "Bundaq domen yaki realm tapılmadı"
+ ],
+ "1644": [
+  "%2$s domeninde %1$s hökmünde girip bolmaýar",
+  "%2$s domenidä %1$s sifatıda kirip bolmaydır"
+ ],
+ "1645": [
+  "Nädogry açar söz, gaýtadan synanyşyň",
+  "Notoğrı parol, qayta urınıp göring"
+ ],
+ "1646": [
+  "%s domenine birigip bolmady: %s",
+  "%s domenigä ulap bolmadı: %s"
+ ],
+ "1647": [
+  "Hasap öçürilen",
+  "Hisab öçirilgän"
+ ],
+ "1648": [
+  "Indiki girişde bellener",
+  "Keyingi kirişdä belgiländir"
+ ],
+ "1649": [
+  "Ýok",
+  "Yoq"
+ ],
+ "1650": [
+  "%s aýrylsynmy?",
+  "%s öçirilsinmi?"
+ ],
+ "1651": [
+  "Bu sazlamany üýtgetmek üçin gulpy açyň",
+  "Bu sazlamanı özgärtiş üçün qulfnı açıng"
+ ],
+ "1652": [
+  "Awatary üýtget",
+  "Avatarnı özgärtiş"
+ ],
+ "1653": [
+  "Awatary aýyr",
+  "Avatarnı alış"
+ ],
+ "1654": [
+  "_Açar söz",
+  "_Parol"
+ ],
+ "1655": [
+  "_Barmak yzy bilen giriş",
+  "_Barmaq izi bilän giriş"
+ ],
+ "1656": [
+  "_Awtomatik giriş",
+  "_Avtomatik giriş"
+ ],
+ "1657": [
+  "Awtomatik giriş enjam başlanda ulanyjy hasabyny tassyklamasyz açýar. Ekrany açmak ýaly beýleki wagtlarda tassyklama henizem gerek.",
+  "Avtomatik giriş qurılma başlanğanda faydalanuvçı hisabını tasdiqlaşsız açadır. Ekran qulfını açış kibi başqa vaqtlarda tasdiqlaş hali häm gäräk."
+ ],
+ "1658": [
+  "_Administrator",
+  "_Administrator"
+ ],
+ "1659": [
+  "_Ene-ata gözegçiligi",
+  "_Ata-ana nazoratı"
+ ],
+ "1660": [
+  "Ene-ata gözegçiligi programmasyny aç",
+  "Ata-ana nazoratı ilavasını açış"
+ ],
+ "1661": [
+  "Ulanyjyny _aýyr…",
+  "Faydalanuvçını _öçüriş…"
+ ],
+ "1662": [
+  "Hasaby aýrylandan soň ulanyjy bu enjamy ulanyp bilmez",
+  "Hisabı öçirilgändän song faydalanuvçı bu qurılmanı işlätä almaydır"
+ ],
+ "1663": [
+  "Faýllary we sazlamalary _poz",
+  "Fayl va sazlamalanı _öçüriş"
+ ],
+ "1664": [
+  "Ulanyjylar",
+  "Faydalanuvçıla"
+ ],
+ "1665": [
+  "Beýleki ulanyjylar",
+  "Başqa faydalanuvçıla"
+ ],
+ "1666": [
+  "Ulanyjy _goş",
+  "Faydalanuvçı _qoşış"
+ ],
+ "1667": [
+  "_Kärhana girişini goş",
+  "_Korxona girişini qoşış"
+ ],
+ "1668": [
+  "Domen administratorynyň girişi",
+  "Domen administratorı girişi"
+ ],
+ "1669": [
+  "Kärhana girişlerini ulanmak üçin bu kompýuter domende\nhasaba alynmaly. Tor administratoryňyz domen açar sözüni\nşu ýere ýazsyn.",
+  "Korxona girişlärini işlätiş üçün bu kompyuter domendä\nroyxatdan ötişi gäräk. Tarmaq administratorıngız domen parolını\nbu jaygä yazsın."
+ ],
+ "1670": [
+  "Administratoryň açar sözi",
+  "Administrator parolı"
+ ],
+ "1671": [
+  "Ulanyjylary goşuň ýa-da aýyryň we açar sözüňizi üýtgediň",
+  "Faydalanuvçı qoşıng yaki öçüring va parolıngıznı özgärting"
+ ],
+ "1672": [
+  "Giriş;At;Barmak yzy;Awatar;Nyşan;Ýüz;Açar söz;Ene-ata;Çäklendirmeler;Ulanyş;Çaga;Çaga;",
+  "Giriş;At;Barmaq izi;Avatar;Logotip;Yüz;Parol;Ata-ana;Çäklävlä;Işlätiliş;Bala;Çağa;"
+ ],
+ "1673": [
+  "Ulanyjy hasaplaryny dolandyr",
+  "Faydalanuvçı hisablarını başqarış"
+ ],
+ "1674": [
+  "Ulanyjy maglumatlaryny üýtgetmek üçin tassyklama gerek",
+  "Faydalanuvçı maʼlumatını özgärtiş üçün tasdiqlaş gäräk"
+ ],
+ "1675": [
+  "Täze açar söz köne açar sözden tapawutly bolmaly",
+  "Yangı parol äski paroldan farqlı bolışı gäräk"
+ ],
+ "1676": [
+  "Käbir harplary we sanlary üýtgedip görüň",
+  "Baʼzi harf va raqamlanı özgärtip köring"
+ ],
+ "1677": [
+  "Açar sözi biraz köpräk üýtgedip görüň",
+  "Parolnı bir az köpräk özgärtip köring"
+ ],
+ "1678": [
+  "Ulanyjy adyňyz bolmadyk açar söz has berk bolar",
+  "Faydalanuvçı atıngız bolmağan parol kuçliräk boladır"
+ ],
+ "1679": [
+  "Açar sözde adyňyzy ulanmazlyga çalşyň",
+  "Paroldä atıngıznı işlätmäslikgä harakat qılıng"
+ ],
+ "1680": [
+  "Açar sözdäki käbir sözleri ulanmazlyga çalşyň",
+  "Paroldägi baʼzi sözlänı işlätmäslikgä harakat qılıng"
+ ],
+ "1681": [
+  "Umumy sözlerden gaça duruň",
+  "Keng tarqalğan sözlädän saqlanıng"
+ ],
+ "1682": [
+  "Bar bolan sözleriň tertibini üýtgetmekden gaça duruň",
+  "Bar sözlä tartibini almaştırışdan saqlanıng"
+ ],
+ "1683": [
+  "Has köp san ulanyp görüň",
+  "Köpräk raqam işlätip köring"
+ ],
+ "1684": [
+  "Has köp baş harp ulanyp görüň",
+  "Köpräk baş harf işlätip köring"
+ ],
+ "1685": [
+  "Has köp kiçi harp ulanyp görüň",
+  "Köpräk kiçik harf işlätip köring"
+ ],
+ "1686": [
+  "Dyngy belgileri ýaly has köp aýratyn nyşan ulanyp görüň",
+  "Tinış belgiläri kibi köpräk maxsus belgi işlätip köring"
+ ],
+ "1687": [
+  "Harplaryň, sanlaryň we dyngy belgileriniň garyndysyny ulanyp görüň",
+  "Harf, raqam va tinış belgilärini aralaş işlätip köring"
+ ],
+ "1688": [
+  "Şol bir nyşany gaýtalamakdan gaça duruň",
+  "Bir xil belgini täkrarlaşdan saqlanıng"
+ ],
+ "1689": [
+  "Şol bir görnüşli nyşany gaýtalamakdan gaça duruň: harplary, sanlary we dyngy belgilerini garyşdyrmaly",
+  "Bir xil turdagı belgini täkrarlaşdan saqlanıng: harf, raqam va tinış belgilärini aralaştırış gäräk"
+ ],
+ "1690": [
+  "1234 ýa-da abcd ýaly yzygiderliklerden gaça duruň",
+  "1234 yaki abcd kibi ketma-ketliklädän saqlanıng"
+ ],
+ "1691": [
+  "Açar söz has uzyn bolmaly",
+  "Parol uzunraq bolışı gäräk"
+ ],
+ "1692": [
+  "Baş we kiçi harplary garyşdyryň we bir-iki san ulanyp görüň",
+  "Baş va kiçik harflanı aralaştırıng va bir-ikki raqam işlätip köring"
+ ],
+ "1693": [
+  "Dogry açar söz. Has köp harp, san we dyngy belgisini goşup görüň",
+  "Toğrı parol. Köpräk harf, raqam va tinış belgisi qoşıp köring"
+ ],
+ "1694": [
+  "Ajaýyp açar söz!",
+  "Aʼlo parol!"
+ ],
+ "1695": [
+  "Tassyklama şowsuz",
+  "Tasdiqlaş muvaffaqiyatsız"
+ ],
+ "1696": [
+  "Täze açar söz gaty gysga",
+  "Yangı parol juda qısqa"
+ ],
+ "1697": [
+  "Täze açar söz gaty ýönekeý",
+  "Yangı parol juda oddiy"
+ ],
+ "1698": [
+  "Köne we täze açar sözler gaty meňzeş",
+  "Äski va yangı parolla juda oxşaş"
+ ],
+ "1699": [
+  "Täze açar söz ýakynda eýýäm ulanyldy.",
+  "Yangı parol yaqında allaqaçan işlätilgän."
+ ],
+ "1700": [
+  "Täze açar sözde san ýa-da aýratyn nyşanlar bolmaly",
+  "Yangı paroldä raqam yaki maxsus belgilä bolışı gäräk"
+ ],
+ "1701": [
+  "Köne we täze açar sözler birmeňzeş",
+  "Äski va yangı parolla bir xil"
+ ],
+ "1702": [
+  "Ilkinji tassyklanyňyzdan bäri açar sözüňiz üýtgedildi!",
+  "Birinçi tasdiqlaşıngızdan beri parolıngız özgärtilgän!"
+ ],
+ "1703": [
+  "Täze açar sözde ýeterlik dürli nyşan ýok",
+  "Yangı paroldä yetärli har xil belgi yoq"
+ ],
+ "1704": [
+  "Näbelli ýalňyşlyk",
+  "Nomaʼlum xata"
+ ],
+ "1705": [
+  "Ulanyjy atlarynda “%c” bolup bilmez",
+  "Faydalanuvçı atlarıda “%c” bolışı mumkin emas"
+ ],
+ "1706": [
+  "Ulanyjy ady eýýäm ulanylýar — başga birini saýlaň",
+  "Faydalanuvçı atı allaqaçan işlätilädir — başqasını saylang"
+ ],
+ "1707": [
+  "Ulanyjy atlary %ld nyşandan az bolmaly",
+  "Faydalanuvçı atları %ld belgidän az bolışı gäräk"
+ ],
+ "1708": [
+  "Kursoryň ölçegi",
+  "Kursor ölçämi"
+ ],
+ "1709": [
+  "Kursory görmegi aňsatlaşdyrmak üçin kursoryň ölçegini ulaltma bilen birleşdirip bolýar",
+  "Kursornı körişni osonlaştırış üçün kursor ölçämini kattalaştırış bilän birläştırıp bolädir"
+ ],
+ "1710": [
+  "Ses",
+  "Avaz"
+ ],
+ "1711": [
+  "Ulgamyň ses güýjüni %s sazlamalarynda sazlap bolýar",
+  "Dizim avaz balandlığını %s sazlamalarıda sazlap bolädir"
+ ],
+ "1712": [
+  "Eşitmek",
+  "Eşitiş"
+ ],
+ "1713": [
+  "_Artykmaç güýçlendirme",
+  "_Ortıqça kuçäytiriş"
+ ],
+ "1714": [
+  "Ses güýjüniň 100 göterimden geçmegine rugsat ber, ses hili peseler",
+  "Avaz balandlığı 100 foizdan oşışıgä ruxsat beriş, avaz sifatı pasayadır"
+ ],
+ "1715": [
+  "Görüş duýduryşlary",
+  "Körüv ogohlantırışları"
+ ],
+ "1716": [
+  "Duýduryş sesi ýaňlananda görüş alamatyny ulan",
+  "Ogohlantırış avazı çıqqanda körüv belgisini işlätiş"
+ ],
+ "1717": [
+  "_Görüş duýduryşlary",
+  "_Körüv ogohlantırışları"
+ ],
+ "1718": [
+  "_Ýalpyldaýan meýdan",
+  "_Yaltıraydığan maydan"
+ ],
+ "1719": [
+  "Tutuş ekran",
+  "Butun ekran"
+ ],
+ "1720": [
+  "Tutuş penjire",
+  "Butun ayna"
+ ],
+ "1721": [
+  "Ýalpyldyny _synap gör",
+  "Yaltıraşnı _sınap köriş"
+ ],
+ "1722": [
+  "Görkezmek we basmak",
+  "Körsätiş va basış"
+ ],
+ "1723": [
+  "_Syçan düwmeleri",
+  "_Sıçqança tugmaları"
+ ],
+ "1724": [
+  "Syçan görkezijisini hereketlendirmek üçin san klawiaturasyny ulanyň",
+  "Sıçqança körsätkiçini yürgiziş üçün raqam klaviaturasını işläting"
+ ],
+ "1725": [
+  "Görkezijini _tap",
+  "Körsätkiçni _tapış"
+ ],
+ "1726": [
+  "Çep Ctrl basyp görkezijiniň ýerini görkez",
+  "Çap Ctrl basıp körsätkiç jayını görsätiş"
+ ],
+ "1727": [
+  "Penjireleri üstünden geçende _işjeňleşdir",
+  "Aynalanı üstidän ötgändä _faollaştırış"
+ ],
+ "1728": [
+  "Penjiräni işjeňleşdirmek üçin görkezijini onuň üstünde goýuň",
+  "Aynanı faollaştırış üçün körsätkiçni uning üstigä qoyıng"
+ ],
+ "1729": [
+  "_Goşa basyşyň gijikmesi",
+  "_Ikki marta basış keçikişi"
+ ],
+ "1730": [
+  "Gysga",
+  "Qısqa"
+ ],
+ "1731": [
+  "Uzyn",
+  "Uzun"
+ ],
+ "1732": [
+  "Basyş kömekçisi",
+  "Basış yardamçısı"
+ ],
+ "1733": [
+  "_Ikinji basyşyň öýkünmesi",
+  "_Ikkinçi basış imitatsiyası"
+ ],
+ "1734": [
+  "Syçanyň esasy düwmesini basyp saklap ikinji basyş",
+  "Sıçqançanıng asosiy tugmasını basıp turıp ikkinçi basış"
+ ],
+ "1735": [
+  "Kabul ediş gijikmesi",
+  "Qabul qılış keçikişi"
+ ],
+ "1736": [
+  "_Üstünde durup basmak",
+  "_Üstidä turıp basış"
+ ],
+ "1737": [
+  "Görkeziji üstünde duranda basyşy döret",
+  "Körsätkiç üstidä turğanda basış yaratış"
+ ],
+ "1738": [
+  "Gijikme",
+  "Keçikiş"
+ ],
+ "1739": [
+  "Hereket çägi",
+  "Harakat çägi"
+ ],
+ "1740": [
+  "Kiçi",
+  "Kiçik"
+ ],
+ "1741": [
+  "Uly",
+  "Katta"
+ ],
+ "1742": [
+  "Elýeterlilik menýusyny _hemişe görkez",
+  "Maxsus imkaniyatla menyusını _har dayım görsätiş"
+ ],
+ "1743": [
+  "Elýeterlilik menýusyny ýokarky zolakda görkez",
+  "Maxsus imkaniyatla menyusını yuqarı paneldä görsätiş"
+ ],
+ "1744": [
+  "_Görmek",
+  "_Köriş"
+ ],
+ "1745": [
+  "_Eşitmek",
+  "_Eşitiş"
+ ],
+ "1746": [
+  "_Ýazmak",
+  "_Yazış"
+ ],
+ "1747": [
+  "_Görkezmek we basmak",
+  "_Körsätiş va basış"
+ ],
+ "1748": [
+  "_Ulaltma",
+  "_Kattalaştırış"
+ ],
+ "1749": [
+  "Deslapky",
+  "Dastlabki"
+ ],
+ "1750": [
+  "Orta",
+  "Orta"
+ ],
+ "1751": [
+  "Uly",
+  "Katta"
+ ],
+ "1752": [
+  "Has uly",
+  "Kattaraq"
+ ],
+ "1753": [
+  "Iň uly",
+  "Ing katta"
+ ],
+ "1754": [
+  "%d piksel",
+  "%d piksel"
+ ],
+ "1755": [
+  "Görmek",
+  "Köriş"
+ ],
+ "1756": [
+  "Ekran _okaýjy",
+  "Ekran _oquvçısı"
+ ],
+ "1757": [
+  "Ekran okaýjy fokusy süýşürenden görkezilýän teksti okaýar",
+  "Ekran oquvçısı fokusnı sürgändä görsätilgän matnnı oqıydır"
+ ],
+ "1758": [
+  "_Ýokary kontrast",
+  "_Yuqarı kontrast"
+ ],
+ "1759": [
+  "Interfeýsiň öň we arka elementleriniň reňk kontrastyny artdyr",
+  "Interfeysning aldı va arqa elementläri rang kontrastını arttırış"
+ ],
+ "1760": [
+  "_Açyk/Ýapyk şekilleri",
+  "_Yaqıq/Öçiq şakilläri"
+ ],
+ "1761": [
+  "Ýagdaýy görkezmek üçin reňk bilen bilelikde ýa-da onuň deregine şekilleri ulan",
+  "Holatnı körsätiş üçün rang bilän birgä yaki uning ornıgä şakillänı işlätiş"
+ ],
+ "1762": [
+  "_Animasiýa effektleri",
+  "_Animatsiya effektläri"
+ ],
+ "1763": [
+  "Ulanyjy interfeýsinde animasiýa effektlerini aç ýa-da ýap",
+  "Faydalanuvçı interfeysidä animatsiya effektlärini yaqış yaki öçüriş"
+ ],
+ "1764": [
+  "Animasiýa effektlerini öçürmek ulanyjy interfeýsinde has duýdansyz geçişlere we hiç hili hereketiň bolmazlygyna getirer. Bu käbir görüş duýgurlyklaryna ýaramaz täsir edýän islenmedik netijelere getirip biler.",
+  "Animatsiya effektlärini öçüriş faydalanuvçı interfeysidä keskinräk ötişlärgä va heç qanday harakat bolmasligigä olıp kelädir. Bu baʼzi körüv sezgirliklärigä yamon taʼsir qıladığan istälmägän natijalarğa olıp kelişi mumkin."
+ ],
+ "1765": [
+  "_Uly tekst",
+  "_Katta matn"
+ ],
+ "1766": [
+  "Ulanyjy interfeýsindäki ähli tekstiň ölçegini ulalt",
+  "Faydalanuvçı interfeysidägi bütün matn ölçämini kattalaştırış"
+ ],
+ "1767": [
+  "_Kursoryň ölçegi",
+  "_Kursor ölçämi"
+ ],
+ "1768": [
+  "Kursoryň ölçegini ulalt",
+  "Kursor ölçämini kattalaştırış"
+ ],
+ "1769": [
+  "_Ses düwmeleri",
+  "_Avazlı tugmala"
+ ],
+ "1770": [
+  "Num Lock ýa-da Caps Lock açylanda ýa-da ýapylanda ses çykar",
+  "Num Lock yaki Caps Lock yaqılğanda yaki öçgändä avaz çıqarış"
+ ],
+ "1771": [
+  "Aýlaw _zolaklaryny hemişe görkez",
+  "Aylantırış _polosalarını har dayım görsätiş"
+ ],
+ "1772": [
+  "Aýlaw zolaklaryny hemişe görünýän et",
+  "Aylantırış polosalarını har dayım körinädigän qılış"
+ ],
+ "1773": [
+  "Ekran _klawiaturasy",
+  "Ekran _klaviaturası"
+ ],
+ "1774": [
+  "Giriş meýdanlarynda ýazmak üçin ekran klawiaturasyny ulan",
+  "Kiriş maydanlarıda yazış üçün ekran klaviaturasını işlätiş"
+ ],
+ "1775": [
+  "Klawiatura bilen _işlet",
+  "Klaviatura bilän _yaqış"
+ ],
+ "1776": [
+  "Elýeterlilik aýratynlyklaryny klawiatura bilen aç ýa-da ýap",
+  "Maxsus imkaniyatlanı klaviatura bilän yaqış yaki öçüriş"
+ ],
+ "1777": [
+  "Tekst kursory",
+  "Matn kursorı"
+ ],
+ "1778": [
+  "_Kursoryň ýalpyldamagy",
+  "_Kursor yaltıraşı"
+ ],
+ "1779": [
+  "Tekst meýdanlarynda kursoryň ýalpyldamagyny üýtget",
+  "Matn maydanlarıda kursor yaltıraşını özgärtiş"
+ ],
+ "1780": [
+  "_Ýalpyldamak tizligi",
+  "_Yaltıraş tezligi"
+ ],
+ "1781": [
+  "Ýalpyldamak tizligi",
+  "Yaltıraş tezligi"
+ ],
+ "1782": [
+  "_Synag girizmesi",
+  "_Sınav kiritiş"
+ ],
+ "1783": [
+  "Ýazuw kömekçisi",
+  "Yazuv yardamçısı"
+ ],
+ "1784": [
+  "Düwmeleri _gaýtala",
+  "Tugmalanı _täkrarlaş"
+ ],
+ "1785": [
+  "Düwme basylyp saklananda basyşlar gaýtalanýar",
+  "Tugma basıp turılğanda basışla täkrarlanadır"
+ ],
+ "1786": [
+  "Tizlik",
+  "Tezlik"
+ ],
+ "1787": [
+  "_Ýapyşýan düwmeler",
+  "_Yapışqaq tugmala"
+ ],
+ "1788": [
+  "Modifikator düwmeleriniň yzygiderliligi düwme utgaşmasy hökmünde işleýär",
+  "Modifikator tugmaları ketma-ketligi tugma birikmäsi sifatıda işläydir"
+ ],
+ "1789": [
+  "Iki düwme bilelikde basylsa öçür",
+  "Ikki tugma birgä basılsa öçüriş"
+ ],
+ "1790": [
+  "Modifikator düwmesi basylanda ses çykar",
+  "Modifikator tugması basılğanda avaz çıqarış"
+ ],
+ "1791": [
+  "_Haýal düwmeler",
+  "_Sekin tugmala"
+ ],
+ "1792": [
+  "Düwme basylan we kabul edilen pursatynyň arasyndaky gijikme",
+  "Tugma basılğan va qabul qılınğan payt arasıdagı keçikiş"
+ ],
+ "1793": [
+  "Düwme basylanda ses çykar",
+  "Tugma basılğanda avaz çıqarış"
+ ],
+ "1794": [
+  "Düwme kabul edilende ses çykar",
+  "Tugma qabul qılınğanda avaz çıqarış"
+ ],
+ "1795": [
+  "Düwme ret edilende ses çykar",
+  "Tugma rad etilgändä avaz çıqarış"
+ ],
+ "1796": [
+  "_Sekreýän düwmeler",
+  "_Sakraydığan tugmala"
+ ],
+ "1797": [
+  "Çalt gaýtalanýan basyşlary hasaba alma",
+  "Tez täkrarlanğan basışlanı hisabgä almaş"
+ ],
+ "1798": [
+  "Ulaltma",
+  "Kattalaştırış"
+ ],
+ "1799": [
+  "_Iş stolunyň ulaltmasy",
+  "_Iş stoli kattalaştırışı"
+ ],
+ "1800": [
+  "Tutuş ekrany ulalt",
+  "Butun ekrannı kattalaştırış"
+ ],
+ "1801": [
+  "Ulaldyjy",
+  "Lupa"
+ ],
+ "1802": [
+  "_Ulaltma koeffisiýenti",
+  "_Kattalaştırış koeffitsiyenti"
+ ],
+ "1803": [
+  "_Ulaldyjy görnüşi",
+  "_Lupa körinişi"
+ ],
+ "1804": [
+  "Syçan kursoryna eýer",
+  "Sıçqança kursorıgä ergäşiş"
+ ],
+ "1805": [
+  "Ekran meýdany",
+  "Ekran maydanı"
+ ],
+ "1806": [
+  "Ekran gyralaryndan _daşaryk uzalt",
+  "Ekran çetläridän _taşqarıgä uzaytış"
+ ],
+ "1807": [
+  "_Ekran meýdany",
+  "_Ekran maydanı"
+ ],
+ "1808": [
+  "Doly ekran",
+  "Toliq ekran"
+ ],
+ "1809": [
+  "Ýokarky ýarym",
+  "Yuqarı yarım"
+ ],
+ "1810": [
+  "Aşaky ýarym",
+  "Pastki yarım"
+ ],
+ "1811": [
+  "Çep ýarym",
+  "Çap yarım"
+ ],
+ "1812": [
+  "Sag ýarym",
+  "Ong yarım"
+ ],
+ "1813": [
+  "_Eýeriş tertibi",
+  "_Ergäşiş usulı"
+ ],
+ "1814": [
+  "Mazmun bilen hereket edýär",
+  "Mazmun bilän harakatlanadır"
+ ],
+ "1815": [
+  "Mazmuny itýär",
+  "Mazmunnı itärädir"
+ ],
+ "1816": [
+  "Merkezde galýar",
+  "Markazda qaladır"
+ ],
+ "1817": [
+  "Nyşana çyzyklary",
+  "Nişan çiziqları"
+ ],
+ "1818": [
+  "_Nyşana çyzyklary",
+  "_Nişan çiziqları"
+ ],
+ "1819": [
+  "Ulaldyjy meýdanynda kursoryň ýerini çyzyklar bilen belle",
+  "Lupa maydanıda kursor jayını çiziqla bilän belgiläş"
+ ],
+ "1820": [
+  "Syçan kursorynyň _üstüni ört",
+  "Sıçqança kursorı _üstini yapış"
+ ],
+ "1821": [
+  "_Galyňlygy",
+  "_Qalınlığı"
+ ],
+ "1822": [
+  "Inçe",
+  "Inçä"
+ ],
+ "1823": [
+  "Galyň",
+  "Qalın"
+ ],
+ "1824": [
+  "_Uzynlygy",
+  "_Uzunlığı"
+ ],
+ "1825": [
+  "_Reňk",
+  "_Rang"
+ ],
+ "1826": [
+  "Reňk süzgüçleri",
+  "Rang süzgiçläri"
+ ],
+ "1827": [
+  "_Tersine öwrülen",
+  "_Tärsigä aylantırılğan"
+ ],
+ "1828": [
+  "Ulaldyjy meýdanynda reňkleri tersine öwür",
+  "Lupa maydanıda ranglanı tärsigä aylantırış"
+ ],
+ "1829": [
+  "_Ýagtylyk",
+  "_Yarıqlıq"
+ ],
+ "1830": [
+  "Pes",
+  "Past"
+ ],
+ "1831": [
+  "Ýokary",
+  "Yuqarı"
+ ],
+ "1832": [
+  "_Kontrast",
+  "_Kontrast"
+ ],
+ "1833": [
+  "_Reňk",
+  "_Rang"
+ ],
+ "1834": [
+  "Doly",
+  "Toliq"
+ ],
+ "1835": [
+  "Görmegi, eşitmegi, ýazmagy, görkezmegi we basmagy aňsatlaşdyryň",
+  "Köriş, eşitiş, yazış, körsätiş va basışnı osonlaştırıng"
+ ],
+ "1836": [
+  "Klawiatura;Syçan;a11y;Elýeterlilik;Uniwersal;Giriş;Kontrast;Kursor;Ses;Ulaltma;Ekran;Okaýjy;uly;ýokary;iri;tekst;şrift;ölçeg;AccessX;Ýapyşýan;Düwmeler;Haýal;Sekreýän;Syçan;Goşa;basyş;Gijikme;Tizlik;Kömekçi;Gaýtala;Ýalpyldamak;Görkeziji;tap;ýerini tap;görüş;eşitmek;ses;ýazmak;animasiýalar;",
+  "Klaviatura;Sıçqança;a11y;Maxsus imkaniyatla;Universal;Kiriş;Kontrast;Kursor;Avaz;Kattalaştırış;Ekran;Oquvçı;katta;yuqarı;iri;matn;şrift;ölçäm;AccessX;Yapışqaq;Tugmala;Sekin;Sakraydığan;Sıçqança;Ikki marta;basış;Keçikiş;Tezlik;Yardamçı;Täkrarlaş;Yaltıraş;Körsätkiç;tapış;jayını tapış;körüv;eşitiş;audio;yazış;animatsiyala;"
+ ],
+ "1837": [
+  "Düwmeleri bellemek",
+  "Tugmalanı belgiläş"
+ ],
+ "1838": [
+  "Düwmelere funksiýalary belle",
+  "Tugmalarğa funksiyalanı belgiläş"
+ ],
+ "1839": [
+  "Gysga ýoly üýtgetmek üçin “Düwme basyşyny iber” hereketini saýlaň, klawiatura gysga ýoly düwmesine basyň we täze düwmeleri basyp saklaň ýa-da arassalamak üçin Backspace basyň",
+  "Tez tugmanı tahrirläş üçün “Tugma basışını yuboriş” amalını saylang, tez tugma tugmasını basıng va yangı tugmalanı basıp turıng yaki tazalaş üçün Backspace basıng"
+ ],
+ "1840": [
+  "_Ýap",
+  "_Yapış"
+ ],
+ "1841": [
+  "Planşeti kalibrlemek üçin ekranda peýda bolýan nyşana belgilerine degiň",
+  "Planşetni kalibrläş üçün ekranda peyda bolğan nişan belgilärigä tegıng"
+ ],
+ "1842": [
+  "Nädogry basyş tapyldy, täzeden başlanýar…",
+  "Notoğrı basış tapıldı, qayta başlanış…"
+ ],
+ "1843": [
+  "Düwme %d",
+  "Tugma %d"
+ ],
+ "1844": [
+  "Programma tarapyndan kesgitlenen",
+  "Ilava tamonıdan belgilängän"
+ ],
+ "1845": [
+  "Düwme basyşyny iber",
+  "Tugma basışını yuboriş"
+ ],
+ "1846": [
+  "Monitory çalyş",
+  "Monitornı almaştırış"
+ ],
+ "1847": [
+  "Ekranda kömegi görkez",
+  "Ekranda yardamnı görsätiş"
+ ],
+ "1848": [
+  "Bu enjam näbelli we nädogry mümkinçilikleri görkezip biler — %s.",
+  "Bu qurılma nomaʼlum va notoğrı imkaniyatlanı körsätişi mumkin — %s."
+ ],
+ "1849": [
+  "Noutbuk paneline oturdylan planşet",
+  "Noutbuk paneligä ornatılğan planşet"
+ ],
+ "1850": [
+  "Daşky displeýe oturdylan planşet",
+  "Taşqı displeygä ornatılğan planşet"
+ ],
+ "1851": [
+  "Daşky planşet enjamy",
+  "Taşqı planşet qurılması"
+ ],
+ "1852": [
+  "Daşky pad enjamy",
+  "Taşqı pad qurılması"
+ ],
+ "1853": [
+  "Ähli displeýler",
+  "Bütün displeyla"
+ ],
+ "1854": [
+  "_Planşet tertibi",
+  "_Planşet rejimi"
+ ],
+ "1855": [
+  "Ruçka üçin absolýut ýerleşdirmäni ulan",
+  "Qalam üçün absolyut jaylaştırışnı işlätiş"
+ ],
+ "1856": [
+  "Düwmeleriň ýerleşişi",
+  "Tugmala jaylaşuvı"
+ ],
+ "1857": [
+  "Planşetdäki fiziki düwmeleriň ýerleşişi",
+  "Planşetdägi fizik tugmala jaylaşuvı"
+ ],
+ "1858": [
+  "_Düwmeleri belle",
+  "_Tugmalanı belgiläş"
+ ],
+ "1859": [
+  "_Monitora belle",
+  "_Monitorgä belgiläş"
+ ],
+ "1860": [
+  "Taraplaryň gatnaşygyny _sakla",
+  "Tamonla nisbatını _saqlaş"
+ ],
+ "1861": [
+  "Monitoryň taraplarynyň gatnaşygyny saklamak üçin planşet üstüniň diňe bir bölegini ulan",
+  "Monitor tamonla nisbatını saqlaş üçün planşet sirtining tek bir bölägini işlätiş"
+ ],
+ "1862": [
+  "_Kalibrle",
+  "_Kalibrläş"
+ ],
+ "1863": [
+  "Planşet tapylmady",
+  "Planşet tapılmadı"
+ ],
+ "1864": [
+  "Wacom planşetiňizi dakyň ýa-da ýakyň",
+  "Wacom planşetingıznı ulang yaki yaqıng"
+ ],
+ "1865": [
+  "Stilusdaky %d düwmesi basylanda hereket saýlaň",
+  "Stilusdagı %d tugması basılğanda amal saylang"
+ ],
+ "1866": [
+  "%d düwmäniň bellenişi",
+  "%d tugma belgilänişi"
+ ],
+ "1867": [
+  "Düwme basyşyny belle",
+  "Tugma basışını belgiläş"
+ ],
+ "1868": [
+  "Ýatyrmak üçin Esc basyň",
+  "Bekar qılış üçün Esc basıng"
+ ],
+ "1869": [
+  "Syçanyň çep düwmesine basyş",
+  "Sıçqança çap tugması basışı"
+ ],
+ "1870": [
+  "Syçanyň orta düwmesine basyş",
+  "Sıçqança orta tugması basışı"
+ ],
+ "1871": [
+  "Syçanyň sag düwmesine basyş",
+  "Sıçqança ong tugması basışı"
+ ],
+ "1872": [
+  "Öňe",
+  "Algä"
+ ],
+ "1873": [
+  "Monitory çalyş",
+  "Monitornı almaştırış"
+ ],
+ "1874": [
+  "Ujunyň _basyş duýgusy",
+  "Uç _basım sezgisi"
+ ],
+ "1875": [
+  "Ýumşak",
+  "Yumşaq"
+ ],
+ "1876": [
+  "Gaty",
+  "Qattıq"
+ ],
+ "1877": [
+  "Düwme _1",
+  "Tugma _1"
+ ],
+ "1878": [
+  "Düwme _2",
+  "Tugma _2"
+ ],
+ "1879": [
+  "Düwme _3",
+  "Tugma _3"
+ ],
+ "1880": [
+  "Öçürijiniň _basyş duýgusy",
+  "Öçirgiç _basım sezgisi"
+ ],
+ "1881": [
+  "Basyşly, egilýän we içine gurlan typdyrgyçly aerograf stilus",
+  "Basımlı, egiliş va içki sürgiçli aerograf stilus"
+ ],
+ "1882": [
+  "Basyşly, egilýän we aýlanýan çeper ruçka",
+  "Basımlı, egiliş va aylanış qalamı"
+ ],
+ "1883": [
+  "Basyşly we egilýän stilus",
+  "Basımlı va egilädigän stilus"
+ ],
+ "1884": [
+  "Basyşly stilus",
+  "Basımlı stilus"
+ ],
+ "1885": [
+  "Grafiki planşetler",
+  "Grafik planşetla"
+ ],
+ "1886": [
+  "Grafiki planşetler üçin düwme bellemelerini belläň we stilus duýgurlygyny sazlaň",
+  "Grafik planşetla üçün tugma belgiläşlärini belgiläng va stilus sezgirligini sazlang"
+ ],
+ "1887": [
+  "Planşet;Wacom;Stilus;Öçüriji;Syçan;",
+  "Planşet;Wacom;Stilus;Öçirgiç;Sıçqança;"
+ ],
+ "1888": [
+  "Täze gysga ýol…",
+  "Yangı tez tugma…"
+ ],
+ "1889": [
+  " / ",
+  " / "
+ ],
+ "1890": [
+  "Dowamlylygy",
+  "Davomiyligi"
+ ],
+ "1891": [
+  "Aralyk",
+  "Oralıq"
+ ],
+ "1892": [
+  "Ý",
+  "Y"
+ ],
+ "1893": [
+  "D",
+  "D"
+ ],
+ "1894": [
+  "S",
+  "S"
+ ],
+ "1895": [
+  "Ç",
+  "Ç"
+ ],
+ "1896": [
+  "P",
+  "P"
+ ],
+ "1897": [
+  "A",
+  "J"
+ ],
+ "1898": [
+  "Ş",
+  "Ş"
+ ],
+ "1899": [
+  "%u min",
+  "%u min"
+ ],
+ "1900": [
+  "%u sag",
+  "%u saat"
+ ],
+ "1901": [
+  "%u sag %u min",
+  "%u saat %u min"
+ ],
+ "1902": [
+  "‘%s’ sessiýa taryhy faýlyny ýükläp bolmady: %s",
+  "‘%s’ seans tarixı faylını yüklap bolmadı: %s"
+ ],
+ "1903": [
+  "Nädogry faýl gurluşy",
+  "Notoğrı fayl tuzılişi"
+ ],
+ "1904": [
+  "Sessiýa taryhy faýlyny ýükläp bolmady: %s",
+  "Seans tarixı faylını yüklap bolmadı: %s"
+ ],
+ "1905": [
+  "Faýl boş",
+  "Fayl boş"
+ ],
+ "1906": [
+  "Ortaça duşenbe",
+  "Ortaça düşänbä"
+ ],
+ "1907": [
+  "Ortaça sişenbe",
+  "Ortaça seşänbä"
+ ],
+ "1908": [
+  "Ortaça çarşenbe",
+  "Ortaça çärşänbä"
+ ],
+ "1909": [
+  "Ortaça penşenbe",
+  "Ortaça päyşänbä"
+ ],
+ "1910": [
+  "Ortaça anna",
+  "Ortaça juma"
+ ],
+ "1911": [
+  "Ortaça şenbe",
+  "Ortaça şänbä"
+ ],
+ "1912": [
+  "Ortaça ýekşenbe",
+  "Ortaça yäkşänbä"
+ ],
+ "1913": [
+  "%-d %B",
+  "%-d %B"
+ ],
+ "1914": [
+  "Maglumat ýok",
+  "Maʼlumat yoq"
+ ],
+ "1915": [
+  "Şu hepde",
+  "Bu hafta"
+ ],
+ "1916": [
+  "%u–%u %s",
+  "%u–%u %s"
+ ],
+ "1917": [
+  "%u %s–%u %s",
+  "%u %s–%u %s"
+ ],
+ "1918": [
+  "%s-den başlanýan hepde üçin ekran wagtynyň ulanylyşynyň sütünli diagrammasy. Bellenen ekran wagty çägini görkezmek üçin %s belliginde çyzyk çekilýär.",
+  "%s dan başlanğan hafta üçün ekran vaqtı işlätilişining ustunlı diagramması. Belgilängän ekran vaqtı çägini körsätiş üçün %s belgisidä çiziq tortiladir."
+ ],
+ "1919": [
+  "%s-den başlanýan hepde üçin ekran wagtynyň ulanylyşynyň sütünli diagrammasy.",
+  "%s dan başlanğan hafta üçün ekran vaqtı işlätilişining ustunlı diagramması."
+ ],
+ "1920": [
+  "Ekran wagtynyň ulanylyşynyň sütünli diagrammasy üçin ýer. Häzirki wagtda maglumat ýok.",
+  "Ekran vaqtı işlätilişi ustunlı diagramması üçün jay. Hozırda maʼlumat yoq."
+ ],
+ "1921": [
+  "Ekran wagty elýeterli däl",
+  "Ekran vaqtı mavjud emas"
+ ],
+ "1922": [
+  "Ekran wagty maglumaty belli bir ulanyş döwründen soň şu ýerde peýda bolar",
+  "Ekran vaqtı maʼlumatı bir muddat işlätgändän song bu jayda peyda boladır"
+ ],
+ "1923": [
+  "Ortaça hepde",
+  "Ortaça hafta"
+ ],
+ "1924": [
+  "Öňki hepde",
+  "Aldıngı hafta"
+ ],
+ "1925": [
+  "Indiki hepde",
+  "Keyingi hafta"
+ ],
+ "1926": [
+  "Ekran wagty",
+  "Ekran vaqtı"
+ ],
+ "1927": [
+  "Ekran wagtynyň ýazgysyny öçürmek ekran wagty maglumatlarynyň saklanmagyny bes edýär. Bu maglumatlar hiç haçan bu enjamdan daşary paýlaşylmaýar.",
+  "Ekran vaqtı yazuvını öçüriş ekran vaqtı maʼlumatı saqlanışını toxtatadır. Bu maʼlumat heç qaçan bu qurılmadan taşqarı bölüşilmäydir."
+ ],
+ "1928": [
+  "Ekran wagtyny _öçür",
+  "Ekran vaqtını _öçüriş"
+ ],
+ "1929": [
+  "Ekran wagtynyň ýazgysy öçürilen",
+  "Ekran vaqtı yazuvı öçirilgän"
+ ],
+ "1930": [
+  "Ekran ulanyş taryhyny görmek üçin ýazgyny işlediň",
+  "Ekran işlätiliş tarixını köriş üçün yazuvnı yaqıng"
+ ],
+ "1931": [
+  "_Işlet",
+  "_Yaqış"
+ ],
+ "1932": [
+  "Ekran çäkleri",
+  "Ekran çäkläri"
+ ],
+ "1933": [
+  "_Ekran wagtynyň çägi",
+  "_Ekran vaqtı çägi"
+ ],
+ "1934": [
+  "Gündelik _çäk",
+  "Kündälik _çäk"
+ ],
+ "1935": [
+  "_Çal reňkli",
+  "_Kül rangli"
+ ],
+ "1936": [
+  "Ekran çäkleri üçin ak-gara ekran",
+  "Ekran çäkläri üçün aq-qara ekran"
+ ],
+ "1937": [
+  "Arakesme ýatlatmalary",
+  "Tänäffus eslätmäläri"
+ ],
+ "1938": [
+  "_Göz ýatlatmalary",
+  "_Köz eslätmäläri"
+ ],
+ "1939": [
+  "Ekrandan gözüňizi aýyrmak barada ýatlatmalar",
+  "Ekrandan közingıznı alış haqıda eslätmälä"
+ ],
+ "1940": [
+  "_Hereket ýatlatmalary",
+  "_Harakat eslätmäläri"
+ ],
+ "1941": [
+  "Hereket etmek barada ýatlatmalar",
+  "Harakat qılış haqıda eslätmälä"
+ ],
+ "1942": [
+  "Hereket _arakesmesiniň tertibi",
+  "Harakat _tänäffusi jadvali"
+ ],
+ "1943": [
+  "_Sesler",
+  "_Avazla"
+ ],
+ "1944": [
+  "Arakesme gutaranda ses çal",
+  "Tänäffus tugağanda avaz çalış"
+ ],
+ "1945": [
+  "Saglyk",
+  "Sağlıq"
+ ],
+ "1946": [
+  "Kompýuter ekranynyň öňünde geçirýän wagtyňyzy gözden geçiriň we çäklendiriň",
+  "Kompyuter ekranı aldıda ötkäzädigän vaqtıngıznı körip çıqıng va çäkläng"
+ ],
+ "1947": [
+  "Saglyk;Ekran wagty;Arakesmeler;Arakesme ýatlatmalary;Saglyk arakesmeleri;Gündelik ulanyş;Ekran çäkleri;Ulanyş çägi;",
+  "Sağlıq;Ekran vaqtı;Tänäffusla;Tänäffus eslätmäläri;Sağlıq tänäffusläri;Kündälik işlätiliş;Ekran çäkläri;Işlätiliş çägi;"
+ ],
+ "1948": [
+  "Üýtget",
+  "Tahrirläş"
+ ],
+ "1949": [
+  "Giriş nokatlary",
+  "Kiriş nuqtaları"
+ ],
+ "1950": [
+  "Goş",
+  "Qoşış"
+ ],
+ "1951": [
+  "APN",
+  "APN"
+ ],
+ "1952": [
+  "Amal ýatyryldy",
+  "Amal bekar qılındı"
+ ],
+ "1953": [
+  "<b>Ýalňyşlyk:</b> Sazlamalary üýtgetmäge rugsat berilmedi",
+  "<b>Xata:</b> Sazlamalanı özgärtişgä ruxsat berilmädi"
+ ],
+ "1954": [
+  "<b>Ýalňyşlyk:</b> Mobil enjam ýalňyşlygy",
+  "<b>Xata:</b> Mobil qurılma xatası"
+ ],
+ "1955": [
+  "Hasaba alynmadyk",
+  "Royxatdan ötmägän"
+ ],
+ "1956": [
+  "Hasaba alnan",
+  "Royxatdan ötgän"
+ ],
+ "1957": [
+  "Rouming",
+  "Rouming"
+ ],
+ "1958": [
+  "Gözlenýär",
+  "Qıdırılış"
+ ],
+ "1959": [
+  "Ret edildi",
+  "Rad etildi"
+ ],
+ "1960": [
+  "Modemiň jikme-jiklikleri",
+  "Modem tafsilatları"
+ ],
+ "1961": [
+  "Modemiň ýagdaýy",
+  "Modem holatı"
+ ],
+ "1962": [
+  "Operator",
+  "Operator"
+ ],
+ "1963": [
+  "Toruň görnüşi",
+  "Tarmaq turi"
+ ],
+ "1964": [
+  "Toruň ýagdaýy",
+  "Tarmaq holatı"
+ ],
+ "1965": [
+  "Öz belgiňiz",
+  "Öz raqamıngız"
+ ],
+ "1966": [
+  "Enjamyň jikme-jiklikleri",
+  "Qurılma tafsilatları"
+ ],
+ "1967": [
+  "Diňe 2G",
+  "Tek 2G"
+ ],
+ "1968": [
+  "Diňe 3G",
+  "Tek 3G"
+ ],
+ "1969": [
+  "Diňe 4G",
+  "Tek 4G"
+ ],
+ "1970": [
+  "Diňe 5G",
+  "Tek 5G"
+ ],
+ "1971": [
+  "2G, 3G, 4G, 5G (ileri tutulýan)",
+  "2G, 3G, 4G, 5G (afzal)"
+ ],
+ "1972": [
+  "2G, 3G, 4G (ileri tutulýan), 5G",
+  "2G, 3G, 4G (afzal), 5G"
+ ],
+ "1973": [
+  "2G, 3G (ileri tutulýan), 4G, 5G",
+  "2G, 3G (afzal), 4G, 5G"
+ ],
+ "1974": [
+  "2G (ileri tutulýan), 3G, 4G, 5G",
+  "2G (afzal), 3G, 4G, 5G"
+ ],
+ "1975": [
+  "2G, 3G, 4G, 5G",
+  "2G, 3G, 4G, 5G"
+ ],
+ "1976": [
+  "2G, 3G, 4G (ileri tutulýan)",
+  "2G, 3G, 4G (afzal)"
+ ],
+ "1977": [
+  "2G, 3G (ileri tutulýan), 4G",
+  "2G, 3G (afzal), 4G"
+ ],
+ "1978": [
+  "2G (ileri tutulýan), 3G, 4G",
+  "2G (afzal), 3G, 4G"
+ ],
+ "1979": [
+  "2G, 3G, 4G",
+  "2G, 3G, 4G"
+ ],
+ "1980": [
+  "3G, 4G, 5G (ileri tutulýan)",
+  "3G, 4G, 5G (afzal)"
+ ],
+ "1981": [
+  "3G, 4G (ileri tutulýan), 5G",
+  "3G, 4G (afzal), 5G"
+ ],
+ "1982": [
+  "3G (ileri tutulýan), 4G, 5G",
+  "3G (afzal), 4G, 5G"
+ ],
+ "1983": [
+  "3G, 4G, 5G",
+  "3G, 4G, 5G"
+ ],
+ "1984": [
+  "2G, 4G, 5G (ileri tutulýan)",
+  "2G, 4G, 5G (afzal)"
+ ],
+ "1985": [
+  "2G, 4G (ileri tutulýan), 5G",
+  "2G, 4G (afzal), 5G"
+ ],
+ "1986": [
+  "2G (ileri tutulýan), 4G, 5G",
+  "2G (afzal), 4G, 5G"
+ ],
+ "1987": [
+  "2G, 4G, 5G",
+  "2G, 4G, 5G"
+ ],
+ "1988": [
+  "2G, 3G, 5G (ileri tutulýan)",
+  "2G, 3G, 5G (afzal)"
+ ],
+ "1989": [
+  "2G, 3G (ileri tutulýan), 5G",
+  "2G, 3G (afzal), 5G"
+ ],
+ "1990": [
+  "2G (ileri tutulýan), 3G, 5G",
+  "2G (afzal), 3G, 5G"
+ ],
+ "1991": [
+  "2G, 3G, 5G",
+  "2G, 3G, 5G"
+ ],
+ "1992": [
+  "3G, 4G (ileri tutulýan)",
+  "3G, 4G (afzal)"
+ ],
+ "1993": [
+  "3G (ileri tutulýan), 4G",
+  "3G (afzal), 4G"
+ ],
+ "1994": [
+  "3G, 4G",
+  "3G, 4G"
+ ],
+ "1995": [
+  "2G, 4G (ileri tutulýan)",
+  "2G, 4G (afzal)"
+ ],
+ "1996": [
+  "2G (ileri tutulýan), 4G",
+  "2G (afzal), 4G"
+ ],
+ "1997": [
+  "2G, 4G",
+  "2G, 4G"
+ ],
+ "1998": [
+  "2G, 3G (ileri tutulýan)",
+  "2G, 3G (afzal)"
+ ],
+ "1999": [
+  "2G (ileri tutulýan), 3G",
+  "2G (afzal), 3G"
+ ],
+ "2000": [
+  "2G, 3G",
+  "2G, 3G"
+ ],
+ "2001": [
+  "2G, 5G (ileri tutulýan)",
+  "2G, 5G (afzal)"
+ ],
+ "2002": [
+  "2G (ileri tutulýan), 5G",
+  "2G (afzal), 5G"
+ ],
+ "2003": [
+  "2G, 5G",
+  "2G, 5G"
+ ],
+ "2004": [
+  "3G, 5G (ileri tutulýan)",
+  "3G, 5G (afzal)"
+ ],
+ "2005": [
+  "3G (ileri tutulýan), 5G",
+  "3G (afzal), 5G"
+ ],
+ "2006": [
+  "3G, 5G",
+  "3G, 5G"
+ ],
+ "2007": [
+  "4G, 5G (ileri tutulýan)",
+  "4G, 5G (afzal)"
+ ],
+ "2008": [
+  "4G (ileri tutulýan), 5G",
+  "4G (afzal), 5G"
+ ],
+ "2009": [
+  "4G, 5G",
+  "4G, 5G"
+ ],
+ "2010": [
+  "Näbelli",
+  "Nomaʼlum"
+ ],
+ "2011": [
+  "SIM kartyň gulpuny aç",
+  "SIM karta qulfını açış"
+ ],
+ "2012": [
+  "Gulpy aç",
+  "Qulfnı açış"
+ ],
+ "2013": [
+  "Ýatyr",
+  "Bekar qılış"
+ ],
+ "2014": [
+  "SIM %d üçin PIN kody giriziň",
+  "SIM %d üçün PIN kodnı giriting"
+ ],
+ "2015": [
+  "SIM kartyňyzyň gulpuny açmak üçin PIN giriziň",
+  "SIM kartangız qulfını açış üçün PIN giriting"
+ ],
+ "2016": [
+  "SIM %d üçin PUK kody giriziň",
+  "SIM %d üçün PUK kodnı giriting"
+ ],
+ "2017": [
+  "SIM kartyňyzyň gulpuny açmak üçin PUK giriziň",
+  "SIM kartangız qulfını açış üçün PUK giriting"
+ ],
+ "2018": [
+  "Nädogry açar söz girizildi. %1$u synanyşyk galdy",
+  "Notoğrı parol giritildi. %1$u urınış qaldı"
+ ],
+ "2019": [
+  "%u synanyşyk galdy",
+  "%u urınış qaldı"
+ ],
+ "2020": [
+  "Nädogry açar söz girizildi.",
+  "Notoğrı parol giritildi."
+ ],
+ "2021": [
+  "PUK kody 8 sanly bolmaly",
+  "PUK kodı 8 xanalı raqam bolışı gäräk"
+ ],
+ "2022": [
+  "Täze PIN giriziň",
+  "Yangı PIN giriting"
+ ],
+ "2023": [
+  "PIN kody 4-8 sanly bolmaly",
+  "PIN kodı 4-8 xanalı raqam bolışı gäräk"
+ ],
+ "2024": [
+  "Gulp açylýar…",
+  "Qulf açılış…"
+ ],
+ "2025": [
+  "SIM ýok",
+  "SIM yoq"
+ ],
+ "2026": [
+  "Bu modemi ulanmak üçin SIM kart salyň",
+  "Bu modemni işlätiş üçün SIM karta salıng"
+ ],
+ "2027": [
+  "SIM gulply",
+  "SIM qulflanğan"
+ ],
+ "2028": [
+  "_Mobil maglumat",
+  "_Mobil internet"
+ ],
+ "2029": [
+  "Mobil tor arkaly maglumata gir",
+  "Mobil tarmaq arqalı internetgä kiriş"
+ ],
+ "2030": [
+  "_Maglumat roumingi",
+  "_Internet roumingi"
+ ],
+ "2031": [
+  "Roumingde mobil maglumaty ulan",
+  "Roumingdä mobil internetnı işlätiş"
+ ],
+ "2032": [
+  "_Tor tertibi",
+  "_Tarmaq rejimi"
+ ],
+ "2033": [
+  "_Tor",
+  "_Tarmaq"
+ ],
+ "2034": [
+  "Giňişleýin",
+  "Kengäytilgän"
+ ],
+ "2035": [
+  "_Giriş nokatlarynyň atlary",
+  "_Kiriş nuqtaları atları"
+ ],
+ "2036": [
+  "_SIM gulpy",
+  "_SIM qulfı"
+ ],
+ "2037": [
+  "SIM-i PIN bilen gulpla",
+  "SIM nı PIN bilän qulflaş"
+ ],
+ "2038": [
+  "_Modemiň jikme-jiklikleri",
+  "_Modem tafsilatları"
+ ],
+ "2039": [
+  "Telefon näsazlygy",
+  "Telefon nosozlığı"
+ ],
+ "2040": [
+  "Telefon bilen birikme ýok",
+  "Telefon bilän ulanış yoq"
+ ],
+ "2041": [
+  "Amala rugsat berilmeýär",
+  "Amalgä ruxsat berilmäydir"
+ ],
+ "2042": [
+  "Amal goldanmaýar",
+  "Amal qollanmaydır"
+ ],
+ "2043": [
+  "SIM salynmadyk",
+  "SIM salınmağan"
+ ],
+ "2044": [
+  "SIM PIN gerek",
+  "SIM PIN gäräk"
+ ],
+ "2045": [
+  "SIM PUK gerek",
+  "SIM PUK gäräk"
+ ],
+ "2046": [
+  "SIM näsazlygy",
+  "SIM nosozlığı"
+ ],
+ "2047": [
+  "SIM meşgul",
+  "SIM band"
+ ],
+ "2048": [
+  "Nädogry açar söz",
+  "Notoğrı parol"
+ ],
+ "2049": [
+  "SIM PIN2 gerek",
+  "SIM PIN2 gäräk"
+ ],
+ "2050": [
+  "SIM PUK2 gerek",
+  "SIM PUK2 gäräk"
+ ],
+ "2051": [
+  "Tapylmady",
+  "Tapılmadı"
+ ],
+ "2052": [
+  "Tor hyzmaty ýok",
+  "Tarmaq xizmatı yoq"
+ ],
+ "2053": [
+  "Toruň wagty geçdi",
+  "Tarmaq vaqtı ötti"
+ ],
+ "2054": [
+  "GPRS hyzmatlaryna rugsat berilmeýär",
+  "GPRS xizmatlarıgä ruxsat berilmäydir"
+ ],
+ "2055": [
+  "Bu ýerde roumingge rugsat berilmeýär",
+  "Bu hududda roumingga ruxsat berilmäydir"
+ ],
+ "2056": [
+  "Kesgitlenmedik GPRS ýalňyşlygy",
+  "Nomaʼlum GPRS xatası"
+ ],
+ "2057": [
+  "Ýalňyşlyk ýok",
+  "Xata yoq"
+ ],
+ "2058": [
+  "Hereket ýatyryldy",
+  "Amal bekar qılındı"
+ ],
+ "2059": [
+  "Giriş ret edildi",
+  "Kiriş rad etildi"
+ ],
+ "2060": [
+  "Näbelli ýalňyşlyk",
+  "Nomaʼlum xata"
+ ],
+ "2061": [
+  "Tor tertibi",
+  "Tarmaq rejimi"
+ ],
+ "2062": [
+  "_Awtomatik",
+  "_Avtomatik"
+ ],
+ "2063": [
+  "Tor saýlaň",
+  "Tarmaq saylang"
+ ],
+ "2064": [
+  "Tor üpjün edijilerini täzele",
+  "Tarmaq provayderlarını yangılaş"
+ ],
+ "2065": [
+  "SIM %d",
+  "SIM %d"
+ ],
+ "2066": [
+  "Mobil tory işlet",
+  "Mobil tarmaqnı yaqış"
+ ],
+ "2067": [
+  "WWAN adapteri tapylmady",
+  "WWAN adapteri tapılmadı"
+ ],
+ "2068": [
+  "Simsiz WAN/mobil enjamyňyzyň bardygyna göz ýetiriň",
+  "Simsiz WAN/mobil qurılmangız barlığını tekşiring"
+ ],
+ "2069": [
+  "Uçar tertibi açyk wagty simsiz WAN öçürilýär",
+  "Uçaq rejimi yaqıq vaqtda simsiz WAN öçädir"
+ ],
+ "2070": [
+  "Maglumat birikmesi",
+  "Internet ulanışı"
+ ],
+ "2071": [
+  "Internet üçin ulanylýan SIM kart",
+  "Internet üçün işlätiladigän SIM karta"
+ ],
+ "2072": [
+  "SIM gulpy",
+  "SIM qulfı"
+ ],
+ "2073": [
+  "SIM-i PIN bilen _gulpla",
+  "SIM nı PIN bilän _qulflaş"
+ ],
+ "2074": [
+  "PIN-i üýtget",
+  "PIN nı özgärtiş"
+ ],
+ "2075": [
+  "Täze PIN",
+  "Yangı PIN"
+ ],
+ "2076": [
+  "Tassykla",
+  "Tasdiqlaş"
+ ],
+ "2077": [
+  "SIM gulpunyň sazlamalaryny üýtgetmek üçin häzirki PIN-i giriziň",
+  "SIM qulfı sazlamalarını özgärtiş üçün joriy PIN nı giriting"
+ ],
+ "2078": [
+  "Mobil tor",
+  "Mobil tarmaq"
+ ],
+ "2079": [
+  "Telefoniýa we mobil maglumat birikmelerini sazlaň",
+  "Telefoniya va mobil internet ulanışlarını sazlang"
+ ],
+ "2080": [
+  "mobil;wwan;telefoniýa;sim;öýjükli;",
+  "mobil;wwan;telefoniya;sim;uyalı;"
+ ],
+ "2081": [
+  "GNOME iş stoluny sazlamak üçin gural",
+  "GNOME iş stolini sazlaş üçün qurol"
+ ],
+ "2082": [
+  "Sazlamalar ulgamyňyzy sazlamak üçin esasy interfeýsdir.",
+  "Sazlamala dizimingıznı sazlaş üçün asosiy interfeysdir."
+ ],
+ "2083": [
+  "GNOME taslamasy",
+  "GNOME layihası"
+ ],
+ "2084": [
+  "Wersiýa belgisini görkez",
+  "Versiya raqamını görsätiş"
+ ],
+ "2085": [
+  "Jikme-jik tertibi işlet. Jikme-jikligi artdyrmak üçin birnäçe gezek görkeziň",
+  "Batafsil rejimni yaqış. Batafsilliknı arttırış üçün bir neçä marta körsäting"
+ ],
+ "2086": [
+  "Setiri gözle",
+  "Qatornı qıdırış"
+ ],
+ "2087": [
+  "Mümkin bolan panel atlaryny görkez we çyk",
+  "Mumkin bolğan panel atlarını görsätiş va çıqış"
+ ],
+ "2088": [
+  "Görkeziljek panel",
+  "Görsätiladigän panel"
+ ],
+ "2089": [
+  "[PANEL] [ARGUMENT…]",
+  "[PANEL] [ARGUMENT…]"
+ ],
+ "2090": [
+  "AIOS terjime topary",
+  "AIOS tarjima jamaası"
+ ],
+ "2091": [
+  "© 1998 %s",
+  "© 1998 %s"
+ ],
+ "2092": [
+  "Sazlamalaryň kategoriýalary",
+  "Sazlama kategoriyaları"
+ ],
+ "2093": [
+  "Elýeterli paneller:",
+  "Mavjud panellä:"
+ ],
+ "2094": [
+  "Esasy menýu",
+  "Asosiy menyu"
+ ],
+ "2095": [
+  "Sazlamalary gözle",
+  "Sazlamalanı qıdırış"
+ ],
+ "2096": [
+  "Duýduryş: Işläp taýýarlama wersiýasy",
+  "Ogohlantırış: Işlab çıqış versiyası"
+ ],
+ "2097": [
+  "Sazlamalaryň bu wersiýasy diňe işläp taýýarlamak maksady bilen ulanylmaly. Ulgamyň nädogry hereketi, maglumatlaryň ýitmegi we beýleki garaşylmadyk meseleler ýüze çykyp biler. ",
+  "Sazlamalanıng bu versiyası tek işlab çıqış maqsadıda işlätilişi gäräk. Dizimning notoğrı işläşi, maʼlumat yoqoluvı va başqa kutilmägän muammola çıqışı mumkin. "
+ ],
+ "2098": [
+  "_Klawiatura gysga ýollary",
+  "_Tez tugmala"
+ ],
+ "2099": [
+  "_Kömek",
+  "_Yardam"
+ ],
+ "2100": [
+  "Sazlamalar _hakynda",
+  "Sazlamala _haqıda"
+ ],
+ "2101": [
+  "Umumy",
+  "Umumiy"
+ ],
+ "2102": [
+  "Çyk",
+  "Çıqış"
+ ],
+ "2103": [
+  "Gözleg",
+  "Qıdırış"
+ ],
+ "2104": [
+  "Kömegi görkez",
+  "Yardamnı görsätiş"
+ ],
+ "2105": [
+  "Klawiatura gysga ýollary",
+  "Tez tugmala"
+ ],
+ "2106": [
+  "Paneller",
+  "Panellä"
+ ],
+ "2107": [
+  "Öňki panele gaýt",
+  "Aldıngı panelgä qaytış"
+ ],
+ "2108": [
+  "Gözlegi ýatyr",
+  "Qıdırışnı bekar qılış"
+ ],
+ "2109": [
+  "Saýlawlar;Sazlamalar;",
+  "Afzalliklä;Sazlamala;"
+ ],
+ "2110": [
+  "Soňky açylan Sazlamalar paneliniň kesgitleýjisi",
+  "Songgı açılğan Sazlamala paneli identifikatorı"
+ ],
+ "2111": [
+  "Soňky açylan Sazlamalar paneliniň kesgitleýjisi. Tanalmaýan bahalar hasaba alynmaz we sanawdaky birinji panel saýlanar.",
+  "Songgı açılğan Sazlamala paneli identifikatorı. Tanılmağan qiymatla hisabgä alınmaydır va ruyxatdagı birinçi panel saylanadır."
+ ],
+ "2112": [
+  "Sazlamalaryň işläp taýýarlama gurluşy işledilende duýduryş görkez",
+  "Sazlamalanıng işlab çıqış yığılışı işlätilgändä ogohlantırış görsätiş"
+ ],
+ "2113": [
+  "Sazlamalaryň işläp taýýarlama gurluşy işledilende duýduryş görkezmelidigi.",
+  "Sazlamala işlab çıqış yığılışı işlätilgändä ogohlantırış görsätişmi yoqmı."
+ ],
+ "2114": [
+  "Penjiräniň başlangyç ýagdaýy",
+  "Aynanıng dastlabki holatı"
+ ],
+ "2115": [
+  "Programma penjiresiniň başlangyç giňligini, beýikligini we ulaldylan ýagdaýyny öz içine alýan kortež.",
+  "Ilava aynasınıng dastlabki engi, boyı va kattalaştırılğan holatını öz içigä alğan kortej."
+ ],
+ "2116": [
+  "%u çykyş",
+  "%u çıqış"
+ ],
+ "2117": [
+  "%u giriş",
+  "%u kiriş"
+ ],
+ "2118": [
+  "Ulgam sesleri",
+  "Dizim avazları"
+ ]
+}

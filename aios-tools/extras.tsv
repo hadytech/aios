@@ -1,0 +1,23 @@
+name	category	upstream	license (from memory, check before shipping)	why AIOS might add it	ship
+suricata	Defensive (detect)	https://github.com/OISF/suricata	GPL-2	Network intrusion detection; packaged in Debian	optional
+zeek	Defensive (detect)	https://github.com/zeek/zeek	BSD-3-Clause	Network traffic analysis	optional
+velociraptor	Defensive (respond)	https://github.com/Velocidex/velociraptor	AGPL-3	Endpoint forensics and response	optional
+capa	Reverse engineering	https://github.com/mandiant/capa	Apache-2.0	Finds what a program can do	optional
+floss	Reverse engineering	https://github.com/mandiant/flare-floss	Apache-2.0	Pulls hidden strings out of malware	optional
+cutter	Reverse engineering	https://github.com/rizinorg/cutter	GPL-3	Graphical front end for rizin	optional
+volatility3	Forensics	https://github.com/volatilityfoundation/volatility3	Volatility Software License (check)	Memory forensics	review
+cyberchef	Crypto and steganography	https://github.com/gchq/CyberChef	Apache-2.0	Offline data decoding workbench (runs in a browser page)	optional
+semgrep	Vulnerability analysis	https://github.com/semgrep/semgrep	LGPL-2.1 (engine; some rules have other licences)	Source code scanning	review
+osv-scanner	Vulnerability analysis	https://github.com/google/osv-scanner	Apache-2.0	Finds known vulnerable dependencies	optional
+grype	Vulnerability analysis	https://github.com/anchore/grype	Apache-2.0	Container and file system vulnerability scanning	optional
+checkov	Cloud	https://github.com/bridgecrewio/checkov	Apache-2.0	Infrastructure-as-code checks	optional
+kubescape	Cloud	https://github.com/kubescape/kubescape	Apache-2.0	Kubernetes security scanning	optional
+prowler	Cloud	https://github.com/prowler-cloud/prowler	Apache-2.0	Cloud account security checks	optional
+scoutsuite	Cloud	https://github.com/nccgroup/ScoutSuite	GPL-2	Multi-cloud security audit	optional
+kerbrute	Passwords	https://github.com/ropnop/kerbrute	Apache-2.0	Kerberos user enumeration and password spraying	optional
+frida-tools	Reverse engineering	https://github.com/frida/frida-tools	wxWindows Library Licence	Dynamic instrumentation for mobile and desktop apps	optional
+objection	Reverse engineering	https://github.com/sensepost/objection	GPL-3	Mobile app testing built on frida	optional
+mobsf	Reverse engineering	https://github.com/MobSF/Mobile-Security-Framework-MobSF	GPL-3	Mobile app static and dynamic analysis	optional
+ghauri	Web application	https://github.com/r0oth3x49/ghauri	MIT	SQL injection testing	optional
+mythic	Post exploitation	https://github.com/its-a-feature/Mythic	BSD-3-Clause	Command-and-control framework for red teams	optional
+ollama	AI	https://github.com/ollama/ollama	MIT	Local model runner; AIOS's built-in assistant may already cover this	review

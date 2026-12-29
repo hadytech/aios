@@ -1,0 +1,59 @@
+[Unit]
+Description=AIOS built-in AI (offline)
+Documentation=file:///usr/share/doc/aios-assistant/README.md
+
+[Service]
+Type=dbus
+BusName=org.aios.Assistant
+ExecStartPre=+/usr/libexec/aios/aiosd-limits
+ExecStart=/usr/bin/python3 -m aios.daemon
+Environment=PYTHONPATH=/usr/lib/aios/python
+User=aiosd
+Group=aiosd
+StateDirectory=aiosd
+StateDirectoryMode=0700
+# Offline by design: no network at all, not even loopback to the host.
+PrivateNetwork=yes
+IPAddressDeny=any
+RestrictAddressFamilies=AF_UNIX
+# Keep the desktop smooth on 8 GB: a hard memory ceiling, low CPU and IO priority.
+MemoryHigh=3G
+MemoryMax=3584M
+MemorySwapMax=0
+CPUWeight=40
+IOWeight=40
+Nice=5
+OOMScoreAdjust=500
+# Containment: the service cannot read home folders or change the system.
+ProtectHome=yes
+ProtectSystem=strict
+PrivateTmp=yes
+PrivateDevices=no
+DeviceAllow=/dev/dri rw
+DeviceAllow=char-nvidia* rw
+DevicePolicy=closed
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectKernelLogs=yes
+ProtectControlGroups=yes
+ProtectClock=yes
+ProtectHostname=yes
+ProtectProc=invisible
+ProcSubset=pid
+NoNewPrivileges=yes
+CapabilityBoundingSet=
+AmbientCapabilities=
+LockPersonality=yes
+RestrictNamespaces=yes
+RestrictRealtime=yes
+RestrictSUIDSGID=yes
+RemoveIPC=yes
+SystemCallArchitectures=native
+SystemCallFilter=@system-service
+SystemCallFilter=~@privileged @resources @mount @debug @cpu-emulation @obsolete
+UMask=0077
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
