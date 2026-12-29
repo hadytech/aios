@@ -12,6 +12,13 @@ cd calamares-*/
 cp "$TOP/aios-l10n/ts/calamares/calamares_uz.ts" lang/calamares_uz.ts
 cp "$TOP/aios-l10n/ts/calamares/calamares_tk.ts" lang/calamares_tk.ts
 cp "$TOP/aios-l10n/ts/calamares/calamares_uz@xorazm.ts" "lang/calamares_uz@xorazm.ts"
+# Calamares also wants lang/python/<lang>/LC_MESSAGES/python.po for every language it lists.
+# Start from Uzbek's if upstream has one, else an empty file; the installer's own screens use the .ts files above.
+for l in tk uz@xorazm; do
+  d="lang/python/$l/LC_MESSAGES"; mkdir -p "$d"
+  if [ -f lang/python/uz/LC_MESSAGES/python.po ]; then cp lang/python/uz/LC_MESSAGES/python.po "$d/python.po"
+  else printf 'msgid ""\nmsgstr ""\n"Content-Type: text/plain; charset=UTF-8\\n"\n"Language: %s\\n"\n' "$l" > "$d/python.po"; fi
+done
 # Add tk and uz@xorazm to the shipped language list (Calamares already handles names like sr@latin, ca@valencia)
 python3 - <<'PY'
 import re

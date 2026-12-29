@@ -15,7 +15,7 @@ chmod +x "$H"/config/includes.chroot/usr/libexec/aios/* 2>/dev/null || true
 echo "== 1/7 build tools"
 apt-get update
 apt-get install -y live-build dpkg-dev devscripts debhelper equivs git-buildpackage pristine-tar \
-  python3 python3-pil python3-pip python3-venv cmake build-essential cargo rustc libvulkan-dev glslc grub-common grub-pc-bin grub-efi-amd64-bin mtools xorriso squashfs-tools curl parted
+  python3 python3-numpy python3-pil python3-pip python3-venv cmake build-essential cargo rustc libvulkan-dev glslc grub-common grub-pc-bin grub-efi-amd64-bin mtools xorriso squashfs-tools curl parted
 
 echo "== 2/7 check package names against Debian 13 + backports"
 sh "$H/scripts/check-packages.sh"
@@ -30,10 +30,10 @@ if [ "$SKIP_AI" = 0 ]; then
   export AIOS_RUNTIME="$TOP/aios-assistant/build/runtime-root" AIOS_MODELS="$TOP/aios-assistant/build/models"
   [ -x "$AIOS_RUNTIME/usr/lib/aios/runtime/bin/llama-server" ] || DESTDIR="$AIOS_RUNTIME" VULKAN=1 sh "$TOP/aios-assistant/build/build-runtime.sh"
   # the voice model export needs PyTorch once; it stays in a throwaway venv
-  V=/tmp/aios-export-venv; [ -x $V/bin/python ] || { python3 -m venv $V && $V/bin/pip install -q speechbrain torch onnx onnxruntime numpy; }
+  V=/tmp/aios-export-venv; [ -x $V/bin/python ] || { python3 -m venv $V && $V/bin/pip install -q speechbrain torch onnx onnxscript onnxruntime numpy; }
   PATH="$V/bin:$PATH" OUT="$AIOS_MODELS" sh "$TOP/aios-assistant/build/fetch-models.sh" $E4B
 fi
-sh "$H/packaging/build-aios-debs.sh" "$H/config/packages.chroot"
+AIOS_TOOLS_STUB="$SKIP_TOOLS" sh "$H/packaging/build-aios-debs.sh" "$H/config/packages.chroot"
 
 echo "== 5/7 hacker tools"
 if [ "$SKIP_TOOLS" = 0 ]; then

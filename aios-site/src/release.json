@@ -1,9 +1,9 @@
 {
   "version": "1",
   "debian": "Debian 13 (trixie)",
-  "iso": "",
-  "size": "",
-  "sha256": "",
-  "date": "",
+  "iso": "aios-1-amd64.hybrid.iso",
+  "size": "6.9 GB",
+  "sha256": "6064e8aeea0dc0af7a2bb5cf7bc798ea77379e5cd40616805ccff1227642e526",
+  "date": "2026-12-29",
   "key_fingerprint": ""
 }

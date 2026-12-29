@@ -4,7 +4,7 @@ Architecture: all
 Maintainer: AIOS Developers <devel@aios.invalid>
 Section: misc
 Priority: optional
-Depends: locales, python3, xkb-data, ufw, apparmor, flatpak, systemd-zram-generator, unattended-upgrades, glib2.0-bin, usbguard, systemd-cryptsetup, cryptsetup-bin, polkitd, gettext-base
+Depends: locales, python3, xkb-data, ufw, apparmor, flatpak, systemd-zram-generator, unattended-upgrades, libglib2.0-bin, usbguard, systemd-cryptsetup, cryptsetup-bin, polkitd, gettext-base
 Recommends: systemd-oomd, mokutil, pciutils, tpm2-tools, gnome-console, timeshift, curl
 Description: AIOS system defaults
  Khorezmian locale (uz_UZ.UTF-8@xorazm), the AIOS keyboard layout variant,

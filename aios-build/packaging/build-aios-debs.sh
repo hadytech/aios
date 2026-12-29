@@ -33,7 +33,7 @@ Architecture: all
 Maintainer: AIOS Developers <devel@aios.invalid>
 Section: misc
 Priority: optional
-Depends: plymouth, plymouth-themes, fontconfig, dconf-cli, glib2.0-bin
+Depends: plymouth, plymouth-themes, fontconfig, dconf-cli, libglib2.0-bin
 Recommends: gdm3, grub-common
 Description: AIOS look: logo, boot screens, boot menu, installer, wallpapers, IBM Plex fonts
  One design system for AIOS: the Khorezm star mark, IBM Plex type,
@@ -43,8 +43,9 @@ CTL
 for s in preinst postinst postrm; do install -m 755 "$H/aios-branding-deb/$s" "$D/DEBIAN/$s"; done
 chmod 755 "$D/usr/libexec/aios/make-os-release"
 printf 'interest-noawait /usr/lib/os-release\ninterest-noawait /usr/lib/os-release.debian\n' > "$D/DEBIAN/triggers"
-# conffiles: everything under /etc
-( cd "$D" && find etc -type f 2>/dev/null | sed 's#^#/#' ) > "$D/DEBIAN/conffiles"
+# conffiles: everything under /etc except /etc/issue and /etc/issue.net, which Debian's base-files owns
+# and this package diverts; as plain files dpkg installs them without a conffile question.
+( cd "$D" && find etc -type f 2>/dev/null | grep -v -x -e etc/issue -e etc/issue.net | sed 's#^#/#' ) > "$D/DEBIAN/conffiles"
 [ -s "$D/DEBIAN/conffiles" ] || rm -f "$D/DEBIAN/conffiles"
 dpkg-deb --root-owner-group --build "$D" "$OUT/aios-branding_${VER}_all.deb"
 
@@ -186,5 +187,41 @@ Description: AI models for AIOS (Gemma 4, TinyASR, ECAPA voice match)
  TinyASR Uzbek and Turkmen (GPL-3.0), Silero VAD (MIT), SpeechBrain ECAPA (Apache 2.0).
 CTL
 dpkg-deb -Zzstd --root-owner-group --build "$D" "$OUT/aios-ai-models_${VER}_all.deb"
+fi
+
+# aios-wordlists: AIOS's own Uzbek, Turkmen and Khorezmian starter wordlists (always in the ISO).
+D="$TMP/aios-wordlists"; mkdir -p "$D/DEBIAN" "$D/usr/share/wordlists/aios"
+for f in "$TOP"/aios-tools/wordlists/aios-local/*.txt; do install -m 644 "$f" "$D/usr/share/wordlists/aios/"; done
+cat > "$D/DEBIAN/control" <<CTL
+Package: aios-wordlists
+Version: $VER
+Architecture: all
+Maintainer: AIOS Developers <devel@aios.invalid>
+Section: misc
+Priority: optional
+Description: AIOS local wordlists (Uzbek, Turkmen, Khorezmian)
+ Starter lists for password and path testing, built only from public names,
+ places, common words, keyboard patterns and spelling variants. No breach data.
+ Installed in /usr/share/wordlists/aios.
+CTL
+dpkg-deb -Zzstd --root-owner-group --build "$D" "$OUT/aios-wordlists_${VER}_all.deb"
+
+# Light aios-tools-default for builds with --skip-tools. Version 0.1 is lower than the full
+# metapackage (1.0 and later, from the AIOS repository), so apt upgrade brings in the whole tool set.
+if [ "${AIOS_TOOLS_STUB:-0}" = 1 ]; then
+  D="$TMP/aios-tools-default"; mkdir -p "$D/DEBIAN"
+  cat > "$D/DEBIAN/control" <<CTL
+Package: aios-tools-default
+Version: 0.1
+Architecture: all
+Maintainer: AIOS Developers <devel@aios.invalid>
+Section: metapackages
+Priority: optional
+Depends: aios-wordlists, nmap, hydra, john, sqlmap, aircrack-ng, hashcat, tcpdump, masscan, gobuster, ffuf, netcat-openbsd, whois, dnsutils
+Description: AIOS default security tools (starter set)
+ The tools Debian ships. The full AIOS tool set arrives with a newer version of
+ this package from the AIOS repository (apt update, then apt full-upgrade).
+CTL
+  dpkg-deb -Zzstd --root-owner-group --build "$D" "$OUT/aios-tools-default_0.1_all.deb"
 fi
 echo "Built AIOS packages in $OUT"
