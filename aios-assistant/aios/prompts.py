@@ -2,10 +2,9 @@
 from .common import LANG_NAMES
 
 def _lang_rule(lang):
-    name = LANG_NAMES.get(lang, LANG_NAMES["uz@xorazm"])
-    if lang in ("uz", "uz@xorazm"):
-        abc = ("Write in the AIOS Latin alphabet: Ö ö, Ğ ğ, Ş ş, Ç ç instead of oʻ, gʻ, sh, ch"
-               + (", and Ä ä, Ü ü, ı where Khorezmian has these sounds." if lang == "uz@xorazm" else "."))
+    name = LANG_NAMES.get(lang, LANG_NAMES["uz"])
+    if lang == "uz":
+        abc = "Write in the AIOS Latin alphabet: Ö ö, Ğ ğ, Ş ş, Ç ç instead of oʻ, gʻ, sh, ch."
     else:
         abc = "Write in the Turkmen Latin alphabet (Ä Ç Ž Ň Ö Ş Ü Ý)."
     return f"Always answer in {name}. {abc} Keep commands, options, file names and code exactly as they are, in English."

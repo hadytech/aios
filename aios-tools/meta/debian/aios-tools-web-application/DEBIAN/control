@@ -1,0 +1,11 @@
+Package: aios-tools-web-application
+Source: aios-tools
+Version: 1.0
+Architecture: all
+Maintainer: AIOS Developers <devel@aios.invalid>
+Installed-Size: 7
+Depends: apache-users, apache2, beef-xss, burpsuite, cadaver, commix, cutycapt, davtest, default-mysql-server, dirb, dirbuster, dotdotpwn, eyewitness, ferret-sidejack, ffuf, ftester, gobuster, goshs, hakrawler, hamster-sidejack, heartleech, httrack, hydra, hydra-gtk, jboss-autopwn, joomscan, jsql-injection, laudanum, lbd, medusa, mitmproxy, nishang, nuclei, oscanner, padbuster, paros, parsero, patator, php, php-mysql, proxychains4, proxytunnel, qsslcaudit, redsocks, rocket, sidguesser, siege, skipfish, slowhttptest, sqldict, sqlitebrowser, sqlninja, sqlsus, ssldump, sslh, sslscan, sslsniff, sslsplit, sslyze, stunnel4, thc-ssl-dos, tlssled, tnscmd10g, uniscan, wafw00f, wapiti, watobo, webacoo, webscarab, webshells, weevely, wfuzz, whatweb, wig, wireshark, xsser, zaproxy
+Section: metapackages
+Priority: optional
+Description: AIOS tools: Web application
+ Metapackage generated from the AIOS tool catalog.

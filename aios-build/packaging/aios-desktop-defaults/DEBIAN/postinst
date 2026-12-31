@@ -2,19 +2,23 @@
 set -e
 add_line() { grep -qxF "$2" "$1" 2>/dev/null || echo "$2" >> "$1"; }
 locales_setup() {
-  add_line /usr/share/i18n/SUPPORTED "uz_UZ.UTF-8@xorazm UTF-8"
-  for l in "uz_UZ.UTF-8@xorazm UTF-8" "uz_UZ.UTF-8 UTF-8" "tk_TM.UTF-8 UTF-8"; do add_line /etc/locale.gen "$l"; done
+  sed -i '/@xorazm/d' /etc/locale.gen /usr/share/i18n/SUPPORTED 2>/dev/null || true
+  for l in "uz_UZ.UTF-8 UTF-8" "tk_TM.UTF-8 UTF-8"; do add_line /etc/locale.gen "$l"; done
   locale-gen >/dev/null || true
 }
 case "$1" in
   triggered)
     /usr/libexec/aios/patch-xkb || true
-    add_line /usr/share/i18n/SUPPORTED "uz_UZ.UTF-8@xorazm UTF-8"
     exit 0 ;;
   configure)
     locales_setup
     /usr/libexec/aios/patch-xkb || true
     glib-compile-schemas /usr/share/glib-2.0/schemas || true
+    E=/usr/share/icons/desktop-base/scalable/emblems/emblem-debian.svg
+    if [ -f /usr/share/icons/aios/emblem-aios.svg ] && [ -d $(dirname $E) ]; then
+      dpkg-divert --package aios-desktop-defaults --add --rename --divert $E.debian $E >/dev/null 2>&1 || true
+      cp /usr/share/icons/aios/emblem-aios.svg $E || true
+    fi
     # Firewall on: deny incoming, allow outgoing (ufw defaults)
     if [ -f /etc/ufw/ufw.conf ]; then sed -i 's/^ENABLED=.*/ENABLED=yes/' /etc/ufw/ufw.conf; fi
     if command -v systemctl >/dev/null; then
@@ -28,7 +32,8 @@ case "$1" in
     if [ -f "$c" ]; then
       sed -i -E 's/^ImplicitPolicyTarget=.*/ImplicitPolicyTarget=block/; s/^PresentDevicePolicy=.*/PresentDevicePolicy=apply-policy/; s/^PresentControllerPolicy=.*/PresentControllerPolicy=keep/; s/^InsertedDevicePolicy=.*/InsertedDevicePolicy=apply-policy/' "$c"
     fi
-    command -v systemctl >/dev/null && systemctl enable aios-flatpak-update.timer >/dev/null 2>&1 || true
+    command -v systemctl >/dev/null && systemctl enable aios-flatpak-update.timer aios-tools-fetch.timer >/dev/null 2>&1 || true
+    chmod 755 /etc/NetworkManager/dispatcher.d/90-aios-tools /usr/libexec/aios/tools-fetch /usr/libexec/aios/fast-boot-setup 2>/dev/null || true
     command -v systemctl >/dev/null && systemctl --global enable aios-restart-notice.path aios-usb-agent.service >/dev/null 2>&1 || true
     flatpak remote-add --system --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo >/dev/null 2>&1 || true
     ;;

@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Yalp
+Name[uz]=Yalp
+Name[tk]=Yalp
+Comment=yalp.uz - places in Tashkent and Khorezm: restaurants, cafes, universities, markets
+Comment[uz]=yalp.uz - Töşkent va Xorazmdagi joylar: restoran, kafe, universitet va bozorlar
+Comment[tk]=yalp.uz - Daşkent we Horezmdäki ýerler: restoran, kafe, uniwersitet we bazarlar
+Exec=xdg-open https://yalp.uz
+Icon=aios-yalp
+Categories=Network;
+Keywords=yalp;maps;places;restaurant;
+StartupNotify=true

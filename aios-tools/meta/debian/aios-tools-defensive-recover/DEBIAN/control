@@ -1,0 +1,11 @@
+Package: aios-tools-defensive-recover
+Source: aios-tools
+Version: 1.0
+Architecture: all
+Maintainer: AIOS Developers <devel@aios.invalid>
+Installed-Size: 7
+Depends: ddrescue, ext3grep, extundelete, myrescue, recoverdm, recoverjpeg, scrounge-ntfs, undbx
+Section: metapackages
+Priority: optional
+Description: AIOS tools: Defensive (recover)
+ Metapackage generated from the AIOS tool catalog.

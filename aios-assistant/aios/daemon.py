@@ -121,13 +121,12 @@ class Runtime:
             exe = next((b for b in RUNTIME_BINS if shutil.which(b)), None)
             if not exe:
                 return "no-runtime"
-            threads = self.conf.getint("model", "threads") or max(2, (os.cpu_count() or 4) - 1)
+            threads = self.conf.getint("model", "threads") or max(2, min(8, (os.cpu_count() or 4) // 2))
             args = [exe, "-m", path, "--host", "127.0.0.1", "--port", str(self.port),
                     "-c", self.conf.get("model", "context"), "-t", str(threads),
                     "--parallel", "1", "--no-webui"]
-            gl = self.conf.get("model", "gpu_layers")
-            if gl != "auto":
-                args += ["-ngl", gl]
+            # CPU only: it works on every computer, makes no GPU noise or heat, and cannot fail on a driver.
+            args += ["--device", "none", "-ngl", "0"]
             log("starting", " ".join(args))
             self.proc = subprocess.Popen(args, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, start_new_session=True)
             self.model = m

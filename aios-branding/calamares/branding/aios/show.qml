@@ -1,4 +1,4 @@
-/* AIOS installer slideshow: five slides, one every 8 seconds. */
+/* AIOS installer slideshow: eight slides, one every 8 seconds. */
 import QtQuick 2.0;
 import calamares.slideshow 1.0;
 
@@ -11,6 +11,9 @@ Presentation {
     Slide { Image { source: "slide3.png"; width: parent.width; height: parent.height; fillMode: Image.PreserveAspectFit; anchors.centerIn: parent } }
     Slide { Image { source: "slide4.png"; width: parent.width; height: parent.height; fillMode: Image.PreserveAspectFit; anchors.centerIn: parent } }
     Slide { Image { source: "slide5.png"; width: parent.width; height: parent.height; fillMode: Image.PreserveAspectFit; anchors.centerIn: parent } }
+    Slide { Image { source: "slide6.png"; width: parent.width; height: parent.height; fillMode: Image.PreserveAspectFit; anchors.centerIn: parent } }
+    Slide { Image { source: "slide7.png"; width: parent.width; height: parent.height; fillMode: Image.PreserveAspectFit; anchors.centerIn: parent } }
+    Slide { Image { source: "slide8.png"; width: parent.width; height: parent.height; fillMode: Image.PreserveAspectFit; anchors.centerIn: parent } }
     function onActivate() { presentation.currentSlide = 0; }
     function onLeave() { }
 }

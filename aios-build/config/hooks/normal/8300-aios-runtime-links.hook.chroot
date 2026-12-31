@@ -1,0 +1,8 @@
+#!/bin/sh
+# llama-server and aios-asr were linked with a temporary build folder as library path. Make them find
+# their libraries in /usr/lib/aios/runtime/lib (also ggml loads its CPU back-ends from next to the program).
+set -e
+B=/usr/lib/aios/runtime/bin; L=/usr/lib/aios/runtime/lib
+[ -d "$B" ] && [ -d "$L" ] || exit 0
+for f in "$L"/*.so*; do case "$f" in *vulkan*) continue;; esac; ln -sf "../lib/$(basename "$f")" "$B/"; done
+exit 0

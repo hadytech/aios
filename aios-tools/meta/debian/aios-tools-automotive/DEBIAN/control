@@ -1,0 +1,11 @@
+Package: aios-tools-automotive
+Source: aios-tools
+Version: 1.0
+Architecture: all
+Maintainer: AIOS Developers <devel@aios.invalid>
+Installed-Size: 7
+Depends: can-utils, gscanbus, ow-shell, ow-tools, scantool
+Section: metapackages
+Priority: optional
+Description: AIOS tools: Automotive
+ Metapackage generated from the AIOS tool catalog.

@@ -1,7 +1,6 @@
 # AIOS localization
 
-Languages: Khorezmian (`uz@xorazm`, default), Uzbek (`uz`, new Latin alphabet Ö Ğ Ş Ç), Turkmen (`tk`).
-Khorezmian follows the doc "Khorezmian written standard for AIOS", approved by Hidaayah for v1 on 29 Dec 2026.
+Languages: Uzbek (`uz`, default, new Latin alphabet Ö Ğ Ş Ç) and Turkmen (`tk`). Khorezmian was removed on 31 Dec 2026 (its files are archived outside the tree); "system" in Uzbek is "tizim".
 
 ## Status (29 Dec 2026, updated)
 

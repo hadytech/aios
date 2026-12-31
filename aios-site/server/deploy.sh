@@ -9,7 +9,9 @@ WWW=/var/www/aios.orqoyin.uz
 python3 "$H/src/build.py"
 mkdir -p "$WWW/public/download" "$WWW/public/debian"
 # copy the site but leave the repository and downloads in place
-rsync -a --delete --exclude download/ --exclude debian/ "$H/public/" "$WWW/public/"
+# anchored excludes: only the top-level download/ and debian/ stay untouched (uz/download and tk/download are pages)
+rsync -a --delete --exclude /download/ --exclude /debian/ "$H/public/" "$WWW/public/"
+install -m 644 "$H/public/download/index.html" "$WWW/public/download/index.html"
 install -m 644 "$H/server/aios.orqoyin.uz.conf" /etc/nginx/sites-available/aios.orqoyin.uz.conf
 ln -sf /etc/nginx/sites-available/aios.orqoyin.uz.conf /etc/nginx/sites-enabled/aios.orqoyin.uz.conf
 if [ ! -d /etc/letsencrypt/live/aios.orqoyin.uz ]; then

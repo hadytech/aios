@@ -1,0 +1,11 @@
+Package: aios-tools-development
+Source: aios-tools
+Version: 1.0
+Architecture: all
+Maintainer: AIOS Developers <devel@aios.invalid>
+Installed-Size: 7
+Depends: build-essential, cargo, cgdb, chromium, clang, cmake, cython3, default-jdk, devscripts, edb-debugger, flasm, g++, gcc, gdb, geany, git, git-cola, golang, libnim-gintro-dev, meld, mono-devel, mono-runtime, nasm, neovim, nim, nodejs, npm, powershell, python3, python3-aiohttp, python3-keras, python3-matplotlib, python3-opencv, python3-pip, python3-requests, python3-venv, python3-virtualenv, qtcreator, sqlitebrowser, valgrind, zed
+Section: metapackages
+Priority: optional
+Description: AIOS tools: Development
+ Metapackage generated from the AIOS tool catalog.

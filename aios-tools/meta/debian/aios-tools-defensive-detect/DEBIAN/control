@@ -1,0 +1,11 @@
+Package: aios-tools-defensive-detect
+Source: aios-tools
+Version: 1.0
+Architecture: all
+Maintainer: AIOS Developers <devel@aios.invalid>
+Installed-Size: 7
+Depends: grokevt, sentrypeer
+Section: metapackages
+Priority: optional
+Description: AIOS tools: Defensive (detect)
+ Metapackage generated from the AIOS tool catalog.

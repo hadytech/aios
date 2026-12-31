@@ -1,0 +1,11 @@
+Package: aios-tools-information-gathering
+Source: aios-tools
+Version: 1.0
+Architecture: all
+Maintainer: AIOS Developers <devel@aios.invalid>
+Installed-Size: 7
+Depends: 0trace, 2ping, amap, arp-scan, arping, autorecon, braa, dmitry, dnsenum, dnsmap, dnsrecon, dnstracer, emailharvester, enum4linux, etherape, fierce, firewalk, fping, fragrouter, ftester, gobuster, hping3, ike-scan, inspy, instaloader, intrace, ismtp, lbd, legion, masscan, metagoofil, nbtscan, ncat, netcat-openbsd, netdiscover, netmask, nmapsi4, onesixtyone, p0f, patchleaks, python3-shodan, qsslcaudit, recon-ng, rocket, sherlock, smbclient, smbmap, smtp-user-enum, snmpcheck, ssldump, sslh, sslscan, sslyze, swaks, thc-ipv6, theharvester, tlssled, twofi, unicornscan, wafw00f, zenmap
+Section: metapackages
+Priority: optional
+Description: AIOS tools: Information gathering
+ Metapackage generated from the AIOS tool catalog.

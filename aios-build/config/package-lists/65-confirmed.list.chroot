@@ -1,0 +1,12 @@
+# Written by scripts/check-packages.sh from package-lists-maybe
+firmware-mediatek
+firmware-libertas
+firmware-intel-sound
+firmware-intel-graphics
+firmware-nvidia-gsp
+fwupd-amd64-signed
+gnome-bluetooth-sendto
+papers
+showtime
+thunderbird-l10n-uz
+libtss2-tcti-device0t64

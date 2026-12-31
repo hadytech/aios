@@ -2,8 +2,9 @@
 # Live session: the live user gets the AIOS accent and the installer in the dock.
 set -e
 mkdir -p /etc/skel/.config
-cat > /usr/share/glib-2.0/schemas/95_aios-live.gschema.override <<'G'
+cat > /usr/share/glib-2.0/schemas/99_aios-live.gschema.override <<'G'
 [org.gnome.shell]
-favorite-apps=['aios-install.desktop', 'org.mozilla.firefox.desktop', 'org.gnome.Nautilus.desktop', 'org.gnome.Console.desktop', 'org.gnome.Settings.desktop']
+favorite-apps=['aios-install.desktop', 'org.aios.Assistant.desktop', 'org.mozilla.firefox.desktop', 'org.gnome.Nautilus.desktop', 'org.gnome.Console.desktop', 'aios-yalp.desktop', 'aios-oy.desktop', 'org.aios.Tools.desktop', 'org.gnome.Settings.desktop']
+enabled-extensions=['aios-language@aios']
 G
 glib-compile-schemas /usr/share/glib-2.0/schemas

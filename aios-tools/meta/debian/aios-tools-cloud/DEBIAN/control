@@ -1,0 +1,11 @@
+Package: aios-tools-cloud
+Source: aios-tools
+Version: 1.0
+Architecture: all
+Maintainer: AIOS Developers <devel@aios.invalid>
+Installed-Size: 7
+Depends: arping, awscli, azure-cli, cloud-enum, cloudbrute, davtest, dirb, dirbuster, dmitry, dns2tcp, dnschef, dnsenum, dnsmap, etherwake, fping, godoh, hping3, iodine, isr-evilgrade, joomscan, medusa, metasploit-framework, netdiscover, netexec, node-aws4, p0f, rclone, rsync, s3backer, s3scanner, sbd, siege, skipfish, socat, sqlninja, sqlsus, syft, t50, tcpdump, thc-ipv6, thc-ssl-dos, traceroute, trufflehog, webshells, websploit, weevely, whatweb, whois
+Section: metapackages
+Priority: optional
+Description: AIOS tools: Cloud
+ Metapackage generated from the AIOS tool catalog.

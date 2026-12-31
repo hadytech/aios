@@ -15,9 +15,11 @@ StateDirectoryMode=0700
 # Offline by design: no network at all, not even loopback to the host.
 PrivateNetwork=yes
 IPAddressDeny=any
-RestrictAddressFamilies=AF_UNIX
+# llama-server listens on 127.0.0.1 inside the private namespace, so it needs AF_INET; loopback only is allowed.
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+IPAddressAllow=127.0.0.0/8 ::1/128
+Environment=LD_LIBRARY_PATH=/usr/lib/aios/runtime/lib
 # Keep the desktop smooth on 8 GB: a hard memory ceiling, low CPU and IO priority.
-MemoryHigh=3G
 MemoryMax=3584M
 MemorySwapMax=0
 CPUWeight=40
@@ -39,7 +41,7 @@ ProtectControlGroups=yes
 ProtectClock=yes
 ProtectHostname=yes
 ProtectProc=invisible
-ProcSubset=pid
+ProcSubset=all
 NoNewPrivileges=yes
 CapabilityBoundingSet=
 AmbientCapabilities=

@@ -1,0 +1,9 @@
+// The language changer in the top bar sets the language of the whole computer. The person sitting at
+// this computer, who is an administrator (sudo group), may do that without typing the password again.
+polkit.addRule(function(action, subject) {
+    if ((action.id == "org.freedesktop.locale1.set-locale" ||
+         action.id == "org.freedesktop.locale1.set-keyboard") &&
+        subject.active == true && subject.local == true && subject.isInGroup("sudo")) {
+        return polkit.Result.YES;
+    }
+});

@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=About AIOS
+Name[uz]=AIOS haqida
+Name[tk]=AIOS barada
+Comment=AIOS - Orqoyin Computer Operating System. Social pages and support.
+Comment[uz]=AIOS - Orqoyin Kompyuter Operatsion Tizimi. Ijtimoiy tarmoqlar va qöllab-quvvatlaş.
+Comment[tk]=AIOS - Orqoyin Kompýuter Operasion Ulgamy. Sosial sahypalar we goldaw.
+Exec=aios-about
+Icon=org.aios.Assistant
+Categories=Utility;GTK;
+Keywords=about;AIOS;support;orqoyin;
+StartupNotify=true

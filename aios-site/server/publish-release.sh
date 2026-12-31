@@ -16,6 +16,7 @@ json.dump(r, open(p, "w"), ensure_ascii=False, indent=2)
 PY
 python3 "$H/src/build.py"
 rsync -a --partial --progress "$WORK/" "$DEST/download/"
-rsync -a --exclude download/ --exclude debian/ "$H/public/" "$DEST/"
+rsync -a --exclude /download/ --exclude /debian/ "$H/public/" "$DEST/"
+install -m 644 "$H/public/download/index.html" "$DEST/download/index.html"
 rm -rf "$WORK"
 echo "Released $(basename "$ISO") ($SIZE)"

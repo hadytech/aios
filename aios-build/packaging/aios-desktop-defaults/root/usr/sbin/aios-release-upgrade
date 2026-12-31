@@ -63,7 +63,7 @@ update-grub
 fail=0
 grep -q '^ID=aios' /usr/lib/os-release || fail=1
 grep -q "VERSION_CODENAME=$NEW" /usr/lib/os-release || fail=1
-locale -a | grep -qi 'uz_UZ.utf8@xorazm' || fail=1
+locale -a | grep -qi 'uz_UZ.utf8' || fail=1
 grep -q '<name>aios</name>' /usr/share/X11/xkb/rules/evdev.xml || fail=1
 [ -d /usr/share/locale/uz@aios ] || fail=1
 if [ "$fail" = 0 ]; then

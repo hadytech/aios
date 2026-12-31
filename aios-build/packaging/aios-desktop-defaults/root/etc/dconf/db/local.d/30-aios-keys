@@ -1,0 +1,27 @@
+# AIOS keys that must always work. They are locked (locks/30-aios-keys): no setting, extension or
+# program of the person can take them away.
+#   Super+T, Ctrl+Alt+T  open a terminal
+#   Super+R              restart the computer now
+#   Super+K              turn the computer off now
+[org/gnome/settings-daemon/plugins/media-keys]
+custom-keybindings=['/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/aios-voice/', '/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/aios-assistant/', '/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/aios-reboot/', '/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/aios-poweroff/', '/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/aios-terminal/', '/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/aios-terminal2/']
+
+[org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/aios-reboot]
+name='Restart now'
+command='systemctl reboot -i'
+binding='<Super>r'
+
+[org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/aios-poweroff]
+name='Turn off now'
+command='systemctl poweroff -i'
+binding='<Super>k'
+
+[org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/aios-terminal]
+name='Terminal'
+command='sh -c "kgx || x-terminal-emulator"'
+binding='<Super>t'
+
+[org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/aios-terminal2]
+name='Terminal'
+command='sh -c "kgx || x-terminal-emulator"'
+binding='<Primary><Alt>t'

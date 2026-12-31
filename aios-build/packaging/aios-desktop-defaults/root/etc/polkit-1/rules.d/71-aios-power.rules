@@ -1,0 +1,13 @@
+// Super+R (restart) and Super+K (turn off) must work no matter what: even with another person logged
+// in or a program asking the system to wait ("inhibitors"). Only the person sitting at this computer.
+polkit.addRule(function(action, subject) {
+    if (subject.active == true && subject.local == true &&
+        (action.id == "org.freedesktop.login1.reboot" ||
+         action.id == "org.freedesktop.login1.reboot-multiple-sessions" ||
+         action.id == "org.freedesktop.login1.reboot-ignore-inhibit" ||
+         action.id == "org.freedesktop.login1.power-off" ||
+         action.id == "org.freedesktop.login1.power-off-multiple-sessions" ||
+         action.id == "org.freedesktop.login1.power-off-ignore-inhibit")) {
+        return polkit.Result.YES;
+    }
+});

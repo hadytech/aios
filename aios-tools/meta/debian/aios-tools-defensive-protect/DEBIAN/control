@@ -1,0 +1,11 @@
+Package: aios-tools-defensive-protect
+Source: aios-tools
+Version: 1.0
+Architecture: all
+Maintainer: AIOS Developers <devel@aios.invalid>
+Installed-Size: 7
+Depends: clamav, cryptsetup, cryptsetup-initramfs, cryptsetup-nuke-password, fwbuilder
+Section: metapackages
+Priority: optional
+Description: AIOS tools: Defensive (protect)
+ Metapackage generated from the AIOS tool catalog.

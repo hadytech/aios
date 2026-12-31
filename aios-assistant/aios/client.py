@@ -14,7 +14,7 @@ ERRORS = {
     "model-error": N_("The AI model stopped with an error."),
     "bad-request": N_("The request could not be read."),
     "cancelled": N_("Stopped."),
-    "no-service": N_("The AI service is not running."),
+    "no-service": N_("The AI is starting. Please try again in a few seconds."),
 }
 
 
@@ -44,6 +44,14 @@ class Assistant:
         elif name == "Failed":
             self.handlers.pop(rid, None)
             on_error and on_error(params.unpack()[1])
+
+    def warm_up(self):
+        """Wake the AI service now (D-Bus activation) so the first question does not wait for it."""
+        try:
+            self.bus.call(BUS_NAME, OBJ_PATH, IFACE, "Status", None, GLib.VariantType("(a{sv})"),
+                          Gio.DBusCallFlags.NONE, 20000, None, lambda *a: None)
+        except GLib.Error:
+            pass
 
     def _call(self, method, args, sig_out):
         return self.bus.call_sync(BUS_NAME, OBJ_PATH, IFACE, method, args,

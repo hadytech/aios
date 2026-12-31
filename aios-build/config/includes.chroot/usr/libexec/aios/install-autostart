@@ -1,0 +1,4 @@
+#!/bin/sh
+# Start the installer by itself when the "AIOS: install" boot entry was chosen (aios.install on the kernel command line).
+grep -qw aios.install /proc/cmdline || exit 0
+exec calamares-install-debian

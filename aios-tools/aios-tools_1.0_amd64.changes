@@ -1,0 +1,145 @@
+Format: 1.8
+Date: Tue, 29 Dec 2026 13:30:00 +0000
+Source: aios-tools
+Binary: aios-tools-ai aios-tools-automotive aios-tools-cloud aios-tools-crypto-and-steganography aios-tools-database aios-tools-default aios-tools-defensive-detect aios-tools-defensive-identify aios-tools-defensive-protect aios-tools-defensive-recover aios-tools-defensive-respond aios-tools-development aios-tools-everything aios-tools-exploitation aios-tools-forensics aios-tools-fuzzing aios-tools-general aios-tools-hardware aios-tools-information-gathering aios-tools-passwords aios-tools-post-exploitation aios-tools-privacy-and-crypto aios-tools-reporting aios-tools-reverse-engineering aios-tools-sniffing-and-spoofing aios-tools-social-engineering aios-tools-voip aios-tools-vulnerability-analysis aios-tools-web-application aios-tools-windows-resources aios-tools-wireless
+Architecture: all
+Version: 1.0
+Distribution: trixie
+Urgency: medium
+Maintainer: AIOS Developers <devel@aios.invalid>
+Changed-By: AIOS Developers <devel@aios.invalid>
+Description:
+ aios-tools-ai - AIOS tools: AI
+ aios-tools-automotive - AIOS tools: Automotive
+ aios-tools-cloud - AIOS tools: Cloud
+ aios-tools-crypto-and-steganography - AIOS tools: Crypto and steganography
+ aios-tools-database - AIOS tools: Database
+ aios-tools-default - AIOS default pentest and security tools
+ aios-tools-defensive-detect - AIOS tools: Defensive (detect)
+ aios-tools-defensive-identify - AIOS tools: Defensive (identify)
+ aios-tools-defensive-protect - AIOS tools: Defensive (protect)
+ aios-tools-defensive-recover - AIOS tools: Defensive (recover)
+ aios-tools-defensive-respond - AIOS tools: Defensive (respond)
+ aios-tools-development - AIOS tools: Development
+ aios-tools-everything - Every shippable AIOS tool
+ aios-tools-exploitation - AIOS tools: Exploitation
+ aios-tools-forensics - AIOS tools: Forensics
+ aios-tools-fuzzing - AIOS tools: Fuzzing
+ aios-tools-general - AIOS tools: General
+ aios-tools-hardware - AIOS tools: Hardware
+ aios-tools-information-gathering - AIOS tools: Information gathering
+ aios-tools-passwords - AIOS tools: Passwords
+ aios-tools-post-exploitation - AIOS tools: Post exploitation
+ aios-tools-privacy-and-crypto - AIOS tools: Privacy and crypto
+ aios-tools-reporting - AIOS tools: Reporting
+ aios-tools-reverse-engineering - AIOS tools: Reverse engineering
+ aios-tools-sniffing-and-spoofing - AIOS tools: Sniffing and spoofing
+ aios-tools-social-engineering - AIOS tools: Social engineering
+ aios-tools-voip - AIOS tools: VoIP
+ aios-tools-vulnerability-analysis - AIOS tools: Vulnerability analysis
+ aios-tools-web-application - AIOS tools: Web application
+ aios-tools-windows-resources - AIOS tools: Windows resources
+ aios-tools-wireless - AIOS tools: Wireless
+Changes:
+ aios-tools (1.0) trixie; urgency=medium
+ .
+   * First AIOS tool metapackages, from the Kali and Parrot tool lists.
+Checksums-Sha1:
+ 77f70912ebeafe95d8315bd453a78b34be15c9d8 1112 aios-tools-ai_1.0_all.deb
+ 910f32ca1fcc5b6bff50042d054a81d96d5cb654 1152 aios-tools-automotive_1.0_all.deb
+ 48f6733d550670a9500915c9fc7e4e29409167a9 1380 aios-tools-cloud_1.0_all.deb
+ f82f3272ee81d8fab2c8d6d3a4ad3e7b723e2b19 1184 aios-tools-crypto-and-steganography_1.0_all.deb
+ 3ecaabb72cedf7e19049344e9af30584e71f33c4 1180 aios-tools-database_1.0_all.deb
+ f9dbd9fdc41737acea0f325c64a88cecb3e58b5e 2356 aios-tools-default_1.0_all.deb
+ d560f787d9f4a0d9770ca8b2ddd25ab0ec216539 1148 aios-tools-defensive-detect_1.0_all.deb
+ 4c73ed030c2d68d8608eeeba0267ffd20bdc9c1b 1244 aios-tools-defensive-identify_1.0_all.deb
+ 66fe1c7b8c987503340655adf6dd6ff5734df192 1180 aios-tools-defensive-protect_1.0_all.deb
+ d379544e7c18c583aeb19cef2f1c45b964b0ebae 1188 aios-tools-defensive-recover_1.0_all.deb
+ 7fc078a37702fa9de2caa7351db05579cb39d8f8 1184 aios-tools-defensive-respond_1.0_all.deb
+ c1c1e2ed33e57e7d7589116e64dda269cc70818b 1356 aios-tools-development_1.0_all.deb
+ 76e0eb292e720ab132ea811be6a74c2339d857ef 5244 aios-tools-everything_1.0_all.deb
+ f06cc2967f1bd606aac8ad8813e129aeb8aaa988 1356 aios-tools-exploitation_1.0_all.deb
+ 70f0f3fc26f54881aec8bbf82f5960c2f3c27446 1716 aios-tools-forensics_1.0_all.deb
+ e0dfa7451d7ed89a0d47039a2b0b951591c54371 1136 aios-tools-fuzzing_1.0_all.deb
+ 2805df87b68b3b98cbed788a36940c323016be1f 3096 aios-tools-general_1.0_all.deb
+ d6886ab54733b9f81ebc6257be87053d59ee1646 1188 aios-tools-hardware_1.0_all.deb
+ 5317b0074a7ac0ce218c346cc2dcb6d1341ec2d0 1476 aios-tools-information-gathering_1.0_all.deb
+ 5eae61f20ad288feb7c2a901c2529bb54f1e1b2e 1412 aios-tools-passwords_1.0_all.deb
+ 730f7c0baea4f49094b31c5bb880f76f548fe767 1384 aios-tools-post-exploitation_1.0_all.deb
+ 02b077de7fd9e258c03c8873e86e907deacee1d6 1228 aios-tools-privacy-and-crypto_1.0_all.deb
+ d69e0839cd859ba4ad45ab149030a1271d46af9f 1176 aios-tools-reporting_1.0_all.deb
+ cd89c9d1575026e8337a34218a2f9df2a84aac2e 1264 aios-tools-reverse-engineering_1.0_all.deb
+ bcc3374bbffc65963fabed556a85db601c046229 1336 aios-tools-sniffing-and-spoofing_1.0_all.deb
+ 8a61e8235a36944614649d7acd40d6138b99759d 1156 aios-tools-social-engineering_1.0_all.deb
+ 1c8e4acc6d16e48510ed68e64dae4283ec97c6de 1224 aios-tools-voip_1.0_all.deb
+ 67f757655b93819c7799a5944ae6e45675602763 1380 aios-tools-vulnerability-analysis_1.0_all.deb
+ 891c98d43d8f54e745554b3f4828d25bf7e22b5a 1564 aios-tools-web-application_1.0_all.deb
+ ed9fe6aa5cd35c1341143f3d9003955aaf2b394d 1240 aios-tools-windows-resources_1.0_all.deb
+ b739427a203d93b4ec1970cc5399ff6c1d0dafee 1420 aios-tools-wireless_1.0_all.deb
+ 5891f722ad0a20c8c6bff7ec13fe4a7b7a956050 13823 aios-tools_1.0_amd64.buildinfo
+Checksums-Sha256:
+ 1c1823d6b3771b4e840905639b7bf2876ccc03e0b682d4652d7bae7b1815135d 1112 aios-tools-ai_1.0_all.deb
+ f7d63f80d6d856b8c7360404f265a0cc732be914509ee730cb2990aee5ddfab0 1152 aios-tools-automotive_1.0_all.deb
+ 25de9c42885d8994e632432cc732294dc8245c52f0122a7636201cd7107e1c58 1380 aios-tools-cloud_1.0_all.deb
+ a69c5f8c88621afae1291e800aa3d965a6ba93b8b2413805d1fa609e1a19b0bc 1184 aios-tools-crypto-and-steganography_1.0_all.deb
+ 3ef5e382c9233531a7c80afaa97c20ff313bbc5ad9501b27f34df7269da67e2d 1180 aios-tools-database_1.0_all.deb
+ 896feb95938eda046d037305055c0bd66839fc556fc60b81db0eb3a368b31285 2356 aios-tools-default_1.0_all.deb
+ 0a27fca4ba9441398b53831c6318adb54e68bef57df41be1733878730311a8c8 1148 aios-tools-defensive-detect_1.0_all.deb
+ 8ba28b6dcc7ccc7d04a34fb89e3119acedb351067d6145aaeb2367ddea4eafcd 1244 aios-tools-defensive-identify_1.0_all.deb
+ 68431e44f38ab571c6d8a9b0436f4cff655541589f5d240392616026c2645f8f 1180 aios-tools-defensive-protect_1.0_all.deb
+ a342c15fd5a00c4018af1df16ea648fb7aac4b93456bc1431d4b78c95f06a3fd 1188 aios-tools-defensive-recover_1.0_all.deb
+ 4b178b1db83f47abc193d8c1ffd3221bf61c792a7328c5b6860027176fcbf251 1184 aios-tools-defensive-respond_1.0_all.deb
+ 8cbfe026cf49976d6030768b4ed3044807f86939e32fb5988e1ea3751fd28fb9 1356 aios-tools-development_1.0_all.deb
+ 4844e7bac5d8e1da40b6959d74dcab2b868f2bab91a59026119c0d920dc3fc84 5244 aios-tools-everything_1.0_all.deb
+ 697cfa4914e87f243e55f67510a7e82832d017735abf24d632ab70216fd472c3 1356 aios-tools-exploitation_1.0_all.deb
+ aa6a2dd0c44240fbf3f21ae82498c306f327556745479573ed3708ad0c6dc3d7 1716 aios-tools-forensics_1.0_all.deb
+ 47fab7cd1f27d777a78187a573d2d7016163074401933baa583ca1f2ed341aef 1136 aios-tools-fuzzing_1.0_all.deb
+ 7b511340e30c63e29d1ef65aaa78e78b1d3ec095f0bb89ce739300772e3dc820 3096 aios-tools-general_1.0_all.deb
+ 8453d6e2854cdf4e759e10bca03e86c80498a9734b4480a746c9a3694252c9d0 1188 aios-tools-hardware_1.0_all.deb
+ b04dba5d37d136cf68a28bcbe285f320793acf62adcce72c196372458dc901b8 1476 aios-tools-information-gathering_1.0_all.deb
+ cf2384876b4f4fa802939f129447f68270a5cc35b56423bf6c7371a104e3042f 1412 aios-tools-passwords_1.0_all.deb
+ 18385b6765ff2963fe9289bdbed997077a0178dc8e29a515bbce09e98b7847a8 1384 aios-tools-post-exploitation_1.0_all.deb
+ ff5d46399f98dc8f3254f3ecfbc477a6e36b9e5a905b3b748394371ab3894a7c 1228 aios-tools-privacy-and-crypto_1.0_all.deb
+ 4036c8adb4b880d5ad8b86141a3c9cf4cc5031c79f05a71434897abaf6e238d3 1176 aios-tools-reporting_1.0_all.deb
+ 9fb77a9fe60ff801a7bf741cbc439494bd47a32a32b9b7ff598279ac89792e19 1264 aios-tools-reverse-engineering_1.0_all.deb
+ 0fa6863c426d51b6e0d713b979f8ae948a167471c0084a465b75bc5211302863 1336 aios-tools-sniffing-and-spoofing_1.0_all.deb
+ 63a0a254f5047299fc28bf2b4005a70be9bf8a55521b4953646beac2ac256282 1156 aios-tools-social-engineering_1.0_all.deb
+ b3cce2baeba5262b33bed7cc91385bdc5c60352ae436d41099a05d9e1b37508e 1224 aios-tools-voip_1.0_all.deb
+ a1077be9cb70bcc0887a395b54b47824f18ff84c4aadc055e328a80e384e8df8 1380 aios-tools-vulnerability-analysis_1.0_all.deb
+ 37b6ed2b76da873a796144300fb3bd57f35ce0ed7267f44ff545c79edafce7ef 1564 aios-tools-web-application_1.0_all.deb
+ bfea9a25cdd1cb2cacfca2b1dce9be9065916539f56d9fb8b74992132b261542 1240 aios-tools-windows-resources_1.0_all.deb
+ 1154267e36c5a71721d2815ef6ddbc91f70d4e0242cb3e0fc938eedbab38551e 1420 aios-tools-wireless_1.0_all.deb
+ a7e9ba6bf6a5202260d0397c62fd45e210336d765a161ec57220b11cb2a4d53a 13823 aios-tools_1.0_amd64.buildinfo
+Files:
+ 2af91b4c0f7ef79e4c9a36c7dd573044 1112 metapackages optional aios-tools-ai_1.0_all.deb
+ 127cb6d20c730da121d6fc127ad5ca0f 1152 metapackages optional aios-tools-automotive_1.0_all.deb
+ 9c539dcda0001183cf47ea69ab30e8cd 1380 metapackages optional aios-tools-cloud_1.0_all.deb
+ f19637e90b915b014355a594bc62e7b8 1184 metapackages optional aios-tools-crypto-and-steganography_1.0_all.deb
+ fd2780ae620331cbf4e23237eacecb6e 1180 metapackages optional aios-tools-database_1.0_all.deb
+ 96440126a8789c13445248d7fff92470 2356 metapackages optional aios-tools-default_1.0_all.deb
+ 8a31e8fc72f6f9295972871ced9cee58 1148 metapackages optional aios-tools-defensive-detect_1.0_all.deb
+ 2b2e57c712cc29c6535d34cd5c19ff3a 1244 metapackages optional aios-tools-defensive-identify_1.0_all.deb
+ fe698fb3c3c12451b698932aa65da0ff 1180 metapackages optional aios-tools-defensive-protect_1.0_all.deb
+ c96a8fa31c37499bfe7cf0d180d0f3cc 1188 metapackages optional aios-tools-defensive-recover_1.0_all.deb
+ 7c673011b41d9a95cf61ffaae6e10fb5 1184 metapackages optional aios-tools-defensive-respond_1.0_all.deb
+ 0ccaa7363c05425406654a81d1e32d57 1356 metapackages optional aios-tools-development_1.0_all.deb
+ b709a6f8828602b83d055d5918c4867d 5244 metapackages optional aios-tools-everything_1.0_all.deb
+ 03adc98f026e452867ad13a8b69ad046 1356 metapackages optional aios-tools-exploitation_1.0_all.deb
+ 26d9675d283ba083eb63137e38b9b703 1716 metapackages optional aios-tools-forensics_1.0_all.deb
+ 2e9e0bb2340b90169fb24f6c6b770e4d 1136 metapackages optional aios-tools-fuzzing_1.0_all.deb
+ 4d01b7883fed70af043a61ae3557669d 3096 metapackages optional aios-tools-general_1.0_all.deb
+ 8d5e48d7c7838dde61090e5a8de4e9fa 1188 metapackages optional aios-tools-hardware_1.0_all.deb
+ 3eed05e8d4d5fc0d8dcac89ae2511aa2 1476 metapackages optional aios-tools-information-gathering_1.0_all.deb
+ 590311051f617afdabbc593ba14497aa 1412 metapackages optional aios-tools-passwords_1.0_all.deb
+ b4b1befbce34f3928032dc82790e64b9 1384 metapackages optional aios-tools-post-exploitation_1.0_all.deb
+ b2bdd27b3204b24180bf702662485392 1228 metapackages optional aios-tools-privacy-and-crypto_1.0_all.deb
+ ec723e39ff2a1fcf5bfdda8d85a3a051 1176 metapackages optional aios-tools-reporting_1.0_all.deb
+ 2d9f867f6b68d616f4dc3253d9848b8b 1264 metapackages optional aios-tools-reverse-engineering_1.0_all.deb
+ 9f6b9186ad02825abfd3d5b3947da032 1336 metapackages optional aios-tools-sniffing-and-spoofing_1.0_all.deb
+ 69ed86ebb78ea582687634bf5f6ebffa 1156 metapackages optional aios-tools-social-engineering_1.0_all.deb
+ fd6f4b914cffcb447e3f617f5e988b5f 1224 metapackages optional aios-tools-voip_1.0_all.deb
+ 9b526936180eb44774bf74c3767a18df 1380 metapackages optional aios-tools-vulnerability-analysis_1.0_all.deb
+ 25bd3b3f75913fde99a79461f6ead74f 1564 metapackages optional aios-tools-web-application_1.0_all.deb
+ 17cd562486caad97efd9fb25dd5556b5 1240 metapackages optional aios-tools-windows-resources_1.0_all.deb
+ dde5dbf968f9f75476c020a55a84d8ab 1420 metapackages optional aios-tools-wireless_1.0_all.deb
+ 7533bd1ea21b2f9557ab08758cd8678f 13823 metapackages optional aios-tools_1.0_amd64.buildinfo

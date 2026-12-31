@@ -11,4 +11,5 @@ else
     elif [ "$kb" -ge 11000000 ]; then max=6G
     else max=3584M; fi
 fi
-[ -n "$max" ] && systemctl set-property --runtime aiosd.service MemoryMax="$max" || true
+# a lower high mark than the max makes the kernel squeeze the model file in and out of memory: keep them equal
+[ -n "$max" ] && systemctl set-property --runtime aiosd.service MemoryMax="$max" MemoryHigh="$max" || true

@@ -1,0 +1,178 @@
+#!/usr/bin/python3
+"""AIOS tools helper (runs as root through pkexec, started by the AIOS Tools app).
+
+  tools-helper install NAME [NAME ...]      install the packages and report progress as JSON lines
+  tools-helper kali                          make Kali's repository available at a very low priority
+
+Every line printed is one JSON object: {"ev": "stage"|"pkg"|"progress"|"log"|"done", ...}.
+"""
+import json, os, re, subprocess, sys, threading
+
+APT = ["apt-get", "-y", "-q", "--no-install-recommends", "-o", "DPkg::Lock::Timeout=900", "-o", "APT::Color=0",
+       "-o", "Dpkg::Options::=--force-confdef", "-o", "Dpkg::Options::=--force-confold"]
+ENV = dict(os.environ, DEBIAN_FRONTEND="noninteractive", APT_LISTCHANGES_FRONTEND="none", NEEDRESTART_MODE="a", LC_ALL="C")
+KEYRING = "/usr/share/keyrings/kali-archive-keyring.gpg"
+lock = threading.Lock()
+
+
+def emit(**kw):
+    with lock:
+        print(json.dumps(kw, ensure_ascii=False), flush=True)
+
+
+def run(cmd, **kw):
+    return subprocess.run(cmd, env=ENV, capture_output=True, text=True, **kw)
+
+
+def kali():
+    if os.path.exists("/etc/apt/sources.list.d/kali-aios.sources"):
+        return True
+    emit(ev="stage", text="kali-key")
+    r = run(["curl", "-fsSL", "--max-time", "60", "https://archive.kali.org/archive-key.asc", "-o", "/tmp/kali-key.asc"])
+    if r.returncode:
+        emit(ev="log", line="Could not get the Kali key: " + r.stderr.strip())
+        return False
+    g = subprocess.run(["gpg", "--dearmor"], stdin=open("/tmp/kali-key.asc", "rb"), capture_output=True)
+    if g.returncode or not g.stdout:
+        return False
+    open(KEYRING, "wb").write(g.stdout)
+    os.chmod(KEYRING, 0o644)
+    open("/etc/apt/sources.list.d/kali-aios.sources", "w").write(
+        "# Added by AIOS to install Kali-only tools. Priority 10: never used for anything AIOS already has.\n"
+        "Types: deb\nURIs: http://http.kali.org/kali\nSuites: kali-rolling\nComponents: main contrib non-free non-free-firmware\n"
+        f"Signed-By: {KEYRING}\n")
+    open("/etc/apt/preferences.d/kali-aios", "w").write("Package: *\nPin: release o=Kali\nPin-Priority: 10\n")
+    return True
+
+
+def candidates(names):
+    """Packages that have an installable version, from one apt-cache call."""
+    out, cur = set(), None
+    for l in run(["apt-cache", "policy"] + names).stdout.splitlines():
+        if l and not l.startswith(" "):
+            cur = l.split(":")[0].strip()
+        elif l.strip().startswith("Candidate:") and "(none)" not in l:
+            out.add(cur)
+    return out
+
+
+def only_kali(names):
+    """Packages that only Kali's repository carries."""
+    src = {}
+    for l in run(["apt-cache", "madison"] + names).stdout.splitlines():
+        parts = [x.strip() for x in l.split("|")]
+        if len(parts) >= 3:
+            src.setdefault(parts[0], []).append(parts[2])
+    return {n for n, v in src.items() if v and all("kali" in x.lower() for x in v)}
+
+
+def apt_install(names, offset, total):
+    """One apt run for a group of packages; relays apt's own progress."""
+    rfd, wfd = os.pipe()
+    cmd = APT + ["-o", f"APT::Status-Fd={wfd}", "install"] + names
+    p = subprocess.Popen(cmd, env=ENV, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, pass_fds=(wfd,))
+    os.close(wfd)
+
+    def status():
+        with os.fdopen(rfd) as f:
+            for line in f:
+                parts = line.strip().split(":", 3)
+                if len(parts) >= 3 and parts[0] in ("dlstatus", "pmstatus"):
+                    try:
+                        pct = float(parts[2])
+                    except ValueError:
+                        continue
+                    # download is the first 40 percent of a group, installing the rest
+                    g = pct * 0.4 if parts[0] == "dlstatus" else 40 + pct * 0.6
+                    emit(ev="progress", pct=round((offset + g / 100.0 * len(names)) / total * 100, 1),
+                         phase="download" if parts[0] == "dlstatus" else "install")
+    t = threading.Thread(target=status, daemon=True)
+    t.start()
+    for line in p.stdout:
+        line = line.rstrip("\n")
+        emit(ev="log", line=line)
+        m = re.match(r"^Get:\d+ \S+ \S+ \S+ (\S+) \S+ (\S+)", line)
+        if m:
+            emit(ev="pkg", name=m.group(1), state="downloading", version=m.group(2))
+        m = re.match(r"^Unpacking (\S+?)(?::\S+)? \((\S+?)\)", line)
+        if m:
+            emit(ev="pkg", name=m.group(1), state="installing", version=m.group(2))
+        m = re.match(r"^Setting up (\S+?)(?::\S+)? \((\S+?)\)", line)
+        if m:
+            emit(ev="pkg", name=m.group(1), state="done", version=m.group(2))
+    p.wait()
+    t.join(timeout=2)
+    return p.returncode
+
+
+def install(names):
+    emit(ev="stage", text="prepare")
+    subprocess.run(["systemctl", "stop", "aios-tools-fetch.service"], capture_output=True)
+    subprocess.run(["dpkg", "--configure", "-a", "--force-confdef", "--force-confold"], env=ENV, capture_output=True)
+    run(APT + ["-f", "install"])
+    emit(ev="stage", text="update")
+    run(APT + ["update"])
+    have = candidates(names)
+    if len(have) < len(names) and kali():
+        emit(ev="stage", text="update")
+        run(APT + ["update"])
+        have = candidates(names)
+    cand = [n for n in names if n in have]
+    for n in set(names) - set(cand):
+        emit(ev="pkg", name=n, state="unavailable")
+    kal = only_kali(cand)
+    deb = [n for n in cand if n not in kal]
+    total = len(deb) + len(kal)
+    ok = bad = 0
+    emit(ev="stage", text="install")
+    done = 0
+    for i in range(0, len(deb), 20):
+        group = deb[i:i + 20]
+        for n in group:
+            emit(ev="pkg", name=n, state="queued")
+        rc = apt_install(group, done, max(1, total))
+        done += len(group)
+        if rc != 0:      # retry one by one so one bad package does not stop the rest
+            for n in group:
+                if run(["dpkg", "-s", n]).returncode == 0:
+                    ok += 1
+                    emit(ev="pkg", name=n, state="done")
+                elif apt_install([n], done - 1, max(1, total)) != 0:
+                    bad += 1
+                    emit(ev="pkg", name=n, state="failed")
+                else:
+                    ok += 1
+        else:
+            ok += len(group)
+    for n in sorted(kal):
+        plan = run(APT[:3] + ["-s", "--no-install-recommends", "install", n]).stdout
+        if re.search(r"^(Remv|Purg) ", plan, re.M) or re.search(r"^Inst [^ ]+ \[", plan, re.M):
+            emit(ev="pkg", name=n, state="skipped")
+            done += 1
+            continue
+        emit(ev="pkg", name=n, state="queued")
+        if apt_install([n], done, max(1, total)) == 0:
+            ok += 1
+        else:
+            bad += 1
+            emit(ev="pkg", name=n, state="failed")
+        done += 1
+    emit(ev="progress", pct=100.0, phase="install")
+    emit(ev="done", ok=ok, failed=bad)
+
+
+def main():
+    if os.geteuid() != 0 or len(sys.argv) < 2:
+        print("run through pkexec: tools-helper install NAME...", file=sys.stderr)
+        return 2
+    if sys.argv[1] == "install":
+        names = [n for n in sys.argv[2:] if re.fullmatch(r"[a-z0-9][a-z0-9+.-]*", n)]
+        install(names)
+        return 0
+    if sys.argv[1] == "kali":
+        return 0 if kali() else 1
+    return 2
+
+
+if __name__ == "__main__":
+    sys.exit(main())

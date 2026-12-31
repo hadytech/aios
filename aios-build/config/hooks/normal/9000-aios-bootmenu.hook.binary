@@ -38,7 +38,7 @@ out += '  else\n'
 for b in ("/live/memtest.bin", "/live/memtest"):
     out += '    if [ -f %s ]; then\n      menuentry "%s" {\n        linux16 %s\n      }\n    fi\n' % (b, mt, b)
 out += '  fi\n}\n'
-out += 'if [ "$grub_platform" = "efi" ]; then\n  menuentry "UEFI sazlamaları" {\n    fwsetup\n  }\nfi\n'
+out += 'if [ "$grub_platform" = "efi" ]; then\n  menuentry "UEFİ sazlamaları" {\n    fwsetup\n  }\nfi\n'
 
 open(p, "w", encoding="utf-8").write(out)
 print("AIOS boot menu written:", kernel, initrd)

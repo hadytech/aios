@@ -1,0 +1,11 @@
+Package: aios-tools-reverse-engineering
+Source: aios-tools
+Version: 1.0
+Architecture: all
+Maintainer: AIOS Developers <devel@aios.invalid>
+Installed-Size: 7
+Depends: apktool, bpf-linker, bytecode-viewer, clang, dex2jar, edb-debugger, firmware-mod-kit, gdb, ghidra, jadx, javasnoop, jd-gui, metasploit-framework, recstudio, rizin, rizin-cutter, rz-ghidra, smali
+Section: metapackages
+Priority: optional
+Description: AIOS tools: Reverse engineering
+ Metapackage generated from the AIOS tool catalog.

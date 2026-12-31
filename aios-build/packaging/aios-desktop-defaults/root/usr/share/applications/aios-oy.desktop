@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=orqoyoutube
+Name[uz]=orqoyoutube
+Name[tk]=orqoyoutube
+Comment=YouTube in the terminal: video, lyrics, downloads
+Comment[uz]=Terminalda YouTube: video, qöşiq söyleri, yükläb alış
+Comment[tk]=Terminalda YouTube: wideo, aýdym sözleri, ýüklemek
+Exec=kgx -- env YT_ALPHABET=new oy
+Icon=aios-oy
+Categories=AudioVideo;Video;Network;
+Keywords=youtube;oy;video;music;
+StartupNotify=true

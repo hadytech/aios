@@ -1,0 +1,11 @@
+Package: aios-tools-privacy-and-crypto
+Source: aios-tools
+Version: 1.0
+Architecture: all
+Maintainer: AIOS Developers <devel@aios.invalid>
+Installed-Size: 7
+Depends: anonsurf, anonsurf-cli, anonsurf-gtk, cryfs, encryptpad, gocryptfs, mat2, nyx, onioncircuits, onionshare, seahorse, sirikali, tor, zulucrypt-cli, zulucrypt-gui, zulumount-gui, zulupolkit
+Section: metapackages
+Priority: optional
+Description: AIOS tools: Privacy and crypto
+ Metapackage generated from the AIOS tool catalog.

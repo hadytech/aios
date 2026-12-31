@@ -657,3 +657,273 @@ msgstr "Rugsat bermek"
 #. AIOS USB, Dec 29 2026
 msgid "Keep blocked"
 msgstr "Petikli goýmak"
+
+msgid "%d cores"
+msgstr "%d ýadro"
+
+msgid "%s free"
+msgstr "%s boş"
+
+msgid "%s of %s used"
+msgstr "%s / %s ulanylýar"
+
+msgid "AI on this computer"
+msgstr "Bu kompýuterdäki AI"
+
+msgid "AIOS - Orqoyin Computer Operating System with primitive offline AI"
+msgstr "AIOS - Orqoyin Kompýuter Operasion Ulgamy, ýönekeý offline AI bilen"
+
+msgid "About AIOS"
+msgstr "AIOS barada"
+
+msgid "Answering…"
+msgstr "Jogap berilýär…"
+
+msgid "Assistant"
+msgstr "Kömekçi"
+
+msgid "Battery %.0f%%"
+msgstr "Batareýa %.0f%%"
+
+msgid "CARD HOLDER"
+msgstr "KARTYŇ EÝESI"
+
+msgid "Card number copied"
+msgstr "Kartyň belgisi göçürildi"
+
+msgid "Computer"
+msgstr "Kompýuter"
+
+msgid "Copy the %s card number"
+msgstr "%s kartyň belgisini göçür"
+
+msgid "Disk"
+msgstr "Disk"
+
+msgid "Explain the command: ls -la"
+msgstr "Buýrugy düşündiriň: ls -la"
+
+msgid "FOLLOW US  ·  @orqoyinTM"
+msgstr "BIZI yzarlaň  ·  @orqoyinTM"
+
+msgid "Free"
+msgstr "Boşatmak"
+
+msgid "Free the memory now"
+msgstr "Ýadyny indi boşatmak"
+
+msgid "Hottest part: %.0f °C"
+msgstr "Iň gyzgyn bölek: %.0f °C"
+
+msgid "How do I scan my own network with nmap?"
+msgstr "Öz torumy nmap bilen nädip skanirlemeli?"
+
+msgid "Memory"
+msgstr "Ýat"
+
+msgid "Network"
+msgstr "Tor"
+
+msgid "On for %dh %dm"
+msgstr "Açyk: %d sagat %d minut"
+
+msgid "Processor"
+msgstr "Prosessor"
+
+msgid "Ready"
+msgstr "Taýýar"
+
+msgid "Resting"
+msgstr "Dynç alýar"
+
+msgid "SUPPORT US"
+msgstr "BIZE GOLDAW BERIŇ"
+
+msgid "Speak (Super+Alt+Space)"
+msgstr "Gepläň (Super+Alt+Space)"
+
+msgid "Temperature and power"
+msgstr "Temperatura we kuwwat"
+
+msgid "Thank you. AIOS is made by a small team and stays free."
+msgstr "Sag boluň. AIOS kiçi topar tarapyndan döredildi we mugt galýar."
+
+msgid "The AI is starting. Please try again in a few seconds."
+msgstr "AI başlanýar. Birnäçe sekuntdan täzeden synanyşyň."
+
+msgid "The AI loads again on the next question"
+msgstr "Indiki soragda AI täzeden ýüklenýär"
+
+msgid ""
+"The AI loads when you ask and rests when idle. Nothing leaves this computer."
+msgstr ""
+"AI siz sorasaňyz ýüklenýär we ulanylmasa dynç alýar. Bu kompýuterden hiç zat"
+" çykmaýar."
+
+msgid "The assistant answers out loud to voice commands"
+msgstr "Kömekçi sesli buýruklara ses bilen jogap berýär"
+
+msgid ""
+"Voice commands work right away. Voice match makes them obey only your voice."
+msgstr ""
+"Sesli buýruklar derrew işleýär. Ses gabat gelmesi olary diňe siziň sesiňize "
+"boýun egdirýär."
+
+msgid "What is using my memory?"
+msgstr "Ýadymy näme ulanýar?"
+
+msgid "charging"
+msgstr "zarýadlanýar"
+
+msgid "load %.2f"
+msgstr "ýüklenme %.2f"
+
+msgid "read %s/s"
+msgstr "okamak %s/s"
+
+msgid "swap %s"
+msgstr "swap %s"
+
+msgid "write %s/s"
+msgstr "ýazmak %s/s"
+
+msgid "%d installed, %d failed"
+msgstr "%d guruldy, %d şowsuz"
+
+msgid "%d of %d tools installed"
+msgstr "%d / %d gural gurlan"
+
+msgid "%d shown"
+msgstr "%d görkezildi"
+
+msgid ""
+"%d tools will be downloaded and installed. This can take a long time and "
+"needs several gigabytes of space."
+msgstr ""
+"%d gural ýüklenip guruljak. Bu uzak wagt alýar we birnäçe gigabaýt ýer "
+"gerek."
+
+msgid "Adding the Kali repository…"
+msgstr "Kali ammary goşulýar…"
+
+msgid "All"
+msgstr "Hemmesi"
+
+msgid "All categories"
+msgstr "Ähli toparlar"
+
+msgid "Automatic download in the background:"
+msgstr "Fonda awtomatik ýüklemek:"
+
+msgid "Back to the list"
+msgstr "Sanawa dolanmak"
+
+msgid "Cancel"
+msgstr "Ýatyr"
+
+msgid "Clear"
+msgstr "Arassala"
+
+msgid "Details"
+msgstr "Jikme-jiklikler"
+
+msgid "Downloading and installing…"
+msgstr "Ýüklenýär we gurulýar…"
+
+msgid "Downloading…"
+msgstr "Ýüklenýär…"
+
+msgid "Finished"
+msgstr "Tamamlandy"
+
+msgid "Install all"
+msgstr "Hemmesini gurmak"
+
+msgid "Install all (%d)"
+msgstr "Hemmesini gurmak (%d)"
+
+msgid "Install all tools?"
+msgstr "Ähli gurallar gurulsynmy?"
+
+msgid "Install recommended set"
+msgstr "Maslahat berilen toplumy gurmak"
+
+msgid "Install selected"
+msgstr "Saýlananlary gurmak"
+
+msgid "Install selected (%d)"
+msgstr "Saýlananlary gurmak (%d)"
+
+msgid "Installed"
+msgstr "Gurlan"
+
+msgid "Installing %d tools"
+msgstr "%d gural gurulýar"
+
+msgid "Installing…"
+msgstr "Gurulýar…"
+
+msgid "Not installed"
+msgstr "Gurlanmadyk"
+
+msgid ""
+"Pick tools and press Install, or install everything at once. Needs internet."
+msgstr ""
+"Gurallary saýlap Gurmagy basyň ýa-da hemmesini birden guruň. Internet gerek."
+
+msgid "Preparing the package system…"
+msgstr "Paket ulgamy taýýarlanýar…"
+
+msgid "Reading versions…"
+msgstr "Wersiýalar okalýar…"
+
+msgid "Recommended set"
+msgstr "Maslahat berilen toplum"
+
+msgid "Refresh versions"
+msgstr "Wersiýalary täzelemek"
+
+msgid "Search tools"
+msgstr "Gurallary gözlemek"
+
+msgid "Security tools"
+msgstr "Howpsuzlyk gurallary"
+
+msgid "Select shown"
+msgstr "Görkezilenleri saýlamak"
+
+msgid "Selected"
+msgstr "Saýlanan"
+
+msgid "Stopped. Nothing is lost: you can start again and it continues."
+msgstr "Duruzyldy. Hiç zat ýitmedi: täzeden başlasaňyz dowam eder."
+
+msgid "Updating the package lists…"
+msgstr "Paket sanawlary täzelenýär…"
+
+msgid "Waiting for permission…"
+msgstr "Rugsat garaşylýar…"
+
+msgid "downloading"
+msgstr "ýüklenýär"
+
+msgid "failed"
+msgstr "şowsuz"
+
+msgid "installed"
+msgstr "gurlady"
+
+msgid "installing"
+msgstr "gurulýar"
+
+msgid "needs Kali repository"
+msgstr "Kali ammary gerek"
+
+msgid "not available"
+msgstr "elýeterli däl"
+
+msgid "skipped (safety)"
+msgstr "geçildi (howpsuzlyk)"
+
+msgid "waiting"
+msgstr "garaşylýar"

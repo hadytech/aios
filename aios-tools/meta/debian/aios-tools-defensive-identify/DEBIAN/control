@@ -1,0 +1,11 @@
+Package: aios-tools-defensive-identify
+Source: aios-tools
+Version: 1.0
+Architecture: all
+Maintainer: AIOS Developers <devel@aios.invalid>
+Installed-Size: 7
+Depends: amass, assetfinder, cisco-auditing-tool, defectdojo, exploitdb, hb-honeypot, maryam, nipper-ng, osrframework, spiderfoot, tiger, wapiti, witnessme, zaproxy
+Section: metapackages
+Priority: optional
+Description: AIOS tools: Defensive (identify)
+ Metapackage generated from the AIOS tool catalog.

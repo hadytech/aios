@@ -1,0 +1,11 @@
+Package: aios-tools-passwords
+Source: aios-tools
+Version: 1.0
+Architecture: all
+Maintainer: AIOS Developers <devel@aios.invalid>
+Installed-Size: 7
+Depends: brutespray, cewl, changeme, chntpw, cisco-auditing-tool, cmospwd, crackle, creddump7, crunch, device-pharmer, fcrackzip, freerdp-x11, gpp-decrypt, hash-identifier, hashcat, hashcat-utils, hashid, hydra, hydra-gtk, john, medusa, mimikatz, oclgausscrack, onesixtyone, ophcrack, ophcrack-cli, pack, pack2, passing-the-hash, patator, pdfcrack, pipal, pixiewps, polenum, rarcrack, rcracki-mt, rsmangler, samdump2, seclists, sipcrack, sipvicious, smbmap, sqldict, sucrack, thc-pptp-bruter, truecrack, twofi, wordlists
+Section: metapackages
+Priority: optional
+Description: AIOS tools: Passwords
+ Metapackage generated from the AIOS tool catalog.

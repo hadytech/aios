@@ -1,0 +1,5 @@
+# Dock and top bar of the installed system. 99_ sorts after Debian's calamares-settings (96_), which
+# used to win and put the installer's icons in the dock.
+[org.gnome.shell]
+favorite-apps=['org.aios.Assistant.desktop', 'org.mozilla.firefox.desktop', 'org.gnome.Nautilus.desktop', 'org.gnome.Console.desktop', 'aios-yalp.desktop', 'aios-oy.desktop', 'org.aios.Tools.desktop', 'org.gnome.Settings.desktop']
+enabled-extensions=['aios-language@aios']

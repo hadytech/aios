@@ -1,0 +1,11 @@
+Package: aios-tools-windows-resources
+Source: aios-tools
+Version: 1.0
+Architecture: all
+Maintainer: AIOS Developers <devel@aios.invalid>
+Installed-Size: 7
+Depends: dbd, dnschef, heartleech, hyperion, mimikatz, ncat-w32, powercat, regripper, sbd, secure-socket-funneling-windows-binaries, tftpd32, windows-privesc-check
+Section: metapackages
+Priority: optional
+Description: AIOS tools: Windows resources
+ Metapackage generated from the AIOS tool catalog.

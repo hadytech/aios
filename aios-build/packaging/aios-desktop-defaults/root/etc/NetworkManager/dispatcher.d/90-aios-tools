@@ -1,0 +1,7 @@
+#!/bin/sh
+# When a connection comes up, start the AIOS tool download straight away (if it is not finished).
+case "${2:-}" in up|connectivity-change|dhcp4-change) ;; *) exit 0 ;; esac
+[ -e /var/lib/aios/tools/done ] && exit 0
+grep -qw 'boot=live' /proc/cmdline && exit 0
+systemctl start --no-block aios-tools-fetch.service >/dev/null 2>&1
+exit 0

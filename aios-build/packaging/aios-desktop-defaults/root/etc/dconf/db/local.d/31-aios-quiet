@@ -1,0 +1,8 @@
+# Quiet computer: no background indexing, no background downloads of app updates (the AIOS updater
+# and apt do that on their own schedule), so the processor and the fan stay idle when nobody works.
+[org/gnome/software]
+download-updates=false
+
+[org/freedesktop/tracker3/miner/files]
+index-recursive-directories=@as []
+index-single-directories=@as []

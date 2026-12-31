@@ -11,3 +11,15 @@ aios-build/out/
 packaging/keys/*.gpg
 *.key
 *.asc.secret
+# build output and downloaded runtime (rebuilt by the scripts, far too big for git)
+aios-build/chroot/
+aios-build/cache/
+aios-build/binary/
+aios-build/.build/
+aios-build/chroot.files
+aios-build/chroot.packages.*
+aios-build/local/
+aios-assistant/build/models/
+aios-assistant/build/runtime-root/
+aios-branding/wallpapers/originals/
+aios-branding/wallpapers/out/

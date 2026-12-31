@@ -1,0 +1,11 @@
+Package: aios-tools-social-engineering
+Source: aios-tools
+Version: 1.0
+Architecture: all
+Maintainer: AIOS Developers <devel@aios.invalid>
+Installed-Size: 7
+Depends: beef-xss, msfpc, veil
+Section: metapackages
+Priority: optional
+Description: AIOS tools: Social engineering
+ Metapackage generated from the AIOS tool catalog.

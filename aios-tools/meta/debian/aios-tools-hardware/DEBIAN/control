@@ -1,0 +1,11 @@
+Package: aios-tools-hardware
+Source: aios-tools
+Version: 1.0
+Architecture: all
+Maintainer: AIOS Developers <devel@aios.invalid>
+Installed-Size: 7
+Depends: binwalk3, cutecom, flashrom, minicom, openocd, qemu-system-x86, qemu-user, rizin-cutter, rz-ghidra
+Section: metapackages
+Priority: optional
+Description: AIOS tools: Hardware
+ Metapackage generated from the AIOS tool catalog.

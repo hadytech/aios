@@ -1,13 +1,31 @@
 {
   "policies": {
-    "RequestedLocales": ["uz"],
+    "RequestedLocales": [
+      "uz"
+    ],
     "DisableTelemetry": true,
     "DisableFirefoxStudies": true,
     "DisablePocket": true,
     "DontCheckDefaultBrowser": true,
     "OverrideFirstRunPage": "",
-    "EnableTrackingProtection": { "Value": true, "Locked": false, "Cryptomining": true, "Fingerprinting": true },
+    "EnableTrackingProtection": {
+      "Value": true,
+      "Locked": false,
+      "Cryptomining": true,
+      "Fingerprinting": true
+    },
     "HttpsOnlyMode": "enabled",
-    "FirefoxHome": { "SponsoredTopSites": false, "SponsoredPocket": false, "Pocket": false }
+    "FirefoxHome": {
+      "SponsoredTopSites": false,
+      "SponsoredPocket": false,
+      "Pocket": false
+    },
+    "Homepage": {
+      "URL": "https://app.orqoyin.uz",
+      "Locked": false,
+      "StartPage": "homepage"
+    },
+    "OverridePostUpdatePage": "",
+    "NoDefaultBookmarks": false
   }
 }

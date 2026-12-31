@@ -5012,7 +5012,7 @@ msgstr "Işlaş va quvvat sarfini kamaytiriş"
 
 #: panels/power/gnome-power-panel.desktop.in:3
 msgid "Power"
-msgstr "Örnatiş va öçiriş"
+msgstr "Quvvat"
 
 #: panels/power/gnome-power-panel.desktop.in:4
 msgid "View your battery status and change power saving settings"

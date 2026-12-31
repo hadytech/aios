@@ -1,0 +1,190 @@
+#!/bin/sh
+# AIOS: download the pentest tools after the first boot of an installed system, once internet works.
+#
+# Started by aios-tools-fetch.service (from aios-tools-fetch.timer and from the NetworkManager
+# dispatcher when a connection comes up). It does nothing in the live session and nothing without
+# internet. It can be stopped and started again at any time: it skips what is already installed.
+#
+# Order of work, from the catalogue in /usr/share/aios/tools/catalog.tsv (every tool AIOS carries):
+#   1. tools in the Debian archive (and in the AIOS repository once it is online);
+#   2. tools that only Kali packages, from Kali's repository, but only when installing them would
+#      not upgrade or remove anything already on the system (checked with a dry run first).
+# Settings: /etc/aios/tools.conf.   Log: /var/log/aios-tools-fetch.log.   Status: the "status" file.
+set -u
+
+CONF=/etc/aios/tools.conf
+CATALOG=/usr/share/aios/tools/catalog.tsv
+STATE=/var/lib/aios/tools
+LOG=/var/log/aios-tools-fetch.log
+MIN_FREE_GB=10
+KALI_FALLBACK=yes
+TIERS="default optional"
+MAX_ROUNDS=3
+# shellcheck disable=SC1090
+[ -r "$CONF" ] && . "$CONF"
+
+[ "$(id -u)" = 0 ] || { echo "run as root" >&2; exit 1; }
+mkdir -p "$STATE"
+[ -e "$STATE/done" ] && exit 0
+grep -qw 'boot=live' /proc/cmdline && exit 0
+[ -r "$CATALOG" ] || exit 0
+
+exec >>"$LOG" 2>&1
+exec 9>"$STATE/lock"
+flock -n 9 || exit 0
+
+log() { printf '%s %s\n' "$(date '+%F %T')" "$*"; }
+status() { printf '%s\n' "$*" > "$STATE/status"; log "$*"; }
+free_gb() { df -BG --output=avail / | tail -1 | tr -dc '0-9'; }
+
+export DEBIAN_FRONTEND=noninteractive APT_LISTCHANGES_FRONTEND=none NEEDRESTART_MODE=a LC_ALL=C
+# Wait up to 15 minutes for the package lock: the hourly security-update job may be running.
+APT="apt-get -y -q --no-install-recommends -o DPkg::Lock::Timeout=900 -o Dpkg::Options::=--force-confdef -o Dpkg::Options::=--force-confold"
+LOW="nice -n 19 ionice -c3"
+# no man-page database rebuilds after every group of packages: they use a lot of CPU for nothing
+echo "man-db man-db/auto-update boolean false" | debconf-set-selections 2>/dev/null || true
+
+online() {
+  # Slow or busy links (and a loaded laptop) can take more than a few seconds to answer, so try three
+  # times with a generous limit before deciding that there is no internet. Never give up on one slow reply.
+  for _try in 1 2 3; do
+    curl -fsS --max-time 30 --connect-timeout 15 -o /dev/null http://deb.debian.org/debian/dists/trixie/InRelease 2>/dev/null && return 0
+    sleep 5
+  done
+  return 1
+}
+
+if ! online; then
+  log "no internet yet; will try again later"
+  exit 0
+fi
+status "Starting: internet found"
+
+# ---- 0. repair a package database that was left half-way (power loss, interrupted update) ----------
+$LOW dpkg --configure -a --force-confdef --force-confold || log "dpkg --configure -a reported problems"
+# shellcheck disable=SC2086
+$LOW $APT -f install || log "apt -f install reported problems"
+# a package whose unpacking was cut off needs a reinstall; dpkg --audit names them
+broken=$(dpkg --audit 2>/dev/null | awk '/^ [a-z0-9]/ {print $1}' | tr '\n' ' ')
+if [ -n "$broken" ]; then
+  log "reinstalling interrupted packages: $broken"
+  # shellcheck disable=SC2086
+  $LOW $APT install --reinstall $broken || log "reinstall reported problems"
+fi
+
+# ---- 1. package lists, wanted tools -------------------------------------------------------------
+$LOW apt-get -o DPkg::Lock::Timeout=900 update -q || log "apt update reported problems (a repository may be offline); going on"
+
+want=$STATE/want.txt
+for t in $TIERS; do
+  awk -F'\t' -v t="$t" 'NR>1 && $13==t {print $1}' "$CATALOG"
+done | awk '!seen[$0]++' > "$want"
+total=$(wc -l < "$want")
+touch "$STATE/skipped.txt" "$STATE/failed.txt"
+log "catalogue: $total tools wanted (tiers: $TIERS)"
+
+candidates() {   # stdin: names, stdout: names with a candidate version
+  xargs -r apt-cache policy 2>/dev/null | awk '/^[^ ]/ {sub(":","",$1); p=$1} /^  Candidate:/ && $2!="(none)" {print p}'
+}
+missing() {      # stdin: names, stdout: names not installed yet
+  while read -r p; do dpkg -s "$p" >/dev/null 2>&1 || echo "$p"; done
+}
+retryable() {    # stdin: names, stdout: names not given up on (skipped by the safety check, or failed twice)
+  while read -r p; do
+    grep -qxF "$p" "$STATE/skipped.txt" 2>/dev/null && continue
+    [ "$(grep -cxF "$p" "$STATE/failed.txt" 2>/dev/null)" -ge 2 ] && continue
+    echo "$p"
+  done
+}
+
+install_list() {  # $1 = file of package names, $2 = label
+  n=$(wc -l < "$1"); [ "$n" -gt 0 ] || return 0
+  rm -f "$STATE"/chunk.*
+  split -l 20 "$1" "$STATE/chunk."
+  i=0
+  for c in "$STATE"/chunk.*; do
+    [ -e "$c" ] || break
+    if [ "$(free_gb)" -lt "$MIN_FREE_GB" ]; then
+      status "Stopped: less than ${MIN_FREE_GB} GB free on the disk"
+      return 1
+    fi
+    k=$(wc -l < "$c"); i=$((i + k))
+    status "$2: installing tools ($i of $n)"
+    pkgs=$(cat "$c")
+    # shellcheck disable=SC2086
+    if ! $LOW $APT install $pkgs; then
+      online || { log "internet went away; will continue later"; return 1; }
+      log "a group failed; installing one by one"
+      for p in $pkgs; do
+        dpkg -s "$p" >/dev/null 2>&1 && continue
+        # shellcheck disable=SC2086
+        $LOW $APT install "$p" || echo "$p" >> "$STATE/failed.txt"
+      done
+    fi
+    rm -f "$c"
+  done
+  return 0
+}
+
+# ---- 2. Debian archive / AIOS repository --------------------------------------------------------
+missing < "$want" | candidates | retryable > "$STATE/stage1.txt"
+install_list "$STATE/stage1.txt" "Debian and AIOS repositories" || exit 0
+
+# ---- 3. Kali-only tools --------------------------------------------------------------------------
+if [ "$KALI_FALLBACK" = yes ]; then
+  KEYRING=/usr/share/keyrings/kali-archive-keyring.gpg
+  if [ ! -e /etc/apt/sources.list.d/kali-aios.sources ]; then
+    # Kali publishes its archive key at this address; it is fetched over HTTPS and its fingerprint is logged.
+    if curl -fsSL --max-time 60 https://archive.kali.org/archive-key.asc -o "$STATE/kali-key.asc" \
+       && gpg --dearmor < "$STATE/kali-key.asc" > "$KEYRING.new" 2>/dev/null && [ -s "$KEYRING.new" ]; then
+      mv "$KEYRING.new" "$KEYRING"; chmod 644 "$KEYRING"
+      log "Kali archive key: $(gpg --show-keys --with-colons "$KEYRING" 2>/dev/null | awk -F: '/^fpr/ {print $10}' | tr '\n' ' ')"
+      cat > /etc/apt/sources.list.d/kali-aios.sources <<EOF
+# Added by AIOS to install Kali-only tools. Priority 10: never used for anything AIOS already has.
+Types: deb
+URIs: http://http.kali.org/kali
+Suites: kali-rolling
+Components: main contrib non-free non-free-firmware
+Signed-By: $KEYRING
+EOF
+      cat > /etc/apt/preferences.d/kali-aios <<EOF
+Package: *
+Pin: release o=Kali
+Pin-Priority: 10
+EOF
+      $LOW apt-get -o DPkg::Lock::Timeout=900 update -q || true
+    else
+      rm -f "$KEYRING.new"
+      log "could not get the Kali key; skipping Kali-only tools for now"
+    fi
+  fi
+  if [ -e /etc/apt/sources.list.d/kali-aios.sources ]; then
+    missing < "$want" | candidates | retryable > "$STATE/stage2.txt"
+    n=$(wc -l < "$STATE/stage2.txt"); i=0
+    while read -r p; do
+      i=$((i + 1))
+      if [ "$(free_gb)" -lt "$MIN_FREE_GB" ]; then status "Stopped: less than ${MIN_FREE_GB} GB free on the disk"; exit 0; fi
+      status "Kali-only tools: $i of $n ($p)"
+      # Dry run first. Refuse anything that would remove a package or upgrade one already installed
+      # ("Inst name [old-version] (new-version)"; a new package reads "Inst name (version [arch])"): the base system must stay exactly as it is.
+      plan=$(apt-get -s -q --no-install-recommends install "$p" 2>&1) || { echo "$p" >> "$STATE/skipped.txt"; log "skip $p: no solution"; continue; }
+      if printf '%s\n' "$plan" | grep -q -E '^(Remv|Purg) ' || printf '%s\n' "$plan" | grep -q -E '^Inst [^ ]+ \['; then
+        echo "$p" >> "$STATE/skipped.txt"; log "skip $p: would change system packages"; continue
+      fi
+      # shellcheck disable=SC2086
+      $LOW $APT install "$p" || echo "$p" >> "$STATE/failed.txt"
+    done < "$STATE/stage2.txt"
+  fi
+fi
+
+# ---- finish: only call it done when nothing more can be done -----------------------------------------
+left=$(missing < "$want" | candidates | retryable | wc -l)
+have=0; while read -r p; do dpkg -s "$p" >/dev/null 2>&1 && have=$((have + 1)); done < "$want"
+rounds=$(cat "$STATE/rounds" 2>/dev/null || echo 0); rounds=$((rounds + 1)); echo "$rounds" > "$STATE/rounds"
+if [ "$left" -eq 0 ] || [ "$rounds" -ge "$MAX_ROUNDS" ]; then
+  status "Finished: $have of $total catalogue tools installed (the rest are not available for this system; see $STATE/skipped.txt and failed.txt)"
+  touch "$STATE/done"
+else
+  status "Round $rounds done: $have of $total installed, $left left; trying again later"
+fi
+exit 0

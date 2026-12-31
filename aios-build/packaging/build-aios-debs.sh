@@ -13,7 +13,7 @@ D="$TMP/aios-desktop-defaults"; mkdir -p "$D"
 cp -a "$H/aios-desktop-defaults/root/." "$D/"; cp -a "$H/aios-desktop-defaults/DEBIAN" "$D/"
 find "$D" -path "$D/DEBIAN" -prune -o -type d -exec chmod 755 {} +
 find "$D" -type f -exec chmod 644 {} +
-chmod 755 "$D"/DEBIAN/postinst "$D"/DEBIAN/postrm "$D"/usr/sbin/* "$D"/usr/libexec/aios/* "$D"/etc/grub.d/*
+chmod 755 "$D"/DEBIAN/postinst "$D"/DEBIAN/postrm "$D"/usr/sbin/* "$D"/usr/libexec/aios/* "$D"/etc/grub.d/* "$D"/opt/orqoyoutube/oy.py
 # AIOS update server: only switched on when AIOS's public signing key is present.
 if [ -f "$H/keys/aios-archive-keyring.gpg" ]; then
   install -D -m 644 "$H/keys/aios-archive-keyring.gpg" "$D/usr/share/keyrings/aios-archive-keyring.gpg"
@@ -49,12 +49,12 @@ printf 'interest-noawait /usr/lib/os-release\ninterest-noawait /usr/lib/os-relea
 [ -s "$D/DEBIAN/conffiles" ] || rm -f "$D/DEBIAN/conffiles"
 dpkg-deb --root-owner-group --build "$D" "$OUT/aios-branding_${VER}_all.deb"
 
-# 3. aios-l10n (Khorezmian, Turkmen and new-alphabet Uzbek translations)
+# 3. aios-l10n (Turkmen and new-alphabet Uzbek translations)
 D="$TMP/aios-l10n"; mkdir -p "$D/DEBIAN"
 LIST="$TMP/l10n-files"; : > "$LIST"
 grep -v '^#' "$H/aios-l10n/domains.tsv" | while IFS="$(printf '\t')" read -r dir dom; do
   [ -n "$dir" ] || continue
-  for lang in uz@xorazm tk uz; do
+  for lang in tk uz; do
     src="$TOP/aios-l10n/po/$dir/$lang.mo"; [ -f "$src" ] || continue
     dst="usr/share/locale/$lang/LC_MESSAGES/$dom.mo"
     install -D -m 644 "$src" "$D/$dst"; echo "/$dst" >> "$LIST"
@@ -81,13 +81,17 @@ grep -v '^#' "$H/aios-l10n/domains.tsv" | while IFS="$(printf '\t')" read -r dir
   done
 done
 install -D -m 644 "$TOP/aios-l10n/tools/uz_new_alphabet.py" "$D/usr/lib/aios/l10n/uz_new_alphabet.py"
+install -D -m 755 "$TOP/aios-l10n/tools/desktop_l10n.py" "$D/usr/lib/aios/l10n/desktop_l10n.py"
 install -D -m 755 "$H/aios-l10n/root/usr/libexec/aios/l10n-refresh" "$D/usr/libexec/aios/l10n-refresh"
 install -D -m 755 "$H/aios-l10n/root/usr/libexec/aios/l10n-status" "$D/usr/bin/aios-l10n-status"
-printf 'interest-noawait /usr/share/locale\n' > "$D/DEBIAN/triggers"
+printf 'interest-noawait /usr/share/locale\ninterest-noawait /usr/share/applications\ninterest-noawait /usr/share/polkit-1/actions\ninterest-noawait /usr/share/metainfo\n' > "$D/DEBIAN/triggers"
 cat > "$D/DEBIAN/postinst" <<'PI'
 #!/bin/sh
 set -e
-case "$1" in configure|triggered) /usr/libexec/aios/l10n-refresh || echo "aios-l10n: refresh failed" >&2 ;; esac
+case "$1" in configure|triggered)
+  /usr/libexec/aios/l10n-refresh || echo "aios-l10n: refresh failed" >&2
+  # desktop entries (Settings sidebar, app grid, search) carry their own translations: use AIOS's, in the new alphabet
+  AIOS_PO=/usr/share/aios/l10n/po python3 /usr/lib/aios/l10n/desktop_l10n.py / || echo "aios-l10n: desktop entries failed" >&2 ;; esac
 exit 0
 PI
 chmod 755 "$D/DEBIAN/postinst"
@@ -102,9 +106,9 @@ Maintainer: AIOS Developers <devel@aios.invalid>
 Section: localization
 Priority: optional
 Depends: aios-desktop-defaults, python3, python3-polib
-Description: AIOS translations: Khorezmian, Turkmen and Uzbek in the new alphabet
+Description: AIOS translations: Uzbek (new alphabet) and Turkmen
  Translations of the GNOME desktop, system prompts, network, update and
- installer tools for uz@xorazm (default), tk and uz (Ö Ğ Ş Ç alphabet).
+ installer tools for uz (default, Ö Ğ Ş Ç alphabet) and tk.
 CTL
 dpkg-deb --root-owner-group --build "$D" "$OUT/aios-l10n_${VER}_all.deb"
 # 4. aios-assistant (aiosd, the aios command, the assistant window, top bar search, voice assistant)
@@ -114,7 +118,7 @@ D="$TMP/aios-assistant"; mkdir -p "$D/DEBIAN" "$D/usr/lib/aios/python" "$D/usr/s
 cp -a "$A/root/." "$D/"; cp -a "$A/aios" "$D/usr/lib/aios/python/"
 find "$D" -name __pycache__ -prune -exec rm -rf {} +
 cp "$A/README.md" "$D/usr/share/doc/aios-assistant/" 2>/dev/null || true
-for lang in uz@xorazm tk uz; do
+for lang in tk uz; do
   [ -f "$TOP/aios-l10n/po/aios/$lang.mo" ] && install -D -m 644 "$TOP/aios-l10n/po/aios/$lang.mo" "$D/usr/share/locale/$lang/LC_MESSAGES/aios.mo"
 done
 find "$D" -path "$D/DEBIAN" -prune -o -type d -exec chmod 755 {} +
@@ -129,7 +133,7 @@ Architecture: all
 Maintainer: AIOS Developers <devel@aios.invalid>
 Section: utils
 Priority: optional
-Depends: python3, python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1, python3-numpy, python3-cryptography, libsecret-tools,
+Depends: python3, python3-gi, python3-gi-cairo, python3-cairo, python3-psutil, gir1.2-gtk-4.0, gir1.2-adw-1, python3-numpy, python3-cryptography, libsecret-tools,
  pipewire-bin, wireplumber, espeak-ng, systemd, dbus, dconf-cli
 Recommends: aios-ai-runtime, aios-ai-models, gnome-console
 Description: AIOS built-in AI: offline assistant and owner-only voice assistant
@@ -189,7 +193,7 @@ CTL
 dpkg-deb -Zzstd --root-owner-group --build "$D" "$OUT/aios-ai-models_${VER}_all.deb"
 fi
 
-# aios-wordlists: AIOS's own Uzbek, Turkmen and Khorezmian starter wordlists (always in the ISO).
+# aios-wordlists: AIOS's own Uzbek and Turkmen starter wordlists (always in the ISO).
 D="$TMP/aios-wordlists"; mkdir -p "$D/DEBIAN" "$D/usr/share/wordlists/aios"
 for f in "$TOP"/aios-tools/wordlists/aios-local/*.txt; do install -m 644 "$f" "$D/usr/share/wordlists/aios/"; done
 cat > "$D/DEBIAN/control" <<CTL
@@ -199,7 +203,7 @@ Architecture: all
 Maintainer: AIOS Developers <devel@aios.invalid>
 Section: misc
 Priority: optional
-Description: AIOS local wordlists (Uzbek, Turkmen, Khorezmian)
+Description: AIOS local wordlists (Uzbek, Turkmen)
  Starter lists for password and path testing, built only from public names,
  places, common words, keyboard patterns and spelling variants. No breach data.
  Installed in /usr/share/wordlists/aios.

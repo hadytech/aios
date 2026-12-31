@@ -21,7 +21,8 @@ inst = f"{ind}- id: aios\n{ind}  module: shellprocess\n{ind}  config: shellproce
 if m:
     s = s[:m.start(1)] + inst + s[m.start(1):]
 else:
-    s = 'instances:\n'+inst+'\n'+s
+    # must come after the --- marker: Calamares reads only the first YAML document
+    s = re.sub(r'^---\s*\n', '---\n\ninstances:\n'+inst+'\n', s, count=1, flags=re.M)
 s = re.sub(r'^(\s*)- umount\s*$', r'\1- shellprocess@aios\n\1- umount', s, count=1, flags=re.M)
 open(p,'w').write(s)
 PY

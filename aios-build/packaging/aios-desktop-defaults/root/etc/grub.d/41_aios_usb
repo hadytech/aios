@@ -14,9 +14,7 @@ sub=$(make_system_path_relative_to_its_root / | sed "s#^/##"); flags=""
 L=$(sed -n 's/^LANG=//p' /etc/default/locale 2>/dev/null | tr -d '"')
 case "$L" in
   tk_TM*) title='AIOS: täze USB klawiatura we syçana bir gezek rugsat' ;;
-  uz_UZ*@xorazm|"") title='AIOS: yangı USB klaviatura vä sıçqanğa bir martä ruxsat' ;;
-  uz_UZ*) title='AIOS: yangi USB klaviatura va siçqonçaga bir marta ruxsat' ;;
-  *) title='AIOS: yangı USB klaviatura vä sıçqanğa bir martä ruxsat' ;;
+  *) title='AIOS: yangi USB klaviatura va sıçqonçaga bir marta ruxsat' ;;
 esac
 cat <<GRUB
 menuentry '$title' --class aios {

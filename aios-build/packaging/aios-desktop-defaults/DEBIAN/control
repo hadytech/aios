@@ -4,10 +4,11 @@ Architecture: all
 Maintainer: AIOS Developers <devel@aios.invalid>
 Section: misc
 Priority: optional
-Depends: locales, python3, xkb-data, ufw, apparmor, flatpak, systemd-zram-generator, unattended-upgrades, libglib2.0-bin, usbguard, systemd-cryptsetup, cryptsetup-bin, polkitd, gettext-base
+Depends: locales, python3, xkb-data, ufw, apparmor, flatpak, systemd-zram-generator, unattended-upgrades, libglib2.0-bin, usbguard, systemd-cryptsetup, cryptsetup-bin, polkitd, gettext-base, curl, gpg, ca-certificates, util-linux, ibus, python3-gi, gir1.2-ibus-1.0, tmux, mpv, yt-dlp, ffmpeg
 Recommends: systemd-oomd, mokutil, pciutils, tpm2-tools, gnome-console, timeshift, curl
 Description: AIOS system defaults
- Khorezmian locale (uz_UZ.UTF-8@xorazm), the AIOS keyboard layout variant,
+ Uzbek (new alphabet) and Turkmen locales, the AIOS keyboard (Alt+S Ş, Alt+C Ç, Alt+O Ö, Alt+G Ğ),
+ the language changer in the top bar, Yalp and orqoyoutube,
  privacy and security settings, compressed RAM swap for 8 GB machines,
  automatic security updates, Flathub, firewall on, newest kernel from backports,
  the aios-nvidia helper, disk unlock with the TPM and a PIN, and

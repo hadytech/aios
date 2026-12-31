@@ -1,0 +1,11 @@
+Package: aios-tools-wireless
+Source: aios-tools
+Version: 1.0
+Architecture: all
+Maintainer: AIOS Developers <devel@aios.invalid>
+Installed-Size: 7
+Depends: aircrack-ng, airgeddon, asleap, blue-hydra, bluelog, blueranger, bluesnarfer, bluez, bluez-hcidump, btscanner, bully, chirp, cowpatty, crackle, eapmd5pass, fern-wifi-cracker, freeradius-wpe, hackrf, hashcat, hostapd-wpe, inspectrum, iw, king-phisher, kismet, libfreefare-bin, libnfc-bin, macchanger, mdk3, mdk4, mfcuk, mfoc, mfterm, multimon-ng, pixiewps, proxmark3, reaver, redfang, rfcat, rfdump, rfkill, rtlsdr-scanner, sakis3g, spooftooph, ubertooth, uhd-host, uhd-images, wifi-honey, wifite, wireshark, yersinia
+Section: metapackages
+Priority: optional
+Description: AIOS tools: Wireless
+ Metapackage generated from the AIOS tool catalog.

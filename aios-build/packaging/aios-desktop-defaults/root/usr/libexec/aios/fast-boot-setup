@@ -1,0 +1,42 @@
+#!/bin/sh
+# AIOS: make the installed system start and stop fast. Runs once, inside the new system, at the end of
+# installation (called by /usr/libexec/aios/postinstall). Nothing here removes software: units are
+# only switched off at boot, and each one still starts when something asks for it, where the
+# service supports that.
+set -u
+off() { systemctl disable "$@" >/dev/null 2>&1 || true; }
+
+# One network manager is enough (NetworkManager), and nothing at boot waits for "online".
+off networking.service NetworkManager-wait-online.service
+
+# Things most computers never use, or that only matter on special hardware.
+off brltty.service e2scrub_reap.service lvm2-monitor.service blk-availability.service \
+    mdmonitor.service openvpn.service lm-sensors.service console-setup.service keyboard-setup.service
+# Printer discovery and network name broadcast: off for privacy and speed (the printing service itself
+# stays, started on demand through its socket).
+off cups-browsed.service avahi-daemon.service avahi-daemon.socket
+# Timers that only wake the disk or the CPU.
+off e2scrub_all.timer fwupd-refresh.timer man-db.timer apt-listchanges.timer \
+    mdcheck_start.timer mdcheck_continue.timer mdmonitor-oneshot.timer
+# The AI service (aiosd) stays on: it is tiny while idle and loads the model only when asked.
+command -v systemctl >/dev/null && systemctl enable aiosd.service >/dev/null 2>&1 || true
+
+# Quiet desktop: background programs that index, download or check things at every login use the
+# processor and the fan for little gain. They are hidden from autostart (they still start when
+# someone opens them), and the file indexer is told to index nothing (dconf 31-aios-quiet).
+for f in org.gnome.Software org.gnome.DejaDup.Monitor org.gnome.Evolution-alarm-notify geoclue-demo-agent \
+         xdg-user-dirs-kde orca-autostart localsearch-3; do
+  p=/etc/xdg/autostart/$f.desktop
+  [ -f "$p" ] || continue
+  grep -q "^Hidden=true" "$p" || printf "\nHidden=true\nX-GNOME-Autostart-enabled=false\n" >> "$p"
+done
+# Never let the file indexer or the software store run in the background of anyone's session.
+mkdir -p /etc/systemd/user
+for u in localsearch-3.service localsearch-extract-3.service localsearch-writeback-3.service; do
+  [ -e "/etc/systemd/user/$u" ] || ln -s /dev/null "/etc/systemd/user/$u"
+done
+command -v dconf >/dev/null && dconf update >/dev/null 2>&1 || true
+
+# Apply the fast kernel command line and the 1-second menu.
+command -v update-grub >/dev/null 2>&1 && update-grub >/dev/null 2>&1 || true
+exit 0

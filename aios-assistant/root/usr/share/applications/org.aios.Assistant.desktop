@@ -2,16 +2,21 @@
 Type=Application
 Name=AIOS Assistant
 Comment=Ask anything. Everything stays on this computer.
-Name[uz@xorazm]=AIOS yordamçısı
 Name[uz]=AIOS yordamçisi
 Name[tk]=AIOS kömekçisi
-Comment[uz@xorazm]=Istälgän narsanı sora. Hämmäsi şu kompyuterdä qaladır.
 Comment[uz]=Istalgan narsani söra. Hammasi şu kompyuterda qoladi.
 Comment[tk]=Islän zadyňy sora. Hemmesi şu kompýuterde galýar.
 Exec=aios-assistant
+Actions=Computer;
 Icon=org.aios.Assistant
 Categories=Utility;GTK;
 Keywords=AI;assistant;chat;help;
 StartupNotify=true
 DBusActivatable=false
 X-GNOME-UsesNotifications=true
+
+[Desktop Action Computer]
+Name=Computer use
+Name[uz]=Kompyuter yüklamasi
+Name[tk]=Kompýuteriň ýüklenmesi
+Exec=aios-assistant --computer

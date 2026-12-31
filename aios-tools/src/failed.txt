@@ -1,0 +1,855 @@
+FAILED git 0trace
+FAILED apt-get source 2ping
+FAILED apt-get source 7zip
+FAILED git above
+FAILED git adaptixc2
+FAILED apt-get source aesfix
+FAILED apt-get source aeskeyfind
+FAILED apt-get source afflib-tools
+FAILED apt-get source afl
+FAILED apt-get source afl++
+FAILED git aircrack-ng
+FAILED git airgeddon
+FAILED git altdns
+FAILED git amap
+FAILED git amass
+FAILED git anonsurf
+FAILED apt-get source anonsurf-cli
+FAILED apt-get source anonsurf-gtk
+FAILED git apache-users
+FAILED apt-get source apache2
+FAILED git apktool
+FAILED git arjun
+FAILED git armitage
+FAILED apt-get source arp-scan
+FAILED apt-get source arping
+FAILED apt-get source arpwatch
+FAILED git arsenal-ng
+FAILED git asleap
+FAILED git assetfinder
+FAILED apt-get source atftpd
+FAILED git autopsy
+FAILED git autorecon
+FAILED apt-get source awscli
+FAILED apt-get source axel
+FAILED apt-get source azure-cli
+FAILED git azurehound
+FAILED git b374k
+FAILED apt-get source backdoor-factory
+FAILED git bed
+FAILED git beef-xss
+FAILED git berate-ap
+FAILED git bettercap
+FAILED git bettercap-ui
+FAILED apt-get source bind9-dnsutils
+FAILED git bing-ip2hosts
+FAILED git binwalk3
+FAILED git bloodhound
+FAILED git bloodhound-ce-python
+FAILED git bloodhound.py
+FAILED git bloodyad
+FAILED git blue-hydra
+FAILED git bluelog
+FAILED git blueranger
+FAILED git bluesnarfer
+FAILED git bluez
+FAILED apt-get source bluez-firmware
+FAILED apt-get source bluez-hcidump
+FAILED git bopscrk
+FAILED git bpf-linker
+FAILED git braa
+FAILED apt-get source bruteforce-luks
+FAILED apt-get source bruteforce-salted-openssl
+FAILED apt-get source bruteforce-wallet
+FAILED git brutespray
+FAILED apt-get source btscanner
+FAILED apt-get source build-essential
+FAILED git bully
+FAILED git burpsuite
+FAILED git bytecode-viewer
+FAILED apt-get source cabextract
+FAILED apt-get source cadaver
+FAILED apt-get source caldera
+FAILED apt-get source calicoctl
+FAILED apt-get source can-utils
+FAILED apt-get source capstone-tool
+FAILED apt-get source cargo
+FAILED apt-get source ccrypt
+FAILED git certgraph
+FAILED git certi
+FAILED apt-get source certipy-ad
+FAILED git cewl
+FAILED apt-get source cgdb
+FAILED apt-get source cgpt
+FAILED git chainsaw
+FAILED git changeme
+FAILED apt-get source chaosreader
+FAILED apt-get source cherrytree
+FAILED apt-get source chirp
+FAILED git chisel
+FAILED git chisel-common-binaries
+FAILED apt-get source chkrootkit
+FAILED git chntpw
+FAILED apt-get source chromium
+FAILED apt-get source cifs-utils
+FAILED git cilium-cli
+FAILED git cisco-auditing-tool
+FAILED git cisco-global-exploiter
+FAILED git cisco-ocs
+FAILED git cisco-torch
+FAILED apt-get source cisco7crack
+FAILED apt-get source clamav
+FAILED apt-get source clang
+FAILED git cloud-enum
+FAILED git cloudbrute
+FAILED apt-get source cmake
+FAILED git cmospwd
+FAILED git cmseek
+FAILED apt-get source cntlm
+FAILED apt-get source code-oss
+FAILED apt-get source codium
+FAILED git coercer
+FAILED git colly
+FAILED apt-get source command-not-found
+FAILED git commix
+FAILED apt-get source convoc2
+FAILED git copy-router-config
+FAILED git cosign
+FAILED git cowpatty
+FAILED apt-get source crack
+FAILED git crackle
+FAILED git crackmapexec
+FAILED git creddump7
+FAILED git cri-tools
+FAILED git crlfuzz
+FAILED git crowbar
+FAILED git crunch
+FAILED apt-get source cryfs
+FAILED apt-get source cryptcat
+FAILED apt-get source cryptolyzer
+FAILED git cryptsetup
+FAILED apt-get source cryptsetup-initramfs
+FAILED git cryptsetup-nuke-password
+FAILED apt-get source cupid-hostapd
+FAILED apt-get source cupid-wpasupplicant
+FAILED apt-get source curl
+FAILED apt-get source cutecom
+FAILED git cutycapt
+FAILED git cymothoa
+FAILED apt-get source cython3
+FAILED apt-get source dalfox
+FAILED apt-get source darkstat
+FAILED git davtest
+FAILED git dbd
+FAILED git dbeaver
+FAILED git dc3dd
+FAILED apt-get source dcfldd
+FAILED git ddrescue
+FAILED apt-get source default-jdk
+FAILED apt-get source default-mysql-server
+FAILED git defectdojo
+FAILED git detect-it-easy
+FAILED git device-pharmer
+FAILED apt-get source devscripts
+FAILED git dex2jar
+FAILED git dhcpig
+FAILED git dirb
+FAILED git dirbuster
+FAILED git dirsearch
+FAILED apt-get source dislocker
+FAILED git dmitry
+FAILED git dns2tcp
+FAILED git dnschef
+FAILED git dnsenum
+FAILED git dnsgen
+FAILED git dnsmap
+FAILED git dnsrecon
+FAILED git dnstracer
+FAILED apt-get source dnstwist
+FAILED apt-get source dnsutils
+FAILED git dnswalk
+FAILED git dnsx
+FAILED apt-get source donut
+FAILED apt-get source doona
+FAILED apt-get source dos2unix
+FAILED git dotdotpwn
+FAILED apt-get source dphys-swapfile
+FAILED git dradis
+FAILED apt-get source driftnet
+FAILED git dscan
+FAILED apt-get source dsniff
+FAILED git dufflebag
+FAILED git dumpsterdiver
+FAILED git dumpzilla
+FAILED apt-get source dwarf2json
+FAILED git eaphammer
+FAILED git eapmd5pass
+FAILED git edb-debugger
+FAILED git eksctl
+FAILED git email2phonenumber
+FAILED git emailharvester
+FAILED git encryptpad
+FAILED git enum4linux
+FAILED git enum4linux-ng
+FAILED git enumiax
+FAILED apt-get source etherape
+FAILED apt-get source etherwake
+FAILED apt-get source ethtool
+FAILED apt-get source ettercap-graphical
+FAILED git evil-ssdp
+FAILED git evil-winrm
+FAILED git evil-winrm-py
+FAILED git evilginx2
+FAILED apt-get source ewf-tools
+FAILED git exe2hexbat
+FAILED git exiflooter
+FAILED apt-get source exifprobe
+FAILED apt-get source exiv2
+FAILED apt-get source expect
+FAILED git exploitdb
+FAILED git exploitdb-bin-sploits
+FAILED git exploitdb-papers
+FAILED apt-get source ext3grep
+FAILED apt-get source ext4magic
+FAILED git extundelete
+FAILED git eyewitness
+FAILED apt-get source fake-hwclock
+FAILED apt-get source faraday
+FAILED git faraday-agent-dispatcher
+FAILED git faraday-cli
+FAILED apt-get source fatcat
+FAILED git fcrackzip
+FAILED git fern-wifi-cracker
+FAILED git feroxbuster
+FAILED git ferret-sidejack
+FAILED git ffuf
+FAILED git fierce
+FAILED git fiked
+FAILED git finalrecon
+FAILED git findomain
+FAILED git firewalk
+FAILED apt-get source firmware-ath9k-htc
+FAILED apt-get source firmware-atheros
+FAILED apt-get source firmware-libertas
+FAILED apt-get source firmware-linux
+FAILED git firmware-mod-kit
+FAILED apt-get source firmware-realtek
+FAILED apt-get source flashrom
+FAILED apt-get source flasm
+FAILED git fluxion
+FAILED git foremost
+FAILED apt-get source forensic-artifacts
+FAILED apt-get source forensics-colorize
+FAILED apt-get source fping
+FAILED git fragrouter
+FAILED apt-get source framework2
+FAILED apt-get source freeradius
+FAILED git freeradius-wpe
+FAILED apt-get source freerdp-x11
+FAILED git ftester
+FAILED apt-get source ftp
+FAILED apt-get source fwbuilder
+FAILED apt-get source g++
+FAILED git galleta
+FAILED apt-get source gcc
+FAILED apt-get source gdb
+FAILED apt-get source gdisk
+FAILED git geany
+FAILED git gef
+FAILED git gemini-cli
+FAILED git getallurls
+FAILED git getsploit
+FAILED git ghidra
+FAILED apt-get source git
+FAILED apt-get source git-cola
+FAILED git gitleaks
+FAILED git gitxray
+FAILED git gobuster
+FAILED apt-get source gocryptfs
+FAILED git godoh
+FAILED apt-get source golang
+FAILED git golang-github-binject-go-donut
+FAILED apt-get source goldeneye
+FAILED git goofile
+FAILED git google-nexus-tools
+FAILED apt-get source gophish
+FAILED git goshs
+FAILED git gospider
+FAILED git gowitness
+FAILED apt-get source gpart
+FAILED apt-get source gparted
+FAILED git gpp-decrypt
+FAILED apt-get source graudit
+FAILED apt-get source grokevt
+FAILED apt-get source gscanbus
+FAILED apt-get source gsocket
+FAILED apt-get source gss-ntlmssp
+FAILED git gtkhash
+FAILED git guymager
+FAILED git gvm
+FAILED git h8mail
+FAILED git hackrf
+FAILED git hak5-wifi-coconut
+FAILED git hakrawler
+FAILED git hamster-sidejack
+FAILED git hash-identifier
+FAILED git hashcat
+FAILED git hashcat-utils
+FAILED apt-get source hashdeep
+FAILED git hashid
+FAILED apt-get source hashrat
+FAILED git havoc
+FAILED git hb-honeypot
+FAILED git hcxtools
+FAILED git heartleech
+FAILED git hekatomb
+FAILED git hexinject
+FAILED git hexstrike-ai
+FAILED apt-get source hexwalk
+FAILED git hoaxshell
+FAILED apt-get source horst
+FAILED apt-get source host
+FAILED git hostapd-mana
+FAILED git hostapd-wpe
+FAILED git hosthunter
+FAILED git hostsman
+FAILED apt-get source hotpatch
+FAILED git hping3
+FAILED git htshells
+FAILED git httprobe
+FAILED git httpx-toolkit
+FAILED apt-get source httrack
+FAILED git hubble
+FAILED git humble
+FAILED git hurl
+FAILED git hydra
+FAILED apt-get source hydra-gtk
+FAILED git hyperion
+FAILED apt-get source i2c-tools
+FAILED git iaxflood
+FAILED git ibombshell
+FAILED git ident-user-enum
+FAILED apt-get source ifenslave
+FAILED apt-get source ike-scan
+FAILED git impacket-scripts
+FAILED apt-get source initramfs-tools
+FAILED apt-get source inspectrum
+FAILED git inspy
+FAILED git instaloader
+FAILED git intrace
+FAILED git inviteflood
+FAILED apt-get source iodine
+FAILED git ipv6toolkit
+FAILED git irpas
+FAILED git ismtp
+FAILED git isr-evilgrade
+FAILED git ivre
+FAILED git iw
+FAILED git jadx
+FAILED git javasnoop
+FAILED git jboss-autopwn
+FAILED git jd-gui
+FAILED git john
+FAILED git joomscan
+FAILED git joplin
+FAILED git jsp-file-browser
+FAILED apt-get source jsql-injection
+FAILED git katana
+FAILED git kerberoast
+FAILED apt-get source king-phisher
+FAILED git kismet
+FAILED apt-get source kismet-logtools
+FAILED apt-get source knocker
+FAILED git koi
+FAILED git krbrelayx
+FAILED git kubernetes-helm
+FAILED git kustomize
+FAILED git lapsdumper
+FAILED git laudanum
+FAILED git lbd
+FAILED git ldeep
+FAILED git legba
+FAILED git legion
+FAILED git libfindrtp
+FAILED apt-get source libfreefare-bin
+FAILED apt-get source libhivex-bin
+FAILED apt-get source libimage-exiftool-perl
+FAILED apt-get source libnfc-bin
+FAILED apt-get source libnim-gintro-dev
+FAILED apt-get source libsmali-java
+FAILED git ligolo-mp
+FAILED git ligolo-ng
+FAILED git ligolo-ng-common-binaries
+FAILED apt-get source lime-forensics
+FAILED git linkedin2username
+FAILED git linux-exploit-suggester
+FAILED git llm-tools-nmap
+FAILED apt-get source locales-all
+FAILED apt-get source logseq
+FAILED apt-get source lsof
+FAILED apt-get source lvm2
+FAILED git lynis
+FAILED apt-get source mac-robber
+FAILED apt-get source macchanger
+FAILED apt-get source magicrescue
+FAILED git maryam
+FAILED git masscan
+FAILED git massdns
+FAILED apt-get source mat2
+FAILED apt-get source mc
+FAILED git mcp-kali-server
+FAILED apt-get source md5deep
+FAILED apt-get source mdbtools
+FAILED git mdk3
+FAILED git mdk4
+FAILED git medusa
+FAILED apt-get source meld
+FAILED apt-get source memdump
+FAILED apt-get source mercurial
+FAILED git merlin-agent
+FAILED apt-get source merlin-server
+FAILED apt-get source metacam
+FAILED git metagoofil
+FAILED git metasploit-framework
+FAILED git metasploitmcp
+FAILED apt-get source mfcuk
+FAILED apt-get source mfoc
+FAILED git mfterm
+FAILED git mimikatz
+FAILED apt-get source minicom
+FAILED apt-get source miredo
+FAILED apt-get source missidentify
+FAILED git mitm6
+FAILED git mitmproxy
+FAILED git mongo-tools
+FAILED apt-get source mono-devel
+FAILED apt-get source mono-runtime
+FAILED git msfpc
+FAILED git mssqlpwner
+FAILED git multiforcer
+FAILED apt-get source multimac
+FAILED git multimon-ng
+FAILED git mxcheck
+FAILED apt-get source myrescue
+FAILED git naabu
+FAILED git name-that-hash
+FAILED apt-get source nasm
+FAILED apt-get source nasty
+FAILED apt-get source nbtscan
+FAILED git nbtscan-unixwiz
+FAILED apt-get source ncat
+FAILED git ncat-w32
+FAILED apt-get source ncurses-hexedit
+FAILED apt-get source neovim
+FAILED apt-get source net-tools
+FAILED apt-get source netbase
+FAILED apt-get source netcat-openbsd
+FAILED apt-get source netcat-traditional
+FAILED apt-get source netdiscover
+FAILED git netexec
+FAILED apt-get source netmask
+FAILED git netscanner
+FAILED apt-get source netsed
+FAILED apt-get source netsniff-ng
+FAILED apt-get source netwag
+FAILED apt-get source network-manager
+FAILED git nextnet
+FAILED apt-get source nfs-common
+FAILED apt-get source ngrep
+FAILED apt-get source nim
+FAILED git nipper-ng
+FAILED git nishang
+FAILED apt-get source nmapsi4
+FAILED apt-get source node-aws4
+FAILED apt-get source nodejs
+FAILED apt-get source npm
+FAILED git nuclei
+FAILED apt-get source nyx
+FAILED git oclgausscrack
+FAILED apt-get source offsec-awae-python2
+FAILED git ohrwurm
+FAILED git oletools
+FAILED apt-get source onesixtyone
+FAILED apt-get source onioncircuits
+FAILED apt-get source onionshare
+FAILED apt-get source openocd
+FAILED apt-get source openssh-client
+FAILED apt-get source openssh-client-ssh1
+FAILED apt-get source openssh-server
+FAILED apt-get source openssl-provider-legacy
+FAILED git opentaxii
+FAILED apt-get source openvpn
+FAILED apt-get source ophcrack
+FAILED apt-get source ophcrack-cli
+FAILED git oscanner
+FAILED git osrframework
+FAILED apt-get source ow-shell
+FAILED apt-get source ow-tools
+FAILED git owl
+FAILED git p0f
+FAILED git pack
+FAILED git pack2
+FAILED git pacu
+FAILED git padbuster
+FAILED git paros
+FAILED git parsero
+FAILED apt-get source parted
+FAILED apt-get source pasco
+FAILED git passdetective
+FAILED git passing-the-hash
+FAILED git patator
+FAILED git patchleaks
+FAILED git payloadsallthethings
+FAILED apt-get source pciutils
+FAILED git pdf-parser
+FAILED apt-get source pdfcrack
+FAILED git pdfid
+FAILED apt-get source peass
+FAILED git peirates
+FAILED git penelope
+FAILED apt-get source perl-cisco-copyconfig
+FAILED apt-get source pev
+FAILED git phishery
+FAILED git photon
+FAILED apt-get source php
+FAILED apt-get source php-mysql
+FAILED git phpggc
+FAILED git phpsploit
+FAILED git pipal
+FAILED apt-get source pipx
+FAILED git pixiewps
+FAILED git plaso
+FAILED apt-get source plocate
+FAILED apt-get source pnscan
+FAILED apt-get source pocsuite3
+FAILED git polenum
+FAILED apt-get source pompem
+FAILED git portspoof
+FAILED git powercat
+FAILED apt-get source powershell
+FAILED git powershell-empire
+FAILED git powersploit
+FAILED apt-get source princeprocessor
+FAILED apt-get source procps
+FAILED git protos-sip
+FAILED git proxify
+FAILED git proximoth
+FAILED git proxmark3
+FAILED apt-get source proxychains
+FAILED apt-get source proxychains4
+FAILED apt-get source proxytunnel
+FAILED git pskracker
+FAILED git pspy
+FAILED apt-get source pst-utils
+FAILED apt-get source ptunnel
+FAILED git pwnat
+FAILED git pwncat
+FAILED git pyinstxtractor
+FAILED apt-get source python-is-python3
+FAILED apt-get source python2
+FAILED apt-get source python3
+FAILED apt-get source python3-aiohttp
+FAILED apt-get source python3-atomic-operator
+FAILED apt-get source python3-capstone
+FAILED apt-get source python3-ciphey
+FAILED apt-get source python3-dfdatetime
+FAILED apt-get source python3-dfvfs
+FAILED apt-get source python3-dfwinreg
+FAILED apt-get source python3-distorm3
+FAILED apt-get source python3-dploot
+FAILED apt-get source python3-impacket
+FAILED apt-get source python3-keras
+FAILED apt-get source python3-ldapdomaindump
+FAILED apt-get source python3-matplotlib
+FAILED apt-get source python3-opencv
+FAILED apt-get source python3-pip
+FAILED apt-get source python3-pyinstaller
+FAILED apt-get source python3-requests
+FAILED apt-get source python3-scapy
+FAILED apt-get source python3-shodan
+FAILED apt-get source python3-venv
+FAILED apt-get source python3-virtualenv
+FAILED apt-get source python3-wsgidav
+FAILED apt-get source qemu-system-x86
+FAILED apt-get source qemu-user
+FAILED git qsreplace
+FAILED git qsslcaudit
+FAILED apt-get source qtcreator
+FAILED git quark-engine
+FAILED apt-get source rake
+FAILED apt-get source rarcrack
+FAILED git raven
+FAILED apt-get source rclone
+FAILED git rcracki-mt
+FAILED apt-get source rdesktop
+FAILED apt-get source readpe
+FAILED git reaver
+FAILED git rebind
+FAILED git recon-ng
+FAILED git reconspider
+FAILED apt-get source recordmydesktop
+FAILED apt-get source recoverdm
+FAILED apt-get source recoverjpeg
+FAILED git recstudio
+FAILED git redfang
+FAILED git redsnarf
+FAILED apt-get source redsocks
+FAILED git reglookup
+FAILED git regripper
+FAILED git rekono
+FAILED apt-get source rephrase
+FAILED git responder
+FAILED git rev-proxy-grapher
+FAILED git rfcat
+FAILED apt-get source rfdump
+FAILED apt-get source rfkill
+FAILED git ridenum
+FAILED apt-get source rifiuti
+FAILED apt-get source rifiuti2
+FAILED git rizin
+FAILED git rizin-cutter
+FAILED apt-get source rkflashtool
+FAILED apt-get source rkhunter
+FAILED git rling
+FAILED git robotstxt
+FAILED apt-get source rocket
+FAILED git ropper
+FAILED git routerkeygenpc
+FAILED git routersploit
+FAILED apt-get source rsakeyfind
+FAILED git rsmangler
+FAILED apt-get source rsync
+FAILED git rtlsdr-scanner
+FAILED git rtpbreak
+FAILED git rtpflood
+FAILED git rtpinsertsound
+FAILED git rtpmixsound
+FAILED git rubeus
+FAILED git ruby-pedump
+FAILED git rustscan
+FAILED git rz-ghidra
+FAILED apt-get source s3backer
+FAILED git s3scanner
+FAILED apt-get source safecopy
+FAILED git sakis3g
+FAILED apt-get source samba
+FAILED apt-get source samba-common-bin
+FAILED apt-get source samdump2
+FAILED git sara
+FAILED git sbd
+FAILED apt-get source scalpel
+FAILED apt-get source scantool
+FAILED git scrappy
+FAILED apt-get source screen
+FAILED apt-get source scrounge-ntfs
+FAILED git sctpscan
+FAILED apt-get source sdrangel
+FAILED apt-get source seahorse
+FAILED git seclists
+FAILED apt-get source secure-socket-funneling-windows-binaries
+FAILED apt-get source sendemail
+FAILED git sentrypeer
+FAILED git sharphound
+FAILED git sharpshooter
+FAILED apt-get source shed
+FAILED git shell-gpt
+FAILED git shellfire
+FAILED git shellnoob
+FAILED git sherlock
+FAILED git sickle-pdk
+FAILED git sidguesser
+FAILED apt-get source siege
+FAILED git sigma-cli
+FAILED git silenttrinity
+FAILED git siparmyknife
+FAILED apt-get source sipcrack
+FAILED git sipp
+FAILED git sippts
+FAILED apt-get source sipsak
+FAILED git sipvicious
+FAILED apt-get source sirikali
+FAILED git skipfish
+FAILED git sleuthkit
+FAILED git slimtoolkit
+FAILED git sliver
+FAILED git slowhttptest
+FAILED git smali
+FAILED apt-get source smartmontools
+FAILED apt-get source smbclient
+FAILED git smbmap
+FAILED git smtp-user-enum
+FAILED git sn0int
+FAILED git snaffler-ng
+FAILED git sniffjoke
+FAILED apt-get source snmp
+FAILED git snmpcheck
+FAILED apt-get source snmpd
+FAILED git snmpenum
+FAILED git snort
+FAILED apt-get source snowdrop
+FAILED git socat
+FAILED git sparrow-wifi
+FAILED git spiderfoot
+FAILED git spike
+FAILED git spire
+FAILED apt-get source sploitscan
+FAILED git spooftooph
+FAILED git spray
+FAILED git sprayhound
+FAILED git sprayingtoolkit
+FAILED git spraykatz
+FAILED git sqldict
+FAILED apt-get source sqlitebrowser
+FAILED git sqlmc
+FAILED git sqlninja
+FAILED git sqlsus
+FAILED git ssdeep
+FAILED apt-get source sshuttle
+FAILED apt-get source ssldump
+FAILED apt-get source sslh
+FAILED git sslscan
+FAILED apt-get source sslsniff
+FAILED git sslsplit
+FAILED git sslstrip
+FAILED git sslyze
+FAILED git sstimap
+FAILED git starkiller
+FAILED apt-get source stegcracker
+FAILED apt-get source steghide
+FAILED apt-get source stegosuite
+FAILED apt-get source stegsnow
+FAILED apt-get source stunnel4
+FAILED git subfinder
+FAILED git subjack
+FAILED git sublist3r
+FAILED apt-get source subversion
+FAILED apt-get source sucrack
+FAILED apt-get source sudo
+FAILED apt-get source sunxi-tools
+FAILED apt-get source swaks
+FAILED git syft
+FAILED git t50
+FAILED git tailscale
+FAILED apt-get source tasksel
+FAILED apt-get source tcpdump
+FAILED apt-get source tcpflow
+FAILED apt-get source tcpick
+FAILED apt-get source tcpreplay
+FAILED git teamsploit
+FAILED apt-get source telnet
+FAILED git termineter
+FAILED git terraform
+FAILED apt-get source testdisk
+FAILED apt-get source testssl.sh
+FAILED git tetragon
+FAILED apt-get source tftp-hpa
+FAILED git tftpd32
+FAILED git thc-ipv6
+FAILED git thc-pptp-bruter
+FAILED git thc-ssl-dos
+FAILED git theharvester
+FAILED apt-get source tiger
+FAILED apt-get source tightvncserver
+FAILED git tinja
+FAILED git tlssled
+FAILED apt-get source tmux
+FAILED git tnscmd10g
+FAILED git tookie-osint
+FAILED apt-get source tor
+FAILED git torbrowser-launcher
+FAILED apt-get source traceroute
+FAILED apt-get source tree
+FAILED apt-get source triggerhappy
+FAILED git trivy
+FAILED git truecrack
+FAILED git trufflehog
+FAILED git tundeep
+FAILED git twofi
+FAILED apt-get source tzdata-legacy
+FAILED git ubertooth
+FAILED apt-get source udptunnel
+FAILED apt-get source uhd-host
+FAILED git uhd-images
+FAILED git unblob
+FAILED apt-get source undbx
+FAILED apt-get source unhide
+FAILED apt-get source unhide.rb
+FAILED git unicorn-magic
+FAILED git unicornscan
+FAILED git uniscan
+FAILED git unix-privesc-check
+FAILED apt-get source unrar
+FAILED apt-get source upx-ucl
+FAILED git uro
+FAILED apt-get source usbutils
+FAILED apt-get source valgrind
+FAILED apt-get source vboot-kernel-utils
+FAILED apt-get source vboot-utils
+FAILED git veil
+FAILED apt-get source vim
+FAILED apt-get source vim-gtk3
+FAILED apt-get source vim-tiny
+FAILED apt-get source vinetto
+FAILED apt-get source vlan
+FAILED git voiphopper
+FAILED git vopono
+FAILED apt-get source vpnc
+FAILED apt-get source vwifi-tool
+FAILED git wafw00f
+FAILED git wapiti
+FAILED git watobo
+FAILED git waybackpy
+FAILED git web-cache-vulnerability-scanner
+FAILED git webacoo
+FAILED git webscarab
+FAILED git webshells
+FAILED git websploit
+FAILED git weevely
+FAILED git wfuzz
+FAILED apt-get source wget
+FAILED git wgetpaste
+FAILED git whatmask
+FAILED apt-get source whatweb
+FAILED apt-get source whois
+FAILED git wifi-honey
+FAILED git wifiphisher
+FAILED git wifipumpkin3
+FAILED git wifite
+FAILED git wig
+FAILED git wig-ng
+FAILED git windows-privesc-check
+FAILED apt-get source winregfs
+FAILED git wireshark
+FAILED git witnessme
+FAILED apt-get source wixl
+FAILED apt-get source wmi-client
+FAILED git wordlistraider
+FAILED git wordlists
+FAILED git wotmate
+FAILED git wpa-sycophant
+FAILED git wpprobe
+FAILED apt-get source xclip
+FAILED apt-get source xmount
+FAILED git xplico
+FAILED git xspy
+FAILED git xsrfprobe
+FAILED git xsser
+FAILED git xsstrike
+FAILED apt-get source xtightvncviewer
+FAILED apt-get source xxd
+FAILED git yara
+FAILED git yersinia
+FAILED git zaproxy
+FAILED git zed
+FAILED git zeditor
+FAILED apt-get source zenmap
+FAILED apt-get source zerofree
+FAILED apt-get source zim
+FAILED git zonedb
+FAILED apt-get source zsh
+FAILED apt-get source zsh-autosuggestions
+FAILED apt-get source zsh-syntax-highlighting
+FAILED apt-get source zulucrypt-cli
+FAILED apt-get source zulucrypt-gui
+FAILED apt-get source zulumount-gui
+FAILED apt-get source zulupolkit

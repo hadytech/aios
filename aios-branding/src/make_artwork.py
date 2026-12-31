@@ -42,8 +42,8 @@ wordmark('AIOS',46).save(P(pd,'wordmark.png'))
 dot(16,TURQ).save(P(pd,'dot.png')); dot(16,(40,62,100)).save(P(pd,'dot-dim.png'))
 rrect(420,50,12,(255,255,255,18),outline=(25,179,194,200),width=2).save(P(pd,'entry.png'))
 dot(12,WHITE).save(P(pd,'bullet.png'))
-MSG={'msg-boot':'Işgä tüşmäktä…','msg-shutdown':'Öçmäktä… Xayr','msg-reboot':'Qaytadan işgä tüşmäktä…',
-     'msg-updates':'Yangılanmaqta, kompyuterni öçirmäng','prompt-password':'Disknı açış üçün parolnı kiriting'}
+MSG={'msg-boot':'Açılyar…','msg-shutdown':'Öçürilyär… Hoş galıng','msg-reboot':'Täzeden başlanyar…',
+     'msg-updates':'Täzelenyär, kompyuteri öçürmäng','prompt-password':'Diski açmak üçin parolı girizing'}
 for k,v in MSG.items(): text_img(v,24,DIM if k!='prompt-password' else WHITE).save(P(pd,k+'.png'))
 
 # ---- GRUB
@@ -62,13 +62,16 @@ Image.new('RGBA',(8,8),GOLD+(255,)).save(P(gd,'progress_highlight_c.png'))
 cd='calamares/branding/aios'
 mark(128).save(P(cd,'logo.png')); mark(64).save(P(cd,'icon.png'))
 w=background(800,520).convert('RGBA'); lk=lockup(150,86); w.alpha_composite(lk,((800-lk.width)//2,150))
-t=text_img('Kompyuteringiz, AI ingiz, maʼlumatıngız — özingizniki.',20,DIM); w.alpha_composite(t,((800-t.width)//2,330))
+t=text_img('Kompyuteringiz, AI ingiz, maʼlumotlaringiz — faqat özingizniki.',20,DIM); w.alpha_composite(t,((800-t.width)//2,330))
 w.convert('RGB').save(P(cd,'welcome.png'))
-SLIDES=[('AIOS\'gä xoş kelibsiz',['Kompyuteringiz, AI ingiz, maʼlumatıngız —','özingizniki.']),
-        ('Içki sunʼiy intellekt',['Istälgän narsanı sora. Hämmäsi şu kompyuterdä','qaladır. Internetgä heç qanday maʼlumat yuborılmaydır.']),
-        ('Xavfsizlik va maxfiylik',['Disk şifrläş, qatʼiy ruxsatla va izsiz işläş','dastlabki holda yaqılğan.']),
-        ('Haker qurallarınıng tolıq toplamı',['Hujum quralını tek özingizgä tegişli yaki sınaş üçün','yazma ruxsat alınğan tizimlarğa qarşı işgä tüşiring.']),
-        ('Üç tildä',['Xorazmça · Özbekçä · Türkmänçä'])]
+SLIDES=[("AIOS'ga xoş kelibsiz",['Kompyuteringiz, AI ingiz, maʼlumotlaringiz —','faqat özingizniki.']),
+        ('Içki sunʼiy intellekt',['Istalgan narsani sörang. Hammasi şu kompyuterda qoladi.','Internetga hiç qanday maʼlumot yuborilmaydi.']),
+        ('Xavfsizlik va maxfiylik',['Disk şifrlaş, qatʼiy ruxsatlar va izsiz işlaş','dastlabki holda yoqilgan.']),
+        ('Haker qurollarining töliq töplami',['Hujum qurollarini faqat özingizga tegişli yoki sinaş üçün','yozma ruxsat olingan tizimlarga qarşi işlating.']),
+        ('Yangi alifbo: Ö Ğ Ş Ç',['Alt+S → Ş    Alt+C → Ç    Alt+O → Ö    Alt+G → Ğ','Alt+\' → ʼ (tutuq belgisi). Til tugmasi yuqori panelda: UZ / TM.']),
+        ('Yalp — joylar maʼlumotnomasi',['yalp.uz: Töşkent va Xorazmdagi restoran, kafe,','universitet va bozorlar. Menyuda "Yalp" ilovasi.']),
+        ('orqoyoutube — terminalda YouTube',['Video, qöşiq matni va yuklab olış bir oynada.','Menyuda "orqoyoutube" ilovasi; terminalda: oy']),
+        ('Ikki tilda',['Özbekça · Türkmençe','Tizim tilini yuqori paneldagi UZ / TM tugmasidan almaştiring.'])]
 for i,(title,body) in enumerate(SLIDES,1):
     s=background(1000,450).convert('RGBA'); m=mark(150); s.alpha_composite(m,(60,150))
     tt=text_img(title,34,WHITE,FONT_BOLD); s.alpha_composite(tt,(250,130))
@@ -102,7 +105,7 @@ def plymouth_preview(name,mode,password=False):
 plymouth_preview('boot.png','boot'); plymouth_preview('shutdown.png','shutdown'); plymouth_preview('boot-disk-password.png','boot',True)
 # boot menu preview
 im=Image.open(P(gd,'background.png')).convert('RGBA'); W,H=im.size
-items=['AIOS','AIOS (qoşımça parametrla)','UEFI sazlamaları']
+items=['AIOS','AİOS (goşmaça parametrler)','UEFİ sazlamaları']
 x0,y0,wid=int(W*0.30),int(H*0.42),int(W*0.40)
 for i,it in enumerate(items):
     y=y0+i*52
@@ -110,7 +113,7 @@ for i,it in enumerate(items):
     t=text_img(it,22,NAVY if i==0 else DIM,FONT_BOLD if i==0 else FONT_REG); im.alpha_composite(t,(x0+16,y+(44-t.height)//2))
 bw=int(W*0.30); bx=int(W*0.35); by=int(H*0.84)
 im.alpha_composite(Image.new('RGBA',(bw,6),(32,50,92,255)),(bx,by)); im.alpha_composite(Image.new('RGBA',(bw//2,6),GOLD+(255,)),(bx,by))
-t=text_img('4 sekunddan song avtomatik işgä tüşädir',16,DIM); im.alpha_composite(t,(W//2-t.width//2,int(H*0.87)))
-t=text_img('↑ ↓ saylaş · Enter işgä tüşiriş · e tahrirläş · c buyruq qatorı',14,(95,112,144)); im.alpha_composite(t,(W//2-t.width//2,int(H*0.92)))
+t=text_img('4 sekuntdan avtomatik başlanyar',16,DIM); im.alpha_composite(t,(W//2-t.width//2,int(H*0.87)))
+t=text_img('↑ ↓ sayla · Enter başla · e üytget · c buyruk setiri',14,(95,112,144)); im.alpha_composite(t,(W//2-t.width//2,int(H*0.92)))
 im.convert('RGB').save(P('previews','boot-menu.png'))
 print('artwork done')

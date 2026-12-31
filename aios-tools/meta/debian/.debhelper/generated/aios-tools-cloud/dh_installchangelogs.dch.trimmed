@@ -1,0 +1,5 @@
+aios-tools (1.0) trixie; urgency=medium
+
+  * First AIOS tool metapackages, from the Kali and Parrot tool lists.
+
+ -- AIOS Developers <devel@aios.invalid>  Tue, 29 Dec 2026 13:30:00 +0000

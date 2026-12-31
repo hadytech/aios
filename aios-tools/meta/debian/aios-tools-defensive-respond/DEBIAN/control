@@ -1,0 +1,11 @@
+Package: aios-tools-defensive-respond
+Source: aios-tools
+Version: 1.0
+Architecture: all
+Maintainer: AIOS Developers <devel@aios.invalid>
+Installed-Size: 7
+Depends: ewf-tools, ghidra, guymager, hashrat, impacket-scripts, netsniff-ng
+Section: metapackages
+Priority: optional
+Description: AIOS tools: Defensive (respond)
+ Metapackage generated from the AIOS tool catalog.

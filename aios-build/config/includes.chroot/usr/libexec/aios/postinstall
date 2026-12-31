@@ -17,7 +17,7 @@ Components: main contrib non-free non-free-firmware
 Signed-By: /usr/share/keyrings/debian-archive-keyring.gpg
 SRC
 # Live-session leftovers
-rm -f /usr/share/applications/aios-install.desktop /etc/xdg/autostart/aios-install-autostart.desktop /usr/share/glib-2.0/schemas/95_aios-live.gschema.override
+rm -f /usr/share/applications/aios-install.desktop /etc/xdg/autostart/aios-install-autostart.desktop /usr/share/glib-2.0/schemas/99_aios-live.gschema.override
 # Make sure AIOS defaults and look are active
 locale-gen >/dev/null 2>&1 || true
 glib-compile-schemas /usr/share/glib-2.0/schemas >/dev/null 2>&1 || true
@@ -70,12 +70,13 @@ fi
 # Translations follow the chosen language from the first login, for GDM, the console and ssh too.
 . /etc/default/locale 2>/dev/null || true
 case "${LANG:-}" in
-  uz_UZ*@xorazm) L="uz@xorazm:uz@aios:uz:tk@aios" ;;
-  tk_TM*)        L="tk@aios:tk:uz@xorazm:uz@aios" ;;
-  uz_UZ*)        L="uz@aios:uz:uz@xorazm" ;;
+  tk_TM*)        L="tk@aios:tk:uz@aios" ;;
+  uz_UZ*)        L="uz@aios:uz:tk@aios" ;;
   *)             L="" ;;
 esac
 [ -n "$L" ] && { sed -i '/^LANGUAGE=/d' /etc/default/locale; echo "LANGUAGE=$L" >> /etc/default/locale; }
 /usr/libexec/aios/l10n-refresh >/dev/null 2>&1 || true
 /usr/libexec/aios/make-os-release >/dev/null 2>&1 || true
+# Fast start and stop: switch off what most computers never use, 1-second boot menu, quiet kernel.
+/usr/libexec/aios/fast-boot-setup || true
 exit 0

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component>
+  <name>org.freedesktop.IBus.AiosUz</name>
+  <description>AIOS Uzbek keyboard (Alt letters)</description>
+  <exec>/usr/libexec/aios/ibus-engine-aios --ibus</exec>
+  <version>1.0</version>
+  <author>AIOS</author>
+  <license>GPL</license>
+  <homepage>https://aios.orqoyin.uz</homepage>
+  <textdomain>aios</textdomain>
+  <engines>
+    <engine>
+      <name>aios-uz</name>
+      <language>uz</language>
+      <license>GPL</license>
+      <author>AIOS</author>
+      <icon>input-keyboard</icon>
+      <layout>us</layout>
+      <longname>Özbek (AIOS)</longname>
+      <description>Uzbek: Alt+S ş, Alt+C ç, Alt+O ö, Alt+G ğ, Alt+' ʼ</description>
+      <rank>10</rank>
+    </engine>
+  </engines>
+</component>

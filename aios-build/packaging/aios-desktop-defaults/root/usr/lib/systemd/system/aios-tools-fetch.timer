@@ -1,0 +1,14 @@
+[Unit]
+Description=AIOS: look for internet and download the pentest tools
+ConditionKernelCommandLine=!boot=live
+ConditionPathExists=!/var/lib/aios/tools/done
+
+[Timer]
+# A little after every start, then every 20 minutes until all tools are installed.
+# This is a timer (not a service wanted by multi-user.target) so that it can never slow the boot.
+OnBootSec=90
+OnUnitInactiveSec=20min
+Unit=aios-tools-fetch.service
+
+[Install]
+WantedBy=timers.target

@@ -40,7 +40,7 @@ terminal-box: "select_*.png"
   align = "center"
   color = "#96a5be"
   font = "IBM Plex Sans Regular 16"
-  text = "%d sekunddan song avtomatik işgä tüşädir"
+  text = "%d sekuntdan avtomatik başlanyar"
 }
 
 + label {
@@ -50,5 +50,5 @@ terminal-box: "select_*.png"
   align = "center"
   color = "#5f7090"
   font = "IBM Plex Sans Regular 14"
-  text = "↑ ↓ saylaş · Enter işgä tüşiriş · e tahrirläş · c buyruq qatorı"
+  text = "↑ ↓ sayla · Enter başla · e üytget · c buyruk setiri"
 }

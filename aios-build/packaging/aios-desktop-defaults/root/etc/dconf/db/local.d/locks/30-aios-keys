@@ -1,0 +1,13 @@
+/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings
+/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/aios-reboot/name
+/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/aios-reboot/command
+/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/aios-reboot/binding
+/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/aios-poweroff/name
+/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/aios-poweroff/command
+/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/aios-poweroff/binding
+/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/aios-terminal/name
+/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/aios-terminal/command
+/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/aios-terminal/binding
+/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/aios-terminal2/name
+/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/aios-terminal2/command
+/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/aios-terminal2/binding

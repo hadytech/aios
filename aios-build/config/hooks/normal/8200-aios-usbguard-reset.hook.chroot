@@ -1,0 +1,8 @@
+#!/bin/sh
+# usbguard.postinst writes /etc/usbguard/rules.conf from the USB devices of the machine that builds the ISO.
+# Shipping that blocks the live USB stick (and a new computer's own devices). Start empty instead:
+# usb-first-rules then trusts whatever is connected on the first start of each real machine.
+set -e
+mkdir -p /etc/usbguard
+: > /etc/usbguard/rules.conf
+chmod 600 /etc/usbguard/rules.conf

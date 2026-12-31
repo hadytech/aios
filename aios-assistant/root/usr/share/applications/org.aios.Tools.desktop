@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=AIOS Tools
+Name[uz]=AIOS qurollari
+Name[tk]=AIOS gurallary
+Comment=See, choose and install the security tools, with progress and versions
+Comment[uz]=Xavfsizlik qurollarini köring, tanlang va ornating: jarayon va versiyalari bilan
+Comment[tk]=Howpsuzlyk gurallaryny görüň, saýlaň we guruň: ýagdaýy we wersiýalary bilen
+Exec=aios-tools
+Icon=aios-tools
+Categories=System;Security;GTK;
+Keywords=tools;pentest;kali;install;security;
+StartupNotify=true

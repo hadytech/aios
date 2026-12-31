@@ -1,0 +1,20 @@
+[Unit]
+Description=AIOS: download the pentest tools (needs internet)
+Documentation=file:///usr/share/aios/tools/README.md
+ConditionKernelCommandLine=!boot=live
+ConditionPathExists=!/var/lib/aios/tools/done
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/libexec/aios/tools-fetch
+TimeoutStartSec=infinity
+# Quiet and gentle: the download runs at the lowest priority, may use at most a quarter of one
+# core in total, and never competes with what the person is doing (no fan noise, no slowdown).
+Nice=19
+CPUSchedulingPolicy=idle
+IOSchedulingClass=idle
+CPUWeight=1
+CPUQuota=25%
+TasksMax=200

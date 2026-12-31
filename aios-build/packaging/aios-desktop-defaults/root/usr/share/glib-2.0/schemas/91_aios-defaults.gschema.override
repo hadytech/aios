@@ -1,6 +1,6 @@
 # AIOS desktop defaults: keyboard, privacy, security, updates.
 [org.gnome.desktop.input-sources]
-sources=[('xkb', 'uz+aios'), ('xkb', 'tm')]
+sources=[('ibus', 'aios-uz'), ('xkb', 'tm')]
 
 [org.gnome.system.location]
 enabled=false

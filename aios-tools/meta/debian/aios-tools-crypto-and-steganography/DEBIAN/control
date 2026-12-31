@@ -1,0 +1,11 @@
+Package: aios-tools-crypto-and-steganography
+Source: aios-tools
+Version: 1.0
+Architecture: all
+Maintainer: AIOS Developers <devel@aios.invalid>
+Installed-Size: 7
+Depends: aesfix, aeskeyfind, ccrypt, steghide, stegosuite, stegsnow
+Section: metapackages
+Priority: optional
+Description: AIOS tools: Crypto and steganography
+ Metapackage generated from the AIOS tool catalog.

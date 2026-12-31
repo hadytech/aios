@@ -1,11 +1,9 @@
 [Desktop Entry]
 Type=Application
 Name=Disk unlock with the security chip
-Name[uz@xorazm]=Diskni xavfsizlik çipi bilän açış
 Name[uz]=Diskni xavfsizlik çipi bilan oçiş
 Name[tk]=Diski howpsuzlyk çipi bilen açmak
 Comment=Unlock the encrypted disk with a PIN instead of the long passphrase
-Comment[uz@xorazm]=Şifrlängän disknı uzun parol örnigä PIN bilän açış
 Comment[uz]=Şifrlangan diskni uzun parol örniga PIN bilan oçiş
 Comment[tk]=Şifrlenen diski uzyn parolyň deregine PIN bilen açmak
 Exec=kgx -- /usr/sbin/aios-security-chip

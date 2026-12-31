@@ -1,0 +1,11 @@
+Package: aios-tools-forensics
+Source: aios-tools
+Version: 1.0
+Architecture: all
+Maintainer: AIOS Developers <devel@aios.invalid>
+Installed-Size: 7
+Depends: 7zip, afflib-tools, apktool, autopsy, binwalk3, bytecode-viewer, cabextract, chkrootkit, creddump7, dc3dd, dcfldd, ddrescue, dex2jar, dumpzilla, edb-debugger, ewf-tools, exifprobe, exiv2, ext3grep, ext4magic, extundelete, fcrackzip, firmware-mod-kit, foremost, forensic-artifacts, forensics-colorize, galleta, gdb, gpart, gparted, gpp-decrypt, grokevt, gtkhash, guymager, hashdeep, jadx, javasnoop, libhivex-bin, libsmali-java, lime-forensics, lvm2, lynis, mac-robber, magicrescue, md5deep, mdbtools, memdump, metacam, missidentify, myrescue, nasm, nasty, parted, pasco, pdf-parser, pdfid, pev, plaso, polenum, pst-utils, python3-capstone, python3-dfdatetime, python3-dfvfs, python3-dfwinreg, python3-distorm3, readpe, recoverdm, recoverjpeg, recstudio, reglookup, regripper, rephrase, rifiuti, rifiuti2, rizin-cutter, rkhunter, rsakeyfind, rsync, rz-ghidra, safecopy, samdump2, scalpel, scrounge-ntfs, sleuthkit, smartmontools, sqlitebrowser, ssdeep, tcpdump, tcpflow, tcpick, tcpreplay, truecrack, undbx, unhide, unrar, upx-ucl, vinetto, winregfs, wireshark, xmount, xplico, yara
+Section: metapackages
+Priority: optional
+Description: AIOS tools: Forensics
+ Metapackage generated from the AIOS tool catalog.

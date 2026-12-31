@@ -666,3 +666,274 @@ msgstr "Ruxsat beriş"
 #. AIOS USB, Dec 29 2026
 msgid "Keep blocked"
 msgstr "Bloklangan qoldiriş"
+
+msgid "%d cores"
+msgstr "%d yadro"
+
+msgid "%s free"
+msgstr "%s böş"
+
+msgid "%s of %s used"
+msgstr "%s / %s ishlatilgan"
+
+msgid "AI on this computer"
+msgstr "Bu kompyuterdagi AI"
+
+msgid "AIOS - Orqoyin Computer Operating System with primitive offline AI"
+msgstr "AIOS - Orqoyin Kompyuter Operatsion Tizimi, oddiy offline AI bilan"
+
+msgid "About AIOS"
+msgstr "AIOS haqida"
+
+msgid "Answering…"
+msgstr "Javob berilmoqda…"
+
+msgid "Assistant"
+msgstr "Yordamçi"
+
+msgid "Battery %.0f%%"
+msgstr "Batareya %.0f%%"
+
+msgid "CARD HOLDER"
+msgstr "KARTA EGASI"
+
+msgid "Card number copied"
+msgstr "Karta raqami nusxalandi"
+
+msgid "Computer"
+msgstr "Kompyuter"
+
+msgid "Copy the %s card number"
+msgstr "%s karta raqamini nusxalaş"
+
+msgid "Disk"
+msgstr "Disk"
+
+msgid "Explain the command: ls -la"
+msgstr "Buyruqni tüşuntiring: ls -la"
+
+msgid "FOLLOW US  ·  @orqoyinTM"
+msgstr "BIZNI KUZATING  ·  @orqoyinTM"
+
+msgid "Free"
+msgstr "Böşatish"
+
+msgid "Free the memory now"
+msgstr "Xotirani hozir böşatish"
+
+msgid "Hottest part: %.0f °C"
+msgstr "Eng issiq qism: %.0f °C"
+
+msgid "How do I scan my own network with nmap?"
+msgstr "Öz tarmoğimni nmap bilan qanday skanerlaş mümkin?"
+
+msgid "Memory"
+msgstr "Xotira"
+
+msgid "Network"
+msgstr "Tarmoq"
+
+msgid "On for %dh %dm"
+msgstr "Yoqilgan: %d soat %d daqiqa"
+
+msgid "Processor"
+msgstr "Prosessor"
+
+msgid "Ready"
+msgstr "Tayyor"
+
+msgid "Resting"
+msgstr "Dam olmoqda"
+
+msgid "SUPPORT US"
+msgstr "BIZNI QÖLLAB-QUVVATLANG"
+
+msgid "Speak (Super+Alt+Space)"
+msgstr "Gapiring (Super+Alt+Space)"
+
+msgid "Temperature and power"
+msgstr "Harorat va quvvat"
+
+msgid "Thank you. AIOS is made by a small team and stays free."
+msgstr "Rahmat. AIOS kichik jamoa tomonidan yaratilgan va bepul qoladi."
+
+msgid "The AI is starting. Please try again in a few seconds."
+msgstr "AI ishga tüşmoqda. Bir necha soniyadan keyin qayta urining."
+
+msgid "The AI loads again on the next question"
+msgstr "Keyingi savolda AI qayta yuklanadi"
+
+msgid ""
+"The AI loads when you ask and rests when idle. Nothing leaves this computer."
+msgstr ""
+"AI siz söraganingizda yuklanadi va ishlatilmasa dam oladi. Hiç narsa bu "
+"kompyuterdan çıqmaydi."
+
+msgid "The assistant answers out loud to voice commands"
+msgstr "Yordamçi ovozli buyruqlarga ovoz bilan javob beradi"
+
+msgid ""
+"Voice commands work right away. Voice match makes them obey only your voice."
+msgstr ""
+"Ovozli buyruqlar darhol ishlaydi. Ovoz moslaşuvi ularni faqat sizning "
+"ovozingizga boysindiradi."
+
+msgid "What is using my memory?"
+msgstr "Xotiramni nima ishlatyapti?"
+
+msgid "charging"
+msgstr "zaryadlanmoqda"
+
+msgid "load %.2f"
+msgstr "yuklama %.2f"
+
+msgid "read %s/s"
+msgstr "oqiş %s/s"
+
+msgid "swap %s"
+msgstr "svop %s"
+
+msgid "write %s/s"
+msgstr "yozuv %s/s"
+
+msgid "%d installed, %d failed"
+msgstr "%d ta ornatildi, %d tasi xato"
+
+msgid "%d of %d tools installed"
+msgstr "%d / %d qurol ornatilgan"
+
+msgid "%d shown"
+msgstr "%d ta körsatilgan"
+
+msgid ""
+"%d tools will be downloaded and installed. This can take a long time and "
+"needs several gigabytes of space."
+msgstr ""
+"%d ta qurol yuklab olinadi va ornatiladi. Bu uzoq vaqt oladi va bir necha "
+"gigabayt joy kerak."
+
+msgid "Adding the Kali repository…"
+msgstr "Kali ombori qöşilmoqda…"
+
+msgid "All"
+msgstr "Hammasi"
+
+msgid "All categories"
+msgstr "Barcha turkumlar"
+
+msgid "Automatic download in the background:"
+msgstr "Fonda avtomatik yuklash:"
+
+msgid "Back to the list"
+msgstr "Röyxatga qaytiş"
+
+msgid "Cancel"
+msgstr "Bekor qiliş"
+
+msgid "Clear"
+msgstr "Tozalaş"
+
+msgid "Details"
+msgstr "Tafsilotlar"
+
+msgid "Downloading and installing…"
+msgstr "Yuklab olinmoqda va ornatilmoqda…"
+
+msgid "Downloading…"
+msgstr "Yuklab olinmoqda…"
+
+msgid "Finished"
+msgstr "Tugadi"
+
+msgid "Install all"
+msgstr "Hammasini ornatiş"
+
+msgid "Install all (%d)"
+msgstr "Hammasini ornatiş (%d)"
+
+msgid "Install all tools?"
+msgstr "Barcha qurollar ornatilsinmi?"
+
+msgid "Install recommended set"
+msgstr "Tavsiya etilgan töplamni ornatiş"
+
+msgid "Install selected"
+msgstr "Tanlanganlarni ornatiş"
+
+msgid "Install selected (%d)"
+msgstr "Tanlanganlarni ornatiş (%d)"
+
+msgid "Installed"
+msgstr "Ornatilgan"
+
+msgid "Installing %d tools"
+msgstr "%d ta qurol ornatilmoqda"
+
+msgid "Installing…"
+msgstr "Ornatilmoqda…"
+
+msgid "Not installed"
+msgstr "Ornatilmagan"
+
+msgid ""
+"Pick tools and press Install, or install everything at once. Needs internet."
+msgstr ""
+"Qurollarni tanlab Ornatişni bosing yoki hammasini birdan ornating. Internet "
+"kerak."
+
+msgid "Preparing the package system…"
+msgstr "Paket tizimi tayyorlanmoqda…"
+
+msgid "Reading versions…"
+msgstr "Versiyalar öqilmoqda…"
+
+msgid "Recommended set"
+msgstr "Tavsiya etilgan töplam"
+
+msgid "Refresh versions"
+msgstr "Versiyalarni yangilaş"
+
+msgid "Search tools"
+msgstr "Qurollarni qidiriş"
+
+msgid "Security tools"
+msgstr "Xavfsizlik qurollari"
+
+msgid "Select shown"
+msgstr "Körsatilganlarni tanlaş"
+
+msgid "Selected"
+msgstr "Tanlangan"
+
+msgid "Stopped. Nothing is lost: you can start again and it continues."
+msgstr "Toʼxtatildi. Hiç narsa yoʻqolmadi: qayta boşlasangiz davom etadi."
+
+msgid "Updating the package lists…"
+msgstr "Paket röyxatlari yangilanmoqda…"
+
+msgid "Waiting for permission…"
+msgstr "Ruxsat kütilmoqda…"
+
+msgid "downloading"
+msgstr "yuklanmoqda"
+
+msgid "failed"
+msgstr "xato"
+
+msgid "installed"
+msgstr "ornatildi"
+
+msgid "installing"
+msgstr "ornatilmoqda"
+
+msgid "needs Kali repository"
+msgstr "Kali ombori kerak"
+
+msgid "not available"
+msgstr "mavjud emas"
+
+msgid "skipped (safety)"
+msgstr "ötkazildi (xavfsizlik)"
+
+msgid "waiting"
+msgstr "kütilmoqda"

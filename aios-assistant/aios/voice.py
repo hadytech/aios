@@ -36,8 +36,6 @@ XML = f"""<node><interface name="{IFACE}">
 </interface></node>"""
 
 ENROLL_SENTENCES = {
-    "uz@xorazm": ["Män bu kompyuterning egäsi.", "Bügün hava yaxşı, işlärim köp.", "Xiva, Urganç vä Hazarasp Xorazmdä.",
-                  "Bir, iki, üç, dört, beş, altı, yeddi, säkkiz.", "Aqıllı yordamçı, mening avazımnı tanı."],
     "uz": ["Men bu kompyuterning egasiman.", "Bugun havo yaxşi, işlarim köp.", "Toşkent, Samarqand va Buxoro Özbekistonda.",
            "Bir, ikki, uç, tört, beş, olti, yetti, sakkiz.", "Aqlli yordamçi, mening ovozimni tani."],
     "tk": ["Men bu kompýuteriň eýesi.", "Şu gün howa gowy, işim köp.", "Aşgabat, Daşoguz we Mary Türkmenistanda.",
@@ -162,7 +160,20 @@ class Voiceprint:
             subprocess.run(["secret-tool", "store", "--label=AIOS voiceprint key"] + attrs, input=k, text=True, check=True, timeout=10)
             return base64.b64decode(k)
         except (OSError, subprocess.SubprocessError, ValueError):
-            return None
+            pass
+        kf = os.path.join(user_dir("data"), "voice.key")
+        try:
+            if os.path.exists(kf):
+                return open(kf, "rb").read()
+            if create:
+                k = os.urandom(32)
+                fd = os.open(kf, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600)
+                with os.fdopen(fd, "wb") as f:
+                    f.write(k)
+                return k
+        except OSError:
+            pass
+        return None
 
     def save(self, emb):
         from cryptography.hazmat.primitives.ciphers.aead import AESGCM
@@ -203,7 +214,7 @@ class Voiceprint:
 
 
 # ---------------------------------------------------------------- speech
-ASR_PACK = {"uz": "uz", "uz@xorazm": "uz", "tk": "tk"}   # Khorezmian is heard with the Uzbek model by default
+ASR_PACK = {"uz": "uz", "tk": "tk"}
 ASR_CONTEXT = ("aç och aç açing oching yap yop ovoz ses avaz kötär päsäyt öçir keyingi oldingi pauza davom "
                "terminal brauzer fayllar sazlamalar sozlamalar yordamçı yordamçi kömekçi wifi bluetooth")
 
@@ -220,8 +231,6 @@ def transcribe(wav, lang):
     asr = os.path.join(RUNTIME, "aios-asr")
     s = user_settings()
     pack = ASR_PACK.get(lang, "uz")
-    if lang == "uz@xorazm":
-        pack = s.get("stt_language_xorazm", "uz")
     packs = {m["lang"]: m for m in man.get("asr", [])}
     with tempfile.TemporaryDirectory(prefix="aios-voice-") as d:
         f = os.path.join(d, "in.wav")
@@ -241,7 +250,7 @@ def transcribe(wav, lang):
     return None
 
 
-TTS_VOICE = {"uz": "uz", "uz@xorazm": "tk", "tk": "tk"}
+TTS_VOICE = {"uz": "uz", "tk": "tk"}
 
 
 def speak(text, lang):
@@ -299,32 +308,30 @@ class VoiceService:
     def _listen(self):
         lang = answer_language()
         owner = self.vp.load()
-        if owner is None:
-            notify(_("Voice Assistant"), _("Set Up Voice Match"))
-            self.log("", 0, "-", "no voiceprint")
-            return
         self.state("listening", _("Listening…"))
         wav = record()
         if len(wav) < SR // 2:
             self.state("idle"); return
-        emb = self.speaker().embed(wav)
-        score = float(np.dot(emb, owner))
-        threshold = float(user_settings().get("voice_threshold", 0.35))
-        if score < threshold:
-            self.state("idle", _("Voice not recognized. Command ignored."))
-            notify(_("Voice not recognized. Command ignored."))
-            self.log("", score, "-", "not the owner")
-            return
-        q = np.round(wav[: len(wav) // 1600 * 1600].reshape(-1, 1600).std(axis=1), 3).tobytes()
-        h = hashlib.sha256(q).hexdigest()
-        t = time.time()
-        self.recent = [r for r in self.recent if t - r[0] < 3600]
-        if any(r[2] == h or float(np.dot(r[1], emb)) > 0.995 for r in self.recent):
-            self.state("idle", _("This sounded like a recording. Command ignored."))
-            notify(_("This sounded like a recording. Command ignored."))
-            self.log("", score, "-", "replay")
-            return
-        self.recent.append((t, emb, h))
+        score = 1.0
+        if owner is not None:
+            emb = self.speaker().embed(wav)
+            score = float(np.dot(emb, owner))
+            threshold = float(user_settings().get("voice_threshold", 0.35))
+            if score < threshold:
+                self.state("idle", _("Voice not recognized. Command ignored."))
+                notify(_("Voice not recognized. Command ignored."))
+                self.log("", score, "-", "not the owner")
+                return
+            q = np.round(wav[: len(wav) // 1600 * 1600].reshape(-1, 1600).std(axis=1), 3).tobytes()
+            h = hashlib.sha256(q).hexdigest()
+            t = time.time()
+            self.recent = [r for r in self.recent if t - r[0] < 3600]
+            if any(r[2] == h or float(np.dot(r[1], emb)) > 0.995 for r in self.recent):
+                self.state("idle", _("This sounded like a recording. Command ignored."))
+                notify(_("This sounded like a recording. Command ignored."))
+                self.log("", score, "-", "replay")
+                return
+            self.recent.append((t, emb, h))
         self.state("thinking", _("Thinking…"))
         text = transcribe(wav, lang)
         if not text:
@@ -386,7 +393,7 @@ class VoiceService:
 
     # -- enrolment
     def enroll_record(self, i):
-        sents = ENROLL_SENTENCES.get(system_language(), ENROLL_SENTENCES["uz@xorazm"])
+        sents = ENROLL_SENTENCES.get(system_language(), ENROLL_SENTENCES["uz"])
         if i >= len(sents):
             return False, ""
         wav = record(max_seconds=8.0, silence=1.2, min_seconds=1.5)
@@ -429,7 +436,7 @@ class VoiceService:
                 inv.return_value(None)
             elif method == "EnrollStart":
                 self.enroll = []
-                inv.return_value(GLib.Variant("(as)", (ENROLL_SENTENCES.get(system_language(), ENROLL_SENTENCES["uz@xorazm"]),)))
+                inv.return_value(GLib.Variant("(as)", (ENROLL_SENTENCES.get(system_language(), ENROLL_SENTENCES["uz"]),)))
             elif method == "EnrollRecord":
                 i = params.unpack()[0]
                 def work():

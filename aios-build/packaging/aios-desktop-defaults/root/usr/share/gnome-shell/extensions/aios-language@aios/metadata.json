@@ -1,0 +1,7 @@
+{
+  "uuid": "aios-language@aios",
+  "name": "AIOS language",
+  "description": "System-wide language changer in the top bar: Uzbek or Turkmen.",
+  "shell-version": ["48"],
+  "version": 1
+}

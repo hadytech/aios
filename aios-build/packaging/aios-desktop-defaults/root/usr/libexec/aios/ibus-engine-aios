@@ -1,0 +1,63 @@
+#!/usr/bin/python3
+"""AIOS Uzbek input method: Alt+S ş, Alt+C ç, Alt+O ö, Alt+G ğ, Alt+' ʼ (tutuq belgi), Alt+Shift+' ʻ.
+With Shift (or Caps Lock) the capitals Ş Ç Ö Ğ. Everything else is typed as usual; Alt+Tab, Alt+F4 and the
+other Alt shortcuts are untouched because only these five keys are taken."""
+import sys
+import gi
+gi.require_version("IBus", "1.0")
+from gi.repository import GLib, GObject, IBus
+
+LETTERS = {"s": ("ş", "Ş"), "c": ("ç", "Ç"), "o": ("ö", "Ö"), "g": ("ğ", "Ğ")}
+OTHERS = IBus.ModifierType.CONTROL_MASK | IBus.ModifierType.SUPER_MASK | IBus.ModifierType.HYPER_MASK | IBus.ModifierType.META_MASK
+
+
+class AiosUz(IBus.Engine):
+    __gtype_name__ = "AiosUzEngine"
+
+    def __init__(self):
+        super().__init__()
+        self.eaten = set()
+
+    def do_process_key_event(self, keyval, keycode, state):
+        if state & IBus.ModifierType.RELEASE_MASK:
+            if keycode in self.eaten:
+                self.eaten.discard(keycode)
+                return True
+            return False
+        if not (state & IBus.ModifierType.MOD1_MASK) or state & OTHERS:
+            return False
+        out = None
+        shift = bool(state & (IBus.ModifierType.SHIFT_MASK | IBus.ModifierType.LOCK_MASK))
+        if 0x20 < keyval < 0x7f:
+            ch = chr(keyval).lower()
+            if ch in LETTERS:
+                out = LETTERS[ch][1 if shift else 0]
+            elif keyval == 0x27:        # apostrophe
+                out = "ʼ"
+            elif keyval == 0x22:        # Shift+apostrophe
+                out = "ʻ"
+        if out is None:
+            return False
+        self.commit_text(IBus.Text.new_from_string(out))
+        self.eaten.add(keycode)
+        return True
+
+
+def main():
+    IBus.init()
+    bus = IBus.Bus()
+    loop = GLib.MainLoop()
+    bus.connect("disconnected", lambda *_a: loop.quit())
+    factory = IBus.Factory.new(bus.get_connection())
+    factory.add_engine("aios-uz", GObject.type_from_name("AiosUzEngine"))
+    if "--ibus" in sys.argv:
+        bus.request_name("org.freedesktop.IBus.AiosUz", 0)
+    else:
+        comp = IBus.Component.new("org.freedesktop.IBus.AiosUz", "AIOS Uzbek", "1.0", "GPL", "AIOS", "https://aios.orqoyin.uz", "", "aios")
+        comp.add_engine(IBus.EngineDesc.new("aios-uz", "Özbek (AIOS)", "Uzbek with Alt letters", "uz", "GPL", "AIOS", "input-keyboard", "uz"))
+        bus.register_component(comp)
+    loop.run()
+
+
+if __name__ == "__main__":
+    main()

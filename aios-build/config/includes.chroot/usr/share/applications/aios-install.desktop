@@ -1,14 +1,12 @@
 [Desktop Entry]
 Type=Application
 Name=AIOS'ni ornatış
-Name[uz@xorazm]=AIOS'ni ornatış
 Name[uz]=AIOS'ni örnatiş
 Name[tk]=AIOS-y gurnamak
 Comment=AIOS'ni kompyutergä ornatış
-Comment[uz@xorazm]=AIOS'ni kompyutergä ornatış
 Comment[uz]=AIOS'ni kompyuterga örnatiş
 Comment[tk]=AIOS-y kompýutere gurnamak
-Exec=install-debian
+Exec=calamares-install-debian
 Icon=aios-logo
 Terminal=false
 Categories=System;

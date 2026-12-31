@@ -21,7 +21,7 @@ N_ = lambda s: s
 
 def system_config():
     c = configparser.ConfigParser()
-    c.read_dict({"model": {"name": "auto", "context": "4096", "threads": "0", "gpu_layers": "auto"},
+    c.read_dict({"model": {"name": "auto", "context": "4096", "threads": "0", "gpu_layers": "0"},
                  "service": {"idle_unload_seconds": "300", "port": "8077"}})
     c.read(SYSTEM_CONF)
     return c
@@ -58,15 +58,9 @@ def save_user_settings(d):
 
 
 def system_language():
-    """uz@xorazm, uz or tk, from the user's locale; Khorezmian is the AIOS default."""
+    """uz or tk, from the user's locale; Uzbek (new alphabet) is the AIOS default."""
     lang = os.environ.get("LANGUAGE", "").split(":")[0] or os.environ.get("LC_MESSAGES") or os.environ.get("LANG", "")
-    if "xorazm" in lang:
-        return "uz@xorazm"
-    if lang.startswith("tk"):
-        return "tk"
-    if lang.startswith("uz"):
-        return "uz"
-    return "uz@xorazm"
+    return "tk" if lang.startswith("tk") else "uz"
 
 
 def answer_language():
@@ -74,15 +68,14 @@ def answer_language():
     return system_language() if s == "system" else s
 
 
-LANG_NAMES = {"uz@xorazm": "Khorezmian (the Oghuz Turkic dialect of Khorezm, Uzbekistan)",
-              "uz": "Uzbek", "tk": "Turkmen"}
+LANG_NAMES = {"uz": "Uzbek", "tk": "Turkmen"}
 
 _CODE = re.compile(r"(```.*?(?:```|\Z)|`[^`\n]*(?:`|\Z))", re.S)
 
 
 def fix_alphabet(text, lang):
-    """Model output in Uzbek or Khorezmian goes to the AIOS alphabet (Ö Ğ Ş Ç); code stays as it is."""
-    if lang not in ("uz", "uz@xorazm"):
+    """Model output in Uzbek goes to the AIOS alphabet (Ö Ğ Ş Ç); code stays as it is."""
+    if lang != "uz":
         return text
     from . import alphabet
     parts = _CODE.split(text)
