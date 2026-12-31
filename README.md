@@ -18,3 +18,7 @@ Build on a Debian 13 machine or container with about 60 GB free disk:
     sudo ./aios-build/build.sh
 
 Model files, the archive signing key and built images are not kept in this repository.
+
+## License
+
+This project is licensed under the GNU General Public License v3.0. See [LICENSE](LICENSE).
